@@ -18,6 +18,7 @@ body = (GD +
         '            <li><b>Search by name or number.</b> Use the company name, the trading name, or the New Zealand Business Number (NZBN).</li>\n'
         '            <li><b>Check before you accept an offer.</b> The employer must be accredited and must have an approved job for you.</li>\n'
         '            <li><b>Never pay for a job.</b> A real employer does not charge you for a job offer or a visa.</li>\n          </ol>\n'
+        '        </div>\n        <section id="cv-jobs" aria-label="Live jobs" data-cc="nz" data-q="" data-title="Live jobs in New Zealand" data-sub="Current openings from our job-search partner. Check each advert for whether the employer is accredited and can hire from overseas." data-page="nz-accredited"></section>\n        <div class="gd sp" style="max-width:1160px">\n'
         '          <h2>The Accredited Employer Work Visa at a glance</h2>\n'
         '          <div class="gd-tw spc-tw"><table><thead><tr><th></th><th>What Immigration New Zealand says</th></tr></thead><tbody>'
         '<tr><td>Length of stay</td><td>Up to 5 years, based on the job offered</td></tr>'

@@ -330,7 +330,7 @@ function addSimilarJobs(title, countries) {
   const load = (src) => new Promise((ok) => { const e = document.createElement("script"); e.src = src; e.onload = e.onerror = ok; document.body.appendChild(e); });
   (async () => {
     if (!window.UHVisitor) await load("next-step.js?v=10");
-    await load("wjfeed.js?v=6");
+    await load("wjfeed.js?v=7");
     await load("cvjobs.js?v=9");
   })();
 }
