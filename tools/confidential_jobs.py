@@ -3,12 +3,33 @@ One list feeds three things: the job cards (jobs.js), the job pages, and the app
 Run from the repo root: python3 tools/confidential_jobs.py"""
 import re, json, html
 
-DATE = "2026-11-22"
+DATE = "2026-11-28"
 TEMPLATE = "job-traba-product-engineer.html"
 COMMON_NOTE = "The employer's name is shared with shortlisted candidates."
 COMP = "Shared with shortlisted candidates during screening."
 
 JOBS = [
+ dict(id="regional-sales-manager-western-us", title="Regional Sales Manager, Western US", industry="Industrial machinery & machine tools",
+  location="Remote, Western United States", tags=["Remote", "Full-time", "About 70% travel", "US-based candidates"],
+  brief="Grow sales of technical manufacturing equipment across the Western US, managing existing accounts and winning new business.",
+  eligibility="For candidates based in the Western United States who can travel across CA, OR, WA, AZ, NV, ID and UT. The application asks about your US work authorisation. " + COMMON_NOTE,
+  overview="A supplier of highly technical manufacturing equipment and solutions is hiring a Regional Sales Manager for the Western United States. You manage existing customer relationships, find new business, and give consultative sales support across a large territory. This is a remote, home-office role with about 70% travel throughout California, Oregon, Washington, Arizona, Nevada, Idaho and Utah.",
+  resp=["Build and run a strategic sales plan to grow revenue in the territory, and meet quarterly and annual sales goals.",
+        "Manage and grow existing customer relationships while finding and winning new business.",
+        "Follow up on leads from marketing campaigns, social media, trade shows and referrals.",
+        "Keep accurate records of customer interactions, opportunities and account activity in the CRM, and write customer visit reports.",
+        "Present products and solutions to customers, working with applications engineers and technical specialists during visits and demonstrations.",
+        "Represent the company at trade shows, customer events and industry conferences across North America.",
+        "Prepare quotations, proposals and sales documents, and manage your own travel and customer appointments."],
+  req=["At least 5 years of outside sales experience.",
+       "Proven ability to manage a sales territory on your own.",
+       "Strong organisation, planning, time management and presentation skills.",
+       "CRM systems and Microsoft Office (Outlook, Word, Excel, PowerPoint).",
+       "Valid driver's license, valid passport, and willingness to travel about 70% of the time.",
+       "Able to pass pre-employment drug screening, employment verification and background checks.",
+       "Preferred: experience selling capital equipment, machine tools, cutting or carbide tooling, CNC equipment or industrial machinery; engineering, machining or technical application experience; an associate's or bachelor's degree in business, engineering or manufacturing technology."],
+  # Reflik's 3 screening questions (compensation split, location, LinkedIn) are already standard fields of the form.
+  questions=[]),
  dict(id="regional-sales-manager-great-lakes", title="Regional Sales Manager, Great Lakes", industry="Industrial pumps & machinery",
   location="Remote, Great Lakes region", tags=["Remote", "Full-time", "About 75% travel", "US-based candidates"],
   brief="Grow sales of industrial pumps and control panels through distributors across the Great Lakes region.",
