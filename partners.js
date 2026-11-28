@@ -33,6 +33,18 @@ const PARTNERS = [
     link: "mailto:hello@uhirable.com?subject=Google%20Workspace%2010%25%20code&body=Hi%2C%20I%27d%20like%20the%20Google%20Workspace%2010%25%20code.%0A%0ACompany%20name%3A%0ACountry%3A%0A%0APlease%20choose%20a%20plan%20%28keep%20one%2C%20delete%20the%20others%29%3A%0A-%20Business%20Starter%0A-%20Business%20Standard%0A-%20Business%20Plus"
   },
   {
+    name: "Cal.com",
+    deal: "20% OFF",
+    dealLabel: "For 12 months",
+    logo: "logo-cal-com.png",
+    tag: "Interview Scheduling",
+    tagline: "Let candidates book interview slots from one link. No back-and-forth emails. U Hirable is a Cal.com affiliate.",
+    perk: "20% off any paid Cal.com plan for your first 12 months",
+    cta: "Get 20% Off",
+    roles: ["Free plan for 1 user", "Teams: round-robin interviews", "Works with Google & Outlook calendars"],
+    link: "https://refer.cal.com/amel-moussa-tqcyvi-laz2"
+  },
+  {
     name: "Remote Leverage",
     deal: "$500 OFF",
     logo: "logo-remote-leverage.png",
