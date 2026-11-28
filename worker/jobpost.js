@@ -180,13 +180,23 @@ function baseSalary(raw) {
 const validThrough = () => new Date(Date.now() + 60 * 864e5).toISOString().slice(0, 10) + "T23:59";
 export const _test = { baseSalary };
 
+// Google needs real countries for remote jobs. The form's country field can hold several ("Australia, United Kingdom, United States")
+// or "Worldwide"; a worldwide job is open to applicants anywhere, so it lists the main countries our visitors come from.
+const WORLD = ["United States", "United Kingdom", "Canada", "Australia", "Germany", "Netherlands", "Ireland", "United Arab Emirates", "Saudi Arabia",
+  "Egypt", "Nigeria", "Kenya", "South Africa", "India", "Pakistan", "Philippines", "Indonesia", "Brazil", "Mexico", "Spain", "Portugal", "France"];
+const applicantCountries = (raw) => {
+  const list = String(raw || "").split(/[,;\/]| and /).map((c) => c.trim()).filter(Boolean);
+  if (!list.length || list.some((c) => /^(worldwide|anywhere|global)$/i.test(c))) return WORLD;
+  return [...new Set(list)];
+};
+
 function jobPosting(j, pageUrl) {
   const ld = { "@context": "https://schema.org/", "@type": "JobPosting", title: j.title, description: paragraphs(j.description), datePosted: j.posted,
     validThrough: validThrough(),
     employmentType: LD_TYPE[j.type], hiringOrganization: { "@type": "Organization", name: j.company, ...(j.website ? { sameAs: j.website } : {}) }, url: pageUrl, directApply: false };
   const pay = baseSalary(j.salary);
   if (pay) ld.baseSalary = pay;
-  if (j.workplace === "Remote") { ld.jobLocationType = "TELECOMMUTE"; ld.applicantLocationRequirements = { "@type": "Country", name: j.country }; }
+  if (j.workplace === "Remote") { ld.jobLocationType = "TELECOMMUTE"; ld.applicantLocationRequirements = applicantCountries(j.country).map((name) => ({ "@type": "Country", name })); }
   else ld.jobLocation = { "@type": "Place", address: { "@type": "PostalAddress", addressLocality: j.city, addressCountry: j.country } };
   return ld;
 }
