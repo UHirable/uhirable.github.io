@@ -36,7 +36,7 @@ const day = (iso) => String(iso || "").slice(0, 10);
 
 // What the public gets for one job. The employer's contact email stays in the database.
 const pub = (r) => ({ id: r.id, title: r.title, company: r.company, website: r.website, country: r.country, city: r.city, workplace: r.workplace, type: r.type,
-  description: r.description, salary: r.salary, applyUrl: r.apply_url, applyEmail: r.apply_email, posted: day(r.decided_at || r.created_at), websiteChecked: !!r.website_checked }); // websiteChecked: Amel opened the company website herself and ticked it on the review page
+  description: r.description, salary: r.salary, applyUrl: r.apply_url, applyEmail: r.apply_email, posted: day(r.decided_at || r.created_at), websiteChecked: !!r.website }); // websiteChecked: every approved job with a website; Amel opens the company website before approving
 
 // Reads and checks the form. Returns { row } or { error }.
 function readForm(b) {

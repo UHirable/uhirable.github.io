@@ -130,13 +130,17 @@ const jobApply = (j) => {
 // "Website Checked" beside the company on an employer's post: shown only when the website was opened and ticked on the review page.
 const WC_ICON = '<svg viewBox="0 0 28 28" width="24" height="24" role="img" aria-label="Website Checked" style="flex:none;vertical-align:-6px"><title>Website Checked</title><circle cx="13" cy="14" r="10.5" fill="none" stroke="#0c8f4d" stroke-width="2.6"/><ellipse cx="13" cy="14" rx="4.4" ry="10.5" fill="none" stroke="#0c8f4d" stroke-width="2.2"/><path d="M2.5 14h21.0" stroke="#0c8f4d" stroke-width="2.2"/><circle cx="21" cy="21" r="6.8" fill="#ffc93c" stroke="#fff" stroke-width="1.600"/><path d="m18.0 21.0 2.2 2.2 3.8-4.0" fill="none" stroke="#050b3f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>'; // a green globe with a tick in a yellow circle
 const WC_TIP = "Company website checked by U Hirable before this job was listed. This is not a guarantee about the employer or the job.";
-const websiteCheckedBadge = () => {
-  if (!document.getElementById("wc-css")) document.head.insertAdjacentHTML("beforeend", '<style id="wc-css">.wc{display:inline-flex;align-items:center;gap:6px;margin-left:10px;font-weight:800;font-size:.82rem;color:#0c8f4d;background:#fff;border:1.5px solid #9fdcbb;border-radius:999px;padding:3px 6px;vertical-align:middle;cursor:pointer;line-height:1.3}.wc i{font-style:normal;width:17px;height:17px;border-radius:50%;background:#0c8f4d;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:.72rem}.wc-tip{display:none;max-width:420px;margin:10px auto 2px;background:#0d1240;color:#fff;font-weight:600;font-size:.84rem;line-height:1.5;padding:10px 14px;border-radius:12px;text-align:left;border:1px solid rgba(255,255,255,.25)}.wc:hover+.wc-tip,.wc:focus+.wc-tip,.wc.on+.wc-tip{display:block}</style>');
-  return ` <span class="wc" tabindex="0" role="button" aria-label="Website Checked. ${WC_TIP}" onclick="this.classList.toggle('on')">${WC_ICON}</span><span class="wc-tip">${WC_TIP}</span>`;
+// The company website as a green link: globe with a tick, the site's name and an arrow. Hover or focus shows what the mark means.
+const wcHost = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } };
+const websiteCheckedBadge = (j) => {
+  if (!document.getElementById("wc-css")) document.head.insertAdjacentHTML("beforeend", '<style id="wc-css">.wcl{display:inline-flex;align-items:center;gap:5px;margin-left:8px;padding:3px 9px 3px 5px;border-radius:999px;background:#fff;border:1.5px solid #9fdcbb;color:#0c8f4d!important;font-weight:800;font-size:.8rem;line-height:1.3;text-decoration:none!important;vertical-align:middle;white-space:nowrap;max-width:100%}.wcl span{overflow:hidden;text-overflow:ellipsis}.wcl b{font-size:.9rem}.wcl:hover{background:#effaf4}.wc-tip{display:none;max-width:420px;margin:10px auto 2px;background:#0d1240;color:#fff;font-weight:600;font-size:.84rem;line-height:1.5;padding:10px 14px;border-radius:12px;text-align:left;border:1px solid rgba(255,255,255,.25)}.wcl:hover+.wc-tip,.wcl:focus+.wc-tip{display:block}</style>');
+  const host = wcHost(j.website);
+  if (!host) return "";
+  return ` <a class="wcl" href="${escapeHTML(j.website)}" target="_blank" rel="nofollow noopener" title="${WC_TIP}" aria-label="Company website ${escapeHTML(host)}. ${WC_TIP}">${WC_ICON.replace('width="24" height="24"', 'width="20" height="20"')}<span>${escapeHTML(host)}</span><b>↗</b></a>`;
 };
 const postedJob = (p, note) => {
   const flat = String(p.description || "").replace(/\s+/g, " ").trim();
-  return { id: p.id, page: "job-post-" + p.id + ".html", posted: true, websiteChecked: !!p.websiteChecked, title: p.title, company: p.company, countries: [p.country],
+  return { id: p.id, page: "job-post-" + p.id + ".html", posted: true, websiteChecked: !!(p.websiteChecked && p.website), website: p.website || "", title: p.title, company: p.company, countries: [p.country],
     location: p.workplace === "Remote" ? "" : [p.city, p.country].filter(Boolean).join(", "), tags: [p.workplace, p.type].filter(Boolean),
     brief: flat.slice(0, 170) + (flat.length > 170 ? "…" : ""), overview: p.description, compensation: p.salary || "", eligibility: note || "",
     applyLink: p.applyUrl || ("mailto:" + p.applyEmail + "?subject=" + encodeURIComponent("Application: " + p.title) +
@@ -280,7 +284,7 @@ if (list && typeof JOBS !== "undefined") {
             ${j.logo ? `<div class="icon3d co-logo"><img src="${escapeHTML(j.logo)}" width="64" height="64" alt="${escapeHTML(j.company || "")} logo" loading="lazy"></div>` : `<div class="icon3d ${i % 2 ? "gold" : ""}">${jobIcon(j)}</div>`}
             <div>
               <h3>${escapeHTML(j.title)}</h3>
-              <p class="meta">${escapeHTML(j.company || "")}${j.industry ? " · " + escapeHTML(j.industry) : ""}${j.websiteChecked ? ' <span style="white-space:nowrap" title="Website Checked">' + WC_ICON + '</span>' : ""}</p>
+              <p class="meta">${escapeHTML(j.company || "")}${j.industry ? " · " + escapeHTML(j.industry) : ""}${j.websiteChecked ? websiteCheckedBadge(j) : ""}</p>
             </div>
           </div>
           <div class="chips">${jobChips(j)}</div>${eligHTML(j)}
@@ -349,7 +353,7 @@ if (jobContent && (POSTED || typeof JOBS !== "undefined")) {
     if (!window.JOB_ID && !POSTED) document.title = `${j.title} – U Hirable`;
     document.getElementById("job-title").textContent = j.title;
     document.getElementById("job-meta").textContent = [j.company, j.industry].filter(Boolean).join(" · ");
-    if (j.websiteChecked) document.getElementById("job-meta").insertAdjacentHTML("beforeend", websiteCheckedBadge());
+    if (j.websiteChecked) document.getElementById("job-meta").insertAdjacentHTML("beforeend", websiteCheckedBadge(j) + `<span class="wc-tip">${WC_TIP}</span>`);
     document.getElementById("job-chips").innerHTML = jobChips(j);
     document.getElementById("job-apply").href = jobApply(j) || "#";
 
