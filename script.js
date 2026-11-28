@@ -139,8 +139,14 @@ const postedJob = (p, note) => {
   return { id: p.id, page: "job-post-" + p.id + ".html", posted: true, websiteChecked: !!p.websiteChecked, title: p.title, company: p.company, countries: [p.country],
     location: p.workplace === "Remote" ? "" : [p.city, p.country].filter(Boolean).join(", "), tags: [p.workplace, p.type].filter(Boolean),
     brief: flat.slice(0, 170) + (flat.length > 170 ? "…" : ""), overview: p.description, compensation: p.salary || "", eligibility: note || "",
-    applyLink: p.applyUrl || ("mailto:" + p.applyEmail + "?subject=" + encodeURIComponent("Application: " + p.title)) };
+    applyLink: p.applyUrl || ("mailto:" + p.applyEmail + "?subject=" + encodeURIComponent("Application: " + p.title) +
+      "&body=" + encodeURIComponent("Hi,\n\nI would like to apply for the " + p.title + " role at " + p.company + ", which I found on U Hirable.\nMy CV is attached.\n\nBest regards,")) };
 };
+// Apply buttons that open an email (employers who take applications by email) use the Gmail / mail app / copy box in mailbox.js.
+(function () {
+  if (window.UHMailbox || document.querySelector('script[src^="mailbox.js"]')) return;
+  const s = document.createElement("script"); s.src = "mailbox.js?v=2"; s.defer = true; document.head.appendChild(s);
+})();
 const FLAG_CODES = {
   "United States": "us", "Canada": "ca", "United Kingdom": "gb", "Germany": "de", "Egypt": "eg",
   "Saudi Arabia": "sa", "UAE": "ae", "United Arab Emirates": "ae", "Jordan": "jo", "Lebanon": "lb",
