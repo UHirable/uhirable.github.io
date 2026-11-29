@@ -1,4 +1,28 @@
 {
+ "inside-sales-manager-mortgage-chicago": {
+  "title": "Inside Sales Manager (Mortgage)",
+  "where": "Chicago, IL (Hybrid)",
+  "page": "job-inside-sales-manager-mortgage-chicago.html",
+  "note": "For candidates in or near Chicago, IL, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe your experience managing a consumer direct mortgage inside-sales team: how many Loan Officers you managed directly, the team's monthly production targets, and how you used call-centre metrics, telephony performance and report-driven coaching to improve productivity and loan volume."
+   },
+   {
+    "type": "line",
+    "q": "Highest level of education"
+   },
+   {
+    "type": "text",
+    "q": "Have you applied to or interviewed with this employer before? If so, please give details. If you are not sure, write \"not sure\"."
+   },
+   {
+    "type": "text",
+    "q": "If you are not near Chicago, IL, explain your relocation plan in detail (timeline, relocating with family, selling or buying property). If you are local, write \"local\"."
+   }
+  ]
+ },
  "regional-sales-manager-western-us": {
   "title": "Regional Sales Manager, Western US",
   "where": "Remote, Western United States",

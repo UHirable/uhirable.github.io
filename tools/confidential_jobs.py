@@ -3,12 +3,36 @@ One list feeds three things: the job cards (jobs.js), the job pages, and the app
 Run from the repo root: python3 tools/confidential_jobs.py"""
 import re, json, html
 
-DATE = "2026-11-28"
+DATE = "2026-11-29"
 TEMPLATE = "job-traba-product-engineer.html"
 COMMON_NOTE = "The employer's name is shared with shortlisted candidates."
 COMP = "Shared with shortlisted candidates during screening."
 
 JOBS = [
+ dict(id="inside-sales-manager-mortgage-chicago", title="Inside Sales Manager (Mortgage)", industry="Mortgage lending",
+  location="Chicago, IL (Hybrid)", tags=["Hybrid", "Full-time", "Team leadership", "No visa sponsorship"],
+  brief="Lead a team of inside-sales Loan Officers in a consumer direct mortgage business and drive production, conversion and customer experience.",
+  eligibility="For candidates in or near Chicago, IL, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. " + COMMON_NOTE,
+  overview="A US mortgage company is hiring an Inside Sales Manager in Chicago. Reporting to the EVP, Inside Sales, you lead the company's consumer direct sales strategy and a team of Loan Officers. You are accountable for lead conversion, pipeline management, forecasting, workforce planning, customer experience and the development of your team. This is a hybrid role.",
+  resp=["Prepare team sales forecasts from pipeline activity and report progress, variances and issues to the EVP, Inside Sales.",
+        "Track the team against KPIs for production, conversion, profitability and customer experience, and coach Loan Officers to meet origination goals.",
+        "Manage daily lead distribution and follow-up, review lead and borrower-journey metrics, and support a portfolio recapture target of at least 80%.",
+        "Oversee call-centre operations: staffing forecasts, speed-to-lead, contact rates, call quality, call routing and appointment conversion.",
+        "Recruit, coach and develop inside-sales Loan Officers, and run new-hire and ongoing training.",
+        "Work with operations, underwriting, closing, compliance and marketing to improve cycle times, pull-through and the borrower experience.",
+        "Help design sales compensation and incentive plans, run quality assurance on sales calls, and keep the team compliant with RESPA, HMDA and other lending rules."],
+  req=["Bachelor's degree in business, finance or a related field, or equivalent experience with a high school diploma or GED.",
+       "5+ years in mortgage sales and operations.",
+       "3+ years managing people and leading teams, highly preferred.",
+       "Proven record of managing inside sales teams and driving loan production.",
+       "Strong knowledge of mortgage products, underwriting guidelines and regulations.",
+       "Loan origination systems, CRM and sales technology tools, and MS Word, Excel and PowerPoint.",
+       "Active NMLS license preferred."],
+  # Reflik's other screening questions (LinkedIn, compensation split, location, US work authorisation, sponsorship) are standard fields of the form.
+  questions=[("text", "Describe your experience managing a consumer direct mortgage inside-sales team: how many Loan Officers you managed directly, the team's monthly production targets, and how you used call-centre metrics, telephony performance and report-driven coaching to improve productivity and loan volume."),
+             ("line", "Highest level of education"),
+             ("text", "Have you applied to or interviewed with this employer before? If so, please give details. If you are not sure, write \"not sure\"."),
+             ("text", "If you are not near Chicago, IL, explain your relocation plan in detail (timeline, relocating with family, selling or buying property). If you are local, write \"local\".")]),
  dict(id="regional-sales-manager-western-us", title="Regional Sales Manager, Western US", industry="Industrial machinery & machine tools",
   location="Remote, Western United States", tags=["Remote", "Full-time", "About 70% travel", "US-based candidates"],
   brief="Grow sales of technical manufacturing equipment across the Western US, managing existing accounts and winning new business.",
@@ -157,7 +181,7 @@ T = open(TEMPLATE, encoding="utf-8").read()
 tid = re.search(r'window\.JOB_ID = "([^"]+)"', T).group(1)
 for j in JOBS:
     p = T.replace(tid, j["id"])
-    t = html.escape(j["title"] + " · Remote · United States | U Hirable")
+    t = html.escape(j["title"] + (" · Remote · United States" if j["location"].startswith("Remote") else " · " + j["location"]) + " | U Hirable")
     d = html.escape(j["brief"] + " Employer name shared with shortlisted candidates.")
     p = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", p, flags=re.S)
     p = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{d}">', p)

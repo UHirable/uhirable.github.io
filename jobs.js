@@ -22,6 +22,39 @@ const ABOUT = "EliseAI builds agentic AI for housing and healthcare: $250M Serie
 
 const JOBS = [
   {
+    id: "inside-sales-manager-mortgage-chicago",
+    page: "job-inside-sales-manager-mortgage-chicago.html",
+    title: "Inside Sales Manager (Mortgage)",
+    company: "Confidential employer",
+    industry: "Mortgage lending",
+    countries: ["United States"],
+    location: "Chicago, IL (Hybrid)",
+    tags: ["Hybrid", "Full-time", "Team leadership", "No visa sponsorship"],
+    brief: "Lead a team of inside-sales Loan Officers in a consumer direct mortgage business and drive production, conversion and customer experience.",
+    eligibility: "For candidates in or near Chicago, IL, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=inside-sales-manager-mortgage-chicago",
+    overview: "A US mortgage company is hiring an Inside Sales Manager in Chicago. Reporting to the EVP, Inside Sales, you lead the company's consumer direct sales strategy and a team of Loan Officers. You are accountable for lead conversion, pipeline management, forecasting, workforce planning, customer experience and the development of your team. This is a hybrid role.",
+    responsibilities: [
+      "Prepare team sales forecasts from pipeline activity and report progress, variances and issues to the EVP, Inside Sales.",
+      "Track the team against KPIs for production, conversion, profitability and customer experience, and coach Loan Officers to meet origination goals.",
+      "Manage daily lead distribution and follow-up, review lead and borrower-journey metrics, and support a portfolio recapture target of at least 80%.",
+      "Oversee call-centre operations: staffing forecasts, speed-to-lead, contact rates, call quality, call routing and appointment conversion.",
+      "Recruit, coach and develop inside-sales Loan Officers, and run new-hire and ongoing training.",
+      "Work with operations, underwriting, closing, compliance and marketing to improve cycle times, pull-through and the borrower experience.",
+      "Help design sales compensation and incentive plans, run quality assurance on sales calls, and keep the team compliant with RESPA, HMDA and other lending rules."
+    ],
+    requirements: [
+      "Bachelor's degree in business, finance or a related field, or equivalent experience with a high school diploma or GED.",
+      "5+ years in mortgage sales and operations.",
+      "3+ years managing people and leading teams, highly preferred.",
+      "Proven record of managing inside sales teams and driving loan production.",
+      "Strong knowledge of mortgage products, underwriting guidelines and regulations.",
+      "Loan origination systems, CRM and sales technology tools, and MS Word, Excel and PowerPoint.",
+      "Active NMLS license preferred."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
     id: "regional-sales-manager-western-us",
     page: "job-regional-sales-manager-western-us.html",
     title: "Regional Sales Manager, Western US",
