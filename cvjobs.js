@@ -45,10 +45,12 @@
     return { jobs: (w.jobs || []).concat((j.jobs || []).filter((x) => !uhBad(x))), total: j.totalCount || 0 };
   }
   async function load(auto) {
-    const my = ++seq; const kw = qEl.value.trim(); cc = ccEl.value;
+    const my = ++seq; let kw = qEl.value.trim(); cc = ccEl.value;
     status.hidden = false; status.className = "js-bar"; status.textContent = "Loading live jobs in " + NAME[cc] + "…";
     let res = await fetchJobs(cc, kw);
     if (my !== seq) return;
+    // Guide pages with a fixed country: when the page's own keyword finds nothing, show any live jobs in that country instead of an empty block.
+    if (auto && D.cc && kw && !res.jobs.length) { const any = await fetchJobs(cc, ""); if (my !== seq) return; if (any.jobs.length) { res = any; kw = ""; qEl.value = ""; } }
     // First automatic load: if the visitor's country has no live source yet, show US jobs instead of an empty block
     if (JOOBLE && auto && !D.cc && !res.jobs.length && cc !== "us") { cc = "us"; ccEl.value = "us"; res = await fetchJobs("us", kw); if (my !== seq) return; }
     const jobs = res.jobs.slice(0, SHOW);
