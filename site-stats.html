@@ -170,10 +170,13 @@
 
     const onPages = {};
     (d.clickpages || []).forEach((r) => { const i = r.key.lastIndexOf(" | "); const k = r.key.slice(0, i), p = r.key.slice(i + 3); (onPages[k] = onPages[k] || []).push([p, r.n]); });
+    const fromCc = {};
+    (d.clickcountries || []).forEach((r) => { const i = r.key.lastIndexOf(" | "); const k = r.key.slice(0, i), c = r.key.slice(i + 3); (fromCc[k] = fromCc[k] || []).push([c, r.n]); });
     const ck = Object.entries(clicks).sort((a, b) => b[1].n - a[1].n), cMax = Math.max(1, ...ck.map(([, v]) => v.n));
     limited("#clicks", (list) => table('<th>Clicked</th><th class="n">Clicks</th><th class="hide"></th>', list.map(([k, v]) => {
       const pg = (onPages[k] || []).slice(0, 4).map(([p, n]) => `${esc(p)} (${n})`).join(" · ");
-      return `<tr><td>${esc(k)}${pg ? `<div class="pages-on">On: ${pg}</div>` : ""}</td><td class="n a">${fmt(v.n)}</td><td class="hide" style="width:30%"><div class="bar g"><span style="width:${Math.round((v.n / cMax) * 100)}%"></span></div></td></tr>`;
+      const cc = (fromCc[k] || []).slice(0, 6).map(([c, n]) => `${esc(cname(c))} (${n})`).join(" · ");
+      return `<tr><td>${esc(k)}${cc ? `<div class="pages-on"><b>From:</b> ${cc}</div>` : ""}${pg ? `<div class="pages-on">On: ${pg}</div>` : ""}</td><td class="n a">${fmt(v.n)}</td><td class="hide" style="width:30%"><div class="bar g"><span style="width:${Math.round((v.n / cMax) * 100)}%"></span></div></td></tr>`;
     }), "No clicks counted in this period yet."), ck, 15);
 
     const pv = by("page");

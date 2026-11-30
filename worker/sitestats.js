@@ -80,7 +80,7 @@ async function countEvent(request, env, ctx, b) {
     const ck = await digest([k, "clk", label].join("|"));
     const first = await env.DB.prepare("INSERT OR IGNORE INTO site_vis (k, day, n) VALUES (?, ?, 1)").bind(ck, day).run();
     if (!first.meta || !first.meta.changes) return;
-    out.push(bump(env, day, "click", label), bump(env, day, "clickpage", label + " | " + page));
+    out.push(bump(env, day, "click", label), bump(env, day, "clickpage", label + " | " + page), bump(env, day, "clickcountry", label + " | " + country));
   } else {
     const s = Math.round(Number(b.s) || 0);
     if (s < 1 || s > 1800) return;
@@ -144,11 +144,12 @@ export async function siteStatsApi(request, env, url, ctx) {
     await env.DB.batch([env.DB.prepare(STATS), env.DB.prepare(VIS)]);
     const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
     const [{ results: rows }, q] = await Promise.all([
-      env.DB.prepare("SELECT day, dim, key, n, secs FROM site_stats WHERE day >= ? AND day <= ? AND dim <> 'clickpage'").bind(from, to).all(),
+      env.DB.prepare("SELECT day, dim, key, n, secs FROM site_stats WHERE day >= ? AND day <= ? AND dim NOT IN ('clickpage', 'clickcountry')").bind(from, to).all(),
       quota(env),
     ]);
     const { results: clickpages } = await env.DB.prepare("SELECT key, SUM(n) AS n FROM site_stats WHERE day >= ? AND day <= ? AND dim = 'clickpage' GROUP BY key ORDER BY n DESC LIMIT 300").bind(from, to).all();
-    return json({ today, from, to, rows, clickpages, quota: q, maxEvents: MAX_EVENTS });
+    const { results: clickcountries } = await env.DB.prepare("SELECT key, SUM(n) AS n FROM site_stats WHERE day >= ? AND day <= ? AND dim = 'clickcountry' GROUP BY key ORDER BY n DESC LIMIT 300").bind(from, to).all();
+    return json({ today, from, to, rows, clickpages, clickcountries, quota: q, maxEvents: MAX_EVENTS });
   }
   return json({ error: "Not found." }, 404);
 }
