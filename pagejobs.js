@@ -16,6 +16,10 @@
     return `<article class="job-card live-card"><span class="promo-badge live">Live</span><div class="job-head"><div class="icon3d ${i % 2 ? "gold" : ""} js-ini">${esc(((String(j.company || j.title || "").trim().match(/[\p{L}\p{N}]/u) || ["•"])[0].toUpperCase()))}</div><div><h3>${esc(j.title)}</h3><p class="meta">${j.source === "whatjobs" ? "via WhatJobs" : esc(j.company || "Company not listed")}</p></div></div><div class="chips">${chips}</div><p class="desc">${esc(desc)}${desc.length >= 170 ? "…" : ""}</p><div class="job-actions"><a class="btn btn-primary btn-sm apply-btn" href="${esc(j.link)}" target="_blank" rel="noopener nofollow${j.source === "whatjobs" ? " sponsored" : ""}" data-src="${esc(j.source || "")}">Apply</a></div></article>`; };
 
 
+  // "Hiring now in <visitor's country>" box under the jobs (homejobs.js), loaded only when needed.
+  const uhh = (el, c, kw) => { const go = () => window.UHHome && UHHome.after(el, c, kw); if (window.UHHome) return go();
+    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=1"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
+    window.__uhhLoad.then(go); };
   let page = 1, shown = 0, total = 0;
 
   async function load() {
@@ -44,6 +48,7 @@
       if (!shown) status.className = "js-bar empty";
       more.hidden = !((jJobs.length >= 20 && shown < total) || wjData.hasMore);
       try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "live-pages/" + cc + "/" + q, title: "Live page " + q, event: true }); } catch (e) {}
+      if (page === 1) uhh(more, cc, q);
     } catch (e) { status.className = "js-bar empty"; status.innerHTML = `Couldn't load live jobs right now. <a href="jobs.html?country=${encodeURIComponent(country)}&q=${encodeURIComponent(q)}">Open the job search</a> instead.`; if (!shown) countEls.forEach((el) => { el.textContent = "Fresh"; }); }
   }
   next.addEventListener("click", () => { page++; load(); });

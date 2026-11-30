@@ -8,6 +8,10 @@
   const ORDER = ["United Arab Emirates", "Saudi Arabia", "Qatar", "Kuwait", "Bahrain", "Egypt", "United Kingdom", "Canada", "Germany", "Australia", "New Zealand"];
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  // "Hiring now in <visitor's country>" box under the jobs (homejobs.js), loaded only when needed.
+  const uhh = (el, c, kw) => { const go = () => window.UHHome && UHHome.after(el, c, kw); if (window.UHHome) return go();
+    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=1"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
+    window.__uhhLoad.then(go); };
   const sel = $("#country-filter"), box = $("#search-box"), wrap = $("#live-wrap"), list = $("#live-list"), status = $("#live-status"), more = $("#live-more"), ownList = $("#jobs-list"), countEl = $("#jobs-count");
   if (!sel || !wrap) return;
 
@@ -219,6 +223,7 @@
       status.hidden = !!shown; /* count line only needed when nothing was found */
       try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "live-jobs/" + cc, title: "Live jobs " + cc, event: true }); } catch (e) {}
       cjShow(cjCc, kw, city);
+      uhh(document.getElementById("all-jobs") || wrap, country === "all" ? "" : cc, kw);
     } catch (e) { if (my === seq) { if (shown) { status.hidden = true; more.hidden = true; } else { status.className = "js-bar empty"; status.textContent = "Couldn't load live jobs right now. Please try again in a moment."; } cjShow(cjCc, kw, city); } }
   }
   // cjArgs is dropped while a typed search is waiting, so a Careerjet box that loads in the meantime is not drawn for the search before it

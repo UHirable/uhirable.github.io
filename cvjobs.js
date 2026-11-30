@@ -31,6 +31,10 @@
   // Pre-fill the job title from the CV builder form when there is one
   const fromBuilder = () => { const t = document.getElementById("f-title"); return t && t.value ? t.value.trim() : ""; };
 
+  // "Hiring now in <visitor's country>" box under the jobs (homejobs.js), loaded only when needed.
+  const uhh = (el, c, kw) => { const go = () => window.UHHome && UHHome.after(el, c, kw); if (window.UHHome) return go();
+    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=1"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
+    window.__uhhLoad.then(go); };
   let seq = 0;
   async function fetchJobs(c, kw) {
     const L = D.l && c === D.cc ? D.l : ""; // guide pages can fix a city or region: data-l="Manchester"
@@ -61,6 +65,7 @@
     }
     count((auto ? (D.page ? "guide-jobs/" + D.page + "/" : "cv-jobs/") : "cv-jobs-search/") + cc, (auto ? "CV page jobs " : "CV page job search ") + cc);
     if (D.cc) tell(!jobs.length, kw);
+    uhh(all.parentNode, cc, kw);
   }
   // Tells cjbox.js how a load ended. When the block has no cards, the Careerjet box takes the place of the "No live jobs" line,
   // for the same job title and country; the heading, the search form and the button of the block stay.
