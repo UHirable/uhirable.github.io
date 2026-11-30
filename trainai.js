@@ -46,5 +46,18 @@ const TRAIN_AI = [
     cta: "Join Clickworker",
     roles: ["AI Training Tasks", "Surveys", "Voice Recordings", "Photos & Videos", "Web Research", "App Testing", "Text Writing", "iOS & Android App"],
     link: "https://www.clickworker.com/clickworker?customer=false&utm_source=31810917&utm_campaign=CW4CW&utm_medium=email"
+  },
+  {
+    name: "micro1",
+    src: "micro1",
+    tag: "Expert AI Roles",
+    tagline: "Remote AI training roles for people with experience in a field. You rate AI answers, write prompts and review results in your own area.",
+    countries: "Depends on the role. Check each listing before you apply.",
+    deal: "PAY SET PER ROLE",
+    dealLabel: "How it pays",
+    perk: "Each role shows its own pay. First step: a 20 to 40 minute interview with micro1's AI interviewer, Zara",
+    cta: "See micro1 Roles",
+    roles: ["AI Training Tasks", "AI Interview First", "Rating AI Answers", "Writing Prompts", "Data Annotation", "Remote"],
+    link: "https://refer.micro1.ai/referral/jobs?referralCode=7c3af280-708b-428d-b905-c533aff0cc66&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
   }
 ];
