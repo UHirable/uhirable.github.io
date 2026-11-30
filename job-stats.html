@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Job post clicks | U Hirable</title>
+  <link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6ff;color:#0d1240}
+    .wrap{max-width:960px;margin:0 auto;padding:22px 16px 60px}
+    h1{font-size:1.4rem;margin:0 0 4px}
+    .sub{margin:0 0 14px;color:#5b6290;font-size:.92rem}
+    .sub a{color:#0112ff;font-weight:700}
+    h2{font-size:1.05rem;margin:0 0 10px}
+    .box{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:18px;margin:0 0 14px}
+    input[type=password],input[type=date]{box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
+    input[type=password]{width:100%;margin:8px 0 12px}
+    button{font:inherit;font-weight:700;border:0;border-radius:12px;height:40px;padding:0 14px;cursor:pointer}
+    .p{background:#0112ff;color:#fff}.q{background:#eef0ff;color:#0112ff}
+    .ranges{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.ranges button.on{background:#0d1240;color:#fff}
+    .custom{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.9rem;color:#5b6290}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}
+    .kpi{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:14px 16px}
+    .kpi b{display:block;font-size:1.9rem;line-height:1.1}
+    .kpi span{color:#5b6290;font-size:.85rem;font-weight:600}
+    .kpi.apply{background:#0112ff;border-color:#0112ff;color:#fff}.kpi.apply span{color:#cfd6ff}
+    .tw{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;font-size:.92rem}
+    th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #eef0ff;vertical-align:top}
+    th{font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;color:#5b6290}
+    td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+    td.a{font-weight:800;color:#0112ff}
+    .jt{font-weight:700}.jc{color:#5b6290;font-size:.85rem}
+    .flags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+    .fl{font-size:.78rem;background:#f4f6ff;border:1px solid #dde1ff;border-radius:999px;padding:3px 9px;white-space:nowrap}
+    .fl i{font-style:normal;font-weight:800;color:#0112ff}
+    .bar{height:8px;border-radius:99px;background:#eef0ff;overflow:hidden;min-width:60px}
+    .bar>span{display:block;height:100%;background:#0112ff}
+    .bar.g>span{background:#ffc93c}
+    .empty{color:#5b6290}
+    .note{font-size:.82rem;color:#5b6290;line-height:1.5;margin:0}
+    #err{color:#791f1f;font-weight:700}
+    @media (max-width:560px){.kpi b{font-size:1.45rem}.kpis{gap:8px}.kpi{padding:12px}th.hide,td.hide{display:none}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Job post clicks</h1>
+  <p class="sub">Views and Apply clicks on the jobs employers posted (Direct from employers). <a href="jobs-admin.html">Review job posts</a></p>
+  <div class="box" id="login">
+    <label for="pw"><b>Review password</b></label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <button class="p" id="go">Open</button>
+    <p id="err" hidden></p>
+  </div>
+  <div id="app" hidden>
+    <div class="box">
+      <div class="ranges" id="ranges"></div>
+      <div class="custom"><label>From <input type="date" id="from"></label><label>To <input type="date" id="to"></label><button class="q" id="apply-range">Show</button><button class="q" id="reload" title="Load the latest numbers">Refresh</button></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b id="k-views">0</b><span>Page views</span></div>
+      <div class="kpi apply"><b id="k-applies">0</b><span>Apply clicks</span></div>
+      <div class="kpi"><b id="k-rate">0%</b><span>Views that clicked Apply</span></div>
+    </div>
+    <div class="box"><h2 id="t-jobs">By job</h2><div class="tw" id="jobs"></div></div>
+    <div class="box"><h2>By country</h2><div class="tw" id="countries"></div></div>
+    <div class="box"><h2>By day</h2><div class="tw" id="days"></div></div>
+    <div class="box"><p class="note">Days follow Cairo time. One person is counted once per job per day for a view and once for Apply, however many times they press it. Search engines and link previews are not counted, and neither are your own visits from this browser. Apply clicks from the job's own page and from the job lists are both counted. Counting started on 30 November 2026.</p></div>
+  </div>
+</div>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // This browser belongs to the owner: the job pages stop counting its views and clicks.
+  try { localStorage.setItem("uh_owner", "1"); } catch (e) {}
+  const names = (() => { try { return new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) { return null; } })();
+  const cname = (c) => (c === "XX" || c === "T1" ? "Unknown" : (names && names.of(c)) || c);
+  const flag = () => ""; // no flag emoji: on some screens they show as two letters, and the country name is written anyway
+  // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
+  let pw = "", today = "", range = "today", from = "", to = "";
+  const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+  const RANGES = [
+    ["today", "Today", () => [today, today]],
+    ["yesterday", "Yesterday", () => [add(today, -1), add(today, -1)]],
+    ["7", "Last 7 days", () => [add(today, -6), today]],
+    ["month", "This month", () => [today.slice(0, 8) + "01", today]],
+    ["last", "Last month", () => { const end = add(today.slice(0, 8) + "01", -1); return [end.slice(0, 8) + "01", end]; }],
+  ];
+  const drawRanges = () => { $("#ranges").innerHTML = RANGES.map(([k, l]) => `<button class="q ${range === k ? "on" : ""}" data-r="${k}">${l}</button>`).join(""); };
+  const pct = (a, v) => (v ? Math.round((a / v) * 1000) / 10 + "%" : "–");
+
+  const load = async () => {
+    const r = await fetch("/api/jobpost/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action: "stats", from, to }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || "Something went wrong.");
+    return d;
+  };
+  const show = async () => {
+    if (!today || range !== "custom") {
+      if (!today) { const d = await load(); today = d.today; }
+      const rg = RANGES.find((x) => x[0] === range);
+      [from, to] = rg[2]();
+    }
+    $("#from").value = from; $("#to").value = to;
+    drawRanges();
+    const d = await load();
+    today = d.today;
+    draw(d);
+  };
+
+  const draw = (d) => {
+    const rows = d.rows || [];
+    const sum = (f) => rows.filter(f).reduce((a, r) => a + r.n, 0);
+    const views = sum((r) => r.kind === "view"), applies = sum((r) => r.kind === "apply");
+    $("#k-views").textContent = views; $("#k-applies").textContent = applies; $("#k-rate").textContent = pct(applies, views);
+    const label = from === to ? from : from + " to " + to;
+
+    // By job: every live job, plus any job that had counts in the range.
+    const jobs = new Map((d.jobs || []).map((j) => [j.id, { ...j, v: 0, a: 0, cv: {}, ca: {} }]));
+    rows.forEach((r) => {
+      if (!jobs.has(r.job_id)) jobs.set(r.job_id, { id: r.job_id, title: r.job_id, company: "", status: "removed", v: 0, a: 0, cv: {}, ca: {} });
+      const j = jobs.get(r.job_id);
+      if (r.kind === "view") { j.v += r.n; j.cv[r.country] = (j.cv[r.country] || 0) + r.n; }
+      else { j.a += r.n; j.ca[r.country] = (j.ca[r.country] || 0) + r.n; }
+    });
+    const list = [...jobs.values()].sort((x, y) => y.a - x.a || y.v - x.v || String(y.posted).localeCompare(String(x.posted)));
+    $("#t-jobs").textContent = "By job · " + label;
+    $("#jobs").innerHTML = list.length ? `<table><thead><tr><th>Job</th><th class="n">Views</th><th class="n">Apply</th><th class="n hide">Rate</th></tr></thead><tbody>` +
+      list.map((j) => {
+        const top = Object.entries(j.ca).sort((a, b) => b[1] - a[1]);
+        const vtop = Object.entries(j.cv).sort((a, b) => b[1] - a[1]);
+        const chips = top.length ? `<div class="flags">${top.map(([c, n]) => `<span class="fl">${flag(c)}${esc(cname(c))} <i>${n} apply</i></span>`).join("")}</div>`
+          : vtop.length ? `<div class="flags">${vtop.slice(0, 6).map(([c, n]) => `<span class="fl">${flag(c)}${esc(cname(c))} · ${n} views</span>`).join("")}</div>` : "";
+        return `<tr><td><a class="jt" href="/job-post-${esc(j.id)}.html" target="_blank" rel="noopener">${esc(j.title)}</a><div class="jc">${esc(j.company)}${j.country ? " · " + esc(j.country) : ""}${j.posted ? " · live since " + esc(j.posted) : ""}${j.status !== "approved" ? " · " + esc(j.status) : ""}</div>${chips}</td><td class="n">${j.v}</td><td class="n a">${j.a}</td><td class="n hide">${pct(j.a, j.v)}</td></tr>`;
+      }).join("") + "</tbody></table>" : '<p class="empty">No live job posts.</p>';
+
+    // By country: where the people who viewed and pressed Apply are.
+    const cs = {};
+    rows.forEach((r) => { cs[r.country] = cs[r.country] || { v: 0, a: 0 }; cs[r.country][r.kind === "view" ? "v" : "a"] += r.n; });
+    const cl = Object.entries(cs).sort((x, y) => y[1].a - x[1].a || y[1].v - x[1].v);
+    const maxV = Math.max(1, ...cl.map((x) => x[1].v));
+    $("#countries").innerHTML = cl.length ? `<table><thead><tr><th>Country</th><th class="n">Views</th><th class="n">Apply</th><th class="hide"></th></tr></thead><tbody>` +
+      cl.map(([c, x]) => `<tr><td>${flag(c)}${esc(cname(c))}</td><td class="n">${x.v}</td><td class="n a">${x.a}</td><td class="hide" style="width:35%"><div class="bar"><span style="width:${Math.round((x.v / maxV) * 100)}%"></span></div></td></tr>`).join("") + "</tbody></table>"
+      : '<p class="empty">Nothing counted in this period yet.</p>';
+
+    // By day: every day in the range, newest first, including days with nothing.
+    const ds = {};
+    rows.forEach((r) => { ds[r.day] = ds[r.day] || { v: 0, a: 0 }; ds[r.day][r.kind === "view" ? "v" : "a"] += r.n; });
+    const days = []; for (let x = to; x >= from && days.length < 400; x = add(x, -1)) days.push(x);
+    const maxA = Math.max(1, ...days.map((x) => (ds[x] ? ds[x].a : 0)));
+    $("#days").innerHTML = `<table><thead><tr><th>Day</th><th class="n">Views</th><th class="n">Apply</th><th class="hide"></th></tr></thead><tbody>` +
+      days.map((x) => { const v = ds[x] || { v: 0, a: 0 };
+        return `<tr><td>${esc(x)}${x === today ? " <b>(today)</b>" : ""}</td><td class="n">${v.v}</td><td class="n a">${v.a}</td><td class="hide" style="width:35%"><div class="bar g"><span style="width:${Math.round((v.a / maxA) * 100)}%"></span></div></td></tr>`; }).join("") + "</tbody></table>";
+  };
+
+  const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
+    try { await show(); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
+    catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
+  $("#go").addEventListener("click", open);
+  $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  $("#ranges").addEventListener("click", (e) => { const b = e.target.closest("[data-r]"); if (!b) return; range = b.dataset.r; show().catch((x) => alert(x.message)); });
+  $("#apply-range").addEventListener("click", () => {
+    const f = $("#from").value, t = $("#to").value; if (!f || !t) return;
+    range = "custom"; from = f <= t ? f : t; to = f <= t ? t : f; show().catch((x) => alert(x.message));
+  });
+  $("#reload").addEventListener("click", () => show().catch((x) => alert(x.message)));
+})();
+</script>
+</body>
+</html>

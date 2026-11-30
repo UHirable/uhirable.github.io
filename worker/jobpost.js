@@ -7,6 +7,8 @@
 //   POST /api/jobpost/admin      -> the review page (jobs-admin.html): list, approve, reject, delete (needs the review password)
 //   GET  /job-post-<id>.html     -> the job's own page, written from the database (see jobPostPage)
 //   GET  /sitemap-jobs.xml       -> the live job pages, for search engines
+//   POST /api/jobpost/hit        -> one view (job page opened) or one apply (Apply pressed) for a live post, counted per day and country
+//   POST /api/jobpost/admin      -> also { action: "stats", from, to }: the daily counts for the stats page (job-stats.html)
 //
 // Uses the same settings as worker/talent.js: DB, TURNSTILE_SECRET, TALENT_ADMIN_PASSWORD, and MAIL + TALENT_NOTIFY_EMAIL for the notice.
 
@@ -22,6 +24,40 @@ const TABLE = `CREATE TABLE IF NOT EXISTS job_posts (
   company TEXT NOT NULL, website TEXT NOT NULL, contact_email TEXT NOT NULL,
   title TEXT NOT NULL, country TEXT NOT NULL, city TEXT NOT NULL, workplace TEXT NOT NULL, type TEXT NOT NULL,
   description TEXT NOT NULL, salary TEXT NOT NULL, apply_url TEXT NOT NULL, apply_email TEXT NOT NULL, agreed_at TEXT NOT NULL, website_checked INTEGER NOT NULL DEFAULT 0)`;
+
+// Daily counts for each live job post. A row is one day (Cairo time), one job, one kind ("view" or "apply") and one country.
+// job_hit_seen holds a one-way code per visitor, job, kind and day, so the same person pressing Apply five times in a day counts once.
+// The code is made from the IP and browser with a secret and cannot be turned back into them; codes older than yesterday are deleted.
+const HITS = `CREATE TABLE IF NOT EXISTS job_hits (day TEXT NOT NULL, job_id TEXT NOT NULL, kind TEXT NOT NULL, country TEXT NOT NULL,
+  n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, job_id, kind, country))`;
+const SEEN = `CREATE TABLE IF NOT EXISTS job_hit_seen (k TEXT PRIMARY KEY, day TEXT NOT NULL)`;
+// Search engines, link previews and other programs are not people looking at the job.
+const BOT = /bot|crawl|spider|slurp|scrape|headless|lighthouse|preview|facebookexternalhit|whatsapp|telegram|slack|discord|curl|wget|python|java\/|go-http|axios|node-fetch/i;
+const cairoDay = (d = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+const isDay = (v) => /^\d{4}-\d{2}-\d{2}$/.test(String(v || ""));
+async function digest(t) {
+  const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t));
+  return [...new Uint8Array(h)].map((x) => x.toString(16).padStart(2, "0")).join("");
+}
+async function countHit(request, env, ctx, b) {
+  const id = String(b.id || ""), kind = b.kind === "apply" ? "apply" : b.kind === "view" ? "view" : "";
+  if (!kind || !/^[a-z0-9-]{3,90}$/.test(id)) return;
+  const ua = request.headers.get("user-agent") || "";
+  if (!ua || BOT.test(ua)) return;
+  await env.DB.batch([env.DB.prepare(HITS), env.DB.prepare(SEEN)]);
+  const live = await env.DB.prepare("SELECT 1 AS ok FROM job_posts WHERE id = ? AND status = 'approved'").bind(id).first();
+  if (!live) return;
+  const today = cairoDay(), ip = request.headers.get("cf-connecting-ip") || "";
+  const k = await digest([env.TALENT_ADMIN_PASSWORD || "uhirable", today, ip, ua, id, kind].join("|"));
+  const first = await env.DB.prepare("INSERT OR IGNORE INTO job_hit_seen (k, day) VALUES (?, ?)").bind(k, today).run();
+  if (!first.meta || !first.meta.changes) return;
+  const country = String((request.cf && request.cf.country) || "XX").toUpperCase().slice(0, 2);
+  await env.DB.prepare("INSERT INTO job_hits (day, job_id, kind, country, n) VALUES (?, ?, ?, ?, 1) ON CONFLICT (day, job_id, kind, country) DO UPDATE SET n = n + 1")
+    .bind(today, id, kind, country).run();
+  const yesterday = cairoDay(new Date(Date.now() - 864e5));
+  const tidy = env.DB.prepare("DELETE FROM job_hit_seen WHERE day < ?").bind(yesterday).run().catch(() => {});
+  if (ctx && ctx.waitUntil) ctx.waitUntil(tidy);
+}
 
 const json = (body, status = 200, headers = {}) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...headers } });
@@ -108,6 +144,11 @@ export async function jobPostApi(request, env, url, ctx) {
   const b = await request.json().catch(() => null);
   if (!b || typeof b !== "object") return json({ error: "Bad request." }, 400);
 
+  if (path === "/api/jobpost/hit") {
+    try { await countHit(request, env, ctx, b); } catch (e) {}
+    return json({ ok: true });
+  }
+
   if (path === "/api/jobpost") {
     if (!env.TURNSTILE_SECRET) return json({ error: "The form is not open yet. Please try again later." }, 503);
     if (b.fax) return json({ ok: true }); // hidden field only robots fill in: pretend it worked
@@ -131,6 +172,13 @@ export async function jobPostApi(request, env, url, ctx) {
     if (!(await same(String(b.password || ""), env.TALENT_ADMIN_PASSWORD))) {
       await new Promise((ok) => setTimeout(ok, 800)); // slows down guessing
       return json({ error: "Wrong password." }, 401);
+    }
+    if (b.action === "stats") {
+      await env.DB.batch([env.DB.prepare(HITS), env.DB.prepare(SEEN)]);
+      const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
+      const { results: rows } = await env.DB.prepare("SELECT day, job_id, kind, country, n FROM job_hits WHERE day >= ? AND day <= ? ORDER BY day").bind(from, to).all();
+      const { results: jobs } = await env.DB.prepare("SELECT id, title, company, country, status, decided_at FROM job_posts WHERE status = 'approved' OR id IN (SELECT DISTINCT job_id FROM job_hits WHERE day >= ? AND day <= ?)").bind(from, to).all();
+      return json({ today, from, to, rows, jobs: jobs.map((r) => ({ id: r.id, title: r.title, company: r.company, country: r.country, status: r.status, posted: day(r.decided_at) })) });
     }
     const id = String(b.id || ""), now = new Date().toISOString();
     if (b.action === "approve") await env.DB.prepare("UPDATE job_posts SET status = 'approved', decided_at = ?, website_checked = 1 WHERE id = ?").bind(now, id).run();

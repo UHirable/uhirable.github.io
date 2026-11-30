@@ -126,6 +126,24 @@ const jobApply = (j) => {
   }
   return link;
 };
+// Daily counts for employer job posts: one "view" when a job post page opens, one "apply" when its Apply button is pressed.
+// Sent to worker/jobpost.js (/api/jobpost/hit), which keeps only the day, the job, the kind and the visitor's country (no IP, no personal data).
+// The owner's own visits are not counted: the review pages mark this browser as the owner's (localStorage "uh_owner").
+const pjData = (j) => (j && j.posted ? ` data-pj="${escapeHTML(j.id)}"` : "");
+const pjTrack = (id, kind) => {
+  try {
+    if (!id || localStorage.getItem("uh_owner") === "1") return;
+  } catch (e) {}
+  try {
+    const body = JSON.stringify({ id, kind });
+    if (!(navigator.sendBeacon && navigator.sendBeacon("/api/jobpost/hit", body)))
+      fetch("/api/jobpost/hit", { method: "POST", body, keepalive: true }).catch(() => {});
+  } catch (e) {}
+};
+document.addEventListener("click", (e) => {
+  const a = e.target.closest(".apply-btn[data-pj]");
+  if (a && a.getAttribute("href") && a.getAttribute("href") !== "#") pjTrack(a.dataset.pj, "apply");
+});
 // A free job post sent by an employer (worker/jobpost.js), in the same shape as the jobs in jobs.js.
 // "Website Checked" beside the company on an employer's post: shown only when the website was opened and ticked on the review page.
 const WC_ICON = '<svg viewBox="0 0 28 28" width="24" height="24" role="img" aria-label="Website Checked" style="flex:none;vertical-align:-6px"><title>Website Checked</title><circle cx="13" cy="14" r="10.5" fill="none" stroke="#0c8f4d" stroke-width="2.6"/><ellipse cx="13" cy="14" rx="4.4" ry="10.5" fill="none" stroke="#0c8f4d" stroke-width="2.2"/><path d="M2.5 14h21.0" stroke="#0c8f4d" stroke-width="2.2"/><circle cx="21" cy="21" r="6.8" fill="#ffc93c" stroke="#fff" stroke-width="1.600"/><path d="m18.0 21.0 2.2 2.2 3.8-4.0" fill="none" stroke="#050b3f" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>'; // a green globe with a tick in a yellow circle
@@ -290,7 +308,7 @@ if (list && typeof JOBS !== "undefined") {
           <div class="chips">${jobChips(j)}</div>${eligHTML(j)}
           <p class="desc">${escapeHTML(j.brief || "")}</p>
           <div class="job-actions">
-            <a class="btn btn-primary btn-sm apply-btn" href="${escapeHTML(jobApply(j))}" target="_blank" rel="noopener">Apply →</a>
+            <a class="btn btn-primary btn-sm apply-btn"${pjData(j)} href="${escapeHTML(jobApply(j))}" target="_blank" rel="noopener">Apply →</a>
             <a class="btn btn-sm btn-soft" href="${jobPage(j)}">More details</a>
           </div>
         </article>`)
@@ -356,6 +374,7 @@ if (jobContent && (POSTED || typeof JOBS !== "undefined")) {
     if (j.websiteChecked) document.getElementById("job-meta").insertAdjacentHTML("beforeend", websiteCheckedBadge(j) + `<span class="wc-tip">${WC_TIP}</span>`);
     document.getElementById("job-chips").innerHTML = jobChips(j);
     document.getElementById("job-apply").href = jobApply(j) || "#";
+    if (POSTED) { document.getElementById("job-apply").dataset.pj = j.id; pjTrack(j.id, "view"); }
 
     const list = (title, items) =>
       arr(items).length ? `<h2>${title}</h2><ul>${arr(items).map((t) => `<li>${escapeHTML(t)}</li>`).join("")}</ul>` : "";
@@ -388,7 +407,7 @@ if (jobContent && (POSTED || typeof JOBS !== "undefined")) {
       list("Nice to have", j.preferred) +
       list("What to submit", j.submissions) +
       (j.matchNote ? `<p class="match-note big">✨ ${MATCH_NOTE}</p>` : "") +
-      `<div class="detail-apply"><a class="btn btn-primary apply-btn" href="${escapeHTML(jobApply(j) || "#")}" target="_blank" rel="noopener">Apply →</a></div>`;
+      `<div class="detail-apply"><a class="btn btn-primary apply-btn"${pjData(j)} href="${escapeHTML(jobApply(j) || "#")}" target="_blank" rel="noopener">Apply →</a></div>`;
     if (j.matchNote) {
       const p = document.querySelector(".apply-card > p");
       if (p) p.textContent = MATCH_NOTE;
