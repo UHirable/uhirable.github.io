@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Site stats | U Hirable</title>
+  <link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6ff;color:#0d1240}
+    .wrap{max-width:980px;margin:0 auto;padding:22px 16px 60px}
+    h1{font-size:1.4rem;margin:0 0 4px}
+    .sub{margin:0 0 14px;color:#5b6290;font-size:.92rem}
+    .sub a{color:#0112ff;font-weight:700;margin-right:12px}
+    h2{font-size:1.05rem;margin:0 0 10px}
+    .box{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:18px;margin:0 0 14px}
+    input[type=password],input[type=date]{box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
+    input[type=password]{width:100%;margin:8px 0 12px}
+    button{font:inherit;font-weight:700;border:0;border-radius:12px;height:40px;padding:0 14px;cursor:pointer}
+    .p{background:#0112ff;color:#fff}.q{background:#eef0ff;color:#0112ff}
+    .ranges{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.ranges button.on{background:#0d1240;color:#fff}
+    .custom{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.9rem;color:#5b6290}
+    .quota .qrow{margin:0 0 14px}.quota .qrow:last-of-type{margin-bottom:6px}
+    .qtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.92rem;margin:0 0 6px}
+    .qtop b{font-size:1.02rem}
+    .qbar{height:14px;border-radius:99px;background:#eef0ff;overflow:hidden}
+    .qbar>span{display:block;height:100%;border-radius:99px;background:#0c8f4d}
+    .qbar.warn>span{background:#e0a100}.qbar.bad>span{background:#c62828}
+    .left{font-weight:800}.left.warn{color:#8a6200}.left.bad{color:#c62828}.left.ok{color:#0c8f4d}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
+    .kpi{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:14px 16px}
+    .kpi b{display:block;font-size:1.8rem;line-height:1.1}
+    .kpi span{color:#5b6290;font-size:.85rem;font-weight:600}
+    .kpi.hl{background:#0112ff;border-color:#0112ff;color:#fff}.kpi.hl span{color:#cfd6ff}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .grid2 .box{margin:0}
+    .tw{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;font-size:.92rem}
+    th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #eef0ff;vertical-align:top}
+    th{font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;color:#5b6290}
+    td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+    td.a{font-weight:800;color:#0112ff}
+    td.pg{overflow-wrap:anywhere}
+    .pages-on{font-size:.8rem;color:#5b6290;margin-top:3px;overflow-wrap:anywhere}
+    .bar{height:8px;border-radius:99px;background:#eef0ff;overflow:hidden;min-width:50px}
+    .bar>span{display:block;height:100%;background:#0112ff}.bar.g>span{background:#ffc93c}
+    .more{margin-top:10px}
+    .empty{color:#5b6290}
+    .note{font-size:.82rem;color:#5b6290;line-height:1.55;margin:0}
+    #err{color:#791f1f;font-weight:700}
+    @media (max-width:720px){.grid2{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.kpi b{font-size:1.4rem}.kpis{gap:8px}.kpi{padding:12px}th.hide,td.hide{display:none}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Site stats</h1>
+  <p class="sub">Visits, countries, sources, clicks and time on uhirable.com. <a href="job-stats.html">Job post clicks</a><a href="jobs-admin.html">Review job posts</a></p>
+  <div class="box" id="login">
+    <label for="pw"><b>Review password</b></label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <button class="p" id="go">Open</button>
+    <p id="err" hidden></p>
+  </div>
+  <div id="app" hidden>
+    <div class="box quota" id="quota"></div>
+    <div class="box">
+      <div class="ranges" id="ranges"></div>
+      <div class="custom"><label>From <input type="date" id="from"></label><label>To <input type="date" id="to"></label><button class="q" id="apply-range">Show</button><button class="q" id="reload">Refresh</button></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b id="k-visitors">0</b><span>Visitors</span></div>
+      <div class="kpi"><b id="k-views">0</b><span>Page views</span></div>
+      <div class="kpi hl"><b id="k-clicks">0</b><span>Clicks out (partners, jobs)</span></div>
+      <div class="kpi"><b id="k-time">–</b><span>Average time on a page</span></div>
+    </div>
+    <div class="grid2">
+      <div class="box"><h2>Countries</h2><div class="tw" id="countries"></div></div>
+      <div class="box"><h2>Where visits came from</h2><div class="tw" id="sources"></div></div>
+    </div>
+    <div class="box" style="margin-top:14px"><h2>What they clicked</h2><div class="tw" id="clicks"></div></div>
+    <div class="box"><h2>Pages</h2><div class="tw" id="pages"></div></div>
+    <div class="box"><h2>By day</h2><div class="tw" id="days"></div></div>
+    <div class="box"><p class="note">Days follow Cairo time; the database allowance follows Cloudflare's day, which starts at 00:00 UTC (2:00 AM in Cairo in winter, 3:00 AM in summer). A visitor is one browser on one day. Clicks count once per visitor per thing per day. "Time on a page" counts only while the page is open in front of the visitor. Search engines, link previews and your own browser are not counted. Counting started on 30 November 2026.</p></div>
+  </div>
+</div>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // This browser belongs to the owner: the site stops counting its visits and clicks.
+  try { localStorage.setItem("uh_owner", "1"); } catch (e) {}
+  const names = (() => { try { return new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) { return null; } })();
+  const cname = (c) => (c === "XX" || c === "T1" ? "Unknown" : (names && names.of(c)) || c);
+  const fmt = (n) => Number(n || 0).toLocaleString("en-US");
+  const dur = (s) => { s = Math.round(s); if (!s) return "–"; const m = Math.floor(s / 60), r = s % 60; return m ? `${m}m ${String(r).padStart(2, "0")}s` : `${r}s`; };
+  // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
+  let pw = "", today = "", range = "today", from = "", to = "";
+  const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+  const RANGES = [
+    ["today", "Today", () => [today, today]],
+    ["yesterday", "Yesterday", () => [add(today, -1), add(today, -1)]],
+    ["7", "Last 7 days", () => [add(today, -6), today]],
+    ["month", "This month", () => [today.slice(0, 8) + "01", today]],
+    ["last", "Last month", () => { const end = add(today.slice(0, 8) + "01", -1); return [end.slice(0, 8) + "01", end]; }],
+  ];
+  const drawRanges = () => { $("#ranges").innerHTML = RANGES.map(([k, l]) => `<button class="q ${range === k ? "on" : ""}" data-r="${k}">${l}</button>`).join(""); };
+
+  const load = async () => {
+    const r = await fetch("/api/site/stats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, from, to }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || "Something went wrong.");
+    return d;
+  };
+  const show = async () => {
+    if (!today) { const d = await load(); today = d.today; }
+    if (range !== "custom") [from, to] = RANGES.find((x) => x[0] === range)[2]();
+    $("#from").value = from; $("#to").value = to;
+    drawRanges();
+    const d = await load();
+    today = d.today;
+    draw(d);
+  };
+
+  const qrow = (title, used, max) => {
+    const p = Math.min(100, (used / max) * 100), cls = p >= 90 ? "bad" : p >= 70 ? "warn" : "ok";
+    return `<div class="qrow"><div class="qtop"><span><b>${title}</b> · ${fmt(used)} of ${fmt(max)} used today</span><span class="left ${cls}">${fmt(Math.max(0, max - used))} left (${(100 - p).toFixed(1)}%)</span></div><div class="qbar ${cls === "ok" ? "" : cls}"><span style="width:${Math.max(p, 0.5)}%"></span></div></div>`;
+  };
+  const drawQuota = (q, events, maxEvents) => {
+    const h = Math.floor(q.resetInMinutes / 60), m = q.resetInMinutes % 60;
+    const at = new Date(Date.now() + q.resetInMinutes * 60000).toLocaleTimeString("en-US", { timeZone: "Africa/Cairo", hour: "numeric", minute: "2-digit" });
+    const reset = `Resets in ${h}h ${m}m (at ${at} Cairo time).`;
+    const stopped = events > maxEvents ? `<p class="note" style="color:#c62828;font-weight:700">Counting stopped for today after ${fmt(maxEvents)} events, to keep the free allowance for job posts and Open to Work.</p>` : "";
+    if (!q.ok) {
+      $("#quota").innerHTML = `<h2>Free database allowance today</h2><p class="note">${q.error === "missing"
+        ? "Not connected yet: the Worker needs the two settings CF_ACCOUNT_ID and CF_API_TOKEN (a token with only Account Analytics: Read)."
+        : "Could not read it from Cloudflare: " + esc(q.error)} ${reset}</p>${stopped}`;
+      return;
+    }
+    $("#quota").innerHTML = `<h2>Free database allowance today</h2>${qrow("Rows written", q.written, q.freeWrites)}${qrow("Rows read", q.read, q.freeReads)}<p class="note">For the whole Cloudflare account (stats, job posts, Open to Work), from Cloudflare's own numbers, which can be a few minutes behind. ${reset}</p>${stopped}`;
+  };
+
+  const table = (head, rows, empty) => rows.length ? `<table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>` : `<p class="empty">${empty}</p>`;
+  const limited = (id, html, all, n) => {
+    const el = $(id); el.innerHTML = html(all.slice(0, n));
+    if (all.length > n) { el.insertAdjacentHTML("beforeend", `<button class="q more">Show all ${all.length}</button>`); el.querySelector(".more").onclick = () => { el.innerHTML = html(all); }; }
+  };
+
+  const draw = (d) => {
+    const rows = d.rows || [];
+    const by = (dim) => { const o = {}; rows.filter((r) => r.dim === dim).forEach((r) => { o[r.key] = o[r.key] || { n: 0, secs: 0 }; o[r.key].n += r.n; o[r.key].secs += r.secs; }); return o; };
+    const total = (dim) => rows.filter((r) => r.dim === dim).reduce((a, r) => a + r.n, 0);
+    const todayEvents = rows.filter((r) => r.dim === "events" && r.day === d.today).reduce((a, r) => a + r.n, 0);
+    drawQuota(d.quota || {}, todayEvents, d.maxEvents || 10000);
+
+    const clicks = by("click"), time = by("time"), tAll = time["*"] || { n: 0, secs: 0 };
+    $("#k-visitors").textContent = fmt(total("visitors"));
+    $("#k-views").textContent = fmt(total("views"));
+    $("#k-clicks").textContent = fmt(Object.entries(clicks).filter(([k]) => !/^(Download|Email|Phone|Post a Job)/.test(k)).reduce((a, [, v]) => a + v.n, 0));
+    $("#k-time").textContent = tAll.n ? dur(tAll.secs / tAll.n) : "–";
+
+    const views = by("country"), visitors = by("vcountry");
+    const cl = Object.keys({ ...views, ...visitors }).map((c) => [c, (visitors[c] || {}).n || 0, (views[c] || {}).n || 0]).sort((a, b) => b[1] - a[1] || b[2] - a[2]);
+    limited("#countries", (list) => table('<th>Country</th><th class="n">Visitors</th><th class="n">Views</th>', list.map(([c, v, p]) => `<tr><td>${esc(cname(c))}</td><td class="n a">${fmt(v)}</td><td class="n">${fmt(p)}</td></tr>`), "Nothing counted in this period yet."), cl, 12);
+
+    const src = Object.entries(by("source")).sort((a, b) => b[1].n - a[1].n), sTotal = src.reduce((a, [, v]) => a + v.n, 0) || 1;
+    limited("#sources", (list) => table('<th>Source</th><th class="n">Visits</th><th class="n">Share</th>', list.map(([k, v]) => `<tr><td>${esc(k)}</td><td class="n a">${fmt(v.n)}</td><td class="n">${Math.round((v.n / sTotal) * 100)}%</td></tr>`), "Nothing counted in this period yet."), src, 12);
+
+    const onPages = {};
+    (d.clickpages || []).forEach((r) => { const i = r.key.lastIndexOf(" | "); const k = r.key.slice(0, i), p = r.key.slice(i + 3); (onPages[k] = onPages[k] || []).push([p, r.n]); });
+    const ck = Object.entries(clicks).sort((a, b) => b[1].n - a[1].n), cMax = Math.max(1, ...ck.map(([, v]) => v.n));
+    limited("#clicks", (list) => table('<th>Clicked</th><th class="n">Clicks</th><th class="hide"></th>', list.map(([k, v]) => {
+      const pg = (onPages[k] || []).slice(0, 4).map(([p, n]) => `${esc(p)} (${n})`).join(" · ");
+      return `<tr><td>${esc(k)}${pg ? `<div class="pages-on">On: ${pg}</div>` : ""}</td><td class="n a">${fmt(v.n)}</td><td class="hide" style="width:30%"><div class="bar g"><span style="width:${Math.round((v.n / cMax) * 100)}%"></span></div></td></tr>`;
+    }), "No clicks counted in this period yet."), ck, 15);
+
+    const pv = by("page");
+    const pl = Object.entries(pv).sort((a, b) => b[1].n - a[1].n);
+    limited("#pages", (list) => table('<th>Page</th><th class="n">Views</th><th class="n">Avg time</th>', list.map(([p, v]) => {
+      const t = time[p]; return `<tr><td class="pg"><a href="${esc(p)}" target="_blank" rel="noopener">${esc(p)}</a></td><td class="n a">${fmt(v.n)}</td><td class="n">${t && t.n ? dur(t.secs / t.n) : "–"}</td></tr>`;
+    }), "Nothing counted in this period yet."), pl, 20);
+
+    const ds = {};
+    rows.forEach((r) => { if (!["visitors", "views", "click"].includes(r.dim)) return; ds[r.day] = ds[r.day] || { visitors: 0, views: 0, click: 0 }; ds[r.day][r.dim] += r.n; });
+    const days = []; for (let x = d.to; x >= d.from && days.length < 400; x = add(x, -1)) days.push(x);
+    const maxV = Math.max(1, ...days.map((x) => (ds[x] ? ds[x].visitors : 0)));
+    $("#days").innerHTML = table('<th>Day</th><th class="n">Visitors</th><th class="n">Views</th><th class="n">Clicks</th><th class="hide"></th>', days.map((x) => { const v = ds[x] || { visitors: 0, views: 0, click: 0 };
+      return `<tr><td>${esc(x)}${x === d.today ? " <b>(today)</b>" : ""}</td><td class="n a">${fmt(v.visitors)}</td><td class="n">${fmt(v.views)}</td><td class="n">${fmt(v.click)}</td><td class="hide" style="width:28%"><div class="bar"><span style="width:${Math.round((v.visitors / maxV) * 100)}%"></span></div></td></tr>`; }), "");
+  };
+
+  const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
+    try { await show(); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
+    catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
+  $("#go").addEventListener("click", open);
+  $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  $("#ranges").addEventListener("click", (e) => { const b = e.target.closest("[data-r]"); if (!b) return; range = b.dataset.r; show().catch((x) => alert(x.message)); });
+  $("#apply-range").addEventListener("click", () => {
+    const f = $("#from").value, t = $("#to").value; if (!f || !t) return;
+    range = "custom"; from = f <= t ? f : t; to = f <= t ? t : f; show().catch((x) => alert(x.message));
+  });
+  $("#reload").addEventListener("click", () => show().catch((x) => alert(x.message)));
+})();
+</script>
+</body>
+</html>

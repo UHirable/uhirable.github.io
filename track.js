@@ -1,0 +1,85 @@
+// U Hirable site stats: counts page views, where visitors came from, what they click and how long a page stays open in front of them.
+// Sends small counts to worker/sitestats.js (/api/site/t); the owner sees them on site-stats.html. No cookies, no personal data.
+// The owner's own browser is not counted (the review pages set localStorage "uh_owner").
+(() => {
+  try { if (localStorage.getItem("uh_owner") === "1") return; } catch (e) {}
+  if (navigator.webdriver) return;
+
+  const send = (data) => {
+    try {
+      const body = JSON.stringify(data);
+      if (!(navigator.sendBeacon && navigator.sendBeacon("/api/site/t", body)))
+        fetch("/api/site/t", { method: "POST", body, keepalive: true }).catch(() => {});
+    } catch (e) {}
+  };
+  const page = location.pathname;
+  const host = (h) => String(h || "").toLowerCase().replace(/^www\./, "");
+  const own = (h) => { h = host(h); return h === host(location.hostname) || h === "uhirable.com" || h === "uhirable.github.io"; };
+
+  // Where the visit came from: worked out once, on the first page of the visit.
+  const SOURCES = [
+    [/chatgpt|openai/, "ChatGPT"], [/perplexity/, "Perplexity"], [/claude\.ai|anthropic/, "Claude"], [/gemini\.google|bard\.google/, "Gemini"],
+    [/copilot|bing\.com\/chat/, "Copilot"], [/(^|\.)google\./, "Google"], [/(^|\.)bing\.com/, "Bing"], [/duckduckgo/, "DuckDuckGo"],
+    [/yahoo\./, "Yahoo"], [/yandex/, "Yandex"], [/linkedin|lnkd\.in/, "LinkedIn"], [/whatsapp|wa\.me/, "WhatsApp"],
+    [/facebook|fb\.com|fb\.me/, "Facebook"], [/instagram/, "Instagram"], [/(^|\.)t\.co$|twitter|(^|\.)x\.com/, "X"],
+    [/telegram|t\.me/, "Telegram"], [/reddit/, "Reddit"], [/youtube|youtu\.be/, "YouTube"], [/tiktok/, "TikTok"],
+  ];
+  const named = (t) => { for (const [re, n] of SOURCES) if (re.test(t)) return n; return ""; };
+  let land = false, src = "";
+  try {
+    if (!sessionStorage.getItem("uh_v")) {
+      sessionStorage.setItem("uh_v", "1");
+      let ref = ""; try { ref = host(new URL(document.referrer).hostname); } catch (e) {}
+      if (!ref || !own(ref)) {
+        land = true;
+        const utm = (new URLSearchParams(location.search).get("utm_source") || "").toLowerCase();
+        src = named(ref) || named(utm) || ref || (utm ? utm.slice(0, 40) : "") || "Direct";
+      }
+    }
+  } catch (e) {}
+  send({ e: "pv", p: page, land, src });
+
+  // Clicks worth knowing: links to other sites (WhatJobs, partner offers, programs), Apply buttons, downloads, email, Post a Job.
+  const BRANDS = [
+    [/whatjobs/, "WhatJobs"], [/careerjet/, "Careerjet"], [/jooble/, "Jooble"], [/cal\.com|refer\.cal/, "Cal.com"],
+    [/sharegoogleworkspace|workspace\.google|google\.com\/workspace/, "Google Workspace"], [/remotive/, "Remotive"], [/vanhack/, "VanHack"],
+    [/hackajob/, "hackajob"], [/mercor/, "Mercor"], [/terac/, "Terac"], [/clickworker/, "Clickworker"], [/paraform/, "Paraform"],
+    [/reflik/, "Reflik"], [/ironbase/, "IronBase"], [/manatal/, "Manatal"], [/whatsapp\.com\/channel/, "WhatsApp Channel"],
+    [/wa\.me|whatsapp/, "WhatsApp"], [/linkedin|lnkd\.in/, "LinkedIn"], [/adzuna/, "Adzuna"], [/uber/, "Uber"], [/bamboohr/, "BambooHR"],
+    [/remofirst/, "RemoFirst"], [/workable/, "Workable"], [/zoho/, "Zoho"],
+  ];
+  document.addEventListener("click", (ev) => {
+    const a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+    if (!a) return;
+    const href = a.getAttribute("href") || "";
+    if (!href || href === "#" || href.startsWith("javascript:")) return;
+    let label = "";
+    if (href.startsWith("mailto:")) label = "Email link";
+    else if (href.startsWith("tel:")) label = "Phone link";
+    else {
+      let u; try { u = new URL(a.href, location.href); } catch (e) { return; }
+      const file = (u.pathname.split("/").pop() || "").toLowerCase();
+      if (a.hasAttribute("download") || /\.(pdf|docx?|pptx?|xlsx?|zip|png|jpe?g)$/.test(file)) label = "Download: " + (a.getAttribute("download") || file || "file");
+      else if (u.protocol === "blob:" || u.protocol === "data:") label = "Download: " + (a.getAttribute("download") || "file");
+      else if (!own(u.hostname)) { const h = host(u.hostname); label = named2(h + u.pathname) || h; }
+      else if (/post-a-job/.test(u.pathname)) label = "Post a Job";
+      else return;
+    }
+    if (a.classList.contains("apply-btn")) label = "Apply → " + label;
+    send({ e: "clk", p: page, k: label.slice(0, 80) });
+  }, true);
+  function named2(t) { for (const [re, n] of BRANDS) if (re.test(t)) return n; return ""; }
+
+  // Time on the page: only while the page is in front of the visitor.
+  let shown = document.visibilityState === "visible" ? Date.now() : 0, kept = 0, first = true;
+  const flush = () => {
+    if (shown) { kept += Date.now() - shown; shown = 0; }
+    const s = Math.round(kept / 1000);
+    if (s >= 1) { send({ e: "tm", p: page, s: Math.min(s, 1800), first }); first = false; kept = 0; }
+  };
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") flush();
+    else shown = Date.now();
+  });
+  window.addEventListener("pagehide", flush);
+})();
