@@ -1840,3 +1840,6 @@ body.mbx-open{overflow:hidden}
 /* Job pages: the company line sits centred right under the title (Dec 2026) */
 .job-hero #job-meta{margin-left:auto;margin-right:auto;text-align:center}
 .job-hero #job-chips{justify-content:center}
+/* Homepage hero buttons (Search Jobs, Career Boost, Job Sites): no hover effect at all (Dec 2026) */
+.hero-float .btn.hb-g:hover,.hero-float .btn.hb-g:focus{transform:none!important;box-shadow:0 10px 24px -12px rgba(0,8,90,.55)!important}
+.hero-float .btn.hb-g:hover .hi{transform:none!important}

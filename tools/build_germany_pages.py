@@ -407,5 +407,5 @@ build('architect-jobs-in-germany.html',"Architect Jobs in Germany for Foreigners
 _f='it-jobs-in-germany.html'; _t=open(_f,encoding='utf-8').read()
 if 'otw-side' not in _t:
     import re as _re
-    _t=_t.replace('</header>','<a class="otw-side" href="open-to-work.html#join" aria-label="Open to work? Add your profile"><img src="open-to-work-icon.svg" alt="" width="26" height="26"><b>Open to work?</b><small>Add your profile</small></a>\n  '+'</header>'); _t=_re.sub(r'style\.css\?v=\d+','style.css?v=103',_t); open(_f,'w',encoding='utf-8').write(_t)
+    _t=_t.replace('</header>','<a class="otw-side" href="open-to-work.html#join" aria-label="Open to work? Add your profile"><img src="open-to-work-icon.svg" alt="" width="26" height="26"><b>Open to work?</b><small>Add your profile</small></a>\n  '+'</header>'); _t=_re.sub(r'style\.css\?v=\d+','style.css?v=104',_t); open(_f,'w',encoding='utf-8').write(_t)
 print('built all',NOCC)
