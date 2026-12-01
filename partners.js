@@ -69,7 +69,7 @@ const PARTNERS = [
     name: "Jobin.cloud",
     deal: "FREE PLAN",
     dealLabel: "5% off paid plans",
-    logo: "",
+    logo: "logo-jobin.png",
     tag: "AI Sourcing & Recruiting CRM",
     tagline: "Find, screen and reach candidates, then track them in one ATS and CRM built for recruiting agencies.",
     perk: "Free for 1 user. 5% off paid plans with code UHIRABLE",
