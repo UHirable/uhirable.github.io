@@ -1,6 +1,10 @@
 # Tells Bing (IndexNow) which pages changed, so new and updated pages get indexed quickly.
-# - On every push: sends the HTML pages changed in that push (after the site has deployed).
-# - Manual run (Actions > IndexNow > Run workflow): sends every URL in sitemap.xml.
+# Bing asks for a URL only when its content really changed, so this workflow:
+# - On every push: sends pages that are new, or whose own content changed (text, title, description).
+#   A change only in the shared header, footer, menu, scripts, styles or file versions (?v=) does not count.
+# - Sends the same URL at most once every 7 days (memory kept in the Actions cache).
+# - Sends at most 300 URLs per push.
+# - Manual run (Actions > IndexNow > Run workflow): sends every URL in sitemap.xml, ignoring the 7-day rule.
 name: IndexNow
 on:
   push:
@@ -11,6 +15,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
 jobs:
   submit:
     runs-on: ubuntu-latest
@@ -18,10 +26,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Load the list of recently sent URLs
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow-sent.json
+          key: indexnow-sent-${{ github.run_id }}
+          restore-keys: indexnow-sent-
+      - name: Start an empty list if none was saved yet
+        run: '[ -f .indexnow-sent.json ] || echo "{}" > .indexnow-sent.json'
       - name: Wait for the site to deploy on Cloudflare
         if: github.event_name == 'push'
         run: sleep 240
-      - name: Submit URLs
+      - name: Pick and submit URLs
         env:
           KEY: 434f71970dc81e7739833b344ceb4e15
           HOST: uhirable.com
@@ -29,20 +45,86 @@ jobs:
           BEFORE: ${{ github.event.before }}
           AFTER: ${{ github.sha }}
         run: |
-          grep -o '<loc>[^<]*</loc>' sitemap.xml | sed 's/<[^>]*>//g' | sort -u > all.txt
-          if [ "$EVENT" = "push" ] && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
-            git diff --name-only "$BEFORE" "$AFTER" -- '*.html' \
-              | sed -e "s#^#https://$HOST/#" -e 's#/index\.html$#/#' | sort -u > changed.txt
-            grep -Fxf changed.txt all.txt > urls.txt || true
-          else
-            cp all.txt urls.txt
-          fi
-          n=$(wc -l < urls.txt)
-          echo "URLs to submit: $n"
-          if [ "$n" -eq 0 ]; then exit 0; fi
-          jq -Rn --arg host "$HOST" --arg key "$KEY" \
-            '{host: $host, key: $key, keyLocation: ("https://" + $host + "/" + $key + ".txt"), urlList: [inputs]}' < urls.txt > body.json
-          code=$(curl -sS -o resp.txt -w '%{http_code}' -X POST 'https://api.indexnow.org/indexnow' \
-            -H 'Content-Type: application/json; charset=utf-8' --data-binary @body.json)
-          echo "IndexNow HTTP $code"; cat resp.txt
-          case "$code" in 200|202) ;; *) exit 1 ;; esac
+          python3 - <<'PY'
+          import json, os, re, subprocess, time, urllib.request
+
+          host, key, event = os.environ["HOST"], os.environ["KEY"], os.environ["EVENT"]
+          before, after = os.environ["BEFORE"], os.environ["AFTER"]
+          now = int(time.time())
+          WEEK = 7 * 24 * 3600
+          MAX = 300
+
+          sitemap = open("sitemap.xml", encoding="utf-8").read()
+          listed = set(re.findall(r"<loc>([^<]+)</loc>", sitemap))
+
+          def url_of(path):
+              u = f"https://{host}/{path}"
+              return f"https://{host}/" if path == "index.html" else u
+
+          def git_show(rev, path):
+              try:
+                  return subprocess.run(["git", "show", f"{rev}:{path}"], capture_output=True, check=True).stdout.decode("utf-8", "replace")
+              except subprocess.CalledProcessError:
+                  return None
+
+          SHARED = [r"<header\b.*?</header>", r"<footer\b.*?</footer>", r"<nav\b.*?</nav>", r"<script\b.*?</script>", r"<link\b[^>]*>", r"<style\b.*?</style>", r"\?v=\d+"]
+          def own_content(html):
+              for p in SHARED:
+                  html = re.sub(p, "", html, flags=re.S | re.I)
+              return re.sub(r"\s+", " ", html).strip()
+
+          try:
+              sent = json.load(open(".indexnow-sent.json"))
+          except Exception:
+              sent = {}
+          sent = {u: t for u, t in sent.items() if now - t < WEEK}
+
+          picked = []
+          if event == "push" and subprocess.run(["git", "cat-file", "-e", before + "^{commit}"]).returncode == 0:
+              diff = subprocess.run(["git", "diff", "--name-status", before, after, "--", "*.html"], capture_output=True, text=True).stdout
+              for line in diff.splitlines():
+                  parts = line.split("\t")
+                  status, path = parts[0], parts[-1]
+                  if status.startswith("D"):
+                      continue
+                  u = url_of(path)
+                  if u not in listed:
+                      continue
+                  old = git_show(before, path)
+                  new = git_show(after, path)
+                  if old is not None and new is not None and own_content(old) == own_content(new):
+                      continue  # only the shared header/footer/menu or file versions changed
+                  if u in sent:
+                      continue  # already sent in the last 7 days
+                  picked.append(u)
+              picked = picked[:MAX]
+          else:
+              picked = sorted(listed)
+
+          print(f"URLs to submit: {len(picked)}")
+          for u in picked[:20]:
+              print("  " + u)
+          if not picked:
+              json.dump(sent, open(".indexnow-sent.json", "w"))
+              raise SystemExit(0)
+
+          body = json.dumps({"host": host, "key": key, "keyLocation": f"https://{host}/{key}.txt", "urlList": picked}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  code = r.status
+          except urllib.error.HTTPError as e:
+              code = e.code
+          print(f"IndexNow HTTP {code}")
+          if code not in (200, 202):
+              raise SystemExit(1)
+          for u in picked:
+              sent[u] = now
+          json.dump(sent, open(".indexnow-sent.json", "w"))
+          PY
+      - name: Save the list of recently sent URLs
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .indexnow-sent.json
+          key: indexnow-sent-${{ github.run_id }}
