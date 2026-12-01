@@ -104,7 +104,6 @@ A.S.I. (Research) Limited	London	A	0
 A1 APPLIANCE REPAIRS LIMITED	Swanley	A	0
 A1 Car Body Repairs Ltd	Glasgow	A	0
 A1 Repair Ltd	London	A	0
-A1 RESTAURANT LTD T/A TASTE OF CHENNAI	Glasgow	A	0
 A1 Woodgreen Retail Limited	London	A	0
 A3 Resources Limited	London	A	0
 A4 Retail Limited T/A Braes Of Kirriemuir	Kirriemuir	A	0
@@ -326,6 +325,7 @@ Aldridge Accident & Repair Centre Limited	Walsall	A	0
 Alec Reed Academy	Northolt	A	0
 ALEES TROPICAL RAGS LTD	Smethwick	A	0
 Alessi Restaurant Limited	Stoke-on-Trent	A	0
+Alex Williams t/a JOHN ROLLINS INVESTMENT / CBS	Swansea	A	0
 Alexander Rose Ltd	Burgess Hill	A	0
 Alexandra Court Residential Home	Leeds	A	0
 Alexandra Rose Residential Care Home	Portsmouth	A	0
@@ -583,7 +583,6 @@ ATL RESOURCE CO. LTD	London	A	0
 Atlantic Renewables	Altrincham	A	0
 ATLANTIC UK INSURANCE AND REINSURANCE BROKERS LTD	London	A	0,4
 Atlantis Lounge and Resturant Ltd	Slough	A	0
-Atlantis Resources (Scotland) Limited	Edinburgh	A	0
 Atmiya Retail Limited	Salisbury	A	0
 ATP Automotive Transmission Remanufacturing Specialists Ltd	Cannock	A	0
 Auditel Rental and Service Limited	High Wycombe	A	0
@@ -781,7 +780,6 @@ BETHESDA (MERTHYR) LTD T/A RED SPICE	Merthyr Tydfil	A	0
 Better Rehabilitation UK Limited	London	A	0
 BEWAL ROSE LTD T/A DARBAR (DESI CAFE) RESTAURANT	Glasgow	A	0
 Bexleyheath Curry House Ltd T/A Radhuny Express	Bexleyheath	A	0
-Beyond Retail Ltd	Christchurch	A	0
 BG Research Ltd	Kimbolton	A	0
 BGV REAL ESTATE LIMITED	London	A	0
 BH RESIDENTIAL CARE HOME LIMITED	Bolton	A	0
@@ -980,7 +978,6 @@ British Red Cross	London	A	0,9
 British Rema Rotary Engineering Ltd	Chesterfield	A	0
 British Retail Consortium	London	A	0
 British Rowing Limited	London	A	11
-British Society for Rheumatology	London	A	0
 British Solar Renewables Limited	Shepton Mallet	A	0
 Broad Reach	London	A	0
 Broadlands Residential Care Home Ltd t/a Broadlands Care Home	Nottingham	A	0
@@ -1147,7 +1144,7 @@ Carpus (UK) Limited T/A Rollers Cafe	Cheshire	A	0
 Carrold Hill Ltd T/As P & C Residential Services Ltd	Workington	A	0
 CAS JACKSON ROAD LIMITED	2 Jackson Road	A	0
 CAS ST JOHNS ROAD LIMITED	Clacton-On-Sea	A	0
-CASA BAMBOO LTD T/a Pho Le Vietnamese Restaurant	Leicester	A	0
+Casa Bamboo Ltd T/A Pho Le Vietnamese Restaurant	Leicester	A	0
 CASA ROSA PIZZA LTD T/A Casa Rosa	Birtley	A	0
 Casarotto Ramsay and Associates LTD	London	A	0
 Castle Eden Cricket and Recreational Club	Hartlepool	A	11
@@ -1213,7 +1210,6 @@ Chaiyo Restaurants Limited	London	A	0
 Chalil's Retail UK Limited	Old Colwyn	A	0
 Chalini Roger	Great Yarmouth	A	0
 Chalk Restaurant Ltd	Wokingham	A	0
-Chalk restaurants ltd	Wokingham	A	0
 Chand Restaurants Ltd	Wembley	A	0
 Chandni Restaurants Limited	Manchester	A	0
 Changan UK R & D Centre Limited	Birmingham	A	0,4
@@ -1379,7 +1375,6 @@ Cobra Resources PLC	London	A	0
 COCO & RUM LTD T/A COCO & RUM	Saltburn By The Sea	A	0
 COCO INTERNATIONAL RETAIL LIMITED	London	A	0
 COCO RETRO LIMITED	Tunbridge Wells	A	0
-Coco Retro Ltd	Tunbridge Wells	A	0
 COCOMIMI LTD T/A VASCO & PIERO'S PAVILION RESTAURANT	London	A	0
 Code Red Communications Limited	Woking	A	0
 Code Red Esports Ltd	Birmingham	A	0
@@ -1408,7 +1403,6 @@ Commonfield Road Surgery	Wirral	A	0
 COMMUNITY DRUG AND ALCOHOL RECOVERY SERVICES	London	A	0
 Community Led Regenerartion UK CIC	Middlesbrough	A	0
 Community of the Resurrection	Mirfield	A	1
-Community of the Risen Christ	Glasgow	A	9,10
 Community relief foundation	Birmingham	A	9
 Community Revival UK Limited	Manchester	A	0
 Compass Group UK & Ireland Limited Registered Office	Chertsey	A	0,4
@@ -1463,8 +1457,8 @@ Corrosion Radar Ltd	Cambridge	A	0
 Corvus Recruitment	Belfast	A	0
 COSMETIC REPAIR SOLUTIONS LTD	Chesterfield	A	0
 COSMOPOLITAN RESTAURANTS (UK) LIMITED	Croydon, England	A	0
-COST CUTTER RUGBY LIMITED	Rugby	A	0
 Cost Saver Ridgewood Ltd	St Helens	A	0
+Costcutter Rugby Limited	Rugby	A	0
 Cote Restaurant Group Ltd	London	A	0
 Cotswold Classic Car Restorations	Cirencester	A	0
 COTSWOLD MEDICAL CLINICS LTD Trading As The Cotswold Physio Rooms	Witney	A	0
@@ -1823,7 +1817,6 @@ East And West Roofing Ltd	London	A	0
 East Bridge Renewable (UK) LTD	London	A	0
 East Kent Recycling Limited	Aylesham	A	0
 East Kent Therapy Rehabilitation Alliance Limited	Canterbury	A	0
-East Mercia Rivers Trust	Loddington	A	0
 East Renfrewshire Cricket Club	Glasgow	A	11
 East Restaurant Investments Limited	London	A	0
 East Riding of Yorkshire Council	Beverley	A	0
@@ -2032,7 +2025,6 @@ European Rugby League Federation Ltd	Harrogate	A	0
 Ev Restaurant. Cafe. Bar	London	A	0
 EVAAN ROOFING AND STRUCTURE LTD	Essex	A	0
 Evangelical Reformed Church	London	A	1
-Evans Randall Advisors Limited	London	A	0
 Evanshaw Ltd (Registered Address)	Cheadle	A	0
 Eve Johnson Houghton Racing Limited	Blewbury	A	0
 EVERBRIGHT RESTAURANT LTD	Solihull	A	0
@@ -2512,7 +2504,6 @@ GREENWOOD ROAD MINI MARKET	Northampton	A	0
 Grenergy Renewables UK Limited	London	A	0,4
 GREY REPTILE LTD T/A SUBWAY	Sunbury-On-Thames	A	0
 Grey Road Surgery	Liverpool	A	0
-Greywalls LLP t/a Greywalls Hotel & Chez Roux	Muirfield	A	0
 GRILL'ISH ROMFORD LTD	Romford	A	0
 GRIND ROMFORD LIMITED	Romford	A	0
 Grissan Renewable Energy Limited	London	A	0,4
@@ -2569,6 +2560,7 @@ H D Retail Limited	Carshalton	A	0
 H K R Premier Store Limited	Cardiff	A	0
 H L Residency UK Private Limited	Hastings	A	0
 H Morrison (Racing) Limited	Newbury	A	0
+H N R CONSTRUCTION LTD	London	A	0
 H R ACCOUNTANCY SERVICES LTD	Harrow	A	0
 H R DRINKS (WHOLESALE) LTD	London	A	0
 H R Higgins (Coffeeman) Ltd	Whitby	A	0
@@ -2604,7 +2596,6 @@ Hammond Road Surgery	London	A	0
 Hampshire & Isle of Wight Fire and Rescue Service	Eastleigh	A	0
 Hampshire Nepalese Cafe & Restaurant Ltd T/A Nanglo Cafe & Restaurant	Aldershot	A	0
 Hampton Tech Repair Limited	Hampton Hill	A	0
-Hampton Wick Royal Cricket Club	Hampton Wick	A	11
 HAMZA MOBILES LIMITED T/A FONE REVIVE BEDMINSTER	Bristol	A	0
 HAN RESIDENTIAL LTD T/A HILLPARK HOTEL	Dunfirmline	A	0
 Han Restaurant Ltd	London	A	0
@@ -2954,6 +2945,7 @@ Independent Social Research Foundation	London	A	0
 Independently Supporting People In a Respectful Environment Ltd	Shrewton	A	0
 India Restaurant (Sudbury) Ltd	Sudbury	A	0
 Indian Buffet Restaurant Ltd t/a Princess of India	Morden	A	0
+Indian Cafe Racer Limited	Birmingham	A	0
 Indian Carickk Limited T/A Little India Restaurant	Carrickfergus	A	0
 Indian Curry Kitchen Ltd. T/A Shobha's Rasoi	London	A	0
 INDIAN KITCHEN 2025 LTD t/a Royal Balti	Barry	A	0
@@ -3582,6 +3574,7 @@ Lievito Restaurant (UK) Ltd	Manchester	A	0
 Life and Care Solutions Limited t/a Right at Home Tyneside	Newcastle upon Tyne	A	0
 Life Cafe Restaurant	London	A	0
 LifeCare Residences Limited	London	A	0
+Lifestyles Residential Services Ltd	Magherafelt,	A	0
 Light Research Limited	London	A	0,4
 Light rise Consulting Ltd	Wimborne	A	0
 Lightbowne Road LTD	Manchester	A	0
@@ -3662,7 +3655,7 @@ London Regent Park Limited T/a Bonzai	London	A	0
 London Rennovation Ltd.	Kent	A	0
 LONDON REPRESENTATIVE OFFICE, QINGDAO INTERNATIONAL CENTRE FOR BUSINESS & COMMERCE CO., LTD	London	A	0
 LONDON RHEUMATOLOGY CENTRE LTD	London	A	0
-LONDON RIVERSIDE CHURCH	Dagenham	A	1,9,10
+LONDON RIVERSIDE CHURCH	Dagenham	A	0,1,9,10
 London road Convenience Store	Derby	A	0
 LONDON ROAD FOODS LTD	London	A	0
 LONDON ROAD MEAT & GROCERIES LIMITED, T/A Bedford Halal Meat & Groceries	Bedford	A	0
@@ -3849,7 +3842,6 @@ Marina Rossmann ta Station Yard Dental Practice	Needham Market	A	0
 MARINE VIEW REST HOME	Hove	A	0
 Mark Copper Roofing Ltd	Inverness	A	0
 Mark Rubinstein Ltd	London	A	3
-Mark Ryan Consulting	Wellingborough	A	0
 markazi jamia mosque riza	Huddersfield	A	1,10
 Market Rasen Surgery	Market Rasen	A	0
 Market Resource Partners Limited	Belfast	A	0
@@ -3934,7 +3926,6 @@ Meadowside Residential Care Home	Marlow	A	0
 Meat Club Restaurants Ltd	Birmingham	A	0
 Mechanical Repair Centre Limited	Walsall	A	0
 Meddyg Care (Rhyl) Ltd	Rhyl	A	0
-Media IP Rights Limited	London	A	0
 Media Reach Advertising Limited	London	A	0
 Medical Locum Recruitment Limited	London	A	0
 Medical Record Collation Limited	Altrincham	A	0
@@ -4105,7 +4096,6 @@ MOONLIGHT PVT LIMITED T/A GREAT HIMALAYAS NEPALESE RESTARUANT AND BAR	Southport	
 MOONLIGHT TANDOORI RESTAURANT LOSTWITHIEL LIMITED	Cornwall	A	0
 MoonSha Japanese Bar & Restaurant	Derby	A	0
 Moonstone Sri Lankan Restaurant	Hove	A	0
-Moor Hall Restaurant Limited	Ormskirk	A	0
 Moor House Residential Care Home	Middlesex	A	0
 Moorcroft Residential Care Home Ltd	Llandudno	A	0
 Moores Refrigeration Controlled Transport Limited	Eye	A	0
@@ -4142,7 +4132,6 @@ Mr Anthony William Allan & Mrs Raveena Allan TA Premier	Rochford	A	0
 MR ARULAMPALAM LINGATHAS T/A ONE STOP CITY ROAD POST OFFICE	Oldbury	A	0
 Mr Atchutharaman Ramanathan TA Wimbledon Newsagents & Ashburton Supermarket	London	A	0
 MR CHINNIAH RAVIKUMAR T/A JET CLAPTON SERVICE STATION	London	A	0
-Mr Chow Restaurant Limited	London	A	0
 Mr Dhirendra Patel and Mrs Seemaben Patel trading as Fifth Road Stores	Newbury	A	0
 MR GOPITHAS GOPALAPILLAI & MR GOPALAPILLAI MURUGATHAS T/A AGNES ROAD CONVENIENCE STORE	Barnsley	A	0
 Mr Guillermo Elias Grande Vargas t/a Del Mar Restaurant and Pizzeria	Perranporth	A	0
@@ -5437,6 +5426,7 @@ Radial Path Limited	Newcastle upon Tyne	A	0
 Radial Recruitment Ltd	Edinburgh	A	0
 Radian Group Ltd	Kettering	A	0
 RADIANCE BUBBLETEA	London	A	0
+Radiance Care Limited	Halifax	A	0
 Radiance London Limited	London	A	0
 RADIANCE STAR LTD	London	A	0
 Radiant & Charm Limited	Manchester	A	0
@@ -6171,7 +6161,6 @@ Rattu Development Ltd	Birmingham	A	0
 Rattu Transport Ltd	Birmingham	A	0
 RAUF MONEY EXCHANGE & TRANSFERS LTD	London	A	0
 Raunds Lodge Nursing Home Limited	Raunds	A	0
-RAUSTA LIMITED	Kingston Upon Thames	A	0
 Rautela & Rathaurstornoway Limited t/a Masala Magic	Stornoway	A	0
 RAV BUILDERS (LDN) LTD	Romford	A	0
 Ravadel Services Limited	London	A	0
@@ -6193,7 +6182,7 @@ Ravensburger Ltd	Bicester	A	0,4
 Ravensbury Park Medical Centre	Mitcham	A	0
 Ravenscourt Ltd	Gateshead	A	0
 Ravenscroft Healthcare Limited	Harrow	A	0
-Ravenstone Works Ltd	Thorney	A	0
+Ravenstone Works Ltd	Ely	A	0
 RAVENSWOOD MEDICAL PRACTICE	Ipswich	A	0
 Ravensworth Surgery	South Shields	A	0
 Ravenware Limited	Crewe	A	0
@@ -6505,7 +6494,6 @@ REACH COFFEE LIMITED T/A REACH	London	A	0
 Reach Contact Limited	Woking	A	0
 REACH FOOD SERVICE LTD	Hayes	A	0
 Reach Healthcare G82161	Walderslade	A	0
-Reach Healthcare Solutions Ltd	London	A	0
 Reach Housing and Enablement Services Limited	Sutton in Ashfield	A	0
 Reach Industries	Tonbridge	A	0
 Reach Learning Disability	Southwell	A	0
@@ -6826,7 +6814,6 @@ RED MIRACLE (SOUTHALL) LIMITED T/A Dominos	Southall	A	0
 RED MIRACLE LIMITED T/A Dominos	London	A	0
 RED MIRACLE T/A Dominos	Shrewsbury	A	0
 Red Miracle Wokingham Ltd	Middlesex	A	0
-Red Mist Leisure	Stratfield Turgis	A	0
 RED OAK STORES LTD	Wokingham	A	0
 Red Oaks Care Home Ltd	Mansfield	A	0
 RED OCEAN LIMITED T/A SUBWAY	Surrey	A	0
@@ -6909,7 +6896,7 @@ Redcar Baptist Church	Redcar	A	9,10
 Redcar Borough Bears Ltd	Middlesbrough	A	11
 Redcentric Solutions Ltd	Harrogate	A	0
 REDCIRCLE PEST CONTROL LIMITED	Edgware	A	0
-REDCLIFF MGT LTD	Hemel Hempstead	A	3
+Redcliff Mgt Ltd	Hemel Hempstead	A	3
 Redcliffe Hill Pharma Limited T/A Redcliffe Hill Pharmacy	Bristol	A	0
 Redcliffe Square Limited	London	A	0
 RedCloud Technologies Ltd	London	A	0,4
@@ -6962,7 +6949,7 @@ Redeemer Croydon Trust	Croydon	A	0,1,10
 Redeemer Manchester	Manchester	A	1
 Redeemer Technologies Ltd	Reading	A	0
 Redeeming Features	London	A	0
-REDEFINE LIVING LIMITED	Leicester	A	0
+REDEFINE LIVING LIMITED	Stanford Le Hope	A	0
 Redefyn Dental & Aesthetics Ltd	Plymouth	A	0
 Redemption Healthcare and Training Limited	Buckingham	A	0
 Redev AI Ltd	London	A	0
@@ -6984,7 +6971,6 @@ Redhill Islamic Centre Trust	Redhill	A	1,9,10
 Redhill Photo Centre Ltd	Surrey	A	0
 Redhill Specsavers Limited	Redhill	A	0
 Redhill Traders Limited	Redhill	A	0
-REDHOUSE CARE LIMITED t/as The RedHouse Care Home	Fareham	A	0
 REDHOUSE FARMS	Inverurie	A	0
 Redical Limited	London	A	0
 Redington Limited	London	A	0
@@ -7676,7 +7662,6 @@ Resolve Solicitors Ltd	Nelson	A	0
 RESOLVE TECH LIMITED	Brighton	A	0
 Resonance Global Ltd	London	A	0
 Resonate Group Limited	Derby	A	0
-Resonate Interiors Limited	Surbiton	A	0
 Resonates SLM Ltd	Newbury	A	0
 Resonics Ltd	London	A	0
 Resort Marketing International Limited	Witham	A	0
@@ -7754,6 +7739,7 @@ Restrata Solutions Ltd	Aberdeen	A	0
 Restronauts Inc. Limited	London	A	0
 RESTWYN LTD	Dewsbury	A	0
 Restyle Automotive Ltd	Bedford	A	0
+Restyle Systems Ltd	Bracknell	A	0
 RESU IT SOLUTIONS LTD	Cardiff	A	0
 RESUL'S FOOD & WINE LIMITED	Woodford Green	A	0
 Resultance UK Limited	London	A	0
@@ -7948,7 +7934,6 @@ Reza solicitors Ltd	London	A	0
 Reza-UK Ltd	Manchester	A	0
 Rezayat Europe Ltd	London	A	0,4
 REZIN HONAR LTD	Ilford	P	2
-Reznet Ltd	Bromsgrove	A	0
 Rezolve AI PLC	London	A	0
 RF Channel Ltd	Guildford,	A	0
 RF Corval Europe Limited	London	A	0
@@ -8143,10 +8128,8 @@ Richard Joseph Quinn LTD	London	A	0
 Richard Markland Architects Ltd	London	A	0
 Richard Murphy Architects Ltd	Edinburgh	A	0
 Richard P Chapman Ltd	London	A	0
-Richard Place Dobson Services Limited	Crawley	A	0
 Richard Tant Associates Limited	London	A	0
 Richard Truss Ltd	Irvine	A	0
-Richard Western Ltd	Framlingham	A	0
 Richard Wolf UK Ltd	London	A	0
 Richard Wood	London	A	0
 Richards Partington Architects Limited	London	A	0
@@ -8979,7 +8962,6 @@ Road Runner Trucking Ltd	London	A	0
 ROAD RUNNERS MECO LTD	Horley	A	0
 Road Tankers Armagh Ltd	Armagh	A	0
 Road Tankers Northern Ltd	Barnsley	A	0
-Road Traffic Accident Law (Scotland) LLP	Edinburgh	A	0
 Roade Pharmacy	Northampton	A	0
 Roade Service Station	Roade	A	0
 Roade Village Shop (Sole Traders)	Northampton	A	0
@@ -9621,7 +9603,7 @@ Rosiah Group Limited	London	A	0
 Rosies Bakes Ltd	Banbridge	A	0
 Rosies restaurant and takeaway	Liverpool	A	0
 Rosilink Limited	London	A	0
-ROSINANTE PROPERTY HOLDINGS LIMITED	Ilford,	A	0
+Rosinante Property Holdings Limited	Ilford	A	0
 Roslea Surgery	Preston	A	0
 Roslin Cell Therapies Limited	Edinburgh	A	0
 Roslin Dental Practice Limited	Roslin	A	0
@@ -9665,7 +9647,7 @@ Rosy Hair & Beauty	Stourbridge	A	0
 Rota Geek Limited	Horsham	A	0,4
 Rotala Plc	Tividale	A	0
 Rotamac EPC Energy Solutions Limited	Robertsbridge	A	0
-Rotamat Limited trading as Huber Technology	Chippenham,	A	0
+Rotamat Limited t/a Huber Technology	Chippenham	A	0
 Rotamol Ltd	Harrow	A	0
 Rotary Watches Limited	Rayleigh	A	0
 Rothamsted Research	Harpenden	A	0,9,12
@@ -9681,7 +9663,6 @@ ROTHERHAM UNITED FOOTBALL CLUB (RUFC) LIMITED	Rotherham	A	11
 Rotherwood Healthcare (Colwall) Limited	Malvern	A	0
 Rotherwood Healthcare (Dorset House) Ltd	Droitwich	A	0
 Rotherwood Healthcare (Hampton Grange) Limited	Hereford	A	0
-Rotherwood Healthcare (Lynhales Hall) Limited	Kington	A	0
 Rotherwood Healthcare (Roden Hall) Ltd	Telford	A	0
 Rotherwood Healthcare (St Georges Park) Limited	Telford	A	0
 Rothesay Pensions Management Limited	London	A	0
@@ -10525,7 +10506,6 @@ S A R I Consulting Limited	London	A	0
 S A RAHMAN CONSULTING LTD	Slough	A	0
 S K Motors Reading Limited	Reading	A	0
 S K RETAILERS LTD T/A PWLL Stores	Llanelli	A	0
-S L RAINBOW HOLDINGS UK PVT LTD	Workingham	A	0
 S N S B Ltd t/a Roop Cottage Nursing and Residential Home	West Yorkshire	A	0
 S R (Aberdeen) Ltd	Aberdeen	A	0
 S R (Rosemount) LTD	Aberdeen	A	0
@@ -11017,7 +10997,6 @@ Spice of Rye Limited/TA Mahdi Lounge	Rye	A	0
 SPICE RESTAURANT & TAKEAWAY(WEDNESBURY) LTD	Wednesbury	A	0
 Spice Route Leicester Ltd	Leicester	A	0
 Spice Valley Bar & Restaurant Ltd	Horwich	A	0
-SPICECREST LIMITED T/A ELAICHI RESTAURANT	Oxfordshire	A	0
 Spices & Rices Ltd	Batley	A	0
 Spicy City Restaurant Ltd	Manchester	A	0
 Spicy Knights 2 Ltd T/A Doi Intanon Thai Restaurant	Ambleside	A	0
@@ -11053,6 +11032,7 @@ Sri Valli Retail Ltd	Tamworth	A	0
 Sriram Restaurants Ltd	Maidstone	A	0
 SRISHTI - Nina Rajarani Dance Creations	Hatch End	A	0,3
 Sritharan Rajagopal	Datchet	A	0
+SRJ Retail Hastings Ltd	St Leonards on Sea	A	0
 SRP Retail Store ltd T/A Saver Express	Droitwich	A	0
 SRS RESTAURANTS LTD	sale, Cheshire	A	0
 SRSS Retail Limited T/A M&R Food & Liquor	Harrow	A	0
@@ -11239,7 +11219,6 @@ SUTTON ASSOCIATES LTD T/A RAYS CHEMIST	Mitcham	A	0
 Sutton Road Golden Cod	Doncaster	A	0
 Suvam Retail Ltd	Kirkcaldy	A	0
 SUWA RETAIL LTD	Essex	A	0
-Suzanna Rosenthal Productions Limited	London	A	3
 SV Retail Limited	Harrow	A	0
 SVA UK RETAIL LTD	Great Yarmouth	A	0
 SVN Retail Limited	Scarborough	A	0
@@ -11510,7 +11489,6 @@ The Legends Indian Restaurant	Alloa	A	0
 The Limes Residential Care Home	Bembridge	A	0
 THE LIMES RETIREMENT HOME LTD	Suffolk	A	0
 The Lincoln Road Chapel	Enfield	A	1
-The Little Ripley Day Nurseries Ltd	Birmingham	A	0
 The Liverpool Recruitment Company (UK) Ltd	Liverpool	A	0
 The Living Room Church	Wallyford	A	1
 THE LORD REIGNETH GOSPEL CHURCH LTD	London	A	1
@@ -11537,7 +11515,6 @@ THE OLD BOATYARD RESTAURANT LIMITED	Arbroath	A	0
 The Old Farm House Residential Home t/as OLD FARM HOUSE CARE LIMITED	Kent	A	0
 The Old Rectory	Sturminster Newton,	A	0
 The Old Rectory (Ewhurst) Co. Limited	Ewhurst, Cranleigh	A	0
-THE OLD RECTORY FRADSWELL LTD	Fradswell	A	0
 The Old Rectory Grappenhall Ltd	Warrington	A	0
 The Old Rectory Nursing Home	Doncaster	A	0
 The Old Rectory Retirement Home	Canterbury	A	0
@@ -11580,7 +11557,6 @@ The Raj Restaurant 1991 Ltd	Kettering	A	0
 The Raj Restaurant Ltd	Barton-Upon-Humber	A	0
 THE RAJ TAKEAWAY LTD T/A THE RAJ	Saint Helens	A	0
 THE RAJDOOT ENTERPRISES LIMITED	Bradford	A	0
-The Ralph Veterinary Referral Centre Plc	Marlow	A	0
 THE RAMAKRISHNA VEDANTA CENTRE	Bourne End	A	1
 The Ramgarhia Board, Leeds	Leeds	A	0,1,9,10
 The Ramp	Manchester	A	0,1,9,10
@@ -11663,6 +11639,7 @@ The Redeemed Christian Church of God - Winners' Way Loughton	Erith	A	0,1,9
 The Redeemed Christian Church of God Christ Chapel For All Nations	London	A	10
 The Redeemed Christian Church of God City of Victory	London	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD COVENANT RESTORATION ASSEMBLY PECKHAM	London	A	1
+THE REDEEMED CHRISTIAN CHURCH OF GOD FAITH ASSEMBLY.	London	A	0,1
 The Redeemed Christian Church of God His Glory Pavilion	London	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD JESUS ASSEMBLY	London	A	1,10
 THE REDEEMED CHRISTIAN CHURCH OF GOD KINGDOM LIFE ASSEMBLY BRIGHTON	Brighton	A	1,9,10
@@ -11978,8 +11955,10 @@ TRNC LONDON REPRESENTATIVE OFFICE	London	A	0,4
 Troia (UK) Restaurants	London	A	0
 True Refrigeration UK Limited	Rotherham	A	0,4
 TRUELANCE RECRUITMENT LTD	Leeds	A	0
+TS Enterprises Group Limited T/As The Real Pizza Company Wigston	Wigston	A	0
 TSA Homecare Ltd t/a Right at Home Hemel Hempstead	Hemel Hempstead	A	0
 TSA RETAIL LIMITED T/A Lucky Star News	Birmingham	A	0
+TSA Riley infrastructure Limited	Manchester	A	0
 TSA Riley Limited	London	A	0,4
 TSE Restaurants Limited T/A Xi'an Oxford	Oxford	A	0
 TSKD RETAIL LTD	Swansea	A	0

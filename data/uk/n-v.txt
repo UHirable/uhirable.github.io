@@ -249,7 +249,6 @@ Birkdale Village Care Home	Southport	A	0
 Birmingham Audio Visual LTD.	Birmingham	A	0,3
 Birmingham Buddhist Vihara Trust	Birmingham	A	9,10
 Birmingham Central Ventures Ltd	Birmingham	A	0
-Bishop Auckland Visionplus	Fareham	A	0
 Bishops Stortford Veterinary Hospital Limited	Bishops Stortford	A	0
 Bishops Stortford Visionplus t/a Specsavers Limited	Bishops Stortford	A	0
 Bishopton Veterinary Group Ltd (BVGC Ltd)	Ripon	A	0
@@ -342,10 +341,9 @@ CARDIFF & VALE CARING 4 U LIMITED	Barry	A	0
 Cardiff and Vale College	Cardiff	A	0
 Cardiff and Vale University Health Board	Cardiff	A	0
 Cardiff Visionplus Limited t/a Specsavers	Cardiff	A	0
-Care for Veterans	Worthing	A	0
 CARE VISION CMS UK LTD	Bromley	A	0
 Carlisle Visionplus Ltd t/a Specsavers	Carlisle	A	0
-CASA BAMBOO LTD T/a Pho Le Vietnamese Restaurant	Leicester	A	0
+Casa Bamboo Ltd T/A Pho Le Vietnamese Restaurant	Leicester	A	0
 Castell Ventures Limited	Ewloe	A	0
 Castle Villas Limited	Halifax	A	0
 CAUSEWAY COAST VINEYARD	Coleraine	A	10
@@ -442,7 +440,6 @@ Cosmos Video Limited	London	A	0
 Cot Valley Collective Limited	St Just	A	0
 Coventry Shri Sidhi Vinayagar Devasthanam	Coventry	A	1,10
 Cowslip Valley Farms Ltd	Ipswich	A	0
-Craft and Jam Venues Limited	Shifnal	A	0
 Craigdale Care Limited T/A The Old Vicarage Residential Home	Frampton-on-Severn	A	0
 Crane Venture Partners LLP	London	A	0
 Creative Video Production	Brentford	A	0
@@ -714,7 +711,6 @@ GetVolter Ltd T/A Volter	London	A	0
 Ghenos Vineyard Estates Limited	Shrewsbury	A	0
 Gibraltar Care Village	Monmouth	A	0
 Gilbarco Veeder-Root Ltd	Basildon	A	0,4
-Gilford Van Hire Limited	Portadown	A	0
 GILL & VIRK COURIER LTD	Hounslow	A	0
 GKL VENTURES LTD	High Wycombe	A	0
 Glasgow Forge Visionplus Ltd t/a Specsavers	Glasgow	A	0
@@ -759,6 +755,7 @@ GREEN VALLEY ACADEMY LTD	Ilford	A	0
 Green Valley Care Limited	Pontypool	A	0
 Green Valleys Health	Bristol	A	0
 Green Veterinary Practice LTD	Sheffield	A	0
+Green Voltage Ltd	Ascot	A	0
 Greenfield view ltd	Leicester	A	0
 Greenmount Veterinary Clinic Limited	Portadown	A	0
 Greenwood And Brown Veterinary Clinics Ltd	Pontefract	A	0
@@ -861,7 +858,6 @@ HOLLY POINT LTD T/A INDIA VILLAGE TANDOORI	Sandwich	A	0
 Holme Veterinary Centre	Holmfirth	A	0
 Home Visiting Physios Ltd	Canterbury	A	0
 Honddu Veterinary Practice	Brecon	A	0
-Hook Norton Veterinary Group LLP	Hook Norton	A	0
 Hop and Vine Ltd	Telford	A	0
 Hope Valley Care Home Ltd	Glossop	A	0
 Hope Veterinary Surgery	Stoke-on-Trent	A	0
@@ -1010,7 +1006,6 @@ KIN VET COMMUNITY HOLDINGS LIMITED	Chapel Street	A	0
 King Edward VI Academy Trust Birmingham	Birmingham	A	0
 King Edward VI School	Southampton	A	0
 KING EDWARD VI SCHOOL	Stratford-Upon-Avon	A	0
-King Edward VI School Lichfield	Lichfield	A	9
 Kinghams Auctioneers and Valuers Ltd	Moreton in Marsh	A	0
 Kingreen Veg Limited	Slough	A	0
 Kingsheath Vision Plus Ltd - Specsavers Opticians Kingsheath	Kingsheath	A	0
@@ -1512,7 +1507,7 @@ Ponnampalam Pamarajah T/A Knockholt Village Stores	Knockholt	A	0
 Pontypridd Visionplus Limited t/a Specsavers	Pontypridd	A	0
 Poole Resourcing Ltd, trading as Verrus	Leeds	A	0
 Poole Vision Plus Limited T/A Specsavers	Poole	A	0
-Port Solent Valeting Centre Ltd	Portsmouth	A	0
+Port Solent Valeting Centre Ltd	Southsea	A	0
 Port Vale Football Club Ltd	Stoke-on-Trent	A	11
 Portable Venues Group Ltd (T/A Smart Space Instant Buildings)	Tamworth	A	0
 Posh Virtual Receptionists UK Limited	Reading	A	0,4
@@ -2028,7 +2023,6 @@ The One Verse Limited T/A Zzetta	London	A	0
 THE PAROCHIAL CHURCH COUNCIL OF THE ECCLESIASTICAL PARISH OF GLEADLESS VALLEY	Sheffield	A	1
 The People's Vet Limited	Newport	A	0
 The Pet Vet	Leeds	A	0
-The Ralph Veterinary Referral Centre Plc	Marlow	A	0
 THE RAMAKRISHNA VEDANTA CENTRE	Bourne End	A	1
 The Real Good Dental Company Limited T/A Viceroy Street Dental Practice	Kirkcaldy	A	0
 The Redeemed Christian Church of God City of Victory	London	A	1
@@ -2351,7 +2345,6 @@ VAKT Global Limited	London	A	0
 VAL KAR LTD	Brentwood	A	0
 Val's News Agents & Off Licence	Preston	A	0
 Val's Thai	Enfield	A	0
-Vala Capital Limited	London	A	0
 VALAMIS LEARNING UK LIMITED	Daventry	A	0
 Valammah ltd T/A Dosa & chutney	Nottingham	A	0
 Valarian Technologies Limited	London	A	0
@@ -2370,7 +2363,6 @@ Vale Lab Ltd	Twickenham	A	0
 vale lodge care home	Plymouth	A	0
 Vale Medical Centre	London	A	0
 Vale Mill (Rochdale) Ltd	Rochdale	A	0
-Vale Of Glamorgan Brewery	Barry	A	0
 Vale of Glamorgan Council	Barry	A	0
 Vale of Glamorgan Eats Ltd	Cardiff	A	0
 Vale Of Glamorgan Hotel Limited	Pontyclun	A	0
@@ -2444,7 +2436,6 @@ Valley Moon Consultant Ltd	London	A	0
 VALLEY NEST GLOBAL RESOURCES LIMITED	West Bromwich	A	0
 Valley News	Caterham	A	0
 VALLEY VALLEY LTD T/A BALLINGDON VALLEY	Sudbury	A	0
-VALLEYS SPICE LTD	Ebbw Vale	A	0
 VALLEYS SPORTS LTD	Pontypridd	A	0
 VALLEYSPICE 24 LIMITED	Corwen, Wales	A	0
 VALLI FORECOURTS LTD	Dewsbury	A	0
@@ -2539,7 +2530,6 @@ VAN REPAIR SERVICES LTD	Tilbury	A	0
 Van Zyl & De Villiers Limited	St. Albans	A	0
 VANABILITY LTD	Stoke-On-Trent	A	0
 VANARA LTD	Croydon	A	3
-Vanbrugh Physiotherapy Ltd	Greenwich	A	0
 Vanda's Kitchen	London	A	0
 Vandana Technologies Pvt Ltd	Staines upon Thames	A	0
 Vandas Ventures Limited	London	A	0
@@ -2557,7 +2547,6 @@ Vangoo Ltd	Bristol	A	0
 VANGUARD BUILDING COMPLIANCE LIMITED	Solihull	A	0
 Vanguard Dental Holdings LTD	Glasgow	A	0
 Vanguard Direct (Bham) Ltd	Birmingham	A	0
-Vanguard Engineers Ltd	Leeds	A	0
 VANGUARD FOUNDRY LIMITED	Stourbridge	A	0
 Vanguard Healthcare Solutions Ltd	Gloucester	A	0,4
 Vanguard Investments UK Ltd	London	A	0,4
@@ -2829,7 +2818,6 @@ VEDA Associates Ltd	London	A	0
 Veda Convenience Store	Llanelli	A	0
 Veda Hospitality Ltd	Harrow	A	0
 Veda IT Solutions Limited	Northampton	A	0
-Veda NFP Consulting LTD	London	A	0
 Vedansh Ltd	Harrow	A	0
 Vedant Network Solutions Ltd	Wimbledon	A	0
 Vedanta Ltd	London	A	0
@@ -3187,6 +3175,7 @@ Vertical Advantage Limited	London	A	0
 Vertical Aerospace Group Ltd	Bristol	A	0,4,8
 Vertical Dot Ltd	Slough	A	0
 Vertical Integration Architects (V.I.A) Ltd	London	A	0
+Vertical Labs Limited	London	A	0
 Vertical Pharma Resources Ltd T/A IPS Pharma	West Molesey	A	0
 VERTICAL9 LIMITED	London	A	0
 Vertice Technology Ltd	London	A	0,4
@@ -3222,7 +3211,6 @@ VESOFT SERVICES LIMITED	Bradford	A	0
 Veson Nautical Limited	London	A	0,4
 Vesper Infrastructure Advisory Limited	London	A	0
 Vesper Software Ltd	London	A	0
-Vessconn Maritime Ltd	London	A	0
 Vessel 1 Ltd t/a Jonathan Wong Architect	London	A	0
 VesselsValue Limited	London	A	0
 Vesta Consulting Limited	Birmingham	A	0
@@ -3767,7 +3755,6 @@ VIRTUAL BECAUSE LTD	London	A	0
 Virtual Class Ltd trading as Third Space Learning	London	A	0
 Virtual Data Centre Services Ltd	Leeds	A	0
 VIRTUAL EARTH CONSULTANCY LIMITED	London	A	0
-Virtual Foods Ltd	Leamington Spa	A	0
 Virtual Human Resources LTD	London	A	0
 Virtual Operations UK	London	A	0
 Virtual Programming Limited	Newport Pagnell	A	0
@@ -3830,7 +3817,6 @@ VISHAL NEWS	Reading	A	0
 Vishalkumar Patel Ltd T/A VS Wines	Rainham	A	0
 Vishay Ltd	Sunderland	A	0,4
 Vishay Newport Limited	Newport	A	0
-VISHNU FOOD AND WINE LTD	Newcastle Upon Tyne	A	0
 Vishnuvy Services Ltd	London	A	0
 Vishomil Limited	Oldham	B	0
 Vishram Nautam Patel	Manchester	A	0
@@ -3871,6 +3857,7 @@ VISION MODULAR SYSTEMS UK LIMITED	Bedford	A	0
 Vision Norfolk	Norwich	A	0
 Vision Old Field Equipment Limited	Morden	A	0
 VISION PACK LTD	Sheffield	A	0
+Vision Photography Uk Ltd	Oldham	A	0
 VISION PLUSREAL ESTATE & HOUSING LTD	Birmingham	A	0
 Vision Pro Software Limited	Nottingham	A	0
 VISION RIDGE PARTNERS UK LLP	London	A	0,4
@@ -4091,7 +4078,6 @@ VIX TECHNOLOGY UK LIMITED	Cambridge	A	0,4
 Vixen CNC Limited	Caernarfon	A	0
 VIXEN INTERNATIONAL TRADING AND CONTRACTING LTD	Liverpool	A	0
 Vixen Security Services Ltd	Liverpool	A	0
-Vixon Limited	Bristol	A	0
 Viya Beauty Ltd	Sutton	A	0
 Viyash Ltd T/A Esso Fuel Station	Biggleswade, Bedfordshire	A	0
 VIZE4UK LIMITED	London	A	0
@@ -4428,7 +4414,6 @@ VS Food & Wine	Luton	A	0
 VS FOOD AND WINE	Luton	A	0
 VS One Group Limited	Smethwick	A	0
 VS Restaurant Ltd t/a Masala Twist	Helensburgh	A	0
-VS SINGH FOODS LIMITED	Derby	A	0
 VS Wine Limited	Caldicot	A	0
 VS2 Networks Limited	Slough	A	0
 VS5 LIMITED	Leicester	A	0
@@ -4596,7 +4581,6 @@ Wiloks African Village Ltd	Nottingham	A	0
 Wilson Vale Catering Management Limited	Ashby de la Zouch	A	0
 Wimbledon Village Surgery	London	A	0
 Windlesham Village Vets Limited	Windlesham	A	0
-Windrush Valley School	Oxfordshire	A	0
 Winter Molyneux and Vallis	Oxford	A	0
 WISE WAVE VENTURES LTD	Chertsey	A	0
 Wisely Ventures Ltd	Chichester	A	0

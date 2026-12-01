@@ -182,6 +182,7 @@
 3D People Limited	London	A	0
 3DC Ltd	London	A	0
 3DCP ACADEMY LIMITED	London	A	2
+3DMA Technologies Limited	London, England	A	0
 3dMD Technologies Limited	London	A	0,4
 3DReid Limited	London	A	0
 3Forge UK LTD	London	A	0,4
@@ -369,7 +370,6 @@ A Hunt and Co City Ltd	London	A	0
 A INTERIORS LIMITED	London	A	0
 A is for Architecture Ltd	London	A	0
 A J Digital Management Ltd	London	A	0
-A J Jones & Co Legal Services Ltd	London	A	0
 A K GROCER & HALAL MEAT LIMITED	London	A	0
 A KHALIK PROPERTIES LIMITED	London	A	0
 A Kola Construction Ltd	London	A	0
@@ -885,7 +885,6 @@ ACIBADEM	London	A	0
 Acier Global Ltd	London	A	0
 Acierta UK LTD	London	A	0
 Acinfo Limited	London	A	0
-Acker U.K. Ltd.	London	A	0
 Ackroyd Legal (London) LLP	London	A	0
 Ackroyd Lowrie Limited	London	A	0
 ACLAS Technics Ltd	Livingston	A	0
@@ -950,7 +949,6 @@ Active Training Team Ltd	London	A	0
 Active Webdezign Ltd	London	A	0
 ActiveDocs UK Limited	London	A	0,4
 ActiveFence Limited	London	A	0
-ActiveIS Limited	London	A	0
 activeMind.legal UK Ltd.	London	A	0
 ActiveViam Ltd	London	A	0,4
 ACTIVTRADES	London	A	0
@@ -1224,7 +1222,6 @@ Aegis UK - Recruiting and Consulting Ltd	London	A	0,4
 AEGON UK PLC	London	A	0,4
 Aeguana Ltd	London	A	0
 Aegys Smart Care Ltd	London	A	0
-AEI Music Limited	London	A	0
 AELML Limited	London	A	0
 AEO-UK Limited	London	A	0
 Aeon Capital Investments Ltd	London	A	0
@@ -1240,7 +1237,6 @@ Aermont Capital LLP	London	A	0,4
 Aeroelasticity & Nonlinear Analyses Specialists LTD	London	A	0
 Aerogen Lifesciences UK Ltd	London	A	0
 Aerolinks Travel Limited	London	A	0
-Aeron Branding Limited	London	A	0
 Aeron Vets Ltd	Lampeter	A	0
 Aeroservices Ltd	Leeds	A	0
 Aerospace Technology Institute	London	A	0
@@ -1488,7 +1484,6 @@ AIO LONDON LTD	London	A	0
 AIO Partners Ltd	Leicester	A	0
 AIODistribution Ltd	London	A	0
 Aioi Nissay Dowa Insurance Management Limited	London	A	0,4
-Aiolos Bio Limited	London	A	0
 Aion Silicon Ltd	London	A	0,4
 Aionex Technologies Ltd	London	A	0
 AIP Management P/S	London	A	0,4
@@ -1539,6 +1534,7 @@ Aisha Catering Ltd	Leeds	A	0
 Aisle 8 Limited	London	A	0
 Aisy Ltd	London	A	0
 AIT TECH LIMITED	London	A	0
+AIUK Services Limited	London	A	0
 Aival (trading name)	London	A	0
 AIWAKEN LTD	London	A	0
 AIYUB OMELETTE LTD	London	A	0
@@ -1767,7 +1763,6 @@ Albourne Partners Limited	London	A	0,4
 ALBR CAPITAL LTD	London	A	0
 Alby's Bakery Ltd	London	A	0
 Alcatel Submarine Networks UK Ltd	London	A	0,4,7
-Alcemi Services Limited	London	A	0
 Alchemis Holdings Ltd	London	A	0
 Alchemmy Consulting Ltd	London	A	0
 Alchemy Exchange Ltd	London	A	0
@@ -1935,7 +1930,7 @@ All In One Builders England Ltd	London	A	0
 ALL IN ONE EXPRESS	Liverpool	A	0
 ALL IN ONE LIVERPOOL LTD	Liverpool	A	0
 ALL IN ONE PLACE LTD	London	A	0
-All Market Europe Limited	London	A	0
+All Market Europe Limited	London	A	0,4
 All Nations Christian College	London	A	9,10
 All Nippon Airways Co Ltd	London	A	0,4
 All Of Us Here Ltd	London	A	3
@@ -2073,6 +2068,7 @@ Alpha FX Limited	London	A	0,4
 Alpha Initiatives Ltd	London	A	0
 Alpha International	London	A	0,9,10
 ALPHA LOUNGE RESTAURANT AND BAR LIMITED	London	A	0
+Alpha Machines Limited	London	A	0
 Alpha Net IT Limited	Livingstone	A	0
 ALPHA NEWS LIMITED	Leigh	A	0
 Alpha Nursery Greenwich Limited	London	A	0
@@ -2299,7 +2295,6 @@ Amelia's House Limited	London	A	0
 Amena Cars Limited	London	A	0
 Amer Superfresh Limited	London	A	0
 AMEREIDA LTD	London	A	0
-Ameresco Limited	Leeds	A	0
 America's Growth Capital Europe LLP	London	A	0,4
 American Candy House UK Limited	London	A	0
 AMERICAN CANDY'S & SODA LTD	Leicester	A	0
@@ -2569,7 +2564,6 @@ Anika Fruit & Veg Ltd	London	A	0
 ANIKCHEM LIMITED	London	A	0
 Anikin Ltd T/A Katkin	London	A	0
 Animal Equality	London	A	0
-Animal Think Tank	Lancaster	A	0
 Animoca Brands UK Limited	London	A	0
 Animore Limited	London	A	0,4
 ANISEED BAR & INDIAN RESTAURANT	London	A	0
@@ -2638,7 +2632,6 @@ Anthem Schools Trust	London	A	0
 Anthemis (UK) Limited	London	A	0,4
 Anthesis (UK) Limited	London	A	0,4
 ANTHOLOGY THEATRE PRODUCTIONS LIMITED	London	A	3
-Anthomania Ltd t/a Untitled Flowers	London	A	0
 Anthonisz Neville LLP	London	A	0
 Anthony Croft Ezekiel Ltd	London	A	0
 Anthony Day Associates Limited T/A ADA|06	Lutterworth	A	0
@@ -2744,6 +2737,7 @@ Aphex Software Limited	London	A	0
 Aphuranto Limited	Leicestershire	A	0
 Api Avi Store	London	A	0
 API Foilmakers	Livingston	A	4
+Apian Limited	London	A	0
 Apis Partners (Group) UK Limited	London	A	0
 APJ Juweller UK Ltd T/As Silver Ocean	London	A	0
 APL EUROPE (UK) LTD.	London	A	0,2
@@ -3074,6 +3068,7 @@ ARIEL RE MANAGEMENT SERVICES LIMITED	London	A	0
 Arieli & Company Limited	London	A	0
 ARIES GLOBAL SOFTWARE HOLDING LIMITED	London	A	0
 Arif Malida Ltd	London	A	0
+Arife UK Limited	London	A	0,4
 ARIMAS LTD	London	A	0
 Arimon Ltd T/A Digilytics	London	A	0,4
 Arin Power Limited	London	A	0
@@ -3156,9 +3151,7 @@ Arnold & Porter Kaye Scholer (UK) LLP	London	A	0,4
 Arnot St. Mary CofE Primary School	Liverpool	A	0
 Arohana Food and Wine Ltd	London	A	0
 AROKI & SON LIMITED	London	A	0
-Aroma Care People Ltd	Lutterworth	A	0
 Aroma Cocepts Ltd	Leicester	A	0
-AROMA TANDOORI LTD	London	A	0
 Aromaria UK LTD	London	A	0
 Arome Central Ltd	London	A	0
 Arondite Ltd	London	A	0
@@ -3196,7 +3189,6 @@ ARSS PROPERTIES LTD	London	A	0
 Art & Assembly Ltd.	London	A	0
 Art Africa Ltd	London	A	0
 Art And Industry Ltd	London	A	3
-ART AND SCIENCE UK LIMITED	London	A	0
 Art Credit LTD	London	A	0
 ART EVENTS AND MEDIA LTD	London	A	0,3
 Art Gazette Global Limited	London	A	0
@@ -3220,7 +3212,6 @@ ARTECO LIMITED	London	A	0
 Artefact UK LTD	London	A	0,4
 Artel Scaffolding Limited	London	A	0
 Artelia Projects UK Limited	London	A	0,4,7
-Artellite Ltd	London	A	0
 Artemest UK Limited	London	A	4
 Artemis Beauty Ltd	London	A	0
 Artemis Consultants Limited	Litlington	A	0
@@ -4078,7 +4069,6 @@ AYASH GLOBAL CONSULTANCY LIMITED	London	A	0
 Aybola Software and Technology Ltd	London	A	0
 Aychefs Consultancy Services Ltd	London	A	0
 Aydan Smith Accountancy Ltd	London	A	0
-AYDAWINES LTD	London	A	0
 AYES CONSULTING UK Ltd	London	A	0,4
 AYKAR PROPERTY INVESTMENTS LTD	London	A	0
 AYKO Digital Limited t/a AYKO	Leeds	A	0
@@ -4473,7 +4463,6 @@ Barclays Bank UK PLC	London	A	0,4
 Barclays Execution Services Limited	London	A	0,4,7
 BARCODE DESIGN LIMITED	Leicester	A	0
 Barcode Food Ltd	Leicester	A	0
-Bardakhanova Champkins Limited	Lewes	A	0
 BARDNEY LA BOULANGERE LIMITED	Lincoln	A	0
 BARE SKYN AESTHETICS LTD	London	A	0
 Baresquare LTD	London	A	0
@@ -5181,7 +5170,6 @@ Billigence Europe Limited	London	A	0
 BILLINGBEAR PROPERTY MANAGEMENT LIMITED	London	A	0
 BILLINGSGATE FRESH FISH LTD	London	A	0
 Billion Dollar Boy Limited	London	A	0
-Billion Global Chase Ltd	London	A	0
 Billon Financial Ltd	London	A	0,4
 Billups Limited	London	A	0
 Billy Basin Ltd	London	A	0
@@ -5770,7 +5758,6 @@ BOOKING.COM LIMITED	London	A	0,4
 Bookmark Content Limited	London	A	0,4
 Books2Door Limited	Leicester	A	0
 Bookshoppe Limited	London	A	4
-BookTrust	Leeds	A	0
 BOOMA RESTAURANTS LIMITED	London	A	0
 Boomer Industries Ltd.	Lisburn	A	0
 Boomerang I-Comms Limited	London	A	0
@@ -6060,7 +6047,6 @@ BRG INFOTECH LIMITED	London	A	0
 Brian Hunter Limited	Limavady	A	0
 Briarmeads Dental Practice	Leicester	A	0
 Brick & Leaf Limited	London	A	0
-Brick Hill Estates Limited	Leighton Buzzard	A	0
 Brick Lane Bikes Limited	London	A	0
 Brick Lane Chai Ltd	Leicester	A	0
 BRICK LANE MUSLIM FUNERAL SERVICES LIMITED	London	A	0
@@ -6106,7 +6092,6 @@ Brigade cricket Club	Londonderry	A	11
 Briggs Automotive Company (BAC) Ltd	Liverpool	A	0
 Brigham Young University Limited	London	A	0,4
 Bright Almond Care Ltd	Leicester	A	0
-Bright Blue Campaign	London	A	0
 Bright Child (Hornsey) Ltd	London	A	0
 Bright Clean Limited	Leicester	A	0
 BRIGHT COURTYARD LONDON LIMITED	London	A	0,4
@@ -6167,7 +6152,7 @@ BRIT SECURITY AND FACILITIES MANAGEMENT LTD	London	A	0
 Brit Shopfitters Limited	London	A	0
 Brit Solicitors Ltd	London	A	0
 Britannia Bud Company Limited	London	A	0
-BRITANNIA BUSINESS CONSULTING LIMITED	London	A	0
+Britannia Business Consulting Limited	London	A	0
 Britannia Cloud Ltd	London	A	0
 Britannia Education Trust	London	A	0
 Britannia Fast Food Liverpool	Liverpool	A	0
@@ -6212,7 +6197,6 @@ British Red Cross	London	A	0,9
 British Retail Consortium	London	A	0
 British Rowing Limited	London	A	11
 British Shooting Limited	London	A	11
-British Society for Rheumatology	London	A	0
 British Standards Institution	London	A	0,4
 British Swimming Limited	Loughborough	A	11
 British Triathlon Federation	Loughborough	A	11
@@ -6271,7 +6255,6 @@ Bronzemarch Trading Limited T/A Hare and Tortoise	London	A	0
 Bronzewood Construction Limited	London	A	0
 Brook Green Supply Limited	London	A	0
 Brook House Guernsey Ltd	London	A	0
-Brook Street	Luton	A	0
 Brook Street Planning Ltd	London	A	0
 Brook's	London	A	0
 Brookemead Associates Ltd	London	A	0,3
@@ -6387,6 +6370,7 @@ BUBBLEWRAP UK LIMITED	London	A	0
 Bucci Industries UK Limited	London	A	0,4
 Bucherer UK Limited	London	A	0,4
 Buck Consultants Limited	London	A	0
+Buck Design London Ltd	London	A	0,4
 Buckingham Dry Cleaners Ltd	London	A	0
 BUCKLAND REST HOMES LTD T/A GREENBANKS CARE HOME	Liphook,	A	0
 Buckleigh of London	London	A	0
@@ -6628,7 +6612,6 @@ C N FOODS DISTRIBUTORS LIMITED	London	A	0
 C PROJECT LDN LTD T/A COCOTTE	London	A	0
 C Sense 24 Limited	Livingston	A	0
 C SQUARED NETWORKS LTD	London	A	0
-C the Signs Limited	London	A	0
 C&C Restaurant Management Services Limited	London	A	0
 C&D FURNITURE LTD	London	A	0
 C&D METALWORKS (UK) LIMITED	London	A	0
@@ -6877,7 +6860,7 @@ Canteen Asia Ltd T/A Candy Cafe	London	A	0
 Cantifix Limited	London	A	0
 Cantillon Capital Ltd	London	A	0,4
 Cantinetta Antinori	London	A	0
-CANTON ELEMENT LIMITED	London	A	0
+Canton Element Limited	London	A	0
 Cantor Set Ltd	London	A	0
 Cantourage Holdings Ltd	London	A	0
 Canuck Capital Limited	London	A	0,4
@@ -7112,6 +7095,7 @@ Carisbrooke Dental Leicester Limited	Leicester	A	0
 Carl Bignell Ltd	London	A	0
 Carl Kostyal Limited	London	A	0
 Carl Turner Architect's TA/ Turner Works	London	A	0
+Carl Turner Architects Limited	London	A	0
 CARLA CLEANING LIMITED	London	A	0
 Carlex Trading LLP	London	A	0
 CARLISLE DESIGN STUDIO LIMITED	London	A	0
@@ -7169,7 +7153,7 @@ CarverHaggard	London	A	0
 carwow Ltd.	London	A	0
 CARZ4LESS LTD	London	A	0
 Casa AmaCord Ltd	London	A	0
-CASA BAMBOO LTD T/a Pho Le Vietnamese Restaurant	Leicester	A	0
+Casa Bamboo Ltd T/A Pho Le Vietnamese Restaurant	Leicester	A	0
 Casa Bella Developments Ltd	London	A	0
 CASA Care Limited	Leamington Spa	A	0
 Casa Cruz London Limited	London	A	0
@@ -7397,7 +7381,6 @@ CEMP UK	London	A	0,2,4
 CEMPLICITY UK LIMITED	London	A	0,4
 CEN-ESG Limited	London	A	0
 Cenex (Centre of Excellence for Low Carbon and Fuel Cell Technologies)	Loughborough	A	0
-Ceniarth (UK) Ltd	London	A	0,4
 CENTALION UK LIMITED	London	A	0,4
 Centaur Media plc	London	A	0
 Centaur Robotics Limited	London	A	0
@@ -7779,12 +7762,11 @@ CHEMSTAR LIMITED TRADING AS AUDLEY PHARMACY	London	A	0
 ChemTrust	London	A	0
 CHENAB HALAL MEAT & FOOD CENTRE LIMITED	London	A	0
 Chenavari Financial Group Ltd	London	A	0,4
-CHENDHUR INFOTECH LTD	London	A	0
+Chendhur Infotech Ltd	London	A	0
 CHENG INTERNATIONAL CO LIMITED	London	A	0
 Cheniere Marketing Ltd	London	A	0,4
 CHENNAI STORE UK LIMITED	London	A	0
 CHEONG'S HOLDING LIMITED	London	A	0
-CHEONGDAM LTD	London	A	0
 CHEPSTOW SEASON LTD	London	A	0
 Cheq Technologies (UK) Limited	London	A	0
 Chera Food Company Limited T/A Anand Sweets	Leeds	A	0
@@ -8313,7 +8295,6 @@ Claudia Sebire Limited	London	A	0
 Clay Labs UK Ltd	London	A	0,4
 Claystation Ltd	London	A	0
 Claytex Services Limited	Leamington Spa	A	0
-Claywood Construction Ltd	Leeds	A	0
 CLdN RoRo Ltd	London	A	0
 CLEAN & FRESH SERVICES LTD	Lichfield	A	0
 Clean Air Fund	London	A	0
@@ -8627,7 +8608,7 @@ Cognita Consultancy Limited	London	A	0
 Cognita Limited	London	A	0
 Cognita Schools Limited	London	A	0
 COGNITECH SERVICES LIMITED	London	A	0
-Cognithan Ltd	London	A	0
+COGNITHAN LTD	London	A	0
 Cognitio Insights Ltd	London	A	0
 COGNITIONHUB.COM LTD	London	A	0
 Cognito Europe Limited	London	A	0
@@ -8732,6 +8713,7 @@ COMFORTABLE CARE LTD	London	A	0
 Comforting Healthcare Ltd	Leeds	A	0
 COMFOTEL HOTELS LLP	London	A	0
 COMFY HOME PROPERTIES LTD	Leicester	A	0
+Comgest Asset Management International Limited	London	A	0
 CoMind Technologies Limited	London	A	0
 comit Financial Systems UK Limited	London	A	0
 ComityHearts Care Services	Leeds	A	0
@@ -8973,7 +8955,6 @@ Construct Enterprises Ltd	London	A	0
 Construct London Limited	London	A	0
 CONSTRUCTION 5 LTD.	Leicester	A	0
 Construction and Letting Limited	London	A	0
-Construction Helpline Ltd	London	A	0
 Construction Industry Trust for Youth	London	A	0
 Construction Link Limited	London	A	0
 Construction Logistics Group Ltd	London	A	0
@@ -9245,7 +9226,6 @@ Courtney Smith Solicitors LLP	London	A	0
 Cousins & Cousins Ltd	London	A	0
 Covalense Global UK Private Limited	London	A	0
 Covalis Capital LLP	London	A	0
-Covarius Technology Limited	London	A	0
 Covecta LTD	London	A	0
 Covent Garden Dragon Hall Trust	London	A	9
 Covent Garden FX LTD	London	A	0
@@ -9355,7 +9335,6 @@ CREATIVE CARE LIMITED	Leicester	A	0
 Creative Culture Limited	London	A	0
 Creative CX Ltd	London	A	0
 Creative Design Consultants Limited	London	A	0
-CREATIVE DIMENSIONS (YORKSHIRE) LTD.	Leeds	A	0
 CREATIVE ENTERTAINMENT EXCHANGE LIMITED	London	A	0
 Creative Entertainment Ltd	London	A	0
 Creative Entertainment Two Ltd	London	A	0
@@ -9427,7 +9406,6 @@ CRIF REALTIME LIMITED	London	A	0,4
 Criminal Defence Solicitors	London	A	0
 Crimson Education (Europe) Limited	London	A	0,4
 Crimson LegalTech Ltd	London	A	0
-Crimson Management Services LTD	London	A	0
 Crimson Social Marketing Ltd	London	A	0
 Crimson Tangerine Ltd	London	A	0,4
 Crinan Hotel (Argyll) Limited	Lochgilphead	A	0
@@ -9877,7 +9855,6 @@ Dalla Terra Wine Bar Ltd.	London	A	0
 DALLOW ROAD RETAIL LIMITED	Luton	A	0
 DALMACIA HOTELS LIMITED	London	A	0
 Dalmeny House Dental	London	A	0
-DALROAD NORSLO LIMITED	Luton	A	0
 Dalston Bread and Wine Ltd	London	A	0
 Dalston Cross Specsavers Limited	London	A	0
 Dalston Hospitality Ltd	London	A	0
@@ -10000,7 +9977,6 @@ DataArt Technologies UK Ltd	London	A	0
 Databarracks Ltd	London	A	0
 Databook Labs UK Ltd	London	A	0
 Databricks UK Limited	London	A	0,4
-Datachoice Solutions Ltd	London	A	0
 DATACO INTERNATIONAL UK LIMITED	London	A	0,4
 Datadog Ireland Limited	London	A	0,4
 Dataflow Events Ltd	London	A	0
@@ -10136,7 +10112,6 @@ DCC 2 LTD	London	A	0
 DCC Holdings (UK) Limited	London	A	4,7
 DCC MEP Ltd	London	A	0
 DCD Rights Limited	London	A	0
-DCL Hospitality LTD	London	A	0
 DCL-PRO SERVICES LTD	London	A	0
 DCM Projects Ltd.	Leyland	A	0
 DCM Technologies Limited	London	A	0
@@ -10332,7 +10307,6 @@ Demandtex Ltd	London	A	0
 DEMEI UK LIMITED	London	A	0
 DeMellier Ltd	London	A	0
 Dementech Limited	London	A	0
-Dementiev Fine Jewellery Ltd	London	A	0
 Demerzel Solutions Limited	London	A	0
 Deminor Recovery Services UK Limited	London	A	0
 DEMIR TRADE LTD	London	A	0
@@ -10860,7 +10834,6 @@ DMI Network	London	A	0
 DMI Ventures (UK) LtD	London	A	0,2
 DMP Household Services Limited	London	A	0
 DMRP (UK) Limited	London	A	0
-DMRR INVESTMENT LIMITED	London	A	0
 DMSTK Limited	London	A	0
 DMT Connection Ltd	London	A	0
 DN Capital (UK) LLP	London	A	0,4
@@ -11010,10 +10983,8 @@ Doshi Levien Limited	London	A	0
 DOSI CAMP LTD	London	A	0
 DOSIRAK LTD	London	A	0
 Dostlar Ltd	London	A	0
-DOT Group Ltd	London	A	0
 Dot Square Lab Limited	London	A	0
 Dot.com Glazing Ltd	Leicester	A	0
-Dotcentric Limited	London	A	0
 Dotdigital EMEA Ltd	London	A	0,4
 DotEcon Ltd	London	A	0
 Dotlines Holdings Limited	London	A	0
@@ -11325,6 +11296,7 @@ DW LONDON ESTATES LIMITED	London	A	0
 DWARKADHISH ENTERPRISE LTD	Lancashire	A	0
 DWD Property and Planning Limited	London	A	0,4
 DwD Renewables Ltd	London	A	0
+Dwelling Places Homes Limited	London	A	0
 DWF Group Limited	London	A	0,4
 DWI Partners UK Limited	London	A	0
 Dwight School London	London	A	0
@@ -11510,7 +11482,6 @@ East London Halal Meat Ltd	London	A	0
 EAST LONDON METAL ENGINEERING LTD	London	A	0
 East London NHS Foundation Trust	London	A	0
 East London Travel and Exchange Ltd	London	A	0
-East Mercia Rivers Trust	Loddington	A	0
 East Midlands Buddhist Association	Leicester	A	1,10
 East Midlands Chamber (Derbyshire, Nottinghamshire, Leicestershire)	Leicester	A	0
 EAST MIDLANDS VANS LTD	Leicester	A	0
@@ -11588,6 +11559,7 @@ Eatos Group Real Estate Limited	London	A	0
 EATPLUS LTD	London	A	0
 EAYC Nursery	London	A	0
 Eba Interiors UK Limited	London	A	0,4
+eBaTT ltd	London	A	11
 eBay Group Services (UK) Ltd	London	A	0,4
 EBBA ARCHITECTS LTD	London	A	0
 EBDAA ISLAMIC FINANCE CONSULTANCY LTD	London	A	0
@@ -11753,7 +11725,6 @@ Edinburgh Instruments Ltd	Livingston	A	0
 Edinburgh Primary School	London	A	0
 Edit Suits Pte Ltd	London	A	0
 Editec Marketing Consulting Limited	London	A	0
-Editions Penguin Cafe Ltd	Leatherhead	A	3
 EdLogica Ltd.	London	A	0
 EDM London Limited	London	A	0,4
 Edmans Legal Limited	London	A	0
@@ -12618,6 +12589,7 @@ Equitie Advisory Ltd	London	A	0
 Equitix Infrastructure Investments Ltd	London	A	0
 Equitix Ltd	London	A	0
 Equitix Management Services Limited	London	A	0
+Equity Energies Limited	Leicester	A	0
 Equity2develop Limited	London	A	0
 EQUITYHOUSELONDONLTD	London	A	0
 EQUUS SOFTWARE UK LIMITED	London	A	0,4
@@ -12769,6 +12741,7 @@ Ethiks Site Services	London	A	0
 Ethiopian Airlines Group	London	A	4
 Ethixbase UK Limited	London	A	0
 Ethnic Market Research Ltd	London	A	0
+Ethnic Technologies (London) Limited	London	A	0
 Ethniq Modestique Ltd	London	A	0
 ETHOS FACILITIES LTD	London	A	0
 Ethos Invest Limited	London	A	0
@@ -12909,7 +12882,6 @@ EVAM ANALYTICS LIMITED	London	A	0
 EVANGELICAL CHURCH WINNING ALL	London	A	1
 Evangelical Reformed Church	London	A	1
 Evans Associates UK Limited	London	A	0
-Evans Randall Advisors Limited	London	A	0
 Evara E Bikes Ltd	London	A	0
 Evari Group Limited	London	A	0,4
 EVBULB TECHNOLOGY LTD	London	A	0
@@ -13152,6 +13124,7 @@ EXPRESSO DELIVERY LTD	London	A	0
 Expresspace Limited Trading as Sidney Hotel	London	A	0
 Exquitech Limited	London	A	0,4
 EXR Hub Limited	Leicester	A	0
+EXSIF OCS LIMITED	Lowestoft	A	0
 EXSUS TRAVEL LIMITED	London	A	0
 Extend Robotics Limited	London	A	0
 EXTENDED LIMITED	London	A	0
@@ -13806,7 +13779,6 @@ Firefish Limited	London	A	0
 Firefly Communications Group Limited	London	A	0
 Firefly London Group ltd	London	A	0
 Fireon Ltd	London	A	0
-Fireproof Studios Limited	London	A	0
 Firesouls Limited	London	A	0
 Firetail Limited	London	A	0
 FireTap Ltd	London	A	0
@@ -14054,7 +14026,6 @@ Floyd Zadkovich LLP	London	A	0
 Fluence Energy UK Limited	London	A	0
 Fluence World Ltd	London	A	0
 Fluent Image Ltd	London	A	0
-Fluent Interaction Limited	London	A	0
 Fluent Studio Ltd	London	A	0
 Fluent2 Limited	London	A	0
 FLUF Ltd	London	A	0
@@ -14152,7 +14123,6 @@ Football Association Limited	London	A	0,11
 Football Radar	London	A	0
 FootballCo Media Ltd	London	A	0
 Footprint Brighton Limited	London	A	0
-Footprint Sports & Entertainment Limited	London	A	0
 For Posterity Ltd	London	A	0
 FORA (CITY) RESTAURANT LIMITED	London	A	0
 Fora Space Limited	London	A	0
@@ -14595,7 +14565,6 @@ Fulkers Bailey Russell LLP	London	A	0
 FULKRUM TECHNICAL RESOURCES LIMITED	London	A	0
 FULL CIRCLE CAPITAL SERVICES LIMITED	London	A	0
 Full Circle Corporate Commincations Limited	London	A	0
-Full Communications Limited t/a Full Comms	London	A	0
 Full Hygiene Services Limited	London	A	0
 Full Steam Espresso Ltd T/A Volcano Coffee Works	London	A	0
 FULLER BRILLIANT IDEAS LTD	London	A	0
@@ -14800,6 +14769,7 @@ Gain Theory Limited	London	A	0,4
 Gain.pro LTD	London	A	0
 GAINS & GRAINS LTD	London	A	0
 Gainsight UK Ltd	London	A	0,4
+GAK CAPITAL SERVICES UK LTD	London	A	0
 Gala Creations Limited	London	A	0
 GALANZ (UK) LIMITED	London	A	4
 GALATEA ADVISORS LIMITED	London	A	0
@@ -14904,7 +14874,6 @@ Gastly Ltd	London	A	0
 GASTON ET HUGO LTD	London	A	0
 Gastro Guru Ltd	London	A	0
 Gastronomist Limited	London	A	0
-GATE CAPITAL GROUP LTD	London	A	0
 Gatehouse Advisory Partners Limited	London	A	0
 Gatehouse Bank plc	London	A	0,4
 Gatemore Capital Management	London	A	0,4
@@ -14981,7 +14950,6 @@ GCW Global Customised Wealth LLP	London	A	0
 GD UK Healthcare Limited	London	A	0
 GDG TECHNOLOGIES LTD	London	A	0
 GDI Norfolk UK Limited	London	A	0,4
-GDIT LIMITED	London	A	0
 GE IMPORT AND TRADE LTDA	London	A	0
 GE Vernova International LLC	Leeds	A	0,3,4,7
 GE66 LIMITED T/A Tiraffe	London	A	0
@@ -15123,6 +15091,7 @@ Geraldine Dohogne Limited	London	A	0
 Gerard Daniels UK Ltd	London	A	0,4
 Germains Seed Technology (a division of ABF Grain Products Limited)	London	A	0,4
 German Academic Exchange Service	London	A	0,4
+GERMAN CAR SPECIALIST LIMITED	London	A	0
 German Doner Kebab & Grill Ltd	London	A	0
 German Historical Institute	London	A	0
 German Kindergarten Ltd	London	A	0
@@ -15437,7 +15406,6 @@ Global Leisure Partners LLP	London	A	0,4
 GLOBAL LINGO LTD	London	A	0
 GLOBAL LINK TRADING LTD T/A GIFT GALORE	London	A	0
 Global Loan Agency Services	London	A	0,4
-Global Luxury London Limited	London	A	4
 Global Maritime	London	A	0
 Global Marketing Logic Ltd	London	A	0
 Global Media Group Services Limited	London	A	0,3
@@ -15727,7 +15695,6 @@ Goodman Masson Ltd	London	A	0,4
 Goodman Ray Solicitors LLP	London	A	0
 Goodman UK Limited	London	A	0,4
 Goodnotes Limited	London	A	0
-Goodrich Cutler Associates	Leicester	A	0
 GOODS & SERVICES TECHNOLOGY LIMITED	London	A	0
 GOODSTART LTD	London	A	0
 Goodstone Living Limited	London	A	0
@@ -15769,6 +15736,7 @@ GOURMET SUCCESS LTD	Leicester	A	0
 GOVDELI-UK LIMITED	London	A	0
 Governance House for Consulting Training and Development Limited	London	A	0,4
 Government Actuary's Department	London	A	0
+Gower Accountancy Ltd	London	A	0
 GOWER ACCOUNTANCY(MIDLANDS)LTD	Leicester	A	0
 GOWRI CONSULTANTS LIMITED	Leicester	A	0
 GOWTHAMAN VARATHARASA TA ROEHAMPTON POST OFFICE	London	A	0
@@ -15968,7 +15936,6 @@ Green Corridor	London	A	0
 Green Doors and Windows Ltd.	Luton	A	0
 GREEN DREAM MARRIAGE AND CONSULTANCY LTD	London	A	0
 Green Energy and Epc Services Ltd	Leicester	A	0
-Green Environment Limited	London	A	0
 Green Facades (SE) Limited	London	A	0
 GREEN FARM CORPORATION LTD	London	A	0
 Green File Accountants Limited	London	A	0
@@ -16353,6 +16320,7 @@ H INC.LONDON LTD.	London	A	0
 H ISHTIAQ CORP LTD	Luton	A	0
 H J Heinz Co Ltd	London	A	0,4,7
 H M Trading (Leicester) Limited	Leicester	A	0
+H N R CONSTRUCTION LTD	London	A	0
 H R DRINKS (WHOLESALE) LTD	London	A	0
 H Reed Limited	London	A	0
 H S A BUILDERS LTD	London	A	0
@@ -16733,7 +16701,6 @@ HARRAL COSTS ASSESSOR LTD	London	A	0,3
 Harrington Cooper LLP	London	A	0
 HARRINGTON HOMES LIMITED	London	A	0
 Harris & Trotter LLP	London	A	0
-Harris Academy Greenwich	London	A	0
 Harris Academy South Norwood	London	A	0
 HARRIS CHEMISTS LIMITED	London	A	0
 HARRIS GIRLS ACADEMY EAST DULWICH	London	A	0
@@ -17231,7 +17198,6 @@ High Commission for Pakistan, London	London	A	5
 High Commission for Saint Lucia	London	A	5
 High Commission for the Republic of Cameroon to the UK	London	A	5
 High Commission of Brunei Darussalam	London	A	5
-High Commission of Canada	London	A	5
 High Commission of Maldives	London	A	5
 High Commission of Namibia	London	A	5
 High Commission of the Republic of Cyprus in the UK	London	A	5
@@ -17423,6 +17389,7 @@ HMC Capital UK Ltd	London	A	0
 HMD Constructions Ltd	London	A	0
 HMD Global Oy UK Branch	London	A	0
 HMD WELFARE LTD	Leeds	A	0,9
+HMK Global Ltd	London	A	0
 HMK LONDON LTD	London	A	0
 HMM (Europe) Ltd.	London	A	0,4
 HMR Accountants Ltd	London	A	0
@@ -17463,10 +17430,8 @@ HOK International Limited	London	A	0,4
 Holapets Ltd	London	A	0
 Holbeck Post Office	Leeds	A	0
 Holborn	London	A	0
-Holborn Accountancy Tuition Limited	London	A	0
 Holborn Community Association	London	A	0
 Holborn Shared Ventures Ltd	London	A	0,4
-Holborn Studios, T/A Studio Kitchen	London	A	0
 HOLBUD LIMITED	London	A	0
 HOLDING BAM UK LTD	London	A	0,4
 Holding Creatives Ltd	London	A	0
@@ -17571,7 +17536,6 @@ Hometrack Data Systems Limited	London	A	0
 Hometree Marketplace Limited	London	A	0
 Homeview Estates Limited	London	A	0
 Homewood Solutions Limited	London	A	0
-HOMEWORLD2004 LTD.	London	A	0
 Homey Technology Ltd	London	A	0
 Homie Limited	London	A	0
 Homies on Donkeys Ltd	London	A	0
@@ -18495,7 +18459,6 @@ InCloudCounsel Limited	London	A	0,4
 Inclusion International	London	A	0,9
 Inclusive Care Options	London	A	0
 INCLUSIVE COMMUNITIES LIMITED	Laindon	A	0
-Inclusive Energy Ltd	London	A	0
 Inclusive Finance Limited	London	A	0
 INCO Broking Limited	London	A	0
 InContext Solutions Limited	London	A	0,4
@@ -18825,7 +18788,6 @@ Instant Physio Ltd.	London	A	0
 Instant Security Limited	Luton	A	0
 Instant Win Gaming Ltd	London	A	0
 InstantonIT Limited	London	A	0
-Instill AI Ltd	London	A	0
 Instinct Studios Limited	London	A	0
 Instinet Global Services Limited	London	A	0,4
 Institut francais du Royaume-Uni	London	A	0,3
@@ -19402,7 +19364,6 @@ Ivy Mill Day Nursery	Liphook	A	0
 IVY-LYNN SUPPORT AND CARE LTD	Liverpool	A	0
 Ivybank Care Limited	Leicester	A	0
 IW Group Services (UK) Limited	London	A	0,4
-IW Lighting Design Limited T/A Illumination Works	London	A	0
 IWAAN PROPERTY MANAGEMENT LIMITED	London	A	0
 IWBI (UK) Limited	London	A	0,4
 iWisdom Business Partners Ltd	London	A	0
@@ -20764,7 +20725,6 @@ KEYSTONE LUTON ESTATE AGENTS LIMITED	Luton	A	0
 Keystream Group	London	A	0
 Keytask Management Limited	London	A	0
 Keywords Studios Limited	London	A	0,3
-Keyznow Health and Social Care Limited	London	A	0
 KEZBAN MEDIA AND PUBLISHING LIMITED	London	A	0
 KF Shisha Bar & Restaurant Ltd	London	A	0
 KF TECH LTD	London	A	0
@@ -20834,6 +20794,7 @@ KIA TRADING LIMITED	London	A	0
 KIAKIAFX LIMITED	London	A	0
 Kiani Architects Ltd	London	A	0
 Kiani Enterprises Limited	London	A	0
+Kiatech Ltd	London	A	0
 KIBWORTH KNOLL LTD	Leicester	A	0
 KIDDICARE NURSERY LTD	London	A	0
 Kiddies Arena Day Nursery	London	A	0
@@ -20899,7 +20860,6 @@ King & Shaxson Limited	London	A	0,4
 King & Spalding International LLP	London	A	0,4
 King & Tuckfield Ltd	London	A	0
 King Alfred School	London	A	0,9
-King Edward VI School Lichfield	Lichfield	A	9
 King Lear Music & Sound Limited	London	A	0
 King Street (Europe) LLP	London	A	0,4
 King William St Limited	London	A	4
@@ -21187,7 +21147,6 @@ Kong Is Kong Limited T/A Kong	London	A	0
 Konnect Personnel Ltd	London	A	0
 Konrad Group U.K. Limited	London	A	0
 Konrad-Adenauer-Stiftung UK Limited	London	A	0,4
-Konsider Limited	London	A	0
 Konsistent Consulting Limited	London	A	0
 Konstructive Ltd	London	A	0
 Konstrukt Creative Limited	London	A	0
@@ -21848,6 +21807,7 @@ LCUK Artists Ltd	London	A	0,3
 LCUK Brent Cross LTD	London	A	0
 LD Care Limited	London	A	0
 LDB Construction UK Limited	London	A	0
+LDD CONSTRUCTION LIMITED	London	A	0
 LDM Properties (UK) Limited	London	A	0
 LDN Apprenticeships Ltd	London	A	0
 LDN CONTRACTORS LIMITED	London	A	0
@@ -22557,7 +22517,7 @@ Little People Nurseries Limited	London	A	0
 Little Raccoons Day Nursery (Fitzrovia) Limited	London	A	0
 LITTLE SICHUAN CATERING LTD	London	A	0
 LITTLE SICILY RESTAURANT LIMITED	London	A	0
-Little Sisters of the Poor	London	A	0,1,10
+Little Sisters of the Poor	London	B	0,1,10
 LITTLE STAR NANNIES LTD	London	A	0
 LITTLE STEPPING STONES DAY NURSERIES	London	A	0
 Little Stoke Primary School	Little Stoke	A	0
@@ -22628,7 +22588,6 @@ Living Mind Limited	London	A	0
 Living Spring Nursery Ltd	London	A	0
 LIVING WATER ARABIC CHURCH	London	A	0
 Living Water Baptist Mission London	London	A	0,1
-Living With Ltd	London	A	0
 Livingston Football Club Limited	Livingston	A	11
 Livingston Homereach Ltd	Livingston	A	0
 Livingston International Europe Limited	London	A	0,4
@@ -22718,7 +22677,6 @@ Locality UK	London	A	0
 Locanda Locatelli	London	A	0
 Locate Productions Ltd	London	A	3
 Locate Properties Limited	London	A	0
-Lochgilphead Baptist Church	Lochgilphead	A	1
 Lochgilphead Medical Centre	Lochgilphead	A	0
 Lochinver Consultancy Services Limited	London	A	0
 LOCI SPORTS LTD	London	A	0
@@ -22819,7 +22777,6 @@ London Borough of Newham Children and Young People's Service	London	A	0
 London Borough of Tower Hamlets	London	A	0
 London Borough of Waltham Forest	London	A	0
 London Boroughs Richmond upon Thames and Wandsworth	London	A	0
-London Botanical Drinks Limited	London	A	0
 London Bridge Associates Limited	London	A	0
 London Bridge Desserts Ltd T/A Creams	London	A	0
 London Bridge Electricians	London	A	0
@@ -23143,6 +23100,7 @@ Lotus Afloat Limited	London	A	0
 Lotus Care 1 Limited	London	A	0
 LOTUS CARE CROXTETH PARK LTD	Liverpool	A	0
 Lotus Immigration	London	A	0
+LOTUS INDIAN CUISINE LTD (T/A Cumin Lounge)	Leeds	A	0
 LOTUS INFOTECH LTD	Luton	A	0
 Lotus Printing LTD	London	A	0
 LOTUS PRODUCTION & ENTERTAINMENT LTD	Leicester	A	3
@@ -23175,7 +23133,6 @@ Love Brand & Co. Limited	London	A	0
 Love Hate Social Club Limited	London	A	0,3
 Love Home Britain Limited	Leyland	A	0
 Love In Care Limited	Leeds	A	0
-Love Luxury Knightsbridge LTD	London	A	0
 Love My Human Ltd	London	A	0
 LOVE RED LABEL LIMITED	Leicester	A	0
 Love Song Films Ltd	London	A	3
@@ -23229,7 +23186,6 @@ LQ Catering Ltd	London	A	0
 LQM PETROLEUM SERVICES INC	London	A	0,4
 LR CAFE LTD	Leeds	A	0
 LR Energy Plumbing and Heating Ltd	Leeds	A	0
-LRB Ltd.	London	A	0
 LRC Management UK Limited	London	A	0
 LRG Corporate Ltd	London	A	0
 LRS Cgate Ltd	London	A	0
@@ -23447,7 +23403,6 @@ LYNNE CHAPMAN REPRODUCTIVE HEALTH (LCRH) LTD	London	A	0
 Lynott Partners Ltd	London	A	0
 Lyondale Ltd	London	A	0
 LyondellBasell Industries NV	Lonon	A	0,4
-Lyons Business Service Ltd (TA Mail boxes)	London	A	0
 LYONS ONEILL LIMITED	London	A	0
 LYRA 15 LIMITED	Leicester	A	0
 Lyra Health International Limited	London	A	0,4
@@ -23577,6 +23532,7 @@ MA FRIED CHICKEN LIMITED T/A SPICY GRILL N FRY	London	A	0
 MA Group London Limited	London	A	0
 MA MICRO LIMITED	London	A	0
 MA Shop Design Limited	Leicester	A	0
+MA.GI.MI SOHO LTD	London	A	0
 MAA FOOD BAZAR (DEVONS) LTD	London	A	0
 MAA SELBY LTD	Leeds	A	0
 Maan and Sons Ltd	London	A	0
@@ -23763,6 +23719,7 @@ MAISHA TECHNOLOGY LIMITED	London	A	0
 Maison Estelle Limited	London	A	0
 Maison Ferrand UK Ltd	London	A	0
 Maison Francois	London	A	0
+MAISON OASIS PROPERTIES LTD	London	A	0
 Maison puget french bakeries ltd	London	A	0
 Maison Sport	London	A	0
 MAISON SUZU CO., LTD.	London	A	4
@@ -23978,7 +23935,6 @@ Marathon Music Limited	London	A	0,3
 MARATHON TRADE & CONSULTING LIMITED	London	A	0
 Marathon Trading and Supply Services Limited	London	A	0,4
 Marathonians Music Group Limited	London	A	0
-Marble & Joinery Workshop LTD	London	A	0
 MARBLE ARCH EXPRESS LTD	London	A	0
 Marble Bar Asset Management LLP	London	A	0,4
 Marble Services Limited	London	A	0
@@ -24008,7 +23964,6 @@ Margaux Ltd	London	A	0
 Margaux Platforms Limited	London	A	0
 Margin Goods Group Ltd	London	A	0
 Margo Consulting Ltd	London	A	0,4
-Margot Bakery Ltd	London	A	0
 Maria Grachvogel Ltd	London	A	0
 Maria Luisa de Moreno International Foundation	London	A	0
 Maria Montessori Ltd T/A Maria Montessori Nursery School	London	A	0
@@ -24349,6 +24304,7 @@ Maximax Capital Management Ltd	London	A	0
 Maxims Supermarket Ltd	Leicester	A	0
 maximum car care ltd	London	A	0
 Maximum Potential Ventures Ltd	London	A	0
+MAXIMUS HOTELS LIMITED	London	A	0
 MAXIMUS STAFFING LTD	Leicester	A	0
 MAXIMUS STAFFING LTD	London	A	0
 MAXIMUS UK Services Ltd	Lewes	A	0,4
@@ -24554,7 +24510,6 @@ Media Bridge Ltd	London	A	0
 Media Concierge Services Limited	London	A	0
 Media Finance Capital Limited	London	A	0
 Media Forty Two Limited	London	A	0
-Media IP Rights Limited	London	A	0
 Media Legal Defence Initiative	London	A	0,9
 Media Liberty Ltd	London	A	0
 MEDIA PRODUCTIONS & SOLUTIONS INT LTD	London	A	3
@@ -24654,7 +24609,7 @@ Meezan Al-Way Ltd t/a Subway	Luton	A	0
 Mefco Interiors Limited	London	P	2
 MEG Analytics Ltd	London	A	0
 MEGA BEAUTY LIMITED	London	A	0
-Mega Events/Travel/Music Ltd	London	A	3
+Mega Events/Travel/Music Ltd	London	A	0,3
 Mega Glass Limited	Luton	A	0
 MEGA GROSIK LTD T/A MAXI GROSIK	Leicester	A	0
 Mega International Commercial Bank	London	A	0,4
@@ -25005,7 +24960,6 @@ Michael Page International Recruitment Ltd	London	A	0,4
 Michael Platt Limited	London	A	0
 Michaelis Boyd Associates Ltd	London	A	0
 Mici Brothers Limited	London	A	0
-MICKS EEL SUPPLY LTD	London	A	0
 Micro AGI Limited	London	A	0,4
 Micro Creations Ltd	Leicester	A	0
 Micro2 Ltd	Leeds	A	0
@@ -25572,7 +25526,6 @@ MONIKA SPRUTH & PHILOMENE MAGERS LIMITED	London	A	0
 Monir Ahmed B.Com. FCCA	London	A	0
 Monitox Limited	London	A	0
 Monitronics Limited	London	A	0
-Monivolt LTD	London	A	0
 Monkey Puzzle Stoke Newington Day Nursery	London	A	0
 Monmedical Limited (t/a Cinapsis)	London	A	0
 MONO LONDON LTD	London	A	0
@@ -25591,7 +25544,6 @@ MONREAL SHAW LIMITED	London	A	0
 Monroe Partners Limited	London	A	0
 MONS FROMAGER-AFFINEUR LTD	London	A	0
 Monsac (UK) Limited T/A Alma Home	London	A	0
-Monsell Pharmacy	Leicester	A	0
 Monsoon Impex UK Limited	London	A	0
 MONSOON INDIAN DINING LIMITED	Lancing	A	0
 Monta Platform Ltd	London	A	0
@@ -25669,7 +25621,6 @@ Moot Design Ltd	London	A	0
 Moov Limited	London	A	0
 MOOVR UK LTD	London	A	0
 Morae Global UK Limited	London	A	0,4
-Morales Advisory Services	London	A	0
 MORAN'S RETAIL LTD	Londonderry	A	0
 More Contract UK Limited	London	A	4
 More Experts Fast Limited	London	A	0
@@ -25685,6 +25636,7 @@ Morena	London	A	0
 Moretti Fine Art Limited T/A Moretti Gallery	London	A	0
 MOREY SMITH LIMITED	London	A	0
 Morgan Group Associates Ltd	London	A	0
+Morgan Has Solicitors Ltd	London	A	0
 Morgan Latif Ltd	London	A	0
 Morgan McKinley	London	A	0
 Morgan Philips UK Limited	London	A	0
@@ -25841,7 +25793,6 @@ MPT Ashtead Limited	London	A	0,4
 MPT UK Services Limited	London	A	0,4
 MQ Hassan Solicitors	London	A	0
 MQ Law Limited	London	A	0
-MQ: Transforming Mental Health	London	A	0
 MQM Ltd	Leicester	A	0
 MQT UK Limited	London	A	0
 MR & MRS IB GURUNG T/A GURKHA KITCHEN	Lerwick	A	0
@@ -25861,7 +25812,6 @@ MR CHICKEN LTD	Lford	A	0
 Mr Chileshkumar Patel	London	A	0
 Mr Chilli Liverpool Ltd	Liverpool	A	0
 MR CHINNIAH RAVIKUMAR T/A JET CLAPTON SERVICE STATION	London	A	0
-Mr Chow Restaurant Limited	London	A	0
 Mr Chris Fagan	London	A	11
 Mr David Haye t/a David Haye	London	A	11
 MR DJ LTD	Lichfield	A	0
@@ -26195,6 +26145,7 @@ MyJoVE Europe, Inc	London	A	4
 MYK LTD	London	A	0
 Myka Ltd T/A Bushmead News & Post Office	Luton	A	0
 MYMEDS HEALTHCARE LTD	London	A	0
+MyMil Limited	Leicester	A	0
 MyMil Limited	Loughborough	A	0
 MyMiniFactory Ltd	London	A	0
 Mynest Builders Ltd	London	A	0
@@ -26224,7 +26175,6 @@ N Consulting Ltd	London	A	0,4,7
 N Family Holdings LTD	London	A	0
 N Islam Legal Ltd	London	A	0
 N K (LEICESTER) LTD	Leicester	A	0
-N P Josan Dalston Ltd	London	A	0
 N R PATEL CHEMIST	London	A	0
 N S TRAVELS LONDON LIMITED	London	A	0
 N S Warwick Ltd	London	A	0
@@ -26268,7 +26218,6 @@ NADIS HAIR & BEAUTY SALON LIMITED	London	A	0
 NADOLA ENTERPRISES LIMITED	London	A	0
 Nafees Bakers	Leeds	A	0
 NAFT TRADING & TECHNOLOGY CO LIMITED	London	A	0,4
-Naga Fried Chicken Ltd	London	A	0
 Nagalingam Varathan T/A Classic News	London	A	0
 Nagarro Software Ltd	London	A	0,4
 Nagashima Ohno & Tsunematsu UK Limited	London	A	0,2,4
@@ -26462,7 +26411,6 @@ Navolio Limited	London	A	0
 Navyred Technology and Ecommerce Ltd	London	A	0
 Navys Technologies Limited	London	A	0
 NAWAAZ INDIAN RESTAURANT LTD	Leicester	A	0
-NAWABGANIC LIMITED	London	A	0
 Naxos Real Estate Ltd	London	A	0
 Naya Capital Management UK Limited	London	A	0
 NayaOne Limited	London	A	0
@@ -26564,6 +26512,7 @@ Neo Technology Limited	London	A	0
 Neo-Concept UK LTD	London	A	0
 NEO-RESONANCE AND COACHING LTD	London	A	0
 NEO4J UK LIMITED	London	A	0,4
+Neobridge Solutions Limited	London	A	0
 Neofin Advisory Ltd	London	A	0
 Neolife Health System Ltd	Leeds	A	0
 NEOMAM STUDIOS LIMITED	London	A	0
@@ -26974,7 +26923,6 @@ Niarchos (London) Limited	London	A	0
 Nibble Technology Limited	London	A	0
 NIBC BANK NV	London	A	0,4
 Nic Doodson Productions Limited	London	A	3
-Nice Accounting & Management Limited	London	A	0
 Nice and Solid LTD	London	A	0
 Nice Shirt Films Ltd	London	A	3
 NICHE FOODS LIMITED	Leicester	A	0
@@ -27045,7 +26993,6 @@ Nine Barks Limited	London	A	0
 Nine Bloomsbury Green Limited	London	A	0
 Nine Lives Bristol Ltd	London	A	0
 Nine Stars Ltd T/A Grays of Westminster	London	A	0
-Nine United Properties UK ltd	London	A	0
 NINE58 Advisors	London	A	0,4
 Nineteen Twenty Bars Ltd	London	A	0
 Ninety Consulting Ltd	London	A	0
@@ -27249,6 +27196,7 @@ North Highland (UK) Limited	London	A	0,4
 North Kensington Medical Centre	London	A	0
 North London Bikur Cholim	London	A	0
 North London Community Care Agency Ltd	London	A	0
+North London Cricket Club	London	A	0
 North London Grammar School	London	A	0
 North London NHS Foundation Trust (NLFT)	London	A	0
 North London Pizza Limited T/A Dominos Pizza	London	A	0
@@ -27454,7 +27402,6 @@ NTT Limited	London	A	0,4,7
 NTT Ltd Group Services United Kingdom Limited	London	A	0,4
 NTT UD Europe Ltd	London	A	0,4
 NTT United Kingdom Limited t/a NTT	London	A	0,4
-NU BOYANA UK LTD	London	A	3
 NU Creative Ltd	London	A	0
 NU MOTTINGHAM LIMITED T/A NISA LOCAL	London	A	0
 NU TEXTILES LONDON LTD	London	A	0
@@ -27531,7 +27478,6 @@ NW Publishing UK LTD	London	A	0
 Nwave Technologies Ltd	London	A	0
 NWD Wealth Management	London	A	0
 NWEDA LIMITED	London	A	0
-NWI MANAGEMENT UK LTD	London	A	0
 NWL Builders Ltd	London	A	0
 NWO Freehold Limited	Lichfield	A	0
 NY TECH DIGITAL LTD	London	A	0
@@ -27569,7 +27515,6 @@ O'Connor Sutton Cronin & Associates (London) Ltd	London	A	0
 O'Connors Legal Services Limited	Liverpool	A	0
 O'Melveny & Myers LLP	London	A	0,4
 O-Matcha Ltd	London	A	0
-O-Matcha Ltd	London,	A	0
 O. P. L. Limited	London	A	0
 O.LAW FIRM LTD	London	A	0
 O2 CATERING LIMITED	London	A	0
@@ -27634,7 +27579,6 @@ Oberon Investments Group PLC	London	A	0
 OBG Company Limited	Liverpool	A	0
 Object and Animal Limited	London	A	0
 Object and Animal Ltd	London	A	3
-Objectivus Financial Consulting	London	A	0
 OBJECTMASTERY (UK) LIMITED	London	A	0,4
 OBJECTYL LTD	London	A	0
 Oblates of Mary Immaculate	London	A	1,10
@@ -27824,7 +27768,6 @@ Olderiswiser Media Limited	London	A	0
 OLDFORD CONVENIENCE STORE LIMITED	London	A	0
 Ole Ole Lincoln Limited	Lincoln	A	0
 OLGA TV	London	A	3
-Olimp Laboratories UK Ltd	London	A	0
 OLIO Exchange Limited	London	A	0
 Oliva Health Limited	London	A	0,4
 OLIVALIS CONSULTING LTD	London	A	0
@@ -28114,7 +28057,6 @@ OPERIS GROUP PLC	London	A	0,4,7
 Opes Financial Partners Ltd	London	A	0
 Opet International Ltd	London	A	0
 Ophelos Ltd	London	A	0
-Opia Limited	London	A	0,4
 Opinium Research LLP	London	A	0
 Opinr UK Software Limited	London	A	0
 OPIS ON PHARMACEUTICAL INDUSTRY SERVICE UK LTD	London	A	0
@@ -28223,7 +28165,6 @@ Orbit Financial Technology Limited	London	A	0
 Orbit Media Solutions Limited	London	A	0
 Orbit Metro Limited	London	A	0
 Orbit Partners Limited	London	A	0,4
-Orbital Mobile Ltd	London	A	0
 Orbital Witness Limited	London	A	0
 ORBITER AVIATION LIMITED	London	A	0
 Orbyt Group	London	A	0
@@ -28981,7 +28922,6 @@ PayPal UK Ltd	London	A	0,4
 PayProp Holdings Limited	London	A	0,4
 Payr Ltd	London	A	0
 PAYRECAI LIMITED	London	A	0
-Payrnet Ltd	London	A	0
 PAYS Services UK Limited	London	A	0
 Paysafe Financial Services Limited	London	A	0
 Paysafe Holdings UK Limited	London	A	0
@@ -29205,7 +29145,6 @@ Peri Peri Flames Limited	Leicester	A	0
 Peridot Global Holdings Limited	London	A	0,4
 Peridot Solar (Holdco) Limited	London	A	0
 PERIGUS ENERGY UK LIMITED	London	A	0,4
-Perinvest (UK) Limited	London	A	0
 Perio Prime ltd	London	A	0
 Periodic Labs UK, Ltd	London	A	0,4
 PERITAS ACQUISITIONS LTD	London	A	0
@@ -29494,6 +29433,7 @@ Piercy&Company London Ltd	London	A	0
 PIERIAN LIMITED	London	A	0
 PIERRE FABRE LIMITED	London	A	0,4,7
 PIERRE FREY UK	London	A	0,4
+Pieterse Consulting Digital Solutions Ltd	London	A	0
 Pihu Energy Savings Limited	Leeds	A	0
 Pilar Corrias Ltd	London	A	0
 PILGRIMS DEVS LTD	London	A	0
@@ -30025,6 +29965,7 @@ POWREADY TECHNOLOGIES LTD	London	A	0
 Powster LTD	London	A	0
 Powwow Holdings Limited	London	A	0
 Pozitive Energy Ltd	London	A	0
+PP Asset Management Ltd	London	A	0
 PP Recruitment Holdings Ltd t/a Levin & Storm2,3,4	London	A	0
 PPHL Food Group Ltd	London	A	0
 PPL (Private Public Ltd)	London	A	0
@@ -30260,7 +30201,7 @@ Prime Taxation Ltd	London	A	0
 Prime Tuition Services Limited	London	A	0
 Prime Tutors Ltd	London	A	0
 PRIME UK EDUCATION LTD	London	A	0
-PRIME WALKIER LTD	London	A	0
+PRIMECARE MANGEMENT SERVICES LTD	London	A	0
 Primed Talent Limited	London	A	0
 Primedeck (U.K) Limited	London	A	0
 PRIMEGADGET SOLUTIONS LTD	London	A	0
@@ -30514,7 +30455,6 @@ Prosperia Limited	London	A	0
 Prosperise Capital LLP	London	A	0
 Prosperity Finance Services Limited	London	A	0
 Prosperity Finance UK Ltd	London	A	0
-Prosperity Institute Limited	London	A	0
 Prospero Group Limited	London	A	0
 ProsperoHub Ltd	London	A	0
 Prosperous Care Ltd	Leicester	A	0
@@ -31417,7 +31357,6 @@ Re:Co Insights Ltd	London	A	0
 Re:shape Opco Ltd	London	A	0
 REA ADVISORY LTD	London	A	0
 REACH COFFEE LIMITED T/A REACH	London	A	0
-Reach Healthcare Solutions Ltd	London	A	0
 REACH ON LTD	London,	A	0
 Reach plc	London	A	0
 REACH TELECOM LIMITED	London,	A	0
@@ -31561,7 +31500,6 @@ Reddy Properties Limited	London	A	0
 Rede Partners LLP	London	A	0
 Redeemed Christian Church of God (RCCG) Christ Church City Of Mercy	Leeds	A	1
 Redeeming Features	London	A	0
-REDEFINE LIVING LIMITED	Leicester	A	0
 Redev AI Ltd	London	A	0
 Redev Ltd	Leeds	A	0
 Redgert Comms Limited	London	A	0,4
@@ -32759,6 +32697,7 @@ S A R I Consulting Limited	London	A	0
 S A Xpress Limited	London	A	0
 S AND A AUTO LTD	Leicester	A	0
 S AND K PVT LTD	Loughton	A	0
+S Bains & Son Limited	London	A	0
 S BROTHERS INVESTMENTS LTD	London	A	0
 S BURGER LIMITED	London	A	0
 S D TOOLS LTD	London	A	0
@@ -32841,7 +32780,6 @@ SA Installation and Maintenance Limited	London	A	0
 SA2 Limited T/A Midway Pharmacy	Leeds	A	0
 Sa3 Group Ltd	London	A	0,6
 SAAB UK LIMITED	London	A	0,4
-Saage Labs Limited	London	A	0
 Saahir & Saffir UK Ltd	London	A	0
 SAAP RETAIL LTD T/A Esso	Lancing	A	0
 SaaSam UK Limited	London	A	0
@@ -33042,7 +32980,6 @@ SALORIA ARCHITECTS LTD	London	A	0
 Salt & Partners UK Ltd	London	A	0,4
 Salt & Pepper Group Limited.	London	A	0
 SALT AND VINEGAR TOUR COMPANY LTD	London	A	0
-Salt Factory Sports	Lisburn	A	1,9,10
 Salt Search Limited	London	A	0
 SALTA EMPANADAS LTD	London	A	0
 SALTA ENTERPRISES LTD	Leicester	A	0
@@ -33074,7 +33011,6 @@ Samantha Todhunter Design Ltd	London	A	0
 SAMARKAND LONDON LTD	London	A	0
 Samaya AI UK Limited	London	A	0,4
 Samba London Ltd	London	A	0,4
-Sambal Shiok Laksa Bar	London	A	0
 SambaNova Systems UK Limited	London	A	0,4
 Samed LTD	London	A	0
 SAMENA CAPITAL LIMITED	London	A	0
@@ -33216,7 +33152,6 @@ Sapporo Teppanyaki Ltd	Liverpool	A	0
 SAPPORO TRADE INTERNATIONAL LTD T/A TARIQ HALAL MEATS	London	A	0
 SAR Overseas Limited	London	A	0,4
 Sara Hemming Studio Limited	London	A	0
-Sara Miller Design Ltd.	London	A	0
 Sara's Aesthetics & Beauty Ltd	Luton	A	0
 Sarabjeet Brother UK Ltd	London	A	0
 SARACENS LIMITED	London	A	0,11
@@ -33399,7 +33334,7 @@ Scenic Project Ltd	Lowestoft	A	3
 SCENTEVENT LIMITED	London	A	0
 SCG VEHICLE MANAGEMENT LTD	London	A	0
 SCGB Limited	London	A	0
-Scheibye Trading Ltd	London	A	0,2
+Scheibye Trading Ltd	London	A	0
 Schillings International LLP	London	A	0
 Schindlers Uk Limited	London	A	0
 Schjodt LLP	London	A	0,4
@@ -33420,7 +33355,6 @@ School of Rock	London	A	0
 School Of Sufi Teaching	London	A	0
 School of Wok Ltd	London	A	0
 School Run Ltd	London	A	0
-School Sisters of Notre Dame CIO	Liverpool	A	1,10
 School-Home Support Service (UK)	London	A	0
 Schools Counselling Partnership Ltd	London	A	0
 SCHOTTEN & HANSEN UK LTD.	London	A	0
@@ -33658,7 +33592,6 @@ Select Service Partner UK Ltd	London	A	0
 Selected Work Facility Limited	London	A	0
 Selectia Education Ltd	London	A	0
 SELECTION INTERNATIONAL LIMITED	London	A	0
-Self Fulfilling Prophecy Limited	London	A	0
 Self Mark Ltd	London	A	0
 Self Service Ltd	London	A	0
 Self-portrait ltd	London	A	0
@@ -33811,6 +33744,7 @@ Seva Education, Health & Care Ltd	London	A	0
 SEVA PATIDAR LIMITED	London	A	0
 Seva Tech Limited	London	A	0
 SEVCAN HEALTH TOURISM CONSULTANCY LTD	Liverpool	A	0
+SEVDOGG LTD	London	A	0
 Seven 11 Express Ltd	London	A	0
 Seven 2 Eleven Food & Wine Limited	London	A	0
 Seven Baring Automotive Ltd t/a AMC Vehicle Maintenance Services	London	A	0
@@ -33934,6 +33868,7 @@ Shalom Homecare Ltd	Leicester	A	0
 Shamaazi Ltd	London	A	0
 Shamboozle Limited	London	A	0
 shami Furniture ltd	London	A	0
+SHAMILA LIMITED	London	A	0
 Shamim Balti Ltd	Leicester	A	0
 Shams Trading Uk Ltd T/A The Mughals Indian Restaurant	London	A	0
 Shan Fisheries ltd	London	A	0
@@ -34602,7 +34537,6 @@ SKF (U.K.) Limited	Luton	A	0,4,7
 SKH TRANSPORT LTD	London	A	0
 Skidmore Owings & Merrill (Europe) LLP	London	A	0,4
 Skiff Capital Advisors Limited	London	A	0
-Skill Capital Group Limited	London	A	0
 SKILL ME LTD	London	A	0
 Skill Plus Consultancy Ltd T/a Edu Plus Care	London	A	0
 SKILL SURGE LIMITED	London	A	0
@@ -34704,7 +34638,6 @@ Slip Technology Limited	London	A	0
 Slipform Engineering Limited	London	A	0
 Slippery Drinks Ltd T/A The Tamil Prince	London	A	0
 Slitherine Software UK Ltd	Lower Kingswood	A	0
-SLK UK Private Limited	London	A	0,4
 SLM AGENCY LTD	Lytham St Annes	A	0
 SLM2020 LTD	London	A	0
 Sloane (Services) Ltd	London	A	0
@@ -34807,7 +34740,6 @@ Smarta Energy	Leeds	A	0
 SMARTBOTS INC LTD	London	A	0
 SMARTCHOICE IT SOLUTION LTD	London	A	0
 Smartcities Ltd	Luton	A	0
-Smartdesc Limited	London	A	0
 Smartech Retail Group Limited	London	A	0,4
 SMARTEDGE PROPERTIES LTD	Liverpool	A	0
 Smartedge Solutions Limited	London	A	0
@@ -34846,7 +34778,6 @@ SME Services and Holding Ltd	London	A	0
 SME UTILITY SERVICES LTD	London	A	0
 SMEBIZNESS LTD	London	A	0
 Smidsy T/A Beryl	London	A	0
-Smiggle UK Ltd	London	A	0,4
 SMIGO Consultants Ltd	London	A	0
 Smile 4 U (Victoria) Limited T/a McKennell Dental Practice	London	A	0
 Smile and Implant Centre LTD	Leicester	A	0
@@ -35052,6 +34983,7 @@ Solic Limited T/A Karahi King	London	A	0
 Solice Health Ltd	London	A	0
 Solicitors Family Law Association t-as Resolution	London	A	0
 Solicitors' Inn Ltd	London	A	0
+SOLID CONTROL UK LTD	London	A	0
 SOLID CUTS LIMITED	London	A	0
 Solid Group Properties Ltd	London	P	2
 Solid Telecommunications Ltd	London	A	0,4
@@ -35357,7 +35289,6 @@ Spencer Stuart & Associates Limited	London	A	0,4
 Spencer West Global Limited	London	A	0
 Spendesk Limited	London	A	0,4
 Spericle Limited	Lincoln	A	0
-SPESIC LIMITED	London	A	0
 Spex UK Limited	London	A	0,4
 SPF Investment Management (UK) Limited	London	A	0
 SPG INFOTECH LTD	London	A	0
@@ -35433,7 +35364,6 @@ Splitit UK Ltd	London	A	0,4
 SPLYT TECHNOLOGIES LTD	London	A	0
 SPONSICORE LIMITED	London	A	0
 Sponsorworks Ltd	London	A	0
-Spoon Guru Limited	London	A	0
 SPORADIC GROUP LIMITED	London	A	0
 Spore London Limited	London	A	0
 SporeGen Limited	London	A	0
@@ -35762,7 +35692,6 @@ Stainless Wire Supplies Ltd	Ludlow	A	0
 Stak Construction Ltd	London	A	0
 Stakeholder Democracy Network	London	A	0
 Stamford Hill Computers Ltd	London	A	0
-Stamford Hill Group Practice	London	A	0
 Stamos Yeoh architects LTD	London	A	0
 Stamp Out Poverty	London	A	0
 Standard Advisory London Limited	London	A	0,4
@@ -36217,6 +36146,7 @@ Studio Elizabetta Limited	London	A	0
 Studio Fury Limited	London	A	0
 Studio Gin Ltd	London	A	0
 Studio Graphene Limited	London	A	0
+STUDIO HOFU LTD	London	A	0
 Studio Indigo Limited	London	A	0
 Studio ISO Limited	London	A	0
 Studio Lambert Media Limited	London	A	0,3
@@ -36241,7 +36171,6 @@ Studio Private Limited	London	A	0
 Studio RHE Ltd	London	A	0
 Studio Rotate Ltd	London	A	0
 STUDIO SEILERN ARCHITECTS	London	A	0
-STUDIO SEMIZ LTD	London	A	0
 Studio Spaces Limited	London	A	0
 Studio Stamos Architects Ltd	London	A	0
 Studio Tim Fu LTD	London	A	0
@@ -36539,6 +36468,7 @@ SUSAN FANG LTD	London	A	0
 Susan Paul Solicitors	London	A	0
 Susanne Kaufmann Limited	London	A	0
 SUSD Ltd	London	A	0
+Susgen Limited	London	A	0
 SUSHI CIRCLE LTD	London	A	0
 Sushi Daily (Stratford Sushi Ltd)	London	A	0
 Sushi Handroll Limited	London	A	0
@@ -36570,7 +36500,6 @@ Sutton PR Limited	London	A	0
 SUTTON STAITHE BAR LTD	Leeds	A	0
 SUVAI FOODS (UK) LIMITED T/A, SUVAI FOODS	London	A	0
 Suvera Ltd	London	A	0
-Suzanna Rosenthal Productions Limited	London	A	3
 Suzerain Limited	London	A	0
 Suzette limited	London	A	0
 Suzuyo & Co. Ltd. - London Branch	London	A	0,4
@@ -36720,11 +36649,9 @@ Symphony Talent Limited	London	A	0
 Symphony Ventures Ltd	London	A	0,4
 Symposium	London	A	0
 Symtrax Limited	London	A	0
-Symvan Capital Limited	London	A	0
 Synacor Europe Limited	London	A	0,4
 synaptic resources ltd	London	A	0
 Synativ Technologies Ltd	London	A	0
-Synbiosys Ltd	London	A	0
 Synchronicity Earth	London	A	0
 Synchrosity Limited	London	A	2
 SynchroStor Ltd.	Loanhead	A	0
@@ -36740,6 +36667,7 @@ Synergy 212 Ltd	London	A	0
 Synergy Associates Ltd	London	A	0,4
 Synergy Automatics Ltd	London	A	0
 Synergy Hire Limited	Letchworth	A	0,4
+Synergy Legal Group Limited	Leicester	A	0
 Synergy Markets Ltd	London	A	0
 Synergy Solutions International Limited	London	A	0
 SYNERGY SOLUTIONS PRIVATE LIMITED	London	A	0
@@ -36899,7 +36827,6 @@ Tailoring Investments Limited	London	A	0
 Tails Trading Ltd	London	A	0
 Tailsco Limited	London	A	0
 Taina Technology	London	A	0
-Tainotech Holding Limited	London	A	0
 Taipec Ltd	London	A	0,6
 Taisan Motors Ltd	London	A	0
 Taiwan Trade Centre Limited	London	A	0,4
@@ -37406,7 +37333,6 @@ Teqidea Pvt Ltd	London	A	0
 Terabyte Trading Solutions Limited	London	A	0
 Teracati Business Services Limited	London	A	0
 Teradata (UK) limited	London	A	0,4
-Teranode Limited	London	A	0
 Terlos 1 Limited	London	A	0
 Termdeal Ltd	London	A	0
 Termgrid Limited	London	A	0
@@ -37489,7 +37415,6 @@ TGA Building Services Consulting Engineers Limited	London	A	0
 TGA Plumbing and Construction Ltd	London	A	0
 TGI SPORT MARKETING (UK) LIMITED	London	A	0
 TGL GLOBAL LOGISTICS UK LTD	London	A	0
-TGL Services (UK) Limited	London	A	0
 TGLE HOLDINGS LIMITED T/A THE GOOD LIFE EATERY	London	A	0
 TGP International Limited	London	A	0
 TGRC Ltd trading as The Green Recruitment Company	London	A	0
@@ -38034,6 +37959,7 @@ The Hamptons Care Centre	Lytham St Annes	A	0
 The Handbook UK Limited	London	A	0
 The Handmaids of the Blessed Sacrament and of Charity	London	A	1,10
 The Hands Up Foundation	London	A	0
+The Happy Baby Community	London	A	0
 The Harington Scheme Limited	London	A	0
 The Harkalm Group Ltd	London	A	0
 The Harley Street Clinic	London	A	0
@@ -38296,7 +38222,6 @@ The Nature Conservancy	London	A	0,4
 The Nautical Institute	London	A	9
 The Nawab Hotel's LTD	London	A	0
 The Naz Project (London)	London	A	0
-The Nehemiah Project	London	A	0
 The New Amsterdam Group (UK) Limited	London	A	0
 The New Craft House Ltd.	London	A	0
 The New India Assurance Company Ltd.	London	A	4
@@ -38452,6 +38377,7 @@ The Redeemed Assemblies Canaanland	London	A	1,9,10
 The Redeemed Christian Church of God Christ Chapel For All Nations	London	A	10
 The Redeemed Christian Church of God City of Victory	London	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD COVENANT RESTORATION ASSEMBLY PECKHAM	London	A	1
+THE REDEEMED CHRISTIAN CHURCH OF GOD FAITH ASSEMBLY.	London	A	0,1
 The Redeemed Christian Church of God His Glory Pavilion	London	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD JESUS ASSEMBLY	London	A	1,10
 THE REDEEMED CHRISTIAN CHURCH OF GOD LATTER RAIN PARISH	Lancaster	A	1
@@ -38628,7 +38554,6 @@ THE TOOTH SPA LIMITED	Leeds	A	0
 The Toronto Dominion Bank	London	A	0,4,7
 The Townscape Consultancy	London	A	0
 The Training School Ltd	London	A	0
-The Trampery Peckham Limited	London	A	0
 The Travel Company Limited	London	A	0,4
 The Travel Team	Leicester	A	0,4
 The Travellers Club	London	A	0
@@ -38737,7 +38662,6 @@ TheCityUK	London	A	0
 Thedogs Ltd	London	A	0
 TheHappyGarden LTD	Leamington Spa	A	0
 THEINTERIORS LIMITED	London	A	0
-Theleme Services Limited	London	A	0
 Them Design Limited	London	A	0
 THEMIS INTERNATIONAL SERVICES LIMITED	London	A	0
 THEMOBYSHOP.COM LTD	Liverpool	A	0
@@ -38867,7 +38791,6 @@ THREE SISTERS CARE LTD	London	A	0
 Three Six Zero GRP Limited	London	A	0,3,4
 Three60 Operations Services Limited	London	A	0,4
 THREECOLTS UK Limited	London	A	0
-THREESIXTY BRANDS LTD	London	A	0
 Thriguna Solutions Ltd	London	A	0
 Thriva Limited	London	A	0
 THRIVE ALTERNATIVES LTD	London	A	0
@@ -39947,6 +39870,7 @@ UDICHI SHILPI GOSTHI	London	A	0,9
 UENI Limited	London	A	0
 Uevolve Healthcare UK Ltd	London	A	0
 UFA Marketplace Limited	Liverpool	A	0
+Ufenau Capital Partners Limited	London	A	0
 UFFIZZI RESTAURANT LTD	London	A	0
 Uflex Europe Limited	London	A	0,4
 UForce Trading Ltd	London	A	0
@@ -40178,7 +40102,6 @@ Unhindr Ltd	London	A	0
 UNI APPLICATION PORTAL LTD	London	A	0
 Uni Compare Ltd	London	A	0
 UNI LADDER CONSULTANCY LIMITED	London	A	0
-Unibal Energy Limited	London	A	0
 Unibuddy Limited	London	A	0
 UNIBUILD CONSTRUCTION LTD	Leicester	A	0
 unicare pharmacy limited	Littleborough	A	0
@@ -40558,7 +40481,6 @@ Vaisu Beauty Ltd	London	A	0
 VakifBank UK Representative Office	London	A	2
 VAKSHI UK LTD	Luton	A	0
 VAKT Global Limited	London	A	0
-Vala Capital Limited	London	A	0
 Valarian Technologies Limited	London	A	0
 Valayo Ltd	London	A	0
 Valcon Group UK Limited	London	A	0,4
@@ -40629,7 +40551,6 @@ Van Doorne UK B.V.	London	A	0,4
 Van Lanschot Kempen Investment Management (UK) Limited	London	A	0,7
 Vanda's Kitchen	London	A	0
 Vandas Ventures Limited	London	A	0
-Vanguard Engineers Ltd	Leeds	A	0
 Vanguard Investments UK Ltd	London	A	0,4
 Vanguard Tech Enterprise Ltd	London	A	0
 Vanguard Visuals Limited	London	A	0
@@ -40730,7 +40651,6 @@ Vectos (South) Limited	London	A	0
 VED CONSULTING LIMITED	London	A	0
 VEDA Associates Ltd	London	A	0
 Veda Convenience Store	Llanelli	A	0
-Veda NFP Consulting LTD	London	A	0
 Vedanta Ltd	London	A	0
 Vedanta Resources Limited	London	A	0,4
 VEDAS APPS LTD	London	A	0
@@ -40855,6 +40775,7 @@ VERTEXCORE SOLUTIONS LTD	London	A	0
 VERTIC	London	A	0
 Vertical Advantage Limited	London	A	0
 Vertical Integration Architects (V.I.A) Ltd	London	A	0
+Vertical Labs Limited	London	A	0
 VERTICAL9 LIMITED	London	A	0
 Vertice Technology Ltd	London	A	0,4
 Vertigis Ltd	London	A	0
@@ -40873,7 +40794,6 @@ VERYTALY LTD	London	A	0
 Veson Nautical Limited	London	A	0,4
 Vesper Infrastructure Advisory Limited	London	A	0
 Vesper Software Ltd	London	A	0
-Vessconn Maritime Ltd	London	A	0
 Vessel 1 Ltd t/a Jonathan Wong Architect	London	A	0
 VesselsValue Limited	London	A	0
 Vestadent Limited	London	A	0
@@ -41061,7 +40981,6 @@ VIRTUAL BECAUSE LTD	London	A	0
 Virtual Class Ltd trading as Third Space Learning	London	A	0
 Virtual Data Centre Services Ltd	Leeds	A	0
 VIRTUAL EARTH CONSULTANCY LIMITED	London	A	0
-Virtual Foods Ltd	Leamington Spa	A	0
 Virtual Human Resources LTD	London	A	0
 Virtual Operations UK	London	A	0
 Virtual Reality Property Marketing Ltd	London	A	0
@@ -41464,7 +41383,7 @@ Ward and Burke Construction Ltd	London	A	0,4
 Ward Farming Ltd	Leiston	A	0
 Ward Ferry Management UK Ltd	London	A	0
 Wardour Communications Limited	London	A	0
-Waring and McKenna Limited	London	A	0
+Wards Corner Community Benefit Society	London	A	0
 Warings Furniture	Larling	A	0
 Warm &Cold Maintenance Ltd	London	A	0
 Warm Street Ltd	London	A	0
@@ -42256,6 +42175,7 @@ Woodgrange Laundry Limited	London	A	0
 Woodhall Capital International	London	A	0,4
 Woodheyes Residential Home	Leicester	A	0
 Woodhouse Convenience Ltd T/A Woodhouse Convenience Store & Premier	Leeds	A	0
+Woodhouse Healthcare Limited T/A Woodhouse Pharmacy	London	A	0
 Woodhurst Consulting Limited	London	A	0
 Woodland Business Services Ltd	London	A	0
 WOODLAND PROPERTIES MANAGEMENT LTD	London	A	0
@@ -42479,7 +42399,6 @@ Xanadu Consultancy Limited	London	A	0,4
 Xanda Ltd	London	A	0
 Xantaro UK Ltd	London	A	0
 Xantium Labs Limited	London	A	0
-Xara Computers (UK) Limited t/a XC360	London	A	0
 Xbridge Limited T/A Simply Business	London	A	0
 XCALIBER CUT LTD	London	A	0
 XCap Ecosystem Ltd	London	A	0,4
@@ -42692,7 +42611,6 @@ YMCA Leicestershire	Leicester	A	0
 YMU Group Services Limited	London	A	0,3,4
 YO ROOMS LTD	Leicester	A	0
 Yobota	London	A	0
-Yocare Healthcare Solutions Limited	Leeds	A	0
 Yocuda Network UK Ltd	London	A	0
 Yogarajah Susilan (Sole Trader)	London	A	0
 YOGI DIVINE SOCIETY (UK)	London	A	1,10
@@ -43092,7 +43010,6 @@ ZMS London Ltd	London	A	0
 ZNS GOLDSMITH LIMITED	London	A	0
 ZOAM Ltd	London	A	0
 Zoblit Limited	Leicester	A	0
-Zodiac Events Limited	London	A	0
 Zodiac Maritime Limited	London	A	0
 ZOE CHRISTIAN CENTRE	London	A	9
 Zoe Communications Limited	London	A	0

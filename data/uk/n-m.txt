@@ -111,7 +111,6 @@ A M PROPERTIES	Sheffield	A	0
 A M QUALITY HALAL MEAT LTD	London	A	0
 A M Supplier Ltd	Pontyclun	A	0
 A Majeed Car paint	London	A	0
-A McLay and Company Limited	Cardiff	A	0
 A Million Ads Limited	London	A	0,4
 A MIRZA CONSULTANT LTD	Birmingham	A	0
 A Moloney Construction Ltd	London	A	0
@@ -329,7 +328,6 @@ Adverto Media Ltd	Gloucester	A	0
 AE Portsoken Asset Management Ltd	Hampstead	A	0,4
 Aegis Managing Agency Limited	London	A	0
 Aegon Asset Management UK Corporate Services Limited	Edinburgh	A	0,4
-AEI Music Limited	London	A	0
 Aerius Marine UK Ltd	Hartlepool	A	0
 Aerzen Machines Ltd	Loughton	A	0
 AES Smart Metering	London	A	0
@@ -541,7 +539,7 @@ All Global Media Limited	London	A	0
 ALL GRACE AFRICAN MARKET AND FOODS LTD	Clacton - On - Sea	A	0
 ALL IN 1 MOT LTD	Newport	A	0
 All In One Marketing Ltd	St Albans	A	0
-All Market Europe Limited	London	A	0
+All Market Europe Limited	London	A	0,4
 All Metal Roofing Ltd	Waltham Abbey	A	0
 All Metal Services Limited	Sutton Coldfield	A	0,4
 All Motors Ltd	Kirknewton	A	0
@@ -575,6 +573,7 @@ ALPHA 1 SHEET METAL & LASER LTD	Saint Helens	A	0
 Alpha 3 Manufacturing Limited	Scunthorpe	A	0
 Alpha Cleaning & Maintenance Limited	London	A	0
 Alpha International Ministries Ltd	Romford	A	1
+Alpha Machines Limited	London	A	0
 Alpha May Care First Ltd	Brighton	A	0
 Alpha MOT Centre Limited	Colchester	A	0
 Alphadyne Asset Management (UK) LLP	London	A	0,4
@@ -1228,7 +1227,6 @@ Benfield Park Medical Group	Newcastle upon Tyne	A	0
 BENGAGED MEDIA LIMITED	Luton	A	0
 BENGAL MASSALLA LTD TA Bengal Massalla Indian takeaway	Tamworth	A	0
 Bennett Memorial Diocesan School	Tunbridge Wells	A	0
-Bennetts Motorcycling Services Limited	Peterborough	A	0
 BENNIE'S FAST FOOD LTD T/A Mexita Maryhill	Glasgow	A	0
 BENROSS MARKETING LIMITED	Liverpool	A	0
 Benslow Music Trust	Hitchin	A	3
@@ -1340,6 +1338,7 @@ Bixely Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 BizClik Media Ltd	Norwich	A	0
 BK MOBILES LTD	London	A	0
 BK Motors Cardiff Ltd	Cardiff	A	0
+Black & Minority Ethnic Community Partnership	Brighton	A	0
 Black and Milk Residential LTD	London	A	0
 Black Box Media Consultancy Limited	London	A	0
 BLACK BOX MEDIA MARKETING LTD	Southampton	A	0
@@ -1902,7 +1901,6 @@ Charing Lodge Limited (T/A St. Michael's Nursing Home)	Westgate-On-Sea	A	0
 Charis MC Ltd	Slough	A	0
 Charismatic Evangelistic Ministry UK	Harlow	A	1,9
 Charity For Roman Catholic Purposes Administered In Connection With The English Province Of The Community Of The Religious Of Jesus And Mary	Felixstowe	A	1,10
-Charles Marcus Group Services Ltd	Fareham	A	0,4
 Charles Michie Pharmacy	Aberdeen	A	0
 CHARLOTTE MAGAZINES UK LTD T/A CHARLOTTE STREET MAGAZINES	London	A	0
 Charlotte Mensah Limited	London	A	0
@@ -2163,6 +2161,7 @@ Combat Medical Limited	St. Albans	A	0
 Comboni Missionary Sisters CIO	Birmingham	A	1,10
 Come a Casa Mediterranean Ltd	Kent	A	0
 Comech Metrology Limited	Derby	A	0
+Comgest Asset Management International Limited	London	A	0
 Commonside Management Services Limited	Bexhill-on-Sea	A	0
 Community Baptist Church North Manchester	Bury	A	1
 Community Careline Services Medway Limited	Kent	A	0
@@ -2224,7 +2223,7 @@ CooperVision Manufacturing Limited	Fareham	A	0,4
 Copner Mini Market	Portsmouth	A	0
 CORAL MARKETING STUBB LTD	Glasgow	A	0
 Coram's Fields and the Harmsworth Memorial Playground	London	A	0
-CORBY MUSLIM ASSOCIATION	Corby	A	1
+Corby Muslim Association	Corby	A	1
 Cordiant Digital Infrastructure Management LLP	London	A	0
 Cordis Medical UK Ltd	Warrington	A	0
 Cordwallis Commercials (Maidenhead) Limited	Maidenhead	A	0
@@ -2289,7 +2288,6 @@ Crescent Manufacturing Limited	London	A	0
 Crescent Medical UK Ltd	Bolton	A	0
 Crest Medical LTD	Warrington	A	0
 Crew A La Mode Ltd	Seagull Lane	A	0
-Crimson Management Services LTD	London	A	0
 Crimson Social Marketing Ltd	London	A	0
 CRIMSON TIDE MPRO LIMITED	Tunbridge Wells	A	0
 Crishanthi Manoharan T/As Straits news	Dudley	A	0
@@ -2731,7 +2729,6 @@ East London Air Service Milfa Travel Ltd T/A Milfa Travel	London	A	0
 East London Halal Meat Ltd	London	A	0
 EAST LONDON METAL ENGINEERING LTD	London	A	0
 East Marsh United	Grimsby	A	0
-East Mercia Rivers Trust	Loddington	A	0
 EAST MIDLAND HAULAGE LTD	Derby	A	0
 East Midland Homes Cooperative Limited	Nottingham	A	0
 East Midlands Academy trust	Northampton	A	0
@@ -2801,6 +2798,7 @@ EDP Midlands Limited	Birmingham	A	0
 EDR Medeso Ltd	Rotherham	A	0
 EDS MCR LTD	Manchester	A	0
 Education Matters Group	Victoria	A	0
+Eduhaven Learning Ltd T/A Monkey Puzzle Day Nursery St Albans	St Albans	A	0
 Edward McCourt & Company LLP	London	A	0
 EDX Medical Limited	Cambridge	A	0
 EEF Ltd (trading as Make UK)	London	A	0
@@ -3274,7 +3272,6 @@ Forever Manchester	Manchester	A	0
 Forge Medical Practice	Sunderland	A	0
 Forget Me Not Caring Ltd	Benfleet	A	0
 Forget Me Not Home Care Ltd	Sleaford	A	0
-Formation Media Ltd	Warwick	A	0
 FORMOSA ASSET MANAGEMENT LTD	Staines-Upon-Thames	A	0
 Formula One Management Limited	Westerham	A	0,3,4
 Forrest Medical Centre	Coventry	A	0
@@ -3927,6 +3924,7 @@ Harrop HR Missions Ltd	Epsom	A	9
 Harrow Multiple Sclerosis Therapy Centre	Harrow	A	0
 Harrow On The Hill Motors Limited	Middlesex	A	0
 Harry Martin Ltd	Harrow	A	0
+Harry Meade Ltd	Chippenham	A	11
 Harsco Metals Group Limited	London	A	0,4
 Harsimrat Ltd T/A Kang Motors	West Bromwich	A	0
 Hart Media Limited	London	A	3
@@ -4139,7 +4137,6 @@ HOME MASTER FOODS LTD	Birmingham	A	0
 Home Matters Supporting People Limited	Dudley	A	0
 HOME RETREAT PROPERTY MANAGEMENT LTD	Cardiff	A	0
 HOME SERVE (MONTON) LTD T/A SHABNA TANDOORI	Manchester	A	0
-HOME SUPPORT MATTERS CIC	Beccles	A	0
 Homeaway Property Management Limited	Nottingham	A	0
 HomeCare Mellor	Preston	A	0
 Homes and Healthcare Midlands Ltd	Walsall	A	0
@@ -4355,7 +4352,6 @@ Infinitystay Ltd t/a Manor Hotel	Exmouth	A	0
 Info Minds Ltd	Barking	A	0
 Infor (Midlands II) Limited	Shirley	A	0,4
 Information Asset Management Solutions Ltd	Colchester	A	0
-Information Security Media Group UK LTD	Windsor	A	4
 Infrastructure Matters Ltd	Guildford	A	0
 Infrastructure Matters Ltd	London	A	0
 INFRONT SPORTS & MEDIA UK LIMITED	London	A	0
@@ -4439,7 +4435,6 @@ Intrepid Minds Limited	Nuneaton	A	0
 INURFACE MEDIA LTD	London	A	0
 Inverlochy Castle Management International Ltd	Fort William	A	0
 INVERNESS MASJID ASSOCIATION	Inverness	A	0
-INVERROY CRISIS MANAGEMENT LIMITED	Edinburgh	A	0
 Invest Asset Management Ltd	London	A	0
 INVEST MULTILET & PPB LTD	Leeds	A	0
 Investa Markets Ltd	Temple	A	0
@@ -4490,7 +4485,7 @@ IT Europa Media & Intelligence Limited	Bucks	A	0
 IT MERGE LTD	Royston	A	0
 IT MOBILITY LTD	Walsall	A	0
 ITCH Media	London	A	0
-Itron Metering Solutions UK Ltd	Martlesham	A	0,4
+Itron Metering Solutions UK Ltd	Felixstowe	A	0,4
 Ittehad Metals UK Ltd	London	A	2
 Itza Media Ltd.	London	A	0
 IVAN MEGAW & SON LTD	Craigavon	A	0
@@ -4885,7 +4880,6 @@ Keshav MSM Limited	Bognor Regis	A	0
 Ketheeswaran Mandaleswaran T/As Caerphilly Petrol Station & Stores	Gwent	A	0
 Ketheeswaran Mandaleswaran T/As Trebanog Stores	Mid Glamorgan	A	0
 Kevin Mantle Dental Practice	Ilkeston	A	0
-Kew Bridge Engines Trust & Water Supply Museum	Brentford	A	0
 Kew Medical Practice	Richmond	A	0
 KeyMed (Medical & Industrial Equipment) Ltd	Southend-on-Sea	A	0,4
 Keynvor Morlift Limited	Falmouth	A	0
@@ -4940,7 +4934,6 @@ Kings Express Mart	Southend-On-Sea	A	0
 Kings Fine Cooked Meats	Wigan	A	0
 Kings Lynn Mini Mart Ltd	Kings Lynn	A	0
 KINGS MEAT & POULTRY	Birmingham	A	0
-Kings Medical Practice	Normanton	A	0
 Kings Place Music Foundation	London	A	0,3
 Kings Road Medical Centre	Harrow	A	0
 Kingsbridge Mahabharat Limited	Devon	A	0
@@ -5051,7 +5044,6 @@ Kyra Medical Ltd	Preston	A	0
 L & C Food Market (Boston) Ltd	Boston	A	0
 L & C Food Market Ltd	Boston	A	0
 L & M Autocare Ltd	Basingstoke	A	0
-L & M Upholstery Ltd	Watford	A	0
 L DOHERTY T/A AMPTHILL DENTAL PRACTICE, MISS K SAXBY AND ASSOCIATES	Bedfordshire	A	0
 L F Markey Ltd	London	A	0
 L for Law Trading as Mishoura	London	A	0
@@ -5089,7 +5081,6 @@ Ladywell Medical Centre West	Edinburgh	A	0
 Laerdal Medical Limited	Orpington	A	0
 Lafayette RE Management UK Ltd	London	A	0,2
 Lagan Airport Maintenance Ltd	Woolston, Warrington	A	0
-Lahore Cafe Bar(Manchester) Limited	Manchester	A	0
 Lahore Tika Masala (London) Limited T/A Lahore Tika Masala	London	A	0
 LAHORI MASALA SOUTHALL LTD	Southall	A	0
 LAHORI SPICE GARDEN LTD T/A MY BAGH	Manchester	A	0
@@ -5126,6 +5117,7 @@ LANSBURY ESTATE MUSLIM ASSOCIATION	London	A	1
 LANSDOWNE MINIMART LTD	Birkenhead	A	0
 LANSET MEDICAL LTD	Bollington	A	0
 Lansia Limited T/A McDonalds	Worcester	A	0
+LAPEN INNS- BARLEY MOW LTD	Peterborough	A	0
 Lapithus Management LLP	London	A	0
 Lapline Ltd t/a Bartech Marine Engineering	Colchester	A	0
 LARKLANE MINI MART LTD	Liverpool	A	0
@@ -5452,7 +5444,6 @@ Lynch4 Care Services Limited t/a Right at Home Medway	Gillingham	A	0
 Lynn Macbain	Harrogate	A	0
 LYNWOOD (LONDON) PROJECT MANAGEMENT LTD	Bath	A	0
 LYNWOOD MEDICAL CENTRE	Romford	A	0
-Lyons Business Service Ltd (TA Mail boxes)	London	A	0
 M & A BRANDS LTD	London	A	0
 M & A Convenience Stores Ltd	Llanelli	A	0
 M & Co Accountants Limited	Bedford	A	0
@@ -5909,6 +5900,7 @@ MA Retail Birmingham Limited	Birmingham	A	0
 MA SERVICE STATION LTD	Barking	A	0
 MA Shop Design Limited	Leicester	A	0
 MA.GI.MI LTD T/A NAPOLI ON THE ROAD	Chiswick	A	0
+MA.GI.MI SOHO LTD	London	A	0
 MA3 Limited	Newcastle Upon Tyne	A	0
 MAA Cash And Carry	Worthing	A	0
 MAA CONSULTANCY SERVICES LIMITED	Greenford	A	0
@@ -6533,6 +6525,7 @@ Maison Ferrand UK Ltd	London	A	0
 Maison Francaise d'Oxford	Oxford	A	0
 Maison Francois	London	A	0
 Maison Moti Limited	Enfield	A	0
+MAISON OASIS PROPERTIES LTD	London	A	0
 Maison puget french bakeries ltd	London	A	0
 Maison Sport	London	A	0
 MAISON SUZU CO., LTD.	London	A	4
@@ -6787,7 +6780,6 @@ Malvern Inns Three Ltd	Harrogate	A	0
 Malvern Inns Two Ltd t/a The Square and Compass	Harrogate	A	0
 Malvern Panalytical Limited	Malvern	A	0,4
 Malvern Services Ltd	Hartlepool	A	0
-Malvern Theatres Trust Ltd	Malvern	A	0
 Malvirt Limited T/A Birchwood Care Services	London	A	0
 Malwa Express Transport liMITED	Staines	A	0
 Malwa Plant Training Ltd	Ruislip	A	0
@@ -7269,7 +7261,6 @@ Marathon Music Limited	London	A	0,3
 MARATHON TRADE & CONSULTING LIMITED	London	A	0
 Marathon Trading and Supply Services Limited	London	A	0,4
 Marathonians Music Group Limited	London	A	0
-Marble & Joinery Workshop LTD	London	A	0
 Marble Aerospace Limited	Chippenham	A	0
 MARBLE ARCH EXPRESS LTD	London	A	0
 MARBLE ARCH INN	Marble Arch	A	0
@@ -7360,7 +7351,6 @@ Margin Goods Group Ltd	London	A	0
 MARGIN SOLUTIONS LTD	Glasgow	A	0
 Margiotta Limited	Edinburgh	A	0
 Margo Consulting Ltd	London	A	0,4
-Margot Bakery Ltd	London	A	0
 Marhaba Charitable Trust & Masjid Al Noor	Boston	A	1,9,10
 MARHABA SWEETS LTD	Blackburn	A	0
 MARHABA TELECOMMUNICATION SYSTEMS LTD	Birmingham	A	0
@@ -7473,7 +7463,6 @@ MARJAN FASHION LIMITED	Loughton	A	0
 Marjan Tile Limited	London	A	0
 Marjolo Partners Ltd	Sheffied	A	0
 Marjoram Trading Ltd	Chelmsford	A	0
-Marjorie McClure School	Chislehurst	A	0
 MARK & SONS LIMITED	Ilford	A	0
 Mark Allen Group	London	A	0
 Mark Asplin Whiteley Ltd	Whitby	A	0
@@ -7493,10 +7482,8 @@ Mark It Fresh Limited	Redditch	A	0
 MARK LOUCAS LIMITED	London	A	0
 Mark O'Lone	Ardkeen	A	0
 Mark Rubinstein Ltd	London	A	3
-Mark Ryan Consulting	Wellingborough	A	0
 Mark Taylor Support Ltd	Telford	A	0
 Mark Time Care Limited	Nottingham	A	0
-Mark Wray Architects Limited	Bath	A	0
 MARK'ENNOVY PERSONALIZED CARE LIMITED	Romsey	A	0
 Mark's Cotswold Bakery Ltd	Chipping Norton	A	0
 Mark-Up Tools Limited	Manchester	A	0
@@ -7857,7 +7844,6 @@ Marys Meals International	Glasgow	A	0
 MARYSVILLE MEDICAL PRACTICE	Shrewsbury	A	0
 Maryvale & News & Wine Limited	Birmingham	A	0
 Marzano Limited	York	A	0
-MAS Associates (Scot) Limited	Glasgow	A	0
 Mas Bazaar Ltd T/A Ujan Bhati	Bedfordshire	A	0
 Mas Bazaar Retail and Wholesale Limited	Newport	A	0
 MAS BAZAR BETHNAL GREEN LTD t/a Mas Bazar	London	A	0
@@ -8031,6 +8017,7 @@ MASUTAKI LIMITED	London	A	0
 Maswell Park Food & Wine Ltd	Hounslow,Middlesex	A	0
 MASZ TECHNOLOGIES LIMITED	Leicester	A	0
 Mat Zero Heat Ltd	Hexham	A	0
+Mat-Tech joining technologies limited	Stone	A	0
 MATA Architects Limited	London	A	0
 MATA CHINTPURNI MANDIR LTD TRADING AS	Wolverhampton	A	0,1,10
 Mata Sahib Kaur Educational Trust	Leicester	A	9
@@ -8276,7 +8263,6 @@ Maxident Clinic	London	A	0
 MAXIDENT LIMITED	London	A	0
 Maxies Bistro	Edinburgh	A	0
 MAXIGAIN LTD	Sussex	A	0
-Maxilion Ltd	Thames Ditton	A	0
 Maxilux Systems Ltd	Coventry	A	0
 MAXIM EYES (UK) LIMITED	Sutton	A	0
 Maxim London Limited T/A Maxim Food and Wine	Yiewsley	A	0
@@ -8293,6 +8279,7 @@ Maximum Potential Ventures Ltd	London	A	0
 Maximum Solution Consulting (UK) Ltd.	Cottingham	A	0
 Maximus Accountants	Cardiff	A	0
 Maximus Haulage Limited	Rushden	A	0
+MAXIMUS HOTELS LIMITED	London	A	0
 MAXIMUS STAFFING LTD	Leicester	A	0
 MAXIMUS STAFFING LTD	London	A	0
 MAXIMUS SUPPORT SERVICES LTD	Shanklin	A	0
@@ -8862,7 +8849,6 @@ Meallmore LTD	Inverness	A	0
 Meals 4U Ltd.	Loughborough	A	0
 MEALTIME MALATANG LTD	London	A	0
 Mealzo Limited	Glasgow	A	0
-Meaningful Care Matters	Hove	A	0
 Mearns Energy Solutions Ltd	Glasgow	A	0
 Mearns New1 Limited	Glasgow	A	0
 Mears Group PLC	Gloucester	A	0
@@ -8888,7 +8874,6 @@ Mecalux UK Ltd	Birmingham	A	0,4
 Mecc	Oakham	A	0
 MECCA HALAL MEAT LIMITED	Birmingham	A	0
 Mech Power Limited	Harrow	A	0
-Mech-Tool Engineering Limited	Darlington	A	0
 Mecha Engineering Limited	Slough, England	A	0
 Mechadyne International Limited	Kirtlington	A	0,4
 Mechanical Installation & Maintenance (NI) Limited	Londonderry	A	0
@@ -8970,7 +8955,6 @@ Media Concierge Services Limited	London	A	0
 Media Finance Capital Limited	London	A	0
 Media Forty Two Limited	London	A	0
 Media Interactive Europe Ltd	Bromley	A	0
-Media IP Rights Limited	London	A	0
 MEDIA IT SOFT LIMITED	Swindon	A	0
 Media Legal Defence Initiative	London	A	0,9
 Media Liberty Ltd	London	A	0
@@ -8978,7 +8962,6 @@ Media Minds Global Ltd	Claygate	A	0
 MEDIA PRODUCTIONS & SOLUTIONS INT LTD	London	A	3
 Media Reach Advertising Limited	London	A	0
 Media Source Plus Ltd.	London	A	0
-Media Street Limited	Exeter	A	0
 Media Ventures International Limited	London	A	0
 MEDIA ZOO LIMITED	London	A	0
 MEDIA.WORK LONDON LTD	London	A	0
@@ -9149,7 +9132,6 @@ MEDLEARN LTD	Oxford	A	0
 Medley Pharma Limited	Bootle	A	0
 MEDLINE INDUSTRIES LIMITED	Warrington	A	0
 Medline Recruitment Ltd	Essex	A	0
-Medlock Dry Construction Limited	Hailsham	A	0
 Medlock Medical Practice	Manchester	A	0
 Medlock Solicitors Limited	Manchester	A	0
 Medly AI Limited	London	A	0
@@ -9241,7 +9223,7 @@ MEGA BEAUTY LIMITED	London	A	0
 MEGA CCTV Ltd	Newcastle Upon Tyne	A	0
 Mega Choice Support Ltd	Brackmills	A	0
 MEGA CUTS LIMITED	Preston	A	0
-Mega Events/Travel/Music Ltd	London	A	3
+Mega Events/Travel/Music Ltd	London	A	0,3
 Mega Fortris (UK) Limited	Burntwood	A	0
 Mega Gas Services Limited	Nottingham	A	0
 Mega Glass Limited	Luton	A	0
@@ -9436,6 +9418,7 @@ MENG & WING LTD	Ringwood	A	0
 Menicon Limited	Northampton	A	4
 MENIER CHOCOLATE FACTORY	London	A	3
 Meniga Limited	London	A	0,4
+Menissez Bakery Group UK Limited	Norwich	A	0
 Menlo Security Limited	Bracknell	A	0,4
 Menomadin Limited	London	A	0
 Menorah grammar School	Edgware	A	0
@@ -9866,7 +9849,6 @@ METRON ENERGY APPLICATIONS S.A.	Immingham	A	0,4
 Metron Group Ltd	Inverurie	A	0
 Metronix Limited t/a The Exchange and Hop and Anchor	Aberdeenshire	A	0
 Metronome Capital LLP	London	A	0
-Metropolis Hairdressing Ltd	Kingston upon Thames	A	0
 Metropolis International Group Ltd	London	A	0
 METROPOLITAN ACCOUNTANTS LTD	Harrow	A	0
 Metropolitan Housing Trust Ltd	London	A	0
@@ -9906,7 +9888,6 @@ Mexichem Speciality Compounds Limited	Melton Mowbray	A	0,4
 Mexichem Specialty Compounds Limited	Melton Mowbray	A	0,4
 MEXICHEM UK LIMITED (t/a Koura)	Cheshire	A	0,4,7
 MEXITALY GROUP LONDON LTD	London	A	0
-Mextemps Ltd	Middlesex	A	0
 Meyer Office Solutions Limited	London	A	0
 Meyn Poultry Equipment Limited	Basingstoke	A	0
 MEYRA HOLDINGS LIMITED	Dunstable	A	0
@@ -10179,7 +10160,6 @@ MiCiM Ltd	Reading	A	0
 Mick Appleby Racing & Breeding Ltd	Oakham	A	0
 Mick Perrin Worldwide Holdings Ltd	Brighton	A	3
 MICKI'S NEWS	Raynerspark	A	0
-MICKS EEL SUPPLY LTD	London	A	0
 Micon International Co Limited	Norwich	A	0
 Micorport CRM UK Limited	Chester	A	0
 MICRAH HEALTHCARE LTD	Hemel Hempstead	A	0
@@ -10260,9 +10240,7 @@ Midas VFX Ltd	London	A	0
 Midasplayer.com Limited	London	A	0,4
 Midcare Services Ltd	Brierley Hill	A	0
 MidCo Care Limited	Hatfield	A	0
-Midcounties Cooperative	Warwick	A	0
 Middle Chare Medical Group	Chester Le Street	A	0
-Middle East & European Trading Ltd	Altrincham	A	0
 Middle East Airlines - Air Liban	London	A	0,4
 Middle East News UK Limited	London	A	0,4
 Middle East Petroleum & Economic Publications (UK) Limited	London	A	0
@@ -10606,7 +10584,6 @@ Millgrove construction	Winchester	A	0
 Millicom Services UK Ltd	London	A	0,4
 Millie Hine	Reading	A	11
 Millies Care and Support Agency Limited	Bath	A	0
-Milligan Group Ltd	Dumfries	A	0
 Milliken Industrials Ltd	Wigan	A	0,4
 Milliman Financial Strategies Ltd	London	A	0,4
 Milliman LLP	London	A	0,4
@@ -11493,7 +11470,6 @@ MOBIHIVE LABS LTD	Ilford	A	0
 MOBILE & COMPUTER SHOP LIMITED	Edmonton Green	A	0
 Mobile And Vape Hub Ltd	London	A	0
 MOBILE ARENA BRISTOL LIMITED	Newton Abbot	A	0
-Mobile Broadband Network Limited	Reading	A	0
 Mobile Buddy Ltd	Port Talbot	A	0
 Mobile Car Services (London) LTD	Edgware	A	0
 MOBILE CARE ACCESORIES LIMITED	Telford	A	0
@@ -11591,7 +11567,6 @@ MODE AGENCE LTD	London	A	3
 MODE GLOBAL LIMITED	London	A	0
 mode transport limited	Birmingham	A	0
 Modebest Builders Limited	Northolt	A	0
-Modece Architects	Stowmarket	A	0
 Model Media Ltd	Oakham	A	3
 ModelML Limited	London	A	0
 MODELS FO (UK) LTD	Manchester	A	0,2
@@ -11836,7 +11811,7 @@ Monarch Healthcare Ltd	Nottingham	A	0
 MONARCH KM LTD T/A DOWNSVALE NURSING HOME	Dorking	A	0
 Monarch Medical Group Ltd	Chester	A	0
 Monarch Solicitors Ltd	Manchester	A	0
-Monarch Studios Limited	Cranleigh	A	3
+Monarch Studios Limited	Peaslake	A	3
 Monarchy Care Services LTD	Knaresborough	A	0
 Monark Garments LTD	Manchester	A	0
 Monark Limited	Harrogate	A	0
@@ -11905,7 +11880,6 @@ Monitor Systems Scotland Limited	Aberdeen	A	0
 Monitox Limited	London	A	0
 Monitra Ltd	Salford, UK	A	0
 Monitronics Limited	London	A	0
-Monivolt LTD	London	A	0
 Monkey Barrel Comedy Ltd	Edinburgh	A	0
 Monkey Puzzle Day Nursery, Surbiton	Surbiton	A	0
 Monkey Puzzle Stoke Newington Day Nursery	London	A	0
@@ -11949,7 +11923,6 @@ Monro Limited	Coalville	A	0
 Monroe Partners Limited	London	A	0
 MONS FROMAGER-AFFINEUR LTD	London	A	0
 Monsac (UK) Limited T/A Alma Home	London	A	0
-Monsell Pharmacy	Leicester	A	0
 MONSERRATE LTD	Brighton	A	0
 MONSIEUR LTD	Essex	A	0
 Monsoon (MM) Limited	Birmingham	A	0
@@ -12112,7 +12085,6 @@ Moonz Orthodontics Ltd	London	A	0,4
 Moor and Coast Ltd	Whitby	A	0
 Moor Choice Ltd	Leeds	A	0
 Moor Food Ltd T/A The Bank	Rickmansworth	A	0
-Moor Hall Restaurant Limited	Ormskirk	A	0
 Moor House Residential Care Home	Middlesex	A	0
 Moor House School & College	Oxted	A	0
 MOOR LANE MOTORS LIMITED	Leeds	A	0
@@ -12170,7 +12142,6 @@ Mora Design Ltd	Chadlington	A	0
 Morae Global UK Limited	London	A	0,4
 Morah Services Limited t/a Clarity Homecare Essex	Chigwell	A	0
 Moral Care	Overton	A	0
-Morales Advisory Services	London	A	0
 MORALIS GROUP LIMITED	South Woodford	A	0
 MORALY LIMITED	Bury	A	0
 MORAN'S RETAIL LTD	Londonderry	A	0
@@ -12225,6 +12196,7 @@ Morgan Advanced Materials plc	Windsor	A	0,4
 Morgan Berkeley Limited	Pinner	A	0
 Morgan Cargo Ltd	Slough	A	0
 Morgan Group Associates Ltd	London	A	0
+Morgan Has Solicitors Ltd	London	A	0
 Morgan Hill Solicitors Ltd	Ilford	A	0
 MORGAN INGLAND LIMITED	Birmingham	A	0
 Morgan Latif Ltd	London	A	0
@@ -12583,6 +12555,7 @@ Movar Group	London	A	0
 MOVATE UK LIMITED	Ringwood	A	0,4
 Move & Do Consultancy & Trading Ltd	London	A	0
 MOVE & HEAL PHYSIO LTD	London	A	0
+MOVE AHEAD CARE LIMITED	Dagenham	A	0
 Move AI Ltd	London	A	0
 Move Direct Limited	Manchester	A	0
 MOVE RIGHT EXPRESS BIRMINGHAM LTD	Birmingham	A	0
@@ -12680,7 +12653,6 @@ MPT Ashtead Limited	London	A	0,4
 MPT UK Services Limited	London	A	0,4
 MQ Hassan Solicitors	London	A	0
 MQ Law Limited	London	A	0
-MQ: Transforming Mental Health	London	A	0
 MQA Limited	Huntingdon	A	0
 MQAS CARS LTD	Blackburn	A	0
 MQB F&B LTD	Droitwich	A	0
@@ -12758,13 +12730,11 @@ Mr Chilli Liverpool Ltd	Liverpool	A	0
 MR CHINNIAH RAVIKUMAR T/A JET CLAPTON SERVICE STATION	London	A	0
 MR CHIPPY CAERPHILLY LIMITED	Caerphilly	A	0
 Mr Chips	Hereford	A	0
-Mr Chow Restaurant Limited	London	A	0
 Mr Chris Fagan	London	A	11
 MR CLUTCH AUTOCENTRES LTD.	Kent	A	0
 MR CoilTech Limited	Glasgow	A	0
 Mr D A J HODGE	Okehampton	A	0
 Mr D G Patel & Mrs M D Patel T/A Go Local Extra & Corner Cash Store	Dewsbury	A	0
-Mr David Ashby	Middle Barton, Chipping Norton	A	11
 Mr David Haye t/a David Haye	London	A	11
 Mr Dhaval Gosaliya & Mrs Suhani Shah T/A Navkar Enterprises	Kettering	A	0
 Mr Dhirendra Patel and Mrs Seemaben Patel trading as Fifth Road Stores	Newbury	A	0
@@ -13370,6 +13340,7 @@ MTP COOLING LTD	Slough	A	0
 MTQ TRADING LTD	London	A	0
 MTR Corporation (Crossrail) Limited	London	A	0,4
 MTR Corporation Limited	London	A	4,7
+MTR Group Ltd	Harlow	A	0
 MTR RETAIL LTD	Cardiff	A	0
 MTS Healthcare	Basildon	A	0
 MTS Investment LTD	Gwent	A	0
@@ -14002,6 +13973,7 @@ Mylocum Ltd	Ilford	A	0
 MyMakan Restaurant	Norwich	A	0
 MYMART LTD	Heston	A	0
 MYMEDS HEALTHCARE LTD	London	A	0
+MyMil Limited	Leicester	A	0
 MyMil Limited	Loughborough	A	0
 MyMiniFactory Ltd	London	A	0
 Mynas Care LTD	Nelson	A	0
@@ -14272,7 +14244,6 @@ NGM (MIDDX) LTD	Wembley	A	0
 NHS Greater Manchester Integrated Care	Manchester	A	0
 NHS Kent and Medway ICB	Maidstone	A	0
 Niall McLaughlin Architects Ltd	London	A	0
-Nice Accounting & Management Limited	London	A	0
 Nicholl Plaster Mouldings	Belfast	A	0
 Nick Grace Management Ltd	Richmond	A	0,3
 Nickel Digital Asset Management Limited	London	A	0
@@ -14304,7 +14275,7 @@ NMD MARKETING LTD	Lewes	A	0
 NMK Motors Limited	Grays	A	0
 NN MANCHESTER LIMITED	Manchester	A	0
 NNDev Limited T/As Manor Dental Practice	Bath	A	0
-No Logo Media Limited	Edinburgh	A	0
+No Logo Media Limited	North Berwick	A	0
 No Place Like Home Care Midlands Ltd	Leicestershire	A	0
 No8 Manchester Ltd	Manchester	A	0
 Nobel Oil E&P Management (UK) Limited	London	A	0
@@ -14362,7 +14333,6 @@ Norton Way Motors Ltd	Letchworth	A	0
 Norwich Central Mosque and Islamic Community Centre	Norwich	A	0
 Norwood Medical Centre	Sheffield	A	0
 Nosara Capital Management Limited	London	A	0
-Nostalgia Media Limited	Edinburgh	A	0
 Notes: Music & Coffee Ltd	London	A	0
 NOTEWORTHY MANAGEMENT LTD	London	A	0
 Notion Capital Managers LLP	London	A	0
@@ -14398,9 +14368,9 @@ Nursery Road Capital Management Limited	London	A	0
 Nursing and Midwifery Council	London	A	0
 NW Media Publishing UK Ltd	London	A	0
 NWD Wealth Management	London	A	0
-NWI MANAGEMENT UK LTD	London	A	0
 NYSDILL HOTEL MANAGEMENT LTD	Norwich	A	0
 O' Kane Meats (NI) Ltd	Derry	A	0
+O'Brien Moran & Co. Ltd.	West Sussex	A	0
 O'Melveny & Myers LLP	London	A	0,4
 O'Neill Modernmedia (OMM) Ltd	Maidenhead	A	0
 O3 Facilities Management LTD	Leicester	A	0
@@ -14522,7 +14492,6 @@ Orbis Portfolio Management (Europe) LLP	London	A	0,4
 Orbit Media Solutions Limited	London	A	0
 Orbit Metro Limited	London	A	0
 Orbital Materials Ltd	Elsted	A	0,4
-Orbital Mobile Ltd	London	A	0
 Orcades Marine Management Consultants Ltd.	Kirkwall	A	0
 Orchard Global Asset Management LLP	London	A	0,4
 Orchard house (midlands) limited	Sutton Coldfield	A	0
@@ -14958,6 +14927,7 @@ Pound Metro Limited	Dagenham	A	0
 Power Electronic Measurements Limited	Nottingham	A	0
 Power Link Machine (UK) Co Ltd	Leeds	A	0
 Power Metal Resources PLC	London	A	0
+PP Asset Management Ltd	London	A	0
 PP Stores Limited t/as Market Hill Convenience Store-Premier	Barnsley	A	0
 PPS Metal Recycling Limited	Scunthorpe	A	0
 PR PROPERTY MAINTENANCE (UK) LTD	Birmingham	A	0
@@ -15045,6 +15015,7 @@ Prime Metro Properties	London	A	0
 Prime Move Investments	Leicester	A	0
 PRIME SECURITY AND RESOURCE MANAGEMENT LTD	Peterborough	A	0
 Prime Sports and Media Limited	London	A	0
+PRIMECARE MANGEMENT SERVICES LTD	London	A	0
 Primechoice Property Management Ltd	Manchester	A	0
 Primeguard Workforce Management Ltd.	Southampton	A	0
 Primestock Meats	Armagh	A	0
@@ -15348,12 +15319,11 @@ RED MIRACLE (SOUTHALL) LIMITED T/A Dominos	Southall	A	0
 RED MIRACLE LIMITED T/A Dominos	London	A	0
 RED MIRACLE T/A Dominos	Shrewsbury	A	0
 Red Miracle Wokingham Ltd	Middlesex	A	0
-Red Mist Leisure	Stratfield Turgis	A	0
 Red Ribbon Asset Management PLC	London	A	0
 Red Rock Estate and Property Management Limited	Beaumont	A	0
 Red Roofs Midlands Limited	Newark	A	0
 Red Smart Modesty	London	A	0
-REDCLIFF MGT LTD	Hemel Hempstead	A	3
+Redcliff Mgt Ltd	Hemel Hempstead	A	3
 Redditch Mosque Trust	Redditch	A	1,10
 Reddy Pai Metals Ltd	Cardiff	A	0
 Reddys Retails Ltd T/A M.G Grocers	Kilbirnie	A	0
@@ -15790,7 +15760,6 @@ SAPPORO TRADE INTERNATIONAL LTD T/A TARIQ HALAL MEATS	London	A	0
 SAQIB HALAL MEAT LTD	Halifax	A	0
 SAQIB MUSTAFA T/A LINK GADGETS	Aylesbury	A	0
 SAR MOTORS LTD	Swindon	A	0
-Sara Miller Design Ltd.	London	A	0
 Saracens Multi-Academy Trust	London	A	0
 SARAGINIDEVI PARAMESWARAN TRADING AS SHOTTON MINI MARKET	Durham	A	0
 Sarah Millis	Horsham	A	0
@@ -15809,7 +15778,6 @@ SAVASAACHI MARKETING AGENCY LTD	Oldham	A	0
 Save Mart Supermarket Ltd T/A Save Mart Supermarket	London	A	0
 Save My Exams Limited	London	A	0
 SAVER MERCHANT LTD T/A Novopay	Luton	A	0
-Saville Medical Group	Newcastle upon Tyne	A	0
 Savoy Park Hotel Management Limited	Ayr	A	0
 Savvy Marketing, PR and Growth Ltd	Wolverhampton	A	0
 Saxo Capital Markets UK Ltd	Canary Wharf	A	0,4
@@ -16370,7 +16338,6 @@ spot on minds Ltd	London	A	0
 SPOT ON VEHICLE MANAGEMENT LTD	Wembley	A	0
 Spring Gardens Group Medical Practice	Worcester	A	0
 SPRING MEADOWS (CARE) LIMITED	Swansea	A	0
-Springfield Manor Gardens	Preston	A	0
 Springfield Manor UK Limited T/A Springfield Manor Nursing Home	Guildford	A	0
 Springfield Medical Practice	Glasgow	A	0
 Springfields Medical Centre	Warrington	A	0
@@ -16530,7 +16497,6 @@ St. Michaels & All Angels Church	London	A	1,10
 St.Peter's Mar Thoma Church East Area,London-UK	Romford	A	1
 Stable Asset Management Limited	London	A	0
 Stack 'M High Limited	Weyhill	A	0
-Stadium Traffic Management Ltd	Coventry	A	0
 Staff Management Limited	London	A	0
 Stagwell Media (NRG) UK Limited	London	A	0,4
 Staines Motors Ltd	Staines-upon-Thames	A	0
@@ -16546,7 +16512,6 @@ STAR CITY MOTORS LIMITED	Birmingham	A	0
 Star Lane Medical Centre	Canning Town	A	0
 Star Marketing & Distribution Limited	Ruislip	A	0
 STAR MARKETING SOLUTIONS LTD	Nelson	A	0
-STAR METAL FABRICATION LTD	Hoddesdon	A	0
 Star Micronics Europe Ltd	Aylesbury	A	0,4
 Star Micronics GB Limited	Derby	A	4,7
 STAR MOBILE RETAIL LTD T/A STAR MOBILE	Manchester	A	0
@@ -16892,7 +16857,6 @@ TECH ENABLED MARKETING LTD (Trading name: ZYXWARE TECHNOLOGIES)	London	A	0,4
 Tech Mahindra Limited	Milton keynes	A	0,4
 Tech Manage Limited	Carterton	A	0
 TECH MANIA LIMITED	Birmingham	A	0
-TECH MTA LTD	Redcar	A	0
 TECH PEOPLE MANAGED SERVICES LTD	Slough	A	0
 TECH-EPOCH MOBILE SOLUTIONS LTD	Southall	A	0
 TECHCOM COMPUTER REPAIRS LIMITED T/A BROADWAY MOBILES & COMPUTERS	Surrey	A	0
@@ -16900,7 +16864,6 @@ TECHFLOW MARINE LTD	Cramlington	A	0
 TECHIE MAX UK LIMITED	Hampshire	A	0
 TechInsights Market Analysis Limited	Milton Keynes	A	0,4
 Technobiz Limited Managing	Camberwell	A	0
-Technology Management (Midlands) Ltd	Wolverhampton	A	0
 Techtools (Morden) Ltd	Sutton	A	0
 Tecman Speciality Materials Ltd	Leamington spa	A	0
 Tectum Roofing and Maintenance Ltd	Birmingham	A	0
@@ -17185,7 +17148,6 @@ The McAvoy Group Ltd	Lisburn	A	0
 The McLean Partnership Ltd	London	A	0
 THE MCS SERVICE COMPANY LIMITED T/A MCS	Daresbury	A	0
 The MDS Group Global Limited	Greater Manchester	A	0
-The Meat Counter	Falmouth	A	0
 THE MEAT MASTER BUTCHERY UK LTD	London	A	2
 The Meating Room	Berkhamsted	A	0
 The Meating Room Harpenden Ltd	Al5 4Sa	A	0
@@ -17540,7 +17502,7 @@ Total Motion Limited T/A Total Motion Vehicle Management & Pink Vehicle Leasing	
 TOTAL MOTOR CARE UK LTD	Surrey	A	0
 Total Project Management Group Ltd	Bonnyrigg	A	0
 Total Temperature Management	Luton	A	0
-Total Waste Management Alliance Limited	Aberdeen	A	0,4
+Total Waste Management Alliance Limited	Aberdeen	A	4
 TotalEnergies Marketing UK Ltd	London	A	0,4
 Totteridge Millhillians Cricket Club	London	A	11
 Touchpoints Marketing	Mansfield	A	0
@@ -17588,6 +17550,7 @@ Travelpack Marketing & Leisure Services Ltd	Wembley	A	0
 Treacle Media Limited	Guildford	A	0
 Tredon Management Ltd trading as The Jacobean Hotel	Coventry	A	0
 Tree of Life Ministries	Mitcham	A	1
+TREE OF LIFE MINISTRIES UK	Carlisle	A	10
 Trend Micro (UK) Limited	London	A	0,4
 Trendzhouse limited T/A Maria's Flowers	Cwmbran	A	0
 Trent Meadows Medical Practice	Burton On Trent	A	0
@@ -17595,7 +17558,6 @@ Trent Vale Medical Practice	Stoke on Trent	A	0
 Trentside Manor Care Home Limited	Stoke on Trent	A	0
 Trentside Medical Group	Netherfield	A	0
 Tresidor Investment Management (UK) Ltd	London	A	0
-Trevibban Mill Ltd	Wadebridge	A	0
 Trident Digitial Media Limited	London	A	0
 TRIDENT ENERGY MANAGEMENT LIMITED	London	A	0,4
 Trihaven Management Limited	Mayfair	A	0
@@ -17883,7 +17845,6 @@ Verity Medical Limited	Romsey	A	0,4
 Vermeg Management Limited	London	A	0,4
 Vertek Metalworks Limited	Andover	A	0
 Vertu Motors plc	Gateshead	A	0
-Vessconn Maritime Ltd	London	A	0
 Vetness Limited t/a The Vet Station Molesey	East Molesey	A	0
 VG Mso Ltd	Belfast	A	0
 VIAVIX MEDIA LIMITED	Norwich	A	0
@@ -18000,7 +17961,6 @@ Wanis Management Services LLP	London	A	0
 Wansabai Limited t/a Wansabai Thai Massage and Spa	Bracknell	A	0
 Waqas Halal Meat	Rochdale	A	0
 Ward Ferry Management UK Ltd	London	A	0
-Waring and McKenna Limited	London	A	0
 WARIS ENTERPRISES LIMITED T/A Sheesh Mahal	Middlesex	A	0
 Warley Car Clinic (Mid) Limited	Birmingham	A	0
 Warm &Cold Maintenance Ltd	London	A	0
@@ -18013,6 +17973,7 @@ Wasi Cinematic Media Ltd	Birmingham	A	0
 Wat Matchimaram UK	Leeds	A	10
 WAT MONGKHONWARARAM UK	Loughborough	A	1,9,10
 WATAN HALAL MEAT LIMITED	Birmingham	A	0
+Watch House Associates Ltd T/A Magellan Motorcycle Tours	Raynesway	A	0
 Water Margin Restaurant	Coleraine	A	0
 WATER SYSTEM MANAGEMENT LTD	Edgware, Middlesex	A	0
 Waterfall Asset Management (UK) LLP	London	A	0,4

@@ -21,7 +21,6 @@ ABRONN MEDICAL UNITS UK LIMITED	Manchester	A	0
 Absa Securities United Kingdom Limited	London	A	0,4
 Ace Care 4 U Limited	Nottingham	A	0
 Acerinox (U.K.) LIMITED	West Midlands	A	0,4
-Acker U.K. Ltd.	London	A	0
 Actelligent (U.K.) Company Limited	London	A	0
 AD UD DEEN LTD	London	A	0
 AD URMSTON RESTAURANTS LTD	Manchester	A	0
@@ -75,7 +74,6 @@ Angels Unlimited Nurseries LTD	Thornton Heath	A	0
 Anglia Ruskin University	Chelmsford	A	0,12
 ANJANA TRADING U.K. LTD	Kingstanding	A	0
 ANN USA NAILS LTD	Norwich	A	0
-Anthomania Ltd t/a Untitled Flowers	London	A	0
 AnyVision (U.K.) Limited	London	A	0
 Apex Ultra Racing Limited	Woking	A	0,4
 Appian Capital U.K. Limited	London	A	0
@@ -87,7 +85,6 @@ Arden University	Coventry	A	0
 ARMAAN TRADING LTD T/A USAVE	Falkirk	A	0
 Armundia United Kingdom Ltd	London	A	0,2
 Arts University Bournemouth	Poole	A	0
-Arts University Plymouth	Plymouth	A	0
 ArtsLans Urban Ltd	London	A	0
 AS COURIERS U.K. LIMITED	Bilston	A	0
 Ascot Underwriting Holdings Limited	London	A	0,4
@@ -146,7 +143,6 @@ Bestone Up Limited	Merseyside	A	0
 Bethel United Church of Jesus Christ (Apostolic) UK	West Bromwich	A	0
 BHOJSONS (U.K.) LIMITED	London	A	0
 Bhupenra Kantibhai & Umesh Kantibhai Patel T/A Costcutter Convenience Store	London	A	0
-BIM United Kingdom Ltd	Bolton	A	7
 Birmingham City Students' Union	Birmingham	A	0
 Birmingham City University	Birmingham	A	0
 Birmingham Newman University	Birmingham	A	0
@@ -568,7 +564,6 @@ Krispy Kreme U.K. Limited	Camberley	A	0
 KRS UNITED SERVICES LTD	Wembley	A	0
 KYOCERA Document Solutions (U.K.) Limited	Reading	A	0,4
 KZP FOODS LIMITED T/A UPPINGHAM CHIPPY	Leicester	A	0
-L & M Upholstery Ltd	Watford	A	0
 L J Heffernan Utilities Ltd	Brighouse	A	0
 LAMILUX U.K. LIMITED	Suffolk	A	0
 Lanas Investments (U.K.) Limited	London	A	0
@@ -745,7 +740,6 @@ Next Geosolutions UKCS Limited	Norwich	A	0
 Next Unicorn Ltd	London	A	0
 NGP Utilities Ltd	Gateshead	A	0
 NH Foods U.K. Limited	London	A	0,4
-Nine United Properties UK ltd	London	A	0
 NISSIN (U.K.) LIMITED	West Drayton	A	0,4
 Nissin (U.K.) Ltd.	West Drayton	A	0,4
 NKB & Associates U.K. Limited	Bedford	A	0
@@ -1320,6 +1314,7 @@ UF01 LTD	Glasgow	A	0
 UF03 LTD	Dundee	A	0
 UFA Distro Ltd	Salford	A	0
 UFA Marketplace Limited	Liverpool	A	0
+Ufenau Capital Partners Limited	London	A	0
 UFFIZZI RESTAURANT LTD	London	A	0
 Ufford Park Limited	Suffolk	A	0
 Ufix LIMITED	Ilford	A	0
@@ -1646,7 +1641,6 @@ UNI LADDER CONSULTANCY LIMITED	London	A	0
 UNI SPACE HOLDINGS LTD	England	A	0
 UNI-FLY HeliworX Limited	Warwick	A	0
 UNI4M MEDIA LIMITED	Manchester	A	0
-Unibal Energy Limited	London	A	0
 UNIBAR RESTAURANT LIMITED	Harrow	A	0
 Unibis Limited	Manchester	A	0
 Unibos Limited	Swindon	A	0
@@ -2330,7 +2324,6 @@ UPROOT TECHNOLOGIES LTD	Milton Keynes	A	0
 UPS Ltd	Middlesex	A	0,4
 UPSCALE CARE LIMITED	London	A	0
 Upscale Consultants Ltd	Kennington	A	0
-Upscale Utilities Limited	Kent	A	0
 Upscope Ltd	London	A	0
 Upside Studio Ltd	London	A	0
 Upsidevalue Renewables Group Ltd	London	A	0
@@ -2448,7 +2441,6 @@ UrbanChain Ltd	Manchester	A	0
 URBANE MANAGEMENT SOLUTIONS LIMITED	London	A	0
 Urbanist Architecture Ltd	London	A	0
 Urbanomic Media Ltd	Falmouth	A	0
-Urbanomy Limited	Crodyon	A	0
 URBANPOINT PROPERTY MANAGEMENT LTD	New Malden	A	0
 UrbanTide Limited	London	A	0
 Urbaser Ltd.	Cheltenham	A	0,4,7
@@ -2567,7 +2559,7 @@ Utmost Life and Pensions Limited	Aylesbury	A	0
 UTMOSTCARE LIMITED	Aylesbury	A	0
 Utophee LTD	Chelmsford	A	0
 Utopia Capital Management Limited	London	A	0
-Utopia Care Limited	Thetford	A	0
+Utopia Care Limited	Thetford	B	0
 Utopia Crafts Ltd	Exeter	A	0
 Utopia Deals Ltd	Derby	A	0
 Utopia Desserts LTD	Fareham	A	0
@@ -2589,7 +2581,6 @@ UVeye UK LIMITED	London	A	0
 UVK TRADING LTD	Leicester	A	0
 UVS Law Limited	Burton-upon-Trent	A	0
 uVue Ltd	Cambridge	A	0
-Uwagboe's Kitchen & Grill Ltd	Edinburgh	A	0
 Uway Global (UK) Ltd	London	A	0
 UWE Houses LLP	Bristol	A	0
 UX Connections Ltd	London	A	0

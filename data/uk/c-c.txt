@@ -68,7 +68,6 @@ A K Green Ltd	Cheadle	A	0
 A L Tozer Ltd	Cobham	A	0
 A Little Extra Help Ltd	Corby	A	0
 A Little Peace of Mind ltd	Coventry	A	0
-A McLay and Company Limited	Cardiff	A	0
 A PLUS DYNAMICS RECRUITMENT LTD	Chatham	A	0
 A RAPID RESPONSE SECURITY LTD	Cardiff	A	0
 A S (SUSSEX) RETAIL LTD	Crawley	A	0
@@ -314,7 +313,6 @@ Air Cargo Ltd	Colnbrook	A	0,4
 Air Torque (UK) Limited	Coalville	A	0
 airbridge international agencies ltd	Crawley	A	0
 Aircraft Leasing & Management Limited	Crawley	A	0,4
-Airsource Ltd.	Cambridge	A	0
 Ais Vets Ltd	Chelmsford	A	0
 Aiveda SS Limited	Chard	A	0
 AIVIVO Ltd.	Cambridge	A	0
@@ -414,7 +412,6 @@ ALPHAANALYTICS LIMITED	Chelmsford	A	0
 ALPHAKEY GROUP LIMITED	Cardiff	A	0
 Alqaim55 Ltd	Coventry	A	0
 ALS Laboratories (UK) Limited	Coventry	A	0
-ALTEN GLOBAL TECHNOLOGIES	Cambridge,	A	0,4
 Altium UK Limited	Cambridge	A	0,4
 Altum Organisation Limited	Cardiff	A	0
 Alverium Health Limited	Cobham	A	0
@@ -476,6 +473,7 @@ Andrews Associates Engineers Ltd	Croydon	A	0
 ANDRUSIDA CARE LIMITED	Coventry	A	0
 Anduril Industries UK Limited	Cheltenham	A	0,4
 Aneurin Bevan University Health Board	Cwmbran	A	0
+Angadaveer Ltd T/A Yo! Sushi	Chertsey	A	0
 Angel Plus Homes Ltd	Clayton-Le-Woods	A	0
 Angel Support Living (UK) Ltd	Cuffley	A	0
 ANGEL'S BEAUTY LASER AND SKIN CLINIC LTD	Coventry	A	0,3
@@ -797,7 +795,6 @@ Bansol Beta Ltd	Camberley	A	0
 BAO+BBQ	Cheltenham	A	0
 Baptist Union of Wales	Carmarthen	A	1,10
 Barclay Specialist Care Ltd	Corby	A	0
-Barcud Shared Services	Cardiff	A	0
 Bard Limited	Crawley	A	0,4
 BARDUIN LIMITED	Carmarthen	A	0
 Barefoot elearning Limited	Chelmsford	A	0
@@ -906,7 +903,6 @@ BETHEL MINISTRIES TELUGU CHURCH	Chelmsford	A	1
 Better Care Services Ltd	Cannock	A	0
 Better Futures Multi Academy Trust	Coventry	A	0
 BetterLivingSpace Ltd	Chertsey	A	0
-Beyond Retail Ltd	Christchurch	A	0
 BEYOND SCHOOLS TRUST	Chatham	A	0
 BGK Ventures Limited	Camberley	A	0
 BGS Healthcare Ltd	Chippenham	A	0
@@ -985,6 +981,7 @@ BLOSSOM ENTERPRISES LTD T/A NISA LOCAL	Christchurch	A	0
 Blossomwood	Colchester	A	0
 BLUE 6 SERVICEES LIMITED	Chigwell	A	0
 Blue Dental Laboratory Limited	Crowborough	A	0
+Blue Inc Kent Ltd (trading as Oliver Cromwell Hotel)	Cambridgeshire	A	0
 Blue Leaf Composites Ltd	Cowes	A	0
 Blue Leone LTD	Cambridge	A	0
 Blue Ocean Seafoods Ltd	Coventry	A	0
@@ -1473,7 +1470,6 @@ Cellar Door Creative Limited	Cheltenham	A	0
 Cellcraft Ltd.	Cambridge	A	0
 CellDerma Limited	Chichester	A	0
 CELLULAR AGRICULTURE LTD	Corsham	A	0
-cellXica Ltd	Cambridge	A	0
 Celtic Care Services Ltd	Chippenham	A	0
 Celtic Oriental Ltd	Cardiff	A	0
 Celtic Rose (Property) Ltd t/a East Hill Garage	Colchester	A	0
@@ -1548,7 +1544,6 @@ Chaudhry Investments Limited	Cardiff	A	0
 CHEADLE CONVENIENCE STORE	Cheadle	A	0
 CHEADLE CONVENIENT STORE	Cheadle, Stoke-On-Trent	A	0
 Cheam Academies Network	Cheam	A	0
-Checkit plc	Cambridge	A	0
 Cheerful Elegant Healthcare Ltd	Cardiff	A	0
 CHEERS&CHILL LIMITED	Cambridge	A	0
 Chef Wang Limited	Coventry	A	0
@@ -1563,7 +1558,6 @@ CHELMSFORD PRESBYTERIAN CHURCH	Chelmsford	A	1,10
 Chelmsford Srinivasa Perumal Temple	Chelmsford	A	1,10
 Chelmsford Visionplus Limited T/A Specsavers Opticians	Chelmsford	A	0
 Chelsea All-in-one Limited T/a Chelsea All in One Spa	Chelsea	A	0
-Cheltenham and Cotswold Dental Limited	Cheltenham	A	0
 Cheltenham College	Cheltenham	A	0,9
 Cheltenham Cricket Club	Cheltenham	A	11
 CHELTENHAM HALAL BUTCHERS LTD	Cheltenham, Gloucestershire,	A	0
@@ -1824,9 +1818,8 @@ Complete Childrens Care Ltd	Cheadle	A	0
 Complete Physiotherapy Limited	Caversham	A	0
 Compressed Air Centre Ltd	Chessington	A	0
 Computational Modelling Cambridge Ltd.	Cambridge	A	0
-COMUS INN LTD	Camblesforth	A	0
 Conanvet Limited	Conon Bridge	A	0
-Concentric Health	Cardiff	A	0
+Concentric Health Ltd	Cardiff	A	0
 Concept Building Services (Southern) Ltd	Chichester	A	0
 CONCORDE AUTO RECOVERY LTD	Crewe	A	0
 Concurrent Technologies Plc	Colchester	A	0,4
@@ -1866,7 +1859,7 @@ COPPER RIVET DISTILLERY	Chatham	A	0
 Copthorne Care Homes Ltd T/as Penlee Residential Care Home	Cornwall	A	0
 Copy Equipment Limited	Coventry	A	0
 COR-LUMEN CHRISTI TRUST	Chertsey	A	1,10
-CORBY MUSLIM ASSOCIATION	Corby	A	1
+Corby Muslim Association	Corby	A	1
 Core	Cardiff Bay	A	0
 CORENET TECH LTD	Coventry	A	0
 CORIANDER TAKEAWAY LIMITED T/A Masala Delight	Colchester	A	0
@@ -2614,7 +2607,6 @@ ET CHERRY LIMITED	Cardiff	A	0
 ET Planning Ltd	Crowthorne	A	0
 ETA Logistics (UK) Limited	Camberley	A	0
 ETG Consulting Limited	Crawley	A	0
-Ethnic Technologies (London) Limited	Church Crookham	A	0
 Ethos Care Services	Christchurch	A	0
 Ethos Payroll Services	Canterbury	A	0
 Eu Matic a Division of Multimatic Limited	Coventry	A	0,4
@@ -3013,7 +3005,6 @@ Gentle Dental Care	Croydon	A	0
 Geodis Contract Logistics UK Ltd	Cressex Business Park	A	0
 George Clare Surgery	Chatteris	A	0
 George Fischer Sales Limited	Coventry	A	0
-George Laing (Fencing) Ltd	Cupar	A	0
 George Rye & Sons Ltd	Cramlington	A	0
 GEORGE STREET EXPRESS	Croydon	A	0
 GERMAN CAR SPECIALIST CAMBRIDGE LIMITED	Cambridge	A	0
@@ -3268,7 +3259,6 @@ Happy Scot Limited	Cumbernauld	A	0
 HAPPY TEA LTD	Coventry	A	0
 Harbour Hotels Group Limited	Christchurch	A	0
 Harbour Key Limited	Cheltenham	A	0
-HARDSHELL UK LIMITED	Cardiff	A	0
 Haremi Limited	Chelteham	A	0
 Harewood Medical Practice	Catterick Garrison	A	0
 Harish Cuisine Ltd T/A Banana Leaf	Cambridge	A	0
@@ -3280,6 +3270,7 @@ Harnest Limited T/A Subway	Chesterfield	A	0
 Harris City Academy Crystal Palace	Crystal Palace	A	0
 Harris Federation	Croydon	A	0
 Harry Flashmans Ltd	Chelmsford	A	0
+Harry Meade Ltd	Chippenham	A	11
 Harrys Fish Bar	Chertsey	A	0
 Harsbrook Ltd	Chelsea	A	0
 Hartley Home Care Limited	Camelford	A	0
@@ -4488,7 +4479,6 @@ Marel Limited	Colchester	A	0
 Margaret Beaufort Institute of Theology	Cambridge	A	9
 Marigold MG2 Ltd	Colchester	A	0
 Marjoram Trading Ltd	Chelmsford	A	0
-Marjorie McClure School	Chislehurst	A	0
 MARK IDENTITIES LIMITED	Chelmsford	A	0
 Mark's Cotswold Bakery Ltd	Chipping Norton	A	0
 Marketcam LTD	Cambridge	A	0
@@ -4763,7 +4753,6 @@ MOMO LTD	Crowbrough	A	0
 Momosh Ltd	Colchester	A	0
 Monarch Chemists Limited	Coventry	A	0
 Monarch Medical Group Ltd	Chester	A	0
-Monarch Studios Limited	Cranleigh	A	3
 Monisha & Sabina Ltd trading as Pipasha	Cambridge	A	0
 Monkfield Nutrition Ltd	Cambs	A	0
 Monro Limited	Coalville	A	0
@@ -5092,7 +5081,6 @@ NISHI SUSHI LTD	Chorley	A	0
 Nishikawa Rubber Co. Ltd.	Coventry	A	0,4
 NITTYAA INTERNATIONAL LTD	Crockenhill	A	0
 Nivalo Care Services	Chelmsford	A	0
-Nixon Properties	Chester	A	0
 NJIW Limited t/a The English Vine	Chelmsford	A	0
 NK Fencing Limited	Carrickfergus	A	0
 NKS LEGAL LTD	Coventry	A	0
@@ -5177,7 +5165,7 @@ Nuclear Waste Services Ltd	Calderbridge	A	0
 Nuffield Road Medical Centre	Cambridge	A	0
 Numatic International Ltd	Chard	A	0
 NUMBERS2GO LTD	College way	A	0
-Nustone Patios LTD	Colchester	A	0
+Nustone Patios Ltd	Colchester	A	0
 Nutriad Ltd	Chester	A	0
 NW Convenience Super Store Ltd	Crewe	A	0
 NWG GROUP LTD	Croydon	A	0
@@ -5430,7 +5418,6 @@ PD Care Limited	Cardiff	A	0
 PDSVISION UK Ltd	Cheadle	A	0
 PEACE & HARMONY BURY CIC	Coventry,	A	3
 Peace of Mind Home Support	Clacton-On-Sea	A	0
-Peacehaven Baptist Church	Cambridge	A	1
 PEAKPOINT CONSULTANCY LTD	Coventry	A	0
 Peaks to Coastal Ltd TA Base camp Indian Kitchen	Cardiff	A	0
 Pearl Hotels Holding Limited	Crawley	A	0
@@ -5501,7 +5488,6 @@ PHONE STATION PLUS LTD	Crewe	A	0
 Phone Techno Ltd	Cwmbran	A	0
 PHONEFIX4U LTD	Chertsey	A	0
 Phones Planet Ltd	Cheltenham	A	0
-PhoreMost Ltd	Cambridge	A	0
 Photolox Ltd	Cumbernauld	A	0
 PHYSIO SERVICES LTD	Colchester	A	0
 PHYSIO4GPS	Canterbury	A	0
@@ -5676,7 +5662,6 @@ Projex Support Ltd	Chelmsford	A	0
 Prolectric Services Limited	Clevedon	A	0
 ProLion Ltd	Cheltenham	A	0
 Promethean Limited	Clitheroe	A	0,4
-PROPERTY BY CAPITAL LIMITED	Chelsea	A	0
 ProQuest Information and Learning Limited	Cambridge	A	0,4
 ProRehab Physio LTD	Crawley	A	0
 PROSPERITY CONSULTANTS LIMITED	Crawley	A	0
@@ -5713,6 +5698,7 @@ Purple Square Consulting Limited TA Purple Square CX	Crawley	A	0
 PURPOSE SECURITY AND FACILITIES SUPPORT LTD	Coventry	A	0
 Purvi Limited T/A The Cafe	Canning Town	A	0
 Push Power Limited	Colchester	A	0
+PV Fit ltd t/a Genfit	Chester	A	0
 PVR Supplies Limited t/as FLAMINGO ENTERPRISES	Colindale	A	0
 PVS INFOTECH LTD	Coventry	A	0
 PXA Marketing Limited	Cardiff	A	0
@@ -5723,6 +5709,7 @@ Q C Polymer Limited	Coseley	A	0
 Q-Online Limited	Croydon	A	0
 QAPlus Ltd	Cwmbran	A	0
 QCM Healthcare Limited	Colchester	A	0
+QH High Broom Ltd	Crowborough	A	0
 QH IP Ltd	Crawley	A	0
 QuadConsult Ltd	Cardiff	A	0
 Quadir Hairdressers	Cardiff	A	0
@@ -5954,7 +5941,6 @@ Rhokett Ltd	Cranbrook	A	0
 Rhydyfro Limited	Coventry	A	0
 Ribblesdale Wanderers Cricket & Bowling Club	Clitheroe	A	11
 Richard Bulpin Trading as True Potential	Cheltenham	A	0
-Richard Place Dobson Services Limited	Crawley	A	0
 Richmond Design & Marketing Limited	Coventry	A	0
 Richmond Hill Practice Limited	Colne	A	0
 Ride Therapeutics Limited	Cambridge	A	0,4
@@ -6040,7 +6026,7 @@ Rosemont restaurant and cocktail bar	Canterbury	A	0
 Rosemore Building Services Ltd	Croydon	A	0
 Rosewood Consultants Ltd	Carlisle	A	0
 Rosti Business Development Ltd	Cannock	A	0
-Rotamat Limited trading as Huber Technology	Chippenham,	A	0
+Rotamat Limited t/a Huber Technology	Chippenham	A	0
 ROTISSERIE CORNER LIMITED	Camberley	A	0
 ROUGHCOTE HALL FARM LTD	Caverswall	A	0
 Rover Engineering Limited	Cardiff	A	0,4
@@ -6196,7 +6182,6 @@ Sanguine Scissors Limited	Chelmsford	A	0
 Sanlane Investments Ltd	Carryduff	A	0
 SANMO UK LIMITED T/A SUBWAY	Chelmsford	A	0
 Sannas Limited	Carlisle	A	0
-Santapas Limited T/A Santiago's Tapas	Cardiff	A	0
 Sany Heavy Machinery (UK) Ltd	Coatbridge	A	0,4
 SANYU CAMBRIDGE LTD	Cambridge	A	0
 SAPINFO LTD	Cambridge	A	0
@@ -6646,13 +6631,11 @@ SPRY IT Solutions Ltd	Colchester	A	0
 SPS NETWORK LTD T/A PREMIER EXPRESS LLYSFAEN STORES	Colwyn Bay	A	0
 SPX Flow Europe Ltd	Cheadle Hulme	A	0,4
 Spyrosoft Ltd	Christchurch	A	0
-SQRx Ltd	Croydon	A	0
 Square Shack	Cardiff	A	0
 Squashed Robot Films Ltd	Cheltenham	A	0
 SQWISH LTD	Cambridge	A	0
 SRA ACCOUNTANTS LIMITED	Cheadle	A	0
 SREE MATREYA LIMITED	Coventry,	A	0
-Sreema Fashion Limited	Chelmsford	A	0
 SREEVIJAY LTD T/A Royalcare	Canterbury	A	0
 SRI LAKSHMI VENKATESWARA FOODS LTD	Cheltenham	A	0
 Sri Lanka Street Food Ltd t/a Sri Lanka Street Food	Coventry	A	0
@@ -6713,7 +6696,6 @@ St. Josephs Nursing Home	Chelmsford	A	0
 St. Mary's Catholic High School	Croydon	A	0
 St. Mellons Golf Club (1964) Limited	Cardiff	A	0
 St.Davids Diocesan Board of Finance (The)	Carmarthenshire	A	1
-Stadium Traffic Management Ltd	Coventry	A	0
 Stainless Metalcraft (Chatteris) Ltd	Chatteris	A	0
 Stair Field Limited	Croydon	A	0
 Standard Cricket Club	Coventry	A	11
@@ -7148,7 +7130,6 @@ The House Vet LTD	Cranleigh	A	0
 The Howard Academy Trust	Chatham	A	0
 The Hungry Elephant Bar & Grill	Coventry	A	0
 The Inn at Whitewell Limited	Clitheroe	A	0
-The Island Surgery	Canvey Island	A	0
 The Keystone Company UK Limited T/A Kinorigo	Coventry	A	0
 The King's School	Canterbury	A	0,9
 The Knight Pub Company Ltd.	Cambridge	A	0
@@ -7409,6 +7390,7 @@ TRAVISIYA REAL ESTATE LTD	Crawley	A	0
 Treat Stop	Chelmsford	A	0
 TREATS 4 U CHELTENHAM LTD T/A Treats 4 U	Cheltenham	A	0
 Tredon Management Ltd trading as The Jacobean Hotel	Coventry	A	0
+TREE OF LIFE MINISTRIES UK	Carlisle	A	10
 Trek Logistics	Clacton on Sea	A	0
 Trekhops Limited	Cheltenham	A	0
 TrendySavers Limited	Cardenden	A	0
@@ -7579,7 +7561,6 @@ UPSTREET MINI MART LTD	Canterbury	A	0
 Uralensis Innov8 Ltd	Carlisle	A	0
 Urban Front Ltd	Chesham	A	0
 URBAN KARMA GB LIMITED	Coventry	A	0
-Urbanomy Limited	Crodyon	A	0
 Urbaser Ltd.	Cheltenham	A	0,4,7
 URMIKRUPA LIMITED	Croydon	A	0
 Use Passionfruit Limited	Canterbury	A	0
@@ -7992,7 +7973,6 @@ YADE PHARMA LTD	Chatham	A	0
 Yagro Ltd	Cambridge	A	0
 YakChat Ltd	Chepstow	A	0
 Yakult UK Limited	Chiswick	A	0,4
-Yang & Partners Ltd	Chessington	A	0
 Yaplex Ltd	Chesterfield	A	0
 Yard Associates Ltd	Cardiff	A	0
 Yasir Aftab Chaudhry T/A Whitechurch Convenience Store	Cardiff	A	0

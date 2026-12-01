@@ -42,7 +42,6 @@ A1 Auto Claims Ltd	Glasgow	A	0
 A1 Car Body Repairs Ltd	Glasgow	A	0
 A1 Deco Limited	Glasgow	A	0
 A1 Drinks Wine Limited	Greenford	A	0
-A1 RESTAURANT LTD T/A TASTE OF CHENNAI	Glasgow	A	0
 A2Z HOME SOLUTIONS LTD	Glasgow	A	0
 AA (GLW) LTD	Glasgow	A	0
 AA Concepts Ltd	Glasgow	A	0
@@ -191,6 +190,7 @@ AltoVolo Ltd	Gerrards Cross	A	0
 Amanat Charity Trust (trading as Ummah Welfare Trust)	Greater Manchester	A	0
 AmaWaterways Limited	Guildford	A	0
 AMELIO UTILITIES (GLOUCESTER) LIMITED	Gloucester	A	0
+Ameresco Limited	Guildford	A	0
 AMG Cars Ltd	Guildford	A	0
 Amici Procurement Solutions Ltd	Glasgow	A	0
 AMIN'S CONSULTANCY LTD T/A T/A Amin & Co	Glasgow	A	0
@@ -702,7 +702,6 @@ Clydesdale Cricket Club	Glasgow	A	11
 Coatsink Software Ltd	Gateshead	A	0
 Cobry Ltd	Glasgow	A	0
 COFFEE PLACE 2 (UK) LTD	Gosport	A	0
-Cofficient Limited	Glasgow	A	0
 Cogeo Planning & Environmental Services Ltd	Glasgow	A	0
 Coherent Scotland Ltd	Glasgow	A	0,4
 Collective Architecture	Glasgow	A	0
@@ -716,7 +715,6 @@ Come On London Ltd	Greater London	A	0
 Communere Limited	Guildford	A	0
 Community Hosting and Support CIC	Gravesend	A	0
 Community Land Scotland	Glasgow	A	0
-Community of the Risen Christ	Glasgow	A	9,10
 Community of the Sisters of the Church	Gerrards Cross	A	1,10
 COMPASS HOUSE LIMITED t/a Yayas	Glasgow	A	0
 COMPETITIVE LIMITED	Greenford	A	0
@@ -891,6 +889,7 @@ Doble PowerTest Limited	Guildford	A	0,4
 Dog Digital Ltd	Glasgow	A	0
 DOM INTERIORS (UK) LTD	Gravesend	A	0
 Domiciliary Care Experts Limited	Gillingham	A	0
+DOORMATIC LIMITED	Guildford	A	0
 Dornier Group UK Ltd	Glasgow	A	0,4
 DOSANJH DOUBLE GLAZING LTD	Gravesend	A	0
 Dot Origin Limited	Godalming	A	0
@@ -1147,7 +1146,6 @@ FURNITURE'S HUB LIMITED	Great Harwood	A	0
 Fuse Games Limited	Guildford	A	0
 FUSION FURNISHING SERVICES LIMITED	Glasgow	A	0
 Future Biogas Limited	Guildford	A	0
-Future Tech Labs Limited	Guildford	A	0
 Futurenet Publishing Limited	Greenhithe	A	0
 G & S (SCOTLAND) LTD	Glasgow, Scotland	A	0
 G A Stevenson Ltd	Great Dunmow	A	0
@@ -1173,7 +1171,6 @@ Gardeners Dream Ltd	Glasgow	A	0
 Gardline Marine Sciences Limited	Great Yarmouth	A	0,4,7
 Garston Stores	Garston	A	0
 Gate 7 Limited	Gateshead	A	0
-Gateford Executive Travel Limited	Glossop	A	0
 Gates of Praise International Christian Centre	Grays	A	1,9,10
 Gateshead Council	Gateshead	A	0
 Gateshead Hebrew Congregation	Gateshead	A	1
@@ -1213,8 +1210,8 @@ Gilbrot Accoutancy Practice Ltd	Glasgow	A	0
 Gilbrot Healthcare Ltd	Glasgow	A	0
 Gilder Grids Limited	Grantham	A	0
 Gillingham Football Club	Gillingham	A	11
-GILLINGHAM NEWS LTD	Gillingham	A	0
 Gims Care Solution Limited	Grays	A	0
+Girvan Early Growers Limited	Girvan	A	0
 GJI PRIVATE LIMITED	Grays	A	0
 GKR Foodstore Ltd	Grangemouth	A	0
 GL1 CAR SALES LTD	Gloucester	A	0
@@ -1241,6 +1238,7 @@ Glasgow Specsavers Hearcare Limited	Glasgow	A	0
 Glasgow Sweet Centre Ltd	Glasgow	A	0
 Glasgow Tigers Speedway Limited	G22 6Lj	A	11
 GLASGOW TRADITIONS LTD	Glasgow	A	0
+GLASGOW TRAINING ACADEMY LTD	Glasgow	A	0
 Glasgow University Students' Representative Council	Glasgow	A	0
 Glasgow Venture 1 Ltd	Glasgow	A	0
 Glasgow Venture 2 Ltd	Glasgow	A	0
@@ -1275,7 +1273,6 @@ Gloucester Specsavers Limited	Gloucester	A	0
 Gloucestershire Airport	Gloucester	A	0
 Gloucestershire Care Services Ltd	Gloucester	A	0
 Gloucestershire County Council	Gloucester	A	0
-Gloucestershire Engineering Training	Gloucester	A	0
 GLoucestershire Health and Care NHS Foundation Trust	Gloucester	A	0
 Gloucestershire Hospitals NHS Foundation Trust	Gloucester	A	0
 Glowmade Ltd	Guildford	A	0
@@ -1445,7 +1442,6 @@ Health Connections PTS Ltd	Great Yarmouth	A	0
 Heart of Giffnock Ltd	Glasgow	A	0
 HEAT SOURCES GLASGOW LTD	Glasgow	A	0
 Heather Trading Ltd	Glasgow	A	0
-Heather Trading Ltd T/A Cosmo Glasgow	Glasgow	A	0
 Heatherdale Healthcare Limited	Gillingham	A	0
 Heathfield Residential Care Ltd	Grappenhall	A	0
 Hector House (Glasgow) Limited	Glasgow	B	0
@@ -1942,7 +1938,6 @@ MARUTHI SERVICES LIMITED	Grimsby	A	0
 Mary Rush Care Ltd	Gloucester	A	0
 maryhill dispensary Ltd	Glasgow	A	0
 Marys Meals International	Glasgow	A	0
-MAS Associates (Scot) Limited	Glasgow	A	0
 MASS LUBRICANTS LIMITED	Glasgow	A	0
 MASSY ENTERPRISES LTD	Gateshead	A	0
 Matarani Ltd	Glasgow	A	0
@@ -2391,7 +2386,6 @@ Ping Europe Limited	Gainsborough	A	0
 PINGLEY COURT CARE LIMITED	Grimsby, N E Lincs	A	0
 PINK HOUSE VN LTD	Greenwich	A	0
 Pinpoint Sales Services (UK) Ltd.	Glasgow	A	0
-Pioneering Data Tech Ltd	Glasgow	A	0
 Piverta Limited	Great Amwell	A	0
 Pixel Fusion Ltd	Grimsby	A	0
 Pixel Infotech Ltd	Gravesend	A	0
@@ -2423,7 +2417,6 @@ POP+BARK LTD	Guildford	A	0
 POPS BANGOR LTD T/A PEPE'S	Gwynedd	A	0
 Popular Kitchen Limited	Guildford	A	0
 Portal Security Ltd	Glasgow	A	0
-Portree Partnership TA The Old Inn	Gairloch	A	0
 Posa Care Solutions Limited	Gloucester	A	0
 Positano Trading Limited	Guildford	A	0
 Positive Action in Housing Ltd	Glasgow	A	0
@@ -2943,7 +2936,6 @@ St Augustine's Abbey	Guildford	A	10
 St Benedicts Nursing Home Limited	Glastonbury	A	0
 St Catherine's School	Guildford	A	0,9
 St Francis Care Home	Glasgow	A	0
-St James Church Gerrards Cross with St James Fulmer	Gerrards Cross	A	10
 St James Dental	Gloucester	A	0
 St John's Catholic Comprehensive School	Gravesend	A	0
 St Johns Medical Centre	Grantham	A	0
@@ -3022,6 +3014,7 @@ SW Global Resourcing Ltd	Glasgow	A	0
 Swaraj Technologies Limited	Greater Manchester	A	0
 Swedish Orphan Biovitrum Ltd	Great Abington	A	0
 SWEET N TREATS LIMITED	Glasgow	A	0
+Swietelsky Construction Company Ltd	Glasgow	A	0,4
 Swinton Food Ltd	Glasgow	A	0
 SWK ENTERPRISE LTD	Glasgow	A	0
 SWS-1 Limited	Glasgow	A	0
@@ -3063,7 +3056,6 @@ Telepac Services ltd	Gravesend	A	0
 Televerde Europe Limited	Glasgow	A	0
 Tennent Caledonian Breweries (UK) Ltd	Glasgow	A	0
 Terasaki Electric (Europe) Limited	Glasgow	A	0,4
-TerraQuest Solutions Limited	Gloucester	A	0
 Terry's Unisex Salon Ltd	Glasgow	A	0
 Tewkesbury Indian Cuisine limited	Gloucestershire	A	0
 TGP GRILL LTD	Glasgow	A	0
@@ -3333,7 +3325,6 @@ Valley Drive Dental Practice	Gravesend	A	0
 Valorem Capital One Ltd	Greenhithe	A	0
 Valour Consultancy Ltd	Grantham	A	0
 Value Food & Wine Ltd	Gwent	A	0
-Vanbrugh Physiotherapy Ltd	Greenwich	A	0
 Vanguard Dental Holdings LTD	Glasgow	A	0
 Vanguard Healthcare Solutions Ltd	Gloucester	A	0,4
 Vanishing Point Theatre Company	Glasgow	A	3
@@ -3494,7 +3485,6 @@ Z&K Corporate Ltd	Gloucester	A	0
 Z&K GLOUCESTER LTD	Gloucester	A	0
 Z&W RETAIL LTD	Glenrothes	A	0
 Zafco Catering Limited	Glasgow	A	0
-ZAIKA STROUD LTD	Gloucestershire	A	0
 Zaina Enterprises Ltd T/A Premier Express	Glasgow	A	0
 ZAITOUNA EXPRESS LTD	Guildford	A	0
 Zasu Ltd T/A Babus Indian Spice	Gilford	A	0

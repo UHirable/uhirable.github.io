@@ -210,7 +210,7 @@ BP Ongar Ltd	Ongar	A	0
 BP.GURKHA FOODS LTD	Oxon	A	0
 Braeside HFE LTD	Oswaldtwistle	A	0
 Brainomix Limited	Oxford	A	0
-BRANOS OXFORD LTD T/A LILO	Oxford	A	0
+Branos Oxford Ltd T/A Lilo	Oxford	A	0
 Brasserie 21 Ltd T/A Cafe Vie The Bistro	Ossett	A	0
 BreatheOx Limited (trading as Albus Health)	Oxford	A	0
 Breckon & Breckon Ltd	Oxford	A	0
@@ -360,7 +360,6 @@ Digital Edge Print Group Limited	Oldham	A	0
 Dil Raj	Oxford	A	0
 DILIGENCIA CONSULTING	Oxford, United Kingdom	A	0
 Diodes Zetex Semiconductors Ltd	Oldham	A	0
-DISHION OXFORD LTD	Oxford	A	4,7
 Dispense2U LTD	Oswestry	A	0
 Divine Textiles Ltd	Oldham	A	0
 Dodrotu Limited	Oxford	A	0
@@ -390,7 +389,6 @@ ECIGRUK LIMITED	Oldbury	A	0
 ECO BOILER GRANT LIMITED	Oldham	A	0
 ECO4 Energy Solutions Ltd	Oldham	A	0
 Ecohog Ltd	Omagh	A	0
-Ecoveritas Limited	Oxford	A	0
 Edge Hill University	Ormskirk	A	0,12
 EDU Training Centre Ltd	Oldham	A	0
 Educake LTD	Oxford	A	0
@@ -431,7 +429,6 @@ Eurolinen (NW) LTD	Oldham	A	0
 Everest Lounge Nepal ltd T/A Everest Lounge	Oakham	A	0
 EVERGREEN UK. LTD	Oldbury	A	0
 Evolvi Rail Systems Ltd.	Oxford Street	A	0
-Evorange Limited	Oldham	A	0
 Evox Therapeutics Ltd	Oxford	A	0
 Exact Sciences Innovation Limited	Oxford	A	0
 Excellence Media	Oldham	A	0
@@ -567,7 +564,6 @@ Highlands Care Ltd	Orpington	A	0
 Highway Haulage Ltd	Oldbury	A	0
 HILLTOP ACADEMY LTD	Oxford	A	0
 Hilltop Veterinary Centre Ltd	Oxford	A	0
-Hindu Buddhist Cultural Association	Olney	A	0,1,9,10
 Hir Foods LTD T/A Jashir	Oakham	A	0
 HireVue UK Ltd	Oxford	A	0,4
 HJSH LTD	Oxford	A	0
@@ -833,7 +829,6 @@ Mohammed Azram & Shamrez Azram	Oxford	A	0
 Mohammed bodrul islam T/a MB Builder	Oldham	A	0
 Mohammed Fareed T/A Coppice Halal Meat	Oldham	A	0
 MOOLAH MATTERS LTD	Old Stevenage	A	0
-Moor Hall Restaurant Limited	Ormskirk	A	0
 Moor House School & College	Oxted	A	0
 Moorside Cricket and Bowling Club	Oldham	A	11
 Moral Care	Overton	A	0
@@ -1305,7 +1300,6 @@ Spectec Ltd	Old Trafford	A	0,4
 Speech Therapy Services London Ltd	Ongar	A	0
 SPEEDWELL SERVICES LTD	Oldham	A	0
 SPICE 'N' SPIRITS INDIAN KITCHEN LIMITED	Oldham	A	0
-SPICECREST LIMITED T/A ELAICHI RESTAURANT	Oxfordshire	A	0
 Spintex Engineering Limited	Oxford	A	0
 SPRINGLAWN HOUSE LTD	Omagh	A	0
 Spybiotech Limited	Oxford	A	0
@@ -1510,6 +1504,7 @@ Villa General Store	Oldham	A	0
 Virtual Alliance Limited	Oxford	A	0
 Vishomil Limited	Oldham	B	0
 VISION HOMES ASSOCIATION	Oldbury	A	0
+Vision Photography Uk Ltd	Oldham	A	0
 Visiting Angels Manchester East	Oldham	A	0
 Visual Meaning Limited	Oxford	A	0
 Vital Telecom Services Limited	Oldham	A	0
@@ -1542,7 +1537,6 @@ Willow Tree Support Limited	Oldham	A	0
 Wilson Architectural Engineering Ltd	Orpington	A	0
 Windle Trust International	Oxford	A	9
 windrush surgery	Oxon	A	0
-Windrush Valley School	Oxfordshire	A	0
 Windsor Holdings Limited TA Foxhills Club & Resort	Ottershaw	A	0
 Winter Molyneux and Vallis	Oxford	A	0
 Wireless Excellence Limited	Oxford	A	0

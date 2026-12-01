@@ -65,7 +65,6 @@ A A Rahman t/a Visage Dental Laboratory	Glasgow	A	0
 A City Law Firm Ltd	London	A	0
 A E L CRYSTALS LIMITED	Redhill	A	0
 A H LOCAL SUPERMARKET LIMITED	Bradford	A	0
-A J Jones & Co Legal Services Ltd	London	A	0
 A L A CARE LTD	Leicester	A	0
 A L Dalton Ltd	Nottingham	A	0
 A L Tozer Ltd	Cobham	A	0
@@ -194,10 +193,8 @@ Acer Prime Law Ltd	Norwich	A	0
 ACGAE LTD.	London	A	0
 Achuthan Arulananthan t/a Go Local	Grimsby	A	0
 ACI UK Learning Limited	Dartford	A	0
-Acker U.K. Ltd.	London	A	0
 Ackroyd Legal (London) LLP	London	A	0
 Ackroyd Lowrie Limited	London	A	0
-ACM Global Central Laboratory Limited	York	A	0
 ACME Shipping & Logistics	Southampton	A	0
 Acorn Lodge (Bournemouth) LTD	Bournemouth	A	0
 Acorn Lodge Ltd t/a Acorn Lodge Care Home	Hackney	A	0
@@ -326,7 +323,6 @@ Aircraft Leasing & Management Limited	Crawley	A	0,4
 Aire Ancient Baths London Ltd	London	A	0,4
 Aire Logic Limited	Leeds	A	0
 Airfield Lighting Systems UK Limited	Wickford	A	0
-Airsource Ltd.	Cambridge	A	0
 AIT WORLDWIDE (UK) LOGISTICS LIMITED	Slough	A	0,4
 AIVIVO Ltd.	Cambridge	A	0
 AJ Entertainments Ltd. T/A Murphys Bar & Restaurant	Downpatrick	A	0
@@ -338,7 +334,6 @@ AK & CO Properties Ltd. T/As Park Store	Tonypandy	A	0
 AK FOOD & DRINKS LTD. T/As SPAR	Swansea	A	0
 AK LINCOLN LTD	Caistor	A	0
 Akasa (Europe) Ltd.	Greenford	A	0
-Akela Future Living Ltd	Birmingham	A	0
 AKG (UK) Learning Limited	London	A	0,4
 AKL LOCALS LIMITED T/A LONDIS	Redruth	A	0
 Akoni Technologies Ltd.	Reading	A	0
@@ -505,7 +500,6 @@ Anaqua Ltd.	London	A	0
 ANAYA INVESTMENT LONDON LTD	London	A	0
 ANCER RECRUITMENT LTD.	Manselton	A	0
 Anchor & Hope Care Services L	London	A	0
-Anderson Law LLP	Wallingford	A	0
 Andrew Leonard Cooke & Phillip Andrew Cooke	Honiton	A	0
 Andrew Sissons Consulting (London) Limited	Deptford	A	0
 Andrias London Hotels Limited	London	A	0
@@ -1251,7 +1245,7 @@ Bramall Lane Off Licence Limited	Sheffield	A	0
 Bramfitt Technology Labs	Swindon	A	0
 Brand Design Lab (Limited)	Lutterworth	A	0
 BrandLab London Limited	London	A	0
-BRANOS OXFORD LTD T/A LILO	Oxford	A	0
+Branos Oxford Ltd T/A Lilo	Oxford	A	0
 Bransford Lodge Ltd T/A The Bank House Hotel, Spa & Golf Club	Bransford	A	0
 BRAUNSTONE LANE CONVENIENCE STORE	Leicester	A	0
 Brave Creative Design Ltd.	London	A	0
@@ -1342,6 +1336,7 @@ BSM AM 2 PM Ltd.	Birmingham	A	0
 BSMS LONDON UK LTD	London, England	A	0
 BTL Industries Ltd.	Stevenage	A	0
 BTS in London Limited	London	A	0,4
+Buck Design London Ltd	London	A	0,4
 Buckingham Legal Associates	High Wycombe	A	0
 Buckleigh of London	London	A	0
 Buckman Laboratories Limited	Cheshire	A	0
@@ -1437,7 +1432,6 @@ Calsoft Labs UK Private LTD	London	A	0,4
 Caltech Lifts Ltd	Dundee	A	0
 Camber Lodge	Camber Sands, Rye	A	0
 Cambridge Clinical Laboratories Limited	Cambridge	A	0
-Cambridge Hotel and Lodge Ltd	Huddersfield	A	0
 Cambridge Intelligence LTD.	Cambridge	A	0
 Cambridge Logic Ltd	Cambridge	A	0
 Cameron Landscapes and Garden Centre	Belfast	A	0
@@ -1513,7 +1507,7 @@ Cartref Homes UK Ltd.	Sittingbourne	A	0
 CARVALHO INDEPENDENT LIVING L LIMITED	Dudley	A	0
 carwow Ltd.	London	A	0
 CAS Care Solutions Ltd.	New Milton	A	0
-CASA BAMBOO LTD T/a Pho Le Vietnamese Restaurant	Leicester	A	0
+Casa Bamboo Ltd T/A Pho Le Vietnamese Restaurant	Leicester	A	0
 Casa Cruz London Limited	London	A	0
 Casbens Supported Living Community And Home Support Services Ltd	Swindon	A	0
 Case International, LLC	London	A	0,4
@@ -2001,7 +1995,6 @@ Create Change London Ltd	London	A	0
 CREATE Living Ltd	Doncaster	A	0
 Creating Future Lives cic	Manchester	A	0
 CREATION LABS AI LTD T.A HYPERMILE	London	A	0
-CREATIVE DIMENSIONS (YORKSHIRE) LTD.	Leeds	A	0
 Creative Independent Living	London	A	0
 Credit Agricole Corporate & Investment Bank London Branch	London	A	0,4
 Credit Agricole S.A. London Branch	London	A	0,4
@@ -2417,7 +2410,6 @@ Drs Libberton, Ram & Gulati	Wolverhampton	A	0
 DRS LONE AND PARTNERS	Middlesbrough	A	0
 DS BUILDERS LONDON LTD	Dagenham	A	0
 DS LADHANI LTD	Greater Manchester	A	0
-DSA Global Logistics Limited	Altrincham	A	0
 DSBS LONDON LIMITED	London	A	0
 DSST Logistics Ltd	Nottingham	A	0
 DT HEALTH & FITNESS SOLUTIONS LT	London	A	0
@@ -2466,7 +2458,6 @@ E4LAW Ltd t/a Lextox	Cardiff	A	0
 EAGLE LODGE LTD T/A MAHAL RESTAURANT	Cheltenham	A	0
 Eagle Logistic Ltd	Ilford	A	0
 EAGLE PIZZA LB LTD	Leighton Buzzard	A	0
-EagleBurgmann Industries UK LP	Warwick	A	0,4
 EAM Loan Manager Limited	London	A	0
 EAM London Limited	London	A	0
 Eamonn Byrne Landscape Architects Ltd	York	A	0
@@ -2517,7 +2508,6 @@ Easyflyers Logistics Limited	London	A	0
 Easylet (Scotland) Ltd.	Edinburgh	A	0
 Easyport Logistics Ltd	Manchester	A	0
 EAT GYROS LAB LTD T/A Gyros Lab	London	A	0
-Eat Lebo Limited	Ruislip	A	0
 EAT TO LIVE NOT TO DIE CIC	Cardiff	A	0
 EATFAN LTD.	London	A	0
 Eatigo UK Ltd. T/A Eatigo	Coventry	A	0
@@ -2562,6 +2552,7 @@ Education and Leadership Trust	Manchester	A	0
 Education House Leeds Ltd	Leeds	A	0
 Education Incorporated Ltd.	Bromley	A	0
 EDUCATION TRAVEL & LEISURE LIMITED	London	A	0
+Eduhaven Learning Ltd T/A Monkey Puzzle Day Nursery St Albans	St Albans	A	0
 Edukators London Ltd	London	A	0
 Edward James London	London	A	0
 Edwards Lifesciences Ltd	Newbury	A	0
@@ -2731,7 +2722,7 @@ ETA Logistics (UK) Limited	Camberley	A	0
 Eternal Lives OpCo Ltd	London	A	0,4
 ETher NDE Ltd.	St Albans	A	0
 Ethigen Ltd.	East Kilbride	A	0
-Ethnic Technologies (London) Limited	Church Crookham	A	0
+Ethnic Technologies (London) Limited	London	A	0
 Etihad Construction LTD.	Manchester	A	0
 EU Supermarket Ltd.	West Sussex,	A	0
 Eu Vision London Ltd	Harrow	A	0
@@ -3118,7 +3109,6 @@ Future LinksMobile Ltd	Leeds	A	0
 Future London Academy Limited	London	A	0
 Future Stars Nursery Ltd/TA Future Stars Nursery	Wembley	A	0
 Future Success Adult Supported Living Limited	Colne	A	0
-Future Tech Labs Limited	Guildford	A	0
 Futuremaxx Ltd T/A 1947 London	London	A	0
 Futurice Ltd.	London	A	0
 FUYO LEASE EUROPE LTD	London	A	0,4
@@ -3202,7 +3192,6 @@ Genomics Ltd.	Oxford	A	0
 Geo Language Services Ltd	Guildford	A	0
 Geodis Contract Logistics UK Ltd	Cressex Business Park	A	0
 Geolog UK Ltd.	Aberdeen	A	0,4
-George Laing (Fencing) Ltd	Cupar	A	0
 George Leslie Ltd	Barrhead	A	0
 Gerson Lehrman Group	London	A	0,4
 GET AHEAD LEADERSHIP LTD	London	A	0
@@ -3270,7 +3259,6 @@ GLOBAL LINGO LTD	London	A	0
 Global Link Career Ltd	Dartford	A	0
 GLOBAL LINK TRADING LTD T/A GIFT GALORE	London	A	0
 Global Loan Agency Services	London	A	0,4
-Global Luxury London Limited	London	A	4
 Global Marketing Logic Ltd	London	A	0
 Global North London Business School Limited	London	A	0
 Global NRI Legal Services limited	Birmingham	A	0
@@ -3409,7 +3397,6 @@ Great Denham Off Licence Ltd	Bedford	A	0
 Great Eagle Hotels (UK) Ltd, t/a The Langham, London	London	A	0,4
 Great Eelam Ltd T/A Esso Loampit Vale Service Station	Lewisham	A	0
 Great Lakes Dredge & Dock (UK) Limited	Weybridge	A	0
-Great Leap Forward Ltd	Edinburgh	A	3
 Great Learners Trust Ltd	Great Missenden	A	0
 Great Lever One	Bolton	A	0
 GREAT LIFE CARE LIMITED	Liphook	A	0
@@ -3707,7 +3694,6 @@ HGS (LEICESTER) LIMITED	Leicestershire	A	0
 Hhaf Healthcare Ltd t/a Dalton Lane Pharmacy	Keighley	A	0
 HI THAI LONDON LIMITED	London	A	0
 Hi-Fi Constructions Ltd.	Slough	A	0
-Hibiki Ltd.	Edinburgh	A	0
 Hickings Lane Medical Centre	Nottingham	A	0
 Hiden Japanese Curry Lab	London	A	0
 Hideout Leather (2001) Ltd	Ashdon	A	0
@@ -3797,7 +3783,6 @@ Homecare diy lee ltd	London	A	0
 Homecurry Limited (trading as Spice of Life)	Bellshill	A	0
 Homely Supported Living Ltd	Ilford	A	0
 Homesabout Lettings Limited	Peterborough	A	0
-HOMEWORLD2004 LTD.	London	A	0
 HONEST CARE GROUP LTD T/A LYLES HOUSE CARE HOME	Dereham	A	0
 Honest Love Our Planet Limited	Ebbw Vale	A	0
 Honeydew Loughborough Ltd T/A Chocoberry	Loughborough	A	0
@@ -4055,7 +4040,7 @@ Inspired Life Care Ltd	Crewe	A	0
 Inspired Lighting Ltd	Heywood	A	0
 Instant Care Ltd.	Oldham	A	0
 Instant Physio Ltd.	London	A	0
-Institute of Art and Law Limited	Brecon	A	0
+Institute of Art and Law Limited	Builth Wells	A	0
 Institute of Art London Limited	London	A	0
 Insync Bikes LIimited	Manchester	A	0,4
 Intangles Lab UK Private Ltd	Bicester	A	0
@@ -4153,7 +4138,6 @@ Ivy Learning Trust	London	A	0
 Ivy Legal Limited	Bromley	A	0
 Ivy Lodge Care ltd	York	A	0
 Ivy Lodge Retirement Home	York	A	0
-IW Lighting Design Limited T/A Illumination Works	London	A	0
 Iwade Stores Ltd T/As Nisa Local	Sittingbourne	A	0
 IXICO Technologies Ltd.	London	A	0
 Iyan Linens Ltd	Rochdale	A	0
@@ -4489,7 +4473,6 @@ KIND LONDON LTD TRADING AS CARD CONNECTION	Swindon	A	0
 KIND REGARDS (LONDON) LIMITED	London	A	0
 Kindred (London) Limited	London	A	0,4
 Kindred LCR CIC	Liverpool	A	0
-King Edward VI School Lichfield	Lichfield	A	9
 King Lear Music & Sound Limited	London	A	0
 King Lifting	Bristol	A	0
 King's Church London	London	A	10
@@ -4614,7 +4597,6 @@ L & K Hotels Ltd	Leyton	A	0
 L & L Law Ltd	Uxbridge	A	0
 L & L PARTNERS LIMITED	Stockton-On-Tees	A	0
 L & M Autocare Ltd	Basingstoke	A	0
-L & M Upholstery Ltd	Watford	A	0
 L & P OCEANS LTD	Woolwich	A	0
 L & R Buchanan Care Services T/A Habitat Homecare	Swansea	A	0
 L & R Convenience Stores Limited	Surrey	A	0
@@ -4938,7 +4920,6 @@ LAGHETO LTD T/A Il Laghetto	London	A	0
 LAGHMAN TRADING LTD	Northolt	A	0
 Lagodicomo Bar & Restaurant	Tunbridge Wells	A	0
 Lagree Fitness Limited	London	A	0
-Lahore Cafe Bar(Manchester) Limited	Manchester	A	0
 Lahore One Ltd	London	A	0
 LAHORE QALANDAR RESTAURANT LTD	Birmingham	A	0
 Lahore Store	Manchester	A	0
@@ -5350,6 +5331,7 @@ LAPAY HOLDINGS LTD	London	A	0
 Lapcom Direct Ltd	Chigwell	A	0
 LAPD Consultants Ltd.	London	A	0
 Lapen Inns - Pow Ltd	Bromham	A	0
+LAPEN INNS- BARLEY MOW LTD	Peterborough	A	0
 Lapithus Management LLP	London	A	0
 Lapline Ltd t/a Bartech Marine Engineering	Colchester	A	0
 Laporsa Ltd	Cwmbran	A	0
@@ -5478,8 +5460,6 @@ Latin American Womens Aid	London	A	0
 Latin Link	Reading	A	0,1,9,10
 Latino Leisure South Ltd	Southampton	A	0
 Latitude 91 Ltd	Basingstoke	A	0
-Latitude Consulting Group Limited	Manchester	A	0
-Latitude Law Limited	Manchester	A	0
 Latitude RCBI Consultancy (UK) Limited	London	A	0
 Latium Research Limited	Altrincham	A	0
 Latona Leisure Group	Bath	A	0
@@ -5707,6 +5687,7 @@ LDB Construction UK Limited	London	A	0
 LDBS Frays Academy Trust	Uxbridge	A	0
 LDC Care Company Ltd	Dover	A	0
 LDC Limited	Guildford	A	0
+LDD CONSTRUCTION LIMITED	London	A	0
 LDF OPERATIONS LIMITED (t/a White Oak UK)	Chester	A	0,4
 LDL Food and Wine Limited	Gillingham,Kent	A	0
 LDM Properties (UK) Limited	London	A	0
@@ -6033,7 +6014,6 @@ LEGEND FUSIONS LIMITED	London	A	0
 Legend Glass Limited	London	A	0
 Legend Integrated Care Ltd	Luton	A	0
 LEGEND IT SOLUTIONS LIMITED	London	A	0
-LEGEND LEATHERS LIMITED	Doncaster	A	0
 LEGEND ONE LTD	Milton Keynes	A	0
 Legend Presents Ltd	Cowfold	A	3
 LEGEND SERVICES UK LTD	Hornchurch, Romford	A	0
@@ -6353,7 +6333,6 @@ LeverBrands Ltd	London	A	0
 Levern Medical Group	Glasgow	A	0
 Leversys Ltd	London	A	4
 LevertonHELM Limited	Basingstoke	A	0
-Levetron Limited	Preston	A	0
 Leviat Ltd	Sheffield	A	0
 LEVIDIAN NANOSYSTEMS LIMITED	Cambridge	A	0,4
 LEVIN DESIGN LIMITED	Ashford	A	0
@@ -6672,6 +6651,7 @@ LIFESTYLE TEC LTD	Llantwit Major	A	0
 LIFESTYLE UK KITCHENS AND BEDROOMS LIMITED	London	A	0
 LIFESTYLE WINDOWS LIMITED	Romford	A	0
 Lifestyle-lets and Lease Ltd	London	A	0
+Lifestyles Residential Services Ltd	Magherafelt,	A	0
 Lifestyles Services Group Limited	Crewe	A	0,4
 LifeTech Engineering Ltd	Aberdeen	A	0
 Lifetime Brands Europe Limited	Birmingham	A	0
@@ -7160,7 +7140,6 @@ Listers Group Ltd	Stratford-upon-Avon	A	0
 Listers Leisure Ltd	Ilkley	A	0
 Litchdon Medical Centre	Barnstaple	A	0
 Lite Plan Ltd	Romford	A	0
-LiteIP	Southampton	A	0
 Literacy Counts Ltd	Near Tarporly	A	0
 Literal Humans LTD	Covent Garden	A	0
 Literature & Latte Ltd	Truro	A	0
@@ -7280,7 +7259,7 @@ Little Shoes Nursery LTD	Brighton	A	0
 LITTLE SICHUAN CATERING LTD	London	A	0
 LITTLE SICILY RESTAURANT LIMITED	London	A	0
 Little Silver Wood Ltd	Barnstaple	A	0
-Little Sisters of the Poor	London	A	0,1,10
+Little Sisters of the Poor	London	B	0,1,10
 Little Sprout Early Years Education and Childcare Ltd	East Hanney	A	0
 LITTLE STAR AND LITTLE ROSE LTD	Bradford	A	0
 Little Star Group Ltd	Croydon	A	0
@@ -7440,7 +7419,6 @@ Living Well Homecare Ltd	Stevenage	A	0
 Living Well Partnership	Southampton	A	0
 LIVING WISDOM WORD MINISTRY	Oldham	A	1,10
 LIVING WISDOM WORD MINISTRY, MILTON KEYNES	Milton Keynes	A	1,10
-Living With Ltd	London	A	0
 LIVING WORD MINISTRY (HULL)	Hull	A	1
 LIVINGCARE SOUTH WEST LTD t/as Caremark (Plymouth)	Plympton, Plymouth	A	0
 LivingOn Care Limited	York	A	0
@@ -7591,6 +7569,7 @@ LMS (UK) LTD	London	A	0
 LMS Recruitment Systems Ltd	Skipton	A	0
 LMS Sheridans Ltd	Uxbridge	A	0
 LMTD EMEA Ltd	London	A	0,4
+LN Accountants Limited	Stoke Gifford	A	0
 LN Beauty Ltd (T/A Beautique)	Maidstone	A	0
 LN-MADINA FOODS STORE LIMITED	Lincoln	A	0
 LNB BUILDING SOLUTIONS LTD	Brentford	A	0
@@ -7609,7 +7588,6 @@ LO STUDIO IVANA GIACHINO CONSULTANCY LIMITED	London	A	0
 Lo's Pharmacy Ltd	Rotherham	A	0
 Lo-Fi Games Ltd	Bristol	A	0
 LOA Andover Ltd	Andover	A	0
-Loadbalancer.org Limited	Portsmouth	A	0
 Loaded Sky Ltd.	Enfield	A	0
 Loadhog Limited	Sheffield	A	0,4
 Loading Center Logistics Ltd	Suffolk	A	0
@@ -7683,7 +7661,6 @@ Loch Torridon Hotel Limited	Achnasheen	A	0
 LOCHABER HOTELS LIMITED t/a MOORINGS HOTEL	Fort William	A	0
 Lochaline Quartz Sand Limited	Morvern	A	0
 LOCHEE LOUNGE LTD	Dunfermline	A	3
-Lochgilphead Baptist Church	Lochgilphead	A	1
 LOCHGILPHEAD CURRY HOUSE LTD	Argyll	A	0
 Lochgilphead Medical Centre	Lochgilphead	A	0
 Lochinver Consultancy Services Limited	London	A	0
@@ -7875,6 +7852,7 @@ LONDON ACADEMY FOR APPLIED TECHNOLOGY LTD	Brentford	A	0
 London Academy of Excellence Tottenham	London	A	0
 London Academy of Music and Dramatic Art	London	A	0,3
 LONDON ACCIDENT CLAIMS LIMITED	Wallington	A	0
+LONDON ACCOUNTANCY & TAXATION LTD	Birmingham	A	0
 LONDON ACCOUNTANCY HUB LIMITED	London	A	0
 LONDON ACCOUNTING FIRM LTD	London	A	0
 LONDON AESTHETIC BEAUTY LTD	Southall	A	0
@@ -7933,7 +7911,6 @@ London Borough of Tower Hamlets	London	A	0
 London Borough of Waltham Forest	London	A	0
 London Borough Wandsworth	Wandsworth	A	0
 London Boroughs Richmond upon Thames and Wandsworth	London	A	0
-London Botanical Drinks Limited	London	A	0
 London Bridge Associates Limited	London	A	0
 London Bridge Desserts Ltd T/A Creams	London	A	0
 London Bridge Electricians	London	A	0
@@ -8189,7 +8166,7 @@ London Regent Park Limited T/a Bonzai	London	A	0
 London Rennovation Ltd.	Kent	A	0
 LONDON REPRESENTATIVE OFFICE, QINGDAO INTERNATIONAL CENTRE FOR BUSINESS & COMMERCE CO., LTD	London	A	0
 LONDON RHEUMATOLOGY CENTRE LTD	London	A	0
-LONDON RIVERSIDE CHURCH	Dagenham	A	1,9,10
+LONDON RIVERSIDE CHURCH	Dagenham	A	0,1,9,10
 London road Convenience Store	Derby	A	0
 LONDON ROAD FOODS LTD	London	A	0
 LONDON ROAD MEAT & GROCERIES LIMITED, T/A Bedford Halal Meat & Groceries	Bedford	A	0
@@ -8511,7 +8488,7 @@ Lotus Group 11 Limited	Crawley	A	0
 Lotus Home Care Limited	Wakefield	A	0
 LOTUS HOUSE 2022 LIMITED T/A Lotus House	Cramlington	A	0
 Lotus Immigration	London	A	0
-LOTUS INDIAN CUISINE LTD	Doncaster	A	0
+LOTUS INDIAN CUISINE LTD (T/A Cumin Lounge)	Leeds	A	0
 LOTUS INFOTECH LTD	Luton	A	0
 Lotus Kitchen Ltd t/a Daddy's Kitchen	Portsmouth	A	0
 LOTUS KITCHEN STOKE LTD	Stoke-On-Trent	A	0
@@ -8594,7 +8571,6 @@ Love Home Britain Limited	Leyland	A	0
 Love In Care Limited	Leeds	A	0
 love Lane Nursery &Pre-school	Mitcham	A	0
 LOVE LENS FILMS & PICTURES LTD	Croydon	A	0
-Love Luxury Knightsbridge LTD	London	A	0
 Love Motors (Manchester Limited)	Bolton	A	0
 Love My Human Ltd	London	A	0
 LOVE RED LABEL LIMITED	Leicester	A	0
@@ -8754,7 +8730,6 @@ LR & EH YAPP & son	Shrewsbury	A	0
 LR AND CO GROUP LTD	Glenboig	A	0
 LR CAFE LTD	Leeds	A	0
 LR Energy Plumbing and Heating Ltd	Leeds	A	0
-LRB Ltd.	London	A	0
 LRC Management UK Limited	London	A	0
 LRCH LTD T/A LEIGHSWOOD	Walsall	B	0
 LRF LTD	Cardiff	A	0
@@ -9292,7 +9267,6 @@ Lyondale Ltd	London	A	0
 LyondellBasell Industries NV	Lonon	A	0,4
 Lyons & Annoot Limited	Ramsgate	A	0
 Lyons Bowe	Shepton Mallet	A	0
-Lyons Business Service Ltd (TA Mail boxes)	London	A	0
 Lyons Holiday Parks Ltd	Rhyl	A	0
 LYONS ONEILL LIMITED	London	A	0
 Lyons Seafood Ltd	Warminster	A	0
@@ -10146,7 +10120,7 @@ NN Liverpool Ltd	Bold street Liverpool	A	0
 NNR GLOBAL LOGISTICS UK LIMITED	Feltham	A	0,4,7
 NNR Global Logistics UK Ltd	Feltham	A	0,4
 No Label Ventures Adviser Limited	London	A	0
-No Logo Media Limited	Edinburgh	A	0
+No Logo Media Limited	North Berwick	A	0
 No Place Like Home Care Midlands Ltd	Leicestershire	A	0
 NO1 LOUNGES (BHX) LTD	London	A	0
 NO1 LOUNGES (LHR) LTD	London	A	0
@@ -10184,6 +10158,7 @@ North London Bikur Cholim	London	A	0
 North London Brickworks Ltd	Enfield	A	0
 North London Collegiate School	Edgware	A	0
 North London Community Care Agency Ltd	London	A	0
+North London Cricket Club	London	A	0
 North London Day Nurseries Ltd	East Finchley	A	0
 North London Grammar School	London	A	0
 North London Homecare and Support Limited	Enfield	A	0
@@ -10223,7 +10198,6 @@ Notre Locus	London	A	0
 Nottingham Liberal Synagogue	Nottingham	A	1
 Nottingham Studios Ltd.	Nottingham	A	3
 Noumed Life Sciences Limited	Maidenhead	A	0
-Nous Infosystems Pvt. Ltd.	Brentford	A	0,4
 NOVA OF LONDON LTD	London	A	0
 Novacom London Limited	Ashdon	A	0
 Novigo Solutions Ltd.	Warwick	A	0,4
@@ -10238,6 +10212,7 @@ NU TEXTILES LONDON LTD	London	A	0
 NU TRADING LAKESIDE LTD	Grays	A	0
 Nualnoi Newson t/a Luk Thai	Cambridge	A	0
 Nuclera Ltd.	Impington	A	0
+Nuhome Living Ltd	Marks Tey, Colchester	A	0
 Number One Thai Massage Newcastle LTD.	Newcastle upon Tyne	A	0
 Numi Scan Gateshead Ltd.	Gateshead	A	0
 Numi Scan South East London	London	A	0
@@ -10252,6 +10227,7 @@ NZR Food Ltd/ T/A Pera Kitchen	Bournemouth	A	0
 O A EDWARDS LIMITED T/A LANDSDOWNE PHARMACY	Peterborough	A	0
 O S & Ali Services(London) Limited	Manchester	A	0
 O Shaped Lawyer Limited	London	A	0
+O'Brien Moran & Co. Ltd.	West Sussex	A	0
 O'Connor Sutton Cronin & Associates (London) Ltd	London	A	0
 O'Connors Legal Services Limited	Liverpool	A	0
 O'Toole International Logistics Ltd	Bellshill	A	0
@@ -10296,7 +10272,6 @@ Oldbourne & Oldbourne Hospitality Ltd trading as L'oscar London Hotel	London	A	0
 Oldham Rugby League Football Club 1876 Limited	Oldham	A	11
 Ole Ole Lincoln Limited	Lincoln	A	0
 Oleon Ltd.	Northallerton	A	0
-Olimp Laboratories UK Ltd	London	A	0
 Olive Leaf Health & Homecare Limited	Bristol	A	0
 Olive Legal Associates Ltd	Bradford	A	0
 Oliver Law Security Ltd	Doncaster	A	0
@@ -10372,7 +10347,6 @@ Order Line Limited (T/A Church Pharmacy)	Loughborough	A	0
 Ordinary Lifestyles	Failsworth	A	0
 ORIENT CABLE (NBO UK) LTD.	London	A	0,4
 Oriental Thai Cuisine Ltd T/A. Tiger Lily	Osterley	A	0
-Origin Co. and Ltd.	Welwyn Garden City	A	0
 Orlen LNG Trading Limited	London	A	0,4
 Orluna LED Technologies Limited	Dunstable	A	0
 Oro Labs UK Limited	London	A	0,4
@@ -10847,7 +10821,6 @@ Q Tandoori (Leire) Ltd	Leicester	A	0
 Q&B 92 Limited t/a Taste of Lahore	Paddington	A	0
 Q&L LOGISTIC (UK) LTD	Milton Keynes	A	0
 Q-Flo Ltd.	Sevenoaks	A	0
-Q-Style Ltd. T/A Aura	Richmond upon Thames	A	0
 Q2 LOCS PARLOUR LIMITED	England	A	0
 Q4 LONDON LIMITED	London	A	0,4
 Qatar National Bank (Q.P.S.C.), London Branch	London	A	0,4
@@ -11055,7 +11028,6 @@ Red Lion Leisure Ltd	Cambridge	A	0
 RED LIONS ESTATE LTD	Richmond	A	0
 Red Loft LLP	London	A	0
 Red Miracle (Ludlow) Ltd T/as Domino's Pizza	Ludlow	A	0
-Red Mist Leisure	Stratfield Turgis	A	0
 RED ROOSTERS LONDON LTD	Dagenham	A	0
 Red Sea (Coventry) Limited TA Le Raj Balti	Coventry	A	0
 RED STALLION LTD.	London	A	0
@@ -11063,7 +11035,7 @@ Redalpine Venture Partners Ltd.	London	A	0
 Reddy Stores Ltd.	Denbigh	A	0
 Redeemed Christian Church of God (RCCG) Liberty Christian Connections	Greater London	A	1
 Redeemer Church London	Ealing	A	1
-REDEFINE LIVING LIMITED	Leicester	A	0
+REDEFINE LIVING LIMITED	Stanford Le Hope	A	0
 Redis EMEA Ltd.	London	A	0,4
 Redlabeloutlet Limited T/A Red Label Outlet	London	A	0
 REDLAND STORES AND OFF LICENCE LTD	Bristol	A	0
@@ -11177,7 +11149,6 @@ RN Laboratories UK Ltd	Egham	A	0
 RNP LIMITED T/A RNP Local Convenience Store and Off Licence	Kidderminster	A	0
 RNS Leisure Ltd	Dungannon	A	0
 Ro Ho London Limited	Ipswich	A	0
-Road Traffic Accident Law (Scotland) LLP	Edinburgh	A	0
 Roadx Logistics Ltd	Iver, England	A	0
 Robert Lickley Holdings Limited	Dudley	A	0
 Robert Price Builders Merchants Ltd.	Cardiff	A	0
@@ -11228,7 +11199,6 @@ Rosebuds Supported Living Ltd	Essex	A	0
 ROSEDAN LOMO LIMITED	Harlow	A	0
 Rosenblatt Law Limited	London	A	0
 Rosewood Lodge	Ilford	A	0
-Rotherwood Healthcare (Lynhales Hall) Limited	Kington	A	0
 ROUNDSHAW LOCAL STORE	Wallington	A	0
 Rove London LTD	London	A	0
 ROW LONDON CONSTRUCTION LTD	Ipswich	A	0
@@ -11289,7 +11259,6 @@ S I Foods (Leicester) Limited	Leicester	A	0
 S J Fashions London Limited	Ipswich	A	0
 S L C Geomatic Solutions Ltd	Aylesbury	A	0
 S L Hotel Ltd	Lymington	A	0
-S L RAINBOW HOLDINGS UK PVT LTD	Workingham	A	0
 S Leggate & Sons LTD	Boston	A	0
 S M Lighting (Scotland) Ltd	Glasgow	A	0
 S P Jain London School of Management Limited	London	A	0,4
@@ -11311,7 +11280,6 @@ S.Singh (nottingham) ltd.	Nottingham	A	0
 S2 Care Ltd.	Leicester	A	0
 S2 Lifestyle Management Limited	London	A	0
 S4 Labour Limited	Banbury	A	0
-Saage Labs Limited	London	A	0
 Saatchi Gallery London Limited	London	A	0
 Sabah International Leatherwear Limited	Manchester	A	0
 Sabaoth Church London	London	A	1
@@ -11366,7 +11334,6 @@ SAM LINEN HIRE LTD	Wembley	A	0
 Samar Logistics Ltd	Birmingham	A	0
 SAMARKAND LONDON LTD	London	A	0
 Samba London Ltd	London	A	0,4
-Sambal Shiok Laksa Bar	London	A	0
 Same Sky Ltd.	Brighton	A	0
 Samisons UK Limited T/A Potters Local	Herts	A	0
 Samiz Lounge Hair & Beauty Ltd	Ashford	A	0
@@ -11406,7 +11373,6 @@ Sapphire Leicester Ltd T/A Sapphire Kitchen & Bar	Leicester	A	0
 SAPPHIRE LOGISTICS LONDON LIMITED	Croydon	A	0
 Sapy Services Limited T/A Elm Lodge	East Sussex	A	0
 SAQIB MUSTAFA T/A LINK GADGETS	Aylesbury	A	0
-Sara Miller Design Ltd.	London	A	0
 Sarah Laird Ltd	London	A	3
 SARANGAN RATNASOTHY T/A RATNA RETAILS - LONDIS	Isle Of Wight	A	0
 Sarantoglou Lalis and Sweijd Architects Ltd	London	A	0
@@ -11424,7 +11390,6 @@ Satin Design Ltd t/a FCI London	London	A	0
 Satti logistics Ltd	Swindon	A	0
 Satys Air Livery UK Limited	Norwich	A	0
 Sauce Labs Software UK Limited	Reading	A	0,4
-Savannah Lodge Limited	Harlow	A	0
 Savaria Lifts (UK) LTD	Kingswinfod	A	0
 Savings United Ltd.	London	A	0
 SAVIO FELICIA OFF LICENCE LIMITED	Leicester	A	0
@@ -11451,7 +11416,6 @@ Scan Global Logistics (UK) LTD	Slough	A	0
 Scanwell Logistics LHR Limited	Felixstowe	A	0
 Scarmans Limited trading as Aliant Law	London	A	0
 Scea La Magdeleine	Ottershaw	A	11
-Scene Connect Ltd.	Edinburgh	A	0
 Schappit Ltd.	Sileby	A	0
 Schmidt & Bender (UK) Ltd.	Ashford	A	4
 Schoen Clinic London Ltd	London	A	0
@@ -11515,7 +11479,6 @@ Serenity Technologies Ltd.	London	A	0
 Sero Life Ltd	Cardiff	A	0
 Serum Life Sciences Limited	London	A	0,4
 SERVE LOCAL LIMITED	Leeds	A	0
-Servicepower Ltd. T/A SEBA Developments	Keighley	A	0
 Services for Landlord Ltd	Ashford	A	0
 Servier Laboratories Limited	Stoke Poges	A	0,4
 Setfords Law Ltd	Guildford	A	0
@@ -11979,7 +11942,6 @@ St Giles Schools of Languages Limited	London	A	0
 St Ives Lodge Care LTD	Chingford	A	0
 St Laurence Education Trust (Ampleforth College)	York	A	0
 St Lawrence & Highland Court Cricket Club	Canterbury	A	11
-St Lawrence Surgery	Worthing	A	0
 St Leger Homes Doncaster Limited	Doncaster	A	0
 St Lucy Lodge	London	A	0
 St luke traders ltd	Coventry	A	0
@@ -12211,7 +12173,7 @@ SYL Link Ltd T/A Cookies and Cream	London	A	0
 Sylvester Amiel Lewin & Horne LLP	London	A	0
 SynchroStor Ltd.	Loanhead	A	0
 Syndikat Ltd.	Croydon	A	0
-Synergy Legal Group Limited	Birmingham	A	0
+Synergy Legal Group Limited	Leicester	A	0
 Synexa Life Sciences	Macclesfield	A	0,4
 Synod of German-Speaking Reformed, Lutheran and United Congregations in GB	London	A	1,9,10
 Syracuse University London Program	London	A	0,4
@@ -12355,6 +12317,7 @@ Thai Leisure Group Limited	York	A	0
 THAI LEMON GRASS & COCONUT LTD	Stockport	A	0
 THAI LOUNGE LIMITED	London	A	0
 Thai Manee Limited t/a LAYANA medispa	London	A	0
+THAKURS LOGISTICS LIMITED	Bury St. Edmunds	A	0
 THAMESLINK LOGISTICS LTD	Wakefield	A	0
 Thanet Lifestyle Care Limited	Ramsgate	A	0
 THANG LONG LTD	London	A	0
@@ -12461,6 +12424,7 @@ The Gateway Learning Community	Grays	A	0
 The Gatwick Gainsborough Lodge LtdT/A Gatwick Gainsborough Lodge	Surrey	A	0
 THE GATWICK WHITE HOUSE HOTEL LTD. T/A GATWICK WHITE HOUSE HOTEL	Horley	A	0
 The Godolphin and Latymer School	London	A	0,9
+The Golden Bear Leisure Country and Home Limited	Bury	A	0
 THE GOLDEN LOUNGE LTD	Leicester	A	0
 The Goldon Lounge Limited	Leicester	A	0
 The Good Care Group London Ltd	London	A	0
@@ -12564,7 +12528,6 @@ The Levels School Ltd	Bridgwater	A	0
 The Leys Primary School	Dagenham	A	0
 The Liberal Jewish Synagogue	London	A	0,1,9,10
 THE LIBYAN EMBASSY	London	A	5
-THE LICIOUS GROUP LTD	Middlesbrough	A	0
 The Life Centre Education Limited	London	A	3,11
 THE LIFE GODDESS INVESTMENTS LTD	London	A	0
 The Life Goddess Store Street Limited	London	A	0
@@ -12601,7 +12564,6 @@ The Little Bread Pedlar	London	A	0
 The Little Bumblebee Limited	London	A	0
 The Little Childcare Company Limited	Belfast	A	0
 The Little Fish Shop	Sandgate	A	0
-The Little Ripley Day Nurseries Ltd	Birmingham	A	0
 The Little Sicilian Ltd	Kent	A	0
 The Little Studio LTD (trading as Image Print Center)	London	A	0
 The Little Tugboat Day Nursery Limited	London	A	0
@@ -12962,6 +12924,7 @@ TRB Lightweight Structures Limited	Huntingdon	A	0
 Treat Beauty London Limited	London	A	0
 Treatz Xpress London Ltd t/a Treatz	London	A	0
 Tree of Life Ministries	Mitcham	A	1
+TREE OF LIFE MINISTRIES UK	Carlisle	A	10
 Treegreen Ltd T/A Egg Lighting	Glasgow	A	0
 Treehab Ltd.	London	A	0
 Tregwilym Lodge Limited	Newport	A	0
@@ -12969,6 +12932,7 @@ Trek Logistics	Clacton on Sea	A	0
 Trench Lock Service Station Ltd	Telford	A	0
 Trendy Livings LTD	Batley	A	0
 Trent Law Limited	Nottingham	A	0
+TRIANGLE LEGAL SERVICES LIMITED	Wembley	A	0
 Tricrest Homes Limited t/a SYCAMORE LODGE CARE HOME	North east Lincolnshire	A	0
 Trident Kitchen Limited T/A The Karma Lounge	Uxbridge	A	0
 Trident Lifting Solutions Ltd	London	A	0
@@ -13242,6 +13206,7 @@ Verivide Ltd.	Leicester	A	0
 VERSUS LAW LTD	Manchester	A	0
 Verta Logistics Ltd	Southall	A	0
 VERTEX LOGISTICS LTD	Middlesbrough	A	0
+Vertical Labs Limited	London	A	0
 Verve the Live Agency Limited	London	A	0,4
 Very Clever Locums Ltd	Plymouth	A	0
 VETTIVEL LACHUMANAN T/A BROMBOROUGH STORES	Wirral	A	0
@@ -13609,7 +13574,6 @@ York Lagoon Limited	York	A	0
 York Liberal Jewish Community	York	A	1
 York Student Lettings Limited	Walsall	A	0
 Yorkshire Light Commercials Ltd	Batley	A	0
-Yorktest Laboratories Limited	York	A	0
 Yoshino & Co., (UK) Ltd.	London	A	0,4
 Yotta Media Labs Limited	Pinner	A	0
 You & Me Supported Living Limited	Over Norton	A	0

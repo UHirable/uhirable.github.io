@@ -288,7 +288,6 @@ Association of Scottish Muslims	Edinburgh	A	0
 ATCO ESTATES LIMITED	Essex	A	0
 Athanasiadis & Kotsiou Ltd	Eastbourne	A	0
 Atherton Brooks LLP	Epsom	A	0
-Atlantis Resources (Scotland) Limited	Edinburgh	A	0
 ATS Atlas Travel Solutions Scotland and Ireland Limited	Edinburgh	A	0
 ATS Carpets & Furniture world	Edgware	A	0
 Aubrey Capital Management Limited	Edinburgh	A	0
@@ -512,7 +511,7 @@ BUTT&JUTT ENTERPRISES LIMITED	Essex	A	0
 BXMEDIA Ltd T/A Union Collective	Essex	A	0
 By the fountain LTD	East Grinstead	A	0
 Byron & Byron Ltd,	Enfield	A	0
-BZK PIZZAWORKS LTD	Eastwood	A	0
+BZK Pizzaworks Ltd	Eastwood	A	0
 C & K Meats Limited	Eye	A	0
 C K CONVENIENCE STORE LTD	Eastleigh	A	0
 C&H Esher Ltd	Esher	A	0
@@ -1002,7 +1001,6 @@ Edinburgh Remakery	Edinburgh	A	0
 EDINBURGH RESTAURANT (EDINBURGH) LTD Trading as Timberyard	Edinburgh	A	0
 Edinburgh South Cricket Club	Edinburgh	A	11
 Edinburgh Specsavers Hearcare Limited	Edinburgh	A	0
-Edinburgh Sports Club	Edinburgh	A	11
 EDINBURGH STREET FOOD LTD	Edinburgh	A	0
 Edinburgh Support Services & Healthcare Training Ltd	Edinburgh	A	0
 Edinburgh Trading Limited	Edinburgh	A	0
@@ -1244,7 +1242,6 @@ Forge Valley Roasters Limited	East Ayton	A	0
 Forrit Technology Limited	Edinburgh	A	0
 FORTE SUPPORT SERVICES LIMITED	Essex	A	0
 Forth Store Ltd	Edinburgh	A	0
-Fortitude Coffee Newington Ltd	Edinburgh	A	0
 FORTUNE CLOTHING LIMITED	Edgware	A	0
 FORUM FOR SUSTAINABLE NEW VENTURE	Erith	A	0
 FOSTER AND FREEMAN LTD	Evesham	A	0
@@ -1313,6 +1310,7 @@ Gartner UK Limited	Egham	A	0,4
 Gautam Brothers Limited TA Solti Lounge and Restaurant	Edinburgh	A	0
 GAUTAM'S LTD	Edinburgh	A	0
 GAZ CONSTRUCTION LTD	Enfield	A	0
+GDIT LIMITED	Essex	A	0
 Gem Compliance Consulting Ltd	Edinburgh	A	0
 Gem La Viva Jewellery UK Ltd	England	A	2
 Gemini Foods Ltd	East Tilbury	A	0
@@ -1389,7 +1387,6 @@ Grand Lodge of Scotland	Edinburgh	A	0
 Grange Montessori Nursery	Ealing	A	0
 Granton Information Centre	Edinburgh	A	0
 Graviss UK Pvt Ltd	England	A	0
-Great Leap Forward Ltd	Edinburgh	A	3
 GREEN GLOBE (UK) LTD	Essex	A	0
 Green Harvest Capital Consulting Limited	Exeter	A	0
 Green Olive Care Ltd	Enfield	A	0
@@ -1478,7 +1475,6 @@ HEYBRIDGE DENTAL PRACTICE	Essex	A	0
 Hi-Fi Corner (Edinburgh) LTD	Edinburgh	A	0
 Hiab Limited	Ellesmere	A	0
 Hibernian Football Club Limited	Edinburgh	A	0,4,11
-Hibiki Ltd.	Edinburgh	A	0
 Hien Le & Co Limited	Enfield	A	0
 Highlands Borders Care Home Ltd	Exeter	A	0
 Hikapee Ltd.	Epsom	A	0,3
@@ -1511,10 +1507,8 @@ Home Home Edinburgh Ltd	Edinburgh	A	0
 HOME NEEDS EXPRESS	Essex	A	0
 HOMEBUDS LIMITED	Essex	A	0
 Homecare Partners Limited	Epsom	A	0
-Homeless World Cup Foundation	Edinburgh	A	9
 Honest Love Our Planet Limited	Ebbw Vale	A	0
 Honestly Tasty Ltd	Enfield	A	0
-Honey Special Cake Cafe Limited	East Ham	A	0
 Hope City Church Edinburgh	Edinburgh	A	0,1,10
 HOPE4YOU HOUSING C.I.C.	Enfield	A	0
 Horizon Care (South West) Ltd	Exeter	A	0
@@ -1617,7 +1611,6 @@ Intobeige Ltd	Elgin	A	0
 INVATE SOLUTIONS LTD	Essex	A	0
 Invent Design Build Ltd	East Kildbride	A	0
 Inverhow ltd	Edinburgh	A	0
-INVERROY CRISIS MANAGEMENT LIMITED	Edinburgh	A	0
 IOHK UK Limited	Edinburgh	A	0
 IONATE Limited	Edinburgh	A	0
 IP Builders Brickwork Limited	Edgware	A	0
@@ -2047,7 +2040,6 @@ MD Milne Limited	Edinburgh	A	0
 MDA RPO Ltd t/a NL Recruitment	Egham	A	0
 MEDAGENT INTERNATIONAL UK LIMITED	East Sussex	A	0
 Medallion Arts Limited	East Grinstead	A	0,4
-Media Street Limited	Exeter	A	0
 Medical Eye Clinic	Exeter	A	0
 Medik8 Limited	Elstree	A	0
 MEDINA MOSQUE TRUST OF EDINBURGH	Edinburgh	A	1
@@ -2277,7 +2269,6 @@ NJR Trading Ltd T/A Tonic Bar	Edinburgh	A	0
 NK Everest Limited	Edinburgh	A	0
 NKLA Healthcare Limited	Emsworth	A	0
 NKS FOOD AND WINE LTD	Eastham, London	A	0
-No Logo Media Limited	Edinburgh	A	0
 Noah s plaice fish and chip shop	Egremont	A	0
 Noak Bridge Village Stores and Post Office	Essex	A	0
 Noatum Logistics UK Limited	Egham	A	0,4
@@ -2300,7 +2291,7 @@ North Wind Digital Limited	East Cowes	A	0
 Northcare (Scotland) Ltd	East Kilbride	A	0
 Northstreet Dental Practice Ltd T/A North Street Dental and Implant clinic	Emsworth	A	0
 Northumberland Heath Medical Centre	Erith	A	0
-Nostalgia Media Limited	Edinburgh	A	0
+Northwood Edinburgh Limited	Edinburgh	A	0
 Nott Edinburgh Ltd	Edinburgh	A	0
 Nourish (Scotland)	Edinburgh	A	0
 Nova Innovation Ltd	Edinburgh	A	0
@@ -2582,6 +2573,7 @@ Randolph Hill Nursing Homes (Scotland) Ltd	Edinburgh	A	0
 Ranjana Limited t/a Royal Gurkha Nepalese & Indian Restaurant	Edinburgh	A	0
 Rankinfraser Landscape Architecture LLP	Edinburgh	A	0
 Ravens Media Ltd	Edinburgh	A	0
+Ravenstone Works Ltd	Ely	A	0
 Raviga Group Limited T/A Stage Stubs and Class Manager	Exminster	A	0
 Raviteck Ltd	Ebbsfleet	A	0
 RAVYN Critical Event Management Limited	Eastleigh	A	0
@@ -2668,7 +2660,6 @@ RM CAPITAL MARKETS LIMITED	Edinburgh	A	0
 RMA Home Ware Ltd	Essex	A	0
 RN Laboratories UK Ltd	Egham	A	0
 RO Evesham Limited T/A The Royal Oak	Evesham	A	0
-Road Traffic Accident Law (Scotland) LLP	Edinburgh	A	0
 Roadgrip Ltd	Edlesborough	A	0
 Roadx Services Ltd	Edgware	A	0
 Robert Allkja	Eastbourne	A	0
@@ -2787,7 +2778,6 @@ Say Cheers MK02 Ltd	Eastbourne	A	0
 SAYEGH ORTHODONTICS LTD	Edinburgh	A	0
 SB CARE LTD	Essex	A	0
 SBH CONSTRUCTION GROUP LTD	Enfield	A	0
-Scene Connect Ltd.	Edinburgh	A	0
 Scot Denture Clinic Ltd	Edinburgh	A	0
 Scotia World Limited	Edinburgh	A	0
 Scotland's Rural College	Edinburgh	A	0
@@ -3080,6 +3070,7 @@ Sumdog Ltd	Edinburgh	A	0
 SUMITOMO ELECTRIC EUROPE LIMITED	Elstree	A	4
 Summerhall Distillery Ltd	Edinburgh	A	0
 Sumona Trading Limited	Eastcote	A	0
+SUMUK EDN LTD	Edinburgh	A	0
 SUN & SUN LIMITED	Enfield	A	0
 SUN AND BRIDGE LTD	Edmonton,	A	0
 SUN CABLES UK LIMITED	England	A	2
@@ -3461,12 +3452,10 @@ UserTesting	Edinburgh	A	0,4
 Usman Ice Cream Ltd T/A Baskin Robbins	Edinburgh	A	0
 UTHAYAN FOOD AND WINE LIMITED	Eastham	A	0
 Utopia Crafts Ltd	Exeter	A	0
-Uwagboe's Kitchen & Grill Ltd	Edinburgh	A	0
 Val's Thai	Enfield	A	0
 Vale Green Energy Limited	Evesham	A	0
 Vale View Consulting Limited	Edinburgh,	A	0
 VALLANCE ORGANISATION LIMITED	East Sussex	A	0
-VALLEYS SPICE LTD	Ebbw Vale	A	0
 Valtris Specialty Chemicals Limited	Eccles	A	0
 Van Parys Care Services Ltd	Ellesmere Port	A	0
 VANDERPUMP & SYKES LLP	Enfield	A	0

@@ -592,7 +592,6 @@ Aware Digital Ltd	Stoke on Trent	A	0
 Away Day Care Ltd	Manchester	A	0
 Awning Depot Ltd	Broadstairs	A	0
 Axi Design & Engineering Ltd	Hull	A	0
-Axia Digital Ltd	Batley	A	0
 AY & Y. PATEL (DEWSBURY) LIMITED	Mirfield	A	0
 Ay Dee Kay Limited	Edinburgh	A	0
 Ayan Group Limited / Da Village Afghan Restaurant	Reading	A	0
@@ -967,6 +966,7 @@ Bryn Darland Surgery	Wrexham	A	0
 Bryn Davan Care Ltd	Aberdare	A	0
 BS Derby Limited	Derby	A	0
 BSK DW Holdings Limited	Duxford	A	0
+Buck Design London Ltd	London	A	0,4
 Buckden Dental Clinic	Saint Neots	A	0
 Buckingham Dry Cleaners Ltd	London	A	0
 Bucknall Dental	Stoke on Trent	A	0
@@ -1212,7 +1212,6 @@ Chef de la Maison Limited	Peterborough	A	0
 Chef De Mumbai LLP T/A Chef de Mumbai	Dover	A	0
 Chelpar Limited t/a District	London	A	0
 Chelsea Painters And Decorators Ltd	Wembley	A	0
-Cheltenham and Cotswold Dental Limited	Cheltenham	A	0
 Chennai Cafe Limited T/A Chennai Dosa	Swindon	A	0
 CHENNAI MARINA RESTAURANT LTD T/A DOSA KADA	Croydon	A	0
 Cheriton Dental Practice	Folkestone	A	0
@@ -1458,9 +1457,7 @@ Creation Destination UK	Kilmarnock	A	1
 CREATIVE DECORATIONS LIMITED	Smethwick	A	0
 Creative Design & Construction LIMITED	Ilford	A	0
 Creative Design & Printing Limited	West Midlands	A	0
-Creative Design and Structure Limited	Henley-on-Thames	A	0
 Creative Design Consultants Limited	London	A	0
-CREATIVE DIMENSIONS (YORKSHIRE) LTD.	Leeds	A	0
 CREATIVE DISTRIBUTION LIMITED	Croydon	A	0
 Creative Sign and Design	Ilford	A	0
 Creator Scaffold Designs & Temporary Works Consultants Ltd	Rotherham	A	0
@@ -1592,6 +1589,7 @@ D Hampshire Consulting Limited	Chalfont, St Giles	A	0
 D J Cats Limited	West Horsley	A	11
 D J Howard Ltd	Milton Keynes	A	0
 D J MITCHELL LIMITED	Hornsea	A	0
+D JONES FILMS AND TELEVISION LTD	North Somerset	A	0
 D Junat Limited	Glasgow	A	0
 D K Amit Ltd	Glasgow	A	0
 D K OBENG GROUP OF COMPANIES LIMITED	Croydon	A	0
@@ -1855,7 +1853,6 @@ Daiwa Corporate Advisory Ltd	London	A	0,4
 DAIWA HOUSE UK LIMITED	London	A	0,4
 Daiwa Sports Ltd	Wishaw	A	4
 Daizu Sushi Bar Ltd	Folkestone	A	0
-Dajani Pharmacy	Kensington	A	0
 DAJO Solutions	Northampton	A	0
 DAK Drafting Services Ltd	Lymington	A	0
 Dakota Hospitality Ltd	Manchester	A	0
@@ -1870,7 +1867,6 @@ DALBEATTIE LIMITED T/A PREMIER	Dalbeattie	A	0
 Dalbeattie Medical Practice	Dalbeattie	A	0
 Dalber Limited	Oxted	A	0
 Dalberg Global Development Advisors Limited	London	A	0
-Dalbergia Consulting Limited	Peterborough	A	0
 DALCHI HEALTHCARE LIMITED	Derby	A	0
 Dalchini Ltd t/a Dalchini	London	A	0
 DALCON LIMITED	Prestwick	A	0
@@ -1929,7 +1925,6 @@ DALMUIR LOUNGE LTD T/A Yara Lounge and Restaurant Dalmuir Clydebank	Glasgow	A	0
 Dalord Healthcare Limited	Huntingdon	A	0
 DALRADIAN GOLD LIMITED	Omagh	A	0,4
 Dalriada Urgent Care	Ballymena	A	0
-DALROAD NORSLO LIMITED	Luton	A	0
 Dalston Bread and Wine Ltd	London	A	0
 Dalston Cross Specsavers Limited	London	A	0
 Dalston Hospitality Ltd	London	A	0
@@ -2066,7 +2061,6 @@ Danmor Lodge Ltd	Weymouth	A	0
 Dannatt, Johnson Architects	London	A	0
 Danny Concrete Ltd	Southall	A	0
 DANNY DECO LIMITED	London	A	0
-Danny Kent Homes Limited	Hatch End	A	0
 Danny Ltd	Kilmarnock	A	0
 Danny Mart Ltd (T/A Danny Mart)	Portsmouth	A	0
 DANNY SULLIVAN & SONS LTD	London	A	0
@@ -2283,7 +2277,6 @@ Data Intensity Limited	Chelmsford	A	0,4
 Data Interconnect Ltd	Watchfield	A	0
 Data Kraken Consultancy Ltd	Oxford	A	0
 Data Market Information Technology Ltd	London	A	0
-Data OPS Limited	Radlett	A	0
 Data Physics (UK) Ltd	Hailsham	A	0
 Data Privacy Simplified Ltd	Bedford	A	0
 Data Protection People Limited	Leeds	A	0
@@ -2307,7 +2300,6 @@ Databarracks Ltd	London	A	0
 Databook Labs UK Ltd	London	A	0
 Databricks UK Limited	London	A	0,4
 Databuzz Ltd	Slough	A	0
-Datachoice Solutions Ltd	London	A	0
 DATACO INTERNATIONAL UK LIMITED	London	A	0,4
 Datactics	Belfast	A	0
 Datadog Ireland Limited	London	A	0,4
@@ -2401,7 +2393,6 @@ DAUGHTERS OF ST PAUL	Liverpool	A	1,10
 Daughters of the Heart of Mary	Wimbledon	A	1
 Daughters of Zion Property Management	Croydon	A	0
 Dauntless Agency Ltd.	London	A	0
-Dauntsey House Care Ltd	Devizes	A	0
 Dauti Lifts LTD	London	A	0
 DAV & SON CO LTD	Feltham	A	0
 DAVACK LIMITED	Devon	A	0
@@ -2653,7 +2644,6 @@ DCG LOGISTICS UK LTD	Chelmsford	A	0
 DCG Team UK Limited	Haywards Heath	A	0
 DCI Care Ltd	Torquay	A	0
 DCK Care Ltd	Nottingham	A	0
-DCL Hospitality LTD	London	A	0
 DCL PROPERTY INVESTMENT LIMITED	Hanwell	A	0
 DCL-PRO SERVICES LTD	London	A	0
 Dclick ltd	Birmingham	A	0
@@ -3187,7 +3177,6 @@ DEMEI UK LIMITED	London	A	0
 DeMellier Ltd	London	A	0
 Demelza Hospice Care for Children	Sittingbourne	A	0
 Dementech Limited	London	A	0
-Dementiev Fine Jewellery Ltd	London	A	0
 Demerzel Solutions Limited	London	A	0
 DEMICON LTD	Manchester	A	0
 DEMIDAV LTD	Northampton	A	0
@@ -3666,7 +3655,6 @@ Development Bank of Wales	Wrexham	A	0
 Development Company for Israel (International) Limited	London	A	0
 Development Guarantee Group Ltd	London	A	0
 Development Partners International LLP	London	A	0
-Development Pathways Ltd	Sidcup	A	0,4
 Devenish Nutrition Limited	Belfast	A	0
 Dever Software Ltd	Cullompton	A	0
 Deverill Estates Ltd t/a Elroi Manor	Wincanton	A	0
@@ -4515,7 +4503,6 @@ DISHA CONSTRUCTION LTD	London	A	0
 DISHA FISH BAR LTD	Seaton	A	0
 Disha newcastle limited	Newcastle Upon Tyne	A	0
 Disha Stores	Tooting	A	0
-DISHION OXFORD LTD	Oxford	A	4,7
 Dishley News	Loughborough	A	0
 Dishoom Ltd TA Dishoom	London	A	0
 Dishpatch Ltd	London	A	0
@@ -4566,7 +4553,6 @@ Ditty's Castledawson Ltd	Castledawson	A	0
 Ditye Limited T/A The Hyde Offy Essentials	Stevenage	A	0
 Diva Cafe Bistro	Southport	A	0
 DIVA CARE LTD	Fairford	A	0
-Diva Gift Ltd	Towcester	A	0
 DIVA HAIR & COSMETICS LTD	London	A	0
 DivaMo Stars Childcare Ltd	Liverpool	A	0
 DIVAN SAHAB LTD	London	A	0
@@ -4815,7 +4801,6 @@ DMP Household Services Limited	London	A	0
 DMR RESIDENTIAL LIMITED	Godstone	A	0
 DMR Services Ltd	Walsall	A	0
 DMRP (UK) Limited	London	A	0
-DMRR INVESTMENT LIMITED	London	A	0
 DMRR Retail LTD	Derby	A	0
 DMS Builders Limited	Coventry	A	0
 DMS Foods Limited	Watford	A	0
@@ -5120,6 +5105,7 @@ Doordash Technologies UK Ltd	London	A	0,4
 Doordeck Ltd	Hastings	A	0
 DOORFEED LTD	London	A	0
 DOORMAN RECRUITMENT LTD	Hounslow	A	0
+DOORMATIC LIMITED	Guildford	A	0
 Doosan Bobcat EMEA UK	Lancashire	A	0,4
 DOOSAN DIGITAL INNOVATION EUROPE LIMITED	Paisley	A	0,4
 Doosan Power Systems S.A. (UK branch)	Crawley	A	0,4
@@ -5205,14 +5191,12 @@ Dosthill Fish Bar	Tamworth	A	0
 Dostlar Ltd	London	A	0
 Dot Dynamics ltd	Reading	A	0
 DOT Enterprise Group Ltd	Woking	A	0
-DOT Group Ltd	London	A	0
 DOT IT CONSULTING LTD	Bristol	A	0
 DOT MATERIAL TRADE LTD	Manchester	A	0
 Dot Origin Limited	Godalming	A	0
 Dot Signs & Prints Ltd	Manchester	A	0
 Dot Square Lab Limited	London	A	0
 Dot.com Glazing Ltd	Leicester	A	0
-Dotcentric Limited	London	A	0
 Dotdigital EMEA Ltd	London	A	0,4
 DotEcon Ltd	London	A	0
 doTERRA Europe Ltd	Milton Keynes	A	0,4
@@ -5869,7 +5853,6 @@ DS TRADERS LIMITED	Bath	A	0
 DS UK CONSTRUCTION LIMITED	Southall	A	0
 DS Water Limited	London	A	0
 DS Windows Ltd	Harrow	A	0
-DSA Global Logistics Limited	Altrincham	A	0
 dsb.net Limited	Northampton	A	0
 DSBS LONDON LIMITED	London	A	0
 DScience Ltd	Birmingham	A	0
@@ -5960,6 +5943,7 @@ Du Bois Enterprises Ltd/TR Tropifresh	Leyton	A	0
 du Boulay Projects Ltd	London	A	0
 DU Clean Limited	Durham	A	0
 Du Pont (U.K.) Industrial Limited	Derry	A	0
+Du Pont (UK) Limited	Stevenage	A	0,4
 Dua & Co Ltd	Watford	A	0
 DUA AUTOS LTD	Romford,	A	0
 DUA CAFE LTD	Manchester	A	0
@@ -6080,6 +6064,7 @@ Dumbo London Limited	London	A	0
 Dumfries and Galloway College	Dumfries	A	0
 Dumfries and Galloway Council	Dumfries	A	0
 DUMFRIES FREIGHT LTD	Newry	A	0
+DUMFRIES SMILE STUDIO LTD	Dumfries	A	0
 Dumfries Visionplus t/a Specsavers Limited	Dumfries	A	0
 DUMIKOLA FINE FOOD LTD	London	A	0
 Dummond Hotel	Limavady, Derry	A	0
@@ -6166,6 +6151,7 @@ DUNSTABLE ROAD BAKES LIMITED T/A CAKES & BAKES LUTON	Bedfordshire	A	0
 Dunstall Cricket Club	Burton-upon-Trent	A	11
 Dunstan Village Group Practice	Liverpool	A	0
 Dunster and Porlock Surgeries	Minehead	A	0
+Dunster House Limited	Bedford	A	0
 DUNSTON SERVICES LTD	Newcastle Upon Tyne,	A	0
 Dunthorne Parker Architects Limited	London	A	0
 Dunton Environmental Limited	Walsall	A	0
@@ -6273,6 +6259,7 @@ DwD Renewables Ltd	London	A	0
 Dwealth Healthcare Limited	Sittingbourne	A	0
 Dwell Homecare Limited	Birmingham	A	0
 Dwell-In Group of Companies Ltd	Corby	A	0
+Dwelling Places Homes Limited	London	A	0
 Dwellings Property Consultancy Ltd	Birmingham	A	0
 DWF Group Limited	London	A	0,4
 DWI Partners UK Limited	London	A	0
@@ -6477,6 +6464,7 @@ Edmondson Design Limited	Manchester	A	0
 EDO Design & Construction Ltd	London	A	0
 Edtech Games Development Limited	London	A	0
 Education Development Trust	Reading	A	0,4
+Eduhaven Learning Ltd T/A Monkey Puzzle Day Nursery St Albans	St Albans	A	0
 Edward Drummond & Co Ltd	Bristol	A	0
 Edyn Development Studio Limited	London	A	0,4
 Effect Digital Ltd	Leicester	A	0
@@ -6978,7 +6966,7 @@ Global Change Data Lab	Oxford	A	0
 GLOBAL CULTURE COMMUNICATION & DEVELOPMENT LTD	London	A	0
 Global Daily Stores Limited	London	A	0
 Global Design Consultants Ltd	Hayes	A	0
-Global Diabetes Initiates	Birmingham	A	9
+Global Diabetes Initiatives	Birmingham	A	9
 Global Digital Express Limited	London	A	0
 Global Digital Systems Limited	Hook	A	0
 Global Directors Forum Ltd	Kingston upon Thames	A	0
@@ -7538,7 +7526,6 @@ Inn on the Park (London) Limited doing business as Four Seasons Hotel London	Lon
 INN-ASIA DINING LTD T/A DIYA ROYAL	Kempston	A	0
 Innatus Digital	Taunton	A	0
 Innomotics Motors and Large Drives Limited	Salford	A	0,4
-INNOTECH DIGITAL & DISPLAY LTD	Bardon,	A	0
 Innov8 Development Solutions	Manchester	A	0
 Innovate Product Design Ltd	Salisbury	A	0
 Innovative Design and Build Ltd	Hull	A	0
@@ -7642,7 +7629,6 @@ IVI Motorway Services Limited T/A German Doner Kebab	Boxworth	A	0
 Ivy House Dental Practice	Camden	A	0
 Ivy Mill Day Nursery	Liphook	A	0
 Ivydene Dental Practice	Salisbury	A	0
-IW Lighting Design Limited T/A Illumination Works	London	A	0
 IWIL DREAM LTD	Manchester	A	0
 IWK Watford Ltd T/A Heavenly Desserts	Watford	A	0
 IWSR Drinks Market Analysis Limited	London	A	0
@@ -8108,7 +8094,6 @@ London 4 Domiciliary Specsavers Limited	London	A	0
 London Academy of Music and Dramatic Art	London	A	0,3
 LONDON AIRPORT DRIVE LTD	Slough	A	0
 London Borough of Barking & Dagenham	Barking	A	0
-London Botanical Drinks Limited	London	A	0
 London Bridge Desserts Ltd T/A Creams	London	A	0
 London Centre for Training and Development Ltd	Bromley	A	0
 London Contemporary Dance (The Place) Limited	London	A	0,3
@@ -8395,7 +8380,6 @@ Medihealth Direct Ltd t/a Medihealth Direct	Nottingham	A	0
 MediMatch Dental Laboratory	London	A	0
 Medina Dairy Bolton Ltd	Bolton	A	0
 Mediscan Diagnostic Services Limited	Denton	A	0
-Medlock Dry Construction Limited	Hailsham	A	0
 MedMatch Denta Ltd	Watford	A	0
 Medneo Diagnostics UK Limited	London	A	0
 MEDWAY DRIVE-THRU PHARMACY LTD	Gillingham	A	0
@@ -8580,7 +8564,6 @@ MR B DEVDA & MRS G DEVDA T/A ASHAPURA	Wembley	A	0
 Mr Booze Derby Limited	Derby	A	0
 Mr D A J HODGE	Okehampton	A	0
 Mr D G Patel & Mrs M D Patel T/A Go Local Extra & Corner Cash Store	Dewsbury	A	0
-Mr David Ashby	Middle Barton, Chipping Norton	A	11
 Mr David Haye t/a David Haye	London	A	11
 Mr Dhaval Gosaliya & Mrs Suhani Shah T/A Navkar Enterprises	Kettering	A	0
 Mr Dhirendra Patel and Mrs Seemaben Patel trading as Fifth Road Stores	Newbury	A	0
@@ -8660,7 +8643,7 @@ N & Z RETAIL EXPRESS LTD T/A DAY TODAY	Glasgow	A	0
 N D Connors Farms Limited	Melton Mowbray	A	0
 N D DE SILVA LTD	Birmingham	A	0
 N Dental ltd	Cardiff	A	0
-N P Josan Dalston Ltd	London	A	0
+N P Josan Dalston Ltd	Ilford	A	0
 N P Josan Dover Ltd	Ilford	A	0
 N S D (UK) LTD	Newcastle Upon Tyne	A	0
 N&S DEVELOPMENTS LTD	Surrey	A	0
@@ -9162,6 +9145,7 @@ Phrased Differently Music Limited	London	A	0
 PIARA DHINSAY SINGH T/A PD CARS	Bristol	A	0
 Pickering Dental Health Practice	Pickering	A	0
 Picture Perfect Data Ltd	Wetherby	A	0
+Pieterse Consulting Digital Solutions Ltd	London	A	0
 PILGRIMS DEVS LTD	London	A	0
 PILLOW DREAM LINE LTD	Bradford,	A	0
 Pimberly Software Development Limited	Manchester	A	0
@@ -9169,7 +9153,6 @@ Pimientos Stirling Ltd t/a Om's Indian Delight	Stirling	A	0
 PINAL DAYA, T/A LONDIS	Northampton	A	0
 PingPong Digital Ltd.	Birmingham	A	0,4
 PIONEER DRY CLEANERS LTD	London	A	0
-Pioneering Data Tech Ltd	Glasgow	A	0
 PIPPA SMALL DESIGNS LTD	Northampton	A	0
 Pittham Dental Ltd	Littlehampton	A	0
 Pizza Angel Ltd T/A Dominos Pizza	London	A	0
@@ -9208,6 +9191,7 @@ PN & DB Johnson	Bridgnorth	A	0
 PNG Distribution Ltd	Smethwick	A	0
 PNY Dental Solutions Ltd T/A The Manor Dental	Tullibody	A	0
 Pod Digital Marketing Two Limited	Lutterworth	A	0
+Polesworth Dental Centre	Tamworth	A	0
 Polka Dot Data Ltd	Chandlers Ford	A	0
 Poly Dry Cleaners Ltd	London	A	0
 Ponders End Dentistry Ltd	Enfield	A	0
@@ -9542,7 +9526,6 @@ RHIM DOMINION CHRISTIAN CENTRE	Falkirk	A	1
 RHUBARB FOOD DESGN LIMITED	London	A	0
 Riana Development Network	London	A	0,9
 Ribhinn Donn Ltd	Portavogie	A	0
-Richard Place Dobson Services Limited	Crawley	A	0
 Richmond Defence Systems Limited	Diss	A	0
 Richmond Design & Marketing Limited	Coventry	A	0
 Richmond Designs Limited	London	A	0
@@ -9728,6 +9711,7 @@ SAI DUTT LTD	Grimsby	A	0
 Sai Jyoti Limited T/A Dallas Food Stores	Southampton	A	0
 SAI Structural Design Ltd	South Croydon	A	0
 Saii Ram Limited T/A Day to Day Express and the mixup	Wishaw	A	0
+SAIL DENTAL GROUP LIMITED	Wilmslow	A	0
 Sajid Mahmood Dar T/A Selbourne Motors	Luton	A	0
 Salcombe Distilling Company Ltd	Salcombe	A	0
 Salem Rotherham Ltd t/a Veradent Dental Clinic	Nottingham	A	0
@@ -9761,7 +9745,6 @@ SANT BABA JOGINDER SINGH JI DOMELI CHARITABLE TRUST	Birmingham	A	0,1,9,10
 Santos Diner Ltd	Aylesford	A	0
 Sapphire DNJ Ltd. T/a PT Stores	Nottingham	A	0
 SARA DM ENTERPRISES LTD	Bolton	A	0
-Sara Miller Design Ltd.	London	A	0
 Saram Hotels Droitwich Ltd TAs St Andrews Town Hotel	Worcestershire	A	0
 SARUNIA FOOD & DRINK LIMITED	Derby	A	0
 SAS Dream House LTD	Hayes	A	0
@@ -9787,7 +9770,6 @@ Scape Design Associates Limited	London	A	0
 SCB Creative Design Limited	Hersham	A	0
 SCB Development Ltd	Bedford	A	0
 SCBT DINING LIMITED T/A Mr Browns	Leicester	A	0
-School Sisters of Notre Dame CIO	Liverpool	A	1,10
 Scientific Drilling Controls Limited	Dyce	A	0,4
 SCOPE DESIGN CONSTRUCTION LIMITED	London	A	0
 Scorpius Digisoft Private Limited	Burton On Trent	A	0
@@ -9806,7 +9788,6 @@ SEA Design Limited	London	A	0
 Sea Dragon Energy (UK) Ltd	London	A	0,4
 Seabrook Design Limited	Oakham	A	0
 Seacliff Douglas Ltd T/As The Jamaica Inn;	Bangor	A	0
-Seal Dynamics Ltd	Basingstoke	A	0
 SEAM Design Ltd	London	A	0
 Sean Murphy Dental Care	Edinburgh	A	0
 Seaside Dental Practice Limited	Eastbourne	A	0
@@ -9838,7 +9819,6 @@ SERENE DENTAL LTD	Telford	A	0
 Serenity (Derby) Ltd	Derby	A	0
 Serenity Dental Surgery	Burnham-on-Crouch	A	0
 SERENITY DINING LIMITED T/a Pho District	London	A	0
-Servicepower Ltd. T/A SEBA Developments	Keighley	A	0
 Services Design Associates Limited	Sheffield	A	0
 Services Design Solution Ltd	Plymouth	A	0
 Seven (Derby) Limited	Derby	A	0
@@ -9928,6 +9908,7 @@ Sigma Engineering Product Design Ltd	Irvine	A	0
 SIGMA.AI DATA LTD	London	A	0
 signorelli's deli ltd	Cambridge	A	0
 Silent Bob Ltd T/A D H Roberts Chemist	London	A	0
+Silentium Defence Ltd	Manchester	A	0,4
 SILKSS DRY CLEANERS LTD	London	A	0
 Silver Bullet Data Services Ltd	London	A	0
 Silver Spring Resources Trading as Sunlite Dry Cleaners	Tynemouth	A	0
@@ -10097,7 +10078,6 @@ Spark Data Systems Ltd	Bristol	A	0
 Spark Digital Trading (UK) LLP	London	A	0,2
 sparkle double glazing ltd.	London	A	0
 Sparkles Day Nursey Limited	East Ham	A	0
-Sparkshire Development Limited	Harrow	A	0
 Spatial Design Hub Limited	London	A	0
 SPD Development Company Ltd	Bedford	A	0,4
 SPECIALIST DENTAL SERVICES LIMITED	London	A	0
@@ -10637,7 +10617,6 @@ The KT Boba Drink Limited	Belfast	A	0
 The Law Debenture Trust Corporation PLC	London	A	0
 The Lincoln Diocesan Trust and Board of Finance Ltd	Lincoln	A	1,10
 THE LINK DENTAL SURGERY	Yateley	A	0
-The Little Ripley Day Nurseries Ltd	Birmingham	A	0
 The Little Tugboat Day Nursery Limited	London	A	0
 The London Day Nursery Company Limited	London	A	0
 The Lytham Dental Clinic LTD	Lytham St Annes	A	0
@@ -11295,6 +11274,7 @@ YORKSHIRE DALES SPA LIMITED	Dyfed	A	0
 Yorkshire Dance	Leeds	A	0
 YOTU ARCHITECTURAL DESIGN STUDIO LTD	Hove	A	0
 YOUR CHOICE DEVON LTD	Newton Abbot	A	0
+Your Daily Needs Limited	Barking	A	0
 Your Daily Needs Limited	Barking, Essex	A	0
 YOUR DIGITAL WORK LTD	London	A	0
 Your dream car ltd	Buckinghamshire	A	0

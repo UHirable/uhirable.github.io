@@ -356,6 +356,7 @@
 3 Catering Limited	Oxford	A	0
 3 Crowns LTD	Dundee	A	0
 3 EM Limited	Luton	A	0
+3 Ess Ltd	Manchester	A	0
 3 F International Limited	Haywards Heath	A	0
 3 HA Limited	Colchester	A	0
 3 Heads Agency	Bedford	A	0
@@ -491,6 +492,7 @@
 3DCP ACADEMY LIMITED	London	A	2
 3DEO	Belfast	A	0
 3DFORUS Limited	Exeter	A	0
+3DMA Technologies Limited	London, England	A	0
 3dMD Technologies Limited	London	A	0,4
 3DReid Limited	London	A	0
 3DRP Ltd	Welwyn	A	0
@@ -1162,6 +1164,7 @@ Cornerstone Care 212	Holywood	A	0
 Cottam & Brookes Engineering Co (1985) Limited	Caerphilly	A	0
 Country Court Care Homes 10 Limited	Werrington	A	0
 Country Court Care Homes 11 OpCo Limited	Peterborough	A	0
+Country Court Care Homes 13 OpCo Limited	Peterborough	A	0
 COUNTRY COURT CARE HOMES 14 LIMITED	Peterborough	A	0
 Country Court Care Homes 15 OpCo Limited	Peterborough	A	0
 Country Court Care Homes 2 Ltd	Werrington	A	0

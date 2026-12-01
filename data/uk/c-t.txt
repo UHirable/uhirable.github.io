@@ -268,7 +268,6 @@ C.T.C.H. Ltd	Tewkesbury	A	0
 CAB Automotive Limited	Tipton	A	0
 Caero Healthcare Ltd	Telford	A	0
 Cafe Route Ltd t/a Route Catering	Tottenham	A	0
-Cagan Tech Limited	Thatcham	A	0
 Cake Walk UK Ltd. T/As Cake Walk	Thornton Heath	A	0
 Calatherm Ltd	Tamworth	A	0
 Calcot Health and Leisure Limited	Tetbury	A	0
@@ -350,7 +349,6 @@ Co2balance UK Limited	Taunton	A	0
 Coastal Dental Laboratory	Truro	A	0
 Cobwebb Communications Ltd	Tonbridge	A	0
 COCO RETRO LIMITED	Tunbridge Wells	A	0
-Coco Retro Ltd	Tunbridge Wells	A	0
 CODS&WAFFLES UK LTD	Theedway	A	0
 Coil Springs Direct Limited	Tipton	A	0
 Colateral Ltd	Truro	A	0
@@ -448,7 +446,6 @@ Direct Channel Support Systems Limited	Tipton	A	0
 Direct Line Supplies Ltd	Thornaby	A	0
 Director	Tonbridge	A	0
 Disha Stores	Tooting	A	0
-Diva Gift Ltd	Towcester	A	0
 DIVINE GROW AND SOLUTION LTD	Thornton Heath	A	0
 DJ(DEVON)LTD	Torquay	A	0
 DKR Services & Consultancy Ltd	Telford	A	0
@@ -708,7 +705,6 @@ Hindu Cultural Resource Centre	Telford	A	0,10
 Hive Structure Limited	Theale	A	0
 HLW120 Limited t/a Abbey Eyewear	Tickhill	A	0
 Hockwold stores	Thetford	A	0
-HollandGreen Ltd	Thame	A	0
 Holloway Control Systems Ltd	Telford	A	0
 Holly Grange Residential Home	Thatcham	A	0
 Holmewood House School	Tunbridge Wells	A	9
@@ -961,7 +957,6 @@ Matthew Allchurch Architects Limited	Teddington	A	0
 Matthews (Sussex) Ltd	Three Bridges	A	0
 MAW Engineering Limited	Toomebridge	A	0
 Maxfield Kadlubowski Group Ltd	Twickenham	A	0
-Maxilion Ltd	Thames Ditton	A	0
 Mayer (Teddington) Ltd	Teddington	A	0
 MBK Solicitors	Tunbridge Wells	A	0
 McErlean Associates Ltd	Toomebridge	A	0
@@ -1157,6 +1152,7 @@ Pmidhunp Limited	Tonypandy	A	0
 PMS PRIVATE LIMITED	Troon	A	0
 PNN Capital UK Co., Limited	Toll house Hill	A	0
 PNY Dental Solutions Ltd T/A The Manor Dental	Tullibody	A	0
+Polesworth Dental Centre	Tamworth	A	0
 POLYMAT	Thamesmead	A	0
 Ponyo Group Ltd	Teddington	A	0
 Pooja Food & Wine Limited T/A Pooja Food & Wine	Thornton Heath	A	0
@@ -1225,7 +1221,6 @@ Rapid International	Tandragee	A	0
 Rare Limited	Twycross	A	0,4
 RATENEED LIMITED	Thornton Heath	A	0
 Ratnabahadur Rana and Ramesh Rana	Trowbridge	A	0
-Ravenstone Works Ltd	Thorney	A	0
 RAYAA SERVICES LTD T/A BP	Turgis Green	A	0
 RB Halal Food London Limited	Tooting	A	0
 RB TECH SOLUTIONS LTD	Tamworth	A	0
@@ -1301,7 +1296,6 @@ Sajids Cuisine Ltd	Tyne & Wear	A	0
 Sajna Limited T/A Sajna Hair & Beauty	Tooting	A	0
 Salience Labs Ltd	Thame	A	0
 Salina Curry Paradise Limited	Tarbert	A	0
-Sam Cox Limited	Tenterden	A	0
 Samarkand Global Limited	Tonbridge	A	0
 Sanctuary Ltd	Tipton	A	0
 SANDHU COURIER LIMITED	Tipton	A	0
@@ -1366,7 +1360,6 @@ Signatur Biosciences	Thame	A	0
 Sikdar Consulting Ltd	Tadley	A	0
 Sikdar Medical Ltd Trading as Brightlife Chemist	Tadley	A	0
 Silver Spring Resources Trading as Sunlite Dry Cleaners	Tynemouth	A	0
-Silverplay Ltd	Twickenham	A	0
 Silverstone Circuits Limited	Towcester	A	0
 Silverstone Design Ltd	Towcester	A	0
 Simon Jones Associates Ltd	Tadworth	A	0
@@ -1408,7 +1401,6 @@ Sona Polo	Tetbury	A	11
 Sonero Tynemouth Limited T/A GULSHAN	Tyne and Wear	A	0
 SORG LIMITED	Tunbridge Wells	A	0
 Sornaraj Private Limited	Twickenham	A	0
-SOUL FOOD JESMOND LTD	Tyne And Wear	A	0
 South African Congregation	Tunbridge Wells	A	0,1
 South Borough Convenience	Tunbridge Wells	A	0
 SOUTH LONDON TYRE CENTRE LIMITED	Thornton Heath	A	0
@@ -1450,7 +1442,6 @@ Starz Care Ltd	Tilbury,	A	0
 Staubli (UK) Ltd	Telford	A	0
 Stenner Ltd	Tiverton	A	0
 Stepahead Resource Services	Tameside	A	0
-STEPHEN PARSONS ASSOCIATES LIMITED	Twickenham	A	0
 Steve Elphick Associates Limited t/a SEA Consulting	Teddington	A	0
 Stick & Twist Ltd	Tonbridge	A	0
 Stirchley Medical Practice	Telford	A	0
@@ -1573,7 +1564,6 @@ The Fairy Falls Hotel	Trefriw	A	0
 THE FERRY	Thames Ditton	A	0
 The Foot and Gait Clinic Limited	Taunton	A	0
 The Good Economy Partnership Ltd.	Twickenham	A	0
-The Good Wine Shop Ltd	Teddington	A	0
 The Greenwich MK Limited	Twickenham	A	0
 The Greyhound	Thirsk	A	0
 The HALO Trust	Thornhill	A	0,4
@@ -1694,6 +1684,7 @@ Troon Dental Studio	Troon	A	0
 Trowbridge Visionplus ltd ta specsavers	Trowbridge	A	0
 TROX UK Ltd	Thetford	A	0
 Trull Stores	Taunton	A	0
+Truro & Penwith Academy Trust	Truro	A	0
 Truro and Penwith College	Truro	A	0
 Truro Cathedral	Truro	A	10
 Truro Cricket Club	Truro	A	11
@@ -1736,7 +1727,7 @@ United Legal Services Limited	Thame	A	0
 UNLIMITED TRENDS LTD	Twickenham	A	0
 UPPAL GROUP VENTURES LIMITED T/A CLEANSERV	Tamworth,	A	0
 Upton Vale Baptist Church	Torquay	A	1
-Utopia Care Limited	Thetford	A	0
+Utopia Care Limited	Thetford	B	0
 VA TECHNOLOGY LTD	Telford	A	0
 Vale Lab Ltd	Twickenham	A	0
 VALE RETAIL LTD	Telford	A	0
@@ -1785,7 +1776,6 @@ Waystone Compliance Solutions (UK) Ltd	Tonbridge	A	0,4
 We Are The Care Company Limited	Theale	A	0
 We Buy Any Food Machinery Ltd	Telford	A	0
 Weald of Kent Grammar School Academy Trust	Tonbridge	A	0
-Web Control UK Limited	Towcester	A	0
 Wellington Cricket Club	Telford	A	11
 Wellington Pizza Limited T/A Caprinos Pizza	Telford	A	0
 Wentworth Community Care Ltd	Telford	A	0
@@ -1826,7 +1816,6 @@ World Excellence Awards Ltd	Tunbridge Wells	A	0
 Worth School	Turners Hill	A	0,9
 Wrekin Old Hall Trust Ltd	Telford	A	0,9
 Wrights Produce Limited	Thetford	A	0
-Wyncourt Nursing Home	Timperley	A	0
 WZ Packaging Limited	Telford	A	0
 XERIMIS LTD	Theale	A	0
 XITRICON LTD	Trowbridge	A	0
@@ -1838,6 +1827,7 @@ YANKEES TAKEAWAY	Torquay	A	0
 YASIN AND RUMAN LTD	Tyne And Wear	A	0
 YBM International Ltd	Tunbridge Wells	A	0
 YES CHEF JESMOND LIMITED / DABBAWAL JESMOND	Tyne	A	0
+Yocare Healthcare Solutions Limited	Tadcaster	A	0
 Your Own Home Care Limited	Tring	A	0
 Yousaf HMC Limited	Thornton Heath	A	0
 YUNFEI LIMITED	Tiptree	A	0,4

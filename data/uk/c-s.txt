@@ -235,7 +235,6 @@ ACTIONBROOK SERVICES LTD	South Woodham Ferrers	A	0
 Active companions Ltd	Slough	A	0
 Active Sports Trust Ltd	Solihull	A	0
 ACTORS STUDIO LIMITED	Stoke Poges, Slough	A	3
-ACTUARIAL ADVISORY SERVICES LIMITED	St. Albans	A	0
 Acumen Field Limited	Stockport	A	0
 Acushnet Europe Ltd	St Ives	A	0
 Acwin Ventures Ltd	Shrewsbury	A	0
@@ -273,6 +272,7 @@ Advance Management (UK) LTD	Salford	A	0
 Advance Motors Limited	Slough	A	0
 ADVANCE PHYSIOTHERAPY GROUP LTD	Solihull,	A	0
 Advanced Auto Technik Limited	Slough	A	0
+Advanced IP Limited	Sutton Coldfield	A	0
 Advanced Metal Innovation Co. Ltd	Sheffield	A	0
 Advanced Proteins Unlimited	Stoke-on-Trent	A	0
 Advanced Solutions International (Europe) Ltd	Shoreham by Sea	A	4
@@ -290,7 +290,6 @@ AEM BUSINESS LTD T/A FLUIDS LABS	Somerset	A	0
 AeroCloud Systems Limited	Stockport	A	0
 Aeromet International Ltd	Sittingbourne	A	0
 Aeropeople Limited	Stansted	A	0
-Aerotech Solutions Ltd	Sittingbourne	A	0
 AESC UK PLANT 1 LIMITED	Sunderland	A	0,4
 Aesthetica Solutions Limited	Staines	A	0
 Aether Dental Ltd T/A Ambleside Dental Practice	Shrewsbury	A	0
@@ -431,6 +430,7 @@ Aldermoor Surgery	Southampton	A	0
 Aldo's Dessert Bar	Shotts	A	0
 ALEES TROPICAL RAGS LTD	Smethwick	A	0
 Alessi Restaurant Limited	Stoke-on-Trent	A	0
+Alex Williams t/a JOHN ROLLINS INVESTMENT / CBS	Swansea	A	0
 Alexander Court Nursing Home Limited	Sheffield	A	0
 Alexander Taylor (Bakeries) Limited	Strathaven	A	0
 ALEXISKATTYS KITCHEN LTD	Salford, Manchester	A	0
@@ -605,6 +605,7 @@ Angel Hands Ltd T/A Bluebird Care St Albans	St Albans	A	0
 ANGEL HOME CARE SERVICE PRIVATE LIMITED	Stockport	A	0
 ANGEL HOUSE NURSERY	Stratford	A	0
 Angel Sherston Limited trading as The Angel	Sherston	A	0
+Angelcare Wales Ltd	Swansea	A	0
 ANGELS 2015 LTD	Swansea	A	0
 ANGIX LTD	Southall	A	0
 Anglican Missionary Congregations (AMC) Anglican Church of Redemption Sheffield, South Yorkshire	Sheffield	A	1
@@ -704,6 +705,7 @@ Arecor Ltd	Saffron Walden	A	0
 Arena Event Services Group Ltd	St Ives	A	0
 ARES Landscape Architects	Sheffield	A	0
 Arete Learning Trust	Stokesley	A	0
+ARH Group Ltd	Shrewsbury	A	0
 Aria International Services Ltd	Suffolk	A	0
 ARIA TECHNOLOGIES LIMITED	Surrey	A	0
 Ariana Star Ltd	Slough	A	0
@@ -814,6 +816,7 @@ Aspire Day Nursery LTD	Surbiton	A	0
 Aspire Holidays Ltd	Stratford	A	0
 Aspire People Limited	Sutton Coalfield	A	0
 Aspire Security Limited	Surrey	A	0
+ASPIRE SQUARE LTD	Stoke on Trent	A	0
 Assent Care and Support Services Ltd	Spalding	A	0
 Asset Infotech Limited	Slough	A	0
 Asset Organisation	Sunderland	A	0
@@ -1053,7 +1056,6 @@ BCD Fish & Chips Ltd T/A UPO's Fish Bar	Swadlincote Derbyshire	A	0
 BCS, The Chartered Institute for IT	Swindon	A	0
 BD TOOLS AND SERVICES LTD	Stafford	A	0
 BDS BUILD CONSTRUCTION LTD	Slough	A	0
-BDS Plant Hire (Orkney) Ltd	Stromness	A	0
 Beachcroft Homes Limited	Stafford	A	0
 Beacon Hill Academy	South Ockendon	A	0
 Beacon Medical Practice	Skegness	A	0
@@ -1150,7 +1152,6 @@ Better World Charity Ltd	Stanmore	A	0
 Beulah-Deetee International Limited	Sunderland	A	0
 BEXTEC ELECTRICAL SERVICES LIMITED	Sidcup	A	0
 Beyond Data Technologies Ltd	Sheffield	A	0
-Beyond Horizon Group Ltd	Sale	A	0
 Beysfood Limited	Sheffield	A	0
 BF Bakery Ltd	Sale	A	0
 BFS Group Limited	Slough	A	0
@@ -1715,7 +1716,6 @@ CHAPEL & ASSOCIATES LTD	Saint Leonards-on-sea	A	0
 Chapel Street Dental Practice	Spondon	A	0
 Chapter Eight Traffic Solutions Ltd.	Swindon	A	0
 Charakins Care Agency Limited	Southampton	A	0
-Charcoal Grill Shoreham	Shoreham by sea	A	0
 CHARING PARK INVESTMENTS LTD	Sittingbourne	A	0
 Charis MC Ltd	Slough	A	0
 Charity Earnshaw Home Care Agency	Sidmouth	A	0
@@ -1801,7 +1801,7 @@ Church Street Dental Practice	Somersham	A	0
 Churches Fire Security Ltd	Southampton	A	0
 Churchill Residential Care & Nursing Homes Ltd T/A St Judes Nursing Home	Sutton	A	0
 Churchill Residential Care and Nursing Homes Limited	Surrey	A	0
-CHURCHVIEW CARE LTD	Staines- upon-Thames	A	0
+Churchview Care Ltd	Staines- upon-Thames	A	0
 Churros Garcia LTD	Shepperton	A	0
 CHURT NEWS	Surrey	A	0
 CI Precision Ltd	Salisbury	A	0
@@ -1842,7 +1842,6 @@ CLAIM 247 LTD	Salford	A	0
 Clardent Limited	Southsea	A	0
 Claremont dental Practice	Seaford	A	0
 CLARENDON CARE GROUP LIMITED	Stourbridge	A	0
-Clarendon Care Limited	Southsea	A	0
 Clarendon Care Services Limited	Stourbridge	A	0
 CLARENDON GLAZING LTD	Smethwick	A	0
 CLARENDON SURGERY	Salford	A	0
@@ -2074,7 +2073,6 @@ CPR Tokyo UK Ltd	Sevenoaks	A	0
 CR Clean Limited	Slough	A	0
 CR EXPRESS LIMITED	Salford	A	0
 CR SHAFTESBURY LTD T/A Chutney's Restaurant	Shaftesbury, England	A	0
-Craft and Jam Venues Limited	Shifnal	A	0
 Cranleigh Food & Wine Limited T/A Londis (Stratton Convenience Store)	Swindon	A	0
 Cranmore Ale and Wine Ltd T/A Bernie's	Shirley	A	0
 Crapper and Sons Landfill Ltd	Swindon	A	0
@@ -2318,7 +2316,6 @@ DEUGRO (UNITED KINGDOM) LTD	Sunbury-On-Thames	A	0,4
 Deutsche Post Global Mail (UK) Ltd, t/a DHL Cross-Border Solutions UK	Staines-upon-Thames	A	0,4,7
 DEV & KALHER ASSOCIATES LIMITED	Surrey	A	0
 DEV HOSPITALITY T/A HARROW INN LIMITED	Shepperton, England	A	0
-Development Pathways Ltd	Sidcup	A	0,4
 Devizes Road Practice Ltd	Swindon	A	0
 Devonshire Hotels & Restaurants Group Ltd	Skipton	A	0
 DEVRIM ZANA LIMITED	Sheffield	A	0
@@ -2479,6 +2476,7 @@ DSR MOTORS LTD	Shepperton	A	0
 DSR UK LTD	Southall	A	0
 DT FOODS LTD	Sunderland	A	0
 DTDC Courier & Cargo (UK) Limited	Slough	A	0
+Du Pont (UK) Limited	Stevenage	A	0,4
 Dudley Road Limited	Sandbach	A	0
 Duflon Europe Limited	Slough	A	0
 Duke Medical Centre	Sheffield	A	0
@@ -2596,6 +2594,7 @@ EDISON POINT LIMITED	Spalding	A	0
 Edmonton Community Partnership	St Albans	A	0
 Education & Services for People with Autism Ltd.	Sunderland	A	0
 Education Training Collective	Stockton on Tees	A	0
+Eduhaven Learning Ltd T/A Monkey Puzzle Day Nursery St Albans	St Albans	A	0
 Eduvocation Ltd	Silsoe	A	0
 Edward Pearce and Partners Limited	Surbiton	A	0
 EDYK Ltd	Slough	A	0
@@ -2737,7 +2736,6 @@ Equi-Trek Ltd	Sheffield	A	0
 Equipmake Limited	Snetterton	A	0
 EQUIPPED4LIFE LTD	Southend on Sea	A	0
 Equippers Church Swindon	Swindon	A	9
-Equity Energies Limited	Syston	A	0
 Era Care Limited	Sawbridgeworth	A	0
 Eramol UK Ltd	Sevenoaks	A	0
 Eric Robinson Solicitors	Southampton	A	0
@@ -3403,9 +3401,9 @@ GORNER LIMITED	Surrey	A	0
 Gorseinon Specsavers Ltd	Swansea	A	0
 Gosberton Medical Centre	Spalding	A	0
 Gosberton Village Stores Ltd	Spalding	A	0
+GOULDS UK LTD	Surrey	A	0
 GOVCONNECT LTD	Stockport	A	0
 GOWSI INTERNATIONAL LIMITED	Sandhurst	A	0
-GP Wise Guys Ltd	Solihull	A	0
 GPS Healthcare	Solihull	A	0
 GR Digital Ltd T/A Zygo Media	Swansea	A	0
 GR Freight Services Ltd	Southall	A	0
@@ -3644,7 +3642,6 @@ HARMONY AND EDDOES DIRECT LTD	Southampton	A	0
 HAROON COLLECTION LTD	Southall	A	0
 HARPSCREEN (GB) LIMITED	St Helens	A	0
 Harrall Care Services Ltd T/a Home Instead St Albans	St. Albans	A	0
-Harris Academy Ockendon	South Ockendon	A	0
 HARRISON INTELLECTUAL PROPERTY LIMITED	Sutton Coldfield	A	0
 Harrison Partners Limited	Sutton Coldfield	A	0
 Harrods Aviation Ltd	Stansted	A	0
@@ -3906,6 +3903,7 @@ HRDV NEWS	Slough	A	0
 HRHK Retail Limited T/A Glamour Girl	Salisbury	A	0
 HS STAFFORD LTD T/A Nishads	Stafford	A	0
 HSN Dental Care Ltd	Sheffield	A	0
+HSO Customer Service Ltd	Sale	A	0
 HT ACCOUNTANTS & CO LLP	Stratford	A	0
 Htec Ltd	Southampton	A	0
 HTM CLEANING LTD	St Albans	A	0
@@ -3998,7 +3996,6 @@ Imagine Communications EMEA (UK) Limited	Surrey	A	0,4
 IMAGINE X GLOBAL LTD	Stretford	A	0,3
 IMCD UK Limited	Sutton	A	0
 IMCI (Services) Limited	Stockport	A	0
-IMEG TRADE LTD	Sheffield	A	0
 Imersifi Limited	Swansea	A	0
 Imerys Minerals Ltd	St Austell	A	0,4
 IMES Engineering & Contracting Ltd	Stafford	A	0,4
@@ -4544,7 +4541,6 @@ Keyway Mini Mart	Sitingbourne	A	0
 KGC (UK) Limited	Stoke On Trent	A	0
 KH Construction Building Limited	Stevenage	A	0
 Khan & Kids T/A Mogul Foods Ltd	Sheffield	A	0
-KHATTRA SAINI TRANSPORT LTD	Smethwick	A	0
 KHB Bakery Limited	Salford	A	0
 KHEYADIYA & DEV LTD	Sevenoaks	A	0
 KHIN FAMILY SERVICES LTD	Surrey	A	0
@@ -4848,7 +4844,6 @@ LISSCO YOURS	Southampton	A	0
 List Transport Ltd	Swadlincote	A	0
 Listers (UK) Limited	Shrewsbury	A	0
 Listers Group Ltd	Stratford-upon-Avon	A	0
-LiteIP	Southampton	A	0
 Little Lahore Express Ltd	Slough	A	0
 LITTLE LEAPERS LTD T/A Canopy Nursery St Albans	St Albans	A	0
 Little Rock Equine Vets Ltd	Stoke On Trent	A	0
@@ -4878,6 +4873,7 @@ Llyon Health Limited	Sale	A	0
 LMA Floor Screeding Limited	Staines	A	0
 LMK Logistics	Strood	A	0
 LMS Recruitment Systems Ltd	Skipton	A	0
+LN Accountants Limited	Stoke Gifford	A	0
 Loadhog Limited	Sheffield	A	0,4
 Loading Center Logistics Ltd	Suffolk	A	0
 Loch Duart Plc	Scourie	A	0
@@ -5182,6 +5178,7 @@ Masala One Ltd	Southminster	A	0
 Maserati GB Limited	Slough	A	0,4
 Massage Harmony LTD	Surbiton	A	0
 Massilly UK Limited	Swansea	A	0,4
+Mat-Tech joining technologies limited	Stone	A	0
 MATH LABS RESEARCH LIMITED	Sutton	A	0
 MATHANARUBAN SADADCHARAM	Surrey	A	0
 Mathi Service Limited	Sittingbourne	A	0
@@ -5427,7 +5424,6 @@ Mobile Tech Centre Limited	Swindon	A	0
 MOBILE TYRE EXPERTS LTD	Surrey	A	0
 MOBILEHUBNOTTINGHAM LIMITED	Stapleford, Nottingham	A	0
 Moddershall Cricket Club	Stone	A	11
-Modece Architects	Stowmarket	A	0
 Modern By Products UK Ltd	Skipton	A	0
 Moderncuts Barbers Ltd	Swindon	A	0
 Modular Interiors Limited	Stevenage	A	0
@@ -6447,6 +6443,7 @@ Port Innovative Solutions Ltd	Stockport	P	2
 Port of Tyne Authority	South Shields	A	0
 Port Regis	Shaftesbury	A	9
 Port Solent Hospitality Limited	Stratford Upon Avon	A	0
+Port Solent Valeting Centre Ltd	Southsea	A	0
 Port Vale Football Club Ltd	Stoke-on-Trent	A	11
 Porthmeor Beach Services	St Ives	A	0
 Portland Care Group Limited	Sheffield	A	0
@@ -6857,7 +6854,6 @@ RED CHILLY LIMITED	Stratford-Upon-Avon	A	0
 RED DRAGON SERVICE STATION LTD	Southampton	A	0
 RED MIRACLE (SOUTHALL) LIMITED T/A Dominos	Southall	A	0
 RED MIRACLE T/A Dominos	Shrewsbury	A	0
-Red Mist Leisure	Stratfield Turgis	A	0
 RED OCEAN LIMITED T/A SUBWAY	Surrey	A	0
 RED PARROT ACCOUNTING LIMITED	Swindon	A	0
 Red Parrot Recruitment Limited	Swindon	A	0
@@ -6875,6 +6871,7 @@ Redeemed Christian Church of God (RCCG) Central Office	Stevenage	A	0,1,9,10
 Redeemed Christian Church of God - RCCG My Fathers House Salford	Salford	A	1,10
 REDEEMED CHRISTIAN CHURCH OF GOD CITY OF DAVID STEVENAGE	Stevenage	A	1,9,10
 Redeemed Christian Church of God, Victory Assembly	Sheffield	A	0,1,10
+REDEFINE LIVING LIMITED	Stanford Le Hope	A	0
 Redflex Traffic Systems Ltd	Southampton	A	0,4
 Redhill Photo Centre Ltd	Surrey	A	0
 RedJacket Specialist Care Ltd	Salisbury	A	0
@@ -6935,7 +6932,6 @@ Rephine Ltd	Stevenage	A	0
 REPLANET LIMITED	Spilsby	A	0
 Res Environmental Ltd	Sheffield	A	0
 RESOLUTION CARE LTD	Stoke On Trent	A	0
-Resonate Interiors Limited	Surbiton	A	0
 RESOURCER LTD	Southampton	A	0
 Responsible Power Systems Limited	Stirling	A	0
 Restful Homes Group Ltd	Stonnall	A	0
@@ -7220,7 +7216,7 @@ SABEEH MINI MARKET LTD	Shenley Lodge,	A	0
 Sacred Heart Fathers	Stockport	A	1,10
 Sadler Energy and Environmental Services Ltd	Southampton	A	0
 Safa Associates Limited T/A Subway	Staines	A	0
-Safari UK Bidco Limited	Salford	A	0
+Safari UK Bidco Limited	Salford	A	0,4
 SAFCOM LTD	Stoke on trent	A	0
 Safe Hands Support Scotland Ltd	Stirling	A	0
 Safe Used Autos Limited	Sandy	A	0
@@ -7429,6 +7425,7 @@ Scottish Youth Hostels Association	Stirling	A	0
 Scribbles Early Learning Centre Ltd	South Harrow	A	0
 Scrumconnect	Staines	A	0
 SCUDERIA PRESTIGE AUTOMOBILE LTD	Surrey	A	0
+Scunthorpe Care Ltd	Scunthorpe	A	0
 Scunthorpe Raceway Ltd	Scunthorpe	A	11
 Scunthorpe Specsavers Hearcare Limited	Scunthorpe	A	0
 Scunthorpe Town Cricket Club	Scunthorpe	A	11
@@ -7446,7 +7443,7 @@ Seaford Homes Ltd T/A Nova House Care Home	Seaford	A	0
 Seaford Medical Practice	Seaford	A	0
 Seaford Visionplus Ltd T/A Specsavers Opticians	Seaford	A	0
 Seaham Harbour Cricket Club	Seaham	A	11
-SEAHAM HIGH SCHOOL	Seaham	A	0
+Seaham High School	Seaham	A	0
 Seaham Park CC	Seaham.	A	11
 Seaham Vets	Seaham	A	0
 Seamariner Limited	Southampton	A	0
@@ -7886,6 +7883,7 @@ Software Works For You Ltd	Sevenoaks	A	0
 sohail transport ltd	Stockport	A	0
 Soham Lodge	Soham	A	0
 Soham UK Corporation Ltd	Sale	A	0
+SOK: Shetland's Organisation for Knitters	Scousburgh	A	0
 SOL4R ENERGY LTD	Sutton	A	0
 SOLACE COMFORTS LIMITED	Stockport	A	0
 Solace Prime Care LTD	Sheffield	A	0
@@ -8109,6 +8107,7 @@ SRI VENKATESWARA BALAJI TEMPLE	South Croydon	A	1,10
 Sricons Limited	Sutton Coldfield	A	0
 Sriharans Solicitors	Southall	A	0
 Srinivasa Fuels Ltd	St. Neots	A	0
+SRJ Retail Hastings Ltd	St Leonards on Sea	A	0
 SRJ SALES LIMITED	Southampton	A	0
 SRL CORP LTD	Stanmore	A	0
 SRP World Ltd	Slough	A	0
@@ -8538,7 +8537,6 @@ SYNDICATE ALPHA LTD	Swindon,	A	0
 Synectics PLC	Sheffield	A	0
 Synectics Solutions Limited	Stoke-On-Trent	A	0
 SyngenSys Limited	Sheffield	A	0
-SYS PRIVATE LIMITED	Sheffield	A	0
 Systems Technology Consultants Limited	Stoke-on-Trent	A	0
 Syston Specsavers Limited	Syston	A	0
 SZ SUPER MARKET LTD	South Humberside	A	0
@@ -9136,12 +9134,12 @@ TOUCH OF YETTY LIMITED	Salford	A	0
 Touchwood Homes (UK) Limited	Southall	A	0
 Toughtac Limited	Shipston-On-Stour	A	0
 TOWER LOGISTICS LIMITED	Slough	A	0
-TowerPros Limited	Slough	A	0,4
 Towers Watson Limited	Surrey	A	0,4
 Town Head Farm Products Limited	Skipton	A	0
 Town Thorns Care Limited	Shrewsbury	A	0
 Town Vets Limited	Southport	A	0
 Townfield Pharmacy Ltd	St Helens	A	0
+Townhill Spice Ltd	Swansea	A	0
 Townsend Church of England School	St Albans	A	0
 Townsend Jackson Ltd T/A The Care Worker Agency	Southport	A	0
 Toyota Material Handling UK Limited	Slough	A	0
@@ -9606,7 +9604,6 @@ W6W Ltd	Skipton	A	0
 WA HEATING SERVICES LTD	Southall	A	0
 Wack Services Ltd trading as Pizza Go Go	Slough	A	0
 Wacker Neuson Ltd	Stafford	A	0
-Wadsley Parish Church	Sheffield	A	10
 Waer Systems Limited	Shoreham by Sea	A	0
 WAJIEST GLOBAL LIMITED	Sheffield	A	0
 Walc Ltd	Swanage	A	0
@@ -9627,7 +9624,6 @@ Warm Caring Heart Ltd	St Annes, Lytham	A	0
 Warm Hearts Community Support	Stoke-on-Trent,	A	9
 WARM HUT UK	Salford	A	0,9
 Warr & Co Limited	Stockport	A	0
-Wasdale Head Inn Limited	Seascale	A	0
 WASZ LIMITED	Surrey	A	0
 WATERFIELDS LETTINGS LTD	Southsea	A	0
 Waterloo Pharma Ltd	Stoke-on-Trent	A	0
@@ -9747,6 +9743,7 @@ Wilde Consultants Limited	Stockport	A	0
 Wildwood Church Stafford	Stafford	A	9
 Wilker UK Limited	Sandbach	A	0
 WILKS STREET MOT CENTRE LIMITED	Stoke On Trent	A	0
+Will Earl Ltd	Shipley	A	0
 WILLESDENS LTD	Sheffield	A	0
 Willett House Vets Limited	Staines	A	0
 William Cook Rail Limited	Sheffield	A	0

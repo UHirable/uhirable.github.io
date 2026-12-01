@@ -387,7 +387,7 @@ bmi trailers ltd	Dungannon	A	0
 Boards-4U Limited	Dewsbury	A	0
 BODSON WINES LTD	Dagenham,	A	0
 Boldlawn Limited T/A Moorland View Care Home	Darwen	A	0
-BOLTWHIZ LIMITED	Dunfermline	A	0
+Boltwhiz Limited	Dunfermline	A	0
 BOOBOO RETAIL TRADING LIMITED	Derby	A	0
 Bosch Global Software Technologies Private Limited	Denham	A	0,4
 Bosco Dental Studio	Dalkeith	A	0
@@ -415,7 +415,6 @@ Bristol-Myers Squibb Pharmaceuticals Limited	Denham	A	0,4,7
 Bristow Helicopters Ltd	Dyce	A	0,4
 BRIT ENGINEERING SERVICES LTD	Dunstable	A	0
 Brit Fabrics Limited	Dudley	A	0
-Britannia Skips Ltd	Dagenham	A	0
 Briton Luggage Depot Ltd	Dagenham	A	0
 Britzhealthcare Ltd	Doncaster	A	0
 Broadway Mini Market	Doncastor	A	0
@@ -610,7 +609,6 @@ Coldside Medical Practice	Dundee	A	0
 Collegeland Nursing Home	Dungannon	A	0
 Colomer Munmany Europe Company Limited	Dalton	A	0
 Colorcon Limited	Dartford	A	0,4
-COLOUR OPTIC LTD	Doncaster	A	0
 Colours of Spices Ltd T/A India Zones	Dursley	A	0
 Combe Domiciliary Care Limited	Dalston	A	0
 Combined Community Housing C.I.C.	Derby	A	0
@@ -732,7 +730,6 @@ DARUL-ILM	Dewsbury	A	0,1,10
 DARWEN CRICKET CLUB	Darwen	A	11
 Data Clarity Limited	Derby	A	0
 Datchet Cricket Club	Datchet	A	11
-Dauntsey House Care Ltd	Devizes	A	0
 DAVACK LIMITED	Devon	A	0
 Dave's Discount (Stores) Limited	Dudley	A	0
 Davenham Convenience Store	Devenham	A	0
@@ -936,6 +933,7 @@ Duffield Cricket Club	Duffield	A	11
 Dukinfield Cricket Club	Dukinfield	A	11
 Dumfries and Galloway College	Dumfries	A	0
 Dumfries and Galloway Council	Dumfries	A	0
+DUMFRIES SMILE STUDIO LTD	Dumfries	A	0
 Dumfries Visionplus t/a Specsavers Limited	Dumfries	A	0
 Dundas Chemical Company Ltd	Dumfries	A	0
 Dundee City Council	Dundee	A	0,3,5
@@ -1675,7 +1673,6 @@ Learning Pool	Derry	A	4
 Learning Pool Limited	Derry	A	0
 LEAROYDS LTD	Dagenham	A	0
 LEGACY HEALTHCARE GROUP LTD	Daventry	A	0
-LEGEND LEATHERS LIMITED	Doncaster	A	0
 Leger Education Trust	Doncaster	A	0
 Leisure Business Services Ltd	Durham	A	0
 Lennox Evangelical Church	Dumbarton	A	1
@@ -1714,7 +1711,7 @@ LOCHSIDE SMILE CENTRE LIMITED	Dumfries	A	0
 Lombard Medical Limited	Didcot	A	0
 Londis Food and Wine	Dartford	A	0
 London City Stream Limited	Dagenham	A	0
-LONDON RIVERSIDE CHURCH	Dagenham	A	1,9,10
+LONDON RIVERSIDE CHURCH	Dagenham	A	0,1,9,10
 London road Convenience Store	Derby	A	0
 London Specialist Pharmacy Ltd	Dagenham	A	0
 LONDON STREET INVESTMENT LTD	Dartford	A	0
@@ -1729,7 +1726,6 @@ LORD'S CARE LANCS LTD	Darwen	A	0
 LOSS RECOVERY SERVICES LTD	Derby	A	0
 LOTAN GROUP UK LTD	Doncaster	A	0
 Lotus Care Brandon Lodge Ltd	Durham	A	0
-LOTUS INDIAN CUISINE LTD	Doncaster	A	0
 Loudoun Veterinary Clinic Ltd	Darvel	A	0
 Loughs Agency	Derry	A	0
 Loughshore Autos T/A Quinn's Coach Hire Ltd.	Dungannon	A	0
@@ -1839,7 +1835,6 @@ MDA Space and Robotics Limited	Didcot	A	0,4
 MDS Aero Support Limited	Derby	A	4
 Mead News Ltd	Dartford	A	0
 Meadow Grange Nursing Home Limited	Dronfield Woodhouse	A	0
-Mech-Tool Engineering Limited	Darlington	A	0
 Medartis Ltd.	Derby	A	0
 Medi Spec Ltd	Dunstable	A	0
 Mediashare Ltd	Dartford	A	0
@@ -1887,7 +1882,6 @@ Milestone Garage (Dartford) Limited	Dartford	A	0
 Milestones Day Nursery Limited	Dartford	A	0
 Millar Management Limited	Derby	A	0
 MILLENNIUM MEDICAL PRODUCTS LIMITED	Denton	A	0
-Milligan Group Ltd	Dumfries	A	0
 Millitec Food Systems	Draycott	A	0
 Milltek Sport Ltd	Derby	A	0,4
 Milsom Hotels Ltd	Dedham	A	0
@@ -1947,6 +1941,7 @@ MOTORRAD CENTRAL (SCOTLAND) LTD	Dalkeith, Edinburgh	A	0
 Mount Group Practice	Doncaster	A	0
 Mountvale Private Nursing Home	Dromore	A	0
 MOV DARWEN LTD	Darwen	A	0
+MOVE AHEAD CARE LIMITED	Dagenham	A	0
 Moyle Engineers Ltd	Dungannon	A	0
 MQB F&B LTD	Droitwich	A	0
 Mr & Mrs Sureshmohan TA Wood Road News	Derby	A	0
@@ -2843,7 +2838,9 @@ Tarpey Harris Ltd	Denby	A	0
 Task B Ltd	Derby	A	0
 TASTE OF CHINA	Dunstable	A	0
 Taste Peru Limited	Doncaster	A	0
+TASTY FOODS CUISINE LIMITED	Dunmurry	A	0
 Tasty Plaice	Dudley	A	0
+Tasty Plaice Sedgley Ltd	Dudley	A	0
 Taxi & Bus Conversion Ltd	Dungannon	A	0
 Taxi Cars Limited	Derby	A	0
 Tay Hotel Limited	Dundee	A	0
@@ -2943,7 +2940,6 @@ THE REDEEMED CHRISTIAN CHURCH OF GOD- KINGDOM LIFE ASSEMBLY	Doncaster	A	1,9,10
 The Right Repair Limited	Dartford	A	0
 The Rosalind Franklin Institute	Didcot	A	0
 THE ROYCE FURNISHINGS LIMITED T/A The Royce	Derby	A	0
-THE SMALL & FRIENDLY PUB CO LTD	Dorking	A	0
 The Sofa Shop Inc LTD	Dewsbury	A	0
 The Southbroom Surgery	Devizes	A	0
 The Speedwell Trust Limited	Dungannon	A	9
@@ -3043,7 +3039,6 @@ Ujaas Health Ltd	Dereham	A	0
 UK Business Affairs Ltd	Dartford	A	0
 UK Fostering Ltd	Dartford	A	0
 UK Gas Safety and Competence Ltd T/A Almanac.energy	Dunfermline	A	0
-UK Greetings Ltd	Dewsbury	A	0,4
 UK LEATHER HANDYCRAFT LIMITED	Derby	A	0
 UK Physiotherapy Services Ltd	Devizes	A	0
 UK TAXIS DAVENTRY LTD	Daventry	A	0
@@ -3135,7 +3130,6 @@ VolkerRail Ltd	Doncaster	A	0
 volunt ltd	Durham	A	0
 Vortex Holsteins Ltd	Dorchester	A	0
 VPS Enterprise Ltd	Derby	A	0
-VS SINGH FOODS LIMITED	Derby	A	0
 VT Plus Construction Ltd	Derby	A	0
 VV Ventures Ltd	Didcot	A	0
 Vytelle UK	Dumfries	A	0

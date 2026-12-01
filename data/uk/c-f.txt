@@ -38,6 +38,7 @@ Adveco (AWP) Limited	Farnborough	A	0
 Advinia Care Homes	Finchley	A	0
 Aerofin IT Solutions and Consulting Services Limited	Feltham	A	0
 AeroTex UK LLP	Farnborough	A	0
+AES Limited	Forres	A	0
 Afghanistan and Central Asian Association (ACAA)	Feltham	A	0,9
 Afton Fitness Limited, trading as Anytime Fitness	Feltham	A	0
 AG Paving and Building Products Ltd	Fivemiletown	A	0
@@ -150,7 +151,6 @@ BERMUDA CIVIL AVIATION AUTHORITY	Farnborough	A	0
 Bestone T/A Londis Fleet	Fleet	A	0
 BIG DATA SCIENCE & TECHNOLOGY LIMITED	Feltham	A	0
 BINSOLS (GB) LIMITED	Feltham	A	0
-Bishop Auckland Visionplus	Fareham	A	0
 BISMILLAH TAKEAWAY LIMITED T/A STUBBINGTONTANDOORI	Fareham	A	0
 BK Care Solutions Ltd	Finchley Central	A	0
 Black Isle Timber Harvesting Limited	Fortrose, Rosemarkie	A	0
@@ -173,7 +173,6 @@ Bridgewater care	Ferndown	A	0
 Bright Futures Educational Trust	Flixton	A	0
 Brink's Global Services Limited	Feltham	A	0,4
 Bristol Cricket Club	Failand	A	11
-British Car Auctions Limited	Farnham	A	0
 Broadway Medical Centre	Fleetwood	A	0
 Brook Lane Dental Surgery	Felixstowe	A	0
 BROOKLANDS NURSING HOME	Forest Row	A	0
@@ -211,10 +210,10 @@ CHANDOS LODGE CARE HOMES LTD	Farnham Common	A	0
 Chapel Lane Surgery	Formby	A	0
 CHARABOI LIMITED T/A SPICE STATION	Farnham	A	0
 Charity For Roman Catholic Purposes Administered In Connection With The English Province Of The Community Of The Religious Of Jesus And Mary	Felixstowe	A	1,10
-Charles Marcus Group Services Ltd	Fareham	A	0,4
 CHATHA TRANSPORT LTD	Featherstone	A	0
 Chatsworth Convenience Store	Fleetwood	A	0
 Chavereys Limited	Faversham	A	0
+Checkit plc	Fleet	A	0
 Chemanglia Limited t/a Anglian Chemicals	Fakenham	A	0
 Cheriton Dental Practice	Folkestone	A	0
 Chetana Kendra LTD T/A Moonlight Kitchen	Falkirk	A	0
@@ -223,7 +222,7 @@ CHM Global Limited	Fareham	A	0
 Christian Focus Publications Limited	Fearn	A	0
 Church and Dwight UK Ltd	Folkestone	A	0,4
 CHURT MASALA LTD	Farnham	A	0
-CITY STORE PVT LTD	Farnborough	A	0
+City Store PVT Ltd	Farnborough	A	0
 CLARION SHIPPING AND LOGISTICS UK LTD	Felixstowe Docks	A	0
 CLARK AND WATSON LTD t/a Clark & Watson Dental Practice	Falkirk	A	0
 CLASS 1 WINDOWS AND DOORS LIMITED	Feltham	A	0
@@ -560,6 +559,7 @@ IRJ.IO LTD	Farnborough	A	0
 iS Healthcare Dynamics Limited	Farnham	A	0
 Isabel & Elsa's Restaurant Limited	Finchley	A	0
 IT YNR LTD	Feltham	A	0
+Itron Metering Solutions UK Ltd	Felixstowe	A	0,4
 J K Off-Licence	Feltham	A	0
 J&B Hopkins	Fareham	A	0
 Jack Fishing LLP	Fraserburgh	A	0
@@ -576,7 +576,6 @@ Jersey Telecom (UK) Limited	Fareham	A	0
 Jet Support Services Inc Ltd	Farnborough	A	0
 JLR ENGINE LIMITED	Feltham	A	0
 John Cullen Lighting Limited	Fulham	A	0
-John Harvey Engineering	Framlingham	A	0
 JOTA DEVELOPMENT LIMITED	Frant	A	0
 Jotun Paints (Europe) Ltd	Flixborough	A	0,4
 JS Accounting Consultant Limited	Fareham	A	0
@@ -886,7 +885,6 @@ RBC Property Management Ltd	Fort William	A	0
 RBF Cargocare Ltd	Felixstowe	A	0
 Real Time Media Ltd	Finchley	A	3
 Rebelvend UK Limited	Farnborough	A	0
-REDHOUSE CARE LIMITED t/as The RedHouse Care Home	Fareham	A	0
 REDLEIF CARE LTD	Fareham	A	0
 REDSTAR FOODSERVICE LTD	Fareham	A	0
 Rehan Licensed Grocers Ltd	Falkirk	A	0
@@ -896,7 +894,6 @@ Revival Fishing Ltd	Fraserburgh	A	0
 RGS FORFAR LTD	Forfar	A	0
 RHIM DOMINION CHRISTIAN CENTRE	Falkirk	A	1
 Rhiwlas Care LTD	Flint	A	0
-Richard Western Ltd	Framlingham	A	0
 Richmoe Limited	Farnvorough	A	0
 Richmond & Hampshire Ltd	Fleet	A	0
 RIOPAN LTD t/a Radhika Beauty Clinic	Fichley	A	0
@@ -1072,9 +1069,7 @@ The Gurkha Square Limited	Fleet	A	0
 The Hazard Management and Environmental Services Laboratories Ltd	Fenstanton	A	0
 The House Of Dosai Ltd	Farnborough	A	0
 The Lovat, Loch Ness Limited	Fort Augustus	A	0
-The Meat Counter	Falmouth	A	0
 The Mission Group plc	Filleigh	A	0,4
-THE OLD RECTORY FRADSWELL LTD	Fradswell	A	0
 The Old Station Nursery Ltd	Faringdon	A	0,4
 The Others Beauty Co Ltd	Falmouth	A	0
 The Rainbow Centre for Conductive Education	Fareham	A	0
@@ -1161,7 +1156,6 @@ Wartsila UK Ltd	Fareham	A	0,4
 Watan Builders Ltd	Failsworth, Manchester	A	0
 Watchdog Fire & Security Ltd	Finchley	A	0
 Watson-Marlow Limited	Falmouth	A	0,4,7
-wca environment Ltd	Faringdon	A	0
 WDFG UK Limited	Feltham	A	0,4
 We are ADAMO ltd	Fyfield	A	0
 Wells Haven Ltd	Folkestone	A	0
@@ -1188,7 +1182,6 @@ Wood Green Visionplus Limited t/a Specsavers Wood Green	Fareham	A	0
 Woodland Initiative	Fitling	A	0
 Woodlands & Hillbrow Ltd	Farnham	A	0
 World Asia Logistics Ltd	Feltham	A	0
-Worldlink Express Ltd	Feltham	A	0
 Worldwide Immigration	Farnborough	A	0
 wynne-williams Associates Ltd	Feering	A	0
 X and L Limited	Fort William	A	0
