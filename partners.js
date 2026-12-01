@@ -66,6 +66,18 @@ const PARTNERS = [
     link: "https://recruitcrm.io?fpr=uhirable"
   },
   {
+    name: "Jobin.cloud",
+    deal: "FREE PLAN",
+    dealLabel: "5% off paid plans",
+    logo: "",
+    tag: "AI Sourcing & Recruiting CRM",
+    tagline: "Find, screen and reach candidates, then track them in one ATS and CRM built for recruiting agencies.",
+    perk: "Free for 1 user. 5% off paid plans with code UHIRABLE",
+    cta: "Start Free",
+    roles: ["AI Candidate Search", "Applicant Tracking (ATS)", "Client CRM", "Email Sequences", "Client Portal", "Reports & Analytics"],
+    link: "https://www.jobin.cloud?a=uhirable"
+  },
+  {
     name: "Manatal",
     deal: "14-DAY FREE TRIAL",
     dealLabel: "No card needed",
