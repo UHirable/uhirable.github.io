@@ -1836,3 +1836,7 @@ body.mbx-open{overflow:hidden}
 #pj-offers .partners .partner:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 9px)}
 }
 @media (max-width:560px){#pj-offers{width:auto;margin-left:0}}
+
+/* Job pages: the company line sits centred right under the title (Dec 2026) */
+.job-hero #job-meta{margin-left:auto;margin-right:auto;text-align:center}
+.job-hero #job-chips{justify-content:center}
