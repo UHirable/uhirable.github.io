@@ -167,6 +167,9 @@ UK_SECTORS = [
     ("sports-clubs", "Football, cricket and rugby clubs", "football, cricket and rugby clubs", r"football|\bfc\b|cricket|rugby", "coach"),
 ]
 AZ_PAGE = 2000
+# Sector pages built from words in registered names (the register has no sector field; each page says so).
+# Only the care-home group is kept (Dec 2026): it has real search demand. The other sector URLs redirect (worker).
+UK_SECTORS_ON = {"care-homes"}
 
 
 def uk_item_city(r, routes, sw):
@@ -257,10 +260,11 @@ def uk_care_cities(by_city, routes, sw, meta, sh, sitemap, city_pages):
 def uk_sectors(rows, routes, sw, meta, sh, sitemap, city_pages, care_pages=()):
     date = nice_date(meta["updated"])
     has = lambda r, i: str(i) in r[3].split(",")
-    pages = [(lab, "uk-visa-sponsors-%s.html" % sl) for sl, lab, _, _, _ in UK_SECTORS]
+    on = [t for t in UK_SECTORS if t[0] in UK_SECTORS_ON]
+    pages = [(lab, "uk-visa-sponsors-%s.html" % sl) for sl, lab, _, _, _ in on]
     city_file = {fold(c): f for c, f, _ in city_pages}
     done = []
-    for sl, lab, phrase, pat, kw in UK_SECTORS:
+    for sl, lab, phrase, pat, kw in on:
         fname = "uk-visa-sponsors-%s.html" % sl
         rx = re.compile(pat, re.I)
         lst = sorted((r for r in rows if rx.search(r[0])), key=lambda r: (not r[0][:1].isalpha(), r[0].lower()))
@@ -494,11 +498,13 @@ def build_uk(sitemap):
         open(fname, "w", encoding="utf-8", newline="\n").write(out)
         done.append((short, fname, n))
         sitemap[fname] = max(meta["updated"], "2026-11-12")
-    care, sectors = [], []  # name-based care-home and sector pages removed: the register has no sector field
+    care = uk_care_cities(by_city, routes, sw, meta, sh, sitemap, done)
+    sectors = uk_sectors(rows, routes, sw, meta, sh, sitemap, done, care)
     letters, n_az = uk_az(rows, routes, sw, meta, sh, sitemap)
     new_link = uk_new(sh, sitemap, [(c, f) for c, f, n in done])
     browse = (new_link + '<h2>Browse sponsors by city</h2>\n          <p>Full pages for the UK cities with the most licensed sponsors.</p>\n          ' +
               link_list([(f"{c} ({num(n)})", f) for c, f, n in done]) +
+              '\n          <h2>Care homes with sponsorship by city</h2>\n          ' + link_list([("All UK care homes and home care", "uk-visa-sponsors-care-homes.html")] + [(f"{c} ({num(n)})", f) for c, f, n in care]) +
               '\n          <h2>The full register, A to Z</h2>\n          ' + link_list(letters))
     print("UK: %d sector pages, %d care-by-city pages, %d A to Z pages" % (len(sectors), len(care), n_az))
     set_browse("uk-visa-sponsors.html", browse, "<h2>How to use the register in your job search</h2>")

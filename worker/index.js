@@ -55,13 +55,18 @@ const UK_REMOVED = new Set(["care-homes", "nhs-hospitals", "universities", "scho
 function removedPage(path) {
   // "Hire Talent" became the free "Post a Job" page.
   if (path === "/employer.html") return ["/post-a-job.html"];
-  // Care home pages (the main one and one per city) go to the guide that answers the same search.
+  // Care home pages (the main one and one per city) are back since Dec 2026; this only catches a city page
+  // that drops off in a monthly refresh, sending it to the guide that answers the same search.
   if (/^\/uk-visa-sponsors-care-homes(-[a-z0-9-]+)?\.html$/.test(path)) return [UK_CARE, UK_HUB];
   let m = path.match(/^\/uk-visa-sponsors-([a-z0-9-]+)\.html$/);
   if (m && UK_REMOVED.has(m[1])) return [UK_HUB];
   if (/^\/netherlands-recognised-sponsors-[a-z0-9-]+\.html$/.test(path)) return ["/netherlands-recognised-sponsors.html"];
   if (/^\/ireland-work-permit-companies-[a-z0-9-]+\.html$/.test(path)) return ["/ireland-work-permit-companies.html"];
   if (/^\/denmark-fast-track-companies-[a-z0-9-]+\.html$/.test(path)) return ["/denmark-fast-track-certified-companies.html"];
+  // A US city, state or job page that drops off after a monthly refresh of the DOL data.
+  if (/^\/us-h1b-sponsors-[a-z0-9-]+\.html$/.test(path)) return ["/us-h1b-sponsors.html"];
+  // A Canada page that drops off after a monthly refresh of the LMIA data.
+  if (/^\/canada-lmia-employers-[a-z0-9-]+\.html$/.test(path)) return ["/canada-lmia-employers.html"];
   return null;
 }
 
@@ -150,8 +155,9 @@ export default {
 
     // Pages that were removed in November 2026 (lists grouped by words in company names, which is not
     // an official classification). Old links go to the nearest page that is still there.
+    // A page that is back on the site (the UK care-home pages, Dec 2026) is served as it is.
     const gone = removedPage(path);
-    if (gone) {
+    if (gone && !(await exists(env, url, path))) {
       for (const target of gone) {
         if (await exists(env, url, target)) return moved(url, target);
       }
