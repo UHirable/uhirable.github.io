@@ -106,7 +106,7 @@
 
 
 
-  <script src="script.js?v=85"></script>
+  <script src="script.js?v=86"></script>
   <script src="careers.js?v=9"></script>
   <script>
   (function(){
@@ -125,6 +125,7 @@
     sec.addEventListener("click",function(e){var a=e.target.closest(".pjo-c");if(!a)return;try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"de-offer/"+a.dataset.n.toLowerCase().replace(/[^a-z0-9]+/g,"-"),title:"Direct Jobs offer click: "+a.dataset.n,event:true})}catch(x){}});
   })();
   </script>
+  <script src="msel.js?v=3"></script>
   <script>
 (() => {
   // Same cards as the Jobs page (job-card), built with the helpers from script.js.
@@ -153,21 +154,7 @@
       <p class="desc">${escapeHTML(j.brief || "")}</p>
       <div class="job-actions"><a class="btn btn-primary btn-sm apply-btn"${pjData(j)} href="${escapeHTML(jobApply(j))}" target="_blank" rel="noopener nofollow">Apply &rarr;</a><a class="btn btn-sm btn-soft" href="${jobPage(j)}">More details</a></div>
     </article>`;
-  // A dropdown with checkboxes. onChange gets the ticked values (empty = all).
-  const multi = (box, values, allLabel, plural, onChange) => {
-    const btn = box.querySelector(".ms-b"), menu = box.querySelector(".ms-m"), lbl = btn.querySelector("span");
-    menu.innerHTML = values.map((v) => `<label><input type="checkbox" value="${escapeHTML(v)}"> ${escapeHTML(v)}</label>`).join("");
-    const picked = () => [...menu.querySelectorAll("input:checked")].map((x) => x.value);
-    const open = (on) => { menu.hidden = !on; btn.setAttribute("aria-expanded", on ? "true" : "false"); };
-    btn.addEventListener("click", () => open(menu.hidden));
-    document.addEventListener("click", (e) => { if (!box.contains(e.target)) open(false); });
-    document.addEventListener("keydown", (e) => { if (e.key === "Escape") open(false); });
-    menu.addEventListener("change", () => {
-      const p = picked();
-      lbl.textContent = !p.length ? allLabel : p.length <= 2 ? p.join(", ") : p.length + " " + plural;
-      onChange(p);
-    });
-  };
+  const multi = (box, values, allLabel, plural, onChange, ph) => UHMulti(box, values, allLabel, plural, onChange, ph);
   fetch("/api/jobpost").then((r) => r.json()).then((d) => {
     const raw = d.jobs || [];
     const jobs = raw.map((p) => Object.assign(postedJob(p, ""), {
@@ -184,7 +171,7 @@
     };
     const allC = [...new Set(jobs.flatMap((j) => j._c))].sort((a, b) => (a === "Worldwide" ? -1 : b === "Worldwide" ? 1 : a === "Other" ? 1 : b === "Other" ? -1 : a.localeCompare(b)));
     const allW = SETTINGS.filter((s) => jobs.some((j) => j._w === s)).concat([...new Set(jobs.map((j) => j._w))].filter((w) => w && !SETTINGS.includes(w)));
-    multi(document.getElementById("ms-c"), allC, "All countries", "countries", (p) => { selC = p; render(); });
+    multi(document.getElementById("ms-c"), allC, "All countries", "countries", (p) => { selC = p; render(); }, "Type a country");
     multi(document.getElementById("ms-w"), allW, "Workplace Type", "types", (p) => { selW = p; render(); });
     document.getElementById("de-q").addEventListener("input", (e) => { q = e.target.value; render(); });
     document.getElementById("de-f").hidden = false;

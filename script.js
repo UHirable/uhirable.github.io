@@ -156,10 +156,27 @@ const websiteCheckedBadge = (j) => {
   if (!host) return "";
   return ` <a class="wcl" href="${escapeHTML(j.website)}" target="_blank" rel="nofollow noopener" title="${WC_TIP}" aria-label="Company website ${escapeHTML(host)}. ${WC_TIP}">${WC_ICON.replace('width="24" height="24"', 'width="20" height="20"')}<b>↗</b></a>`;
 };
+// The country an employer typed on a free job post, as clean country names: "United State of America" -> United States,
+// "Australia, United Kingdom, United States," -> three countries, "United States preferred; overseas considered" -> United States.
+const POST_COUNTRY_ALIASES = [
+  ["Worldwide", /worldwide|anywhere|global/i],
+  ["United States", /united states?( of america)?|\bu\.?s\.?a?\.?\b|america/i],
+  ["United Kingdom", /united kingdom|\bu\.?k\.?\b|england|scotland|wales|britain/i],
+  ["United Arab Emirates", /united arab emirates|\buae\b|dubai|abu dhabi/i]
+];
+const postCountries = (raw) => {
+  const t = String(raw || ""), out = [];
+  POST_COUNTRY_ALIASES.forEach(([name, re]) => { if (re.test(t)) out.push(name); });
+  let rest = t;
+  POST_COUNTRY_ALIASES.forEach(([, re]) => { rest = rest.replace(new RegExp(re.source, "gi"), ","); });
+  rest.split(/[,;\/]|\band\b/i).map((x) => x.replace(/preferred|considered|overseas|only/gi, "").trim()).filter((x) => /^[A-Za-z][A-Za-z .'-]{2,}$/.test(x))
+    .forEach((x) => { x = x.replace(/\b\w/g, (c) => c.toUpperCase()); if (!out.includes(x)) out.push(x); });
+  return out.length ? out : [t.trim()].filter(Boolean);
+};
 const postedJob = (p, note) => {
   const flat = String(p.description || "").replace(/\s+/g, " ").trim();
-  return { id: p.id, page: "job-post-" + p.id + ".html", posted: true, websiteChecked: !!(p.websiteChecked && p.website), website: p.website || "", title: p.title, company: p.company, countries: [p.country],
-    location: p.workplace === "Remote" ? "" : [p.city, p.country].filter(Boolean).join(", "), tags: [p.workplace, p.type].filter(Boolean),
+  return { id: p.id, page: "job-post-" + p.id + ".html", posted: true, websiteChecked: !!(p.websiteChecked && p.website), website: p.website || "", title: p.title, company: p.company, countries: postCountries(p.country),
+    location: p.workplace === "Remote" ? "" : [p.city, postCountries(p.country).join(", ")].filter(Boolean).join(", "), tags: [p.workplace, p.type].filter(Boolean),
     brief: flat.slice(0, 170) + (flat.length > 170 ? "…" : ""), overview: p.description, compensation: p.salary || "", eligibility: note || "",
     applyLink: p.applyUrl || ("mailto:" + p.applyEmail + "?subject=" + encodeURIComponent("Application: " + p.title) +
       "&body=" + encodeURIComponent("Hi,\n\nI would like to apply for the " + p.title + " role at " + p.company + ", which I found on U Hirable.\nMy CV is attached.\n\nBest regards,")) };
@@ -331,7 +348,7 @@ if (list && typeof JOBS !== "undefined") {
     d.jobs.forEach((p) => {
       if (JOBS.some((j) => j.id === p.id)) return;
       JOBS.push(postedJob(p, d.note));
-      if (p.country && ![...countrySelect.options].some((o) => o.value === p.country)) { const o = document.createElement("option"); o.value = o.textContent = p.country; countrySelect.appendChild(o); }
+      postCountries(p.country).forEach((c) => { if (c !== WORLDWIDE && ![...countrySelect.options].some((o) => o.value === c)) { const o = document.createElement("option"); o.value = o.textContent = c; countrySelect.appendChild(o); } });
     });
     render();
   }).catch(() => {});
