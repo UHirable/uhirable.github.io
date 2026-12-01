@@ -341,7 +341,7 @@ def uk_az(rows, routes, sw, meta, sh, sitemap):
             ("Why is a company I know missing?", "The register uses legal names, not brand names. Search for part of the name, or look up the company's registered name on Companies House first."),
             ("Does being on the list mean the company is hiring?", "No. It means the company is allowed to sponsor workers. Check its current vacancies and whether each one offers sponsorship."),
         ]
-        out = render(sh, fname, f"UK Visa Sponsors Starting With {short}{part_txt}: Licensed Sponsor List", f"Licensed UK visa sponsors from {first[:40]} to {last[:40]}, with town and rating. Home Office register dated {date}.",
+        out = render(sh, fname, f"UK Visa Sponsors Starting With {short} ({YEAR}): {num(len(chunk))} Licensed Companies" + (f", Page {i} of {parts}" if parts > 1 else ""), f"Official Home Office list dated {date}: {num(len(chunk))} companies from {first[:40]} to {last[:40]} licensed to sponsor UK work visas, with town and rating. Free, updated monthly.",
                      "Official Home Office register", f"UK visa sponsors starting with {short}{part_txt}", f"The register of licensed sponsors, A to Z.", body, faq,
                      [("Home", ""), ("UK visa sponsorship companies", "uk-visa-sponsors.html"), (f"Sponsors: {short}", fn(k, 1))], meta["updated"])
         open(fname, "w", encoding="utf-8", newline="\n").write(out)
@@ -487,8 +487,8 @@ def build_uk(sitemap):
             (f"Does a company on this list have jobs in {short} right now?", "Not necessarily. The register shows who is allowed to sponsor workers. It does not show vacancies, and a licensed employer can advertise jobs that do not come with sponsorship."),
             ("Why can I not find a company I know?", "The register uses legal names, not brand names, and the town is the one the organisation registered with, often its head office. Search the full register by name to check."),
         ]
-        out = render(sh, fname, f"Visa Sponsorship Companies in {short} ({YEAR}): List of {num(n)}",
-                     f"List of {num(n)} companies in {short} licensed to sponsor UK work visas, with the visa routes. Free, from the Home Office register updated {date}.",
+        out = render(sh, fname, f"{num(n)} Visa Sponsorship Companies in {short} ({YEAR}): Official List",
+                     f"Want a sponsored job in {short}? See all {num(n)} employers licensed to sponsor UK work visas ({num(n_sw)} for Skilled Worker), plus live {short} jobs. Home Office list, {date}.",
                      "Official Home Office register", f"Visa sponsorship companies in {short}", f"Employers in {short} licensed to sponsor a UK work visa.", body, faq,
                      [("Home", ""), ("UK visa sponsorship companies", "uk-visa-sponsors.html"), (short, fname)], meta["updated"])
         open(fname, "w", encoding="utf-8", newline="\n").write(out)
