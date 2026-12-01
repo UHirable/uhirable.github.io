@@ -1,5 +1,245 @@
 <?xml version="1.0" encoding="utf-8"?>
 <jobs>
+  <job id="tabs-staff-infrastructure-engineer">
+    <link><![CDATA[https://uhirable.com/job-tabs-staff-infrastructure-engineer.html]]></link>
+    <name><![CDATA[Staff Infrastructure Engineer]]></name>
+    <region><![CDATA[New York, NY]]></region>
+    <description><![CDATA[<p>Tabs is an AI-native revenue platform that automates billing, collections, revenue recognition and reporting for finance teams, used by companies like Cursor and Statsig. Founded in 2023, it has raised over $91M. It serves about 500 customers and processes roughly 1 billion invoice items a month.</p><p><strong>Who can apply:</strong> On-site in SoHo, New York, 5 days a week (4 days possible). Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Build out security infrastructure in your first 90 days to support enterprise and compliance-heavy customers.</li><li>Redesign the AWS, Kubernetes and Terraform architecture for 2–3x growth, including moving off ECS/Fargate.</li><li>Own reliability and observability: SLOs, alerting, incident response and postmortems.</li><li>Write production code and automation that removes manual work.</li><li>Set infrastructure direction with the VP of Engineering and the platform team.</li></ul><p><strong>Requirements:</strong></p><ul><li>8+ years of experience (6+ at top-tier companies) with a software engineering background.</li><li>Hands-on production experience with Terraform and Kubernetes; AWS strongly preferred.</li><li>Has scaled infrastructure at a high-calibre Series A–C startup.</li></ul><p><strong>Compensation:</strong> $230K – $280K base plus equity, fully covered healthcare premiums, unlimited PTO and a 401(k).</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-tabs-staff-infrastructure-engineer.html">https://uhirable.com/job-tabs-staff-infrastructure-engineer.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$230K – $280K]]></salary>
+    <company><![CDATA[Tabs]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="rowspace-infrastructure-engineer">
+    <link><![CDATA[https://uhirable.com/job-rowspace-infrastructure-engineer.html]]></link>
+    <name><![CDATA[Infrastructure Engineer]]></name>
+    <region><![CDATA[San Francisco or New York]]></region>
+    <description><![CDATA[<p>Rowspace builds an enterprise AI platform that helps investment firms use the knowledge locked in their memos, models, committee notes, emails and deal history. The data is highly sensitive, so the platform runs under strict security and compliance requirements, including private-cloud deployments.</p><p><strong>Who can apply:</strong> 5 days a week in the San Francisco or New York office. Visa sponsorship and transfers are available.</p><p><strong>What you'll do:</strong></p><ul><li>Design scalable infrastructure for an AI knowledge engine processing financial data.</li><li>Build security-first architecture for private cloud (bring-your-own-cloud) deployments.</li><li>Build data pipelines from sources like CapIQ and SharePoint.</li><li>Set up monitoring, access controls and audit trails.</li><li>Optimise infrastructure for LLM inference and agent workloads, and own CI/CD and infrastructure as code.</li></ul><p><strong>Requirements:</strong></p><ul><li>5+ years in infrastructure or platform engineering (3–5 years considered with an elite startup and a top CS degree).</li><li>Strong AWS, GCP or Azure skills with Kubernetes.</li><li>Security-minded, with data governance experience in regulated industries.</li><li>Experience with Datadog and AI platforms like SageMaker or Bedrock is a plus.</li></ul><p><strong>Compensation:</strong> $150K – $300K plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-rowspace-infrastructure-engineer.html">https://uhirable.com/job-rowspace-infrastructure-engineer.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$150K – $300K]]></salary>
+    <company><![CDATA[Rowspace]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="poetic-forward-deployed-strategist">
+    <link><![CDATA[https://uhirable.com/job-poetic-forward-deployed-strategist.html]]></link>
+    <name><![CDATA[Forward Deployed Strategist]]></name>
+    <region><![CDATA[San Francisco or New York]]></region>
+    <description><![CDATA[<p>Poetic builds AI automation for some of the world's largest companies. Forward Deployed Strategists sit between strategy, relationship management and delivery: they take warm leads from the CEO, sell large pilots and lead the teams that roll them out.</p><p><strong>Who can apply:</strong> Fully on-site in San Francisco or New York City; you must live in or relocate to one of them.</p><p><strong>What you'll do:</strong></p><ul><li>Sell 7–8 figure pilots to Fortune 500 executives and own the commercial relationship.</li><li>Scope deployments by understanding customer processes and setting clear success metrics.</li><li>Lead cross-functional teams, including forward deployed engineers, from pilot to production.</li><li>Manage change and keep executives aligned.</li><li>Grow accounts from pilot to global scale.</li></ul><p><strong>Requirements:</strong></p><ul><li>3+ years at a top consulting firm (or 4+ at tier 2), or enterprise sales into the Fortune 500, or a forward-deployed role at a company like Palantir.</li><li>Has directly owned enterprise client relationships and closed complex deals.</li><li>Strong project delivery skills.</li></ul><p><strong>Compensation:</strong> $160K – $250K base plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-poetic-forward-deployed-strategist.html">https://uhirable.com/job-poetic-forward-deployed-strategist.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$160K – $250K]]></salary>
+    <company><![CDATA[Poetic]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="tessera-labs-ai-infrastructure-engineer">
+    <link><![CDATA[https://uhirable.com/job-tessera-labs-ai-infrastructure-engineer.html]]></link>
+    <name><![CDATA[AI Infrastructure Engineer]]></name>
+    <region><![CDATA[Remote (US time zones)]]></region>
+    <description><![CDATA[<p>Tessera Labs runs AI agent systems inside enterprise customers' own cloud environments under strict security and compliance rules. The AI Infrastructure team builds portable infrastructure (Kubernetes, networking and automation) so the product behaves the same on any cloud provider.</p><p><strong>Who can apply:</strong> Fully remote within US time zones, with a preference for Pacific Time. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Design, build and maintain production AI agent infrastructure.</li><li>Own the Azure or Oracle Cloud version of the platform and support GCP and AWS.</li><li>Deploy and run applications with Kubernetes and Terraform.</li><li>Build CI/CD pipelines and a reusable automation framework.</li><li>Improve observability, security and reliability, and automate recurring work.</li></ul><p><strong>Requirements:</strong></p><ul><li>10–15 years as a cloud infrastructure engineer.</li><li>Deep Kubernetes and Terraform experience across multiple cloud providers.</li><li>An automation-first mindset.</li></ul><p><strong>Compensation:</strong> $230K – $275K base. No equity listed.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-tessera-labs-ai-infrastructure-engineer.html">https://uhirable.com/job-tessera-labs-ai-infrastructure-engineer.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$230K – $275K]]></salary>
+    <company><![CDATA[Tessera Labs]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="lumos-senior-software-engineer-rl-environments">
+    <link><![CDATA[https://uhirable.com/job-lumos-senior-software-engineer-rl-environments.html]]></link>
+    <name><![CDATA[Senior Software Engineer, RL Environments & Sandboxes]]></name>
+    <region><![CDATA[San Francisco, CA]]></region>
+    <description><![CDATA[<p>Lumos builds high-fidelity environments where frontier AI agents learn to work with software, APIs, scientific tools and lab systems. This role goes beyond simulation: you work with the wet-lab team to connect agents to physical experiments, lab robots and real biological results.</p><p><strong>Who can apply:</strong> Hybrid in San Francisco. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Build realistic, stateful RL environments for healthcare, biology and scientific software.</li><li>Build secure, reproducible sandboxes for agent-generated code and tool calls.</li><li>Connect agents to lab instruments and robotic liquid handlers.</li><li>Build agent-facing tools such as MCP servers and APIs.</li><li>Create tasks with programmatic verifiers and scale parallel rollouts.</li></ul><p><strong>Requirements:</strong></p><ul><li>2+ years as an ML, data, backend or software engineer (shorter is fine if you have built RL environments intensively).</li><li>Excited to work where software, AI and the physical world meet.</li></ul><p><strong>Compensation:</strong> $160K – $320K plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-lumos-senior-software-engineer-rl-environments.html">https://uhirable.com/job-lumos-senior-software-engineer-rl-environments.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$160K – $320K]]></salary>
+    <company><![CDATA[Lumos]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="glasslake-senior-ai-engineer-testing">
+    <link><![CDATA[https://uhirable.com/job-glasslake-senior-ai-engineer-testing.html]]></link>
+    <name><![CDATA[Senior AI Engineer, Testing]]></name>
+    <region><![CDATA[San Francisco, CA]]></region>
+    <description><![CDATA[<p>Glasslake is an agentic delivery platform for ERP and SAP projects, already used by major SAP integrators including KPMG, NTT Data and delaware Consulting. Founded in 2025, it reached more than $3M ARR within 11 months. Its agents plan, run and validate tests inside customers' SAP systems, work that used to take teams of consultants weeks.</p><p><strong>Who can apply:</strong> In the San Francisco office 4 days a week, with no flexibility on office days. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Turn observed agent behaviour into clear problem statements backed by experiments.</li><li>Set the metrics, benchmarks and evals for agent performance.</li><li>Design and ship agent and LLM features end to end.</li><li>Watch production performance and keep improving it.</li><li>Work with SAP experts and review code and designs.</li></ul><p><strong>Requirements:</strong></p><ul><li>5–12 years as a software or AI engineer.</li><li>Tech stack: Python, SQL, TypeScript, AWS or GCP.</li></ul><p><strong>Compensation:</strong> $225K – $300K plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-glasslake-senior-ai-engineer-testing.html">https://uhirable.com/job-glasslake-senior-ai-engineer-testing.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$225K – $300K]]></salary>
+    <company><![CDATA[Glasslake]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="bland-software-engineer-full-stack-agentic-ai">
+    <link><![CDATA[https://uhirable.com/job-bland-software-engineer-full-stack-agentic-ai.html]]></link>
+    <name><![CDATA[Software Engineer, Full Stack (Agentic AI)]]></name>
+    <region><![CDATA[San Francisco, CA]]></region>
+    <description><![CDATA[<p>Bland helps enterprises run AI phone agents at scale. Based in San Francisco and founded in 2023, it has raised over $100M from investors including Emergence Capital, Scale Venture Partners, YC and the founders of Twilio and ElevenLabs. Engineers work on the core agent (how it reasons, speaks, waits and handles interruptions) and on the tools customers use to shape and test agents.</p><p><strong>Who can apply:</strong> 5 days a week at Levi's Plaza, San Francisco; relocation available. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Work on the core agent and how new speech and language models reach live calls.</li><li>Build tools customers use to design, test and understand agents.</li><li>Help build self-improving agents that review their own calls and fix issues.</li><li>Own projects end to end from your first week.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–8 years as a full-stack engineer, with production LLM and agent experience.</li><li>Experience with real-time or latency-sensitive systems.</li><li>Tech stack: TypeScript, React, Node, PostgreSQL, Temporal, Kubernetes and AWS.</li><li>Uses AI coding tools daily.</li></ul><p><strong>Compensation:</strong> $170K – $220K based on experience, plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-bland-software-engineer-full-stack-agentic-ai.html">https://uhirable.com/job-bland-software-engineer-full-stack-agentic-ai.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$170K – $220K]]></salary>
+    <company><![CDATA[Bland]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="granola-enterprise-account-executive">
+    <link><![CDATA[https://uhirable.com/job-granola-enterprise-account-executive.html]]></link>
+    <name><![CDATA[Enterprise Account Executive]]></name>
+    <region><![CDATA[San Francisco, CA]]></region>
+    <description><![CDATA[<p>Granola started as an AI notepad for back-to-back meetings and is now a shared team workspace used at fast-growing companies and enterprises like DoorDash, Gusto and Salesforce. It is designed and built in London, has about 90 employees and has raised around $192M from investors including Spark Capital and Lightspeed. The San Francisco office is its North American sales hub.</p><p><strong>Who can apply:</strong> 5 days a week in the SoMa office in San Francisco (3 days if your commute is over an hour each way). No relocation support. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Work the highest-potential prospects and own the sales cycle from discovery to close.</li><li>Handle security reviews, procurement and legal.</li><li>Convert highly engaged free users into paid accounts.</li><li>Help build the sales playbook and the SF office culture.</li></ul><p><strong>Requirements:</strong></p><ul><li>5+ years as an Enterprise Account Executive at SaaS startups.</li></ul><p><strong>Compensation:</strong> $150K – $165K base, OTE $300K – $330K (50/50), plus competitive equity and benefits.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-granola-enterprise-account-executive.html">https://uhirable.com/job-granola-enterprise-account-executive.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$150K – $165K]]></salary>
+    <company><![CDATA[Granola]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="rox-strategic-account-executive-sf">
+    <link><![CDATA[https://uhirable.com/job-rox-strategic-account-executive-sf.html]]></link>
+    <name><![CDATA[Strategic Account Executive]]></name>
+    <region><![CDATA[San Francisco, CA]]></region>
+    <description><![CDATA[<p>Rox is a Series B startup building AI revenue agents that compete with Salesforce in the enterprise. It grew from 15 to 110+ people in about a year and has raised $150M. The company runs with no managers, only players and player-coaches, and launched its enterprise AI product in 12 months.</p><p><strong>Who can apply:</strong> On-site 5 days a week in San Francisco; candidates already in the Bay Area preferred. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Own the full sales cycle from qualification to close.</li><li>Learn each prospect's revenue workflows and build tailored demos and value stories.</li><li>Work with product and solutions teams on the roadmap and integrations.</li><li>Help shape Rox's go-to-market process and playbooks.</li></ul><p><strong>Requirements:</strong></p><ul><li>8–15 years in sales, including 3+ years closing enterprise or strategic deals.</li><li>Comfortable selling without a playbook, from first principles.</li></ul><p><strong>Compensation:</strong> OTE $300K – $400K (base plus commission) with a ramped quota, plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-rox-strategic-account-executive-sf.html">https://uhirable.com/job-rox-strategic-account-executive-sf.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$150K – $200K]]></salary>
+    <company><![CDATA[Rox]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="dealops-founding-account-executive">
+    <link><![CDATA[https://uhirable.com/job-dealops-founding-account-executive.html]]></link>
+    <name><![CDATA[Founding Account Executive]]></name>
+    <region><![CDATA[San Francisco, CA]]></region>
+    <description><![CDATA[<p>Dealops builds an agentic CPQ (configure, price, quote) platform for usage-based pricing at AI companies. Teams at LangChain, Plaid, Airwallex and Clay use it. It was built by ex-Stripe operators and is backed by Pear VC and General Catalyst, with $7M raised and about 10 people.</p><p><strong>Who can apply:</strong> In person 5 days a week in the Financial District, San Francisco. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Own the full sales cycle: source, qualify, run discovery, negotiate and close.</li><li>Build pipeline with outbound experiments and weekly messaging changes.</li><li>Win deals with buying committees across RevOps, Finance, Sales, Legal and Security.</li><li>Define the ICP, talk track, qualification and deal process.</li><li>Feed market insights into the product roadmap.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–5 years as a quota-carrying AE at a fast-growing B2B SaaS or AI startup.</li></ul><p><strong>Compensation:</strong> $125K – $140K base, OTE $250K – $280K (50/50), plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-dealops-founding-account-executive.html">https://uhirable.com/job-dealops-founding-account-executive.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$125K – $140K]]></salary>
+    <company><![CDATA[Dealops]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="infinite-founding-gtm-lead">
+    <link><![CDATA[https://uhirable.com/job-infinite-founding-gtm-lead.html]]></link>
+    <name><![CDATA[Founding GTM Lead]]></name>
+    <region><![CDATA[San Francisco, CA]]></region>
+    <description><![CDATA[<p>Infinite builds stablecoin payments and FX infrastructure for cross-border payment companies, neobanks and fintech platforms. As the first GTM hire, you work alongside the founders, build the outbound engine and own the path from signed contract to live payment volume.</p><p><strong>Who can apply:</strong> Hybrid in San Francisco, ideally at least 3 days a week in the office, with travel to conferences and customers about once a month. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Source, qualify, demo, negotiate and close enterprise B2B contracts across payment companies, neobanks, fintechs and stablecoin firms.</li><li>Own activation: contract, technical integration, compliance onboarding and ramp to live volume.</li><li>Build the outbound engine with tools like Clay and Attio, and set up the CRM and reporting.</li><li>Build the pricing playbook (transfer fees, FX spread, platform fees) and lead negotiations.</li><li>Later, build a product-led growth funnel and hire the first SDR and account manager.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–7 years as a founding GTM lead or enterprise AE.</li><li>Payments, fintech or stablecoin experience is a strong plus.</li></ul><p><strong>Compensation:</strong> $170K – $200K base, OTE $245K – $285K, plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-infinite-founding-gtm-lead.html">https://uhirable.com/job-infinite-founding-gtm-lead.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$170K – $200K]]></salary>
+    <company><![CDATA[Infinite]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="david-ai-deployment-strategist">
+    <link><![CDATA[https://uhirable.com/job-david-ai-deployment-strategist.html]]></link>
+    <name><![CDATA[Deployment Strategist]]></name>
+    <region><![CDATA[San Francisco or New York]]></region>
+    <description><![CDATA[<p>David AI is the first audio data research company, building high-quality speech and audio training datasets for AI. Founded in 2024 by former Scale AI engineers and operators, it already counts most big tech companies and leading AI labs as customers and recently raised a $50M Series B from Meritech, NVIDIA, Amplify Partners and First Round.</p><p><strong>Who can apply:</strong> 5 days a week in the San Francisco (preferred) or New York office. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Take over existing accounts with top AI labs, keep them healthy and grow them.</li><li>Find and close expansion deals and bring in new customers.</li><li>Become an expert in audio, voice and human/AI training data and advise customer researchers.</li><li>Turn customer goals into plans with the research and operations teams.</li></ul><p><strong>Requirements:</strong></p><ul><li>4+ years in deployment strategy, top-tier consulting or a similar customer-facing role at a data or AI company (fewer years can work with relevant audio or human-data experience).</li><li>Strong relationship skills with technical teams and executives.</li><li>Technical curiosity; SQL and Python are a plus.</li></ul><p><strong>Compensation:</strong> $145K – $175K base plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-david-ai-deployment-strategist.html">https://uhirable.com/job-david-ai-deployment-strategist.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$145K – $175K]]></salary>
+    <company><![CDATA[David AI]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="squad-health-operations-associate">
+    <link><![CDATA[https://uhirable.com/job-squad-health-operations-associate.html]]></link>
+    <name><![CDATA[Operations Associate]]></name>
+    <region><![CDATA[New York, NY]]></region>
+    <description><![CDATA[<p>Squad Health's AI platform helps patients get access to specialty medications by connecting providers, payers and pharmacies and automating work like prior authorisations and benefits checks. It is backed by CRV. This role suits a fast learner, such as a former consulting or banking analyst or a startup operations associate, who wants to own outcomes.</p><p><strong>Who can apply:</strong> 5 days a week in the Flatiron office in New York City. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Own cross-functional projects from problem definition to measured results.</li><li>Find operational bottlenecks and redesign workflows, including with the offshore operations team.</li><li>Work with Operations, Product and Engineering on automation.</li><li>Build the metrics, dashboards, models and memos leadership uses.</li><li>Support business planning, research and go-to-market projects.</li></ul><p><strong>Requirements:</strong></p><ul><li>0–2 years of strategy and operations work at a fast-growing startup, or a strong university background.</li><li>Curious, humble and comfortable with pushback.</li></ul><p><strong>Compensation:</strong> $80K – $100K base (up to $120K for exceptional candidates with 1.5–2 years' experience), plus equity, fully paid health benefits and unlimited PTO.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-squad-health-operations-associate.html">https://uhirable.com/job-squad-health-operations-associate.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$80K – $100K]]></salary>
+    <company><![CDATA[Squad Health]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="valon-deployment-strategist">
+    <link><![CDATA[https://uhirable.com/job-valon-deployment-strategist.html]]></link>
+    <name><![CDATA[Deployment Strategist]]></name>
+    <region><![CDATA[New York or San Francisco]]></region>
+    <description><![CDATA[<p>Valon builds ValonOS, an AI-native operating system for mortgage servicing, the core infrastructure behind US home loans. Deployment Strategists move from making recommendations to owning outcomes: they learn how a client operates, configure the platform, drive adoption and deliver measurable results.</p><p><strong>Who can apply:</strong> Hybrid, 3–4 days a week in Union Square, New York or SoMa, San Francisco. About 10% domestic travel. Open to visa transfers; at least 3 years of US work experience required.</p><p><strong>What you'll do:</strong></p><ul><li>Own enterprise deployments from understanding client operations to measurable results.</li><li>Spend time on-site with customers studying workflows and data.</li><li>Work with engineering and product to turn legacy workflows into scalable software.</li><li>Make decisions with incomplete information.</li><li>Build playbooks and tools for faster future rollouts.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–6 years in top-tier consulting, investment banking, PE or hedge funds, or a high-growth startup (6–8 years for the manager level).</li><li>Strong academic background.</li><li>Uses AI tools actively in daily work.</li><li>A stable work history.</li></ul><p><strong>Compensation:</strong> $140K – $200K base (up to $220K at manager level) plus equity and a sign-on bonus.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-valon-deployment-strategist.html">https://uhirable.com/job-valon-deployment-strategist.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$140K – $200K]]></salary>
+    <company><![CDATA[Valon]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="gc-ai-solutions-advisor">
+    <link><![CDATA[https://uhirable.com/job-gc-ai-solutions-advisor.html]]></link>
+    <name><![CDATA[Solutions Advisor]]></name>
+    <region><![CDATA[Remote (US or Canada)]]></region>
+    <description><![CDATA[<p>GC AI is one of the fastest-growing legal AI companies, building a platform for in-house legal teams. This post-sale role sits between legal expertise, legal operations and customer success, and includes teaching courses and speaking at conferences through GC AI Academy.</p><p><strong>Who can apply:</strong> Hybrid (3 days a week) if you live within 50 miles of San Mateo, Provo or New York; otherwise remote, with priority for hub cities including Toronto, Waterloo and Vancouver in Canada and major US cities. About 25% travel. The listing says it is not open to visa sponsorship.</p><p><strong>What you'll do:</strong></p><ul><li>Onboard and enable in-house legal teams after the sale.</li><li>Understand their pain points and build tailored workflows that improve legal operations.</li><li>Grow accounts by showing value and deepening relationships.</li><li>Teach courses and present at conferences.</li><li>Share customer insights with product and go-to-market teams.</li></ul><p><strong>Requirements:</strong></p><ul><li>4+ years in legal operations, legal consulting (for example at a Big Four legal group) or legal AI. No law degree required.</li><li>Strong understanding of how in-house legal teams work.</li><li>Excellent presenting and relationship skills, and real enthusiasm for AI tools.</li></ul><p><strong>Compensation:</strong> $150K – $200K base plus a 20% bonus (OTE $180K – $240K) and stock options.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-gc-ai-solutions-advisor.html">https://uhirable.com/job-gc-ai-solutions-advisor.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$150K – $200K]]></salary>
+    <company><![CDATA[GC AI]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="onegc-legal-engineer">
+    <link><![CDATA[https://uhirable.com/job-onegc-legal-engineer.html]]></link>
+    <name><![CDATA[Legal Engineer]]></name>
+    <region><![CDATA[San Francisco, CA]]></region>
+    <description><![CDATA[<p>OneGC combines Big Law-trained attorneys, AI and purpose-built software to give startups a full in-house legal function for a flat monthly fee. It is backed by Tusk Ventures and Andreessen Horowitz. You don't need to be a hardcore engineer: you build and refine legal workflows with tools like Claude Code and MCP.</p><p><strong>Who can apply:</strong> 5 days a week in the Financial District, San Francisco. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Own client onboarding, turning each customer's needs into custom legal workflows.</li><li>Check AI-flagged legal issues for accuracy across client documents and filings.</li><li>Turn customer and lawyer feedback into product requirements.</li><li>Improve prompts, modules and automated workflows.</li><li>Build workflows hands-on with the platform's CLI, Claude Code and MCP server.</li></ul><p><strong>Requirements:</strong></p><ul><li>A legal background: JD, former practising attorney or meaningful legal tech experience.</li><li>3–8 years in legal practice or legal tech product roles.</li><li>Strong product sense and comfortable in an early-stage startup.</li></ul><p><strong>Compensation:</strong> $150K – $225K base plus 0.2–0.5% equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-onegc-legal-engineer.html">https://uhirable.com/job-onegc-legal-engineer.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$150K – $225K]]></salary>
+    <company><![CDATA[OneGC]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="assemble-product-manager">
+    <link><![CDATA[https://uhirable.com/job-assemble-product-manager.html]]></link>
+    <name><![CDATA[Product Manager]]></name>
+    <region><![CDATA[New York, NY]]></region>
+    <description><![CDATA[<p>Assemble is an AI-forward SaaS company for healthcare leaders, especially nurse managers who often have 50–150 direct reports. It replaces sticky notes, spreadsheets and chat threads with one system of work that integrates with EHR and HR systems. It is a seed-stage company about to raise its Series A.</p><p><strong>Who can apply:</strong> Hybrid in New York, in the office Tuesday to Thursday. Relocation support available. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Turn the CEO and co-founder/CNO's vision into a roadmap and shipped features.</li><li>Write detailed specs for AI-driven development and weigh MVP scope against tech debt.</li><li>Talk with nurse leaders, users and health system buyers.</li><li>Build KPI dashboards tied to business outcomes.</li><li>Own the whole platform end to end.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–5 years in product, including at an early-stage startup.</li><li>Uses AI tools daily and can prototype with tools like Claude Code, Cursor or v0.</li><li>Technically fluent and focused on outcomes, with B2B workflow experience.</li></ul><p><strong>Compensation:</strong> $145K – $190K base plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-assemble-product-manager.html">https://uhirable.com/job-assemble-product-manager.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$145K – $190K]]></salary>
+    <company><![CDATA[Assemble]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="altimate-ai-technical-product-manager">
+    <link><![CDATA[https://uhirable.com/job-altimate-ai-technical-product-manager.html]]></link>
+    <name><![CDATA[Technical Product Manager]]></name>
+    <region><![CDATA[Sunnyvale, CA]]></region>
+    <description><![CDATA[<p>Altimate AI builds agentic AI for data teams. Its DataPilot product and VS Code extension are used across 50+ countries, Fortune 1000 companies are paying customers and hundreds of enterprises use the free version. You work directly with the founders on product, engineering and go-to-market.</p><p><strong>Who can apply:</strong> Hybrid in Sunnyvale, CA. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Define product strategy and roadmap by working closely with customers.</li><li>Design native GenAI user experiences with UX designers.</li><li>Build new functionality with the engineering team.</li><li>Support sales during pre-sales and post-sales for key enterprise customers.</li><li>Work with marketing on messaging, positioning and pricing.</li></ul><p><strong>Requirements:</strong></p><ul><li>3+ years as a product manager.</li><li>Knowledge of the modern data stack.</li></ul><p><strong>Compensation:</strong> $150K – $250K plus competitive equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-altimate-ai-technical-product-manager.html">https://uhirable.com/job-altimate-ai-technical-product-manager.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$150K – $250K]]></salary>
+    <company><![CDATA[Altimate AI]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="jampack-ai-founding-product-engineer">
+    <link><![CDATA[https://uhirable.com/job-jampack-ai-founding-product-engineer.html]]></link>
+    <name><![CDATA[Founding Product Engineer]]></name>
+    <region><![CDATA[New York, NY]]></region>
+    <description><![CDATA[<p>Jampack AI automates the wholesale order-to-cash process for fast-growing consumer brands, from purchase orders to freight to invoicing and payments. It raised a $3.2M seed round led by Maveron. This founding role is for a hybrid designer-engineer who designs and ships the interfaces where people work alongside AI agents.</p><p><strong>Who can apply:</strong> On-site in New York City 5 days a week (9am–6pm). No relocation support. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Own the user experience from first sketch to production frontend code.</li><li>Turn complex wholesale operations into calm, fast interfaces.</li><li>Work with the CEO and CTO on how users interact with AI agents.</li><li>Build reusable components and a design system.</li><li>Talk directly with brand customers to validate design decisions.</li></ul><p><strong>Requirements:</strong></p><ul><li>2–8 years as a product engineer or hybrid designer-engineer who has taken products from zero to one.</li><li>Tech: React, TypeScript, Next.js, Tailwind and Figma.</li><li>B2B SaaS or AI product experience is a plus.</li></ul><p><strong>Compensation:</strong> $160K – $220K base plus meaningful founding equity.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-jampack-ai-founding-product-engineer.html">https://uhirable.com/job-jampack-ai-founding-product-engineer.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$160K – $220K]]></salary>
+    <company><![CDATA[Jampack AI]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
+  <job id="nimbus-health-outpatient-pulmonary-physician">
+    <link><![CDATA[https://uhirable.com/job-nimbus-health-outpatient-pulmonary-physician.html]]></link>
+    <name><![CDATA[Outpatient Pulmonary Physician]]></name>
+    <region><![CDATA[Denton, TX / Sierra Vista, AZ / Macon, GA]]></region>
+    <description><![CDATA[<p>Nimbus Health's mission is to deliver the best lung care in America through outpatient pulmonary clinics. In Denton you take over an established practice of about 3,000 patients; Sierra Vista is a new clinic in an area with no other pulmonologists; Macon is an established clinic with senior physicians nearby. Outside Sierra Vista there is no ICU or inpatient work.</p><p><strong>Who can apply:</strong> On-site at one of three clinics: Denton, Texas (Dallas–Fort Worth), Sierra Vista, Arizona or Macon, Georgia. You must live locally or relocate. Flexible schedules may be considered. Open to J-1 visas but not H-1B.</p><p><strong>What you'll do:</strong></p><ul><li>Provide outpatient pulmonary care, seeing at least 20 patients a day.</li><li>Supervise up to 2 advanced practice providers and support staff.</li><li>Take part in clinical trials and virtual care programmes.</li><li>Build relationships with local primary care providers.</li></ul><p><strong>Requirements:</strong></p><ul><li>Board-certified pulmonologist with 2+ years of outpatient-focused experience.</li><li>Sleep medicine certification is a plus.</li><li>Entrepreneurial and ready to run a practice.</li></ul><p><strong>Compensation:</strong> Production-based pay: about 45–50% of revenue from care you provide, plus bonuses from clinical trials, virtual programmes and supervised APPs. Expected full-time earnings are about $400K – $500K. New clinics offer a guaranteed first-year base while patient volume builds.</p><p>Apply via U Hirable: <a href="https://uhirable.com/job-nimbus-health-outpatient-pulmonary-physician.html">https://uhirable.com/job-nimbus-health-outpatient-pulmonary-physician.html</a></p>]]></description>
+    <pubdate>01.12.2026</pubdate>
+    <updated>01.12.2026</updated>
+    <salary><![CDATA[$400K – $500K]]></salary>
+    <company><![CDATA[Nimbus Health]]></company>
+    <expire>30.01.2027</expire>
+    <jobtype>full-time</jobtype>
+  </job>
   <job id="hightouch-software-engineer-distributed-systems-core">
     <link><![CDATA[https://uhirable.com/job-hightouch-software-engineer-distributed-systems-core.html]]></link>
     <name><![CDATA[Software Engineer, Distributed Systems (Core)]]></name>

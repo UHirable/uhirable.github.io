@@ -22,6 +22,554 @@ const ABOUT = "EliseAI builds agentic AI for housing and healthcare: $250M Serie
 
 const JOBS = [
   {
+    id: "tabs-staff-infrastructure-engineer",
+    page: "job-tabs-staff-infrastructure-engineer.html",
+    title: "Staff Infrastructure Engineer",
+    company: "Tabs",
+    industry: "AI Revenue Platform for Finance Teams",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$230K – $280K", "New York", "Visa transfers accepted"],
+    brief: "Be Tabs' first dedicated infrastructure engineer and take its AWS platform from good to great as it grows 2–3x.",
+    eligibility: "On-site in SoHo, New York, 5 days a week (4 days possible). Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Tabs is an AI-native revenue platform that automates billing, collections, revenue recognition and reporting for finance teams, used by companies like Cursor and Statsig. Founded in 2023, it has raised over $91M. It serves about 500 customers and processes roughly 1 billion invoice items a month.",
+    responsibilities: [
+      "Build out security infrastructure in your first 90 days to support enterprise and compliance-heavy customers.",
+      "Redesign the AWS, Kubernetes and Terraform architecture for 2–3x growth, including moving off ECS/Fargate.",
+      "Own reliability and observability: SLOs, alerting, incident response and postmortems.",
+      "Write production code and automation that removes manual work.",
+      "Set infrastructure direction with the VP of Engineering and the platform team."
+    ],
+    requirements: [
+      "8+ years of experience (6+ at top-tier companies) with a software engineering background.",
+      "Hands-on production experience with Terraform and Kubernetes; AWS strongly preferred.",
+      "Has scaled infrastructure at a high-calibre Series A–C startup."
+    ],
+    compensation: "$230K – $280K base plus equity, fully covered healthcare premiums, unlimited PTO and a 401(k)."
+  },
+  {
+    id: "rowspace-infrastructure-engineer",
+    page: "job-rowspace-infrastructure-engineer.html",
+    title: "Infrastructure Engineer",
+    company: "Rowspace",
+    industry: "AI Data Platform for Investors",
+    countries: ["United States"],
+    location: "San Francisco or New York",
+    tags: ["On-site", "Full-time", "$150K – $300K", "SF or New York", "Visa sponsorship"],
+    brief: "Build the secure infrastructure behind an AI platform that unlocks investment firms' institutional knowledge.",
+    eligibility: "5 days a week in the San Francisco or New York office. Visa sponsorship and transfers are available.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Rowspace builds an enterprise AI platform that helps investment firms use the knowledge locked in their memos, models, committee notes, emails and deal history. The data is highly sensitive, so the platform runs under strict security and compliance requirements, including private-cloud deployments.",
+    responsibilities: [
+      "Design scalable infrastructure for an AI knowledge engine processing financial data.",
+      "Build security-first architecture for private cloud (bring-your-own-cloud) deployments.",
+      "Build data pipelines from sources like CapIQ and SharePoint.",
+      "Set up monitoring, access controls and audit trails.",
+      "Optimise infrastructure for LLM inference and agent workloads, and own CI/CD and infrastructure as code."
+    ],
+    requirements: [
+      "5+ years in infrastructure or platform engineering (3–5 years considered with an elite startup and a top CS degree).",
+      "Strong AWS, GCP or Azure skills with Kubernetes.",
+      "Security-minded, with data governance experience in regulated industries.",
+      "Experience with Datadog and AI platforms like SageMaker or Bedrock is a plus."
+    ],
+    compensation: "$150K – $300K plus competitive equity."
+  },
+  {
+    id: "poetic-forward-deployed-strategist",
+    page: "job-poetic-forward-deployed-strategist.html",
+    title: "Forward Deployed Strategist",
+    company: "Poetic",
+    industry: "Enterprise AI Automation",
+    countries: ["United States"],
+    location: "San Francisco or New York",
+    tags: ["On-site", "Full-time", "$160K – $250K", "SF or New York"],
+    brief: "Own Poetic's most strategic enterprise deployments, from selling pilots to Fortune 500 executives to scaling them globally.",
+    eligibility: "Fully on-site in San Francisco or New York City; you must live in or relocate to one of them.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Poetic builds AI automation for some of the world's largest companies. Forward Deployed Strategists sit between strategy, relationship management and delivery: they take warm leads from the CEO, sell large pilots and lead the teams that roll them out.",
+    responsibilities: [
+      "Sell 7–8 figure pilots to Fortune 500 executives and own the commercial relationship.",
+      "Scope deployments by understanding customer processes and setting clear success metrics.",
+      "Lead cross-functional teams, including forward deployed engineers, from pilot to production.",
+      "Manage change and keep executives aligned.",
+      "Grow accounts from pilot to global scale."
+    ],
+    requirements: [
+      "3+ years at a top consulting firm (or 4+ at tier 2), or enterprise sales into the Fortune 500, or a forward-deployed role at a company like Palantir.",
+      "Has directly owned enterprise client relationships and closed complex deals.",
+      "Strong project delivery skills."
+    ],
+    compensation: "$160K – $250K base plus competitive equity."
+  },
+  {
+    id: "tessera-labs-ai-infrastructure-engineer",
+    page: "job-tessera-labs-ai-infrastructure-engineer.html",
+    title: "AI Infrastructure Engineer",
+    company: "Tessera Labs",
+    industry: "Enterprise AI Agents",
+    countries: ["United States"],
+    location: "Remote (US time zones)",
+    tags: ["Remote", "Full-time", "$230K – $275K", "Remote US", "Visa transfers accepted"],
+    brief: "Design and own the multi-cloud infrastructure that runs Tessera's AI agents in enterprise customer environments.",
+    eligibility: "Fully remote within US time zones, with a preference for Pacific Time. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Tessera Labs runs AI agent systems inside enterprise customers' own cloud environments under strict security and compliance rules. The AI Infrastructure team builds portable infrastructure (Kubernetes, networking and automation) so the product behaves the same on any cloud provider.",
+    responsibilities: [
+      "Design, build and maintain production AI agent infrastructure.",
+      "Own the Azure or Oracle Cloud version of the platform and support GCP and AWS.",
+      "Deploy and run applications with Kubernetes and Terraform.",
+      "Build CI/CD pipelines and a reusable automation framework.",
+      "Improve observability, security and reliability, and automate recurring work."
+    ],
+    requirements: [
+      "10–15 years as a cloud infrastructure engineer.",
+      "Deep Kubernetes and Terraform experience across multiple cloud providers.",
+      "An automation-first mindset."
+    ],
+    compensation: "$230K – $275K base. No equity listed."
+  },
+  {
+    id: "lumos-senior-software-engineer-rl-environments",
+    page: "job-lumos-senior-software-engineer-rl-environments.html",
+    title: "Senior Software Engineer, RL Environments & Sandboxes",
+    company: "Lumos",
+    industry: "AI for Science & Biology",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["Hybrid", "Full-time", "$160K – $320K", "San Francisco", "Visa transfers accepted"],
+    brief: "Build the environments where AI agents learn real-world tasks, including connecting them to a real wet lab.",
+    eligibility: "Hybrid in San Francisco. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Lumos builds high-fidelity environments where frontier AI agents learn to work with software, APIs, scientific tools and lab systems. This role goes beyond simulation: you work with the wet-lab team to connect agents to physical experiments, lab robots and real biological results.",
+    responsibilities: [
+      "Build realistic, stateful RL environments for healthcare, biology and scientific software.",
+      "Build secure, reproducible sandboxes for agent-generated code and tool calls.",
+      "Connect agents to lab instruments and robotic liquid handlers.",
+      "Build agent-facing tools such as MCP servers and APIs.",
+      "Create tasks with programmatic verifiers and scale parallel rollouts."
+    ],
+    requirements: [
+      "2+ years as an ML, data, backend or software engineer (shorter is fine if you have built RL environments intensively).",
+      "Excited to work where software, AI and the physical world meet."
+    ],
+    compensation: "$160K – $320K plus competitive equity."
+  },
+  {
+    id: "glasslake-senior-ai-engineer-testing",
+    page: "job-glasslake-senior-ai-engineer-testing.html",
+    title: "Senior AI Engineer, Testing",
+    company: "Glasslake",
+    industry: "Agentic Platform for SAP Projects",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["Hybrid", "Full-time", "$225K – $300K", "San Francisco", "US citizens / Green Card"],
+    brief: "Make AI agents reliable at testing business processes inside real SAP systems.",
+    eligibility: "In the San Francisco office 4 days a week, with no flexibility on office days. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Glasslake is an agentic delivery platform for ERP and SAP projects, already used by major SAP integrators including KPMG, NTT Data and delaware Consulting. Founded in 2025, it reached more than $3M ARR within 11 months. Its agents plan, run and validate tests inside customers' SAP systems, work that used to take teams of consultants weeks.",
+    responsibilities: [
+      "Turn observed agent behaviour into clear problem statements backed by experiments.",
+      "Set the metrics, benchmarks and evals for agent performance.",
+      "Design and ship agent and LLM features end to end.",
+      "Watch production performance and keep improving it.",
+      "Work with SAP experts and review code and designs."
+    ],
+    requirements: [
+      "5–12 years as a software or AI engineer.",
+      "Tech stack: Python, SQL, TypeScript, AWS or GCP."
+    ],
+    compensation: "$225K – $300K plus competitive equity."
+  },
+  {
+    id: "bland-software-engineer-full-stack-agentic-ai",
+    page: "job-bland-software-engineer-full-stack-agentic-ai.html",
+    title: "Software Engineer, Full Stack (Agentic AI)",
+    company: "Bland",
+    industry: "AI Phone Agents",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["On-site", "Full-time", "$170K – $220K", "San Francisco", "US citizens / Green Card"],
+    brief: "Build the AI phone agents that are replacing how people call businesses.",
+    eligibility: "5 days a week at Levi's Plaza, San Francisco; relocation available. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Bland helps enterprises run AI phone agents at scale. Based in San Francisco and founded in 2023, it has raised over $100M from investors including Emergence Capital, Scale Venture Partners, YC and the founders of Twilio and ElevenLabs. Engineers work on the core agent (how it reasons, speaks, waits and handles interruptions) and on the tools customers use to shape and test agents.",
+    responsibilities: [
+      "Work on the core agent and how new speech and language models reach live calls.",
+      "Build tools customers use to design, test and understand agents.",
+      "Help build self-improving agents that review their own calls and fix issues.",
+      "Own projects end to end from your first week."
+    ],
+    requirements: [
+      "3–8 years as a full-stack engineer, with production LLM and agent experience.",
+      "Experience with real-time or latency-sensitive systems.",
+      "Tech stack: TypeScript, React, Node, PostgreSQL, Temporal, Kubernetes and AWS.",
+      "Uses AI coding tools daily."
+    ],
+    compensation: "$170K – $220K based on experience, plus competitive equity."
+  },
+  {
+    id: "granola-enterprise-account-executive",
+    page: "job-granola-enterprise-account-executive.html",
+    title: "Enterprise Account Executive",
+    company: "Granola",
+    industry: "AI Meeting Notes & Team Workspace",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["On-site", "Full-time", "$150K – $165K", "San Francisco", "OTE $300K – $330K", "US citizens / Green Card"],
+    brief: "Turn Granola's organic adoption inside big companies into paid enterprise deals, and help build its new San Francisco office.",
+    eligibility: "5 days a week in the SoMa office in San Francisco (3 days if your commute is over an hour each way). No relocation support. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Granola started as an AI notepad for back-to-back meetings and is now a shared team workspace used at fast-growing companies and enterprises like DoorDash, Gusto and Salesforce. It is designed and built in London, has about 90 employees and has raised around $192M from investors including Spark Capital and Lightspeed. The San Francisco office is its North American sales hub.",
+    responsibilities: [
+      "Work the highest-potential prospects and own the sales cycle from discovery to close.",
+      "Handle security reviews, procurement and legal.",
+      "Convert highly engaged free users into paid accounts.",
+      "Help build the sales playbook and the SF office culture."
+    ],
+    requirements: [
+      "5+ years as an Enterprise Account Executive at SaaS startups."
+    ],
+    compensation: "$150K – $165K base, OTE $300K – $330K (50/50), plus competitive equity and benefits."
+  },
+  {
+    id: "rox-strategic-account-executive-sf",
+    page: "job-rox-strategic-account-executive-sf.html",
+    title: "Strategic Account Executive",
+    company: "Rox",
+    industry: "AI Revenue Agents",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["On-site", "Full-time", "$150K – $200K", "San Francisco", "OTE $300K – $400K", "US citizens / Green Card"],
+    brief: "Sell Rox's AI revenue agents to C-level leaders at fast-growing startups and large enterprises.",
+    eligibility: "On-site 5 days a week in San Francisco; candidates already in the Bay Area preferred. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Rox is a Series B startup building AI revenue agents that compete with Salesforce in the enterprise. It grew from 15 to 110+ people in about a year and has raised $150M. The company runs with no managers, only players and player-coaches, and launched its enterprise AI product in 12 months.",
+    responsibilities: [
+      "Own the full sales cycle from qualification to close.",
+      "Learn each prospect's revenue workflows and build tailored demos and value stories.",
+      "Work with product and solutions teams on the roadmap and integrations.",
+      "Help shape Rox's go-to-market process and playbooks."
+    ],
+    requirements: [
+      "8–15 years in sales, including 3+ years closing enterprise or strategic deals.",
+      "Comfortable selling without a playbook, from first principles."
+    ],
+    compensation: "OTE $300K – $400K (base plus commission) with a ramped quota, plus competitive equity."
+  },
+  {
+    id: "dealops-founding-account-executive",
+    page: "job-dealops-founding-account-executive.html",
+    title: "Founding Account Executive",
+    company: "Dealops",
+    industry: "AI Pricing & Quoting (CPQ)",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["On-site", "Full-time", "$125K – $140K", "San Francisco", "OTE $250K – $280K", "Visa transfers accepted"],
+    brief: "Be the first sales hire at Dealops and build its go-to-market playbook with the CEO.",
+    eligibility: "In person 5 days a week in the Financial District, San Francisco. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Dealops builds an agentic CPQ (configure, price, quote) platform for usage-based pricing at AI companies. Teams at LangChain, Plaid, Airwallex and Clay use it. It was built by ex-Stripe operators and is backed by Pear VC and General Catalyst, with $7M raised and about 10 people.",
+    responsibilities: [
+      "Own the full sales cycle: source, qualify, run discovery, negotiate and close.",
+      "Build pipeline with outbound experiments and weekly messaging changes.",
+      "Win deals with buying committees across RevOps, Finance, Sales, Legal and Security.",
+      "Define the ICP, talk track, qualification and deal process.",
+      "Feed market insights into the product roadmap."
+    ],
+    requirements: [
+      "3–5 years as a quota-carrying AE at a fast-growing B2B SaaS or AI startup."
+    ],
+    compensation: "$125K – $140K base, OTE $250K – $280K (50/50), plus competitive equity."
+  },
+  {
+    id: "infinite-founding-gtm-lead",
+    page: "job-infinite-founding-gtm-lead.html",
+    title: "Founding GTM Lead",
+    company: "Infinite",
+    industry: "Stablecoin Payments Infrastructure",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["Hybrid", "Full-time", "$170K – $200K", "San Francisco", "OTE $245K – $285K", "US citizens / Green Card"],
+    brief: "Own revenue end to end at a stablecoin payments startup, from closing enterprise deals to getting customers live.",
+    eligibility: "Hybrid in San Francisco, ideally at least 3 days a week in the office, with travel to conferences and customers about once a month. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Infinite builds stablecoin payments and FX infrastructure for cross-border payment companies, neobanks and fintech platforms. As the first GTM hire, you work alongside the founders, build the outbound engine and own the path from signed contract to live payment volume.",
+    responsibilities: [
+      "Source, qualify, demo, negotiate and close enterprise B2B contracts across payment companies, neobanks, fintechs and stablecoin firms.",
+      "Own activation: contract, technical integration, compliance onboarding and ramp to live volume.",
+      "Build the outbound engine with tools like Clay and Attio, and set up the CRM and reporting.",
+      "Build the pricing playbook (transfer fees, FX spread, platform fees) and lead negotiations.",
+      "Later, build a product-led growth funnel and hire the first SDR and account manager."
+    ],
+    requirements: [
+      "3–7 years as a founding GTM lead or enterprise AE.",
+      "Payments, fintech or stablecoin experience is a strong plus."
+    ],
+    compensation: "$170K – $200K base, OTE $245K – $285K, plus competitive equity."
+  },
+  {
+    id: "david-ai-deployment-strategist",
+    page: "job-david-ai-deployment-strategist.html",
+    title: "Deployment Strategist",
+    company: "David AI",
+    industry: "Audio Data for AI Labs",
+    countries: ["United States"],
+    location: "San Francisco or New York",
+    tags: ["On-site", "Full-time", "$145K – $175K", "SF or New York", "Visa transfers accepted"],
+    brief: "Grow David AI's partnerships with the world's leading AI labs and big tech companies as the company scales to 100 people.",
+    eligibility: "5 days a week in the San Francisco (preferred) or New York office. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "David AI is the first audio data research company, building high-quality speech and audio training datasets for AI. Founded in 2024 by former Scale AI engineers and operators, it already counts most big tech companies and leading AI labs as customers and recently raised a $50M Series B from Meritech, NVIDIA, Amplify Partners and First Round.",
+    responsibilities: [
+      "Take over existing accounts with top AI labs, keep them healthy and grow them.",
+      "Find and close expansion deals and bring in new customers.",
+      "Become an expert in audio, voice and human/AI training data and advise customer researchers.",
+      "Turn customer goals into plans with the research and operations teams."
+    ],
+    requirements: [
+      "4+ years in deployment strategy, top-tier consulting or a similar customer-facing role at a data or AI company (fewer years can work with relevant audio or human-data experience).",
+      "Strong relationship skills with technical teams and executives.",
+      "Technical curiosity; SQL and Python are a plus."
+    ],
+    compensation: "$145K – $175K base plus competitive equity."
+  },
+  {
+    id: "squad-health-operations-associate",
+    page: "job-squad-health-operations-associate.html",
+    title: "Operations Associate",
+    company: "Squad Health",
+    industry: "AI for Specialty Medication Access",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$80K – $100K", "New York", "Early career", "US citizens / Green Card"],
+    brief: "An early-career role owning real cross-functional projects at a fast-growing AI health startup.",
+    eligibility: "5 days a week in the Flatiron office in New York City. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Squad Health's AI platform helps patients get access to specialty medications by connecting providers, payers and pharmacies and automating work like prior authorisations and benefits checks. It is backed by CRV. This role suits a fast learner, such as a former consulting or banking analyst or a startup operations associate, who wants to own outcomes.",
+    responsibilities: [
+      "Own cross-functional projects from problem definition to measured results.",
+      "Find operational bottlenecks and redesign workflows, including with the offshore operations team.",
+      "Work with Operations, Product and Engineering on automation.",
+      "Build the metrics, dashboards, models and memos leadership uses.",
+      "Support business planning, research and go-to-market projects."
+    ],
+    requirements: [
+      "0–2 years of strategy and operations work at a fast-growing startup, or a strong university background.",
+      "Curious, humble and comfortable with pushback."
+    ],
+    compensation: "$80K – $100K base (up to $120K for exceptional candidates with 1.5–2 years' experience), plus equity, fully paid health benefits and unlimited PTO."
+  },
+  {
+    id: "valon-deployment-strategist",
+    page: "job-valon-deployment-strategist.html",
+    title: "Deployment Strategist",
+    company: "Valon",
+    industry: "AI for Mortgage Servicing",
+    countries: ["United States"],
+    location: "New York or San Francisco",
+    tags: ["Hybrid", "Full-time", "$140K – $200K", "NY or SF", "Visa transfers accepted"],
+    brief: "Own live enterprise rollouts of ValonOS, the AI operating system for mortgage servicing, at the country's largest servicers.",
+    eligibility: "Hybrid, 3–4 days a week in Union Square, New York or SoMa, San Francisco. About 10% domestic travel. Open to visa transfers; at least 3 years of US work experience required.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Valon builds ValonOS, an AI-native operating system for mortgage servicing, the core infrastructure behind US home loans. Deployment Strategists move from making recommendations to owning outcomes: they learn how a client operates, configure the platform, drive adoption and deliver measurable results.",
+    responsibilities: [
+      "Own enterprise deployments from understanding client operations to measurable results.",
+      "Spend time on-site with customers studying workflows and data.",
+      "Work with engineering and product to turn legacy workflows into scalable software.",
+      "Make decisions with incomplete information.",
+      "Build playbooks and tools for faster future rollouts."
+    ],
+    requirements: [
+      "3–6 years in top-tier consulting, investment banking, PE or hedge funds, or a high-growth startup (6–8 years for the manager level).",
+      "Strong academic background.",
+      "Uses AI tools actively in daily work.",
+      "A stable work history."
+    ],
+    compensation: "$140K – $200K base (up to $220K at manager level) plus equity and a sign-on bonus."
+  },
+  {
+    id: "gc-ai-solutions-advisor",
+    page: "job-gc-ai-solutions-advisor.html",
+    title: "Solutions Advisor",
+    company: "GC AI",
+    industry: "Legal AI for In-House Teams",
+    countries: ["United States", "Canada"],
+    location: "Remote (US or Canada)",
+    tags: ["Remote", "Full-time", "$150K – $200K", "US or Canada", "No law degree needed", "US citizens / Green Card"],
+    brief: "Help in-house legal teams get the most out of GC AI's legal AI platform after they buy it.",
+    eligibility: "Hybrid (3 days a week) if you live within 50 miles of San Mateo, Provo or New York; otherwise remote, with priority for hub cities including Toronto, Waterloo and Vancouver in Canada and major US cities. About 25% travel. The listing says it is not open to visa sponsorship.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "GC AI is one of the fastest-growing legal AI companies, building a platform for in-house legal teams. This post-sale role sits between legal expertise, legal operations and customer success, and includes teaching courses and speaking at conferences through GC AI Academy.",
+    responsibilities: [
+      "Onboard and enable in-house legal teams after the sale.",
+      "Understand their pain points and build tailored workflows that improve legal operations.",
+      "Grow accounts by showing value and deepening relationships.",
+      "Teach courses and present at conferences.",
+      "Share customer insights with product and go-to-market teams."
+    ],
+    requirements: [
+      "4+ years in legal operations, legal consulting (for example at a Big Four legal group) or legal AI. No law degree required.",
+      "Strong understanding of how in-house legal teams work.",
+      "Excellent presenting and relationship skills, and real enthusiasm for AI tools."
+    ],
+    compensation: "$150K – $200K base plus a 20% bonus (OTE $180K – $240K) and stock options."
+  },
+  {
+    id: "onegc-legal-engineer",
+    page: "job-onegc-legal-engineer.html",
+    title: "Legal Engineer",
+    company: "OneGC",
+    industry: "Legal Services for Startups (AI)",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["On-site", "Full-time", "$150K – $225K", "San Francisco", "Legal background", "US citizens / Green Card"],
+    brief: "Bridge lawyers, customers and product at a startup running startup legal work on autopilot with AI.",
+    eligibility: "5 days a week in the Financial District, San Francisco. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "OneGC combines Big Law-trained attorneys, AI and purpose-built software to give startups a full in-house legal function for a flat monthly fee. It is backed by Tusk Ventures and Andreessen Horowitz. You don't need to be a hardcore engineer: you build and refine legal workflows with tools like Claude Code and MCP.",
+    responsibilities: [
+      "Own client onboarding, turning each customer's needs into custom legal workflows.",
+      "Check AI-flagged legal issues for accuracy across client documents and filings.",
+      "Turn customer and lawyer feedback into product requirements.",
+      "Improve prompts, modules and automated workflows.",
+      "Build workflows hands-on with the platform's CLI, Claude Code and MCP server."
+    ],
+    requirements: [
+      "A legal background: JD, former practising attorney or meaningful legal tech experience.",
+      "3–8 years in legal practice or legal tech product roles.",
+      "Strong product sense and comfortable in an early-stage startup."
+    ],
+    compensation: "$150K – $225K base plus 0.2–0.5% equity."
+  },
+  {
+    id: "assemble-product-manager",
+    page: "job-assemble-product-manager.html",
+    title: "Product Manager",
+    company: "Assemble",
+    industry: "AI Software for Healthcare Teams",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["Hybrid", "Full-time", "$145K – $190K", "New York", "US citizens / Green Card"],
+    brief: "Turn the founders' vision into product at a startup replacing nurse managers' paper and spreadsheet workflows with one AI system.",
+    eligibility: "Hybrid in New York, in the office Tuesday to Thursday. Relocation support available. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Assemble is an AI-forward SaaS company for healthcare leaders, especially nurse managers who often have 50–150 direct reports. It replaces sticky notes, spreadsheets and chat threads with one system of work that integrates with EHR and HR systems. It is a seed-stage company about to raise its Series A.",
+    responsibilities: [
+      "Turn the CEO and co-founder/CNO's vision into a roadmap and shipped features.",
+      "Write detailed specs for AI-driven development and weigh MVP scope against tech debt.",
+      "Talk with nurse leaders, users and health system buyers.",
+      "Build KPI dashboards tied to business outcomes.",
+      "Own the whole platform end to end."
+    ],
+    requirements: [
+      "3–5 years in product, including at an early-stage startup.",
+      "Uses AI tools daily and can prototype with tools like Claude Code, Cursor or v0.",
+      "Technically fluent and focused on outcomes, with B2B workflow experience."
+    ],
+    compensation: "$145K – $190K base plus competitive equity."
+  },
+  {
+    id: "altimate-ai-technical-product-manager",
+    page: "job-altimate-ai-technical-product-manager.html",
+    title: "Technical Product Manager",
+    company: "Altimate AI",
+    industry: "AI Agents for Data Teams",
+    countries: ["United States"],
+    location: "Sunnyvale, CA",
+    tags: ["Hybrid", "Full-time", "$150K – $250K", "Sunnyvale", "Visa transfers accepted"],
+    brief: "Shape the next generation of Altimate's AI 'DataMates' that work alongside data teams inside the tools they already use.",
+    eligibility: "Hybrid in Sunnyvale, CA. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Altimate AI builds agentic AI for data teams. Its DataPilot product and VS Code extension are used across 50+ countries, Fortune 1000 companies are paying customers and hundreds of enterprises use the free version. You work directly with the founders on product, engineering and go-to-market.",
+    responsibilities: [
+      "Define product strategy and roadmap by working closely with customers.",
+      "Design native GenAI user experiences with UX designers.",
+      "Build new functionality with the engineering team.",
+      "Support sales during pre-sales and post-sales for key enterprise customers.",
+      "Work with marketing on messaging, positioning and pricing."
+    ],
+    requirements: [
+      "3+ years as a product manager.",
+      "Knowledge of the modern data stack."
+    ],
+    compensation: "$150K – $250K plus competitive equity."
+  },
+  {
+    id: "jampack-ai-founding-product-engineer",
+    page: "job-jampack-ai-founding-product-engineer.html",
+    title: "Founding Product Engineer",
+    company: "Jampack AI",
+    industry: "AI for Wholesale (CPG Brands)",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$160K – $220K", "New York", "Visa transfers accepted"],
+    brief: "Own the entire user experience of an AI platform that runs wholesale operations for brands like Fishwife, Ghia and Sanzo.",
+    eligibility: "On-site in New York City 5 days a week (9am–6pm). No relocation support. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Jampack AI automates the wholesale order-to-cash process for fast-growing consumer brands, from purchase orders to freight to invoicing and payments. It raised a $3.2M seed round led by Maveron. This founding role is for a hybrid designer-engineer who designs and ships the interfaces where people work alongside AI agents.",
+    responsibilities: [
+      "Own the user experience from first sketch to production frontend code.",
+      "Turn complex wholesale operations into calm, fast interfaces.",
+      "Work with the CEO and CTO on how users interact with AI agents.",
+      "Build reusable components and a design system.",
+      "Talk directly with brand customers to validate design decisions."
+    ],
+    requirements: [
+      "2–8 years as a product engineer or hybrid designer-engineer who has taken products from zero to one.",
+      "Tech: React, TypeScript, Next.js, Tailwind and Figma.",
+      "B2B SaaS or AI product experience is a plus."
+    ],
+    compensation: "$160K – $220K base plus meaningful founding equity."
+  },
+  {
+    id: "nimbus-health-outpatient-pulmonary-physician",
+    page: "job-nimbus-health-outpatient-pulmonary-physician.html",
+    title: "Outpatient Pulmonary Physician",
+    company: "Nimbus Health",
+    industry: "Pulmonary Care Clinics",
+    countries: ["United States"],
+    location: "Denton, TX / Sierra Vista, AZ / Macon, GA",
+    tags: ["On-site", "Full-time", "$400K – $500K", "Board-certified", "J-1 visas"],
+    brief: "Run your own outpatient pulmonary practice, with earnings based on the care you provide.",
+    eligibility: "On-site at one of three clinics: Denton, Texas (Dallas–Fort Worth), Sierra Vista, Arizona or Macon, Georgia. You must live locally or relocate. Flexible schedules may be considered. Open to J-1 visas but not H-1B.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Nimbus Health's mission is to deliver the best lung care in America through outpatient pulmonary clinics. In Denton you take over an established practice of about 3,000 patients; Sierra Vista is a new clinic in an area with no other pulmonologists; Macon is an established clinic with senior physicians nearby. Outside Sierra Vista there is no ICU or inpatient work.",
+    responsibilities: [
+      "Provide outpatient pulmonary care, seeing at least 20 patients a day.",
+      "Supervise up to 2 advanced practice providers and support staff.",
+      "Take part in clinical trials and virtual care programmes.",
+      "Build relationships with local primary care providers."
+    ],
+    requirements: [
+      "Board-certified pulmonologist with 2+ years of outpatient-focused experience.",
+      "Sleep medicine certification is a plus.",
+      "Entrepreneurial and ready to run a practice."
+    ],
+    compensation: "Production-based pay: about 45–50% of revenue from care you provide, plus bonuses from clinical trials, virtual programmes and supervised APPs. Expected full-time earnings are about $400K – $500K. New clinics offer a guaranteed first-year base while patient volume builds."
+  },
+  {
     id: "hightouch-software-engineer-distributed-systems-core",
     page: "job-hightouch-software-engineer-distributed-systems-core.html",
     title: "Software Engineer, Distributed Systems (Core)",
