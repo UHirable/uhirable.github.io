@@ -22,6 +22,1115 @@ const ABOUT = "EliseAI builds agentic AI for housing and healthcare: $250M Serie
 
 const JOBS = [
   {
+    id: "hightouch-software-engineer-distributed-systems-core",
+    page: "job-hightouch-software-engineer-distributed-systems-core.html",
+    title: "Software Engineer, Distributed Systems (Core)",
+    company: "Hightouch",
+    industry: "Customer Data Platform",
+    countries: ["United States", "Canada"],
+    location: "Remote (US or Canada)",
+    tags: ["Remote", "Full-time", "$180K – $320K", "US or Canada", "Visa transfers accepted"],
+    brief: "Work on the distributed syncing engine that moves massive amounts of customer data for Hightouch's customers.",
+    eligibility: "Remote anywhere in the US or Canada (North America). Open to visa transfers, and the listing says the company can sponsor most visas.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Hightouch built the Composable Customer Data Platform, which lets companies use their own data warehouse to activate customer data for marketing and operations. Customers include Autotrader, Calendly, Cars.com, Monday.com and PetSmart. Founded in 2018, Hightouch has about 580 employees and $332M in funding from investors including Goldman Sachs, Sapphire Ventures, ICONIQ and Y Combinator. Engineers get very high ownership: you run projects end to end and work directly with customers on their hardest scaling problems.",
+    responsibilities: [
+      "Speed up the syncing process so customers can move large volumes of data to destinations like Facebook and Snapchat faster.",
+      "Help add real-time streaming syncs from sources like webhooks and queues.",
+      "Find and fix scaling and reliability bottlenecks as the company grows.",
+      "Work on the Personalization API, a low-latency caching layer serving millions of requests per second.",
+      "Extend the multi-region, multi-cloud backend to support data residency for global customers."
+    ],
+    requirements: [
+      "7+ years as a software engineer with strong distributed systems experience.",
+      "Strong skills in performance optimisation and troubleshooting.",
+      "Based in the US or Canada."
+    ],
+    compensation: "$180K – $320K plus competitive equity. Full-time, remote in the US or Canada."
+  },
+  {
+    id: "hightouch-software-engineer-customer-studio-backend",
+    page: "job-hightouch-software-engineer-customer-studio-backend.html",
+    title: "Software Engineer, Customer Studio Backend",
+    company: "Hightouch",
+    industry: "Customer Data Platform",
+    countries: ["United States", "Canada"],
+    location: "Remote (US or Canada)",
+    tags: ["Remote", "Full-time", "$180K – $320K", "US or Canada", "Visa transfers accepted"],
+    brief: "Build the backend of Customer Studio, Hightouch's no-code product that now brings in half of the company's revenue.",
+    eligibility: "Remote anywhere in the US or Canada, or from San Francisco. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Hightouch built the Composable Customer Data Platform used by companies like Autotrader, Calendly and PetSmart. Customer Studio is its second major product: a no-code suite that lets anyone activate data straight from their warehouse without writing SQL. It has grown very quickly and now accounts for about half of revenue. The team wants a product-minded backend engineer who thinks about architecture, scalability and reliability and is comfortable working with product specs.",
+    responsibilities: [
+      "Push data warehouses to their limits on speed and interactivity, through query optimisation and pre-computed state.",
+      "Help customers build segments, run experiments and track audience performance in downstream tools.",
+      "Explore real-time audience computation and syncing as warehouses adopt CDC.",
+      "Use generative AI to make acting on data easier for users."
+    ],
+    requirements: [
+      "6–15 years of experience designing and building backend systems, ideally at high-growth startups.",
+      "Strong customer and product thinking.",
+      "Based in the US or Canada."
+    ],
+    compensation: "$180K – $320K plus ISO stock options with early exercise and a 10-year post-termination exercise window. Full-time, remote in the US or Canada."
+  },
+  {
+    id: "beacon-software-forward-deployed-engineer-toronto",
+    page: "job-beacon-software-forward-deployed-engineer-toronto.html",
+    title: "Forward Deployed Engineer",
+    company: "Beacon Software",
+    industry: "Vertical Software Holding Company",
+    countries: ["Canada"],
+    location: "Toronto, Canada",
+    tags: ["Hybrid", "Full-time", "CA$180K – CA$260K", "Toronto", "Visa transfers accepted"],
+    brief: "Embed with Beacon's portfolio companies and ship agentic AI software into their live operations.",
+    eligibility: "Hybrid in Toronto: at least 3 days a week in the office (4 preferred), plus 2–3 days a week of travel to portfolio company sites. Open to visa transfers and relocation.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Beacon Software buys, builds and holds vertical market software businesses for the long term. Founded in 2024 by Nilam Ganenthiran (former President of Instacart) and Divya Gupta (former Sequoia partner), it raised a $250M Series B in November 2025 from investors including D1 Capital, General Catalyst and the Collison brothers. This is a Palantir-style forward deployed role: you build running systems, not decks, and own the outcomes end to end.",
+    responsibilities: [
+      "Embed with portfolio companies, learn how they operate and find the 2–3 workflows where agentic software helps most.",
+      "Build integrations, prompts, evals and interfaces to launch the first AI agent loop at each company.",
+      "Run and tune deployed systems after launch, then hand them over cleanly.",
+      "Act as Beacon's technical face to each company's general manager.",
+      "Turn what you learn into reusable playbooks for future deployments."
+    ],
+    requirements: [
+      "3–6 years in full-stack, customer-facing software engineering or forward deployed engineering.",
+      "Full-stack skills: TypeScript or Python backend, React frontend, SQL.",
+      "Has shipped real production LLM or agentic software with evals and outcome tracking.",
+      "Comfortable with frequent travel and working with non-technical operators."
+    ],
+    compensation: "CA$180K – CA$260K base plus competitive equity. Full-time, hybrid in Toronto."
+  },
+  {
+    id: "motion-senior-software-engineer-infrastructure",
+    page: "job-motion-senior-software-engineer-infrastructure.html",
+    title: "Senior Software Engineer (Infrastructure)",
+    company: "Motion",
+    industry: "AI Creative Strategy for Advertisers",
+    countries: ["Canada", "United States"],
+    location: "Remote (Canada, US or Europe)",
+    tags: ["Remote", "Full-time", "$250K – $325K", "Canada, US or Europe", "No visa sponsorship"],
+    brief: "Write the application code that runs Motion's always-on cloud environments behind its AI agent platform.",
+    eligibility: "Fully remote from Canada, the United States or Europe. The listing says it is not open to visa sponsorship, so you need existing work authorisation.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Motion is a creative strategy platform used by advertisers such as HexClad, Vuori and True Classic to analyse more than $11B in ad spend a year. Based in Toronto, founded in 2021, it has about 60 employees and $42M in funding. This is not a classic DevOps role: Motion wants a developer-first engineer, roughly 60% backend and 40% infrastructure, to join two engineers building persistent per-customer cloud environments at scale.",
+    responsibilities: [
+      "Write code that manages VM lifecycle, container updates, queues, observability and security for customer environments, scaling from about 500 to several thousand.",
+      "Design reliable abstractions for queues, locks and background tasks that other engineers build on.",
+      "Set infrastructure-as-code standards in Pulumi.",
+      "Work deep in Linux, containers, networking, storage and runtime debugging.",
+      "Ship weekly in a small, high-ownership team."
+    ],
+    requirements: [
+      "6–12 years of experience, including owning core infrastructure, ideally as an early startup engineer.",
+      "Tech stack: Node.js, TypeScript, Azure, Pulumi, Docker, MongoDB, Elasticsearch, Linux and Kubernetes.",
+      "Passionate about AI and comfortable in a high-bar environment."
+    ],
+    compensation: "$250K – $325K USD base plus competitive equity. The company says it will pay well above the band for the right person."
+  },
+  {
+    id: "relex-forward-deployed-engineer-montreal",
+    page: "job-relex-forward-deployed-engineer-montreal.html",
+    title: "Forward Deployed Engineer",
+    company: "RELEX Solutions",
+    industry: "Retail & Supply Chain Planning Software",
+    countries: ["Canada"],
+    location: "Montréal or Toronto, Canada",
+    tags: ["Remote", "Full-time", "CA$110K – CA$140K", "Canada work authorisation"],
+    brief: "Write production code and be the technical lead for major Canadian and US retailers on RELEX's AI retail planning team.",
+    eligibility: "Based in Montréal (Toronto possible) and authorised to work in Canada; the listing is not open to visa sponsorship. East Coast hours, with about 30% travel to customer sites across North America.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "RELEX Solutions provides an AI-native platform for retail and supply chain planning, used by companies such as AutoZone, The Home Depot, Dollar Tree, Circle K and M&S Food. Founded in 2005 in Helsinki, it has raised over $800M. This role sits in a fast-growing, startup-like unit where you spend most of your day writing code and own customer outcomes end to end.",
+    responsibilities: [
+      "Write production code (about 70% of your time): customer integrations, data pipelines and AI-driven solutions.",
+      "Be the main technical contact for 2–3 enterprise retail customers, from VP level to store operations.",
+      "Gather requirements and prototype solutions together with customers.",
+      "Own KPIs, solution performance and SLAs for live customer environments.",
+      "Travel about 30% of the time to customer sites in the US and Canada."
+    ],
+    requirements: [
+      "3–8 years of client-facing software engineering experience.",
+      "Writes production code daily; tech stack includes Go, TypeScript, React, GCP, SQL and Python.",
+      "Product mindset and strong organisation across several accounts.",
+      "Authorised to work in Canada."
+    ],
+    compensation: "CA$110K – CA$140K depending on location and experience, plus competitive equity."
+  },
+  {
+    id: "lanart-forward-deployed-software-engineer",
+    page: "job-lanart-forward-deployed-software-engineer.html",
+    title: "Forward Deployed Software Engineer",
+    company: "Lanart",
+    industry: "Textile Manufacturing",
+    countries: ["Canada"],
+    location: "Montréal, QC, Canada",
+    tags: ["On-site", "Full-time", "CA$130K – CA$200K", "Canada work authorisation"],
+    brief: "Build ERP, automation and AI agents for a fast-growing Canadian textile manufacturer, from the factory floor to the code.",
+    eligibility: "On-site 5 days a week in Montréal or Saint-Jean-sur-Richelieu, QC. Canadian work authorisation required; not open to visa sponsorship. Up to C$10,000 in relocation costs reimbursed.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Lanart is a privately owned Canadian rug and bedding manufacturer founded in 1992 near Montréal, shipping thousands of rugs a week across North America. It grew 68% year over year, and within eight months of launching bedding became Canada's largest memory-foam pillow maker. The owner believes AI and automation can make Canadian manufacturing globally competitive, and the small team works hands-on with a startup mindset.",
+    responsibilities: [
+      "Lead the ERP rollout, including hands-on factory work like mounting scanners and deploying tablets.",
+      "Build automation tools and AI agents, for example to automate order entry.",
+      "Own full-stack apps, APIs, integrations and data pipelines linking ERP, logistics, commerce and factory systems.",
+      "Work directly with factory managers and drive projects with little oversight."
+    ],
+    requirements: [
+      "2+ years of full-time software engineering with production systems you built yourself.",
+      "Strong GitHub activity (the listing asks for 500+ contributions in the last year).",
+      "Tech: Python, SQL, APIs, AWS, Git and AI/automation tools.",
+      "Canadian work authorisation."
+    ],
+    compensation: "CA$130K – CA$200K base plus variable pay tied to sales and operating profit, and competitive equity."
+  },
+  {
+    id: "aran-industries-founding-thermal-hvac-mechanical-engineer",
+    page: "job-aran-industries-founding-thermal-hvac-mechanical-engineer.html",
+    title: "Founding Member of Technical Staff, Thermal / HVAC / Mechanical Engineer",
+    company: "Aran Industries",
+    industry: "AI-Native Engineering & Construction",
+    countries: ["Canada", "United States"],
+    location: "Remote (Canada or US)",
+    tags: ["Remote", "Full-time", "$150K – $250K", "Canada or US", "H-1B transfers only"],
+    brief: "Deliver real HVAC and thermal designs for data centers while building the software that generates them automatically.",
+    eligibility: "Remote in Canada or the United States. H-1B transfers only; no new visa sponsorship.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Aran Industries is an AI-native architecture, engineering and construction firm building data centers and industrial megaprojects. It has 7 employees and $15M in funding, and aims to automate 90% of design and engineering documentation work. You don't need prior software experience: their engineers write code with AI coding agents every day. What matters is that you understand the physics and the trade-offs.",
+    responsibilities: [
+      "Deliver complete mechanical and HVAC packages: cooling loads, airflow and CFD, chilled-water and liquid-cooling designs, equipment sizing, P&IDs and 3D models.",
+      "Build a parametric engine that generates these designs for any data center site.",
+      "Automate sizing, equipment selection and thermal calculations.",
+      "Connect mechanical designs with electrical and structural systems.",
+      "Use AI coding agents like Claude Code to build the workflows."
+    ],
+    requirements: [
+      "3–15 years as a thermal, HVAC or mechanical engineer.",
+      "Strong grounding in heat transfer, fluid dynamics, thermodynamics and CFD.",
+      "Experience with liquid cooling and chilled-water systems is a plus."
+    ],
+    compensation: "$150K – $250K base plus 0.20–0.80% founding-team equity."
+  },
+  {
+    id: "publicus-senior-founding-engineer-platform-ai",
+    page: "job-publicus-senior-founding-engineer-platform-ai.html",
+    title: "Senior Founding Engineer, Platform & AI",
+    company: "Publicus",
+    industry: "GovTech / AI for Procurement",
+    countries: ["Canada"],
+    location: "Toronto, Canada",
+    tags: ["On-site", "Full-time", "CA$220K – CA$280K", "Toronto", "No visa sponsorship"],
+    brief: "Be a founding engineer at a Toronto startup building an AI platform for government procurement.",
+    eligibility: "On-site in Toronto, 5 days a week. Not open to visa sponsorship; relocation considered case by case for exceptional candidates. No travel.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Publicus builds an AI platform for government procurement: market intelligence for businesses and early warning for governments. It is an early-stage Toronto startup led by two founders, with $3M in funding. Team members work directly with the founders and own features from customer conversation to launch.",
+    responsibilities: [
+      "Design the data engine that collects and matches information from hundreds of government sources.",
+      "Scale the platform and own infrastructure and CI/CD.",
+      "Deploy into secure government environments.",
+      "Set technical standards for the growing team."
+    ],
+    requirements: [
+      "4+ years as a software or platform engineer at top tech companies or high-impact startups.",
+      "Tech stack: TypeScript, Node.js, React, PostgreSQL, MongoDB, LLM APIs, containers and infrastructure as code."
+    ],
+    compensation: "CA$220K – CA$280K base plus 0.25–0.5% equity."
+  },
+  {
+    id: "homebase-senior-product-manager-growth",
+    page: "job-homebase-senior-product-manager-growth.html",
+    title: "Senior Product Manager, Growth",
+    company: "Homebase",
+    industry: "HR & Scheduling Software for Small Business",
+    countries: ["Canada", "United States"],
+    location: "Toronto, Canada or San Francisco",
+    tags: ["Hybrid", "Full-time", "$200K – $260K", "Toronto or SF", "No visa sponsorship"],
+    brief: "Own the first 30 days of the Homebase customer journey and turn more freemium small businesses into paying customers.",
+    eligibility: "Hybrid in the Greater Toronto Area or San Francisco, in the office every Tuesday and Wednesday. Not open to visa sponsorship. Toronto pay is set in CAD.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Homebase is the all-in-one app for hourly teams: scheduling, time clocks, payroll, team messaging and HR, used by more than 100,000 small businesses. Founded in 2014, it has about 850 employees and $190M in funding. This senior PM takes over a complex, multi-user onboarding funnel and runs fast experiments.",
+    responsibilities: [
+      "Own everything after sign-up: onboarding, trial-to-paid conversion and the freemium fallback.",
+      "Dig into funnel data in Amplitude daily and ship fixes with design and engineering.",
+      "Run a fast A/B testing programme to get users to their 'aha moment' sooner.",
+      "Build segment-specific onboarding with Growth Marketing.",
+      "Set an AI-first onboarding strategy and prove the AI features work."
+    ],
+    requirements: [
+      "8+ years of experience, including 4–5+ years as a growth, onboarding or activation PM.",
+      "Has owned onboarding for a complex multi-user product end to end.",
+      "Hands-on with A/B testing and analytics tools like Amplitude, Mixpanel and Statsig."
+    ],
+    compensation: "$200K – $260K base in San Francisco (Toronto pay set in CAD) plus stock options."
+  },
+  {
+    id: "hightouch-staff-product-designer-ai-creative-tools",
+    page: "job-hightouch-staff-product-designer-ai-creative-tools.html",
+    title: "Staff Product Designer, AI Creative Tools",
+    company: "Hightouch",
+    industry: "Customer Data Platform",
+    countries: ["Canada", "United States"],
+    location: "Remote (Canada or US time zones)",
+    tags: ["Remote", "Full-time", "$210K – $270K", "Canada or US", "No visa sponsorship"],
+    brief: "Design Ad Studio, Hightouch's AI tool that helps marketers create on-brand video and image ads.",
+    eligibility: "Remote in Canada or US time zones. Not open to visa sponsorship. One or two team off-sites a year plus one company off-site.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Hightouch's Agentic Marketing Platform lets marketers set goals and have AI agents personalise every customer interaction. This role builds Ad Studio, an AI creative tool that uses first-party data and performance signals to produce ads, starting with AI video editing and a Figma-like static editor. Small teams of a designer and a couple of engineers take ideas from zero to one, with no PM handing over specs.",
+    responsibilities: [
+      "Design the AI video and static visual editors inside Ad Studio.",
+      "Take new product ideas from 0 to 1 with a small team of engineers.",
+      "Work with the Head of Product Design and a team of seven product designers."
+    ],
+    requirements: [
+      "5–20 years as a product designer at Staff level, or upper Senior on a clear path to Staff.",
+      "Strong individual contributor (not returning from a long management stint).",
+      "Tools: Figma; comfort with AI coding tools like Claude Code or Cursor is a plus."
+    ],
+    compensation: "$210K – $270K plus competitive equity. Full-time, remote."
+  },
+  {
+    id: "lanart-chief-of-staff-to-founder",
+    page: "job-lanart-chief-of-staff-to-founder.html",
+    title: "Chief of Staff to Founder",
+    company: "Lanart",
+    industry: "Textile Manufacturing",
+    countries: ["Canada"],
+    location: "Montréal, QC, Canada",
+    tags: ["On-site", "Full-time", "CA$100K – CA$150K", "Canada work authorisation"],
+    brief: "Work directly with the founder of a fast-growing Canadian manufacturer and turn priorities into finished, measurable projects.",
+    eligibility: "On-site 5 days a week in Montréal or Saint-Jean-sur-Richelieu, QC. Canadian work authorisation required; not open to visa sponsorship. Up to C$10,000 in relocation costs reimbursed. Coding is not required.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Lanart is a privately owned Canadian rug and bedding manufacturer founded in 1992 near Montréal. It grew revenue 68% year over year and, within eight months of launching bedding, became Canada's largest memory-foam pillow maker. This is an execution and judgement role across growth, operations, finance, recruiting, suppliers and technology.",
+    responsibilities: [
+      "Turn unclear priorities into plans with owners, deadlines and results.",
+      "Lead cross-functional projects like product costing, sourcing, operational improvements, financial analysis and recruiting.",
+      "Handle urgent issues and follow through with stakeholders on your own.",
+      "Prepare short briefs, models and dashboards that help the founder decide.",
+      "Work with technical specialists and vendors on software, data or automation projects."
+    ],
+    requirements: [
+      "1–10 years as a chief of staff, founder or operator.",
+      "Proven ownership of multi-team projects with measurable outcomes.",
+      "Strong numbers skills, advanced spreadsheets and clear writing.",
+      "AI, data or automation skills are a big plus but not required.",
+      "Canadian work authorisation."
+    ],
+    compensation: "CA$100K – CA$150K base. A performance incentive is being considered and would be confirmed before an offer."
+  },
+  {
+    id: "lanart-general-manager-consumer-brands-growth",
+    page: "job-lanart-general-manager-consumer-brands-growth.html",
+    title: "General Manager, Consumer Brands & Growth",
+    company: "Lanart",
+    industry: "Textile Manufacturing",
+    countries: ["Canada"],
+    location: "Montréal, QC, Canada",
+    tags: ["On-site", "Full-time", "CA$150K – CA$250K", "Canada work authorisation"],
+    brief: "Lead Lanart's consumer rug and bedding brands, including the licensed Roots and Martha Stewart bedding lines.",
+    eligibility: "On-site 5 days a week in Montréal or Saint-Jean-sur-Richelieu, QC. Canadian work authorisation required; not open to visa sponsorship. French is not required. Up to C$10,000 in relocation costs reimbursed.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Lanart has manufactured textiles and flooring in Canada for 35 years, launched bedding in 2025 and grew revenue 68% year over year. This is a commercial ownership role: you lead iCustom Rug and Maple Sleep and develop the licensed Roots and Martha Stewart bedding businesses.",
+    responsibilities: [
+      "Build and run growth plans for the rug and bedding brands across current and new sales channels.",
+      "Own product development, sourcing, pricing, merchandising, conversion, retention, inventory and cash.",
+      "Track net sales, contribution margin, acquisition cost and lifetime value, and use forecasting to grow profitably.",
+      "Lead contractors and build a small, high-output team."
+    ],
+    requirements: [
+      "5–10 years as a general manager or founder with measurable results growing a brand or product line.",
+      "Strong forecasting and unit-economics skills and advanced spreadsheets.",
+      "Comfortable executing independently in an ambiguous environment.",
+      "Canadian work authorisation."
+    ],
+    compensation: "CA$150K – CA$250K base. A performance-based incentive is being developed; no equity is planned."
+  },
+  {
+    id: "flagright-senior-enterprise-account-executive-emea",
+    page: "job-flagright-senior-enterprise-account-executive-emea.html",
+    title: "Senior Enterprise Account Executive, EMEA",
+    company: "Flagright",
+    industry: "Financial Crime Compliance (RegTech)",
+    countries: ["United Kingdom"],
+    location: "London, United Kingdom",
+    tags: ["Hybrid", "Full-time", "£100K – £118K", "London", "OTE £200K – £235K", "UK work authorisation"],
+    brief: "Win complex enterprise deals with banks and fintechs and help Flagright grow across Europe.",
+    eligibility: "Hybrid in London, 3 days a week in the office, with travel once or twice a month to customers and events across Europe. Not open to visa sponsorship.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Flagright is an AI operating system for financial crime compliance, trusted by more than 100 fintechs and banks in 30+ countries. Its platform brings transaction monitoring, watchlist screening, investigations and governance into one system and can deploy in as little as two weeks. Founded in 2021, it has raised about $20M. This London hire owns the full enterprise sales cycle in Europe.",
+    responsibilities: [
+      "Own the enterprise sales cycle from discovery to close with banks, fintechs and financial institutions.",
+      "Build pipeline through inbound, outbound and events across Europe.",
+      "Become an expert in Flagright's platform and AML compliance use cases, and run strong demos yourself.",
+      "Coach junior AEs and SDRs and improve the sales playbook.",
+      "Work with product, engineering and customer teams during evaluations and POCs."
+    ],
+    requirements: [
+      "5+ years as an Enterprise Account Executive carrying a $2M+ quota.",
+      "Experience selling complex, multi-stakeholder deals, ideally in fintech, banking or compliance.",
+      "Able to travel frequently across Europe.",
+      "UK work authorisation."
+    ],
+    compensation: "£100K – £118K base, OTE £200K – £235K (50/50 split, $2.2M annual target), plus competitive equity."
+  },
+  {
+    id: "katana-senior-sales-manager-toronto",
+    page: "job-katana-senior-sales-manager-toronto.html",
+    title: "Senior Sales Manager",
+    company: "Katana Cloud Inventory",
+    industry: "Manufacturing & Inventory Software (SaaS)",
+    countries: ["Canada"],
+    location: "Toronto, Ontario, Canada",
+    tags: ["Hybrid", "Full-time", "CA$147K – CA$147K", "Toronto", "OTE CA$294K", "No visa sponsorship"],
+    brief: "Run Katana's sales team day to day, coach a growing group of AEs and own the sales forecast.",
+    eligibility: "Hybrid in Toronto, about 1–2 days a week at the shared office, with travel once or twice a year. Not open to visa sponsorship.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Katana makes cloud inventory and manufacturing software for growing product businesses. Founded in 2017, it has about 100 employees and $62M in funding. The revenue team is changing fast: a partner programme is being rebuilt, BDRs are ramping and roughly one new AE joins every month. This manager runs the team's daily rhythm so the VP of Revenue can focus on strategy.",
+    responsibilities: [
+      "Manage all AEs directly, with regular 1:1s and weekly coaching on live deals.",
+      "Run the weekly pipeline and deal-qualification review and fix where deals stall.",
+      "Own the sales forecast end to end, aiming to land within 15% of actuals by day 60.",
+      "Hire and onboard new AEs with a clear plan to a first win.",
+      "Use CRM data to track performance and work closely with BDRs, Solutions Engineers, Marketing and Customer Success."
+    ],
+    requirements: [
+      "3–5 years as a sales manager at a B2B SaaS company.",
+      "Strong forecasting, pipeline management and deal coaching skills.",
+      "Lives within an easy commute of Toronto."
+    ],
+    compensation: "CA$147K base, OTE CA$294K, plus competitive equity."
+  },
+  {
+    id: "turtles-head-of-customer-support",
+    page: "job-turtles-head-of-customer-support.html",
+    title: "Head of Customer Support",
+    company: "Turtles",
+    industry: "AI Platform for Marketplaces",
+    countries: ["United States", "Canada"],
+    location: "Remote (US or Canada)",
+    tags: ["Remote", "Full-time", "$130K – $170K", "US or Canada", "No visa sponsorship"],
+    brief: "Scale Turtles' 20-person support team past 50 people while keeping service personal, using AI where it truly helps customers.",
+    eligibility: "Fully remote anywhere in the US or Canada, mainly on US Eastern hours, with some early or late calls each week for team members in Asia and Europe. Not open to visa sponsorship.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Turtles is an AI platform for marketplaces, helping 30M+ shoppers find products across passion-driven communities and helping brands like Nike, LEGO and Jimmy Choo reach new fans. Founded in 2025, it is profitable, at a nine-figure revenue pace, and grew more than 4x last year. The support team has 20 people today and needs to more than double next year, without turning into a basic call center.",
+    responsibilities: [
+      "Lead and scale the support team from about 20 to 50+ people.",
+      "Keep world-class, friendly service as the team grows.",
+      "Roll out and improve AI tools and automated support channels such as Intercom Fin, to serve customers better and faster.",
+      "Own SLAs, response times and customer satisfaction."
+    ],
+    requirements: [
+      "4+ years in customer support or operations, including time as a manager or head of a support team.",
+      "Has scaled a support operation from about 10–20 agents to around 50.",
+      "Experience implementing AI and automation in support."
+    ],
+    compensation: "$130K – $170K base plus a meaningful annual bonus tied to SLAs, response times and CSAT. No equity."
+  },
+  {
+    id: "moresby-group-negotiator-toronto",
+    page: "job-moresby-group-negotiator-toronto.html",
+    title: "Negotiator",
+    company: "The Moresby Group",
+    industry: "Procurement & Cost Reduction",
+    countries: ["Canada"],
+    location: "Toronto / Remote in Canada (Eastern Time)",
+    tags: ["Remote", "Full-time", "CA$120K – CA$150K", "Canada", "OTE CA$300K – CA$350K", "No visa sponsorship"],
+    brief: "Negotiate better prices with suppliers on behalf of Fortune 1000 companies, running dozens of negotiations at once.",
+    eligibility: "Canada-based, working Eastern Time hours, with an in-person week in Toronto about every six weeks. Not open to visa sponsorship.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "The Moresby Group is a Toronto-based firm, founded by two ex-McKinsey consultants and owned by Cambridge Capital, that helps the world's largest companies save money by renegotiating with their long tail of suppliers. Its negotiators sit on the buyer's side and run waves of 30 to 50 price negotiations at a time, backed by data from 100,000+ past negotiations. The firm has negotiated $10B in the last twelve months and has a team of about 25 people.",
+    responsibilities: [
+      "Run many supplier negotiations at once to secure cost reductions for Fortune 1000 clients.",
+      "Research each supplier's business and decision-makers to plan your approach.",
+      "Spot patterns and leverage across supplier relationships and market conditions.",
+      "Build clear business cases that move suppliers to better pricing while keeping relationships strong."
+    ],
+    requirements: [
+      "6–12 years as an account executive in high-volume B2B tech or commercial sales.",
+      "A strong closer comfortable with complex, multi-stakeholder deals.",
+      "CRM experience (Salesforce, HubSpot).",
+      "Based in Canada, working Eastern Time."
+    ],
+    compensation: "CA$120K – CA$150K base, OTE CA$300K – CA$350K (uncapped, paid as a percentage of savings), plus competitive equity."
+  },
+  {
+    id: "asha-health-senior-ai-product-manager",
+    page: "job-asha-health-senior-ai-product-manager.html",
+    title: "Senior AI Product Manager",
+    company: "Asha Health",
+    industry: "AI Healthcare (Outpatient Care)",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$180K – $260K", "New York", "US citizens / Green Card"],
+    brief: "Lead product at a YC-backed AI healthcare startup while coding and shipping AI features yourself every day.",
+    eligibility: "On-site 5 days a week in Manhattan, New York. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Asha Health is building an AI operating system for outpatient care that lets medical practices launch their own AI clinic to support patients between visits. Backed by Y Combinator, General Catalyst and others, it raised a $4.4M seed round and has more demand than it can onboard. This role is for a builder: a strong engineer who acts as their own PM, talks to customers and decides what to build.",
+    responsibilities: [
+      "Talk to customers and decide what to build, why and how.",
+      "Code and ship AI products end to end every day.",
+      "Lead a small engineering team of humans and AI agents.",
+      "Own the product roadmap and the bar for product and UX quality.",
+      "Work daily with the CEO, CTO and CMO."
+    ],
+    requirements: [
+      "Bachelor's degree in computer science or a related field.",
+      "At least 2 years of software engineering experience; 1+ year as a Product Manager preferred.",
+      "3–6 years overall as an engineer turned PM."
+    ],
+    compensation: "$180K – $260K base plus 0.5–1.25% equity."
+  },
+  {
+    id: "arca-product-manager-new-york",
+    page: "job-arca-product-manager-new-york.html",
+    title: "Product Manager",
+    company: "Arca",
+    industry: "AI Wealth Management",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$200K – $300K", "New York", "Visa transfers accepted"],
+    brief: "Own product areas at an AI-native wealth management firm, for both advisors and their clients.",
+    eligibility: "On-site 5 days a week in Flatiron, New York City. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Arca is a wealth management firm built from the ground up with AI. It started by acquiring firms managing over $1B in client assets, so it builds against real advisors and real clients from day one. Founded in 2025, it has about 15 people and $64M in funding. This individual-contributor PM owns areas end to end and works directly with the founder and engineering team.",
+    responsibilities: [
+      "Rebuild advisor and operations workflows like meeting prep, onboarding and compliance so AI agents carry the load.",
+      "Help define the new client experience where people see their goals, portfolio and full financial picture.",
+      "Decide what agents do on their own and where an advisor signs off.",
+      "Write clear specs, set priorities and measure whether launches worked.",
+      "Help shape a lightweight product process and mentor newer PMs."
+    ],
+    requirements: [
+      "4–8 years as a product manager who has owned a product area end to end.",
+      "Has shipped AI features and uses AI tools daily.",
+      "Consumer (B2C) startup experience is the priority; fintech or wealth experience is a plus."
+    ],
+    compensation: "$200K – $300K base plus competitive equity."
+  },
+  {
+    id: "ironflow-ai-product-manager-finance-accounting",
+    page: "job-ironflow-ai-product-manager-finance-accounting.html",
+    title: "Product Manager, Finance & Accounting",
+    company: "Ironflow AI",
+    industry: "AI-Native ERP for Manufacturing",
+    countries: ["United States"],
+    location: "San Diego, CA",
+    tags: ["Hybrid", "Full-time", "$185K – $205K", "San Diego", "US citizens / Green Card"],
+    brief: "Own the finance and accounting core of a new AI-native ERP for aerospace, defense and advanced manufacturing.",
+    eligibility: "Hybrid, 3 days a week in the San Diego office, with travel to customer sites. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Ironflow AI is building an AI-native ERP covering purchasing, inventory, planning, manufacturing and finance for companies in aerospace, defense and advanced manufacturing. Founded in 2025, it has 12 employees and $12M in funding. This PM owns the general ledger, AP, AR, costing, close and financial reporting.",
+    responsibilities: [
+      "Set the roadmap for the finance and accounting product.",
+      "Work with controllers, accountants and CFOs to understand real workflows and where spreadsheets fill the gaps.",
+      "Write clear specs with business rules and acceptance criteria and break big features into shippable pieces.",
+      "Test features against real customer scenarios before release and stay close to customers after launch."
+    ],
+    requirements: [
+      "4–8 years in product management or related operator roles such as finance advisory or ERP implementation.",
+      "Familiar with ERP and accounting systems like NetSuite, QuickBooks, Epicor, SAP or Sage.",
+      "US citizen or Green Card holder."
+    ],
+    compensation: "$185K – $205K base plus competitive equity."
+  },
+  {
+    id: "thesis-care-clinical-agent-lead-product",
+    page: "job-thesis-care-clinical-agent-lead-product.html",
+    title: "Clinical Agent Lead (Product)",
+    company: "Thesis Care",
+    industry: "AI Healthcare",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["Hybrid", "Full-time", "$175K – $250K", "New York", "US citizens / Green Card"],
+    brief: "Own a portfolio of clinical AI agents end to end, like a GM of a small business inside a fast-growing AI healthcare startup.",
+    eligibility: "Hybrid, 3+ days a week in the Flatiron, New York City office. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Thesis Care combines AI with expert clinicians to handle clinical support work at a scale human teams alone can't reach. Founded in 2024, it has raised about $60M. This is not a traditional PM role: you work with clients on requirements, partner with engineering to ship, review and contribute code, and keep improving agents in production.",
+    responsibilities: [
+      "Own clinical AI agents from idea to deployment, including sprint planning with engineering.",
+      "Review pull requests and contribute code with AI-assisted tools like Cursor and Codex.",
+      "Meet clients to gather requirements and scope new agents based on real clinical workflows.",
+      "Define how agents are evaluated and monitored in production and drive the next iteration.",
+      "Spot reusable patterns across clients and turn them into scalable capabilities."
+    ],
+    requirements: [
+      "3–5 years as a software engineer turned PM, or as a founder at an early-stage startup.",
+      "Technical enough to work in a TypeScript/Node.js/React codebase.",
+      "Comfortable with clinicians and customers and with ambiguity."
+    ],
+    compensation: "$175K – $250K base plus early-stage equity (about $50K – $75K a year at the current valuation) and benefits."
+  },
+  {
+    id: "colare-founding-product-designer",
+    page: "job-colare-founding-product-designer.html",
+    title: "Founding Product Designer",
+    company: "Colare",
+    industry: "Hiring Platform for Hardtech",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["Hybrid", "Full-time", "$140K – $185K", "San Francisco", "J-1 / TN visas"],
+    brief: "Be the first designer at a startup that helps aerospace, automotive and energy companies hire top hardware engineers.",
+    eligibility: "Hybrid, 3–4 days a week in San Francisco; remote possible for exceptional candidates. The company can sponsor J-1 and TN visas but not H-1B or O-1.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Colare is an end-to-end hiring platform for hardtech teams in industries like automotive, aerospace, energy and defense. Its AI-powered simulations recreate real engineering work, from CAD modelling to systems problems, so companies can assess candidates the way they actually work. It is a pre-seed startup of about 10 people backed by Afore Capital, Garage Capital and Acadian Ventures.",
+    responsibilities: [
+      "Learn the product across recruiters, engineers and candidates and find where the experience breaks down.",
+      "Create and enforce one consistent design language across the platform.",
+      "Use product data (PostHog, session recordings) to guide design improvements.",
+      "Work with engineering, product and go-to-market on every surface of the product.",
+      "Redesign and build the Colare website, including front-end implementation."
+    ],
+    requirements: [
+      "2–4 years in product design with front-end skills (TypeScript, Figma).",
+      "Strong design taste and comfortable shipping fast in a scrappy team."
+    ],
+    compensation: "$140K – $185K (the listing also mentions a $120K – $180K base) plus competitive equity."
+  },
+  {
+    id: "pangram-labs-senior-visual-designer",
+    page: "job-pangram-labs-senior-visual-designer.html",
+    title: "Senior Visual Designer",
+    company: "Pangram Labs",
+    industry: "AI Detection",
+    countries: ["United States"],
+    location: "Brooklyn, New York",
+    tags: ["On-site", "Full-time", "$150K – $210K", "New York", "US citizens / Green Card"],
+    brief: "Own the brand and visual identity of a fast-growing AI detection company, from brand systems to ads to the website.",
+    eligibility: "On-site at the downtown Brooklyn office Monday to Friday, with occasional remote days as needed. Not open to visa sponsorship: US citizens and Green Card holders only. Relocation support is available for people moving to New York.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Pangram Labs builds AI detection systems and publishes research on detecting AI-written content. Founded in 2023, it has about 25 employees and $13M in funding, with all roles in person in Brooklyn. This is a traditional visual and brand design role, not a product design role.",
+    responsibilities: [
+      "Own Pangram's visual identity across brand, web, marketing and product.",
+      "Keep brand assets, guidelines and documentation up to date.",
+      "Create marketing materials with the growth team: social and static ads, launch visuals, sales collateral and event materials.",
+      "Design the main website and landing pages (no coding required).",
+      "Test and improve ad creative to boost campaign performance."
+    ],
+    requirements: [
+      "3–8 years as a visual or brand designer, ideally at a tech company or an agency with tech clients.",
+      "A strong portfolio of brand, graphic and web design work that shipped.",
+      "Tools: Figma, Adobe Creative Cloud, Illustrator, Photoshop; After Effects and Webflow are a plus."
+    ],
+    compensation: "$150K – $210K base plus equity vesting over 4 years."
+  },
+  {
+    id: "alta-staff-product-designer",
+    page: "job-alta-staff-product-designer.html",
+    title: "Staff Product Designer",
+    company: "Alta",
+    industry: "AI Fashion App",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$175K – $240K", "New York", "US citizens / Green Card"],
+    brief: "Be the founding product designer of Alta, an AI style app that is top 100 on the App Store in 13+ countries.",
+    eligibility: "In person 5 days a week at Alta's SoHo office in New York City. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Alta is an AI personal style app that helps people choose outfits and shop smarter. It has raised over $30M, was named to TIME's best inventions and Vogue 100, and users have created more than 250M outfits. As the sole designer, you shape how millions of people use AI shopping.",
+    responsibilities: [
+      "Own all product design, from concept to pixel-perfect delivery.",
+      "Design smooth mobile flows with animations and micro-interactions that feel premium.",
+      "Work daily with the CEO, CTO and engineers.",
+      "Design gamification, engagement loops and social features that drive growth.",
+      "Build Alta's design system from scratch and support marketing design."
+    ],
+    requirements: [
+      "5+ years designing consumer mobile products, currently an individual contributor.",
+      "A track record of polished apps that real users love.",
+      "Experience with AI features, gamification or shopping products is a plus."
+    ],
+    compensation: "$175K – $240K base (bands depend on experience) plus equity and healthcare benefits."
+  },
+  {
+    id: "vi-applied-data-scientist",
+    page: "job-vi-applied-data-scientist.html",
+    title: "Applied Data Scientist",
+    company: "Vi",
+    industry: "AI for Healthcare & Life Sciences",
+    countries: ["United States"],
+    location: "Remote (US) – Boston, New York, Chicago or Texas",
+    tags: ["Remote", "Full-time", "$180K – $240K", "US-based", "US citizens / Green Card"],
+    brief: "Own large healthcare accounts end to end: design predictive studies, build production ML pipelines and deliver insights.",
+    eligibility: "Remote in the US, preferably working Eastern to Central hours, with a quarterly team offsite in New York and about 10% client travel. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Vi is an AI execution layer for healthcare, life sciences and wellness, turning fragmented health data into measurable action. Its partners have supported 190M+ patients and members. The company has about 100–130 people, over $150M in revenue and $50M+ in funding.",
+    responsibilities: [
+      "Own 3–5 enterprise healthcare accounts from data integration to production pipelines.",
+      "Design and defend studies with real commercial impact, such as predicting which patients need surgery.",
+      "Build automated per-customer pipelines to train, score and deliver insights.",
+      "Run working sessions with clinical, IT and analytics leaders at health systems and plans.",
+      "Feed patterns across accounts back into the product roadmap."
+    ],
+    requirements: [
+      "4+ years as an applied data scientist.",
+      "Production Python (pandas, scikit-learn, Airflow) and Spark/PySpark on large datasets.",
+      "Strong client-facing skills with senior stakeholders."
+    ],
+    compensation: "$180K – $240K total cash (90% base, 10% bonus) plus equity with regular liquidity events."
+  },
+  {
+    id: "mending-healthcare-claims-data-analyst",
+    page: "job-mending-healthcare-claims-data-analyst.html",
+    title: "Healthcare Claims Data Analyst",
+    company: "Mending",
+    industry: "Direct Primary Care Technology",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["Hybrid", "Full-time", "$100K – $135K", "New York", "US citizens / Green Card"],
+    brief: "Turn claims and eligibility data into insights, benchmarks and case studies for a Direct Primary Care health-tech company.",
+    eligibility: "Hybrid in New York City, in the office on Thursdays (Times Square). No travel. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Mending builds the technology that helps employers, health plans, TPAs, brokers and Direct Primary Care (DPC) practices work together at scale. Its data platform integrates DPC into health plans to lower costs and improve access. Founded in 2021, it has raised about $4M.",
+    responsibilities: [
+      "Turn claims, eligibility and DPC data into insights, benchmarks and case studies.",
+      "Build client-facing reporting.",
+      "Manage internal analytics.",
+      "Work with engineering to support commercial growth and research."
+    ],
+    requirements: [
+      "4+ years in healthcare analytics working hands-on with claims data (value-based, commercial or consulting analytics).",
+      "Tools: SQL, Python, Metabase and Excel."
+    ],
+    compensation: "$100K – $135K base plus competitive equity."
+  },
+  {
+    id: "soma-capital-investor-relations",
+    page: "job-soma-capital-investor-relations.html",
+    title: "Investor Relations",
+    company: "Soma Capital",
+    industry: "Venture Capital",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["On-site", "Full-time", "$150K – $300K", "San Francisco", "Visa transfers accepted"],
+    brief: "Manage relationships with the institutional investors of a $1B+ VC fund backing OpenAI, Anthropic, Ramp and Deel.",
+    eligibility: "In the office in San Francisco. Open to visa transfers, reviewed case by case.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Soma Capital is an early- to late-stage venture fund with $1B+ under management and investments in 30+ unicorns, including OpenAI, Anthropic, Ramp, Rippling, Deel and Mercor. It invests in AI, infrastructure, robotics, energy, space tech and life sciences. The fund is led by Aneel Ranadive and has a lean team of about 20.",
+    responsibilities: [
+      "Update top LPs (endowments, pension funds, sovereign wealth funds) on portfolio growth and co-investment opportunities.",
+      "Source and build relationships with new institutional investors.",
+      "Work on multi-hundred-million-dollar SPV co-investments.",
+      "Work with the investment team from seed to late stage.",
+      "Keep the CRM organised."
+    ],
+    requirements: [
+      "2+ years in investor relations, fundraising or a placement agent role.",
+      "Highly organised, detail-oriented and comfortable in a fast-paced team."
+    ],
+    compensation: "$150K – $300K base, OTE $180K – $360K, with performance-based economics including carry."
+  },
+  {
+    id: "interface-ai-vp-of-finance",
+    page: "job-interface-ai-vp-of-finance.html",
+    title: "VP of Finance",
+    company: "interface.ai",
+    industry: "AI for Banks & Credit Unions",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["On-site", "Full-time", "$260K – $320K", "San Francisco", "Visa transfers accepted"],
+    brief: "Own the whole finance function at an AI startup, report to the CEO and lead the next fundraise, with a path to CFO.",
+    eligibility: "On-site 5 days a week in San Francisco's Financial District. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "interface.ai builds AI agents for US banks and credit unions, helping members get support and complete banking tasks by voice, chat and digital channels. Founded in 2019, it has about 140 employees and raised a $30M Series A. You run finance yourself, AI-first, using outside accountants and advisors where it makes sense.",
+    responsibilities: [
+      "Own cash management, forecasting and runway planning.",
+      "Own the operating plan, rolling forecasts and board metrics like ARR, retention and margins.",
+      "Build approval workflows, spend policy and vendor checks.",
+      "Own the monthly close, ASC 606 revenue recognition and the annual audit.",
+      "Lead board and investor reporting and the next fundraise.",
+      "Automate close, payables and reporting with AI."
+    ],
+    requirements: [
+      "5+ years as a Director or VP of Finance, with at least 2 years at a Series A–D startup.",
+      "Has personally owned the close, the financial model and the board pack.",
+      "Strong GAAP and SaaS revenue recognition knowledge.",
+      "Uses AI tools daily."
+    ],
+    compensation: "$260K – $320K base plus performance bonus and competitive equity."
+  },
+  {
+    id: "double-implementation-specialist",
+    page: "job-double-implementation-specialist.html",
+    title: "Implementation Specialist",
+    company: "Double",
+    industry: "Accounting Software (SaaS)",
+    countries: ["United States"],
+    location: "Remote (US)",
+    tags: ["Remote", "Full-time", "$70K – $90K", "US-based", "US citizens / Green Card"],
+    brief: "Onboard bookkeeping and accounting firms to Double during their first 90 days.",
+    eligibility: "Remote in the US, working Mountain, Central or Eastern hours, 40 hours a week. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Double is an AI-powered close management tool for accountants that connects directly to ledgers and helps teams run 100,000+ closes a month. Founded in 2020, it has about 75 employees and $13M in funding. This role is essentially an SMB customer success manager for new customers.",
+    responsibilities: [
+      "Run onboarding and training calls on Zoom with new customers.",
+      "Manage implementation for a portfolio of small and mid-sized accounting firms for their first 90–100 days.",
+      "Be the main contact for new customers and help drive a high renewal rate.",
+      "Document customer feedback and feature requests for the product team."
+    ],
+    requirements: [
+      "2–3 years of bookkeeping or accounting experience (required).",
+      "Customer success or SaaS experience is a plus.",
+      "Comfortable with tools like QuickBooks, Xero, Salesforce and Zoom."
+    ],
+    compensation: "$70K – $90K base, OTE $80K – $100K, plus competitive equity."
+  },
+  {
+    id: "psyrin-clinical-implementation-lead",
+    page: "job-psyrin-clinical-implementation-lead.html",
+    title: "Clinical Implementation Lead",
+    company: "Psyrin",
+    industry: "AI for Behavioral Health",
+    countries: ["United States"],
+    location: "San Francisco Bay Area or Remote (US)",
+    tags: ["Hybrid", "Full-time", "$150K – $185K", "SF or Remote US", "Visa transfers accepted"],
+    brief: "Build and lead clinical implementation at an AI startup that cuts behavioral health intake from 120 minutes to about 30.",
+    eligibility: "Hybrid, 3 days a week in the San Francisco Bay Area. Remote US candidates are considered with one week a month in SF for the first 6 months. About 30% travel to clinic sites. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Psyrin was founded by psychiatrists, clinical psychologists and AI researchers. Its HIPAA-compliant AI voice agent, Mira, guides patients through intake by phone or at a clinic kiosk, then writes the assessment, treatment plan and notes and sends them to the clinic's EHR. As the first dedicated hire in this function, your playbooks will shape how Psyrin grows from 10+ clinics to hundreds.",
+    responsibilities: [
+      "Run each implementation from kickoff to go-live, including EHR integration and on-site launches.",
+      "Train clinicians, intake coordinators and admin staff on Mira's workflows.",
+      "Meet regularly with clinical directors, IT leads and executives.",
+      "Track adoption and outcomes per clinic and treat safety issues as urgent.",
+      "Own renewals and grow accounts with new sites and applications."
+    ],
+    requirements: [
+      "5+ years in behavioral health, healthcare operations or health-tech implementation or customer success (3–4 years considered for exceptional candidates).",
+      "Direct experience in community behavioral health settings such as CCBHCs, FQHCs or addiction treatment.",
+      "Has led software rollouts in clinics and worked with senior stakeholders.",
+      "Working knowledge of HIPAA."
+    ],
+    compensation: "$150K – $185K base plus a bonus targeted at 10% of base, 0.25–0.5% equity, fully paid health, dental and vision, 401(k) match and unlimited PTO."
+  },
+  {
+    id: "kickoff-registered-dietitian-remote",
+    page: "job-kickoff-registered-dietitian-remote.html",
+    title: "Registered Dietitian (Remote)",
+    company: "Kickoff",
+    industry: "Health & Fitness (Telehealth)",
+    countries: ["United States"],
+    location: "Remote (US)",
+    tags: ["Remote", "Full-time", "$60 – $70 per hour", "US-based", "RD/RDN", "US citizens / Green Card"],
+    brief: "Coach clients on nutrition, fitness and wellness through telehealth for the first personal training covered by health insurance.",
+    eligibility: "Fully remote from anywhere in the US with flexible hours. W2 or 1099. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Kickoff is the first provider of personal training covered by health insurance, and it is building AI-first. Its coaches are both Registered Dietitians and Certified Personal Trainers and guide clients through personalised exercise and nutrition programmes. Founded in 2018, Kickoff has raised $30M.",
+    responsibilities: [
+      "Deliver nutrition and wellness coaching through structured video sessions.",
+      "Design personalised nutrition, fitness and wellness programmes for each client.",
+      "Own client outcomes like weight management, chronic disease support and behaviour change.",
+      "Keep in touch with clients through messages and async video.",
+      "Help mentor new dietitians."
+    ],
+    requirements: [
+      "Active RD/RDN with current CDR registration.",
+      "1+ year of direct one-on-one client experience.",
+      "CPT certification, or willing to get one within 3 months (Kickoff helps pay for it).",
+      "At least 20 client hours a week once ramped."
+    ],
+    compensation: "$60 per hour for client sessions ($70 for referred clients), $50 during the first 2–3 weeks, plus $30 per hour for admin time. W2 adds benefits and 7 days of PTO."
+  },
+  {
+    id: "united-accountants-founding-deployment-strategist",
+    page: "job-united-accountants-founding-deployment-strategist.html",
+    title: "Founding Deployment Strategist",
+    company: "United Accountants",
+    industry: "AI-Powered Accounting Firms",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$175K – $225K", "New York", "Visa transfers accepted"],
+    brief: "Work inside accounting firms to map their workflows and roll out Justine, the AI the firms use for client work.",
+    eligibility: "In person 5 days a week near Union Square, New York, with much of the week on site at partner accounting firms, mainly in the Northeast. Open to visa transfers. Relocation support depends on the move.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "United Accountants takes majority stakes in established accounting firms, keeps the owners as partners and grows the firms through acquisitions and better ways of working. Its engineers and product people work inside those firms building Justine, an AI that carries out client work. It is a venture-backed team of 7 with $4.5M in funding.",
+    responsibilities: [
+      "Spend most of your time at partner firms with forward deployed engineers.",
+      "Map how each firm works and decide what Justine takes on first.",
+      "Prototype automations with AI tools such as Claude and build what works into the product.",
+      "Lead change management, drive adoption and measure hours saved.",
+      "Help the M&A team assess target firms' workflows during diligence."
+    ],
+    requirements: [
+      "3–7 years as a deployment strategist, implementation manager or solutions consultant.",
+      "Comfortable with Python and SQL.",
+      "Happy with heavy client travel in a consulting-style rhythm."
+    ],
+    compensation: "$175K – $225K base plus competitive equity."
+  },
+  {
+    id: "assort-health-senior-agent-strategy-manager",
+    page: "job-assort-health-senior-agent-strategy-manager.html",
+    title: "Senior Agent Strategy Manager",
+    company: "Assort Health",
+    industry: "AI for Healthcare Patient Access",
+    countries: ["United States"],
+    location: "San Francisco or New York",
+    tags: ["Hybrid", "Full-time", "$155K – $190K", "SF or New York", "US citizens / Green Card"],
+    brief: "Own a book of 10–15 healthcare accounts using Assort's AI agents and drive adoption, renewals and expansion.",
+    eligibility: "Hybrid in San Francisco (preferred) or New York City. No relocation support. Travel up to 25%. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Assort Health builds AI agents that manage the patient journey for healthcare providers, from call centers and intake to referrals and payments. Built on 190 million patient interactions, it recently raised a $120M Series C at a $1.2B valuation, with $222M in total funding and about 230 employees.",
+    responsibilities: [
+      "Manage 10–15 complex accounts worth $3–5M in ARR from go-live to renewal and expansion.",
+      "Advise healthcare leaders on where AI improves performance and patient access.",
+      "Oversee onboarding and training with the deployment team.",
+      "Drive net revenue retention of 100–110%+ and manage churn risk.",
+      "Represent the customer to product and engineering and run QBRs and on-site visits."
+    ],
+    requirements: [
+      "5–10 years in customer success, account management, consulting or implementation for complex accounts.",
+      "Healthcare technology or AI adoption experience is a plus.",
+      "Familiarity with EHRs like Epic, athenahealth or eClinicalWorks helps."
+    ],
+    compensation: "$155K – $190K base, OTE $185K – $230K (80/20), plus stock options."
+  },
+  {
+    id: "flowgen-labs-chief-of-staff-founders-office",
+    page: "job-flowgen-labs-chief-of-staff-founders-office.html",
+    title: "Chief of Staff, Founder's Office",
+    company: "FlowGen Labs",
+    industry: "AI for ERP Operations",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["On-site", "Full-time", "$150K – $250K", "San Francisco", "Visa sponsorship"],
+    brief: "Work directly with the founders of an AI startup and turn the company's top priorities into results.",
+    eligibility: "Fully in person at the San Francisco office. Open to visa transfers and new visa sponsorship.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "FlowGen Labs builds AI agents that run operating procedures inside companies' ERP systems, learning from every exception. Founded in 2025, it has about 10 people and $8M in funding. This hands-on role moves between strategy and operational detail, with scope that grows as fast as you can take it.",
+    responsibilities: [
+      "Drive cross-functional projects across hiring, customer delivery, sales and operations.",
+      "Own strategic projects from framing the problem to measuring results.",
+      "Build the company's operating rhythm: priorities, owners, metrics and follow-through.",
+      "Use AI tools to automate repetitive work.",
+      "Take on new problems with no owner yet, then hand them off."
+    ],
+    requirements: [
+      "1–7 years in strategy and operations, BizOps or chief of staff at a high-growth tech company, or at a top consulting firm, investment bank or PE/VC firm.",
+      "Comfortable creating structure from ambiguity."
+    ],
+    compensation: "$150K – $250K base plus equity."
+  },
+  {
+    id: "polynomic-founding-deployment-strategist",
+    page: "job-polynomic-founding-deployment-strategist.html",
+    title: "Founding Deployment Strategist",
+    company: "Polynomic",
+    industry: "AI Performance Marketing",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$150K – $210K", "New York", "US citizens / Green Card"],
+    brief: "Take over customer deployments from the founders at an AI startup that runs ad campaigns for fast-growing consumer brands.",
+    eligibility: "5 days a week in the Financial District office in New York City. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Polynomic builds AI agents that find the most profitable ways for brands to grow through ads, instead of relying on agencies and manual work. Its founders come from Google Ads (where one launched a product that reached $675M ARR) and Google Research. It is a seed-stage startup with $6.3M in funding and paying consumer brand customers.",
+    responsibilities: [
+      "Run customer accounts end to end: weekly calls, collateral and performance reviews with CMOs, CEOs and CFOs.",
+      "Advise brands on ad strategy and explain what the AI agents did and why.",
+      "Analyse ad performance data and turn it into clear executive stories.",
+      "Make hands-on changes in ad accounts when needed.",
+      "Build the deployment function and, over time, hire and lead a team."
+    ],
+    requirements: [
+      "4+ years combining consulting (ideally top-tier) with performance marketing or ads work.",
+      "Hands-on with Google Ads and Meta Ads.",
+      "Strong C-suite communication."
+    ],
+    compensation: "$150K – $210K base plus above-market equity, 401(k) match and fully paid health benefits."
+  },
+  {
+    id: "antares-labs-business-development-lead",
+    page: "job-antares-labs-business-development-lead.html",
+    title: "Business Development Lead",
+    company: "Antares Labs",
+    industry: "AI for Commercial Real Estate",
+    countries: ["United States"],
+    location: "Chicago, IL or Remote (US)",
+    tags: ["Remote", "Full-time", "$120K – $180K", "Chicago or Remote US", "US citizens / Green Card"],
+    brief: "Be the first business development hire at an AI startup selling to large commercial real estate companies.",
+    eligibility: "Chicago strongly preferred; remote in the US is possible if you live near a major airport. About 30–40% travel to clients, conferences and events. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Antares Labs builds an operational AI layer for commercial real estate operators, bringing together property management, leasing, finance and CapEx data into explainable recommendations and AI-driven actions. It is backed by Fifth Wall, Base10 Partners and Bloomberg Beta, with $7.25M in funding. Deals are $500K–$1M consulting and custom software projects sold to executives at $1–50B real estate firms.",
+    responsibilities: [
+      "Research target accounts among real estate investors, PE firms, operators and developers.",
+      "Use your commercial real estate network to open doors.",
+      "Prepare for and join client meetings, and build pitch decks, proposals and SOWs.",
+      "Keep the CRM accurate and help the CRO with pipeline reviews.",
+      "Represent Antares at conferences and help host client events."
+    ],
+    requirements: [
+      "3–7 years in client- or investor-facing real estate roles, such as real estate IR, CRE capital markets, real estate investment banking or consulting.",
+      "An existing commercial real estate network.",
+      "Tools like DealCloud, Yardi or Argus are a plus."
+    ],
+    compensation: "$120K – $180K base, with commission agreed once you run your own deals, plus competitive equity."
+  },
+  {
+    id: "abacus-intelligence-founding-account-executive",
+    page: "job-abacus-intelligence-founding-account-executive.html",
+    title: "Founding Account Executive",
+    company: "Abacus Intelligence",
+    industry: "AI for Accounting Firms",
+    countries: ["United States"],
+    location: "Remote (US)",
+    tags: ["Remote", "Full-time", "$150K – $200K", "US-based", "OTE $300K – $350K", "US citizens / Green Card"],
+    brief: "Take over sales from the founders of a profitable AI startup already live in 11 of the top 100 accounting firms.",
+    eligibility: "Remote in the US, working Pacific or Eastern hours (Pacific slightly preferred). Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Abacus builds AI agents that automate repetitive back-office work at accounting firms, combining advanced OCR and LLMs. It passed seven figures in revenue in under a year with founder-led sales, is profitable and raised a $6.6M seed round from Menlo Ventures and Pear VC.",
+    responsibilities: [
+      "Own the full sales cycle, from outbound and conferences to demos and signed contracts.",
+      "Sell to partners and practice leaders at large accounting firms (deals from mid-five to high-six figures).",
+      "Run 2–4 week pilots against competing vendors and convert them to contracts.",
+      "Build your own sales playbooks with the CEO.",
+      "Close about $1M in year one and help build the sales team."
+    ],
+    requirements: [
+      "2–5 years as an AE at early-stage B2B SaaS startups.",
+      "A scrappy, entrepreneurial closer."
+    ],
+    compensation: "$150K – $200K base, OTE $300K – $350K, plus competitive equity."
+  },
+  {
+    id: "profound-product-marketing-manager",
+    page: "job-profound-product-marketing-manager.html",
+    title: "Product Marketing Manager",
+    company: "Profound",
+    industry: "AI Search Visibility for Brands",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$145K – $200K", "New York", "US citizens / Green Card"],
+    brief: "Own the customer-facing story at Profound, the platform that shows brands how they appear in ChatGPT and other AI answers.",
+    eligibility: "5 days a week in the Union Square office in New York City. Not open to visa sponsorship: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Profound helps enterprise brands understand and improve how they show up across ChatGPT, Perplexity and other AI platforms where consumers now discover products. Founded in 2023, it has about 180 employees and has raised $180M. This full-stack PMM role is centred on existing customers: adoption, retention and expansion.",
+    responsibilities: [
+      "Own positioning and messaging across the customer lifecycle, from onboarding to renewal.",
+      "Build enablement for Customer Success: onboarding guides, launch training, QBR stories and expansion talk tracks.",
+      "Co-own launches of new features, including the changelog, webinars and case studies.",
+      "Work closely with Product and Engineering and bring customer feedback back to them.",
+      "Measure whether launches move adoption and retention."
+    ],
+    requirements: [
+      "3–6 years in product marketing at a B2B SaaS startup.",
+      "Able to make complex products feel simple."
+    ],
+    compensation: "$145K – $200K base plus equity, higher for exceptional candidates."
+  },
+  {
+    id: "magic-leap-senior-counsel-products-commercial",
+    page: "job-magic-leap-senior-counsel-products-commercial.html",
+    title: "Senior Counsel, Products and Commercial Transactions",
+    company: "Magic Leap",
+    industry: "AR Optics & Display Technology",
+    countries: ["United States"],
+    location: "Austin, Texas (remote for now)",
+    tags: ["Remote", "Full-time", "$180K – $200K", "Austin, TX", "US citizens / Green Card"],
+    brief: "Be a generalist lawyer on a lean legal team as Magic Leap becomes the key supplier of waveguide optics for smart glasses.",
+    eligibility: "Austin-based but remote for now; you must be open to relocating to Austin later (up to $20K relocation support). Interviews are virtual. Magic Leap has paused new visa sponsorship and H-1B transfers: US citizens and Green Card holders only.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Magic Leap is a pioneer in augmented reality optics and displays, with about 10,000 patents and a key Android XR partnership with Google. It is shifting from making its own AR devices to supplying waveguide display optics to other companies, aiming to scale from tens of thousands to millions of units. Founded in 2011, it has about 800 employees and offices in the US, Israel and Switzerland.",
+    responsibilities: [
+      "Negotiate and close commercial agreements with OEM customers and vendors.",
+      "Handle product, regulatory and manufacturing legal issues as they come up.",
+      "Move between commercial and product work as the business needs."
+    ],
+    requirements: [
+      "5–10 years after the bar, ideally 6–8 (about half at a top law firm and half in-house).",
+      "Strong commercial transactions experience; product and tech-industry experience is a plus.",
+      "US citizen or Green Card holder."
+    ],
+    compensation: "$180K – $200K base plus a ~20% annual target bonus and up to $20K relocation support. No equity."
+  },
+  {
+    id: "rilla-software-engineer-new-york",
+    page: "job-rilla-software-engineer-new-york.html",
+    title: "Software Engineer",
+    company: "Rilla",
+    industry: "AI Sales Coaching",
+    countries: ["United States"],
+    location: "New York, NY",
+    tags: ["On-site", "Full-time", "$193K – $258K", "New York", "Visa transfers accepted"],
+    brief: "Ship features across the stack at an AI company that captures in-person sales conversations for 2,000+ businesses.",
+    eligibility: "In person in New York (the office is at 25 Kent in Brooklyn). Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Rilla's AI sales coaching platform captures face-to-face conversations between salespeople and customers, giving businesses the kind of customer intelligence online companies have. Over 2,000 companies use it, including The Home Depot, Kohler, LG and KKR, and customers see a 10–30% lift in sales. Founded in 2019, Rilla has about 110 employees and $60M in funding from Google Ventures, Bessemer and others. There are no product managers: engineers own the product end to end and talk to customers directly.",
+    responsibilities: [
+      "Build end-to-end workflows and take them to production.",
+      "Set high standards for code quality and engineering decisions as the company grows.",
+      "Own product areas and talk to customers directly.",
+      "Work across audio processing, infrastructure and the mobile app."
+    ],
+    requirements: [
+      "1–3 years building software, with strong signals of ability and entrepreneurial drive.",
+      "Tech stack: TypeScript, React, React Native, Node.js, Python, PostgreSQL and AWS."
+    ],
+    compensation: "$193K – $258K plus competitive equity."
+  },
+  {
+    id: "omnifold-applied-ai-scientist",
+    page: "job-omnifold-applied-ai-scientist.html",
+    title: "Applied AI Scientist",
+    company: "Omnifold",
+    industry: "AI for Supply Chain Forecasting",
+    countries: ["United States"],
+    location: "San Francisco, CA",
+    tags: ["On-site", "Full-time", "$170K – $300K", "San Francisco", "Visa transfers accepted"],
+    brief: "Be the trusted technical partner to enterprise customers using Omnifold's own AI models to forecast global supply chains.",
+    eligibility: "5 days a week in the San Francisco office. Open to visa transfers.",
+    applyLink: PARAFORM_LINK,
+    matchNote: true,
+    overview: "Omnifold trains its own AI models to forecast and optimise how physical products are made, stored and distributed. Its founders come from MIT, Stanford, Google, Palantir and Snowflake, and it is backed by Lightspeed and Kleiner Perkins, with $60M raised and only 17 people. Customers include multi-billion-dollar companies on six-figure contracts.",
+    responsibilities: [
+      "Meet customers, understand their operational problems and explain them clearly to technical and non-technical people.",
+      "Lead technical demos and build custom prototypes for sales.",
+      "Analyse customer data with Python and SQL to show real business value.",
+      "Guide customers through evaluations, pilots and implementations.",
+      "Support live deployments so customers get full value."
+    ],
+    requirements: [
+      "3–8 years as a data scientist, forward deployed engineer or solutions architect.",
+      "Strong Python, SQL and machine learning skills, and good with customers."
+    ],
+    compensation: "$170K – $300K. No equity listed."
+  },
+  {
     id: "inside-sales-manager-mortgage-chicago",
     page: "job-inside-sales-manager-mortgage-chicago.html",
     title: "Inside Sales Manager (Mortgage)",

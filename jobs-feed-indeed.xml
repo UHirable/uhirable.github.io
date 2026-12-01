@@ -2,7 +2,527 @@
 <source>
   <publisher>U Hirable</publisher>
   <publisherurl>https://uhirable.com/</publisherurl>
-  <lastBuildDate>Mon, 23 Nov 2026 00:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+  <job>
+    <title><![CDATA[Software Engineer, Distributed Systems (Core)]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[hightouch-software-engineer-distributed-systems-core]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-hightouch-software-engineer-distributed-systems-core.html]]></url>
+    <company><![CDATA[Hightouch]]></company>
+    <city><![CDATA[]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Hightouch built the Composable Customer Data Platform, which lets companies use their own data warehouse to activate customer data for marketing and operations. Customers include Autotrader, Calendly, Cars.com, Monday.com and PetSmart. Founded in 2018, Hightouch has about 580 employees and $332M in funding from investors including Goldman Sachs, Sapphire Ventures, ICONIQ and Y Combinator. Engineers get very high ownership: you run projects end to end and work directly with customers on their hardest scaling problems.</p><p><strong>Who can apply:</strong> Remote anywhere in the US or Canada (North America). Open to visa transfers, and the listing says the company can sponsor most visas.</p><p><strong>What you'll do:</strong></p><ul><li>Speed up the syncing process so customers can move large volumes of data to destinations like Facebook and Snapchat faster.</li><li>Help add real-time streaming syncs from sources like webhooks and queues.</li><li>Find and fix scaling and reliability bottlenecks as the company grows.</li><li>Work on the Personalization API, a low-latency caching layer serving millions of requests per second.</li><li>Extend the multi-region, multi-cloud backend to support data residency for global customers.</li></ul><p><strong>Requirements:</strong></p><ul><li>7+ years as a software engineer with strong distributed systems experience.</li><li>Strong skills in performance optimisation and troubleshooting.</li><li>Based in the US or Canada.</li></ul><p><strong>Compensation:</strong> $180K – $320K plus competitive equity. Full-time, remote in the US or Canada.</p>]]></description>
+    <salary><![CDATA[$180K – $320K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Software Engineer, Customer Studio Backend]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[hightouch-software-engineer-customer-studio-backend]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-hightouch-software-engineer-customer-studio-backend.html]]></url>
+    <company><![CDATA[Hightouch]]></company>
+    <city><![CDATA[]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Hightouch built the Composable Customer Data Platform used by companies like Autotrader, Calendly and PetSmart. Customer Studio is its second major product: a no-code suite that lets anyone activate data straight from their warehouse without writing SQL. It has grown very quickly and now accounts for about half of revenue. The team wants a product-minded backend engineer who thinks about architecture, scalability and reliability and is comfortable working with product specs.</p><p><strong>Who can apply:</strong> Remote anywhere in the US or Canada, or from San Francisco. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Push data warehouses to their limits on speed and interactivity, through query optimisation and pre-computed state.</li><li>Help customers build segments, run experiments and track audience performance in downstream tools.</li><li>Explore real-time audience computation and syncing as warehouses adopt CDC.</li><li>Use generative AI to make acting on data easier for users.</li></ul><p><strong>Requirements:</strong></p><ul><li>6–15 years of experience designing and building backend systems, ideally at high-growth startups.</li><li>Strong customer and product thinking.</li><li>Based in the US or Canada.</li></ul><p><strong>Compensation:</strong> $180K – $320K plus ISO stock options with early exercise and a 10-year post-termination exercise window. Full-time, remote in the US or Canada.</p>]]></description>
+    <salary><![CDATA[$180K – $320K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Forward Deployed Engineer]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[beacon-software-forward-deployed-engineer-toronto]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-beacon-software-forward-deployed-engineer-toronto.html]]></url>
+    <company><![CDATA[Beacon Software]]></company>
+    <city><![CDATA[Toronto]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Beacon Software buys, builds and holds vertical market software businesses for the long term. Founded in 2024 by Nilam Ganenthiran (former President of Instacart) and Divya Gupta (former Sequoia partner), it raised a $250M Series B in November 2025 from investors including D1 Capital, General Catalyst and the Collison brothers. This is a Palantir-style forward deployed role: you build running systems, not decks, and own the outcomes end to end.</p><p><strong>Who can apply:</strong> Hybrid in Toronto: at least 3 days a week in the office (4 preferred), plus 2–3 days a week of travel to portfolio company sites. Open to visa transfers and relocation.</p><p><strong>What you'll do:</strong></p><ul><li>Embed with portfolio companies, learn how they operate and find the 2–3 workflows where agentic software helps most.</li><li>Build integrations, prompts, evals and interfaces to launch the first AI agent loop at each company.</li><li>Run and tune deployed systems after launch, then hand them over cleanly.</li><li>Act as Beacon's technical face to each company's general manager.</li><li>Turn what you learn into reusable playbooks for future deployments.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–6 years in full-stack, customer-facing software engineering or forward deployed engineering.</li><li>Full-stack skills: TypeScript or Python backend, React frontend, SQL.</li><li>Has shipped real production LLM or agentic software with evals and outcome tracking.</li><li>Comfortable with frequent travel and working with non-technical operators.</li></ul><p><strong>Compensation:</strong> CA$180K – CA$260K base plus competitive equity. Full-time, hybrid in Toronto.</p>]]></description>
+    <salary><![CDATA[CA$180K – CA$260K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Senior Software Engineer (Infrastructure)]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[motion-senior-software-engineer-infrastructure]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-motion-senior-software-engineer-infrastructure.html]]></url>
+    <company><![CDATA[Motion]]></company>
+    <city><![CDATA[]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Motion is a creative strategy platform used by advertisers such as HexClad, Vuori and True Classic to analyse more than $11B in ad spend a year. Based in Toronto, founded in 2021, it has about 60 employees and $42M in funding. This is not a classic DevOps role: Motion wants a developer-first engineer, roughly 60% backend and 40% infrastructure, to join two engineers building persistent per-customer cloud environments at scale.</p><p><strong>Who can apply:</strong> Fully remote from Canada, the United States or Europe. The listing says it is not open to visa sponsorship, so you need existing work authorisation.</p><p><strong>What you'll do:</strong></p><ul><li>Write code that manages VM lifecycle, container updates, queues, observability and security for customer environments, scaling from about 500 to several thousand.</li><li>Design reliable abstractions for queues, locks and background tasks that other engineers build on.</li><li>Set infrastructure-as-code standards in Pulumi.</li><li>Work deep in Linux, containers, networking, storage and runtime debugging.</li><li>Ship weekly in a small, high-ownership team.</li></ul><p><strong>Requirements:</strong></p><ul><li>6–12 years of experience, including owning core infrastructure, ideally as an early startup engineer.</li><li>Tech stack: Node.js, TypeScript, Azure, Pulumi, Docker, MongoDB, Elasticsearch, Linux and Kubernetes.</li><li>Passionate about AI and comfortable in a high-bar environment.</li></ul><p><strong>Compensation:</strong> $250K – $325K USD base plus competitive equity. The company says it will pay well above the band for the right person.</p>]]></description>
+    <salary><![CDATA[$250K – $325K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Forward Deployed Engineer]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[relex-forward-deployed-engineer-montreal]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-relex-forward-deployed-engineer-montreal.html]]></url>
+    <company><![CDATA[RELEX Solutions]]></company>
+    <city><![CDATA[Montréal]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>RELEX Solutions provides an AI-native platform for retail and supply chain planning, used by companies such as AutoZone, The Home Depot, Dollar Tree, Circle K and M&S Food. Founded in 2005 in Helsinki, it has raised over $800M. This role sits in a fast-growing, startup-like unit where you spend most of your day writing code and own customer outcomes end to end.</p><p><strong>Who can apply:</strong> Based in Montréal (Toronto possible) and authorised to work in Canada; the listing is not open to visa sponsorship. East Coast hours, with about 30% travel to customer sites across North America.</p><p><strong>What you'll do:</strong></p><ul><li>Write production code (about 70% of your time): customer integrations, data pipelines and AI-driven solutions.</li><li>Be the main technical contact for 2–3 enterprise retail customers, from VP level to store operations.</li><li>Gather requirements and prototype solutions together with customers.</li><li>Own KPIs, solution performance and SLAs for live customer environments.</li><li>Travel about 30% of the time to customer sites in the US and Canada.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–8 years of client-facing software engineering experience.</li><li>Writes production code daily; tech stack includes Go, TypeScript, React, GCP, SQL and Python.</li><li>Product mindset and strong organisation across several accounts.</li><li>Authorised to work in Canada.</li></ul><p><strong>Compensation:</strong> CA$110K – CA$140K depending on location and experience, plus competitive equity.</p>]]></description>
+    <salary><![CDATA[CA$110K – CA$140K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Forward Deployed Software Engineer]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[lanart-forward-deployed-software-engineer]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-lanart-forward-deployed-software-engineer.html]]></url>
+    <company><![CDATA[Lanart]]></company>
+    <city><![CDATA[Montréal]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Lanart is a privately owned Canadian rug and bedding manufacturer founded in 1992 near Montréal, shipping thousands of rugs a week across North America. It grew 68% year over year, and within eight months of launching bedding became Canada's largest memory-foam pillow maker. The owner believes AI and automation can make Canadian manufacturing globally competitive, and the small team works hands-on with a startup mindset.</p><p><strong>Who can apply:</strong> On-site 5 days a week in Montréal or Saint-Jean-sur-Richelieu, QC. Canadian work authorisation required; not open to visa sponsorship. Up to C$10,000 in relocation costs reimbursed.</p><p><strong>What you'll do:</strong></p><ul><li>Lead the ERP rollout, including hands-on factory work like mounting scanners and deploying tablets.</li><li>Build automation tools and AI agents, for example to automate order entry.</li><li>Own full-stack apps, APIs, integrations and data pipelines linking ERP, logistics, commerce and factory systems.</li><li>Work directly with factory managers and drive projects with little oversight.</li></ul><p><strong>Requirements:</strong></p><ul><li>2+ years of full-time software engineering with production systems you built yourself.</li><li>Strong GitHub activity (the listing asks for 500+ contributions in the last year).</li><li>Tech: Python, SQL, APIs, AWS, Git and AI/automation tools.</li><li>Canadian work authorisation.</li></ul><p><strong>Compensation:</strong> CA$130K – CA$200K base plus variable pay tied to sales and operating profit, and competitive equity.</p>]]></description>
+    <salary><![CDATA[CA$130K – CA$200K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Founding Member of Technical Staff, Thermal / HVAC / Mechanical Engineer]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[aran-industries-founding-thermal-hvac-mechanical-engineer]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-aran-industries-founding-thermal-hvac-mechanical-engineer.html]]></url>
+    <company><![CDATA[Aran Industries]]></company>
+    <city><![CDATA[]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Aran Industries is an AI-native architecture, engineering and construction firm building data centers and industrial megaprojects. It has 7 employees and $15M in funding, and aims to automate 90% of design and engineering documentation work. You don't need prior software experience: their engineers write code with AI coding agents every day. What matters is that you understand the physics and the trade-offs.</p><p><strong>Who can apply:</strong> Remote in Canada or the United States. H-1B transfers only; no new visa sponsorship.</p><p><strong>What you'll do:</strong></p><ul><li>Deliver complete mechanical and HVAC packages: cooling loads, airflow and CFD, chilled-water and liquid-cooling designs, equipment sizing, P&IDs and 3D models.</li><li>Build a parametric engine that generates these designs for any data center site.</li><li>Automate sizing, equipment selection and thermal calculations.</li><li>Connect mechanical designs with electrical and structural systems.</li><li>Use AI coding agents like Claude Code to build the workflows.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–15 years as a thermal, HVAC or mechanical engineer.</li><li>Strong grounding in heat transfer, fluid dynamics, thermodynamics and CFD.</li><li>Experience with liquid cooling and chilled-water systems is a plus.</li></ul><p><strong>Compensation:</strong> $150K – $250K base plus 0.20–0.80% founding-team equity.</p>]]></description>
+    <salary><![CDATA[$150K – $250K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Senior Founding Engineer, Platform & AI]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[publicus-senior-founding-engineer-platform-ai]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-publicus-senior-founding-engineer-platform-ai.html]]></url>
+    <company><![CDATA[Publicus]]></company>
+    <city><![CDATA[Toronto]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Publicus builds an AI platform for government procurement: market intelligence for businesses and early warning for governments. It is an early-stage Toronto startup led by two founders, with $3M in funding. Team members work directly with the founders and own features from customer conversation to launch.</p><p><strong>Who can apply:</strong> On-site in Toronto, 5 days a week. Not open to visa sponsorship; relocation considered case by case for exceptional candidates. No travel.</p><p><strong>What you'll do:</strong></p><ul><li>Design the data engine that collects and matches information from hundreds of government sources.</li><li>Scale the platform and own infrastructure and CI/CD.</li><li>Deploy into secure government environments.</li><li>Set technical standards for the growing team.</li></ul><p><strong>Requirements:</strong></p><ul><li>4+ years as a software or platform engineer at top tech companies or high-impact startups.</li><li>Tech stack: TypeScript, Node.js, React, PostgreSQL, MongoDB, LLM APIs, containers and infrastructure as code.</li></ul><p><strong>Compensation:</strong> CA$220K – CA$280K base plus 0.25–0.5% equity.</p>]]></description>
+    <salary><![CDATA[CA$220K – CA$280K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Senior Product Manager, Growth]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[homebase-senior-product-manager-growth]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-homebase-senior-product-manager-growth.html]]></url>
+    <company><![CDATA[Homebase]]></company>
+    <city><![CDATA[Toronto]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Homebase is the all-in-one app for hourly teams: scheduling, time clocks, payroll, team messaging and HR, used by more than 100,000 small businesses. Founded in 2014, it has about 850 employees and $190M in funding. This senior PM takes over a complex, multi-user onboarding funnel and runs fast experiments.</p><p><strong>Who can apply:</strong> Hybrid in the Greater Toronto Area or San Francisco, in the office every Tuesday and Wednesday. Not open to visa sponsorship. Toronto pay is set in CAD.</p><p><strong>What you'll do:</strong></p><ul><li>Own everything after sign-up: onboarding, trial-to-paid conversion and the freemium fallback.</li><li>Dig into funnel data in Amplitude daily and ship fixes with design and engineering.</li><li>Run a fast A/B testing programme to get users to their 'aha moment' sooner.</li><li>Build segment-specific onboarding with Growth Marketing.</li><li>Set an AI-first onboarding strategy and prove the AI features work.</li></ul><p><strong>Requirements:</strong></p><ul><li>8+ years of experience, including 4–5+ years as a growth, onboarding or activation PM.</li><li>Has owned onboarding for a complex multi-user product end to end.</li><li>Hands-on with A/B testing and analytics tools like Amplitude, Mixpanel and Statsig.</li></ul><p><strong>Compensation:</strong> $200K – $260K base in San Francisco (Toronto pay set in CAD) plus stock options.</p>]]></description>
+    <salary><![CDATA[$200K – $260K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Staff Product Designer, AI Creative Tools]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[hightouch-staff-product-designer-ai-creative-tools]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-hightouch-staff-product-designer-ai-creative-tools.html]]></url>
+    <company><![CDATA[Hightouch]]></company>
+    <city><![CDATA[]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Hightouch's Agentic Marketing Platform lets marketers set goals and have AI agents personalise every customer interaction. This role builds Ad Studio, an AI creative tool that uses first-party data and performance signals to produce ads, starting with AI video editing and a Figma-like static editor. Small teams of a designer and a couple of engineers take ideas from zero to one, with no PM handing over specs.</p><p><strong>Who can apply:</strong> Remote in Canada or US time zones. Not open to visa sponsorship. One or two team off-sites a year plus one company off-site.</p><p><strong>What you'll do:</strong></p><ul><li>Design the AI video and static visual editors inside Ad Studio.</li><li>Take new product ideas from 0 to 1 with a small team of engineers.</li><li>Work with the Head of Product Design and a team of seven product designers.</li></ul><p><strong>Requirements:</strong></p><ul><li>5–20 years as a product designer at Staff level, or upper Senior on a clear path to Staff.</li><li>Strong individual contributor (not returning from a long management stint).</li><li>Tools: Figma; comfort with AI coding tools like Claude Code or Cursor is a plus.</li></ul><p><strong>Compensation:</strong> $210K – $270K plus competitive equity. Full-time, remote.</p>]]></description>
+    <salary><![CDATA[$210K – $270K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Chief of Staff to Founder]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[lanart-chief-of-staff-to-founder]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-lanart-chief-of-staff-to-founder.html]]></url>
+    <company><![CDATA[Lanart]]></company>
+    <city><![CDATA[Montréal]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Lanart is a privately owned Canadian rug and bedding manufacturer founded in 1992 near Montréal. It grew revenue 68% year over year and, within eight months of launching bedding, became Canada's largest memory-foam pillow maker. This is an execution and judgement role across growth, operations, finance, recruiting, suppliers and technology.</p><p><strong>Who can apply:</strong> On-site 5 days a week in Montréal or Saint-Jean-sur-Richelieu, QC. Canadian work authorisation required; not open to visa sponsorship. Up to C$10,000 in relocation costs reimbursed. Coding is not required.</p><p><strong>What you'll do:</strong></p><ul><li>Turn unclear priorities into plans with owners, deadlines and results.</li><li>Lead cross-functional projects like product costing, sourcing, operational improvements, financial analysis and recruiting.</li><li>Handle urgent issues and follow through with stakeholders on your own.</li><li>Prepare short briefs, models and dashboards that help the founder decide.</li><li>Work with technical specialists and vendors on software, data or automation projects.</li></ul><p><strong>Requirements:</strong></p><ul><li>1–10 years as a chief of staff, founder or operator.</li><li>Proven ownership of multi-team projects with measurable outcomes.</li><li>Strong numbers skills, advanced spreadsheets and clear writing.</li><li>AI, data or automation skills are a big plus but not required.</li><li>Canadian work authorisation.</li></ul><p><strong>Compensation:</strong> CA$100K – CA$150K base. A performance incentive is being considered and would be confirmed before an offer.</p>]]></description>
+    <salary><![CDATA[CA$100K – CA$150K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[General Manager, Consumer Brands & Growth]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[lanart-general-manager-consumer-brands-growth]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-lanart-general-manager-consumer-brands-growth.html]]></url>
+    <company><![CDATA[Lanart]]></company>
+    <city><![CDATA[Montréal]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Lanart has manufactured textiles and flooring in Canada for 35 years, launched bedding in 2025 and grew revenue 68% year over year. This is a commercial ownership role: you lead iCustom Rug and Maple Sleep and develop the licensed Roots and Martha Stewart bedding businesses.</p><p><strong>Who can apply:</strong> On-site 5 days a week in Montréal or Saint-Jean-sur-Richelieu, QC. Canadian work authorisation required; not open to visa sponsorship. French is not required. Up to C$10,000 in relocation costs reimbursed.</p><p><strong>What you'll do:</strong></p><ul><li>Build and run growth plans for the rug and bedding brands across current and new sales channels.</li><li>Own product development, sourcing, pricing, merchandising, conversion, retention, inventory and cash.</li><li>Track net sales, contribution margin, acquisition cost and lifetime value, and use forecasting to grow profitably.</li><li>Lead contractors and build a small, high-output team.</li></ul><p><strong>Requirements:</strong></p><ul><li>5–10 years as a general manager or founder with measurable results growing a brand or product line.</li><li>Strong forecasting and unit-economics skills and advanced spreadsheets.</li><li>Comfortable executing independently in an ambiguous environment.</li><li>Canadian work authorisation.</li></ul><p><strong>Compensation:</strong> CA$150K – CA$250K base. A performance-based incentive is being developed; no equity is planned.</p>]]></description>
+    <salary><![CDATA[CA$150K – CA$250K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Senior Enterprise Account Executive, EMEA]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[flagright-senior-enterprise-account-executive-emea]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-flagright-senior-enterprise-account-executive-emea.html]]></url>
+    <company><![CDATA[Flagright]]></company>
+    <city><![CDATA[London]]></city>
+    <country><![CDATA[GB]]></country>
+    <description><![CDATA[<p>Flagright is an AI operating system for financial crime compliance, trusted by more than 100 fintechs and banks in 30+ countries. Its platform brings transaction monitoring, watchlist screening, investigations and governance into one system and can deploy in as little as two weeks. Founded in 2021, it has raised about $20M. This London hire owns the full enterprise sales cycle in Europe.</p><p><strong>Who can apply:</strong> Hybrid in London, 3 days a week in the office, with travel once or twice a month to customers and events across Europe. Not open to visa sponsorship.</p><p><strong>What you'll do:</strong></p><ul><li>Own the enterprise sales cycle from discovery to close with banks, fintechs and financial institutions.</li><li>Build pipeline through inbound, outbound and events across Europe.</li><li>Become an expert in Flagright's platform and AML compliance use cases, and run strong demos yourself.</li><li>Coach junior AEs and SDRs and improve the sales playbook.</li><li>Work with product, engineering and customer teams during evaluations and POCs.</li></ul><p><strong>Requirements:</strong></p><ul><li>5+ years as an Enterprise Account Executive carrying a $2M+ quota.</li><li>Experience selling complex, multi-stakeholder deals, ideally in fintech, banking or compliance.</li><li>Able to travel frequently across Europe.</li><li>UK work authorisation.</li></ul><p><strong>Compensation:</strong> £100K – £118K base, OTE £200K – £235K (50/50 split, $2.2M annual target), plus competitive equity.</p>]]></description>
+    <salary><![CDATA[£100K – £118K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Senior Sales Manager]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[katana-senior-sales-manager-toronto]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-katana-senior-sales-manager-toronto.html]]></url>
+    <company><![CDATA[Katana Cloud Inventory]]></company>
+    <city><![CDATA[Toronto]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>Katana makes cloud inventory and manufacturing software for growing product businesses. Founded in 2017, it has about 100 employees and $62M in funding. The revenue team is changing fast: a partner programme is being rebuilt, BDRs are ramping and roughly one new AE joins every month. This manager runs the team's daily rhythm so the VP of Revenue can focus on strategy.</p><p><strong>Who can apply:</strong> Hybrid in Toronto, about 1–2 days a week at the shared office, with travel once or twice a year. Not open to visa sponsorship.</p><p><strong>What you'll do:</strong></p><ul><li>Manage all AEs directly, with regular 1:1s and weekly coaching on live deals.</li><li>Run the weekly pipeline and deal-qualification review and fix where deals stall.</li><li>Own the sales forecast end to end, aiming to land within 15% of actuals by day 60.</li><li>Hire and onboard new AEs with a clear plan to a first win.</li><li>Use CRM data to track performance and work closely with BDRs, Solutions Engineers, Marketing and Customer Success.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–5 years as a sales manager at a B2B SaaS company.</li><li>Strong forecasting, pipeline management and deal coaching skills.</li><li>Lives within an easy commute of Toronto.</li></ul><p><strong>Compensation:</strong> CA$147K base, OTE CA$294K, plus competitive equity.</p>]]></description>
+    <salary><![CDATA[CA$147K – CA$147K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Head of Customer Support]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[turtles-head-of-customer-support]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-turtles-head-of-customer-support.html]]></url>
+    <company><![CDATA[Turtles]]></company>
+    <city><![CDATA[]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Turtles is an AI platform for marketplaces, helping 30M+ shoppers find products across passion-driven communities and helping brands like Nike, LEGO and Jimmy Choo reach new fans. Founded in 2025, it is profitable, at a nine-figure revenue pace, and grew more than 4x last year. The support team has 20 people today and needs to more than double next year, without turning into a basic call center.</p><p><strong>Who can apply:</strong> Fully remote anywhere in the US or Canada, mainly on US Eastern hours, with some early or late calls each week for team members in Asia and Europe. Not open to visa sponsorship.</p><p><strong>What you'll do:</strong></p><ul><li>Lead and scale the support team from about 20 to 50+ people.</li><li>Keep world-class, friendly service as the team grows.</li><li>Roll out and improve AI tools and automated support channels such as Intercom Fin, to serve customers better and faster.</li><li>Own SLAs, response times and customer satisfaction.</li></ul><p><strong>Requirements:</strong></p><ul><li>4+ years in customer support or operations, including time as a manager or head of a support team.</li><li>Has scaled a support operation from about 10–20 agents to around 50.</li><li>Experience implementing AI and automation in support.</li></ul><p><strong>Compensation:</strong> $130K – $170K base plus a meaningful annual bonus tied to SLAs, response times and CSAT. No equity.</p>]]></description>
+    <salary><![CDATA[$130K – $170K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Negotiator]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[moresby-group-negotiator-toronto]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-moresby-group-negotiator-toronto.html]]></url>
+    <company><![CDATA[The Moresby Group]]></company>
+    <city><![CDATA[Toronto]]></city>
+    <country><![CDATA[CA]]></country>
+    <description><![CDATA[<p>The Moresby Group is a Toronto-based firm, founded by two ex-McKinsey consultants and owned by Cambridge Capital, that helps the world's largest companies save money by renegotiating with their long tail of suppliers. Its negotiators sit on the buyer's side and run waves of 30 to 50 price negotiations at a time, backed by data from 100,000+ past negotiations. The firm has negotiated $10B in the last twelve months and has a team of about 25 people.</p><p><strong>Who can apply:</strong> Canada-based, working Eastern Time hours, with an in-person week in Toronto about every six weeks. Not open to visa sponsorship.</p><p><strong>What you'll do:</strong></p><ul><li>Run many supplier negotiations at once to secure cost reductions for Fortune 1000 clients.</li><li>Research each supplier's business and decision-makers to plan your approach.</li><li>Spot patterns and leverage across supplier relationships and market conditions.</li><li>Build clear business cases that move suppliers to better pricing while keeping relationships strong.</li></ul><p><strong>Requirements:</strong></p><ul><li>6–12 years as an account executive in high-volume B2B tech or commercial sales.</li><li>A strong closer comfortable with complex, multi-stakeholder deals.</li><li>CRM experience (Salesforce, HubSpot).</li><li>Based in Canada, working Eastern Time.</li></ul><p><strong>Compensation:</strong> CA$120K – CA$150K base, OTE CA$300K – CA$350K (uncapped, paid as a percentage of savings), plus competitive equity.</p>]]></description>
+    <salary><![CDATA[CA$120K – CA$150K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Senior AI Product Manager]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[asha-health-senior-ai-product-manager]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-asha-health-senior-ai-product-manager.html]]></url>
+    <company><![CDATA[Asha Health]]></company>
+    <city><![CDATA[New York]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Asha Health is building an AI operating system for outpatient care that lets medical practices launch their own AI clinic to support patients between visits. Backed by Y Combinator, General Catalyst and others, it raised a $4.4M seed round and has more demand than it can onboard. This role is for a builder: a strong engineer who acts as their own PM, talks to customers and decides what to build.</p><p><strong>Who can apply:</strong> On-site 5 days a week in Manhattan, New York. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Talk to customers and decide what to build, why and how.</li><li>Code and ship AI products end to end every day.</li><li>Lead a small engineering team of humans and AI agents.</li><li>Own the product roadmap and the bar for product and UX quality.</li><li>Work daily with the CEO, CTO and CMO.</li></ul><p><strong>Requirements:</strong></p><ul><li>Bachelor's degree in computer science or a related field.</li><li>At least 2 years of software engineering experience; 1+ year as a Product Manager preferred.</li><li>3–6 years overall as an engineer turned PM.</li></ul><p><strong>Compensation:</strong> $180K – $260K base plus 0.5–1.25% equity.</p>]]></description>
+    <salary><![CDATA[$180K – $260K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Product Manager]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[arca-product-manager-new-york]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-arca-product-manager-new-york.html]]></url>
+    <company><![CDATA[Arca]]></company>
+    <city><![CDATA[New York]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Arca is a wealth management firm built from the ground up with AI. It started by acquiring firms managing over $1B in client assets, so it builds against real advisors and real clients from day one. Founded in 2025, it has about 15 people and $64M in funding. This individual-contributor PM owns areas end to end and works directly with the founder and engineering team.</p><p><strong>Who can apply:</strong> On-site 5 days a week in Flatiron, New York City. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Rebuild advisor and operations workflows like meeting prep, onboarding and compliance so AI agents carry the load.</li><li>Help define the new client experience where people see their goals, portfolio and full financial picture.</li><li>Decide what agents do on their own and where an advisor signs off.</li><li>Write clear specs, set priorities and measure whether launches worked.</li><li>Help shape a lightweight product process and mentor newer PMs.</li></ul><p><strong>Requirements:</strong></p><ul><li>4–8 years as a product manager who has owned a product area end to end.</li><li>Has shipped AI features and uses AI tools daily.</li><li>Consumer (B2C) startup experience is the priority; fintech or wealth experience is a plus.</li></ul><p><strong>Compensation:</strong> $200K – $300K base plus competitive equity.</p>]]></description>
+    <salary><![CDATA[$200K – $300K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Product Manager, Finance & Accounting]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[ironflow-ai-product-manager-finance-accounting]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-ironflow-ai-product-manager-finance-accounting.html]]></url>
+    <company><![CDATA[Ironflow AI]]></company>
+    <city><![CDATA[San Diego]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Ironflow AI is building an AI-native ERP covering purchasing, inventory, planning, manufacturing and finance for companies in aerospace, defense and advanced manufacturing. Founded in 2025, it has 12 employees and $12M in funding. This PM owns the general ledger, AP, AR, costing, close and financial reporting.</p><p><strong>Who can apply:</strong> Hybrid, 3 days a week in the San Diego office, with travel to customer sites. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Set the roadmap for the finance and accounting product.</li><li>Work with controllers, accountants and CFOs to understand real workflows and where spreadsheets fill the gaps.</li><li>Write clear specs with business rules and acceptance criteria and break big features into shippable pieces.</li><li>Test features against real customer scenarios before release and stay close to customers after launch.</li></ul><p><strong>Requirements:</strong></p><ul><li>4–8 years in product management or related operator roles such as finance advisory or ERP implementation.</li><li>Familiar with ERP and accounting systems like NetSuite, QuickBooks, Epicor, SAP or Sage.</li><li>US citizen or Green Card holder.</li></ul><p><strong>Compensation:</strong> $185K – $205K base plus competitive equity.</p>]]></description>
+    <salary><![CDATA[$185K – $205K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Clinical Agent Lead (Product)]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[thesis-care-clinical-agent-lead-product]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-thesis-care-clinical-agent-lead-product.html]]></url>
+    <company><![CDATA[Thesis Care]]></company>
+    <city><![CDATA[New York]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Thesis Care combines AI with expert clinicians to handle clinical support work at a scale human teams alone can't reach. Founded in 2024, it has raised about $60M. This is not a traditional PM role: you work with clients on requirements, partner with engineering to ship, review and contribute code, and keep improving agents in production.</p><p><strong>Who can apply:</strong> Hybrid, 3+ days a week in the Flatiron, New York City office. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Own clinical AI agents from idea to deployment, including sprint planning with engineering.</li><li>Review pull requests and contribute code with AI-assisted tools like Cursor and Codex.</li><li>Meet clients to gather requirements and scope new agents based on real clinical workflows.</li><li>Define how agents are evaluated and monitored in production and drive the next iteration.</li><li>Spot reusable patterns across clients and turn them into scalable capabilities.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–5 years as a software engineer turned PM, or as a founder at an early-stage startup.</li><li>Technical enough to work in a TypeScript/Node.js/React codebase.</li><li>Comfortable with clinicians and customers and with ambiguity.</li></ul><p><strong>Compensation:</strong> $175K – $250K base plus early-stage equity (about $50K – $75K a year at the current valuation) and benefits.</p>]]></description>
+    <salary><![CDATA[$175K – $250K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Founding Product Designer]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[colare-founding-product-designer]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-colare-founding-product-designer.html]]></url>
+    <company><![CDATA[Colare]]></company>
+    <city><![CDATA[San Francisco]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Colare is an end-to-end hiring platform for hardtech teams in industries like automotive, aerospace, energy and defense. Its AI-powered simulations recreate real engineering work, from CAD modelling to systems problems, so companies can assess candidates the way they actually work. It is a pre-seed startup of about 10 people backed by Afore Capital, Garage Capital and Acadian Ventures.</p><p><strong>Who can apply:</strong> Hybrid, 3–4 days a week in San Francisco; remote possible for exceptional candidates. The company can sponsor J-1 and TN visas but not H-1B or O-1.</p><p><strong>What you'll do:</strong></p><ul><li>Learn the product across recruiters, engineers and candidates and find where the experience breaks down.</li><li>Create and enforce one consistent design language across the platform.</li><li>Use product data (PostHog, session recordings) to guide design improvements.</li><li>Work with engineering, product and go-to-market on every surface of the product.</li><li>Redesign and build the Colare website, including front-end implementation.</li></ul><p><strong>Requirements:</strong></p><ul><li>2–4 years in product design with front-end skills (TypeScript, Figma).</li><li>Strong design taste and comfortable shipping fast in a scrappy team.</li></ul><p><strong>Compensation:</strong> $140K – $185K (the listing also mentions a $120K – $180K base) plus competitive equity.</p>]]></description>
+    <salary><![CDATA[$140K – $185K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Senior Visual Designer]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[pangram-labs-senior-visual-designer]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-pangram-labs-senior-visual-designer.html]]></url>
+    <company><![CDATA[Pangram Labs]]></company>
+    <city><![CDATA[Brooklyn]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Pangram Labs builds AI detection systems and publishes research on detecting AI-written content. Founded in 2023, it has about 25 employees and $13M in funding, with all roles in person in Brooklyn. This is a traditional visual and brand design role, not a product design role.</p><p><strong>Who can apply:</strong> On-site at the downtown Brooklyn office Monday to Friday, with occasional remote days as needed. Not open to visa sponsorship: US citizens and Green Card holders only. Relocation support is available for people moving to New York.</p><p><strong>What you'll do:</strong></p><ul><li>Own Pangram's visual identity across brand, web, marketing and product.</li><li>Keep brand assets, guidelines and documentation up to date.</li><li>Create marketing materials with the growth team: social and static ads, launch visuals, sales collateral and event materials.</li><li>Design the main website and landing pages (no coding required).</li><li>Test and improve ad creative to boost campaign performance.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–8 years as a visual or brand designer, ideally at a tech company or an agency with tech clients.</li><li>A strong portfolio of brand, graphic and web design work that shipped.</li><li>Tools: Figma, Adobe Creative Cloud, Illustrator, Photoshop; After Effects and Webflow are a plus.</li></ul><p><strong>Compensation:</strong> $150K – $210K base plus equity vesting over 4 years.</p>]]></description>
+    <salary><![CDATA[$150K – $210K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Staff Product Designer]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[alta-staff-product-designer]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-alta-staff-product-designer.html]]></url>
+    <company><![CDATA[Alta]]></company>
+    <city><![CDATA[New York]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Alta is an AI personal style app that helps people choose outfits and shop smarter. It has raised over $30M, was named to TIME's best inventions and Vogue 100, and users have created more than 250M outfits. As the sole designer, you shape how millions of people use AI shopping.</p><p><strong>Who can apply:</strong> In person 5 days a week at Alta's SoHo office in New York City. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Own all product design, from concept to pixel-perfect delivery.</li><li>Design smooth mobile flows with animations and micro-interactions that feel premium.</li><li>Work daily with the CEO, CTO and engineers.</li><li>Design gamification, engagement loops and social features that drive growth.</li><li>Build Alta's design system from scratch and support marketing design.</li></ul><p><strong>Requirements:</strong></p><ul><li>5+ years designing consumer mobile products, currently an individual contributor.</li><li>A track record of polished apps that real users love.</li><li>Experience with AI features, gamification or shopping products is a plus.</li></ul><p><strong>Compensation:</strong> $175K – $240K base (bands depend on experience) plus equity and healthcare benefits.</p>]]></description>
+    <salary><![CDATA[$175K – $240K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Applied Data Scientist]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[vi-applied-data-scientist]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-vi-applied-data-scientist.html]]></url>
+    <company><![CDATA[Vi]]></company>
+    <city><![CDATA[Boston]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Vi is an AI execution layer for healthcare, life sciences and wellness, turning fragmented health data into measurable action. Its partners have supported 190M+ patients and members. The company has about 100–130 people, over $150M in revenue and $50M+ in funding.</p><p><strong>Who can apply:</strong> Remote in the US, preferably working Eastern to Central hours, with a quarterly team offsite in New York and about 10% client travel. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Own 3–5 enterprise healthcare accounts from data integration to production pipelines.</li><li>Design and defend studies with real commercial impact, such as predicting which patients need surgery.</li><li>Build automated per-customer pipelines to train, score and deliver insights.</li><li>Run working sessions with clinical, IT and analytics leaders at health systems and plans.</li><li>Feed patterns across accounts back into the product roadmap.</li></ul><p><strong>Requirements:</strong></p><ul><li>4+ years as an applied data scientist.</li><li>Production Python (pandas, scikit-learn, Airflow) and Spark/PySpark on large datasets.</li><li>Strong client-facing skills with senior stakeholders.</li></ul><p><strong>Compensation:</strong> $180K – $240K total cash (90% base, 10% bonus) plus equity with regular liquidity events.</p>]]></description>
+    <salary><![CDATA[$180K – $240K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Healthcare Claims Data Analyst]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[mending-healthcare-claims-data-analyst]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-mending-healthcare-claims-data-analyst.html]]></url>
+    <company><![CDATA[Mending]]></company>
+    <city><![CDATA[New York]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Mending builds the technology that helps employers, health plans, TPAs, brokers and Direct Primary Care (DPC) practices work together at scale. Its data platform integrates DPC into health plans to lower costs and improve access. Founded in 2021, it has raised about $4M.</p><p><strong>Who can apply:</strong> Hybrid in New York City, in the office on Thursdays (Times Square). No travel. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Turn claims, eligibility and DPC data into insights, benchmarks and case studies.</li><li>Build client-facing reporting.</li><li>Manage internal analytics.</li><li>Work with engineering to support commercial growth and research.</li></ul><p><strong>Requirements:</strong></p><ul><li>4+ years in healthcare analytics working hands-on with claims data (value-based, commercial or consulting analytics).</li><li>Tools: SQL, Python, Metabase and Excel.</li></ul><p><strong>Compensation:</strong> $100K – $135K base plus competitive equity.</p>]]></description>
+    <salary><![CDATA[$100K – $135K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Investor Relations]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[soma-capital-investor-relations]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-soma-capital-investor-relations.html]]></url>
+    <company><![CDATA[Soma Capital]]></company>
+    <city><![CDATA[San Francisco]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Soma Capital is an early- to late-stage venture fund with $1B+ under management and investments in 30+ unicorns, including OpenAI, Anthropic, Ramp, Rippling, Deel and Mercor. It invests in AI, infrastructure, robotics, energy, space tech and life sciences. The fund is led by Aneel Ranadive and has a lean team of about 20.</p><p><strong>Who can apply:</strong> In the office in San Francisco. Open to visa transfers, reviewed case by case.</p><p><strong>What you'll do:</strong></p><ul><li>Update top LPs (endowments, pension funds, sovereign wealth funds) on portfolio growth and co-investment opportunities.</li><li>Source and build relationships with new institutional investors.</li><li>Work on multi-hundred-million-dollar SPV co-investments.</li><li>Work with the investment team from seed to late stage.</li><li>Keep the CRM organised.</li></ul><p><strong>Requirements:</strong></p><ul><li>2+ years in investor relations, fundraising or a placement agent role.</li><li>Highly organised, detail-oriented and comfortable in a fast-paced team.</li></ul><p><strong>Compensation:</strong> $150K – $300K base, OTE $180K – $360K, with performance-based economics including carry.</p>]]></description>
+    <salary><![CDATA[$150K – $300K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[VP of Finance]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[interface-ai-vp-of-finance]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-interface-ai-vp-of-finance.html]]></url>
+    <company><![CDATA[interface.ai]]></company>
+    <city><![CDATA[San Francisco]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>interface.ai builds AI agents for US banks and credit unions, helping members get support and complete banking tasks by voice, chat and digital channels. Founded in 2019, it has about 140 employees and raised a $30M Series A. You run finance yourself, AI-first, using outside accountants and advisors where it makes sense.</p><p><strong>Who can apply:</strong> On-site 5 days a week in San Francisco's Financial District. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Own cash management, forecasting and runway planning.</li><li>Own the operating plan, rolling forecasts and board metrics like ARR, retention and margins.</li><li>Build approval workflows, spend policy and vendor checks.</li><li>Own the monthly close, ASC 606 revenue recognition and the annual audit.</li><li>Lead board and investor reporting and the next fundraise.</li><li>Automate close, payables and reporting with AI.</li></ul><p><strong>Requirements:</strong></p><ul><li>5+ years as a Director or VP of Finance, with at least 2 years at a Series A–D startup.</li><li>Has personally owned the close, the financial model and the board pack.</li><li>Strong GAAP and SaaS revenue recognition knowledge.</li><li>Uses AI tools daily.</li></ul><p><strong>Compensation:</strong> $260K – $320K base plus performance bonus and competitive equity.</p>]]></description>
+    <salary><![CDATA[$260K – $320K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Implementation Specialist]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[double-implementation-specialist]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-double-implementation-specialist.html]]></url>
+    <company><![CDATA[Double]]></company>
+    <city><![CDATA[]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Double is an AI-powered close management tool for accountants that connects directly to ledgers and helps teams run 100,000+ closes a month. Founded in 2020, it has about 75 employees and $13M in funding. This role is essentially an SMB customer success manager for new customers.</p><p><strong>Who can apply:</strong> Remote in the US, working Mountain, Central or Eastern hours, 40 hours a week. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Run onboarding and training calls on Zoom with new customers.</li><li>Manage implementation for a portfolio of small and mid-sized accounting firms for their first 90–100 days.</li><li>Be the main contact for new customers and help drive a high renewal rate.</li><li>Document customer feedback and feature requests for the product team.</li></ul><p><strong>Requirements:</strong></p><ul><li>2–3 years of bookkeeping or accounting experience (required).</li><li>Customer success or SaaS experience is a plus.</li><li>Comfortable with tools like QuickBooks, Xero, Salesforce and Zoom.</li></ul><p><strong>Compensation:</strong> $70K – $90K base, OTE $80K – $100K, plus competitive equity.</p>]]></description>
+    <salary><![CDATA[$70K – $90K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Clinical Implementation Lead]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[psyrin-clinical-implementation-lead]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-psyrin-clinical-implementation-lead.html]]></url>
+    <company><![CDATA[Psyrin]]></company>
+    <city><![CDATA[San Francisco]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Psyrin was founded by psychiatrists, clinical psychologists and AI researchers. Its HIPAA-compliant AI voice agent, Mira, guides patients through intake by phone or at a clinic kiosk, then writes the assessment, treatment plan and notes and sends them to the clinic's EHR. As the first dedicated hire in this function, your playbooks will shape how Psyrin grows from 10+ clinics to hundreds.</p><p><strong>Who can apply:</strong> Hybrid, 3 days a week in the San Francisco Bay Area. Remote US candidates are considered with one week a month in SF for the first 6 months. About 30% travel to clinic sites. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Run each implementation from kickoff to go-live, including EHR integration and on-site launches.</li><li>Train clinicians, intake coordinators and admin staff on Mira's workflows.</li><li>Meet regularly with clinical directors, IT leads and executives.</li><li>Track adoption and outcomes per clinic and treat safety issues as urgent.</li><li>Own renewals and grow accounts with new sites and applications.</li></ul><p><strong>Requirements:</strong></p><ul><li>5+ years in behavioral health, healthcare operations or health-tech implementation or customer success (3–4 years considered for exceptional candidates).</li><li>Direct experience in community behavioral health settings such as CCBHCs, FQHCs or addiction treatment.</li><li>Has led software rollouts in clinics and worked with senior stakeholders.</li><li>Working knowledge of HIPAA.</li></ul><p><strong>Compensation:</strong> $150K – $185K base plus a bonus targeted at 10% of base, 0.25–0.5% equity, fully paid health, dental and vision, 401(k) match and unlimited PTO.</p>]]></description>
+    <salary><![CDATA[$150K – $185K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Registered Dietitian (Remote)]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[kickoff-registered-dietitian-remote]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-kickoff-registered-dietitian-remote.html]]></url>
+    <company><![CDATA[Kickoff]]></company>
+    <city><![CDATA[]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Kickoff is the first provider of personal training covered by health insurance, and it is building AI-first. Its coaches are both Registered Dietitians and Certified Personal Trainers and guide clients through personalised exercise and nutrition programmes. Founded in 2018, Kickoff has raised $30M.</p><p><strong>Who can apply:</strong> Fully remote from anywhere in the US with flexible hours. W2 or 1099. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Deliver nutrition and wellness coaching through structured video sessions.</li><li>Design personalised nutrition, fitness and wellness programmes for each client.</li><li>Own client outcomes like weight management, chronic disease support and behaviour change.</li><li>Keep in touch with clients through messages and async video.</li><li>Help mentor new dietitians.</li></ul><p><strong>Requirements:</strong></p><ul><li>Active RD/RDN with current CDR registration.</li><li>1+ year of direct one-on-one client experience.</li><li>CPT certification, or willing to get one within 3 months (Kickoff helps pay for it).</li><li>At least 20 client hours a week once ramped.</li></ul><p><strong>Compensation:</strong> $60 per hour for client sessions ($70 for referred clients), $50 during the first 2–3 weeks, plus $30 per hour for admin time. W2 adds benefits and 7 days of PTO.</p>]]></description>
+    <salary><![CDATA[$60 – $70 per hour]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Founding Deployment Strategist]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[united-accountants-founding-deployment-strategist]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-united-accountants-founding-deployment-strategist.html]]></url>
+    <company><![CDATA[United Accountants]]></company>
+    <city><![CDATA[New York]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>United Accountants takes majority stakes in established accounting firms, keeps the owners as partners and grows the firms through acquisitions and better ways of working. Its engineers and product people work inside those firms building Justine, an AI that carries out client work. It is a venture-backed team of 7 with $4.5M in funding.</p><p><strong>Who can apply:</strong> In person 5 days a week near Union Square, New York, with much of the week on site at partner accounting firms, mainly in the Northeast. Open to visa transfers. Relocation support depends on the move.</p><p><strong>What you'll do:</strong></p><ul><li>Spend most of your time at partner firms with forward deployed engineers.</li><li>Map how each firm works and decide what Justine takes on first.</li><li>Prototype automations with AI tools such as Claude and build what works into the product.</li><li>Lead change management, drive adoption and measure hours saved.</li><li>Help the M&A team assess target firms' workflows during diligence.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–7 years as a deployment strategist, implementation manager or solutions consultant.</li><li>Comfortable with Python and SQL.</li><li>Happy with heavy client travel in a consulting-style rhythm.</li></ul><p><strong>Compensation:</strong> $175K – $225K base plus competitive equity.</p>]]></description>
+    <salary><![CDATA[$175K – $225K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Senior Agent Strategy Manager]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[assort-health-senior-agent-strategy-manager]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-assort-health-senior-agent-strategy-manager.html]]></url>
+    <company><![CDATA[Assort Health]]></company>
+    <city><![CDATA[San Francisco]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Assort Health builds AI agents that manage the patient journey for healthcare providers, from call centers and intake to referrals and payments. Built on 190 million patient interactions, it recently raised a $120M Series C at a $1.2B valuation, with $222M in total funding and about 230 employees.</p><p><strong>Who can apply:</strong> Hybrid in San Francisco (preferred) or New York City. No relocation support. Travel up to 25%. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Manage 10–15 complex accounts worth $3–5M in ARR from go-live to renewal and expansion.</li><li>Advise healthcare leaders on where AI improves performance and patient access.</li><li>Oversee onboarding and training with the deployment team.</li><li>Drive net revenue retention of 100–110%+ and manage churn risk.</li><li>Represent the customer to product and engineering and run QBRs and on-site visits.</li></ul><p><strong>Requirements:</strong></p><ul><li>5–10 years in customer success, account management, consulting or implementation for complex accounts.</li><li>Healthcare technology or AI adoption experience is a plus.</li><li>Familiarity with EHRs like Epic, athenahealth or eClinicalWorks helps.</li></ul><p><strong>Compensation:</strong> $155K – $190K base, OTE $185K – $230K (80/20), plus stock options.</p>]]></description>
+    <salary><![CDATA[$155K – $190K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Chief of Staff, Founder's Office]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[flowgen-labs-chief-of-staff-founders-office]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-flowgen-labs-chief-of-staff-founders-office.html]]></url>
+    <company><![CDATA[FlowGen Labs]]></company>
+    <city><![CDATA[San Francisco]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>FlowGen Labs builds AI agents that run operating procedures inside companies' ERP systems, learning from every exception. Founded in 2025, it has about 10 people and $8M in funding. This hands-on role moves between strategy and operational detail, with scope that grows as fast as you can take it.</p><p><strong>Who can apply:</strong> Fully in person at the San Francisco office. Open to visa transfers and new visa sponsorship.</p><p><strong>What you'll do:</strong></p><ul><li>Drive cross-functional projects across hiring, customer delivery, sales and operations.</li><li>Own strategic projects from framing the problem to measuring results.</li><li>Build the company's operating rhythm: priorities, owners, metrics and follow-through.</li><li>Use AI tools to automate repetitive work.</li><li>Take on new problems with no owner yet, then hand them off.</li></ul><p><strong>Requirements:</strong></p><ul><li>1–7 years in strategy and operations, BizOps or chief of staff at a high-growth tech company, or at a top consulting firm, investment bank or PE/VC firm.</li><li>Comfortable creating structure from ambiguity.</li></ul><p><strong>Compensation:</strong> $150K – $250K base plus equity.</p>]]></description>
+    <salary><![CDATA[$150K – $250K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Founding Deployment Strategist]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[polynomic-founding-deployment-strategist]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-polynomic-founding-deployment-strategist.html]]></url>
+    <company><![CDATA[Polynomic]]></company>
+    <city><![CDATA[New York]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Polynomic builds AI agents that find the most profitable ways for brands to grow through ads, instead of relying on agencies and manual work. Its founders come from Google Ads (where one launched a product that reached $675M ARR) and Google Research. It is a seed-stage startup with $6.3M in funding and paying consumer brand customers.</p><p><strong>Who can apply:</strong> 5 days a week in the Financial District office in New York City. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Run customer accounts end to end: weekly calls, collateral and performance reviews with CMOs, CEOs and CFOs.</li><li>Advise brands on ad strategy and explain what the AI agents did and why.</li><li>Analyse ad performance data and turn it into clear executive stories.</li><li>Make hands-on changes in ad accounts when needed.</li><li>Build the deployment function and, over time, hire and lead a team.</li></ul><p><strong>Requirements:</strong></p><ul><li>4+ years combining consulting (ideally top-tier) with performance marketing or ads work.</li><li>Hands-on with Google Ads and Meta Ads.</li><li>Strong C-suite communication.</li></ul><p><strong>Compensation:</strong> $150K – $210K base plus above-market equity, 401(k) match and fully paid health benefits.</p>]]></description>
+    <salary><![CDATA[$150K – $210K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Business Development Lead]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[antares-labs-business-development-lead]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-antares-labs-business-development-lead.html]]></url>
+    <company><![CDATA[Antares Labs]]></company>
+    <city><![CDATA[Chicago]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Antares Labs builds an operational AI layer for commercial real estate operators, bringing together property management, leasing, finance and CapEx data into explainable recommendations and AI-driven actions. It is backed by Fifth Wall, Base10 Partners and Bloomberg Beta, with $7.25M in funding. Deals are $500K–$1M consulting and custom software projects sold to executives at $1–50B real estate firms.</p><p><strong>Who can apply:</strong> Chicago strongly preferred; remote in the US is possible if you live near a major airport. About 30–40% travel to clients, conferences and events. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Research target accounts among real estate investors, PE firms, operators and developers.</li><li>Use your commercial real estate network to open doors.</li><li>Prepare for and join client meetings, and build pitch decks, proposals and SOWs.</li><li>Keep the CRM accurate and help the CRO with pipeline reviews.</li><li>Represent Antares at conferences and help host client events.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–7 years in client- or investor-facing real estate roles, such as real estate IR, CRE capital markets, real estate investment banking or consulting.</li><li>An existing commercial real estate network.</li><li>Tools like DealCloud, Yardi or Argus are a plus.</li></ul><p><strong>Compensation:</strong> $120K – $180K base, with commission agreed once you run your own deals, plus competitive equity.</p>]]></description>
+    <salary><![CDATA[$120K – $180K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Founding Account Executive]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[abacus-intelligence-founding-account-executive]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-abacus-intelligence-founding-account-executive.html]]></url>
+    <company><![CDATA[Abacus Intelligence]]></company>
+    <city><![CDATA[]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Abacus builds AI agents that automate repetitive back-office work at accounting firms, combining advanced OCR and LLMs. It passed seven figures in revenue in under a year with founder-led sales, is profitable and raised a $6.6M seed round from Menlo Ventures and Pear VC.</p><p><strong>Who can apply:</strong> Remote in the US, working Pacific or Eastern hours (Pacific slightly preferred). Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Own the full sales cycle, from outbound and conferences to demos and signed contracts.</li><li>Sell to partners and practice leaders at large accounting firms (deals from mid-five to high-six figures).</li><li>Run 2–4 week pilots against competing vendors and convert them to contracts.</li><li>Build your own sales playbooks with the CEO.</li><li>Close about $1M in year one and help build the sales team.</li></ul><p><strong>Requirements:</strong></p><ul><li>2–5 years as an AE at early-stage B2B SaaS startups.</li><li>A scrappy, entrepreneurial closer.</li></ul><p><strong>Compensation:</strong> $150K – $200K base, OTE $300K – $350K, plus competitive equity.</p>]]></description>
+    <salary><![CDATA[$150K – $200K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Product Marketing Manager]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[profound-product-marketing-manager]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-profound-product-marketing-manager.html]]></url>
+    <company><![CDATA[Profound]]></company>
+    <city><![CDATA[New York]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Profound helps enterprise brands understand and improve how they show up across ChatGPT, Perplexity and other AI platforms where consumers now discover products. Founded in 2023, it has about 180 employees and has raised $180M. This full-stack PMM role is centred on existing customers: adoption, retention and expansion.</p><p><strong>Who can apply:</strong> 5 days a week in the Union Square office in New York City. Not open to visa sponsorship: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Own positioning and messaging across the customer lifecycle, from onboarding to renewal.</li><li>Build enablement for Customer Success: onboarding guides, launch training, QBR stories and expansion talk tracks.</li><li>Co-own launches of new features, including the changelog, webinars and case studies.</li><li>Work closely with Product and Engineering and bring customer feedback back to them.</li><li>Measure whether launches move adoption and retention.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–6 years in product marketing at a B2B SaaS startup.</li><li>Able to make complex products feel simple.</li></ul><p><strong>Compensation:</strong> $145K – $200K base plus equity, higher for exceptional candidates.</p>]]></description>
+    <salary><![CDATA[$145K – $200K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Senior Counsel, Products and Commercial Transactions]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[magic-leap-senior-counsel-products-commercial]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-magic-leap-senior-counsel-products-commercial.html]]></url>
+    <company><![CDATA[Magic Leap]]></company>
+    <city><![CDATA[Austin]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Magic Leap is a pioneer in augmented reality optics and displays, with about 10,000 patents and a key Android XR partnership with Google. It is shifting from making its own AR devices to supplying waveguide display optics to other companies, aiming to scale from tens of thousands to millions of units. Founded in 2011, it has about 800 employees and offices in the US, Israel and Switzerland.</p><p><strong>Who can apply:</strong> Austin-based but remote for now; you must be open to relocating to Austin later (up to $20K relocation support). Interviews are virtual. Magic Leap has paused new visa sponsorship and H-1B transfers: US citizens and Green Card holders only.</p><p><strong>What you'll do:</strong></p><ul><li>Negotiate and close commercial agreements with OEM customers and vendors.</li><li>Handle product, regulatory and manufacturing legal issues as they come up.</li><li>Move between commercial and product work as the business needs.</li></ul><p><strong>Requirements:</strong></p><ul><li>5–10 years after the bar, ideally 6–8 (about half at a top law firm and half in-house).</li><li>Strong commercial transactions experience; product and tech-industry experience is a plus.</li><li>US citizen or Green Card holder.</li></ul><p><strong>Compensation:</strong> $180K – $200K base plus a ~20% annual target bonus and up to $20K relocation support. No equity.</p>]]></description>
+    <salary><![CDATA[$180K – $200K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[WFH]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Software Engineer]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[rilla-software-engineer-new-york]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-rilla-software-engineer-new-york.html]]></url>
+    <company><![CDATA[Rilla]]></company>
+    <city><![CDATA[New York]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Rilla's AI sales coaching platform captures face-to-face conversations between salespeople and customers, giving businesses the kind of customer intelligence online companies have. Over 2,000 companies use it, including The Home Depot, Kohler, LG and KKR, and customers see a 10–30% lift in sales. Founded in 2019, Rilla has about 110 employees and $60M in funding from Google Ventures, Bessemer and others. There are no product managers: engineers own the product end to end and talk to customers directly.</p><p><strong>Who can apply:</strong> In person in New York (the office is at 25 Kent in Brooklyn). Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Build end-to-end workflows and take them to production.</li><li>Set high standards for code quality and engineering decisions as the company grows.</li><li>Own product areas and talk to customers directly.</li><li>Work across audio processing, infrastructure and the mobile app.</li></ul><p><strong>Requirements:</strong></p><ul><li>1–3 years building software, with strong signals of ability and entrepreneurial drive.</li><li>Tech stack: TypeScript, React, React Native, Node.js, Python, PostgreSQL and AWS.</li></ul><p><strong>Compensation:</strong> $193K – $258K plus competitive equity.</p>]]></description>
+    <salary><![CDATA[$193K – $258K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
+  <job>
+    <title><![CDATA[Applied AI Scientist]]></title>
+    <date><![CDATA[Tue, 01 Dec 2026 00:00:00 GMT]]></date>
+    <referencenumber><![CDATA[omnifold-applied-ai-scientist]]></referencenumber>
+    <url><![CDATA[https://uhirable.com/job-omnifold-applied-ai-scientist.html]]></url>
+    <company><![CDATA[Omnifold]]></company>
+    <city><![CDATA[San Francisco]]></city>
+    <country><![CDATA[US]]></country>
+    <description><![CDATA[<p>Omnifold trains its own AI models to forecast and optimise how physical products are made, stored and distributed. Its founders come from MIT, Stanford, Google, Palantir and Snowflake, and it is backed by Lightspeed and Kleiner Perkins, with $60M raised and only 17 people. Customers include multi-billion-dollar companies on six-figure contracts.</p><p><strong>Who can apply:</strong> 5 days a week in the San Francisco office. Open to visa transfers.</p><p><strong>What you'll do:</strong></p><ul><li>Meet customers, understand their operational problems and explain them clearly to technical and non-technical people.</li><li>Lead technical demos and build custom prototypes for sales.</li><li>Analyse customer data with Python and SQL to show real business value.</li><li>Guide customers through evaluations, pilots and implementations.</li><li>Support live deployments so customers get full value.</li></ul><p><strong>Requirements:</strong></p><ul><li>3–8 years as a data scientist, forward deployed engineer or solutions architect.</li><li>Strong Python, SQL and machine learning skills, and good with customers.</li></ul><p><strong>Compensation:</strong> $170K – $300K. No equity listed.</p>]]></description>
+    <salary><![CDATA[$170K – $300K]]></salary>
+    <jobtype><![CDATA[fulltime]]></jobtype>
+    <remotetype><![CDATA[]]></remotetype>
+  </job>
   <job>
     <title><![CDATA[Senior Engineering Manager (Core Services)]]></title>
     <date><![CDATA[Mon, 23 Nov 2026 00:00:00 GMT]]></date>
