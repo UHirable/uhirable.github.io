@@ -23,6 +23,20 @@
 .de-wrap{max-width:1120px;margin:0 auto}.de-wc{color:#0c8f4d;font-weight:800;white-space:nowrap}.chip.de-d{background:#ffc93c;color:#0d1240}#de-list .de-msg{grid-column:1/-1}
 .de-top{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff8e1;border:1.5px solid #ffc93c;border-radius:18px;padding:16px 18px;margin:0 0 18px}
 .de-top p{margin:0;color:#0b1170;font-weight:700;line-height:1.5}
+.de-f{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:12px;margin:0 0 18px}
+.ms{position:relative}.ms-b{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff;border:1.5px solid #cfd6ea;border-radius:14px;padding:12px 14px;font:inherit;font-weight:700;color:#0b1170;cursor:pointer;text-align:left}
+.ms-b span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ms-b:after{content:"";flex:none;width:8px;height:8px;border-right:2.4px solid #0b1170;border-bottom:2.4px solid #0b1170;transform:rotate(45deg) translateY(-3px)}
+.ms-b[aria-expanded="true"],.ms-b:focus-visible,.de-q:focus{border-color:#0112ff;outline:none;box-shadow:0 0 0 3px rgba(1,18,255,.12)}
+.ms-m{position:absolute;z-index:30;top:calc(100% + 6px);left:0;right:0;background:#fff;border:1.5px solid #cfd6ea;border-radius:14px;box-shadow:0 14px 34px rgba(11,17,112,.16);padding:6px;max-height:300px;overflow:auto}
+.ms-m label{display:flex;align-items:center;gap:10px;padding:9px 10px;border-radius:10px;cursor:pointer;color:#1a2233;font-weight:600}.ms-m label:hover{background:#f1f4ff}
+.ms-m input{width:18px;height:18px;accent-color:#0112ff;flex:none}
+.de-q{width:100%;box-sizing:border-box;background:#fff;border:1.5px solid #cfd6ea;border-radius:14px;padding:12px 14px 12px 42px;font:inherit;color:#1a2233;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b6478' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-size:18px;background-position:14px center}
+.de-f[hidden],.ms-m[hidden]{display:none}
+.de-f .ms-m label{display:flex!important;flex-direction:row!important;align-items:center;justify-content:flex-start;text-align:left;margin:0;font-size:.95rem}
+.de-f .ms-m input[type=checkbox]{width:18px!important;height:18px;min-height:0;margin:0;padding:0;box-shadow:none;appearance:auto;-webkit-appearance:checkbox}
+.de-f input.de-q{background-color:#fff!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235b6478' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E")!important;background-repeat:no-repeat!important;background-size:18px!important;background-position:14px center!important;padding-left:42px!important;margin:0}
+
+@media(max-width:720px){.de-f{grid-template-columns:1fr}}
 .de-list{display:grid;gap:14px}
 .de-card{display:block;background:#fff;border:1.5px solid #dde1ff;border-radius:18px;padding:18px 20px;text-decoration:none;color:#0b1170;box-shadow:0 10px 30px rgba(1,18,255,.08)}
 .de-card:hover{border-color:#0112ff}
@@ -64,6 +78,11 @@
       <div class="container"><div class="de-wrap">
         <p class="de-red"><b>!</b>Free listing service. These jobs are posted by employers and you apply straight to them. U Hirable is not a recruitment agency: we do not screen, interview or recommend candidates, and we do not receive or forward applications. We review each post and require every employer to provide a company website as a source of credibility, but we cannot verify every detail. Never pay any fee to apply for a job.</p>
         <div class="de-top"><p>Hiring? Your job can be listed here too.</p><a class="btn btn-gold" href="post-a-job.html">Post a job for free</a></div>
+        <div class="de-f" id="de-f" hidden>
+          <div class="ms" id="ms-c"><button class="ms-b" type="button" aria-haspopup="true" aria-expanded="false"><span>All countries</span></button><div class="ms-m" hidden></div></div>
+          <div class="ms" id="ms-w"><button class="ms-b" type="button" aria-haspopup="true" aria-expanded="false"><span>Any work setting</span></button><div class="ms-m" hidden></div></div>
+          <input class="de-q" id="de-q" type="search" placeholder="Search job title, company or city" aria-label="Search jobs" autocomplete="off">
+        </div>
         <div class="jobs-list" id="de-list"><p class="de-msg">Loading jobs&hellip;</p></div>
         <section class="pjo wide" id="de-boost" hidden><h2>Boost your application</h2><p class="pjo-sub">Tools to help you get hired faster.</p><div class="pjo-grid" id="de-boost-grid"></div></section>
       </div></div>
@@ -109,17 +128,67 @@
   <script>
 (() => {
   // Same cards as the Jobs page (job-card), built with the helpers from script.js.
+  // Filters: countries (pick one or more), work setting (pick one or more) and a free-text search.
   const list = document.getElementById("de-list");
-  fetch("/api/jobpost").then((r) => r.json()).then((d) => {
-    const jobs = (d.jobs || []).map((p) => postedJob(p, ""));
-    if (!jobs.length) { list.className = ""; list.innerHTML = '<p class="de-msg">No employer posts are live right now. Please check back soon.</p>'; return; }
-    list.innerHTML = jobs.map((j, i) => `<article class="job-card">
+  const COUNTRY_ALIASES = [
+    ["Worldwide", /worldwide|anywhere|global/i],
+    ["United States", /united states?( of america)?|\bu\.?s\.?a?\.?\b|america/i],
+    ["United Kingdom", /united kingdom|\bu\.?k\.?\b|england|scotland|wales|britain/i],
+    ["United Arab Emirates", /united arab emirates|\buae\b|dubai|abu dhabi/i]
+  ];
+  const countriesOf = (raw) => {
+    const t = String(raw || ""), out = [];
+    COUNTRY_ALIASES.forEach(([name, re]) => { if (re.test(t)) out.push(name); });
+    let rest = t;
+    COUNTRY_ALIASES.forEach(([, re]) => { rest = rest.replace(new RegExp(re.source, "gi"), ","); });
+    rest.split(/[,;\/]|\band\b/i).map((x) => x.replace(/preferred|considered|overseas|only/gi, "").trim()).filter((x) => /^[A-Za-z][A-Za-z .'-]{2,}$/.test(x))
+      .forEach((x) => { x = x.replace(/\b\w/g, (c) => c.toUpperCase()); if (!out.includes(x)) out.push(x); });
+    return out.length ? out : ["Other"];
+  };
+  const SETTINGS = ["On-site", "Hybrid", "Remote"];
+  const card = (j, i) => `<article class="job-card">
       <div class="job-head"><div class="icon3d ${i % 2 ? "gold" : ""}">${jobIcon(j)}</div><div><h3>${escapeHTML(j.title)}</h3>
         <p class="meta">${escapeHTML(j.company)}${j.websiteChecked ? websiteCheckedBadge(j) : ""}</p></div></div>
       <div class="chips">${jobChips(j)}</div>
       <p class="desc">${escapeHTML(j.brief || "")}</p>
       <div class="job-actions"><a class="btn btn-primary btn-sm apply-btn"${pjData(j)} href="${escapeHTML(jobApply(j))}" target="_blank" rel="noopener nofollow">Apply &rarr;</a><a class="btn btn-sm btn-soft" href="${jobPage(j)}">More details</a></div>
-    </article>`).join("");
+    </article>`;
+  // A dropdown with checkboxes. onChange gets the ticked values (empty = all).
+  const multi = (box, values, allLabel, plural, onChange) => {
+    const btn = box.querySelector(".ms-b"), menu = box.querySelector(".ms-m"), lbl = btn.querySelector("span");
+    menu.innerHTML = values.map((v) => `<label><input type="checkbox" value="${escapeHTML(v)}"> ${escapeHTML(v)}</label>`).join("");
+    const picked = () => [...menu.querySelectorAll("input:checked")].map((x) => x.value);
+    const open = (on) => { menu.hidden = !on; btn.setAttribute("aria-expanded", on ? "true" : "false"); };
+    btn.addEventListener("click", () => open(menu.hidden));
+    document.addEventListener("click", (e) => { if (!box.contains(e.target)) open(false); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") open(false); });
+    menu.addEventListener("change", () => {
+      const p = picked();
+      lbl.textContent = !p.length ? allLabel : p.length <= 2 ? p.join(", ") : p.length + " " + plural;
+      onChange(p);
+    });
+  };
+  fetch("/api/jobpost").then((r) => r.json()).then((d) => {
+    const raw = d.jobs || [];
+    const jobs = raw.map((p) => Object.assign(postedJob(p, ""), {
+      _c: countriesOf(p.country), _w: SETTINGS.find((s) => s.toLowerCase() === String(p.workplace || "").toLowerCase()) || p.workplace || "",
+      _t: [p.title, p.company, p.city, p.country, p.workplace, p.type, p.description].join(" ").toLowerCase()
+    }));
+    if (!jobs.length) { list.className = ""; list.innerHTML = '<p class="de-msg">No employer posts are live right now. Please check back soon.</p>'; return; }
+    let selC = [], selW = [], q = "";
+    const render = () => {
+      const words = q.toLowerCase().split(/\s+/).filter(Boolean);
+      const shown = jobs.filter((j) => (!selC.length || j._c.some((c) => selC.includes(c))) &&
+        (!selW.length || selW.includes(j._w)) && words.every((w) => j._t.includes(w)));
+      list.innerHTML = shown.length ? shown.map(card).join("") : '<p class="de-msg">No jobs match these filters.</p>';
+    };
+    const allC = [...new Set(jobs.flatMap((j) => j._c))].sort((a, b) => (a === "Worldwide" ? -1 : b === "Worldwide" ? 1 : a === "Other" ? 1 : b === "Other" ? -1 : a.localeCompare(b)));
+    const allW = SETTINGS.filter((s) => jobs.some((j) => j._w === s)).concat([...new Set(jobs.map((j) => j._w))].filter((w) => w && !SETTINGS.includes(w)));
+    multi(document.getElementById("ms-c"), allC, "All countries", "countries", (p) => { selC = p; render(); });
+    multi(document.getElementById("ms-w"), allW, "Any work setting", "settings", (p) => { selW = p; render(); });
+    document.getElementById("de-q").addEventListener("input", (e) => { q = e.target.value; render(); });
+    document.getElementById("de-f").hidden = false;
+    render();
   }).catch(() => { list.className = ""; list.innerHTML = '<p class="de-msg">Could not load the jobs right now. Please try again in a moment.</p>'; });
 })();
 </script>
