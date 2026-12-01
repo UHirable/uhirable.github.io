@@ -80,7 +80,7 @@
         <div class="de-top"><p>Hiring? Your job can be listed here too.</p><a class="btn btn-gold" href="post-a-job.html">Post a job for free</a></div>
         <div class="de-f" id="de-f" hidden>
           <div class="ms" id="ms-c"><button class="ms-b" type="button" aria-haspopup="true" aria-expanded="false"><span>All countries</span></button><div class="ms-m" hidden></div></div>
-          <div class="ms" id="ms-w"><button class="ms-b" type="button" aria-haspopup="true" aria-expanded="false"><span>Any Workplace Type</span></button><div class="ms-m" hidden></div></div>
+          <div class="ms" id="ms-w"><button class="ms-b" type="button" aria-haspopup="true" aria-expanded="false"><span>Workplace Type</span></button><div class="ms-m" hidden></div></div>
           <input class="de-q" id="de-q" type="search" placeholder="Search job title, company or city" aria-label="Search jobs" autocomplete="off">
         </div>
         <div class="jobs-list" id="de-list"><p class="de-msg">Loading jobs&hellip;</p></div>
@@ -106,7 +106,7 @@
 
 
 
-  <script src="script.js?v=84"></script>
+  <script src="script.js?v=85"></script>
   <script src="careers.js?v=9"></script>
   <script>
   (function(){
@@ -185,7 +185,7 @@
     const allC = [...new Set(jobs.flatMap((j) => j._c))].sort((a, b) => (a === "Worldwide" ? -1 : b === "Worldwide" ? 1 : a === "Other" ? 1 : b === "Other" ? -1 : a.localeCompare(b)));
     const allW = SETTINGS.filter((s) => jobs.some((j) => j._w === s)).concat([...new Set(jobs.map((j) => j._w))].filter((w) => w && !SETTINGS.includes(w)));
     multi(document.getElementById("ms-c"), allC, "All countries", "countries", (p) => { selC = p; render(); });
-    multi(document.getElementById("ms-w"), allW, "Any Workplace Type", "types", (p) => { selW = p; render(); });
+    multi(document.getElementById("ms-w"), allW, "Workplace Type", "types", (p) => { selW = p; render(); });
     document.getElementById("de-q").addEventListener("input", (e) => { q = e.target.value; render(); });
     document.getElementById("de-f").hidden = false;
     render();

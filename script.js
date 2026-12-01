@@ -279,9 +279,14 @@ if (list && typeof JOBS !== "undefined") {
     const topicOk = (j) => !topic || (topic === "visa" ? arr(j.tags).some((t) => /^(visa (sponsorship|transfer)|relocation)/i.test(t)) : arr(j.tags).some((t) => /^(fully )?remote$/i.test(t)));
     const filtered = JOBS.filter((j) => {
       if (!topicOk(j)) return false;
-      const matchCountry = country === "all" || jobCountries(j).includes(country) || jobCountries(j).includes(WORLDWIDE);
+      // jobs.html: one or more countries and work types picked in the checkbox dropdowns (window.UHJF); other pages: the country select.
+      const picks = window.UHJF ? UHJF.c : (country === "all" ? [] : [country]);
+      const matchCountry = !picks.length || picks.some((c) => jobCountries(j).includes(c)) || jobCountries(j).includes(WORLDWIDE);
+      const work = window.UHJF ? UHJF.w : [];
+      const WRE = { "Remote": /remote/i, "Hybrid": /hybrid/i, "On-site": /on-?site|in office/i };
+      const matchWork = !work.length || work.some((w) => arr(j.tags).some((t) => WRE[w] && WRE[w].test(t)));
       const text = [j.title, j.company, j.industry, j.brief, ...arr(j.tags), ...jobCountries(j)].join(" ").toLowerCase();
-      return matchCountry && (!q || text.includes(q));
+      return matchCountry && matchWork && (!q || text.includes(q));
     });
 
     countEl.textContent = filtered.length ? `${filtered.length} open position${filtered.length === 1 ? "" : "s"}` : "";
@@ -317,6 +322,7 @@ if (list && typeof JOBS !== "undefined") {
 
   countrySelect.addEventListener("change", render);
   searchBox.addEventListener("input", render);
+  document.addEventListener("uh-jobs-filter", render);
   render();
 
   // Free job posts sent by employers and approved by U Hirable: added to the same list, after our own jobs.
