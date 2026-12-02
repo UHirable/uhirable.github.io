@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Found what you need? answers | U Hirable</title>
+  <link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6ff;color:#0d1240}
+    .wrap{max-width:960px;margin:0 auto;padding:22px 16px 60px}
+    h1{font-size:1.4rem;margin:0 0 4px}
+    .sub{margin:0 0 14px;color:#5b6290;font-size:.92rem}
+    .sub a{color:#0112ff;font-weight:700}
+    h2{font-size:1.05rem;margin:0 0 10px}
+    .box{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:18px;margin:0 0 14px}
+    input[type=password],input[type=date]{box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
+    input[type=password]{width:100%;margin:8px 0 12px}
+    button{font:inherit;font-weight:700;border:0;border-radius:12px;height:40px;padding:0 14px;cursor:pointer}
+    .p{background:#0112ff;color:#fff}.q{background:#eef0ff;color:#0112ff}
+    .ranges{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.ranges button.on{background:#0d1240;color:#fff}
+    .custom{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.9rem;color:#5b6290}
+    .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}
+    .kpi{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:14px 16px}
+    .kpi b{display:block;font-size:1.9rem;line-height:1.1}
+    .kpi span{color:#5b6290;font-size:.85rem;font-weight:600}
+    .kpi.apply{background:#0112ff;border-color:#0112ff;color:#fff}.kpi.apply span{color:#cfd6ff}
+    .tw{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;font-size:.92rem}
+    th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #eef0ff;vertical-align:top}
+    th{font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;color:#5b6290}
+    td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+    td.a{font-weight:800;color:#0112ff}
+    .jt{font-weight:700}.jc{color:#5b6290;font-size:.85rem}
+    .flags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+    .fl{font-size:.78rem;background:#f4f6ff;border:1px solid #dde1ff;border-radius:999px;padding:3px 9px;white-space:nowrap}
+    .fl i{font-style:normal;font-weight:800;color:#0112ff}
+    .bar{height:8px;border-radius:99px;background:#eef0ff;overflow:hidden;min-width:60px}
+    .bar>span{display:block;height:100%;background:#0112ff}
+    .bar.g>span{background:#ffc93c}
+    .empty{color:#5b6290}
+    .note{font-size:.82rem;color:#5b6290;line-height:1.5;margin:0}
+    #err{color:#791f1f;font-weight:700}
+    .kpi.yes b{color:#0f6e56}.kpi.no b{color:#a32d2d}
+    td.y{color:#0f6e56;font-weight:800}td.x{color:#a32d2d;font-weight:800}
+    .need{display:flex;align-items:center;gap:10px;margin:0 0 9px;font-size:.92rem}
+    .need .l{width:150px;flex:none;font-weight:600}.need .bar{flex:1;height:14px}.need .c{width:58px;text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+    .pg{color:#5b6290;font-size:.85rem;word-break:break-all}
+    @media (max-width:560px){.kpi b{font-size:1.45rem}.kpis{gap:8px}.kpi{padding:12px}th.hide,td.hide{display:none}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Found what you need?</h1>
+  <p class="sub">Answers to the short question visitors see before they leave. <a href="site-stats.html">Site stats</a> · <a href="job-stats.html">Job post clicks</a> · <a href="/?askq=1" target="_blank" rel="noopener">See the question</a></p>
+  <div class="box" id="login">
+    <label for="pw"><b>Review password</b></label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <button class="p" id="go">Open</button>
+    <p id="err" hidden></p>
+  </div>
+  <div id="app" hidden>
+    <div class="box">
+      <div class="ranges" id="ranges"></div>
+      <div class="custom"><label>From <input type="date" id="from"></label><label>To <input type="date" id="to"></label><button class="q" id="apply-range">Show</button><button class="q" id="reload" title="Load the latest answers">Refresh</button></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b id="k-all">0</b><span>Answers</span></div>
+      <div class="kpi yes"><b id="k-yes">0</b><span>Found it</span></div>
+      <div class="kpi no"><b id="k-no">0</b><span>Didn't find it</span></div>
+    </div>
+    <div class="box"><h2>What they were looking for</h2><div id="needs"></div></div>
+    <div class="box"><h2>By country</h2><div class="tw" id="countries"></div></div>
+    <div class="box"><h2>Comments</h2><div class="tw" id="comments"></div></div>
+    <div class="box"><h2>By page</h2><div class="tw" id="pages"></div></div>
+    <div class="box"><p class="note">Days follow Cairo time. Each visitor sees the question once, when they are about to leave or after about 45 seconds on the site. The country comes from Cloudflare; visitors are never asked for it or for any personal details. Your own browser does not see the question (open a page with ?askq=1 to check it). Answering started on 2 December 2026.</p></div>
+  </div>
+</div>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  try { localStorage.setItem("uh_owner", "1"); } catch (e) {}
+  const names = (() => { try { return new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) { return null; } })();
+  const cname = (c) => (c === "XX" || c === "T1" ? "Unknown" : (names && names.of(c)) || c);
+  let pw = "", today = "", range = "today", from = "", to = "";
+  const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+  const RANGES = [
+    ["today", "Today", () => [today, today]],
+    ["yesterday", "Yesterday", () => [add(today, -1), add(today, -1)]],
+    ["7", "Last 7 days", () => [add(today, -6), today]],
+    ["month", "This month", () => [today.slice(0, 8) + "01", today]],
+    ["last", "Last month", () => { const end = add(today.slice(0, 8) + "01", -1); return [end.slice(0, 8) + "01", end]; }],
+  ];
+  const drawRanges = () => { $("#ranges").innerHTML = RANGES.map(([k, l]) => `<button class="q ${range === k ? "on" : ""}" data-r="${k}">${l}</button>`).join(""); };
+  const pct = (a, v) => (v ? Math.round((a / v) * 100) + "%" : "–");
+  const fmt = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); } catch (e) { return iso; } };
+
+  const load = async () => {
+    const r = await fetch("/api/site/qstats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, from, to }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || "Something went wrong.");
+    return d;
+  };
+  const show = async () => {
+    if (!today || range !== "custom") {
+      if (!today) { const d = await load(); today = d.today; }
+      [from, to] = RANGES.find((x) => x[0] === range)[2]();
+    }
+    $("#from").value = from; $("#to").value = to;
+    drawRanges();
+    const d = await load();
+    today = d.today;
+    draw(d);
+  };
+
+  const draw = (d) => {
+    const a = d.answers || [];
+    const yes = a.filter((x) => x.found === "yes"), no = a.filter((x) => x.found === "no");
+    $("#k-all").textContent = a.length;
+    $("#k-yes").textContent = yes.length + " · " + pct(yes.length, a.length);
+    $("#k-no").textContent = no.length + " · " + pct(no.length, a.length);
+
+    // What the "No" visitors picked; those who closed the card after "No" are "Didn't say".
+    const nc = {}; (d.needs || []).forEach((n) => nc[n] = 0); nc["Didn't say"] = 0;
+    no.forEach((x) => { const k = x.need || "Didn't say"; nc[k] = (nc[k] || 0) + 1; });
+    const max = Math.max(1, ...Object.values(nc));
+    $("#needs").innerHTML = no.length ? Object.entries(nc).filter(([k, n]) => n || k !== "Didn't say").sort((p, q) => q[1] - p[1]).map(([k, n]) =>
+      `<div class="need"><span class="l">${esc(k)}</span><div class="bar"><span style="width:${Math.round((n / max) * 100)}%"></span></div><span class="c">${n} · ${pct(n, no.length)}</span></div>`).join("")
+      : '<p class="empty">Nobody answered "No" in this period.</p>';
+
+    // By country: found / didn't find, and the most picked need there.
+    const cs = {};
+    a.forEach((x) => { const c = cs[x.country] = cs[x.country] || { y: 0, n: 0, needs: {} };
+      if (x.found === "yes") c.y++; else { c.n++; if (x.need) c.needs[x.need] = (c.needs[x.need] || 0) + 1; } });
+    const cl = Object.entries(cs).sort((p, q) => (q[1].y + q[1].n) - (p[1].y + p[1].n) || q[1].n - p[1].n);
+    $("#countries").innerHTML = cl.length ? `<table><thead><tr><th>Country</th><th class="n">Found it</th><th class="n">Didn't find</th><th>Top need</th></tr></thead><tbody>` +
+      cl.map(([c, x]) => { const top = Object.entries(x.needs).sort((p, q) => q[1] - p[1])[0];
+        return `<tr><td>${esc(cname(c))}</td><td class="n y">${x.y}</td><td class="n x">${x.n}</td><td>${top ? esc(top[0]) + " (" + top[1] + ")" : "–"}</td></tr>`; }).join("") + "</tbody></table>"
+      : '<p class="empty">No answers in this period yet.</p>';
+
+    // Comments: every "Other" answer with its country, page and time.
+    const cm = a.filter((x) => x.other);
+    $("#comments").innerHTML = cm.length ? `<table><thead><tr><th>Comment</th><th>Country</th><th class="hide">Page</th><th class="n">When</th></tr></thead><tbody>` +
+      cm.map((x) => `<tr><td>${esc(x.other)}</td><td>${esc(cname(x.country))}</td><td class="hide pg">${esc(x.page)}</td><td class="n">${esc(fmt(x.created_at))}</td></tr>`).join("") + "</tbody></table>"
+      : '<p class="empty">No comments in this period yet.</p>';
+
+    // By page: where visitors were when they answered.
+    const ps = {};
+    a.forEach((x) => { const p = ps[x.page] = ps[x.page] || { y: 0, n: 0 }; x.found === "yes" ? p.y++ : p.n++; });
+    const pl = Object.entries(ps).sort((p, q) => q[1].n - p[1].n || q[1].y - p[1].y).slice(0, 50);
+    $("#pages").innerHTML = pl.length ? `<table><thead><tr><th>Page</th><th class="n">Found it</th><th class="n">Didn't find</th></tr></thead><tbody>` +
+      pl.map(([p, x]) => `<tr><td class="pg"><a href="${esc(p)}" target="_blank" rel="noopener">${esc(p)}</a></td><td class="n y">${x.y}</td><td class="n x">${x.n}</td></tr>`).join("") + "</tbody></table>"
+      : '<p class="empty">No answers in this period yet.</p>';
+  };
+
+  const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
+    try { await show(); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
+    catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
+  $("#go").addEventListener("click", open);
+  $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  $("#ranges").addEventListener("click", (e) => { const b = e.target.closest("[data-r]"); if (!b) return; range = b.dataset.r; show().catch((x) => alert(x.message)); });
+  $("#apply-range").addEventListener("click", () => {
+    const f = $("#from").value, t = $("#to").value; if (!f || !t) return;
+    range = "custom"; from = f <= t ? f : t; to = f <= t ? t : f; show().catch((x) => alert(x.message));
+  });
+  $("#reload").addEventListener("click", () => show().catch((x) => alert(x.message)));
+})();
+</script>
+</body>
+</html>

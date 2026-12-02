@@ -2,6 +2,12 @@
 // Sends small counts to worker/sitestats.js (/api/site/t); the owner sees them on site-stats.html. No cookies, no personal data.
 // The owner's own browser is not counted (the review pages set localStorage "uh_owner").
 (() => {
+  // The "Found what you need?" card (askq.js): not for the owner's browser, unless the address has ?askq=1 to check it.
+  try {
+    if (localStorage.getItem("uh_owner") !== "1" || /[?&]askq=1/.test(location.search)) {
+      const q = document.createElement("script"); q.src = "/askq.js?v=1"; q.defer = true; document.head.appendChild(q);
+    }
+  } catch (e) {}
   try { if (localStorage.getItem("uh_owner") === "1") return; } catch (e) {}
   if (navigator.webdriver) return;
 

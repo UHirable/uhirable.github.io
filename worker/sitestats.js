@@ -2,6 +2,9 @@
 //
 //   POST /api/site/t       -> one event from track.js on a page: a view ("pv"), a click ("clk") or time on the page ("tm")
 //   POST /api/site/stats   -> the counts for a range of days, plus today's use of the free database allowance (needs the review password)
+//   POST /api/site/q       -> one answer to the "Found what you need?" card (askq.js): {a: "yes"|"no", p} makes a row and returns its id,
+//                             then {id, need, other} adds what a "No" visitor was looking for to that same row
+//   POST /api/site/qstats  -> those answers for a range of days, for ask-stats.html (needs the review password)
 //
 // Only counts are kept: day (Cairo time), what was counted (a page, a country, a source, a click) and how many.
 // No IP, browser or personal data is stored. To tell one visitor from another for a day, a one-way code is made
@@ -13,6 +16,10 @@
 const STATS = `CREATE TABLE IF NOT EXISTS site_stats (day TEXT NOT NULL, dim TEXT NOT NULL, key TEXT NOT NULL,
   n INTEGER NOT NULL DEFAULT 0, secs INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, dim, key)) WITHOUT ROWID`;
 const VIS = `CREATE TABLE IF NOT EXISTS site_vis (k TEXT PRIMARY KEY, day TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0) WITHOUT ROWID`;
+const ASKQ = `CREATE TABLE IF NOT EXISTS askq (id TEXT PRIMARY KEY, created_at TEXT NOT NULL, day TEXT NOT NULL, found TEXT NOT NULL,
+  need TEXT NOT NULL DEFAULT '', other TEXT NOT NULL DEFAULT '', country TEXT NOT NULL, page TEXT NOT NULL, vk TEXT NOT NULL)`;
+const NEEDS = ["Jobs in my country", "Remote jobs", "Visa sponsorship", "CV help", "Other"];
+const MAX_ASKQ = 2000;         // answers per day for the whole site
 const MAX_EVENTS = 10000;      // per day, for the whole site (about 60,000 rows written at most)
 const MAX_PER_VISITOR = 300;   // per day, for one visitor
 const FREE_WRITES = 100000, FREE_READS = 5000000; // Cloudflare D1 Workers Free plan, per day (reset 00:00 UTC)
@@ -123,6 +130,37 @@ async function quota(env) {
   }
 }
 
+// The "Found what you need?" card: one row per visitor's answer, with their country (from Cloudflare) and the page they were on.
+async function askq(request, env, b) {
+  const ua = request.headers.get("user-agent") || "";
+  if (!ua || BOT.test(ua) || !env.DB) return json({ ok: true });
+  await env.DB.prepare(ASKQ).run();
+  if (b.id) {
+    const id = clean(b.id, 40), need = NEEDS.includes(b.need) ? b.need : "";
+    if (!need) return json({ ok: true });
+    const other = need === "Other" ? clean(b.other, 300) : "";
+    const since = new Date(Date.now() - 30 * 60000).toISOString();
+    await env.DB.prepare("UPDATE askq SET need = ?, other = ? WHERE id = ? AND found = 'no' AND need = '' AND created_at > ?").bind(need, other, id, since).run();
+    return json({ ok: true });
+  }
+  const found = b.a === "yes" ? "yes" : b.a === "no" ? "no" : "";
+  if (!found) return json({ ok: true });
+  let page = clean(b.p, 150).toLowerCase().split(/[?#]/)[0] || "/";
+  if (!page.startsWith("/")) page = "/";
+  if (page === "/index.html") page = "/";
+  const day = cairoDay();
+  const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM askq WHERE day = ?").bind(day).first();
+  if (n && n.n >= MAX_ASKQ) return json({ ok: true });
+  const vk = await digest([env.TALENT_ADMIN_PASSWORD || "uhirable", day, request.headers.get("cf-connecting-ip") || "", ua, "askq"].join("|"));
+  const mine = await env.DB.prepare("SELECT COUNT(*) AS n FROM askq WHERE vk = ?").bind(vk).first();
+  if (mine && mine.n >= 2) return json({ ok: true });
+  const country = String((request.cf && request.cf.country) || "XX").toUpperCase().slice(0, 2);
+  const id = crypto.randomUUID();
+  await env.DB.prepare("INSERT INTO askq (id, created_at, day, found, country, page, vk) VALUES (?, ?, ?, ?, ?, ?, ?)")
+    .bind(id, new Date().toISOString(), day, found, country, page, vk).run();
+  return json({ ok: true, id });
+}
+
 export async function siteStatsApi(request, env, url, ctx) {
   if (request.method !== "POST") return json({ error: "Not found." }, 404);
   const origin = request.headers.get("origin");
@@ -133,6 +171,22 @@ export async function siteStatsApi(request, env, url, ctx) {
   if (url.pathname === "/api/site/t") {
     if (env.DB) { try { await countEvent(request, env, ctx, b); } catch (e) {} }
     return json({ ok: true });
+  }
+
+  if (url.pathname === "/api/site/q") {
+    try { return await askq(request, env, b); } catch (e) { return json({ ok: true }); }
+  }
+
+  if (url.pathname === "/api/site/qstats") {
+    if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
+    if (!(await same(String(b.password || ""), env.TALENT_ADMIN_PASSWORD))) {
+      await new Promise((r) => setTimeout(r, 800));
+      return json({ error: "Wrong password." }, 401);
+    }
+    await env.DB.prepare(ASKQ).run();
+    const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
+    const { results } = await env.DB.prepare("SELECT created_at, day, found, need, other, country, page FROM askq WHERE day >= ? AND day <= ? ORDER BY created_at DESC LIMIT 5000").bind(from, to).all();
+    return json({ today, from, to, answers: results, needs: NEEDS });
   }
 
   if (url.pathname === "/api/site/stats") {
