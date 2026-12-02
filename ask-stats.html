@@ -75,7 +75,7 @@
     <div class="box"><h2>By country</h2><div class="tw" id="countries"></div></div>
     <div class="box"><h2>Comments</h2><div class="tw" id="comments"></div></div>
     <div class="box"><h2>By page</h2><div class="tw" id="pages"></div></div>
-    <div class="box"><p class="note">Days follow Cairo time. Each visitor sees the question once, when they are about to leave or after about 45 seconds on the site. The country comes from Cloudflare; visitors are never asked for it or for any personal details. Your own browser does not see the question (open a page with ?askq=1 to check it). Answering started on 2 December 2026.</p></div>
+    <div class="box"><p class="note">Days follow Cairo time. The question appears when a visitor is about to leave or after about 45 seconds on the site, then stays on every page of that visit until they answer. The country comes from Cloudflare; visitors are never asked for it or for any personal details. Your own browser does not see the question (open a page with ?askq=1 to check it). Answering started on 2 December 2026.</p></div>
   </div>
 </div>
 <script>
@@ -96,6 +96,8 @@
   ];
   const drawRanges = () => { $("#ranges").innerHTML = RANGES.map(([k, l]) => `<button class="q ${range === k ? "on" : ""}" data-r="${k}">${l}</button>`).join(""); };
   const pct = (a, v) => (v ? Math.round((a / v) * 100) + "%" : "–");
+  // Page names people can read: "/" is the home page, and ".html" is dropped.
+  const pname = (p) => (p === "/" || p === "/index.html" ? "Home page" : String(p).replace(/^\//, "").replace(/\.html$/, ""));
   const fmt = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); } catch (e) { return iso; } };
 
   const load = async () => {
@@ -144,7 +146,7 @@
     // Comments: every "Other" answer with its country, page and time.
     const cm = a.filter((x) => x.other);
     $("#comments").innerHTML = cm.length ? `<table><thead><tr><th>Comment</th><th>Country</th><th class="hide">Page</th><th class="n">When</th></tr></thead><tbody>` +
-      cm.map((x) => `<tr><td>${esc(x.other)}</td><td>${esc(cname(x.country))}</td><td class="hide pg">${esc(x.page)}</td><td class="n">${esc(fmt(x.created_at))}</td></tr>`).join("") + "</tbody></table>"
+      cm.map((x) => `<tr><td>${esc(x.other)}</td><td>${esc(cname(x.country))}</td><td class="hide pg">${esc(pname(x.page))}</td><td class="n">${esc(fmt(x.created_at))}</td></tr>`).join("") + "</tbody></table>"
       : '<p class="empty">No comments in this period yet.</p>';
 
     // By page: where visitors were when they answered.
@@ -152,7 +154,7 @@
     a.forEach((x) => { const p = ps[x.page] = ps[x.page] || { y: 0, n: 0 }; x.found === "yes" ? p.y++ : p.n++; });
     const pl = Object.entries(ps).sort((p, q) => q[1].n - p[1].n || q[1].y - p[1].y).slice(0, 50);
     $("#pages").innerHTML = pl.length ? `<table><thead><tr><th>Page</th><th class="n">Found it</th><th class="n">Didn't find</th></tr></thead><tbody>` +
-      pl.map(([p, x]) => `<tr><td class="pg"><a href="${esc(p)}" target="_blank" rel="noopener">${esc(p)}</a></td><td class="n y">${x.y}</td><td class="n x">${x.n}</td></tr>`).join("") + "</tbody></table>"
+      pl.map(([p, x]) => `<tr><td class="pg"><a href="${esc(p)}" target="_blank" rel="noopener">${esc(pname(p))}</a></td><td class="n y">${x.y}</td><td class="n x">${x.n}</td></tr>`).join("") + "</tbody></table>"
       : '<p class="empty">No answers in this period yet.</p>';
   };
 
