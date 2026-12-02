@@ -1,4 +1,208 @@
 {
+ "account-executive-commercial-furniture-chicago": {
+  "title": "Account Executive (Commercial Furniture)",
+  "where": "Chicago area, IL (Hybrid)",
+  "page": "job-account-executive-commercial-furniture-chicago.html",
+  "note": "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe your experience in design, lead generation, account or project management, or complex B2B selling: total years and the industries involved (for example design, construction or the office environment)."
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience developing new accounts and growing existing ones, including the size of the accounts and any knowledge of office furniture and furnishings."
+   },
+   {
+    "type": "line",
+    "q": "Highest level of education"
+   },
+   {
+    "type": "text",
+    "q": "Have you applied to or interviewed with this employer before? If so, please give details. If you are not sure, write \"not sure\"."
+   },
+   {
+    "type": "text",
+    "q": "If you are not near the Chicago area, explain your relocation plan in detail (timeline, relocating with family, selling or buying property). If you are local, write \"local\"."
+   }
+  ]
+ },
+ "new-business-development-commercial-furniture-chicago": {
+  "title": "New Business Development (Real Estate, Architecture & Design)",
+  "where": "Chicago area, IL (Hybrid)",
+  "page": "job-new-business-development-commercial-furniture-chicago.html",
+  "note": "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe your experience in lead-generation sales: total years, and how many of those years were in the industry (for example furniture dealership, design or real estate)."
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience building relationships with real estate, architecture and design (A&D) or project management firms to create sales opportunities, including any real estate or design background."
+   },
+   {
+    "type": "yn",
+    "q": "Do you have a valid state driver's license?"
+   },
+   {
+    "type": "text",
+    "q": "This role needs routine travel to customer locations in Chicago and the suburban five-county area, with occasional out-of-state travel. Are you comfortable with that? Any limits?"
+   },
+   {
+    "type": "line",
+    "q": "Highest level of education"
+   },
+   {
+    "type": "text",
+    "q": "Have you applied to or interviewed with this employer before? If so, please give details. If you are not sure, write \"not sure\"."
+   },
+   {
+    "type": "text",
+    "q": "If you are not near the Chicago area, explain your relocation plan in detail (timeline, relocating with family, selling or buying property). If you are local, write \"local\"."
+   }
+  ]
+ },
+ "sales-intelligence-growth-analyst-chicago": {
+  "title": "Sales Intelligence & Growth Analyst",
+  "where": "Chicago area, IL (Hybrid)",
+  "page": "job-sales-intelligence-growth-analyst-chicago.html",
+  "note": "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe your experience using AI, digital research tools and market databases to research accounts and identify prospects: how you uncovered stakeholders, active projects and buying triggers, and the specific tools you used."
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience scoring or prioritising sales opportunities and building pipeline or funnel dashboards, including the CRM and reporting tools you used."
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience improving CRM data quality and turning sales and market data into recommendations for sales leadership."
+   },
+   {
+    "type": "line",
+    "q": "Highest level of education"
+   },
+   {
+    "type": "text",
+    "q": "Have you applied to or interviewed with this employer before? If so, please give details. If you are not sure, write \"not sure\"."
+   },
+   {
+    "type": "text",
+    "q": "If you are not near the Chicago area, explain your relocation plan in detail (timeline, relocating with family, selling or buying property). If you are local, write \"local\"."
+   }
+  ]
+ },
+ "strategic-account-project-manager-chicago": {
+  "title": "Strategic Account Project Manager (Commercial Furniture)",
+  "where": "Chicago area, IL (Hybrid)",
+  "page": "job-strategic-account-project-manager-chicago.html",
+  "note": "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe your experience in the contract or commercial furniture or workplace interiors industry: total years, the dealers or manufacturers you worked with, and the size of the accounts and projects you supported."
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience managing customer projects from order through delivery, installation, punch list and close-out, including coordination with designers, operations and installers, and any order-management systems you used (for example Hedberg)."
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience supporting sales growth on existing accounts: bids, RFPs, mockups, sales calls and customer status reporting."
+   },
+   {
+    "type": "text",
+    "q": "This role is based in Chicago's western suburbs and travels to customer sites around Chicagoland, occasionally out of state. Do you have a valid driver's license and reliable transportation, and are you comfortable with this travel?"
+   },
+   {
+    "type": "line",
+    "q": "Highest level of education"
+   },
+   {
+    "type": "text",
+    "q": "Have you applied to or interviewed with this employer before? If so, please give details. If you are not sure, write \"not sure\"."
+   }
+  ]
+ },
+ "director-of-sales-development-chicago": {
+  "title": "Director of Sales Development (Commercial Furniture)",
+  "where": "Chicago area, IL (Hybrid)",
+  "page": "job-director-of-sales-development-chicago.html",
+  "note": "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe your experience leading, coaching or developing sales professionals: total years of B2B sales, years in sales leadership, team size, and examples of improved seller capability or results."
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience coaching sellers through complex, relationship-based sales cycles (prospecting, discovery, account planning, opportunity strategy, presentations, RFPs, negotiation, closing). Include any commercial furniture, contract interiors, workplace solutions or A&D experience."
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience using CRM tools, pipeline management, forecasting and activity or result metrics to guide a sales team, including the CRM systems you used."
+   },
+   {
+    "type": "line",
+    "q": "Your interview availability and preferred format (phone, video or in person)"
+   },
+   {
+    "type": "line",
+    "q": "When could you start? Mention any notice period or prior commitments."
+   },
+   {
+    "type": "line",
+    "q": "Highest level of education"
+   },
+   {
+    "type": "text",
+    "q": "Have you applied to or interviewed with this employer before? If so, please give details. If you are not sure, write \"not sure\"."
+   },
+   {
+    "type": "text",
+    "q": "If you are not near the Chicago area, explain your relocation plan in detail (timeline, relocating with family, selling or buying property). If you are local, write \"local\"."
+   }
+  ]
+ },
+ "interior-designer-commercial-furniture-chicago": {
+  "title": "Interior Designer (Commercial Furniture)",
+  "where": "Chicago area, IL (Hybrid)",
+  "page": "job-interior-designer-commercial-furniture-chicago.html",
+  "note": "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+  "questions": [
+   {
+    "type": "text",
+    "q": "What is your degree and field of study, and what is your status as a registered interior designer in the State of Illinois (or your eligibility and plan to become registered)? Do you hold NCIDQ certification, or are you working toward it?"
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience in the commercial contract furniture industry: commercial or workplace furniture design, space planning, and detailed product selection and specification. Mention the project types and clients."
+   },
+   {
+    "type": "text",
+    "q": "Describe your experience using CET (Configura) to produce furniture plans and specifications, with project examples, and any AutoCAD use."
+   },
+   {
+    "type": "line",
+    "q": "Link to your portfolio, or when you can provide it"
+   },
+   {
+    "type": "text",
+    "q": "The normal arrangement is 3 days in the office and 2 days remote, with Wednesday as the anchor day, plus extra office days during training. Can you meet this?"
+   },
+   {
+    "type": "text",
+    "q": "Have you applied to or interviewed with this employer before? If so, please give details. If you are not sure, write \"not sure\"."
+   },
+   {
+    "type": "text",
+    "q": "If you are not near the Chicago area, explain your relocation plan in detail (timeline, relocating with family, selling or buying property). If you are local, write \"local\"."
+   }
+  ]
+ },
  "inside-sales-manager-mortgage-chicago": {
   "title": "Inside Sales Manager (Mortgage)",
   "where": "Chicago, IL (Hybrid)",

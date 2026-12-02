@@ -22,6 +22,387 @@ const ABOUT = "EliseAI builds agentic AI for housing and healthcare: $250M Serie
 
 const JOBS = [
   {
+    id: "account-executive-commercial-furniture-chicago",
+    page: "job-account-executive-commercial-furniture-chicago.html",
+    title: "Account Executive (Commercial Furniture)",
+    company: "Confidential employer",
+    industry: "Commercial furniture & workplace interiors",
+    countries: ["United States"],
+    location: "Chicago area, IL (Hybrid)",
+    tags: ["Hybrid", "Full-time", "B2B sales", "No visa sponsorship"],
+    brief: "Win new accounts and grow existing ones for a commercial furniture and workplace interiors dealer in the Chicago area.",
+    eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=account-executive-commercial-furniture-chicago",
+    overview: "A commercial furniture and workplace interiors dealer serving the Chicago and Milwaukee markets is hiring an Account Executive. Reporting to the Vice President of Sales, you develop new accounts and manage existing ones: you learn what each customer expects, set standards of performance, measure results and keep improving. The office is in Chicago's western suburbs and the role is hybrid.",
+    responsibilities: [
+      "Find, develop and win new business with new accounts, and maintain and grow existing accounts.",
+      "Build account strategies and client partnerships, and set goals for each account.",
+      "Give direction to project team members, account managers and coordinators on continuing business, including problem resolution.",
+      "Call regularly on assigned customers to keep long-term customer satisfaction.",
+      "Keep a working knowledge of the product lines (furniture, technology, flooring and architectural solutions) and recommend the right solution for each customer.",
+      "Work with other departments and support the order management process from first quote to invoicing and payment.",
+      "Represent the company at industry organisations, market-sector and community events."
+    ],
+    requirements: [
+      "At least 4 years of successful experience in design, lead generation, account or project management, or complex business-to-business selling, preferably linked to design, construction or the office environment.",
+      "Bachelor's degree with an emphasis on sales and marketing, or equivalent.",
+      "Knowledge of the office furniture and furnishings industry and its major brands is a plus.",
+      "Strong business development, presentation, writing and relationship-building skills.",
+      "Self-directed and resourceful, with good problem solving and follow-through."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "new-business-development-commercial-furniture-chicago",
+    page: "job-new-business-development-commercial-furniture-chicago.html",
+    title: "New Business Development (Real Estate, Architecture & Design)",
+    company: "Confidential employer",
+    industry: "Commercial furniture & workplace interiors",
+    countries: ["United States"],
+    location: "Chicago area, IL (Hybrid)",
+    tags: ["Hybrid", "Full-time", "Lead generation", "No visa sponsorship"],
+    brief: "Find and track sales opportunities that come through real estate, architecture and design, and project management firms in the Chicago area.",
+    eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=new-business-development-commercial-furniture-chicago",
+    overview: "A commercial furniture and workplace interiors dealer in the Chicago area is hiring for New Business Development. You identify, track and manage sales opportunities influenced by the real estate, architecture and design (A&D), and project management communities, in the firms and territories assigned by the VP of Sales. Your work positions the company's account executives and account managers to complete the sale, installation and service. The role is hybrid, with routine travel to customer locations across Chicago and the suburban five-county area.",
+    responsibilities: [
+      "Identify, qualify and build relationships with decision makers at key real estate, A&D and project management firms.",
+      "Develop and carry out strategies with other team members to secure project-specific opportunities.",
+      "Add value to those firms by keeping them updated on knowledge, products and services.",
+      "Build strong relationships with major product manufacturers and market their products to real estate, A&D and project management customers.",
+      "Understand and promote the sales process, from customer quotation through order fulfilment to payment.",
+      "Track opportunities and lead status, coordinate them with the team and keep the CRM records up to date.",
+      "Represent the company at industry organisations, market-sector and community events."
+    ],
+    requirements: [
+      "At least 4 years of successful lead-generation sales experience, with 2 to 3 years in the industry.",
+      "Real estate experience or background is strongly preferred.",
+      "Design background with furniture dealership experience is a plus.",
+      "Able to travel routinely to customer locations in Chicago and the suburban five-county area, with occasional out-of-state travel to manufacturer meetings and training.",
+      "Valid state driver's license.",
+      "Strong presentation, writing and interpersonal skills. Microsoft Word, Excel, PowerPoint and Publisher.",
+      "BA/BS degree preferred, with an emphasis on sales and marketing, or equivalent related experience."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "sales-intelligence-growth-analyst-chicago",
+    page: "job-sales-intelligence-growth-analyst-chicago.html",
+    title: "Sales Intelligence & Growth Analyst",
+    company: "Confidential employer",
+    industry: "Commercial furniture & workplace interiors",
+    countries: ["United States"],
+    location: "Chicago area, IL (Hybrid)",
+    tags: ["Hybrid", "Full-time", "Sales analytics & AI tools", "No visa sponsorship"],
+    brief: "Turn CRM, market and company data into sales intelligence that tells a sales team where to spend its time.",
+    eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=sales-intelligence-growth-analyst-chicago",
+    overview: "A commercial furniture and workplace interiors dealer in the Chicago area is hiring a Sales Intelligence & Growth Analyst. Reporting to the Vice President of Operations and Administration, you help the company identify, prioritise and pursue its best growth opportunities by turning internal and external data into sales intelligence. You work closely with sales leadership, business development and account executives, using AI, CRM, digital research tools and market data to answer one question: where should the sales team spend its time to create the most growth? The role is hybrid.",
+    responsibilities: [
+      "Use AI, digital research tools and market databases to identify prospective customers and emerging sales opportunities.",
+      "Build targeted prospect lists from buying signals such as geography, industry, company size, growth, real estate activity, hiring, relocation and construction.",
+      "Research accounts and opportunities before seller outreach: active projects, key stakeholders, decision makers, competitive position and buying triggers.",
+      "Score and prioritise prospects and opportunities by likelihood, potential value and strategic fit, and identify whitespace by customer, segment, geography and seller.",
+      "Build and maintain dashboards for sales activity, pipeline development and funnel health, and flag gaps early.",
+      "Identify, test and roll out AI and digital tools for prospecting and research, and train the sales team to use them.",
+      "Improve the quality of CRM data with the sales teams, and prepare recurring sales intelligence and funnel reports for leadership."
+    ],
+    requirements: [
+      "Experience using AI, digital research tools and market databases to research accounts and identify prospects.",
+      "Experience scoring or prioritising sales opportunities and building pipeline or funnel dashboards in a CRM and reporting tools.",
+      "Experience improving CRM data quality and turning sales and market data into clear recommendations for sales leadership.",
+      "Skills in market research, competitive analysis, lead generation and sales analytics."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "strategic-account-project-manager-chicago",
+    page: "job-strategic-account-project-manager-chicago.html",
+    title: "Strategic Account Project Manager (Commercial Furniture)",
+    company: "Confidential employer",
+    industry: "Commercial furniture & workplace interiors",
+    countries: ["United States"],
+    location: "Chicago area, IL (Hybrid)",
+    tags: ["Hybrid", "Full-time", "Account & project management", "No visa sponsorship"],
+    brief: "Support key accounts for a commercial furniture dealer, from bids and RFPs to delivery, installation and close-out.",
+    eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=strategic-account-project-manager-chicago",
+    overview: "A commercial furniture and workplace interiors dealer in the Chicago area is hiring a Strategic Account Project Manager. Reporting to the Vice President of Sales, you support the VP of Sales and the account executives on their accounts to keep and grow the business, and you represent the company at project and client meetings. On designated projects you are the customer's main point of contact. The role is hybrid, with travel to customer sites around Chicagoland and occasionally out of state.",
+    responsibilities: [
+      "Run sales calls with or without the VP of Sales or the account executives.",
+      "Drive incremental business through bids, RFPs, mockups and workplace knowledge.",
+      "Act as the main point of contact for the customer on designated projects.",
+      "Build and maintain customer satisfaction on each account, and measure performance for quarterly reporting.",
+      "Publish status reports for the sales team and the customer, and attend and take notes at project meetings.",
+      "Coordinate installation drawings with the designer or architect, and delivery, service and installation with operations or outside contractors.",
+      "Track orders with the sales coordinator, resolve punch-list items and close out orders for invoicing on time."
+    ],
+    requirements: [
+      "Bachelor's degree.",
+      "2 to 3 years of industry experience required. 4 to 6 years preferred.",
+      "Strong customer service, presentation and organisational skills.",
+      "Strong attention to detail with excellent follow-through.",
+      "Solid computer skills: Word, Excel and Hedberg.",
+      "Able to travel to other company offices, customers and manufacturer locations, including out of state.",
+      "Valid state driver's license."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "director-of-sales-development-chicago",
+    page: "job-director-of-sales-development-chicago.html",
+    title: "Director of Sales Development (Commercial Furniture)",
+    company: "Confidential employer",
+    industry: "Commercial furniture & workplace interiors",
+    countries: ["United States"],
+    location: "Chicago area, IL (Hybrid)",
+    tags: ["Hybrid", "Full-time", "Sales leadership & coaching", "No visa sponsorship"],
+    brief: "Lead and coach a team of 7 to 10 sales professionals toward consistent $4M+ annual sales each. A leadership role with no personal quota.",
+    eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=director-of-sales-development-chicago",
+    overview: "A commercial furniture and workplace interiors dealer serving the Chicago and Milwaukee markets is hiring a Director of Sales Development. Reporting to the Senior Vice President of Sales, you lead a focused group of sales professionals who are building toward consistent $4M+ annual sales. Most are newer to the company or have fewer than five years in a sales role. This is a people-development and sales-leadership role, not an individual producer position: you carry no personal accounts and no sales quota. Success is measured by the growth, readiness, pipeline quality and sustained production of your team. The role is hybrid.",
+    responsibilities: [
+      "Lead, manage and hold accountable a team of 7 to 10 sales professionals, with weekly one-on-ones and monthly progress reviews.",
+      "Create an individual development plan for each person, with milestones tied to readiness and consistent $4M+ production.",
+      "Own the sales-development experience from onboarding to demonstrated proficiency: job shadowing, ride-alongs, meeting observation, proposal reviews and practice sessions.",
+      "Coach each person to build a healthy pipeline and disciplined prospecting across clients, architects and designers, commercial real estate partners, general contractors and manufacturers.",
+      "Review CRM activity, opportunity quality, next steps, close plans and forecast accuracy.",
+      "Coach before and after discovery meetings, presentations, RFPs and negotiations, without taking over the account.",
+      "Define development stages and graduation criteria, and give senior sales leadership evidence-based updates on progress, risks and readiness."
+    ],
+    requirements: [
+      "8+ years of progressive B2B sales experience, including at least 3 years leading, coaching or developing sales professionals, with evidence of improved seller capability and results.",
+      "Preferred backgrounds: commercial furniture, contract interiors, workplace solutions, architecture and design, commercial real estate, or a related consultative sales environment.",
+      "Strong understanding of complex, relationship-based sales cycles with several client stakeholders.",
+      "Experience coaching prospecting, discovery, account planning, opportunity strategy, presentations, RFPs, negotiation and closing.",
+      "Experience with CRM tools, pipeline management, forecasting and sales metrics.",
+      "Experience with or for an office furniture dealership or manufacturer is strongly preferred.",
+      "Bachelor's degree, or an equivalent mix of education and relevant experience."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "interior-designer-commercial-furniture-chicago",
+    page: "job-interior-designer-commercial-furniture-chicago.html",
+    title: "Interior Designer (Commercial Furniture)",
+    company: "Confidential employer",
+    industry: "Commercial furniture & workplace interiors",
+    countries: ["United States"],
+    location: "Chicago area, IL (Hybrid)",
+    tags: ["Hybrid", "Full-time", "CET & AutoCAD", "No visa sponsorship"],
+    brief: "Design and specify commercial furniture projects for a workplace interiors dealer: space plans, CET specifications and client presentations.",
+    eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=interior-designer-commercial-furniture-chicago",
+    overview: "A commercial furniture and workplace interiors dealer in the Chicago area is hiring a Designer. You manage several projects at once, on your own, through the whole design process: design development, specification, presentations, renderings and site visits. You are treated as a product expert inside the company. The role is hybrid: normally 3 days in the office and 2 days remote, with Wednesday as the anchor day, plus extra office days during training.",
+    responsibilities: [
+      "Present and lead client tours, showroom tours and design meetings.",
+      "Meet with the sales representative and the client to gather requirements, set the project timeline and develop the budget.",
+      "Review RFP and bid specifications, and work with sales on value-engineering options and alternate solutions.",
+      "Develop design concepts and space plans that meet client requirements, building codes, life safety codes and ADA requirements.",
+      "Take field dimensions and prepare accurate base drawings and furniture inventories.",
+      "Produce furniture plans in AutoCAD and/or Configura (CET), including 3Ds and elevations, and accurate furniture specifications.",
+      "Develop colour schemes with material and finish selections within schedule and budget, and prepare installation plans."
+    ],
+    requirements: [
+      "Bachelor's degree in interior design.",
+      "Registered interior designer in the State of Illinois, or able to become registered.",
+      "NCIDQ certification, or actively working toward it.",
+      "Experience in the commercial contract furniture industry. Conceptual architectural or residential design alone does not meet the need.",
+      "Experience with CET (Configura) for furniture plans and specifications, and AutoCAD.",
+      "Some on-site work may require flu and DTaP vaccines."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "inside-sales-manager-mortgage-chicago",
+    page: "job-inside-sales-manager-mortgage-chicago.html",
+    title: "Inside Sales Manager (Mortgage)",
+    company: "Confidential employer",
+    industry: "Mortgage lending",
+    countries: ["United States"],
+    location: "Chicago, IL (Hybrid)",
+    tags: ["Hybrid", "Full-time", "Team leadership", "No visa sponsorship"],
+    brief: "Lead a team of inside-sales Loan Officers in a consumer direct mortgage business and drive production, conversion and customer experience.",
+    eligibility: "For candidates in or near Chicago, IL, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=inside-sales-manager-mortgage-chicago",
+    overview: "A US mortgage company is hiring an Inside Sales Manager in Chicago. Reporting to the EVP, Inside Sales, you lead the company's consumer direct sales strategy and a team of Loan Officers. You are accountable for lead conversion, pipeline management, forecasting, workforce planning, customer experience and the development of your team. This is a hybrid role.",
+    responsibilities: [
+      "Prepare team sales forecasts from pipeline activity and report progress, variances and issues to the EVP, Inside Sales.",
+      "Track the team against KPIs for production, conversion, profitability and customer experience, and coach Loan Officers to meet origination goals.",
+      "Manage daily lead distribution and follow-up, review lead and borrower-journey metrics, and support a portfolio recapture target of at least 80%.",
+      "Oversee call-centre operations: staffing forecasts, speed-to-lead, contact rates, call quality, call routing and appointment conversion.",
+      "Recruit, coach and develop inside-sales Loan Officers, and run new-hire and ongoing training.",
+      "Work with operations, underwriting, closing, compliance and marketing to improve cycle times, pull-through and the borrower experience.",
+      "Help design sales compensation and incentive plans, run quality assurance on sales calls, and keep the team compliant with RESPA, HMDA and other lending rules."
+    ],
+    requirements: [
+      "Bachelor's degree in business, finance or a related field, or equivalent experience with a high school diploma or GED.",
+      "5+ years in mortgage sales and operations.",
+      "3+ years managing people and leading teams, highly preferred.",
+      "Proven record of managing inside sales teams and driving loan production.",
+      "Strong knowledge of mortgage products, underwriting guidelines and regulations.",
+      "Loan origination systems, CRM and sales technology tools, and MS Word, Excel and PowerPoint.",
+      "Active NMLS license preferred."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "regional-sales-manager-western-us",
+    page: "job-regional-sales-manager-western-us.html",
+    title: "Regional Sales Manager, Western US",
+    company: "Confidential employer",
+    industry: "Industrial machinery & machine tools",
+    countries: ["United States"],
+    location: "Remote, Western United States",
+    tags: ["Remote", "Full-time", "About 70% travel", "US-based candidates"],
+    brief: "Grow sales of technical manufacturing equipment across the Western US, managing existing accounts and winning new business.",
+    eligibility: "For candidates based in the Western United States who can travel across CA, OR, WA, AZ, NV, ID and UT. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=regional-sales-manager-western-us",
+    overview: "A supplier of highly technical manufacturing equipment and solutions is hiring a Regional Sales Manager for the Western United States. You manage existing customer relationships, find new business, and give consultative sales support across a large territory. This is a remote, home-office role with about 70% travel throughout California, Oregon, Washington, Arizona, Nevada, Idaho and Utah.",
+    responsibilities: [
+      "Build and run a strategic sales plan to grow revenue in the territory, and meet quarterly and annual sales goals.",
+      "Manage and grow existing customer relationships while finding and winning new business.",
+      "Follow up on leads from marketing campaigns, social media, trade shows and referrals.",
+      "Keep accurate records of customer interactions, opportunities and account activity in the CRM, and write customer visit reports.",
+      "Present products and solutions to customers, working with applications engineers and technical specialists during visits and demonstrations.",
+      "Represent the company at trade shows, customer events and industry conferences across North America.",
+      "Prepare quotations, proposals and sales documents, and manage your own travel and customer appointments."
+    ],
+    requirements: [
+      "At least 5 years of outside sales experience.",
+      "Proven ability to manage a sales territory on your own.",
+      "Strong organisation, planning, time management and presentation skills.",
+      "CRM systems and Microsoft Office (Outlook, Word, Excel, PowerPoint).",
+      "Valid driver's license, valid passport, and willingness to travel about 70% of the time.",
+      "Able to pass pre-employment drug screening, employment verification and background checks.",
+      "Preferred: experience selling capital equipment, machine tools, cutting or carbide tooling, CNC equipment or industrial machinery; engineering, machining or technical application experience; an associate's or bachelor's degree in business, engineering or manufacturing technology."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "regional-sales-manager-great-lakes",
+    page: "job-regional-sales-manager-great-lakes.html",
+    title: "Regional Sales Manager, Great Lakes",
+    company: "Confidential employer",
+    industry: "Industrial pumps & machinery",
+    countries: ["United States"],
+    location: "Remote, Great Lakes region",
+    tags: ["Remote", "Full-time", "About 75% travel", "US-based candidates"],
+    brief: "Grow sales of industrial pumps and control panels through distributors across the Great Lakes region.",
+    eligibility: "For candidates based in the Great Lakes region of the United States (IN, KY, MI, OH, West PA, WV, West NY). The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=regional-sales-manager-great-lakes",
+    overview: "A manufacturer of industrial pumps is hiring a Regional Sales Manager for its Great Lakes territory. You build and run the channel strategy for the region, manage existing distributors, and bring in new channel partners. This is a field role for someone who wins new business, not only maintains accounts.",
+    responsibilities: [
+      "Meet or exceed annual sales and orders growth for the region.",
+      "Build channel sales strategies and key account plans for each partner, with annual goals and quotas.",
+      "Support channel partners with applications knowledge, pricing, and technical and commercial quotations.",
+      "Find gaps in regional coverage and sign and onboard new channel partners.",
+      "Log calls and activities and manage the pipeline in HubSpot."
+    ],
+    requirements: [
+      "7+ years of outside sales, preferably in pump manufacturing or distributor management.",
+      "Experience selling submersible pumps, or closely related: slurry pumps, municipal or industrial pumping and their controls.",
+      "Strong record of selling through distributors and channel partners in industrial B2B field sales.",
+      "HubSpot or a similar CRM. Power BI and ERP software are a plus.",
+      "About 75% travel in the region, usually 2 to 3 nights a week, and some international travel.",
+      "Clean driving record. Bachelor's degree preferred."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "avp-inside-sales-manager-mortgage",
+    page: "job-avp-inside-sales-manager-mortgage.html",
+    title: "AVP, Inside Sales Manager (Mortgage)",
+    company: "Confidential employer",
+    industry: "Mortgage lending",
+    countries: ["United States"],
+    location: "Remote, United States",
+    tags: ["Remote", "Full-time", "Team leadership", "US-based candidates"],
+    brief: "Lead a call-centre team of account executives originating mortgage loans, and drive loan production.",
+    eligibility: "For candidates in the United States. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=avp-inside-sales-manager-mortgage",
+    overview: "A US mortgage lender is hiring an AVP, Inside Sales Manager. You manage a team of Account Executives and Senior Account Executives who originate mortgage loans through a call-centre model. You drive loan production, improve lead conversion, coach the team and keep the work within lending regulations. Hands-on experience in business-purpose lending, especially Fix & Flip loans, is a priority.",
+    responsibilities: [
+      "Lead the sales team, set daily priorities and deliver the production targets set by senior leadership.",
+      "Track prospecting, applications, funded loan volume, origination revenue and conversion for each person and the team.",
+      "Run regular pipeline and production reviews, unblock stalled loans and drive timely funding.",
+      "Coach originators on private lending products, borrower engagement, negotiation and closing.",
+      "Support recruiting, onboarding and ongoing training for the team.",
+      "Report on sales performance to senior leadership and keep the team compliant with mortgage lending rules."
+    ],
+    requirements: [
+      "Bachelor's degree in business, finance or a related field, or equivalent experience.",
+      "5+ years in mortgage sales and operations.",
+      "3+ years managing people and leading teams, highly preferred.",
+      "Proven record of managing inside sales teams and driving loan production.",
+      "Strong knowledge of mortgage products, underwriting guidelines and regulatory requirements.",
+      "Loan origination systems, CRM platforms, and MS Word, Excel and PowerPoint."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "outside-loan-officer-private-lending",
+    page: "job-outside-loan-officer-private-lending.html",
+    title: "Outside Loan Officer, Private Lending (BPL / DSCR)",
+    company: "Confidential employer",
+    industry: "Private real estate lending",
+    countries: ["United States"],
+    location: "Remote, United States",
+    tags: ["Remote", "Full-time", "Existing book of business", "US-based candidates"],
+    brief: "Originate and close business-purpose real estate loans nationwide, building on your own investor relationships.",
+    eligibility: "For candidates in the United States with an established book of business in private lending. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=outside-loan-officer-private-lending",
+    overview: "A US private lender is hiring Outside Loan Officers nationwide. The role is for proven private lending, BPL and DSCR originators who already generate their own business, hold strong investor relationships and close at high volume. Company-provided leads add to your existing business. They do not replace it. You handle DSCR rental, Fix & Flip, bridge, ground-up construction and rental portfolio loans from first contact to funding.",
+    responsibilities: [
+      "Originate and manage DSCR, Fix & Flip, bridge, ground-up construction and other business-purpose loans through application, underwriting and closing.",
+      "Build investor, sponsor and referral relationships to grow a national private lending platform.",
+      "Convert company-generated, referral and self-sourced leads through timely outreach and disciplined follow-up.",
+      "Assess borrower goals, credit, property cash flow, leverage and project feasibility, and recommend a financing structure.",
+      "Work with operations, underwriting, processing and closing teams to fund loans efficiently.",
+      "Meet monthly funded volume, revenue and production goals."
+    ],
+    requirements: [
+      "2+ years of private lending or business-purpose real estate investment lending, with loan origination and direct-to-consumer sales results.",
+      "Established investor relationships or a transferable book of business, strongly preferred.",
+      "Strong knowledge of DSCR financing preferred. Fix & Flip, bridge, ground-up construction, rental portfolio and Non-QM experience is highly desirable.",
+      "Able to evaluate financing scenarios, structure deals and manage a high-volume pipeline independently.",
+      "Active NMLS licence preferred.",
+      "High school diploma or GED required. Bachelor's degree in business or finance preferred."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "director-of-sales-professional-staffing",
+    page: "job-director-of-sales-professional-staffing.html",
+    title: "Director of Sales, Professional Staffing",
+    company: "Confidential employer",
+    industry: "Staffing & recruiting",
+    countries: ["United States"],
+    location: "Remote, United States",
+    tags: ["Remote", "Full-time", "Individual contributor", "Must live in the US"],
+    brief: "Win new enterprise and mid-market clients for professional staffing services. A senior sales role with no team to manage.",
+    eligibility: "You must live in the United States. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=director-of-sales-professional-staffing",
+    overview: "A US staffing company is hiring a Director of Sales for its fully remote national sales team. This is a senior individual-contributor role focused on new client acquisition and revenue. It is not a people-management position. You sell a managed service for direct-hire recruiting, plus direct hire and contingent staffing services, to enterprise and mid-sized organisations across the United States. The role is for a hunter with an established network in professional staffing.",
+    responsibilities: [
+      "Prospect and win new Fortune 1000 and mid-market clients.",
+      "Own the full sales process, from first outreach and discovery to contract and client onboarding.",
+      "Build and deliver a business-development plan for sustainable revenue growth.",
+      "Handle complex sales cycles with decision-makers in talent acquisition, procurement, HR, operations and executive leadership.",
+      "Meet or exceed sales and revenue targets.",
+      "Represent the company at industry conferences, networking events and client meetings."
+    ],
+    requirements: [
+      "10+ years of successful professional staffing sales, including IT, finance and accounting, engineering or other professional disciplines.",
+      "Proven record of winning new mid-market and enterprise clients in professional staffing.",
+      "An established network with talent acquisition, procurement, MSP and contingent workforce decision-makers.",
+      "Experience is not mainly in healthcare or light-industrial staffing.",
+      "Bachelor's degree as a minimum.",
+      "Able to travel to industry conferences two or three times a year. Zoom, Dynamics CRM, Excel, PowerPoint and Outlook."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
     id: "tabs-staff-infrastructure-engineer",
     page: "job-tabs-staff-infrastructure-engineer.html",
     title: "Staff Infrastructure Engineer",
@@ -1677,195 +2058,6 @@ const JOBS = [
       "Strong Python, SQL and machine learning skills, and good with customers."
     ],
     compensation: "$170K – $300K. No equity listed."
-  },
-  {
-    id: "inside-sales-manager-mortgage-chicago",
-    page: "job-inside-sales-manager-mortgage-chicago.html",
-    title: "Inside Sales Manager (Mortgage)",
-    company: "Confidential employer",
-    industry: "Mortgage lending",
-    countries: ["United States"],
-    location: "Chicago, IL (Hybrid)",
-    tags: ["Hybrid", "Full-time", "Team leadership", "No visa sponsorship"],
-    brief: "Lead a team of inside-sales Loan Officers in a consumer direct mortgage business and drive production, conversion and customer experience.",
-    eligibility: "For candidates in or near Chicago, IL, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=inside-sales-manager-mortgage-chicago",
-    overview: "A US mortgage company is hiring an Inside Sales Manager in Chicago. Reporting to the EVP, Inside Sales, you lead the company's consumer direct sales strategy and a team of Loan Officers. You are accountable for lead conversion, pipeline management, forecasting, workforce planning, customer experience and the development of your team. This is a hybrid role.",
-    responsibilities: [
-      "Prepare team sales forecasts from pipeline activity and report progress, variances and issues to the EVP, Inside Sales.",
-      "Track the team against KPIs for production, conversion, profitability and customer experience, and coach Loan Officers to meet origination goals.",
-      "Manage daily lead distribution and follow-up, review lead and borrower-journey metrics, and support a portfolio recapture target of at least 80%.",
-      "Oversee call-centre operations: staffing forecasts, speed-to-lead, contact rates, call quality, call routing and appointment conversion.",
-      "Recruit, coach and develop inside-sales Loan Officers, and run new-hire and ongoing training.",
-      "Work with operations, underwriting, closing, compliance and marketing to improve cycle times, pull-through and the borrower experience.",
-      "Help design sales compensation and incentive plans, run quality assurance on sales calls, and keep the team compliant with RESPA, HMDA and other lending rules."
-    ],
-    requirements: [
-      "Bachelor's degree in business, finance or a related field, or equivalent experience with a high school diploma or GED.",
-      "5+ years in mortgage sales and operations.",
-      "3+ years managing people and leading teams, highly preferred.",
-      "Proven record of managing inside sales teams and driving loan production.",
-      "Strong knowledge of mortgage products, underwriting guidelines and regulations.",
-      "Loan origination systems, CRM and sales technology tools, and MS Word, Excel and PowerPoint.",
-      "Active NMLS license preferred."
-    ],
-    compensation: "Shared with shortlisted candidates during screening."
-  },
-  {
-    id: "regional-sales-manager-western-us",
-    page: "job-regional-sales-manager-western-us.html",
-    title: "Regional Sales Manager, Western US",
-    company: "Confidential employer",
-    industry: "Industrial machinery & machine tools",
-    countries: ["United States"],
-    location: "Remote, Western United States",
-    tags: ["Remote", "Full-time", "About 70% travel", "US-based candidates"],
-    brief: "Grow sales of technical manufacturing equipment across the Western US, managing existing accounts and winning new business.",
-    eligibility: "For candidates based in the Western United States who can travel across CA, OR, WA, AZ, NV, ID and UT. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=regional-sales-manager-western-us",
-    overview: "A supplier of highly technical manufacturing equipment and solutions is hiring a Regional Sales Manager for the Western United States. You manage existing customer relationships, find new business, and give consultative sales support across a large territory. This is a remote, home-office role with about 70% travel throughout California, Oregon, Washington, Arizona, Nevada, Idaho and Utah.",
-    responsibilities: [
-      "Build and run a strategic sales plan to grow revenue in the territory, and meet quarterly and annual sales goals.",
-      "Manage and grow existing customer relationships while finding and winning new business.",
-      "Follow up on leads from marketing campaigns, social media, trade shows and referrals.",
-      "Keep accurate records of customer interactions, opportunities and account activity in the CRM, and write customer visit reports.",
-      "Present products and solutions to customers, working with applications engineers and technical specialists during visits and demonstrations.",
-      "Represent the company at trade shows, customer events and industry conferences across North America.",
-      "Prepare quotations, proposals and sales documents, and manage your own travel and customer appointments."
-    ],
-    requirements: [
-      "At least 5 years of outside sales experience.",
-      "Proven ability to manage a sales territory on your own.",
-      "Strong organisation, planning, time management and presentation skills.",
-      "CRM systems and Microsoft Office (Outlook, Word, Excel, PowerPoint).",
-      "Valid driver's license, valid passport, and willingness to travel about 70% of the time.",
-      "Able to pass pre-employment drug screening, employment verification and background checks.",
-      "Preferred: experience selling capital equipment, machine tools, cutting or carbide tooling, CNC equipment or industrial machinery; engineering, machining or technical application experience; an associate's or bachelor's degree in business, engineering or manufacturing technology."
-    ],
-    compensation: "Shared with shortlisted candidates during screening."
-  },
-  {
-    id: "regional-sales-manager-great-lakes",
-    page: "job-regional-sales-manager-great-lakes.html",
-    title: "Regional Sales Manager, Great Lakes",
-    company: "Confidential employer",
-    industry: "Industrial pumps & machinery",
-    countries: ["United States"],
-    location: "Remote, Great Lakes region",
-    tags: ["Remote", "Full-time", "About 75% travel", "US-based candidates"],
-    brief: "Grow sales of industrial pumps and control panels through distributors across the Great Lakes region.",
-    eligibility: "For candidates based in the Great Lakes region of the United States (IN, KY, MI, OH, West PA, WV, West NY). The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=regional-sales-manager-great-lakes",
-    overview: "A manufacturer of industrial pumps is hiring a Regional Sales Manager for its Great Lakes territory. You build and run the channel strategy for the region, manage existing distributors, and bring in new channel partners. This is a field role for someone who wins new business, not only maintains accounts.",
-    responsibilities: [
-      "Meet or exceed annual sales and orders growth for the region.",
-      "Build channel sales strategies and key account plans for each partner, with annual goals and quotas.",
-      "Support channel partners with applications knowledge, pricing, and technical and commercial quotations.",
-      "Find gaps in regional coverage and sign and onboard new channel partners.",
-      "Log calls and activities and manage the pipeline in HubSpot."
-    ],
-    requirements: [
-      "7+ years of outside sales, preferably in pump manufacturing or distributor management.",
-      "Experience selling submersible pumps, or closely related: slurry pumps, municipal or industrial pumping and their controls.",
-      "Strong record of selling through distributors and channel partners in industrial B2B field sales.",
-      "HubSpot or a similar CRM. Power BI and ERP software are a plus.",
-      "About 75% travel in the region, usually 2 to 3 nights a week, and some international travel.",
-      "Clean driving record. Bachelor's degree preferred."
-    ],
-    compensation: "Shared with shortlisted candidates during screening."
-  },
-  {
-    id: "avp-inside-sales-manager-mortgage",
-    page: "job-avp-inside-sales-manager-mortgage.html",
-    title: "AVP, Inside Sales Manager (Mortgage)",
-    company: "Confidential employer",
-    industry: "Mortgage lending",
-    countries: ["United States"],
-    location: "Remote, United States",
-    tags: ["Remote", "Full-time", "Team leadership", "US-based candidates"],
-    brief: "Lead a call-centre team of account executives originating mortgage loans, and drive loan production.",
-    eligibility: "For candidates in the United States. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=avp-inside-sales-manager-mortgage",
-    overview: "A US mortgage lender is hiring an AVP, Inside Sales Manager. You manage a team of Account Executives and Senior Account Executives who originate mortgage loans through a call-centre model. You drive loan production, improve lead conversion, coach the team and keep the work within lending regulations. Hands-on experience in business-purpose lending, especially Fix & Flip loans, is a priority.",
-    responsibilities: [
-      "Lead the sales team, set daily priorities and deliver the production targets set by senior leadership.",
-      "Track prospecting, applications, funded loan volume, origination revenue and conversion for each person and the team.",
-      "Run regular pipeline and production reviews, unblock stalled loans and drive timely funding.",
-      "Coach originators on private lending products, borrower engagement, negotiation and closing.",
-      "Support recruiting, onboarding and ongoing training for the team.",
-      "Report on sales performance to senior leadership and keep the team compliant with mortgage lending rules."
-    ],
-    requirements: [
-      "Bachelor's degree in business, finance or a related field, or equivalent experience.",
-      "5+ years in mortgage sales and operations.",
-      "3+ years managing people and leading teams, highly preferred.",
-      "Proven record of managing inside sales teams and driving loan production.",
-      "Strong knowledge of mortgage products, underwriting guidelines and regulatory requirements.",
-      "Loan origination systems, CRM platforms, and MS Word, Excel and PowerPoint."
-    ],
-    compensation: "Shared with shortlisted candidates during screening."
-  },
-  {
-    id: "outside-loan-officer-private-lending",
-    page: "job-outside-loan-officer-private-lending.html",
-    title: "Outside Loan Officer, Private Lending (BPL / DSCR)",
-    company: "Confidential employer",
-    industry: "Private real estate lending",
-    countries: ["United States"],
-    location: "Remote, United States",
-    tags: ["Remote", "Full-time", "Existing book of business", "US-based candidates"],
-    brief: "Originate and close business-purpose real estate loans nationwide, building on your own investor relationships.",
-    eligibility: "For candidates in the United States with an established book of business in private lending. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=outside-loan-officer-private-lending",
-    overview: "A US private lender is hiring Outside Loan Officers nationwide. The role is for proven private lending, BPL and DSCR originators who already generate their own business, hold strong investor relationships and close at high volume. Company-provided leads add to your existing business. They do not replace it. You handle DSCR rental, Fix & Flip, bridge, ground-up construction and rental portfolio loans from first contact to funding.",
-    responsibilities: [
-      "Originate and manage DSCR, Fix & Flip, bridge, ground-up construction and other business-purpose loans through application, underwriting and closing.",
-      "Build investor, sponsor and referral relationships to grow a national private lending platform.",
-      "Convert company-generated, referral and self-sourced leads through timely outreach and disciplined follow-up.",
-      "Assess borrower goals, credit, property cash flow, leverage and project feasibility, and recommend a financing structure.",
-      "Work with operations, underwriting, processing and closing teams to fund loans efficiently.",
-      "Meet monthly funded volume, revenue and production goals."
-    ],
-    requirements: [
-      "2+ years of private lending or business-purpose real estate investment lending, with loan origination and direct-to-consumer sales results.",
-      "Established investor relationships or a transferable book of business, strongly preferred.",
-      "Strong knowledge of DSCR financing preferred. Fix & Flip, bridge, ground-up construction, rental portfolio and Non-QM experience is highly desirable.",
-      "Able to evaluate financing scenarios, structure deals and manage a high-volume pipeline independently.",
-      "Active NMLS licence preferred.",
-      "High school diploma or GED required. Bachelor's degree in business or finance preferred."
-    ],
-    compensation: "Shared with shortlisted candidates during screening."
-  },
-  {
-    id: "director-of-sales-professional-staffing",
-    page: "job-director-of-sales-professional-staffing.html",
-    title: "Director of Sales, Professional Staffing",
-    company: "Confidential employer",
-    industry: "Staffing & recruiting",
-    countries: ["United States"],
-    location: "Remote, United States",
-    tags: ["Remote", "Full-time", "Individual contributor", "Must live in the US"],
-    brief: "Win new enterprise and mid-market clients for professional staffing services. A senior sales role with no team to manage.",
-    eligibility: "You must live in the United States. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=director-of-sales-professional-staffing",
-    overview: "A US staffing company is hiring a Director of Sales for its fully remote national sales team. This is a senior individual-contributor role focused on new client acquisition and revenue. It is not a people-management position. You sell a managed service for direct-hire recruiting, plus direct hire and contingent staffing services, to enterprise and mid-sized organisations across the United States. The role is for a hunter with an established network in professional staffing.",
-    responsibilities: [
-      "Prospect and win new Fortune 1000 and mid-market clients.",
-      "Own the full sales process, from first outreach and discovery to contract and client onboarding.",
-      "Build and deliver a business-development plan for sustainable revenue growth.",
-      "Handle complex sales cycles with decision-makers in talent acquisition, procurement, HR, operations and executive leadership.",
-      "Meet or exceed sales and revenue targets.",
-      "Represent the company at industry conferences, networking events and client meetings."
-    ],
-    requirements: [
-      "10+ years of successful professional staffing sales, including IT, finance and accounting, engineering or other professional disciplines.",
-      "Proven record of winning new mid-market and enterprise clients in professional staffing.",
-      "An established network with talent acquisition, procurement, MSP and contingent workforce decision-makers.",
-      "Experience is not mainly in healthcare or light-industrial staffing.",
-      "Bachelor's degree as a minimum.",
-      "Able to travel to industry conferences two or three times a year. Zoom, Dynamics CRM, Excel, PowerPoint and Outlook."
-    ],
-    compensation: "Shared with shortlisted candidates during screening."
   },
   {
     id: "sentilink-senior-engineering-manager-core-services",
