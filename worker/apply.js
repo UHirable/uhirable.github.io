@@ -64,8 +64,50 @@ async function roles(env, url) {
 
 const web = (v, max) => { const s = line(v, max); try { const u = new URL(s); return u.protocol === "https:" ? u.toString() : ""; } catch (e) { return ""; } };
 
+// Recruiting Hub roles ("form": "rh" in apply-jobs.json): the CV is a link only, and the form also asks for the
+// details that partner's candidate form needs (country, nationality, salaries, notice period, relocation).
+// Those go first in the answers list, so the review page shows them with no change to the table.
+const NOTICE = ["Immediate", "15 days", "1 Month", "2 Months", "3 Months"];
+const CUR = ["USD", "GBP", "EUR", "AED", "SAR", "QAR", "KWD", "CAD", "AUD", "INR", "PKR", "NGN", "KES", "ZAR", "EGP", "PHP", "SGD", "MYR"];
+const PER = ["Per year", "Per month", "Per day", "Per hour"];
+function readRh(b, role) {
+  const pay = (k) => { const n = Number(b[k]); const c = CUR.includes(b[k + "_cur"]) ? b[k + "_cur"] : ""; const p = PER.includes(b[k + "_per"]) ? b[k + "_per"].toLowerCase() : "";
+    return Number.isFinite(n) && n >= 0 && c && p ? n.toLocaleString("en-US") + " " + c + " " + p : ""; };
+  const row = {
+    name: line(b.name, 80), email: line(b.email, 120).toLowerCase(), phone: line(b.phone, 30),
+    location: [line(b.location, 80), line(b.country, 60)].filter(Boolean).join(", "),
+    linkedin: web(b.linkedin, 200), cv: web(b.cv, 300), authorised: "", sponsorship: "",
+  };
+  const country = line(b.country, 60), city = line(b.location, 80), nat = line(b.nationality, 60), cur = pay("cur_sal"), exp = pay("exp_sal");
+  const notice = NOTICE.includes(b.notice) ? b.notice : "", relocate = b.relocate === "yes" ? "Yes" : b.relocate === "no" ? "No" : "";
+  if (row.name.length < 3) return { error: "Please enter your full name." };
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(row.email)) return { error: "Please enter a valid email address." };
+  if (row.phone.replace(/\D/g, "").length < 7) return { error: "Please enter a phone number with the country code." };
+  if (!country || city.length < 2) return { error: "Please choose your country and enter your city." };
+  if (nat.length < 3) return { error: "Please enter your nationality." };
+  if (!/^https:\/\/([a-z]+\.)?linkedin\.com\//i.test(row.linkedin)) return { error: "Please paste the link to your LinkedIn profile (it starts with https://www.linkedin.com/)." };
+  if (!row.cv) return { error: "Please paste a link to your CV that starts with https://." };
+  if (!cur || !exp) return { error: "Please fill in your current and expected salary." };
+  if (!notice || !relocate) return { error: "Please say how soon you can start and whether you can relocate." };
+  row.compensation = "Current: " + cur + " · Expected: " + exp;
+  const answers = [{ q: "Country", a: country }, { q: "City", a: city }, { q: "Nationality", a: nat }, { q: "Current salary", a: cur },
+    { q: "Expected salary", a: exp }, { q: "How soon can you start?", a: notice }, { q: "Willing to relocate?", a: relocate }];
+  const given = Array.isArray(b.answers) ? b.answers : [];
+  for (let i = 0; i < role.questions.length; i++) {
+    const q = role.questions[i];
+    let a = q.type === "text" ? text(given[i], 1500) : line(given[i], 200);
+    if (q.type === "yn") a = a === "yes" || a === "no" ? a : "";
+    if (!a) return { error: "Please answer every question for this role." };
+    answers.push({ q: q.q, a });
+  }
+  if (b.consent !== true) return { error: "Please tick the box to agree before sending." };
+  row.answers = JSON.stringify(answers);
+  return { row };
+}
+
 // Reads and checks the form. Returns { row } or { error }.
 function readForm(b, role, hasFile) {
+  if (role.form === "rh") return readRh(b, role);
   const row = {
     name: line(b.name, 80), email: line(b.email, 120).toLowerCase(), phone: line(b.phone, 30), location: line(b.location, 80),
     linkedin: web(b.linkedin, 200), cv: web(b.cv, 300),
@@ -96,11 +138,11 @@ function readForm(b, role, hasFile) {
 }
 
 // Tells the owner that an application is waiting. No candidate details go into the email. A failure here never blocks the form.
-async function notify(env, title) {
+async function notify(env, title, partner) {
   try {
     if (!env.MAIL || !env.TALENT_NOTIFY_EMAIL) return;
-    await env.MAIL.send({ from: "talent@uhirable.com", to: env.TALENT_NOTIFY_EMAIL, subject: "New job application: " + title,
-      text: "A new application is waiting for: " + title + "\n\nOpen the review page to read it:\nhttps://uhirable.com/applications-admin.html\n" });
+    await env.MAIL.send({ from: "talent@uhirable.com", to: env.TALENT_NOTIFY_EMAIL, subject: "New job application (" + partner + "): " + title,
+      text: "A new application is waiting for: " + title + "\nRecruiting partner: " + partner + "\n\nOpen the review page to read it:\nhttps://uhirable.com/applications-admin.html\n" });
   } catch (e) { /* the application is already saved */ }
 }
 
@@ -119,7 +161,7 @@ export async function applyApi(request, env, url, ctx) {
     if (b.website) return json({ ok: true }); // hidden field only robots fill in: pretend it worked
     const all = await roles(env, url), jobId = line(b.job, 90), role = all[jobId];
     if (!role) return json({ error: "This role is no longer open." }, 404);
-    const up = readFile(b.file);
+    const up = role.form === "rh" ? { file: null } : readFile(b.file);
     if (up.error) return json({ error: up.error }, 400);
     const f = readForm(b, role, !!up.file);
     if (f.error) return json({ error: f.error }, 400);
@@ -136,7 +178,8 @@ export async function applyApi(request, env, url, ctx) {
     if (up.file) await env.DB.prepare("INSERT INTO application_files (id, name, type, data) VALUES (?, ?, ?, ?)").bind(newId, up.file.name, up.file.type, up.file.bytes).run();
     await env.DB.prepare("INSERT INTO applications (id, created_at, status, job_id, job_title, name, email, phone, location, linkedin, cv, authorised, sponsorship, compensation, answers, consent_at) VALUES (?, ?, 'new', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
       .bind(newId, now.toISOString(), jobId, role.title, r.name, r.email, r.phone, r.location, r.linkedin, r.cv, r.authorised, r.sponsorship, r.compensation, r.answers, now.toISOString()).run();
-    if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, role.title)); else await notify(env, role.title);
+    const partner = role.form === "rh" ? "Recruiting Hub" : "Reflik";
+    if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, role.title, partner)); else await notify(env, role.title, partner);
     return json({ ok: true });
   }
 

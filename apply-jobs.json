@@ -1,4 +1,186 @@
 {
+ "hematology-oncology-physician-ai-training-remote-us": {
+  "title": "Hematology / Oncology Physician (AI Training, Remote)",
+  "where": "Remote, United States",
+  "page": "job-hematology-oncology-physician-ai-training-remote-us.html",
+  "note": "For physicians based in the United States. Flexible hours, and it can be done alongside a full-time job. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe your outpatient hematology/oncology experience after fellowship: years, setting, and the kind of follow-up visits you handle."
+   },
+   {
+    "type": "yn",
+    "q": "Are you board certified or board eligible in Hematology and/or Oncology?"
+   }
+  ]
+ },
+ "mathematics-expert-ai-training-remote": {
+  "title": "Mathematics Expert, MSc or PhD (AI Training, Remote)",
+  "where": "Remote (UK, Europe and India)",
+  "page": "job-mathematics-expert-ai-training-remote.html",
+  "note": "For candidates living in the UK, France, Germany, Switzerland, Poland, Romania, Hungary, Italy, Spain or India. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "line",
+    "q": "Your highest degree, the subject, and the university"
+   },
+   {
+    "type": "text",
+    "q": "Which area of mathematics are you strongest in, and how do you use Python in your work?"
+   },
+   {
+    "type": "yn",
+    "q": "Have you done AI training or model evaluation work before?"
+   }
+  ]
+ },
+ "ai-trainer-mathematics-statistics-remote": {
+  "title": "AI Trainer, Mathematics and Statistics (Remote)",
+  "where": "Remote, worldwide",
+  "page": "job-ai-trainer-mathematics-statistics-remote.html",
+  "note": "Open to candidates in any country. Earlier paid AI training or model evaluation work is required. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe the paid AI training or model evaluation work you have done: the platform or company, the tasks, and how long."
+   },
+   {
+    "type": "line",
+    "q": "A link that shows your work (Google Scholar, arXiv, GitHub or similar)"
+   }
+  ]
+ },
+ "ai-trainer-physical-sciences-remote": {
+  "title": "AI Trainer, Physical Sciences (Remote)",
+  "where": "Remote, worldwide",
+  "page": "job-ai-trainer-physical-sciences-remote.html",
+  "note": "Open to candidates in any country. Earlier paid AI training or model evaluation work is required. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe the paid AI training or model evaluation work you have done: the platform or company, the tasks, and how long."
+   },
+   {
+    "type": "line",
+    "q": "Your field and a link that shows your work (Google Scholar, arXiv, GitHub or similar)"
+   }
+  ]
+ },
+ "mechanical-engineering-expert-ai-training-remote": {
+  "title": "Mechanical Engineering Expert (AI Training, Remote)",
+  "where": "Remote, worldwide",
+  "page": "job-mechanical-engineering-expert-ai-training-remote.html",
+  "note": "Open to candidates in any country. Strong coding and experience with coding agents are required. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "text",
+    "q": "Describe your simulation or computational engineering experience, and the tools and languages you use."
+   },
+   {
+    "type": "yn",
+    "q": "Do you use coding agents (for example Claude Code, Cursor or Copilot) in your work?"
+   }
+  ]
+ },
+ "family-practice-physician-new-mexico": {
+  "title": "Family Practice Physician (New Mexico)",
+  "where": "Crownpoint, New Mexico, USA (on-site)",
+  "page": "job-family-practice-physician-new-mexico.html",
+  "note": "For physicians with a full, unrestricted US medical license, current DEA registration, BLS and ACLS. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "yn",
+    "q": "Do you hold a current, full and unrestricted US medical license?"
+   },
+   {
+    "type": "yn",
+    "q": "Do you hold a current DEA registration, BLS and ACLS?"
+   },
+   {
+    "type": "line",
+    "q": "Your board certification (Family Medicine or Internal Medicine) and year"
+   }
+  ]
+ },
+ "registered-nurse-shiprock-new-mexico": {
+  "title": "Registered Nurse (Shiprock, New Mexico)",
+  "where": "Shiprock, New Mexico, USA (on-site)",
+  "page": "job-registered-nurse-shiprock-new-mexico.html",
+  "note": "For US nationals with an active RN license from any US state. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "yn",
+    "q": "Are you a US national with an active RN license?"
+   },
+   {
+    "type": "line",
+    "q": "Your years of nursing experience and the certifications you hold (BLS, ACLS, PALS...)"
+   }
+  ]
+ },
+ "registered-nurse-inpatient-pediatrics-new-mexico": {
+  "title": "Registered Nurse, Inpatient Pediatrics (New Mexico)",
+  "where": "Shiprock, New Mexico, USA (on-site)",
+  "page": "job-registered-nurse-inpatient-pediatrics-new-mexico.html",
+  "note": "For US nationals with an active, unrestricted RN license. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "yn",
+    "q": "Are you a US national with an active, unrestricted RN license?"
+   },
+   {
+    "type": "yn",
+    "q": "Do you hold current BLS, ACLS and PALS?"
+   },
+   {
+    "type": "line",
+    "q": "Years of pediatric or acute care nursing experience"
+   }
+  ]
+ },
+ "rn-tour-coordinator-new-mexico": {
+  "title": "Registered Nurse, Tour Coordinator (New Mexico)",
+  "where": "Shiprock, New Mexico, USA (on-site)",
+  "page": "job-rn-tour-coordinator-new-mexico.html",
+  "note": "For experienced nurses with a BSN, an unrestricted RN license and charge nurse or supervisor experience. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "yn",
+    "q": "Do you hold a BSN and a current, unrestricted RN license?"
+   },
+   {
+    "type": "text",
+    "q": "Describe your charge nurse, supervisor or coordinator experience: role, setting and years."
+   }
+  ]
+ },
+ "diagnostic-ultrasound-technologist-arizona": {
+  "title": "Diagnostic Ultrasound Technologist (Arizona)",
+  "where": "Kayenta, Arizona, USA (on-site)",
+  "page": "job-diagnostic-ultrasound-technologist-arizona.html",
+  "note": "For ARDMS-certified technologists who can work full-time in Kayenta, Arizona. The employer's name is shared with shortlisted candidates.",
+  "form": "rh",
+  "questions": [
+   {
+    "type": "yn",
+    "q": "Do you hold a current ARDMS certification?"
+   },
+   {
+    "type": "line",
+    "q": "Years of diagnostic ultrasound experience, and the exam types you perform on your own"
+   }
+  ]
+ },
  "account-executive-commercial-furniture-chicago": {
   "title": "Account Executive (Commercial Furniture)",
   "where": "Chicago area, IL (Hybrid)",

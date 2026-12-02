@@ -22,6 +22,288 @@ const ABOUT = "EliseAI builds agentic AI for housing and healthcare: $250M Serie
 
 const JOBS = [
   {
+    id: "hematology-oncology-physician-ai-training-remote-us",
+    page: "job-hematology-oncology-physician-ai-training-remote-us.html",
+    title: "Hematology / Oncology Physician (AI Training, Remote)",
+    company: "Confidential employer",
+    industry: "AI training · Healthcare",
+    countries: ["United States"],
+    location: "Remote, United States",
+    tags: ["Remote", "Contract", "Part-time hours", "Physicians"],
+    brief: "Use your outpatient hematology/oncology experience to review and improve AI-written clinical notes, on flexible hours from anywhere in the US.",
+    eligibility: "For physicians based in the United States. Flexible hours, and it can be done alongside a full-time job. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=hematology-oncology-physician-ai-training-remote-us",
+    overview: "An AI company is engaging Hematology/Oncology Physicians for a project that trains AI systems used in clinical documentation. You review AI-generated transcripts and notes from outpatient hematology/oncology visits and give feedback on accuracy, clinical completeness and clarity. It is a remote contract of about three months, with flexible hours that can sit alongside a full-time clinical job.",
+    responsibilities: [
+      "Review and annotate AI-generated transcripts of outpatient hematology/oncology visits for accuracy, completeness and clarity.",
+      "Assess AI-generated HPIs, interval histories and Assessment and Plans, and say what should be included.",
+      "Comment on chemotherapy cycles, treatment toxicities, lab discussions and clinical decision making in the notes.",
+      "Give feedback on how well the AI reflects real clinical reasoning and follow-up visits.",
+      "Help improve AI scribe outputs or EHR note templates when needed."
+    ],
+    requirements: [
+      "MD, DO or equivalent, board certified or board eligible in Hematology and/or Oncology.",
+      "At least 2 years of recent outpatient clinical experience after fellowship.",
+      "Confident writing HPIs, interval histories and Assessment and Plans for outpatient oncology or hematology.",
+      "Strong knowledge of chemotherapy cycles, side-effect management and lab interpretation.",
+      "Experience with AI scribes, EHR templates, annotation or chart review is a plus."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "mathematics-expert-ai-training-remote",
+    page: "job-mathematics-expert-ai-training-remote.html",
+    title: "Mathematics Expert, MSc or PhD (AI Training, Remote)",
+    company: "Confidential employer",
+    industry: "AI training · Mathematics",
+    countries: ["United Kingdom", "Germany", "France", "Spain", "Italy", "Poland", "Romania", "Hungary", "Switzerland", "India"],
+    location: "Remote (UK, Europe and India)",
+    tags: ["Remote", "Contract", "About 15 hours a week", "Python"],
+    brief: "Create, solve and check advanced maths tasks with Python for an AI training project, on flexible hours.",
+    eligibility: "For candidates living in the UK, France, Germany, Switzerland, Poland, Romania, Hungary, Italy, Spain or India. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=mathematics-expert-ai-training-remote",
+    overview: "An AI company needs Mathematics Experts for a project that trains AI on advanced mathematical problem solving. You create, solve, review and validate maths tasks that are completed with Python and command-line tools: turning a problem into a computational procedure, implementing the equations, getting a reproducible result and checking it is mathematically and numerically valid. Remote contract, about 15 hours a week, with flexible hours including weekends. Pay is per accepted task.",
+    responsibilities: [
+      "Solve and validate advanced mathematical and computational problems.",
+      "Translate mathematical requirements into precise, executable workflows.",
+      "Implement the work in Python and command-line tools.",
+      "Use Python to automate calculations, numerical experiments, visualisation and result checks."
+    ],
+    requirements: [
+      "An MSc or PhD in Mathematics, Applied Mathematics, Statistics, Operations Research, Computational Science or a close field; or a BSc plus 1 to 2 years of maths-focused professional or research work at strong institutions.",
+      "Strong practical Python (NumPy, SciPy, SymPy, pandas or similar).",
+      "Deep knowledge of at least one area: numerical analysis, optimisation, probability, statistics, discrete maths, algebra, geometry, modelling or dynamical systems.",
+      "Preferred: earlier LLM maths work, postdocs, lecturers, and optimisation, OR or quant professionals. Not a fit: tutors, undergraduates and BSc-only profiles."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "ai-trainer-mathematics-statistics-remote",
+    page: "job-ai-trainer-mathematics-statistics-remote.html",
+    title: "AI Trainer, Mathematics and Statistics (Remote)",
+    company: "Confidential employer",
+    industry: "AI training · Mathematics",
+    countries: ["Worldwide"],
+    location: "Remote, worldwide",
+    tags: ["Remote", "Contract", "15+ hours a week", "Python"],
+    brief: "For mathematicians and statisticians who have already done paid AI training work: build hard tasks and check AI answers.",
+    eligibility: "Open to candidates in any country. Earlier paid AI training or model evaluation work is required. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=ai-trainer-mathematics-statistics-remote",
+    overview: "An AI company is looking for computational mathematicians, statisticians and optimisation experts who have already done paid AI training or model evaluation. You create challenging technical tasks, write reference solutions and grading criteria, and check AI-generated proofs, calculations, code and models for errors. Remote contract, 15+ hours a week on a flexible schedule. Pay is per accepted task.",
+    responsibilities: [
+      "Create realistic computational maths and statistics tasks that challenge advanced AI models.",
+      "Write task instructions, reproducible environments, reference solutions and grading criteria.",
+      "Evaluate AI-generated proofs, calculations, code, models and optimisations.",
+      "Spot logical errors, wrong assumptions, numerical instability and incorrect statistical methods."
+    ],
+    requirements: [
+      "Earlier paid experience training, evaluating or benchmarking AI systems on maths or technical tasks.",
+      "Strong practical Python.",
+      "Deep expertise in at least one area such as applied maths, scientific computing, operations research, optimisation, theorem proving, probability, statistics or numerical methods.",
+      "Public proof of skill helps: publications, Google Scholar, arXiv, open-source code, competition results or notebooks.",
+      "A master's degree, PhD or equivalent computational work is preferred."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "ai-trainer-physical-sciences-remote",
+    page: "job-ai-trainer-physical-sciences-remote.html",
+    title: "AI Trainer, Physical Sciences (Remote)",
+    company: "Confidential employer",
+    industry: "AI training · Physics and chemistry",
+    countries: ["Worldwide"],
+    location: "Remote, worldwide",
+    tags: ["Remote", "Contract", "15+ hours a week", "Python"],
+    brief: "For physicists, chemists and materials scientists with paid AI training experience: build hard science tasks and check AI work.",
+    eligibility: "Open to candidates in any country. Earlier paid AI training or model evaluation work is required. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=ai-trainer-physical-sciences-remote",
+    overview: "An AI company is looking for computational physical scientists who have already done paid AI training or model evaluation. You create challenging science tasks, write reference solutions and grading criteria, and check AI-generated calculations, code, simulations and models. Fields include physics, astronomy, materials science, chemistry and scientific simulation. Remote contract, 15+ hours a week on a flexible schedule. Pay is per accepted task.",
+    responsibilities: [
+      "Create realistic computational physical-science tasks that challenge advanced AI models.",
+      "Write task instructions, reproducible environments, reference solutions and grading criteria.",
+      "Evaluate AI-generated calculations, code, simulations and models.",
+      "Spot invalid assumptions, numerical errors, physically impossible results and reproducibility failures."
+    ],
+    requirements: [
+      "Earlier paid experience training, evaluating or benchmarking AI systems on scientific or technical tasks.",
+      "Strong practical Python (NumPy, SciPy, SymPy, Astropy, PyTorch, JAX or similar).",
+      "Deep expertise in physics, astronomy, materials science, chemistry, computational physics or chemistry, or scientific simulation.",
+      "Public proof of skill helps: publications, Google Scholar, arXiv, open-source code or notebooks.",
+      "A master's degree, PhD or equivalent computational work is preferred."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "mechanical-engineering-expert-ai-training-remote",
+    page: "job-mechanical-engineering-expert-ai-training-remote.html",
+    title: "Mechanical Engineering Expert (AI Training, Remote)",
+    company: "Confidential employer",
+    industry: "AI training · Engineering",
+    countries: ["Worldwide"],
+    location: "Remote, worldwide",
+    tags: ["Remote", "Contract", "About 15 hours a week", "Python"],
+    brief: "Model, simulate and check mechanical engineering tasks with Python and coding agents for an AI training project.",
+    eligibility: "Open to candidates in any country. Strong coding and experience with coding agents are required. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=mechanical-engineering-expert-ai-training-remote",
+    overview: "An AI company needs Mechanical Engineering Experts for an AI training project covering design, physical modelling, simulation and technical problem solving. You turn physical requirements into computational models, build geometry and meshes, set materials, loads and boundary conditions, run simulations, and judge whether the result meets the design constraints. This is a coding-heavy role. Remote contract, about 15 hours a week, with flexible hours. Pay is per accepted task.",
+    responsibilities: [
+      "Solve and validate mechanical engineering problems in design, analysis, simulation, testing or R&D.",
+      "Turn physical systems and requirements into analytical or computational models.",
+      "Create or change geometry, meshes, materials, loads, contacts, constraints and solver inputs.",
+      "Check structural, thermal, mechanical and multiphysics results against physical and design limits."
+    ],
+    requirements: [
+      "A BSc, MSc or PhD in Mechanical Engineering or a close field, or a strong grasp of applied mechanics.",
+      "Experience building analytical, computational or simulation-based engineering solutions.",
+      "Practical Python or other coding skills.",
+      "Practical experience using coding agents in your work."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "family-practice-physician-new-mexico",
+    page: "job-family-practice-physician-new-mexico.html",
+    title: "Family Practice Physician (New Mexico)",
+    company: "Confidential employer",
+    industry: "Healthcare · Federal health service",
+    countries: ["United States"],
+    location: "Crownpoint, New Mexico, USA (on-site)",
+    tags: ["On-site", "Contract", "1 year", "Physicians"],
+    brief: "Primary care for a federal rural health facility in New Mexico, Monday to Friday, on a one-year contract.",
+    eligibility: "For physicians with a full, unrestricted US medical license, current DEA registration, BLS and ACLS. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=family-practice-physician-new-mexico",
+    overview: "A federal healthcare facility in Crownpoint, New Mexico, with satellite clinics in Thoreau and Pueblo Pintado, needs Family Practice Physicians for primary care in a rural community. Monday to Friday, 8 am to 5 pm, 40 to 50 hours a week, fully on-site. The base period runs from October 2026 to September 2027, with an option year after it.",
+    responsibilities: [
+      "Provide primary care, same-day and follow-up visits.",
+      "Assess and treat patients, coordinate care and make referrals.",
+      "Keep continuity of care within your approved scope and privileges.",
+      "Work at Crownpoint and the satellite clinics as assigned."
+    ],
+    requirements: [
+      "Board certification in Family Medicine or Internal Medicine.",
+      "At least 2 years of clinical experience in a hospital or comparable setting.",
+      "A current, full and unrestricted US medical license.",
+      "Current DEA registration where applicable, and current BLS and ACLS (PALS where applicable).",
+      "Able to meet federal health service credentialing and privileging requirements."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "registered-nurse-shiprock-new-mexico",
+    page: "job-registered-nurse-shiprock-new-mexico.html",
+    title: "Registered Nurse (Shiprock, New Mexico)",
+    company: "Confidential employer",
+    industry: "Healthcare · Federal health service",
+    countries: ["United States"],
+    location: "Shiprock, New Mexico, USA (on-site)",
+    tags: ["On-site", "Contract", "1 year", "Nursing"],
+    brief: "Long-term federal nursing assignment in Shiprock, New Mexico, with up to $2,000 relocation support. 15 openings.",
+    eligibility: "For US nationals with an active RN license from any US state. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=registered-nurse-shiprock-new-mexico",
+    overview: "A federal health service hospital in Shiprock, New Mexico, needs experienced Registered Nurses for a long-term assignment of one year. There are 15 openings. The role is in person, with a flexible schedule, health insurance and up to $2,000 of relocation support.",
+    responsibilities: [
+      "Provide nursing care in a federal healthcare setting.",
+      "Assess patients and carry out care plans.",
+      "Work with physicians and the wider care team.",
+      "Keep accurate clinical records."
+    ],
+    requirements: [
+      "An active RN license from any US state.",
+      "At least 3 years of nursing experience.",
+      "Current BLS certification.",
+      "Preferred: ACLS, PALS, TNCC, ATCN or NLS, and experience in ambulatory, primary, outpatient, rural or federal health settings.",
+      "US national."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "registered-nurse-inpatient-pediatrics-new-mexico",
+    page: "job-registered-nurse-inpatient-pediatrics-new-mexico.html",
+    title: "Registered Nurse, Inpatient Pediatrics (New Mexico)",
+    company: "Confidential employer",
+    industry: "Healthcare · Federal health service",
+    countries: ["United States"],
+    location: "Shiprock, New Mexico, USA (on-site)",
+    tags: ["On-site", "Contract", "Immediate start", "Nursing"],
+    brief: "Two immediate openings for pediatric inpatient RNs at a federal medical center, 12-hour rotating shifts, with relocation support.",
+    eligibility: "For US nationals with an active, unrestricted RN license. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=registered-nurse-inpatient-pediatrics-new-mexico",
+    overview: "A federal medical center in Shiprock, New Mexico, needs two Registered Nurses for its Inpatient Pediatrics department, starting immediately. Full-time contract for one year, on 12-hour rotating shifts, with up to $2,000 of relocation support.",
+    responsibilities: [
+      "Provide direct inpatient pediatric nursing care.",
+      "Assess patients and write individual care plans.",
+      "Give medications, IV therapy and prescribed treatments, and respond to changes in condition.",
+      "Take part in Code Blue and Rapid Response events.",
+      "Keep accurate electronic records and follow HIPAA, safety and infection-control rules."
+    ],
+    requirements: [
+      "An active and unrestricted RN license.",
+      "Current BLS, ACLS and PALS.",
+      "Experience in inpatient, pediatric, acute care or medical-surgical nursing.",
+      "Strong clinical assessment skills.",
+      "US national."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "rn-tour-coordinator-new-mexico",
+    page: "job-rn-tour-coordinator-new-mexico.html",
+    title: "Registered Nurse, Tour Coordinator (New Mexico)",
+    company: "Confidential employer",
+    industry: "Healthcare · Federal health service",
+    countries: ["United States"],
+    location: "Shiprock, New Mexico, USA (on-site)",
+    tags: ["On-site", "Contract", "1 year", "Nursing leadership"],
+    brief: "Coordinate nursing operations, patient flow and staffing at a federal medical center in New Mexico.",
+    eligibility: "For experienced nurses with a BSN, an unrestricted RN license and charge nurse or supervisor experience. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=rn-tour-coordinator-new-mexico",
+    overview: "A federal medical center in Shiprock, New Mexico, needs an experienced RN Tour Coordinator to run nursing operations and patient-care coordination on shift: patient flow, staffing, admissions and transfers, urgent situations, and communication between departments. One-year contract on rotating shifts, including nights, weekends and holidays.",
+    responsibilities: [
+      "Coordinate daily patient-care activities and nursing operations.",
+      "Support staffing assignments, nursing rounds and staff coordination.",
+      "Coordinate admissions, discharges and transfers, and monitor patient flow.",
+      "Support emergency, urgent-care and crisis-management activities.",
+      "Keep accurate nursing and administrative records and follow federal and hospital policies."
+    ],
+    requirements: [
+      "Bachelor of Science in Nursing (BSN).",
+      "A current, unrestricted RN license.",
+      "At least 36 months of nursing experience.",
+      "At least 2 years as a Tour Coordinator, Charge Nurse, Nursing Supervisor or similar.",
+      "Able to work rotating shifts, including nights, weekends and holidays."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
+    id: "diagnostic-ultrasound-technologist-arizona",
+    page: "job-diagnostic-ultrasound-technologist-arizona.html",
+    title: "Diagnostic Ultrasound Technologist (Arizona)",
+    company: "Confidential employer",
+    industry: "Healthcare · Federal health service",
+    countries: ["United States"],
+    location: "Kayenta, Arizona, USA (on-site)",
+    tags: ["On-site", "Contract", "1 year", "ARDMS"],
+    brief: "Full-time ultrasound technologist for a federal health facility in Kayenta, Arizona. ARDMS and 3 years of experience needed.",
+    eligibility: "For ARDMS-certified technologists who can work full-time in Kayenta, Arizona. The employer's name is shared with shortlisted candidates.",
+    applyLink: "apply.html?job=diagnostic-ultrasound-technologist-arizona",
+    overview: "A federal health facility in Kayenta, Arizona, needs a Diagnostic Ultrasound Technologist for a full-time, one-year assignment. You perform a broad range of diagnostic ultrasound exams on your own and work with radiologists.",
+    responsibilities: [
+      "Perform abdominal, RUQ, renal, pelvic and endovaginal exams.",
+      "Perform OB/GYN exams, including emergent OB and ectopic studies, and Level II OB.",
+      "Perform breast, thyroid, testicular and pediatric hip exams.",
+      "Perform upper and lower extremity venous Doppler, carotid and vascular studies.",
+      "Keep clinical records in the EHR and coordinate with radiologists."
+    ],
+    requirements: [
+      "At least 36 months of professional diagnostic ultrasound experience.",
+      "Current ARDMS certification.",
+      "Current BLS certification.",
+      "Able to meet federal credentialing, background check, immunisation and training requirements.",
+      "Available for a full-time assignment in Kayenta, Arizona."
+    ],
+    compensation: "Shared with shortlisted candidates during screening."
+  },
+  {
     id: "account-executive-commercial-furniture-chicago",
     page: "job-account-executive-commercial-furniture-chicago.html",
     title: "Account Executive (Commercial Furniture)",

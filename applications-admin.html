@@ -24,7 +24,8 @@
     .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;align-items:center}
     details summary{cursor:pointer;font-weight:700;color:#0112ff;margin-top:10px}
     #err{color:#791f1f;font-weight:700}
-  </style>
+  .pt{display:inline-block;font-size:.72rem;font-weight:800;border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:1px}.pt.rf{background:#fff3d6;color:#8a5a00}.pt.rh{background:#f1e6fb;color:#6a1b9a}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -45,7 +46,10 @@
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
-  let pw = "", all = [], statuses = [], tab = "all";
+  let pw = "", all = [], statuses = [], tab = "all", forms = {};
+  // Which recruiting partner each role came from: roles with "form": "rh" in apply-jobs.json are Recruiting Hub, the rest Reflik.
+  fetch("/apply-jobs.json", { cache: "no-store" }).then((r) => r.json()).then((d) => { Object.entries(d).forEach(([k, v]) => forms[k] = v.form || ""); if (all.length) draw(); }).catch(() => {});
+  const partner = (a) => (forms[a.job_id] === "rh" ? "Recruiting Hub" : "Reflik");
   const call = async (action, id, status) => {
     const r = await fetch("/api/apply/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id, status }) });
     const d = await r.json().catch(() => ({}));
@@ -56,11 +60,11 @@
     const jobs = [...new Map(all.map((a) => [a.job_id, a.job_title])).entries()];
     $("#tabs").innerHTML = [["all", "All"], ...jobs].map(([k, l]) => `<button class="q ${tab === k ? "on" : ""}" data-tab="${esc(k)}">${esc(l)} (${k === "all" ? all.length : all.filter((a) => a.job_id === k).length})</button>`).join("");
     const rows = all.filter((a) => tab === "all" || a.job_id === tab);
-    $("#rows").innerHTML = rows.length ? rows.map((a) => `<div class="box"><div class="row"><div><p class="n">${esc(a.name)}</p><p class="m">${esc(a.job_title)}</p>
+    $("#rows").innerHTML = rows.length ? rows.map((a) => `<div class="box"><div class="row"><div><p class="n">${esc(a.name)}</p><p class="m">${esc(a.job_title)} <span class="pt ${partner(a) === "Reflik" ? "rf" : "rh"}">${esc(partner(a))}</span></p>
       <p class="m">${esc(a.location)} · <a href="mailto:${esc(a.email)}">${esc(a.email)}</a> · ${esc(a.phone)}</p>
       <p class="m"><a href="${esc(a.linkedin)}" target="_blank" rel="noopener">LinkedIn</a> · ${a.cv ? `<a href="${esc(a.cv)}" target="_blank" rel="noopener">CV link</a>` : ""}${a.file_name ? `${a.cv ? " · " : ""}<a href="#" data-file="${esc(a.id)}">Download CV (${esc(a.file_name)})</a>` : ""}</p>
-      <p class="m">Authorised to work in the US: <b>${esc(a.authorised)}</b> · Needs sponsorship: <b>${esc(a.sponsorship)}</b></p>
-      <p class="m">Desired compensation: ${esc(a.compensation)}</p></div><div><span class="st">${esc(a.status)}</span><p class="m">Sent ${esc(a.created)}</p></div></div>
+      ${partner(a) === "Reflik" ? `<p class="m">Authorised to work in the US: <b>${esc(a.authorised)}</b> · Needs sponsorship: <b>${esc(a.sponsorship)}</b></p>
+      <p class="m">Desired compensation: ${esc(a.compensation)}</p>` : `<p class="m">Salary: ${esc(a.compensation)}</p>`}</div><div><span class="st">${esc(a.status)}</span><p class="m">Sent ${esc(a.created)}</p></div></div>
       <details><summary>Answers (${a.answers.length})</summary><div class="qa">${a.answers.map((x) => `<b>${esc(x.q)}</b><p>${esc(x.a)}</p>`).join("")}</div></details>
       <div class="acts"><select data-id="${esc(a.id)}" class="q">${statuses.map((s) => `<option${s === a.status ? " selected" : ""}>${esc(s)}</option>`).join("")}</select><button class="r" data-act="delete" data-id="${esc(a.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">No applications yet.</div>';
   };
