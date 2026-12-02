@@ -43,7 +43,18 @@
       (ws.length ? '<p class="sp-last">Works in: ' + ws.map(function (s) { return esc((meta.state_names || {})[s] || s); }).join(", ") + "</p>" : "") +
       '</article>';
   };
-  var card = SET === "uk" ? cardUK : SET === "us" ? cardUS : cardCA;
+  // Plain words people type, added to the official ANZSIC subsector names for the New Zealand search.
+  var NZ_WORDS = { "Residential Care Services": "aged care rest home caregiver healthcare", "Medical and Other Health Care Services": "hospital doctor nurse healthcare clinic dental", "Social Assistance Services": "support worker disability community",
+    "Food and Beverage Services": "restaurant cafe bar hospitality chef cook", "Accommodation": "hotel motel hospitality", "Road Transport": "truck driver trucking bus", "Construction Services": "builder trades plumber electrician painter",
+    "Building Construction": "builder carpenter", "Heavy and Civil Engineering Construction": "civil roads infrastructure", "Agriculture": "farm dairy orchard horticulture", "Agriculture, Forestry and Fishing Support Services": "farm worker shearing",
+    "Preschool and School Education": "teacher school early childhood", "Computer System Design and Related Services": "it software developer tech", "Repair and Maintenance": "mechanic panel beater workshop", "Food Retailing": "supermarket grocery",
+    "Building Cleaning, Pest Control and Other Support Services": "cleaner cleaning", "Postal and Courier Pick-up and Delivery Services": "courier delivery driver", "Fabricated Metal Product Manufacturing": "welder fabrication", "Machinery and Equipment Manufacturing": "engineering" };
+  var cardNZ = function (f) {
+    var exp = f[3] || "", today = new Date().toISOString().slice(0, 10);
+    var chip = !exp ? "" : exp >= today ? '<span class="chip gold">Accredited until ' + esc(niceDate(exp)) + "</span>" : '<span class="chip sp-b" title="The date on the June 2025 list has passed. Employers renew, so check the official search tool.">Listed until ' + esc(niceDate(exp)) + ", check if renewed</span>";
+    return '<article class="sp-card"><h3>' + careers(f[0]) + '</h3><p class="sp-where">' + (f[1] ? "🏷️ " + esc(f[1]) + (f[2] && f[2] !== f[1] ? ": " + esc(f[2]) : "") : "Sector not listed") + '</p><p class="sp-tags">' + chip + "</p></article>";
+  };
+  var card = SET === "uk" ? cardUK : SET === "us" ? cardUS : SET === "nz" ? cardNZ : cardCA;
 
   var render = function (reset) {
     if (reset) { shown = 0; list.innerHTML = ""; }
@@ -54,7 +65,7 @@
   };
   var say = function (t) { status.textContent = t; };
 
-  var HINT = SET === "us" ? "The 30 employers with the most certified H-1B applications. Type a company name to search all of them." : SET === "uk" ? "30 London employers licensed for several visa routes, A to Z. Type a company name or a town to search all of them." : "The 30 employers with the most approved positions. Type a job, a city or an employer to search all of them.";
+  var HINT = SET === "nz" ? "30 well-known accredited employers. Type an employer's name, or a sector such as construction or aged care, to search all of them." : SET === "us" ? "The 30 employers with the most certified H-1B applications. Type a company name to search all of them." : SET === "uk" ? "30 London employers licensed for several visa routes, A to Z. Type a company name or a town to search all of them." : "The 30 employers with the most approved positions. Type a job, a city or an employer to search all of them.";
   var showTop = function () {
     var me = ++seq; cur = [];
     load("top.txt").then(function (rows) { if (me !== seq) return; results = rows; render(true); say(HINT); }).catch(function () { if (me === seq) say("Type at least 2 letters to search the official list."); });
@@ -65,7 +76,7 @@
     var q = box.value.toLowerCase().replace(/\s+/g, " ").trim(), mode = by ? by.value : "any", f = filter ? filter.value : "", me = ++seq;
     if (q.length < 2) { showTop(); return; }
     var tokens = q.split(" "), first = (/[a-z0-9]/.exec(q) || ["0"])[0];
-    var file = SET === "ca" ? "all.txt" : (mode === "city" ? "c-" : "n-") + shard(first) + ".txt";
+    var file = SET === "ca" || SET === "nz" ? "all.txt" : (mode === "city" ? "c-" : "n-") + shard(first) + ".txt";
     cur = tokens;
     say("Searching the official list…");
     load(file).then(function (rows) {
@@ -78,6 +89,7 @@
         }
         if (f && r[2] !== f) return false;
         if (SET === "us") { var nm = r[0].toLowerCase(); return tokens.every(function (t) { return nm.indexOf(t) >= 0; }); }
+        if (SET === "nz") { var hz = (r[0] + " " + r[1] + " " + r[2] + " " + (NZ_WORDS[r[2]] || "")).toLowerCase(); return tokens.every(function (t) { return hz.indexOf(t) >= 0; }); }
         var h = (r[0] + " " + r[1] + " " + r[4]).toLowerCase();
         return tokens.every(function (t) { return h.indexOf(t) >= 0; });
       });
@@ -85,9 +97,10 @@
       var tier = function (r) { var has = function (s) { s = s.toLowerCase(); return tokens.every(function (t) { return s.indexOf(t) >= 0; }); }; return has(r[4]) ? 0 : has(r[0]) ? 1 : 2; };
       if (SET === "ca") out.sort(function (a, b) { return tier(a) - tier(b) || b[3] - a[3] || (a[0] < b[0] ? -1 : 1); });
       else if (SET === "us") out.sort(function (a, b) { return rank(a) - rank(b) || b[3] - a[3]; });
+      else if (SET === "nz") out.sort(function (a, b) { return rank(a) - rank(b) || (b[3] > a[3] ? 1 : b[3] < a[3] ? -1 : 0) || (a[0].toLowerCase() < b[0].toLowerCase() ? -1 : 1); });
       else if (mode !== "city") out.sort(function (a, b) { return rank(a) - rank(b) || (a[0] < b[0] ? -1 : 1); });
       results = out; render(true);
-      say(out.length ? num(out.length) + (out.length === 1 ? " match" : " matches") + ' for "' + box.value.trim() + '"' + (SET === "uk" ? " on the register dated " + niceDate(meta.updated) + "." : SET === "us" ? " in the Department of Labor data." : " in the official list.")
+      say(out.length ? num(out.length) + (out.length === 1 ? " match" : " matches") + ' for "' + box.value.trim() + '"' + (SET === "uk" ? " on the register dated " + niceDate(meta.updated) + "." : SET === "us" ? " in the Department of Labor data." : SET === "nz" ? " on the Immigration New Zealand list as at " + niceDate(meta.as_at) + "." : " in the official list.")
         : 'No match for "' + box.value.trim() + '". Check the spelling, try one word of the name, or ' + (SET === "uk" && mode !== "city" ? "search by town instead." : "try a shorter search."));
       if (!counted) { counted = true; count("sponsor-search/" + SET, "Sponsor list search: " + SET); }
     }).catch(function () { if (me === seq) say("The list could not be loaded. Check your connection and try again."); });
@@ -104,6 +117,8 @@
       chips.innerHTML = m.top_cities.slice(0, 8).map(function (c) { return '<button type="button" class="sp-chip" data-city="' + esc(c) + '">' + esc(c) + "</button>"; }).join("");
     } else if (SET === "us") {
       fill("sp-count", num(m.employers));
+    } else if (SET === "nz") {
+      fill("sp-count", num(m.employers)); fill("sp-date", niceDate(m.as_at));
     } else {
       fill("sp-count", num(m.employers)); fill("sp-pos", num(m.positions)); fill("sp-date", niceDate(m.published));
       fill("sp-range", niceQ(m.quarters[0]).replace(/^(\w+) to \w+ /, "$1 ") + " to " + niceQ(m.quarters[m.quarters.length - 1]).replace(/^\w+ to /, ""));
