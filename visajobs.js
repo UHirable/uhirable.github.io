@@ -41,7 +41,7 @@
   css.textContent = `.vj{background:#fff;border:1.5px solid #dde1ff;border-radius:20px;padding:18px 18px 14px;margin:6px 0 22px;box-shadow:0 12px 24px -14px rgba(5,11,63,.25)}
 .vj-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 4px}.vj-h h2{font-size:1.18rem;margin:0;color:#050b3f;line-height:1.3}
 .vj-live{background:#12b76a;color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:99px;padding:3px 9px}
-.vj-sub{color:#5b6290;font-size:.9rem;margin:0 0 10px}.vj-l{list-style:none;margin:0;padding:0}
+.vj-sub{color:#5b6290;font-size:.9rem;margin:0 0 10px}.vj-l{list-style:none;margin:0!important;padding:0!important}.vj-l li::before{display:none!important}
 .vj-l li{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid #eef0ff}.vj-l li[hidden]{display:none}
 .vj-x{flex:1;min-width:0}.vj-t{display:block;font-weight:700;color:#0d1240;text-decoration:none;line-height:1.35}.vj-t:hover{color:#0112ff}
 .vj-s{display:block;color:#5b6290;font-size:.86rem;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
