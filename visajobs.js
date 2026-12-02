@@ -17,9 +17,16 @@
   const occ = ((box && box.dataset.q) || "").replace(/visa sponsorship|nurse visa sponsorship/i, "").trim().toLowerCase();
 
   const NAME = { uk: "the UK", ca: "Canada", us: "the US", au: "Australia", nz: "New Zealand", ie: "Ireland", nl: "the Netherlands" };
-  // Searches that return sponsored jobs (checked on WhatJobs, 2 December 2026). Ireland has no WhatJobs feed; the
-  // Netherlands returned none, so those pages get the note and the next-step links only.
-  const SEARCH = { uk: ["visa sponsorship"], au: ["482 visa", "visa sponsorship"], nz: ["visa sponsorship"], us: ["visa sponsorship", "H1B"], ca: ["visa sponsorship"], nl: ["visa sponsorship"] };
+  // Searches that return sponsored jobs (checked on WhatJobs, 2 December 2026). Ireland has no WhatJobs feed and the
+  // Netherlands returned none. Canada is left out: its "visa sponsorship" adverts were almost all Canadian nurses moving
+  // to the US or teaching abroad, not employers in Canada hiring from abroad. Those pages get the note and the links only.
+  const SEARCH = { uk: ["visa sponsorship"], au: ["482 visa", "visa sponsorship"], nz: ["visa sponsorship"], us: ["visa sponsorship", "H1B"], nl: ["visa sponsorship"] };
+  // Adverts for a job in another country, which the country feeds sometimes carry.
+  const ELSEWHERE = /teach english|overseas|abroad/i;
+  const NOT_HERE = { uk: /\bUSA\b|in the U\.?S\b|\bTN visa|NCLEX|US[- ]?RN\b|australia|new zealand|canada|dubai/i,
+    au: /\bUSA\b|in the U\.?S\b|\bTN visa|NCLEX|US[- ]?RN\b|new zealand|\bNZ\b|united kingdom|\bUK\b|canada/i,
+    nz: /\bUSA\b|in the U\.?S\b|\bTN visa|NCLEX|US[- ]?RN\b|australia|AHPRA|queensland|\bNSW\b|morayfield|united kingdom|canada/i,
+    us: /canada|united kingdom|australia|new zealand/i, nl: /\bUSA\b|in the U\.?S\b|united kingdom|canada|australia/i };
   const POS = /sponsor|visa|lmia|h-?1b|\b482\b|work permit|relocat/i;
   const NEG = /no (visa )?sponsor|not (offer|provide|able)[^.]{0,25}sponsor|unable to (offer )?sponsor|cannot sponsor|can ?not sponsor|without (visa )?sponsor|must already|already (have|hold)[^.]{0,20}(right|permit|visa)|right to work in the uk is required|in china|in japan|in korea|in vietnam/i;
   const SYN = [[/care|caregiver|aged|support worker|nurse|health/, ["care", "carer", "caregiver", "support worker", "nurse", "nursing", "aged"]],
@@ -81,7 +88,7 @@
 
   // The live jobs.
   if (!SEARCH[cc] || !window.UHWJF || !UHWJF.has(cc)) return;
-  const key = "uh_vj:" + cc + ":" + occ;
+  const key = "uh_vj2:" + cc + ":" + occ;
   const words = (() => { const s = SYN.find(([re]) => re.test(occ)); const w = occ.split(/\s+/).filter((x) => x.length >= 4); return s ? w.concat(s[1]) : w; })();
   const fits = (j) => { const t = (j.title + " " + j.snippet).toLowerCase(); return words.some((w) => t.includes(w)); };
 
@@ -94,7 +101,7 @@
     const seen = new Set(), jobs = [];
     res.forEach((r) => (r.jobs || []).forEach((j) => {
       const t = j.title + " " + j.snippet, k = j.title.toLowerCase().replace(/\W+/g, "") + "|" + j.snippet.slice(0, 40);
-      if (!POS.test(t) || NEG.test(t) || seen.has(k)) return; seen.add(k);
+      if (!POS.test(t) || NEG.test(t) || ELSEWHERE.test(t) || (NOT_HERE[cc] && NOT_HERE[cc].test(t)) || seen.has(k)) return; seen.add(k);
       jobs.push({ title: j.title, snippet: j.snippet, link: j.link });
     }));
     jobs.sort((a, b) => (words.length ? fits(b) - fits(a) : 0));
