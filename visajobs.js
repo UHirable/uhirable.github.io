@@ -32,7 +32,7 @@
   const SYN = [[/care|caregiver|aged|support worker|nurse|health/, ["care", "carer", "caregiver", "support worker", "nurse", "nursing", "aged"]],
     [/farm|agricultur|harvest/, ["farm", "agricultur", "harvest", "dairy", "orchard"]], [/driver|truck|courier/, ["driver", "truck", "hgv", "courier"]],
     [/cook|chef|kitchen|food service|restaurant|hospitality/, ["chef", "cook", "kitchen", "restaurant", "hospitality"]],
-    [/software|computer|it specialist|developer|network/, ["software", "developer", "engineer", "data", "it "]]];
+    [/software|computer|it specialist|developer|network/, ["software", "developer", "engineer", "data"]]];
 
   const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const count = (p, t) => { try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: p, title: t, event: true }); } catch (e) {} };
@@ -88,9 +88,11 @@
 
   // The live jobs.
   if (!SEARCH[cc] || !window.UHWJF || !UHWJF.has(cc)) return;
-  const key = "uh_vj2:" + cc + ":" + occ;
+  const key = "uh_vj3:" + cc + ":" + occ;
   const words = (() => { const s = SYN.find(([re]) => re.test(occ)); const w = occ.split(/\s+/).filter((x) => x.length >= 4); return s ? w.concat(s[1]) : w; })();
-  const fits = (j) => { const t = (j.title + " " + j.snippet).toLowerCase(); return words.some((w) => t.includes(w)); };
+  // Matched on the job title, at the start of a word, so "care" does not match "career" or "healthcare".
+  const fitRe = words.length ? new RegExp("\\b(" + words.map((w) => w.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "i") : null;
+  const fits = (j) => !!fitRe && fitRe.test(j.title);
 
   async function getJobs() {
     try { const c = JSON.parse(sessionStorage.getItem(key) || "null"); if (c && Date.now() - c.t < 18e5) return c.jobs; } catch (e) {}
