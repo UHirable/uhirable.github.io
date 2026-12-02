@@ -152,6 +152,7 @@ const PAGES = [
   ["Graduate and first jobs in South Africa (SAYouth.mobi, ESSA and YES, how to avoid scams, and live jobs)", "graduate-jobs-south-africa.html"],
   ["Looking for a job in the UAE on a visit visa (The 60 to 120 day jobseeker visa, what is not allowed, and live jobs)", "uae-jobseeker-visa-jobs.html"],
   ["Fresh graduate jobs in the UAE (The work permit, who pays, the 6 month probation limit, and live jobs)", "fresh-graduate-jobs-uae.html"],
+  ["Jobs with visa sponsorship in the UAE (Live adverts that say the employer sponsors the visa; the employer pays for the visa and recruitment fees are illegal)", "uae-visa-sponsorship-jobs.html"],
   ["Jobs for international students in the UK (Hours you can work in term time and holidays, and live part-time jobs)", "jobs-for-international-students-uk.html"],
   ["Graduate visa jobs in the UK (18 months from 2027, what you can work as, and finding a sponsor in time)", "graduate-visa-jobs-uk.html"],
   ["Jobs for international students in Canada (The 24 hours a week rule, scheduled breaks, the SIN, and live part-time jobs)", "jobs-for-international-students-canada.html"],

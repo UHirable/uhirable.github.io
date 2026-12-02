@@ -11,21 +11,24 @@
   const path = location.pathname;
   const box = document.getElementById("cv-jobs");
   const PREFIX = [[/^\/uk-visa-sponsors|^\/care-homes/, "uk"], [/^\/canada-lmia/, "ca"], [/^\/us-h1b/, "us"], [/^\/australia-labour/, "au"],
-    [/^\/new-zealand-accredited/, "nz"], [/^\/ireland-work-permit/, "ie"], [/^\/netherlands-recognised/, "nl"]];
+    [/^\/new-zealand-accredited/, "nz"], [/^\/ireland-work-permit/, "ie"], [/^\/netherlands-recognised/, "nl"], [/^\/uae-/, "ae"]];
   let cc = box && box.dataset.cc; if (!cc) { const m = PREFIX.find(([re]) => re.test(path)); cc = m ? m[1] : ""; }
   if (!cc) return;
   const occ = ((box && box.dataset.q) || "").replace(/visa sponsorship|nurse visa sponsorship/i, "").trim().toLowerCase();
 
-  const NAME = { uk: "the UK", ca: "Canada", us: "the US", au: "Australia", nz: "New Zealand", ie: "Ireland", nl: "the Netherlands" };
+  const NAME = { uk: "the UK", ca: "Canada", us: "the US", au: "Australia", nz: "New Zealand", ie: "Ireland", nl: "the Netherlands", ae: "the UAE" };
   // Searches that return sponsored jobs (checked on WhatJobs, 2 December 2026). Ireland has no WhatJobs feed and the
   // Netherlands returned none. Canada is left out: its "visa sponsorship" adverts were almost all Canadian nurses moving
   // to the US or teaching abroad, not employers in Canada hiring from abroad. Those pages get the note and the links only.
-  const SEARCH = { uk: ["visa sponsorship"], au: ["482 visa", "visa sponsorship"], nz: ["visa sponsorship"], us: ["visa sponsorship", "H1B"], nl: ["visa sponsorship"] };
+  const SEARCH = { uk: ["visa sponsorship"], au: ["482 visa", "visa sponsorship"], nz: ["visa sponsorship"], us: ["visa sponsorship", "H1B"], nl: ["visa sponsorship"], ae: ["visa sponsorship"] };
   // Adverts for a job in another country, which the country feeds sometimes carry.
   const ELSEWHERE = /teach english|overseas|abroad/i;
-  const NOT_HERE = { uk: /\bUSA\b|in the U\.?S\b|\bTN visa|NCLEX|US[- ]?RN\b|australia|new zealand|canada|dubai/i,
+  // UK: care worker and senior care worker jobs have been closed to new visa applications from abroad since 22 July 2025
+  // (GOV.UK), so adverts for them are left out even when they mention sponsorship.
+  const NOT_HERE = { uk: /\b(senior )?care (worker|assistant)s?\b|\bcarers?\b|home care|support worker|healthcare assistant|\bUSA\b|in the U\.?S\b|\bTN visa|NCLEX|US[- ]?RN\b|australia|new zealand|canada|dubai/i,
     au: /\bUSA\b|in the U\.?S\b|\bTN visa|NCLEX|US[- ]?RN\b|new zealand|\bNZ\b|united kingdom|\bUK\b|canada/i,
     nz: /\bUSA\b|in the U\.?S\b|\bTN visa|NCLEX|US[- ]?RN\b|australia|AHPRA|queensland|\bNSW\b|morayfield|united kingdom|canada/i,
+    ae: /saudi|qatar|kuwait|oman\b|bahrain|\bUSA\b|in the U\.?S\b|canada|australia|united kingdom/i,
     us: /canada|united kingdom|australia|new zealand/i, nl: /\bUSA\b|in the U\.?S\b|united kingdom|canada|australia/i };
   const POS = /sponsor|visa|lmia|h-?1b|\b482\b|work permit|relocat/i;
   const NEG = /no (visa )?sponsor|not (offer|provide|able)[^.]{0,25}sponsor|unable to (offer )?sponsor|cannot sponsor|can ?not sponsor|without (visa )?sponsor|must already|already (have|hold)[^.]{0,20}(right|permit|visa)|right to work in the uk is required|in china|in japan|in korea|in vietnam/i;
@@ -59,17 +62,19 @@
   const anchor = body.querySelector(".gd .sp-switch") || body.querySelector(".gd .gd-answer");
   const place = (el) => { if (anchor) anchor.after(el); else if (box) box.before(el); else body.prepend(el); };
 
-  const note = `<b>These companies are not job adverts.</b> They are on an official government list of employers that can sponsor visas. Look for open roles on each company's own careers page. A genuine employer never asks you to pay for a job offer or a visa.`;
+  const note = cc === "ae"
+    ? `<b>Never pay for a job or a visa.</b> In the UAE the employer pays for your recruitment, travel and residency permit, and charging a worker recruitment fees is illegal. <a href="check-uae-job-offer.html">Check a job offer</a>`
+    : `<b>These companies are not job adverts.</b> They are on an official government list of employers that can sponsor visas. Look for open roles on each company's own careers page. A genuine employer never asks you to pay for a job offer or a visa.`;
   const noteEl = document.createElement("p"); noteEl.className = "vj-n solo"; noteEl.innerHTML = note; place(noteEl);
 
   // "Your next step": another country's list (care pages lead to care pages), CV templates and Open to Work.
   const care = /care|caregiver|aged|nurse|health/.test(occ + " " + path);
   const OTHER = care
     ? { uk: ["australia-labour-agreements-aged-care.html", "Aged care sponsors in Australia", "Employers with an aged care labour agreement."],
-        au: ["care-homes-with-visa-sponsorship-uk.html", "UK care homes that sponsor visas", "Care employers on the UK sponsor register."],
-        ca: ["care-homes-with-visa-sponsorship-uk.html", "UK care homes that sponsor visas", "Care employers on the UK sponsor register."],
+        au: ["uk-nurse-visa-sponsorship-jobs.html", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."],
+        ca: ["uk-nurse-visa-sponsorship-jobs.html", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."],
         nz: ["canada-lmia-employers-caregivers.html", "Canada caregiver employers", "Employers approved to hire foreign caregivers."],
-        us: ["care-homes-with-visa-sponsorship-uk.html", "UK care homes that sponsor visas", "Care employers on the UK sponsor register."] }
+        us: ["uk-nurse-visa-sponsorship-jobs.html", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."] }
     : {};
   const BASE = { uk: ["canada-lmia-employers.html", "Canada LMIA employers", "Employers approved to hire foreign workers."],
     ca: ["uk-visa-sponsors.html", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
@@ -77,7 +82,8 @@
     au: ["new-zealand-accredited-employers.html", "New Zealand accredited employers", "Employers that can hire from overseas."],
     nz: ["australia-labour-agreement-sponsors.html", "Australia labour agreements", "Employers with a labour agreement."],
     ie: ["uk-visa-sponsors.html", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
-    nl: ["uk-visa-sponsors.html", "UK visa sponsors", "Search the Home Office register of licensed sponsors."] };
+    nl: ["uk-visa-sponsors.html", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
+    ae: ["visa-sponsorship-jobs.html", "Visa sponsorship in other countries", "UK, US, Australia, New Zealand and more."] };
   const o = OTHER[cc] || BASE[cc];
   const links = [o, ["cv-templates.html", "Free CV templates", "A clear CV that employers abroad can read fast."],
     ["open-to-work.html#join", "Let employers find you", "Add your profile to Open to Work. It's free."]];
@@ -88,7 +94,7 @@
 
   // The live jobs.
   if (!SEARCH[cc] || !window.UHWJF || !UHWJF.has(cc)) return;
-  const key = "uh_vj3:" + cc + ":" + occ;
+  const key = "uh_vj4:" + cc + ":" + occ;
   const words = (() => { const s = SYN.find(([re]) => re.test(occ)); const w = occ.split(/\s+/).filter((x) => x.length >= 4); return s ? w.concat(s[1]) : w; })();
   // Matched on the job title, at the start of a word, so "care" does not match "career" or "healthcare".
   const fitRe = words.length ? new RegExp("\\b(" + words.map((w) => w.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|") + ")", "i") : null;

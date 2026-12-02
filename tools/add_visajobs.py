@@ -3,11 +3,11 @@ Safe to run again after the sponsor pages are rebuilt: pages that already have i
 Run from the repo root: python3 tools/add_visajobs.py"""
 import glob, re
 
-VERSION = "4"
+VERSION = "5"
 TAG = f'<script src="visajobs.js?v={VERSION}" defer></script>'
 PREFIXES = ("uk-visa-sponsors", "care-homes-with-visa-sponsorship", "canada-lmia-employers", "us-h1b-sponsors",
             "australia-labour-agreement", "new-zealand-accredited-employers", "ireland-work-permit-companies",
-            "netherlands-recognised-sponsors")
+            "netherlands-recognised-sponsors", "uae-visa-sponsorship")
 
 added = updated = 0
 for f in sorted(glob.glob("*.html")):
