@@ -5,7 +5,7 @@
   // The "Found what you need?" card (askq.js): not for the owner's browser, unless the address has ?askq=1 to check it.
   try {
     if (localStorage.getItem("uh_owner") !== "1" || /[?&]askq=1/.test(location.search)) {
-      const q = document.createElement("script"); q.src = "/askq.js?v=1"; q.defer = true; document.head.appendChild(q);
+      const q = document.createElement("script"); q.src = "/askq.js?v=2"; q.defer = true; document.head.appendChild(q);
     }
   } catch (e) {}
   try { if (localStorage.getItem("uh_owner") === "1") return; } catch (e) {}

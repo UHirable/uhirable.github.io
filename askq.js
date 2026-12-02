@@ -1,5 +1,7 @@
-// U Hirable "Found what you need?" card: one short question with buttons, shown once to a visitor who is about to leave
+// U Hirable "Found what you need?" card: one short question with buttons, shown to a visitor who is about to leave
 // (the mouse heads for the tabs or the close button on a computer) or who has been on the site for a while (phones).
+// Once it has appeared it stays on every page of that visit until the visitor answers. Closing it with X hides it
+// for the rest of the visit only; it comes back on a later visit (at most 3 times) until they answer.
 // Answers go to worker/sitestats.js (/api/site/q) with the visitor's country and page; the owner reads them on ask-stats.html.
 // Loaded by track.js. Not shown on forms (apply, post a job, add your profile) or on the owner's pages.
 // Add ?askq=1 to any page address to see the card straight away (for checking it).
@@ -9,7 +11,10 @@
   if (!FORCE && /(^\/apply|post-a-job|open-to-work|admin|stats|cv-builder)/.test(page)) return;
   const store = (() => { try { return window.localStorage; } catch (e) { return null; } })();
   const sess = (() => { try { return window.sessionStorage; } catch (e) { return null; } })();
-  if (!FORCE && store && store.getItem("uh_askq")) return;
+  const get = (st, k) => { try { return st ? st.getItem(k) : null; } catch (e) { return null; } };
+  const set = (st, k, v) => { try { if (st) st.setItem(k, v); } catch (e) {} };
+  if (!FORCE && (get(store, "uh_askq_done") || get(sess, "uh_askq_x") || Number(get(store, "uh_askq_x") || 0) >= 3)) return;
+  const done = () => { if (!FORCE) { set(store, "uh_askq_done", "1"); set(sess, "uh_askq_on", ""); } };
 
   const NEEDS = ["Jobs in my country", "Remote jobs", "Visa sponsorship", "CV help", "Other"];
   const send = (data) => fetch("/api/site/q", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data), keepalive: true })
@@ -40,6 +45,12 @@
 @media (max-width:560px){.uhq{left:12px;right:12px;bottom:12px;width:auto}.uhq-in{font-size:16px}}`;
 
   const close = () => { if (box) { box.remove(); box = null; } };
+  // X before answering: gone for this visit, back on a later one.
+  const dismiss = () => {
+    if (!FORCE && !answered) { set(sess, "uh_askq_x", "1"); set(sess, "uh_askq_on", ""); set(store, "uh_askq_x", String(Number(get(store, "uh_askq_x") || 0) + 1)); }
+    close();
+  };
+  let answered = false;
   const thanks = () => {
     box.innerHTML = `<button class="uhq-x" aria-label="Close">&times;</button><p class="uhq-ok">Thanks, that helps us.</p>`;
     box.querySelector(".uhq-x").onclick = close;
@@ -67,16 +78,17 @@
     if (shown || document.visibilityState !== "visible") return;
     if (document.querySelector("dialog[open]")) return;
     shown = true;
-    if (store && !FORCE) store.setItem("uh_askq", "1");
+    if (!FORCE) set(sess, "uh_askq_on", "1");
     const st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
     box = document.createElement("div");
     box.className = "uhq"; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", "Quick question");
     box.innerHTML = `<button class="uhq-x" aria-label="Close">&times;</button><p class="uhq-t">Found what you need?</p>
       <div class="uhq-row"><button class="uhq-b p" data-a="yes">Yes</button><button class="uhq-b" data-a="no">No</button></div>`;
     document.body.appendChild(box);
-    box.querySelector(".uhq-x").onclick = close;
+    box.querySelector(".uhq-x").onclick = dismiss;
     box.querySelectorAll(".uhq-b").forEach((b) => b.onclick = () => {
       const a = b.dataset.a;
+      answered = true; done();
       const sent = send({ a, p: location.pathname });
       if (a === "yes") { thanks(); return; }
       rowP = sent.then((d) => (d && d.id) || "");
@@ -85,6 +97,9 @@
   };
 
   if (FORCE) { setTimeout(show, 500); return; }
+
+  // Already shown on an earlier page of this visit and not answered yet: show it again straight away.
+  if (get(sess, "uh_askq_on")) { setTimeout(show, 1200); document.addEventListener("visibilitychange", () => setTimeout(show, 600)); return; }
 
   // Time on the site, across pages of this visit.
   let t0 = Date.now();
