@@ -122,20 +122,24 @@ export default {
     }
     // /api/blob: a drop box for official data files fetched in Amel's browser (where government sites open) and
     // read back through the database. Needs the one-time token kept in meta ('upload_token'); nothing is served back.
+    if (path === "/api/blob" && request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: { "access-control-allow-origin": "*", "access-control-allow-methods": "POST", "access-control-allow-headers": "content-type, x-upload-token", "access-control-max-age": "86400" } });
+    }
     if (path === "/api/blob" && request.method === "POST") {
+      const cors = { "access-control-allow-origin": "*" };
       try {
-        const tok = request.headers.get("x-upload-token") || "";
+        const tok = request.headers.get("x-upload-token") || url.searchParams.get("token") || "";
         const row = await env.DB.prepare("SELECT v FROM meta WHERE k = 'upload_token'").first();
-        if (!tok || !row || row.v !== tok) return new Response("no", { status: 403 });
+        if (!tok || !row || row.v !== tok) return new Response("no", { status: 403, headers: cors });
         const name = (url.searchParams.get("name") || "").replace(/[^a-z0-9_.-]/gi, "").slice(0, 60);
         const part = parseInt(url.searchParams.get("part") || "0", 10) || 0;
         const body = await request.text();
-        if (!name || body.length > 400000) return new Response("bad", { status: 400 });
+        if (!name || body.length > 400000) return new Response("bad", { status: 400, headers: cors });
         await env.DB.prepare("CREATE TABLE IF NOT EXISTS blobs (name TEXT NOT NULL, part INTEGER NOT NULL, data TEXT NOT NULL, at TEXT NOT NULL, PRIMARY KEY (name, part))").run();
         await env.DB.prepare("INSERT INTO blobs (name, part, data, at) VALUES (?, ?, ?, ?) ON CONFLICT (name, part) DO UPDATE SET data = excluded.data, at = excluded.at")
           .bind(name, part, body, new Date().toISOString()).run();
-        return new Response(JSON.stringify({ ok: true, name, part, bytes: body.length }), { headers: { "content-type": "application/json" } });
-      } catch (e) { return new Response("err", { status: 500 }); }
+        return new Response(JSON.stringify({ ok: true, name, part, bytes: body.length }), { headers: { "content-type": "application/json", ...cors } });
+      } catch (e) { return new Response("err", { status: 500, headers: cors }); }
     }
     if (path === "/api/lilo") {
       try { return await liloApi(request, env, url, ctx); }
