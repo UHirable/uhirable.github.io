@@ -90,7 +90,8 @@ export async function indexJobPagesApi(request, env) {
     if (row && now - Number(row.v) < day) { out[u] = "skipped (sent in the last 24h)"; continue; }
     let type = null;
     try {
-      const r = await fetch(u, { headers: { "user-agent": "uhirable-indexer" } });
+      // The site's own files: read them from the Worker's static assets (no outgoing request, no loop through the zone).
+      const r = env.ASSETS ? await env.ASSETS.fetch(new Request(u)) : await fetch(u, { headers: { "user-agent": "uhirable-indexer" } });
       if (r.status === 404 || r.status === 410) type = "URL_DELETED";
       else if (r.ok && /"@type"\s*:\s*"JobPosting"/.test(await r.text())) type = "URL_UPDATED";
     } catch (e) {}
