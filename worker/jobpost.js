@@ -1,4 +1,4 @@
-import { announceJob } from "./indexing.js";
+import { announceJob, announceJobs } from "./indexing.js";
 // Free job posts: an employer sends a job, U Hirable reviews it, and the approved job stays listed until the employer asks for it to be removed.
 // Candidates apply straight to the employer (their link or their email). No candidate data passes through here.
 // The posts live in the D1 database (binding DB), never in the site's files.
@@ -189,9 +189,7 @@ export async function jobPostApi(request, env, url, ctx) {
     else if (b.action === "reindex") {
       // Sends every approved job to Google (Indexing API) and Bing (IndexNow) again, e.g. after first setting up the Google key.
       const { results: live } = await env.DB.prepare("SELECT id FROM job_posts WHERE status = 'approved' ORDER BY decided_at DESC LIMIT 100").all();
-      const sent = [];
-      for (const r of live) sent.push({ id: r.id, ...(await announceJob(env, r.id, "URL_UPDATED")) });
-      return json({ sent });
+      return json(await announceJobs(env, live.map((r) => r.id), "URL_UPDATED"));
     }
     else if (b.action !== "list") return json({ error: "Unknown action." }, 400);
     // Approving tells Google and Bing about the job at once; rejecting or deleting tells them it is gone.

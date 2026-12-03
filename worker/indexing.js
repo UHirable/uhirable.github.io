@@ -41,10 +41,7 @@ async function googleToken(sa) {
   return d.access_token;
 }
 
-async function googleIndexing(env, url, type) {
-  if (!env.GOOGLE_SA_JSON) return "skipped (no GOOGLE_SA_JSON)";
-  const sa = JSON.parse(env.GOOGLE_SA_JSON);
-  const token = await googleToken(sa);
+async function googlePublish(token, url, type) {
   const r = await fetch("https://indexing.googleapis.com/v3/urlNotifications:publish", {
     method: "POST",
     headers: { "content-type": "application/json", authorization: "Bearer " + token },
@@ -53,11 +50,20 @@ async function googleIndexing(env, url, type) {
   return r.status;
 }
 
+const jobUrl = (id) => `https://${HOST}/job-post-${id}.html`;
+
+// Several jobs at once, kept under the Worker's limit on outgoing requests:
+// one IndexNow call for all of them, one Google token, then one Google call per job.
 // type: "URL_UPDATED" when a job is approved, "URL_DELETED" when it is rejected or removed.
-export async function announceJob(env, id, type) {
-  const url = `https://${HOST}/job-post-${id}.html`;
-  const out = {};
-  try { out.indexnow = await indexNow([url, `https://${HOST}/sitemap-jobs.xml`]); } catch (e) { out.indexnow = String(e); }
-  try { out.google = await googleIndexing(env, url, type); } catch (e) { out.google = String(e); }
+export async function announceJobs(env, ids, type) {
+  const urls = ids.map(jobUrl);
+  const out = { indexnow: null, google: {} };
+  try { out.indexnow = await indexNow(urls.concat(`https://${HOST}/sitemap-jobs.xml`)); } catch (e) { out.indexnow = String(e); }
+  if (!env.GOOGLE_SA_JSON) { out.googleNote = "skipped (no GOOGLE_SA_JSON)"; return out; }
+  let token;
+  try { token = await googleToken(JSON.parse(env.GOOGLE_SA_JSON)); } catch (e) { out.googleNote = String(e); return out; }
+  for (const u of urls.slice(0, 40)) { try { out.google[u] = await googlePublish(token, u, type); } catch (e) { out.google[u] = String(e); } }
   return out;
 }
+
+export async function announceJob(env, id, type) { return announceJobs(env, [id], type); }
