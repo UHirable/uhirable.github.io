@@ -1,32 +1,15 @@
-// U Hirable Experts page: draws the verified expert cards, runs the join form and the status check.
-// The data lives in the D1 database behind /api/experts (worker/experts.js). No client pays U Hirable here:
-// booking links go to the expert's own calendar; the subscribe link (for experts) comes from the status check.
+// U Hirable Experts pages (immigration-experts.html, ask-someone-living-there.html): draws the verified
+// cards for this page's kind (body data-xp), runs the join form and the status check.
+// Data: /api/experts (worker/experts.js). Clients pay the expert directly; U Hirable holds no money.
 (() => {
   const $ = (s) => document.querySelector(s);
+  const PK = document.body.dataset.xp || "";
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const count = (path, title) => { try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path, title, event: true }); } catch (e) {} };
   const SITE_KEY = "0x4AAAAAAGIpG5SuSLHIIrse"; // Turnstile site key (public)
 
-  // ---- country select ----
   const sel = $("#xp-country");
   if (sel && window.OW_COUNTRIES) sel.innerHTML = '<option value="">Choose…</option>' + OW_COUNTRIES.map(([c, n]) => `<option value="${c}">${esc(n)}</option>`).join("");
-
-  // ---- kind toggle ----
-  const form = $("#xp-form");
-  const kind = () => (form.querySelector('[name="kind"]:checked') || {}).value || "consultant";
-  const applyKind = () => {
-    const k = kind();
-    form.querySelectorAll("[data-kind]").forEach((el) => { el.hidden = el.dataset.kind !== k; });
-    $("#xp-l-countries").firstChild.textContent = k === "consultant" ? "Countries you advise on" : "Your city and country";
-    form.countries.placeholder = k === "consultant" ? "Canada, UK" : "Toronto, Canada";
-    $("#xp-l-years").textContent = k === "consultant" ? "Years of experience" : "Years living there";
-  };
-  form.querySelectorAll('[name="kind"]').forEach((r) => r.addEventListener("change", applyKind));
-  applyKind();
-
-  // ---- bio counter ----
-  const bio = $("#xp-bio");
-  bio.addEventListener("input", () => { $("#xp-count").textContent = bio.value.length + " / 700"; });
 
   // ---- expert cards ----
   const initials = (n) => String(n).split(/\s+/).filter(Boolean).slice(0, 2).map((w) => (w.match(/[\p{L}\p{N}]/u) || [""])[0].toUpperCase()).join("");
@@ -36,24 +19,29 @@
     <span class="xp-ver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>${x.kind === "consultant" ? "License checked on the official register" : "Verified: lives and works there"}</span>
     <div class="xp-chips"><span class="xp-chip c">${esc(flag(x.cc))} ${esc(x.countries)}</span><span class="xp-chip">${x.years} ${x.years === 1 ? "year" : "years"}${x.kind === "local" ? " there" : ""}</span>${x.languages ? `<span class="xp-chip">${esc(x.languages)}</span>` : ""}</div>
     <p class="xp-bio">${esc(x.bio)}</p>
-    <p class="xp-price">$${x.price} <small>per session · paid to the expert directly</small></p>
+    <p class="xp-price">$${x.price} <small>per session · paid to them directly</small></p>
     <a class="xp-book" href="${esc(x.booking)}" target="_blank" rel="noopener nofollow" data-k="${esc(x.kind)}" data-n="${esc(x.name)}">Book a session</a></article>`;
 
-  fetch("/api/experts").then((r) => r.json()).then((d) => {
-    const cons = (d.experts || []).filter((x) => x.kind === "consultant");
-    const loc = (d.experts || []).filter((x) => x.kind === "local");
-    if (cons.length) { $("#xp-cons").innerHTML = cons.map(cardHtml).join(""); $("#xp-cons-empty").hidden = true; }
-    if (loc.length) { $("#xp-local").innerHTML = loc.map(cardHtml).join(""); $("#xp-local-empty").hidden = true; }
-    const slots = d.slots || 5, used = d.founding || {};
-    const badge = (id, left, price) => { const el = $(id); if (left > 0) { el.textContent = `Founding price: $${price}/month locked for good — ${left} of ${slots} spots left`; el.hidden = false; } };
-    badge("#xp-f-cons", slots - (used.consultant || 0), (d.prices && d.prices.consultant.f) || 19);
-    badge("#xp-f-local", slots - (used.local || 0), (d.prices && d.prices.local.f) || 7);
+  const grid = $("#xp-grid");
+  if (grid && PK) fetch("/api/experts").then((r) => r.json()).then((d) => {
+    const mine = (d.experts || []).filter((x) => x.kind === PK);
+    if (mine.length) { grid.innerHTML = mine.map(cardHtml).join(""); const e = $("#xp-empty"); if (e) e.hidden = true; }
+    const slots = d.slots || 5, left = slots - ((d.founding || {})[PK] || 0);
+    const price = d.prices && d.prices[PK] ? d.prices[PK].f : 0;
+    const b = $("#xp-found");
+    if (b && left > 0 && price) { b.textContent = `Founding price: $${price}/month locked for good — ${left} of ${slots} spots left`; b.hidden = false; }
   }).catch(() => {});
 
   document.addEventListener("click", (e) => {
     const a = e.target.closest("a.xp-book"); if (a) count("expert-book/" + a.dataset.k, "Expert booking click: " + a.dataset.n);
-    const s = e.target.closest("#xp-st-sub"); if (s) count("expert-subscribe", "Expert subscribe click");
+    const s = e.target.closest("#xp-st-sub"); if (s) count("expert-subscribe/" + PK, "Expert subscribe click");
   });
+
+  const form = $("#xp-form");
+  if (!form) return; // the chooser page stops here
+
+  const bio = $("#xp-bio");
+  bio.addEventListener("input", () => { $("#xp-count").textContent = bio.value.length + " / 700"; });
 
   // ---- Turnstile ----
   let widget = null;
@@ -66,18 +54,19 @@
   // ---- join form ----
   const msg = $("#xp-msg");
   const say = (t, ok) => { msg.hidden = false; msg.className = "xp-msg " + (ok ? "ok" : "bad"); msg.textContent = t; msg.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+  const val = (n) => (form[n] ? form[n].value : "");
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const b = { kind: kind(), name: form.name.value, email: form.email.value, countries: form.countries.value, cc: form.cc.value,
-      role: form.role.value, licenseNo: form.licenseNo.value, licenseBody: form.licenseBody.value, linkedin: form.linkedin.value,
-      years: form.years.value, languages: form.languages.value, price: form.price.value, booking: form.booking.value,
-      bio: form.bio.value, website: form.website.value, consent: form.consent.checked,
+    const b = { kind: PK, name: val("name"), email: val("email"), countries: val("countries"), cc: val("cc"),
+      role: val("role"), licenseNo: val("licenseNo"), licenseBody: val("licenseBody"), linkedin: val("linkedin"),
+      years: val("years"), languages: val("languages"), price: val("price"), booking: val("booking"),
+      bio: val("bio"), website: val("website"), consent: form.consent.checked,
       token: window.turnstile && widget !== null ? turnstile.getResponse(widget) : "" };
     const btn = $("#xp-send"); btn.disabled = true; btn.textContent = "Sending…";
     try {
       const r = await fetch("/api/experts", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(b) });
       const d = await r.json().catch(() => ({}));
-      if (r.ok && d.ok) { form.reset(); applyKind(); say("Thank you! Your application was sent. We verify every profile (for consultants: the license on the official register) within a day or two — then check your status below with your email to start your subscription and go live.", true); count("expert-apply/" + b.kind, "Expert application"); }
+      if (r.ok && d.ok) { form.reset(); say("Thank you! Your application was sent. We verify every profile within a day or two — then check your status below with your email to start your subscription and go live.", true); count("expert-apply/" + PK, "Expert application"); }
       else { say(d.error || "Couldn't send the application. Please try again."); if (window.turnstile && widget !== null) turnstile.reset(widget); }
     } catch (x) { say("Couldn't send the application. Please check your connection and try again."); }
     btn.disabled = false; btn.textContent = "Apply to get listed";
@@ -97,11 +86,12 @@
       if (d.status === "none") return stSay("No application found with this email.");
       if (d.status === "pending") return stSay("Your application is being verified. This usually takes a day or two.", true);
       if (d.status === "rejected") return stSay("Your application was not approved. If you think this is a mistake, email hello@uhirable.com.");
-      if (d.status === "live") return stSay("Your profile is live on this page. Thank you!", true);
+      if (d.status === "live") return stSay("Your profile is live. Thank you!", true);
       if (d.status === "approved") {
-        stSay("You are verified and approved!" + (d.founding ? " You got a founding spot: $" + d.price + "/month locked for good." : " Your plan is $" + d.price + "/month.") + " Start your subscription below — your profile goes live right after.", true);
-        if (d.subscribe) { stSub.href = d.subscribe; stSub.hidden = false; }
-        else stSay("You are verified and approved! The subscription link is being set up — check back here within a day.", true);
+        if (d.subscribe) {
+          stSay("You are verified and approved!" + (d.founding ? " You got a founding spot: $" + d.price + "/month locked for good." : " Your plan is $" + d.price + "/month.") + " Start your subscription below — your profile goes live right after.", true);
+          stSub.href = d.subscribe; stSub.hidden = false;
+        } else stSay("You are verified and approved! The subscription link is being set up — check back here within a day.", true);
       }
     } catch (x) { stSay("Couldn't check right now. Please try again."); }
   });
