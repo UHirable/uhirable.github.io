@@ -156,7 +156,7 @@ export default {
     }
     if (path === "/sitemap-jobs.xml") return jobPostSitemap(env);
     // An approved job post's page. A job that is not live (never approved, taken down, or older than 30 days) falls through to the 404 page.
-    const posted = path.match(/^\/job-post-([a-z0-9-]{3,90})\.html$/);
+    const posted = path.match(/^\/job-post-([a-z0-9-]{3,90})(?:\.html)?$/); // works with or without .html
     if (posted) {
       const page = await jobPostPage(request, env, url, posted[1]).catch(() => null);
       if (page) return page;

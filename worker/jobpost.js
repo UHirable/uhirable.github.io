@@ -1,3 +1,4 @@
+import { announceJob } from "./indexing.js";
 // Free job posts: an employer sends a job, U Hirable reviews it, and the approved job stays listed until the employer asks for it to be removed.
 // Candidates apply straight to the employer (their link or their email). No candidate data passes through here.
 // The posts live in the D1 database (binding DB), never in the site's files.
@@ -185,7 +186,19 @@ export async function jobPostApi(request, env, url, ctx) {
     else if (b.action === "reject") await env.DB.prepare("UPDATE job_posts SET status = 'rejected', decided_at = ? WHERE id = ?").bind(now, id).run();
     else if (b.action === "check" || b.action === "uncheck") await env.DB.prepare("UPDATE job_posts SET website_checked = ? WHERE id = ?").bind(b.action === "check" ? 1 : 0, id).run();
     else if (b.action === "delete") await env.DB.prepare("DELETE FROM job_posts WHERE id = ?").bind(id).run();
+    else if (b.action === "reindex") {
+      // Sends every approved job to Google (Indexing API) and Bing (IndexNow) again, e.g. after first setting up the Google key.
+      const { results: live } = await env.DB.prepare("SELECT id FROM job_posts WHERE status = 'approved' ORDER BY decided_at DESC LIMIT 100").all();
+      const sent = [];
+      for (const r of live) sent.push({ id: r.id, ...(await announceJob(env, r.id, "URL_UPDATED")) });
+      return json({ sent });
+    }
     else if (b.action !== "list") return json({ error: "Unknown action." }, 400);
+    // Approving tells Google and Bing about the job at once; rejecting or deleting tells them it is gone.
+    if (id && ["approve", "reject", "delete"].includes(b.action)) {
+      const job = announceJob(env, id, b.action === "approve" ? "URL_UPDATED" : "URL_DELETED");
+      if (ctx && ctx.waitUntil) ctx.waitUntil(job.catch(() => {})); else await job.catch(() => {});
+    }
     const { results } = await env.DB.prepare("SELECT * FROM job_posts ORDER BY created_at DESC LIMIT 1000").all();
     return json({ jobs: results.map((r) => ({ ...pub(r), contactEmail: r.contact_email, created: day(r.created_at),
       status: r.status })) });
