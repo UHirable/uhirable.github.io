@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: indexnow
@@ -101,6 +101,16 @@ jobs:
           else:
               picked = sorted(listed)
 
+          # Job pages (job-<slug>.html, not the employer posts) that were added, changed or deleted go to Google's Indexing API too
+          # (next step, through the site's /api/index-job-pages, which checks each page really has JobPosting data).
+          jobs_for_google = [u for u in picked if re.match(rf"https://{re.escape(host)}/job-(?!post-)[a-z0-9-]+\.html$", u)]
+          if event == "push" and subprocess.run(["git", "cat-file", "-e", before + "^{commit}"]).returncode == 0:
+              for line in subprocess.run(["git", "diff", "--name-status", before, after, "--", "job-*.html"], capture_output=True, text=True).stdout.splitlines():
+                  parts = line.split("\t")
+                  if parts[0].startswith("D") and not parts[-1].startswith("job-post-"):
+                      jobs_for_google.append(url_of(parts[-1]))
+          json.dump(jobs_for_google, open(".google-jobs.json", "w"))
+
           print(f"URLs to submit: {len(picked)}")
           for u in picked[:20]:
               print("  " + u)
@@ -122,6 +132,74 @@ jobs:
               sent[u] = now
           json.dump(sent, open(".indexnow-sent.json", "w"))
           PY
+      - name: Send new and changed job pages to Google (Indexing API)
+        if: always() && github.event_name == 'push'
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          try:
+              urls = json.load(open(".google-jobs.json"))
+          except Exception:
+              urls = []
+          print(f"Job pages for Google: {len(urls)}")
+          for i in range(0, len(urls), 15):
+              body = json.dumps({"urls": urls[i:i + 15]}).encode()
+              req = urllib.request.Request("https://uhirable.com/api/index-job-pages", data=body, headers={"Content-Type": "application/json", "User-Agent": "uhirable-indexnow-workflow"})
+              try:
+                  with urllib.request.urlopen(req, timeout=120) as r:
+                      print(r.read().decode()[:2000])
+              except Exception as e:
+                  print("Google step failed:", e)
+          PY
+      - name: Update lastmod in sitemap.xml for pages whose own content changed
+        if: always() && github.event_name == 'push'
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess, datetime
+          before, after = os.environ["BEFORE"], os.environ["AFTER"]
+          if subprocess.run(["git", "cat-file", "-e", before + "^{commit}"]).returncode != 0:
+              raise SystemExit(0)
+          SHARED = [r"<header\b.*?</header>", r"<footer\b.*?</footer>", r"<nav\b.*?</nav>", r"<script\b.*?</script>", r"<link\b[^>]*>", r"<style\b.*?</style>"]
+          def own(html):
+              for p in SHARED:
+                  html = re.sub(p, "", html, flags=re.S | re.I)
+              html = re.sub(r"\?v=\d+", "", html)
+              return re.sub(r"\s+", " ", html).strip()
+          def show(rev, path):
+              r = subprocess.run(["git", "show", f"{rev}:{path}"], capture_output=True)
+              return r.stdout.decode("utf-8", "replace") if r.returncode == 0 else None
+          changed = []
+          for line in subprocess.run(["git", "diff", "--name-status", before, after, "--", "*.html"], capture_output=True, text=True).stdout.splitlines():
+              st, path = line.split("\t")[0], line.split("\t")[-1]
+              if st.startswith("D"):
+                  continue
+              old, new = show(before, path), show(after, path)
+              if old is None or new is None or own(old) != own(new):
+                  changed.append(path)
+          today = datetime.date.today().isoformat()
+          n = 0
+          for sm in ["sitemap.xml", "sitemap-pages.xml"]:
+              if not os.path.exists(sm):
+                  continue
+              s = open(sm, encoding="utf-8").read()
+              for path in changed:
+                  url = "https://uhirable.com/" + ("" if path == "index.html" else path)
+                  pat = re.compile(r"(<loc>" + re.escape(url) + r"</loc>\s*<lastmod>)[^<]*(</lastmod>)")
+                  s, k = pat.subn(r"\g<1>" + today + r"\g<2>", s)
+                  n += k
+              open(sm, "w", encoding="utf-8").write(s)
+          print(f"lastmod updated: {n}")
+          PY
+          if ! git diff --quiet -- sitemap.xml sitemap-pages.xml; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sitemap.xml sitemap-pages.xml
+            git commit -m "Sitemap: update lastmod for changed pages [skip ci]"
+            git pull --rebase -q origin main && git push -q origin HEAD:main || echo "lastmod push skipped"
+          fi
       - name: Save the list of recently sent URLs
         if: always()
         uses: actions/cache/save@v4

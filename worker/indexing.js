@@ -67,3 +67,42 @@ export async function announceJobs(env, ids, type) {
 }
 
 export async function announceJob(env, id, type) { return announceJobs(env, [id], type); }
+
+// ---- The site's other job pages (job-<slug>.html, built from tools/confidential_jobs.py and similar) ----
+// The IndexNow GitHub workflow calls POST /api/index-job-pages with the job pages a push added or changed.
+// To stay inside Google's rules for the Indexing API, a URL is only sent when:
+//  - it is one of our own job pages (https://uhirable.com/job-<slug>.html), and
+//  - the live page really carries JobPosting data (checked here, not trusted from the caller), and
+//  - it was not already sent in the last 24 hours.
+// A page that no longer exists (404/410) is reported to Google as removed.
+const JOB_PAGE = /^https:\/\/uhirable\.com\/job-(?!post-)[a-z0-9-]{3,140}\.html$/;
+export async function indexJobPagesApi(request, env) {
+  const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json" } });
+  if (request.method !== "POST") return json({ error: "POST only" }, 405);
+  const b = await request.json().catch(() => ({}));
+  const urls = [...new Set((Array.isArray(b.urls) ? b.urls : []).map(String).filter((u) => JOB_PAGE.test(u)))].slice(0, 15);
+  if (!urls.length) return json({ sent: {} });
+  if (!env.GOOGLE_SA_JSON) return json({ error: "no GOOGLE_SA_JSON" }, 503);
+  const day = 864e5, now = Date.now(), out = {};
+  const todo = [];
+  for (const u of urls) {
+    const row = await env.DB.prepare("SELECT v FROM meta WHERE k = ?").bind("gidx:" + u).first().catch(() => null);
+    if (row && now - Number(row.v) < day) { out[u] = "skipped (sent in the last 24h)"; continue; }
+    let type = null;
+    try {
+      const r = await fetch(u, { headers: { "user-agent": "uhirable-indexer" } });
+      if (r.status === 404 || r.status === 410) type = "URL_DELETED";
+      else if (r.ok && /"@type"\s*:\s*"JobPosting"/.test(await r.text())) type = "URL_UPDATED";
+    } catch (e) {}
+    if (!type) { out[u] = "skipped (no JobPosting on the live page)"; continue; }
+    todo.push([u, type]);
+  }
+  if (!todo.length) return json({ sent: out });
+  let token;
+  try { token = await googleToken(JSON.parse(env.GOOGLE_SA_JSON)); } catch (e) { return json({ error: String(e), sent: out }, 502); }
+  for (const [u, type] of todo) {
+    try { out[u] = type + " " + (await googlePublish(token, u, type)); } catch (e) { out[u] = String(e); }
+    if (/ 200$/.test(out[u])) await env.DB.prepare("INSERT INTO meta (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind("gidx:" + u, String(now)).run().catch(() => {});
+  }
+  return json({ sent: out });
+}

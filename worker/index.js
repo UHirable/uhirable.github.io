@@ -22,6 +22,7 @@ import { jobPostApi, jobPostPage, jobPostSitemap } from "./jobpost.js";
 import { liloApi, mcpApi } from "./lilo.js";
 import { siteStatsApi } from "./sitestats.js";
 import { expertsApi } from "./experts.js";
+import { indexJobPagesApi } from "./indexing.js";
 
 // Same address as the request, with another path and no query string.
 function at(url, path) {
@@ -155,6 +156,7 @@ export default {
       catch (e) { return new Response(JSON.stringify({ jsonrpc: "2.0", id: null, error: { code: -32603, message: "Internal error" } }), { status: 500, headers: { "content-type": "application/json" } }); }
     }
     if (path === "/sitemap-jobs.xml") return jobPostSitemap(env);
+    if (path === "/api/index-job-pages") { try { return await indexJobPagesApi(request, env); } catch (e) { return new Response(JSON.stringify({ error: "unavailable" }), { status: 503, headers: { "content-type": "application/json" } }); } }
     // An approved job post's page. A job that is not live (never approved, taken down, or older than 30 days) falls through to the 404 page.
     const posted = path.match(/^\/job-post-([a-z0-9-]{3,90})(?:\.html)?$/); // works with or without .html
     if (posted) {
