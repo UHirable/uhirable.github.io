@@ -67,6 +67,16 @@
     : `<b>These companies are not job adverts.</b> They are on an official government list of employers that can sponsor visas. Look for open roles on each company's own careers page. A genuine employer never asks you to pay for a job offer or a visa.`;
   const noteEl = document.createElement("p"); noteEl.className = "vj-n solo"; noteEl.innerHTML = note; place(noteEl);
 
+  // Visitors from a country WhatJobs pays in get a "Hiring now in <their country>" box at the top of the page,
+  // above the visa jobs box, since those are the jobs (and clicks) from where they actually are (homejobs.js).
+  window.__uhhTop = () => document.querySelector(".vj") || document.querySelector(".vj-n.solo");
+  const uhh = () => { const el = document.querySelector(".vj") || (noteEl.parentNode ? noteEl : null); if (window.UHHome && el) UHHome.after(el, cc, occ); };
+  if (window.UHHome) uhh();
+  else {
+    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=2"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
+    window.__uhhLoad.then(uhh);
+  }
+
   // "Your next step": another country's list (care pages lead to care pages), CV templates and Open to Work.
   const care = /care|caregiver|aged|nurse|health/.test(occ + " " + path);
   const OTHER = care

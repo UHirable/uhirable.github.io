@@ -86,7 +86,7 @@ a = s.index('<div class="gd">') + len('<div class="gd">'); b = s.index("</main>"
 s = s[:a] + BODY + s[b:]
 if "visajobs.js" not in s:
     k = s.index('<script src="/track.js')
-    s = s[:k] + '<script src="visajobs.js?v=5" defer></script>\n  ' + s[k:]
+    s = s[:k] + '<script src="visajobs.js?v=6" defer></script>\n  ' + s[k:]
 open(OUT, "w", encoding="utf-8").write(s)
 
 line = f'  <url><loc>https://uhirable.com/{OUT}</loc><lastmod>{DATE}</lastmod><priority>0.9</priority></url>\n'

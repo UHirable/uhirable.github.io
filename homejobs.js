@@ -35,6 +35,7 @@
       ".uhh-top{display:flex;align-items:center;gap:10px;margin:0 0 4px}.uhh-dot{width:9px;height:9px;border-radius:50%;background:#12b76a;box-shadow:0 0 0 4px rgba(18,183,106,.18);flex:none}" +
       ".uhh h3{margin:0;font-size:1.15rem;line-height:1.25;color:#141a52}.uhh p.uhh-sub{margin:0 0 14px;color:#5b6391;font-size:.92rem}" +
       ".uhh .jobs-list{margin:0}.uhh-more{margin:12px 0 0;text-align:center}.uhh-more a{font-weight:800;color:#0112ff;text-decoration:none}.uhh-more a:hover{text-decoration:underline}" +
+      ".uhh .apply-btn{color:#fff!important}" +
       "@media (max-width:640px){.uhh .job-card:nth-child(n+3){display:none}}";
     document.head.appendChild(st);
   }
@@ -73,7 +74,8 @@
           '<p class="uhh-sub">Live openings where you are, while you plan your next move.</p>' +
           '<div class="jobs-list">' + jobs.map(card).join("") + "</div>" +
           '<p class="uhh-more"><a href="jobs.html?country=' + encodeURIComponent(v.country) + '">See more jobs in ' + esc(where) + " →</a></p>";
-        el.parentNode.insertBefore(box, el.nextSibling);
+        var ref = (window.__uhhTop && window.__uhhTop()) || null; // sponsor pages: the box goes at the top, above the visa jobs box
+        if (ref && ref.parentNode) ref.parentNode.insertBefore(box, ref); else el.parentNode.insertBefore(box, el.nextSibling);
       });
     });
   }
