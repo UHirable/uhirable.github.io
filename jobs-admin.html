@@ -37,6 +37,7 @@
     <p id="err" hidden></p>
   </div>
   <div id="app" hidden>
+    <div class="box" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><button class="g" id="reindex">Send all live jobs to Google and Bing</button><span id="rx" style="font-weight:700"></span></div>
     <div class="tabs" id="tabs"></div>
     <div id="rows"></div>
   </div>
@@ -55,6 +56,18 @@
     if (!r.ok) throw new Error(d.error || "Something went wrong.");
     all = d.jobs || []; draw();
   };
+  // Sends every live job to Google (Indexing API) and Bing (IndexNow) and shows how each answered (200 = accepted).
+  document.addEventListener("click", async (e) => {
+    if (!e.target.closest || !e.target.closest("#reindex")) return;
+    const out = $("#rx"); out.textContent = "Sending…";
+    try {
+      const r = await fetch("/api/jobpost/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action: "reindex" }) });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(d.error || "Something went wrong.");
+      const s = d.sent || [], g = s.filter((x) => x.google === 200).length, b = s.filter((x) => x.indexnow === 200 || x.indexnow === 202).length;
+      out.textContent = `Google accepted ${g} of ${s.length} · Bing accepted ${b} of ${s.length}` + (g < s.length && s[0] ? " · Google said: " + s.find((x) => x.google !== 200).google : "");
+    } catch (x) { out.textContent = x.message; }
+  });
   const draw = () => {
     const n = (s) => all.filter((t) => t.status === s).length;
     $("#tabs").innerHTML = [["pending", "Waiting"], ["approved", "Live"], ["rejected", "Rejected"]].map(([k, l]) => `<button class="q ${tab === k ? "on" : ""}" data-tab="${k}">${l} (${n(k)})</button>`).join("");
