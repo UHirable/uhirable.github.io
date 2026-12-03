@@ -1843,3 +1843,13 @@ body.mbx-open{overflow:hidden}
 /* Homepage hero buttons (Search Jobs, Career Boost, Job Sites): no hover effect at all (Dec 2026) */
 .hero-float .btn.hb-g:hover,.hero-float .btn.hb-g:focus{transform:none!important;box-shadow:0 10px 24px -12px rgba(0,8,90,.55)!important}
 .hero-float .btn.hb-g:hover .hi{transform:none!important}
+/* Dec 2026 footer brand: logo, then LinkedIn / X / WhatsApp and "Join the community" centred under the "U HIRABLE" word */
+.fbrand{display:flex;flex-direction:column;align-items:flex-start}
+.fbrand img{width:220px;height:auto}
+.fbrand .socials{width:220px;padding-left:35%;box-sizing:border-box;flex-direction:column;align-items:center!important;gap:10px;margin-top:14px}
+.fbrand .soc-row{display:flex;gap:10px;align-items:center}
+.fbrand .social{width:42px;height:42px}.fbrand .social svg{width:20px;height:20px}
+.social.xx{background:#fff;color:#000;box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+.fbrand .ph-stack{display:block}
+.fbrand .wa-join{display:inline-flex;width:auto;white-space:nowrap;padding:8px 14px;gap:6px;align-items:center}
+@media(max-width:760px){.fbrand{align-items:center}.fbrand img{margin:0 auto}}

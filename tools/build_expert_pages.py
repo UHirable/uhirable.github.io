@@ -160,7 +160,7 @@ TPL = """<!DOCTYPE html>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=104">
+  <link rel="stylesheet" href="style.css?v=105">
 <script type="application/ld+json">{{"@context": "https://schema.org", "@type": "WebPage", "name": "{title}", "description": "{desc}", "url": "https://uhirable.com/{file}", "isPartOf": {{"@type": "WebSite", "name": "U Hirable", "url": "https://uhirable.com/"}}}}</script>
 <script type="application/ld+json">{{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": {ldfaq}}}</script>
 <style>
