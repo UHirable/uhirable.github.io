@@ -490,7 +490,41 @@ m = re.search(r'\n  \{\n    id: "', s)
 s = s[:m.start() + 1] + "".join(entry(j) for j in JOBS) + s[m.start() + 1:]
 open("jobs.js", "w", encoding="utf-8").write(s)
 
-# 2) job pages, from an existing job page. No JobPosting data: the employer cannot be named.
+# 2) job pages, from an existing job page.
+# JobPosting data for Google for Jobs: the employer stays "Confidential" (Google's own rule for anonymous employers
+# and staffing agencies), no salary. Jobs open worldwide get none: Google needs at least one named country.
+import subprocess, datetime
+COUNTRY = {"United States": "US", "United Kingdom": "GB", "Germany": "DE", "France": "FR", "Spain": "ES", "Italy": "IT", "Poland": "PL",
+           "Romania": "RO", "Hungary": "HU", "Switzerland": "CH", "India": "IN"}
+def posted(j):
+    d = subprocess.run(["git", "log", "--diff-filter=A", "--format=%ad", "--date=short", "--", "job-" + j["id"] + ".html"], capture_output=True, text=True).stdout.split()
+    return d[-1] if d else DATE
+def posting(j):
+    loc, tags = j["location"], [t.lower() for t in j["tags"]]
+    countries = j.get("countries", ["United States"])
+    if "Worldwide" in countries:
+        return None
+    li = lambda xs: "<ul>" + "".join("<li>" + html.escape(x) + "</li>" for x in xs) + "</ul>"
+    desc = ("<p>" + html.escape(j["overview"]) + "</p><p><strong>Responsibilities</strong></p>" + li(j["resp"]) +
+            "<p><strong>Requirements</strong></p>" + li(j["req"]) + "<p>" + html.escape(j["eligibility"]) + "</p>")
+    d0 = posted(j)
+    ld = {"@context": "https://schema.org", "@type": "JobPosting", "title": j["title"], "description": desc,
+          "identifier": {"@type": "PropertyValue", "name": "U Hirable", "value": j["id"]},
+          "datePosted": d0,
+          "validThrough": (datetime.date.fromisoformat(d0) + datetime.timedelta(days=60)).isoformat() + "T23:59:59Z",
+          "hiringOrganization": {"@type": "Organization", "name": "Confidential"},
+          "directApply": True, "url": "https://uhirable.com/job-" + j["id"] + ".html"}
+    et = [v for k, v in (("full-time", "FULL_TIME"), ("part-time", "PART_TIME"), ("contract", "CONTRACTOR")) if any(t.startswith(k) for t in tags)]
+    if et: ld["employmentType"] = et if len(et) > 1 else et[0]
+    if loc.lower().startswith("remote"):
+        ld["jobLocationType"] = "TELECOMMUTE"
+        ld["applicantLocationRequirements"] = [{"@type": "Country", "name": COUNTRY[c]} for c in countries]
+    else:
+        m = re.match(r"([A-Za-z .]+?)(?: area)?, ([A-Za-z ]+?)(?:, USA)? \(", loc)
+        region = {"New Mexico": "NM", "Arizona": "AZ"}.get(m.group(2), m.group(2))
+        ld["jobLocation"] = {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": m.group(1), "addressRegion": region, "addressCountry": "US"}}
+    return ld
+
 T = open(TEMPLATE, encoding="utf-8").read()
 tid = re.search(r'window\.JOB_ID = "([^"]+)"', T).group(1)
 for j in JOBS:
@@ -507,6 +541,9 @@ for j in JOBS:
         d = json.loads(m.group(1)); d["itemListElement"][-1]["name"] = j["title"]
         return '<script type="application/ld+json" id="ld-crumbs">' + json.dumps(d, ensure_ascii=False) + "</script>"
     p = re.sub(r'<script type="application/ld\+json" id="ld-crumbs">(.*?)</script>', crumbs, p, flags=re.S)
+    ld = posting(j)
+    if ld:
+        p = p.replace('<script type="application/ld+json" id="ld-crumbs">', '<script type="application/ld+json" id="ld-schema">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + '</script>\n  <script type="application/ld+json" id="ld-crumbs">', 1)
     assert "Traba" not in p and "traba" not in p, j["id"]
     open("job-" + j["id"] + ".html", "w", encoding="utf-8").write(p)
 
