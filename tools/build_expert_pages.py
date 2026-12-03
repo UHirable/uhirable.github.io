@@ -6,12 +6,29 @@ The shared styles, topbar and footer are lifted from experts.html, which then be
 import re, os
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
-src = open(os.path.join(ROOT, "experts.html"), encoding="utf-8").read()
+# experts.html is now a small chooser without the shared chrome, so the styles, topbar,
+# footer and country list are lifted from the previously generated immigration-experts.html.
+src = open(os.path.join(ROOT, "immigration-experts.html"), encoding="utf-8").read()
 
 style = re.search(r"<style>\n(.*?)</style>", src, re.S).group(1)
 topbar = re.search(r'(<header class="topbar">.*?</header>)', src, re.S).group(1)
 footer = re.search(r'(<footer class="footer f1">.*?</footer>)', src, re.S).group(1)
 countries = re.search(r"(<script>window\.OW_COUNTRIES=.*?</script>)", src, re.S).group(1)
+
+EXTRA_CSS = """/*xp-v3*/
+.xp-offer{background:#0d1240;color:#dfe4ff;border-radius:20px;padding:20px 22px;margin:0 0 22px}
+.xp-offer h2{margin:0 0 4px;font-size:1.08rem;color:#fff}
+.xp-offer ul{margin:8px 0 0;padding-left:20px;line-height:1.8;font-size:.95rem}
+.xp-offer b{color:#ffc93c}
+.xp-offer a{color:#ffc93c;font-weight:800;text-decoration:none}
+.xp-card.ex{border:2px dashed #aab1e8;box-shadow:none;position:relative;margin-top:12px}
+.xp-exlab{position:absolute;top:-12px;left:14px;background:#ffc93c;color:#0d1240;font-size:.7rem;font-weight:800;padding:3px 10px;border-radius:999px;letter-spacing:.4px;text-transform:uppercase}
+.xp-card.ex .xp-book{pointer-events:none;opacity:.55}
+.xp-trial{margin:8px 0 0;font-weight:800;color:#6fe3a5;font-size:.92rem;line-height:1.5}
+"""
+if "/*xp-v3*/" not in style: style += EXTRA_CSS
+
+CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>'
 
 PAGES = {
   "consultant": dict(
@@ -23,9 +40,27 @@ PAGES = {
       <li>1:1 sessions on visa routes, eligibility and paperwork.</li>
       <li>You book their calendar and pay them directly. U Hirable holds no money.</li>""",
     red="<strong>You pay for advice, never for a job or a visa.</strong> Only governments issue visas — anyone selling one is a scam. U Hirable is a directory: sessions and payments are between you and the consultant.",
-    empty='The first consultants are being verified on the official registers now. Check back soon — or <a href="#join">get listed</a>.',
+    empty='The first consultants are being verified on the official registers now — below is an example of how a profile looks. Want yours here? <a href="#join">Get listed</a>.',
     price="$25", fprice="$19",
     planline="License checked on the official register before you go live.",
+    offer="""<div class="xp-offer">
+      <h2>Are you a licensed consultant? The whole deal, upfront:</h2>
+      <ul>
+        <li><b>First month is free</b> for every consultant — try it, cancel during the trial, pay nothing.</li>
+        <li><b>The first 5 consultants lock $19/month for good</b> (after the free month). From number 6 on it's $25/month.</li>
+        <li><b>No commission, ever.</b> Clients book your calendar and pay you directly — you keep 100% of what you charge.</li>
+        <li><b>Cancel anytime</b> — one click in PayPal.</li>
+      </ul>
+      <p style="margin:10px 0 0"><a href="#join">Apply below &darr;</a></p>
+    </div>""",
+    example="""<article class="xp-card ex">
+        <span class="xp-exlab">Example — your profile will look like this</span>
+        <div class="xp-head"><div class="xp-av" aria-hidden="true">ST</div><div><p class="xp-name">Sarah Thompson</p><p class="xp-role">CICC &middot; R708421</p></div></div>
+        <span class="xp-ver">{CHECK}License checked on the official register</span>
+        <div class="xp-chips"><span class="xp-chip c">&#127464;&#127462; Canada</span><span class="xp-chip">8 years</span><span class="xp-chip">English, French</span></div>
+        <p class="xp-bio">Express Entry, study permits and family sponsorship. In a session we review your eligibility, pick the right route and list exactly what to prepare.</p>
+        <p class="xp-price">$120 <small>per session &middot; paid to them directly</small></p>
+        <span class="xp-book">Book a session</span></article>""",
     need="""<li>Your name and email</li><li>The countries you advise on</li><li>Your licensing body and license number — we check it on the official register</li><li>Years of experience, languages, and your price per session</li><li>Your booking link (Calendly / Cal.com) — clients book and pay you there</li><li>A short bio: who you help and what a session covers</li>""",
     form="""<label>Full name<input type="text" name="name" maxlength="60" autocomplete="name" required></label>
         <label>Email <small>Private — for your application status only.</small><input type="email" name="email" maxlength="120" autocomplete="email" required></label>
@@ -52,9 +87,27 @@ PAGES = {
       <li>Real salaries, real rent, how they found their job, what they wish they knew.</li>
       <li>You book their calendar and pay them directly. U Hirable holds no money.</li>""",
     red="<strong>You pay for their time, never for a job or a visa.</strong> This is life advice from a real person, not legal advice. U Hirable is a directory: calls and payments are between you and them.",
-    empty='The first locals are being verified now. Check back soon — or <a href="#join">get listed</a>.',
+    empty='The first locals are being verified now — below is an example of how a profile looks. Want yours here? <a href="#join">Get listed</a>.',
     price="$10", fprice="$7",
     planline="Verified through your LinkedIn history there + a short video call.",
+    offer="""<div class="xp-offer">
+      <h2>Living and working abroad? Earn from your experience — the whole deal, upfront:</h2>
+      <ul>
+        <li><b>First month is free</b> for everyone — try it, cancel during the trial, pay nothing.</li>
+        <li><b>The first 5 locals lock $7/month for good</b> (after the free month). From number 6 on it's $10/month.</li>
+        <li><b>No commission, ever.</b> People book your calendar and pay you directly — you keep 100% of what you charge.</li>
+        <li><b>Cancel anytime</b> — one click in PayPal.</li>
+      </ul>
+      <p style="margin:10px 0 0"><a href="#join">Apply below &darr;</a></p>
+    </div>""",
+    example="""<article class="xp-card loc ex">
+        <span class="xp-exlab">Example — your profile will look like this</span>
+        <div class="xp-head"><div class="xp-av" aria-hidden="true">AH</div><div><p class="xp-name">Ahmed Hassan</p><p class="xp-role">Software Engineer</p></div></div>
+        <span class="xp-ver">{CHECK}Verified: lives and works there</span>
+        <div class="xp-chips"><span class="xp-chip c">&#127464;&#127462; Toronto, Canada</span><span class="xp-chip">4 years there</span><span class="xp-chip">English, Arabic</span></div>
+        <p class="xp-bio">Moved from Cairo in 2022. I can tell you what rent and groceries really cost, how I found my job, and what I wish I knew before the flight.</p>
+        <p class="xp-price">$25 <small>per call &middot; paid to them directly</small></p>
+        <span class="xp-book">Book a session</span></article>""",
     need="""<li>Your name and email</li><li>Your city and country, and what you do there</li><li>Your LinkedIn profile — it must show real work in that country</li><li>Years living there, languages, and your price per call</li><li>Your booking link (Calendly / Cal.com) — clients book and pay you there</li><li>A short bio: what you can help with</li>""",
     form="""<label>Full name<input type="text" name="name" maxlength="60" autocomplete="name" required></label>
         <label>Email <small>Private — for your application status only.</small><input type="email" name="email" maxlength="120" autocomplete="email" required></label>
@@ -116,8 +169,10 @@ TPL = """<!DOCTYPE html>
   <section class="container xp-wrap">
     <p class="xp-red"><b>!</b>{red}</p>
 
+    {offer}
+
     <p class="xp-empty" id="xp-empty">{empty}</p>
-    <div class="xp-list" id="xp-grid"></div>
+    <div class="xp-list" id="xp-grid">{example}</div>
 
     <h2 class="xp-h2">How it works</h2>
     <div class="xp-how">
@@ -131,7 +186,7 @@ TPL = """<!DOCTYPE html>
       <h2>Get listed</h2>
       <p>One flat subscription. No commission — clients book your calendar and pay you directly, and you keep 100% of what you charge. Cancel anytime.</p>
       <div class="xp-plans">
-        <div class="xp-plan"><h3>Monthly listing</h3><p class="pr">{price}<small> / month</small></p><p class="was">{planline}</p><span class="xp-found" id="xp-found" hidden></span></div>
+        <div class="xp-plan"><h3>Monthly listing</h3><p class="pr">{price}<small> / month</small></p><p class="xp-trial">First month free to try — cancel during the trial and pay nothing.</p><p class="was">{planline}</p><span class="xp-found" id="xp-found" hidden></span></div>
         <div class="xp-plan"><h3>What we need from you</h3><ul style="margin:8px 0 0;padding-left:18px;color:#dfe4ff;line-height:1.7;font-size:.92rem">{need}</ul></div>
       </div>
       <form class="xp-form" id="xp-form" novalidate>
@@ -162,7 +217,7 @@ TPL = """<!DOCTYPE html>
 
   <script src="script.js?v=88"></script>
   {countries}
-  <script src="experts.js?v=2"></script>
+  <script src="experts.js?v=3"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/track.js?v=3" defer></script>
 </body>
@@ -171,6 +226,7 @@ TPL = """<!DOCTYPE html>
 
 for kind, p in PAGES.items():
     html = TPL.format(kind=kind, style=style, topbar=topbar, footer=footer, countries=countries,
-                      other_href=p["other"][0], other_text=p["other"][1], **{k: v for k, v in p.items() if k != "other"})
+                      other_href=p["other"][0], other_text=p["other"][1],
+                      **{k: (v.replace("{CHECK}", CHECK) if k == "example" else v) for k, v in p.items() if k != "other"})
     open(os.path.join(ROOT, p["file"]), "w", encoding="utf-8").write(html)
     print("wrote", p["file"], len(html))

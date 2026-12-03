@@ -29,7 +29,7 @@
     const slots = d.slots || 5, left = slots - ((d.founding || {})[PK] || 0);
     const price = d.prices && d.prices[PK] ? d.prices[PK].f : 0;
     const b = $("#xp-found");
-    if (b && left > 0 && price) { b.textContent = `Founding price: $${price}/month locked for good — ${left} of ${slots} spots left`; b.hidden = false; }
+    if (b && left > 0 && price) { b.textContent = `Founding offer: first month free, then $${price}/month locked for good — ${left} of ${slots} spots left`; b.hidden = false; }
   }).catch(() => {});
 
   document.addEventListener("click", (e) => {
@@ -89,7 +89,7 @@
       if (d.status === "live") return stSay("Your profile is live. Thank you!", true);
       if (d.status === "approved") {
         if (d.subscribe) {
-          stSay("You are verified and approved!" + (d.founding ? " You got a founding spot: $" + d.price + "/month locked for good." : " Your plan is $" + d.price + "/month.") + " Start your subscription below — your profile goes live right after.", true);
+          stSay("You are verified and approved!" + (d.founding ? " You got a founding spot: first month free, then $" + d.price + "/month locked for good." : " Your plan: first month free, then $" + d.price + "/month.") + " Start your subscription below — you won't be charged during the free month — and your profile goes live right after.", true);
           stSub.href = d.subscribe; stSub.hidden = false;
         } else stSay("You are verified and approved! The subscription link is being set up — check back here within a day.", true);
       }
