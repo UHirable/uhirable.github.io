@@ -153,6 +153,7 @@ const PAGES = [
   ["Looking for a job in the UAE on a visit visa (The 60 to 120 day jobseeker visa, what is not allowed, and live jobs)", "uae-jobseeker-visa-jobs.html"],
   ["Fresh graduate jobs in the UAE (The work permit, who pays, the 6 month probation limit, and live jobs)", "fresh-graduate-jobs-uae.html"],
   ["Jobs with visa sponsorship in the UAE (Live adverts that say the employer sponsors the visa; the employer pays for the visa and recruitment fees are illegal)", "uae-visa-sponsorship-jobs.html"],
+  ["Talk to an expert: licensed immigration consultants with the license checked on the official register, and 1:1 calls with verified people living in the destination country (paid advice from the expert directly; you never pay for a job or a visa)", "experts.html"],
   ["Jobs for international students in the UK (Hours you can work in term time and holidays, and live part-time jobs)", "jobs-for-international-students-uk.html"],
   ["Graduate visa jobs in the UK (18 months from 2027, what you can work as, and finding a sponsor in time)", "graduate-visa-jobs-uk.html"],
   ["Jobs for international students in Canada (The 24 hours a week rule, scheduled breaks, the SIN, and live part-time jobs)", "jobs-for-international-students-canada.html"],

@@ -95,7 +95,8 @@
     nl: ["uk-visa-sponsors.html", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
     ae: ["visa-sponsorship-jobs.html", "Visa sponsorship in other countries", "UK, US, Australia, New Zealand and more."] };
   const o = OTHER[cc] || BASE[cc];
-  const links = [o, ["cv-templates.html", "Free CV templates", "A clear CV that employers abroad can read fast."],
+  const links = [o, ["experts.html", "Talk to a verified visa expert", "Licensed consultants and people living there. Paid advice — never pay for a job or a visa."],
+    ["cv-templates.html", "Free CV templates", "A clear CV that employers abroad can read fast."],
     ["open-to-work.html#join", "Let employers find you", "Add your profile to Open to Work. It's free."]];
   const next = document.createElement("section"); next.className = "vj-next"; next.setAttribute("aria-label", "Your next step");
   next.innerHTML = `<h2>Your next step</h2><div class="vj-g">${links.map(([h, t, s]) => `<a href="${h}"><b>${esc(t)} →</b><span>${esc(s)}</span></a>`).join("")}</div>`;

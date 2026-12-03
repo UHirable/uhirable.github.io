@@ -1,0 +1,205 @@
+// Experts: paid advice from verified people. Two kinds of expert pay U Hirable a monthly
+// subscription to be listed; clients book and pay the expert directly. U Hirable holds no money.
+//   kind "consultant" -> licensed immigration consultants (license checked on the official register)
+//   kind "local"      -> people living in the destination country who take 1:1 calls
+//
+//   GET  /api/experts         -> live expert cards + how many founding slots are used
+//   POST /api/experts         -> an expert sends the join form (checked by Turnstile); saved as "pending"
+//   POST /api/experts/status  -> { email } -> where the application stands; when approved, the subscribe link
+//   POST /api/experts/admin   -> review page: list, approve, reject, live, delete, setplans (admin password)
+//
+// Statuses: pending (sent) -> approved (verified; waiting for the subscription) -> live (subscribed, shown on the page).
+// The first FOUNDING_SLOTS approved experts of each kind get the founding price for good; assigned at approval.
+// The PayPal subscribe links live in the meta table (keys pp_cons_f, pp_cons_r, pp_local_f, pp_local_r),
+// so they can be set or changed without a deploy. Secrets reused from Open to Work:
+// TURNSTILE_SECRET, TALENT_ADMIN_PASSWORD, TALENT_NOTIFY_EMAIL (+ the MAIL binding).
+
+import { EmailMessage } from "cloudflare:email";
+
+const FOUNDING_SLOTS = 5;
+const PRICES = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } };
+const PLAN_KEYS = { consultant: { f: "pp_cons_f", r: "pp_cons_r" }, local: { f: "pp_local_f", r: "pp_local_r" } };
+const BODIES = ["CICC (Canada)", "OISC/IAA (UK)", "MARA (Australia)", "IAA (New Zealand)", "US attorney / DOJ accredited", "Other official register"];
+const MAX_PENDING = 200;
+
+const json = (body, status = 200, headers = {}) =>
+  new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...headers } });
+
+const line = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f\u007f<>]/g, " ").replace(/\s+/g, " ").trim().slice(0, max);
+const text = (v, max) => String(v == null ? "" : v).replace(/\r/g, "").replace(/[\u0000-\u0009\u000b-\u001f\u007f<>]/g, " ").replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim().slice(0, max);
+const whole = (v, hi) => { const n = Number(String(v).trim()); return Number.isInteger(n) && n >= 0 && n <= hi ? n : NaN; };
+const okUrl = (v) => /^https:\/\/[^\s<>"']{6,300}$/i.test(String(v || "").trim());
+
+// What the public page gets for one card. The email stays in the database.
+const card = (r) => ({ id: r.id, kind: r.kind, name: r.name, countries: r.countries, cc: r.cc, role: r.role,
+  license: r.kind === "consultant" ? (r.license_body || "") + (r.license_no ? " · " + r.license_no : "") : "",
+  linkedin: r.linkedin || "", years: r.years, languages: r.languages, price: r.price, booking: r.booking_url,
+  bio: r.bio, founding: r.founding === 1, since: (r.decided_at || r.created_at).slice(0, 10) });
+
+// Reads and checks the join form. Returns { row } or { error }.
+function readForm(b) {
+  const kind = b.kind === "consultant" || b.kind === "local" ? b.kind : "";
+  const name = line(b.name, 60), email = line(b.email, 120).toLowerCase(), countries = line(b.countries, 120);
+  const cc = String(b.cc || "").toLowerCase(), role = line(b.role, 90), languages = line(b.languages, 120);
+  const licenseNo = line(b.licenseNo, 40), licenseBody = line(b.licenseBody, 60);
+  const linkedin = String(b.linkedin || "").trim().slice(0, 200), booking = String(b.booking || "").trim().slice(0, 300);
+  const years = whole(b.years, 60), price = whole(b.price, 2000), bio = text(b.bio, 700);
+  if (!kind) return { error: "Choose which kind of expert you are." };
+  if (name.length < 2) return { error: "Enter your name." };
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return { error: "Enter your email address." };
+  if (countries.length < 2) return { error: kind === "consultant" ? "Enter the countries you advise on." : "Enter your city and country." };
+  if (!/^[a-z]{2}$/.test(cc)) return { error: "Choose the main country." };
+  if (kind === "consultant") {
+    if (!BODIES.includes(licenseBody)) return { error: "Choose your licensing body." };
+    if (licenseNo.length < 3) return { error: "Enter your license or registration number. It is checked on the official register." };
+  } else {
+    if (role.length < 2) return { error: "Enter what you do there (your job or role)." };
+    if (!/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\/[^\s/?#]{2,100}\/?$/i.test(linkedin)) return { error: "Enter your LinkedIn profile link, like https://www.linkedin.com/in/your-name" };
+  }
+  if (Number.isNaN(years)) return { error: "Enter your years of experience" + (kind === "local" ? " living there" : "") + " as a number." };
+  if (languages.length < 2) return { error: "Enter the languages you speak." };
+  if (Number.isNaN(price) || price < 5) return { error: "Enter your price per session in US dollars (at least 5)." };
+  if (!okUrl(booking)) return { error: "Enter your booking link (https://...), such as a Calendly or Cal.com page where clients book and pay you." };
+  if (bio.length < 80) return { error: "Write at least 80 characters about who you help and how a session works." };
+  if (/(https?:\/\/|www\.)/i.test(bio)) return { error: "Links are not allowed in the bio. Your booking link has its own field." };
+  if (b.consent !== true) return { error: "Tick the consent box to continue." };
+  return { row: { kind, name, email, countries, cc, role, licenseNo, licenseBody, linkedin: linkedin.replace(/\/$/, ""), years, languages, price, booking, bio } };
+}
+
+async function human(env, token, ip) {
+  const body = new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: String(token || "") });
+  if (ip) body.set("remoteip", ip);
+  const r = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body });
+  const d = await r.json().catch(() => ({}));
+  return d.success === true;
+}
+
+// Tells the owner that an expert application is waiting. A failure here never blocks the form.
+async function notify(env, r) {
+  const note = (v) => env.DB.prepare("INSERT INTO meta (k, v) VALUES ('last_notify_expert', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(new Date().toISOString() + " " + v).run().catch(() => {});
+  if (!env.MAIL || !env.TALENT_NOTIFY_EMAIL) return note("skipped: " + (!env.MAIL ? "no MAIL binding" : "no TALENT_NOTIFY_EMAIL"));
+  const from = "talent@uhirable.com", to = env.TALENT_NOTIFY_EMAIL;
+  const subject = "New expert application: " + r.name + " (" + (r.kind === "consultant" ? "Immigration consultant" : "Living there") + ")";
+  const body = ["A new expert application is waiting for your review.", "", "Kind: " + (r.kind === "consultant" ? "Licensed immigration consultant" : "Someone living there"),
+    "Name: " + r.name, "Email: " + r.email, "Countries: " + r.countries,
+    r.kind === "consultant" ? "License: " + r.licenseBody + " " + r.licenseNo : "Role there: " + r.role,
+    r.linkedin ? "LinkedIn: " + r.linkedin : "", "Experience: " + r.years + " years", "Languages: " + r.languages,
+    "Price: $" + r.price + " per session", "Booking: " + r.booking, "", "Bio:", r.bio, "",
+    "Review it here: https://uhirable.com/experts-admin.html"].filter((l) => l !== "").join("\n");
+  try { await env.MAIL.send({ from, to, subject, text: body }); await note("sent"); }
+  catch (e) {
+    try {
+      const b64 = btoa(String.fromCharCode(...new TextEncoder().encode(body))).replace(/(.{76})/g, "$1\r\n");
+      const raw = ["From: U Hirable <" + from + ">", "To: " + to, "Subject: " + subject.replace(/[^\x20-\x7e]/g, "?"), "Message-ID: <" + crypto.randomUUID() + "@uhirable.com>", "Date: " + new Date().toUTCString(),
+        "MIME-Version: 1.0", "Content-Type: text/plain; charset=utf-8", "Content-Transfer-Encoding: base64", "", b64].join("\r\n");
+      await env.MAIL.send(new EmailMessage(from, to, raw));
+      await note("sent (raw message)");
+    } catch (x) { await note("failed: " + String((e && e.message) || e).slice(0, 200)); }
+  }
+}
+
+async function same(a, b) {
+  const enc = new TextEncoder();
+  const [x, y] = await Promise.all([crypto.subtle.digest("SHA-256", enc.encode(a)), crypto.subtle.digest("SHA-256", enc.encode(b))]);
+  const p = new Uint8Array(x), q = new Uint8Array(y);
+  let diff = 0;
+  for (let i = 0; i < p.length; i++) diff |= p[i] ^ q[i];
+  return diff === 0;
+}
+
+// Founding slots used for one kind: approved or live experts that hold one.
+const foundingUsed = (env, kind) =>
+  env.DB.prepare("SELECT COUNT(*) AS n FROM experts WHERE kind = ? AND founding = 1 AND status IN ('approved','live')").bind(kind).first().then((r) => (r ? r.n : 0));
+
+// The PayPal subscribe link for one expert, from the meta table. Null when not set yet.
+async function planUrl(env, kind, founding) {
+  const k = PLAN_KEYS[kind][founding ? "f" : "r"];
+  const row = await env.DB.prepare("SELECT v FROM meta WHERE k = ?").bind(k).first();
+  return row && okUrl(row.v) ? row.v : null;
+}
+
+export async function expertsApi(request, env, url, ctx) {
+  const path = url.pathname.replace(/\/+$/, "");
+  if (!env.DB) return json({ error: "Not set up yet." }, 503);
+  await env.DB.prepare(`CREATE TABLE IF NOT EXISTS experts (
+    id TEXT PRIMARY KEY, created_at TEXT NOT NULL, status TEXT NOT NULL, kind TEXT NOT NULL,
+    name TEXT NOT NULL, email TEXT NOT NULL, countries TEXT NOT NULL, cc TEXT, role TEXT,
+    license_no TEXT, license_body TEXT, linkedin TEXT, years INTEGER, languages TEXT, price INTEGER,
+    booking_url TEXT NOT NULL, bio TEXT NOT NULL, founding INTEGER DEFAULT 0, decided_at TEXT, consent_at TEXT)`).run();
+
+  if (path === "/api/experts" && request.method === "GET") {
+    const { results } = await env.DB.prepare("SELECT * FROM experts WHERE status = 'live' ORDER BY founding DESC, decided_at ASC LIMIT 200").all();
+    const founding = { consultant: await foundingUsed(env, "consultant"), local: await foundingUsed(env, "local") };
+    return json({ experts: results.map(card), founding, slots: FOUNDING_SLOTS, prices: PRICES }, 200, { "cache-control": "public, max-age=60" });
+  }
+
+  if (request.method !== "POST") return json({ error: "Not found." }, 404);
+  const origin = request.headers.get("origin");
+  if (origin && new URL(origin).host !== url.host) return json({ error: "Not allowed." }, 403);
+  const b = await request.json().catch(() => null);
+  if (!b || typeof b !== "object") return json({ error: "Bad request." }, 400);
+
+  if (path === "/api/experts") {
+    if (!env.TURNSTILE_SECRET) return json({ error: "The form is not open yet. Please try again later." }, 503);
+    if (b.website) return json({ ok: true }); // hidden field only robots fill in
+    const f = readForm(b);
+    if (f.error) return json({ error: f.error }, 400);
+    if (!(await human(env, b.token, request.headers.get("cf-connecting-ip")))) return json({ error: "The robot check did not pass. Please try it again." }, 400);
+    const waiting = await env.DB.prepare("SELECT COUNT(*) AS n FROM experts WHERE status = 'pending'").first();
+    if (waiting && waiting.n >= MAX_PENDING) return json({ error: "We are reviewing many applications right now. Please try again tomorrow." }, 429);
+    const dup = await env.DB.prepare("SELECT id FROM experts WHERE lower(email) = ? AND status != 'rejected'").bind(f.row.email).first();
+    if (dup) return json({ error: "An application with this email has already been sent. Check your status below on this page." }, 409);
+    const r = f.row, now = new Date().toISOString();
+    await env.DB.prepare(`INSERT INTO experts (id, created_at, status, kind, name, email, countries, cc, role, license_no, license_body, linkedin, years, languages, price, booking_url, bio, consent_at)
+      VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
+      .bind(crypto.randomUUID(), now, r.kind, r.name, r.email, r.countries, r.cc, r.role, r.licenseNo, r.licenseBody, r.linkedin, r.years, r.languages, r.price, r.booking, r.bio, now).run();
+    if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, r)); else await notify(env, r);
+    return json({ ok: true });
+  }
+
+  if (path === "/api/experts/status") {
+    const email = line(b.email, 120).toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json({ error: "Enter the email you applied with." }, 400);
+    const r = await env.DB.prepare("SELECT * FROM experts WHERE lower(email) = ? ORDER BY created_at DESC LIMIT 1").bind(email).first();
+    if (!r) return json({ status: "none" });
+    if (r.status === "pending") return json({ status: "pending" });
+    if (r.status === "rejected") return json({ status: "rejected" });
+    if (r.status === "live") return json({ status: "live", founding: r.founding === 1 });
+    const price = PRICES[r.kind][r.founding === 1 ? "f" : "r"];
+    const subscribe = await planUrl(env, r.kind, r.founding === 1);
+    return json({ status: "approved", founding: r.founding === 1, price, subscribe });
+  }
+
+  if (path === "/api/experts/admin") {
+    if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
+    if (!(await same(String(b.password || ""), env.TALENT_ADMIN_PASSWORD))) {
+      await new Promise((ok) => setTimeout(ok, 800));
+      return json({ error: "Wrong password." }, 401);
+    }
+    const id = String(b.id || ""), now = new Date().toISOString();
+    if (b.action === "approve") {
+      const r = await env.DB.prepare("SELECT kind FROM experts WHERE id = ?").bind(id).first();
+      const founding = r && (await foundingUsed(env, r.kind)) < FOUNDING_SLOTS ? 1 : 0;
+      await env.DB.prepare("UPDATE experts SET status = 'approved', founding = ?, decided_at = ? WHERE id = ?").bind(founding, now, id).run();
+    } else if (b.action === "live") await env.DB.prepare("UPDATE experts SET status = 'live', decided_at = ? WHERE id = ?").bind(now, id).run();
+    else if (b.action === "reject") await env.DB.prepare("UPDATE experts SET status = 'rejected', founding = 0, decided_at = ? WHERE id = ?").bind(now, id).run();
+    else if (b.action === "delete") await env.DB.prepare("DELETE FROM experts WHERE id = ?").bind(id).run();
+    else if (b.action === "setplans") {
+      for (const kind of ["consultant", "local"]) for (const t of ["f", "r"]) {
+        const v = String((b.plans || {})[PLAN_KEYS[kind][t]] || "").trim();
+        if (okUrl(v)) await env.DB.prepare("INSERT INTO meta (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(PLAN_KEYS[kind][t], v).run();
+      }
+    } else if (b.action !== "list") return json({ error: "Unknown action." }, 400);
+    const { results } = await env.DB.prepare("SELECT * FROM experts ORDER BY created_at DESC LIMIT 1000").all();
+    const plans = {};
+    for (const kind of ["consultant", "local"]) for (const t of ["f", "r"]) {
+      const k = PLAN_KEYS[kind][t];
+      const row = await env.DB.prepare("SELECT v FROM meta WHERE k = ?").bind(k).first();
+      plans[k] = row ? row.v : "";
+    }
+    return json({ experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, created: r.created_at.slice(0, 10) })), plans,
+      founding: { consultant: await foundingUsed(env, "consultant"), local: await foundingUsed(env, "local") } });
+  }
+
+  return json({ error: "Not found." }, 404);
+}

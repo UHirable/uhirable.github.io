@@ -21,6 +21,7 @@ import { applyApi } from "./apply.js";
 import { jobPostApi, jobPostPage, jobPostSitemap } from "./jobpost.js";
 import { liloApi, mcpApi } from "./lilo.js";
 import { siteStatsApi } from "./sitestats.js";
+import { expertsApi } from "./experts.js";
 
 // Same address as the request, with another path and no query string.
 function at(url, path) {
@@ -115,6 +116,10 @@ export default {
 
     if (path.startsWith("/api/site/")) {
       return siteStatsApi(request, env, url, ctx);
+    }
+    if (path === "/api/experts" || path.startsWith("/api/experts/")) {
+      try { return await expertsApi(request, env, url, ctx); }
+      catch (e) { return new Response(JSON.stringify({ error: "Something went wrong. Please try again." }), { status: 500, headers: { "content-type": "application/json" } }); }
     }
     if (path === "/api/jobpost" || path.startsWith("/api/jobpost/")) {
       try { return await jobPostApi(request, env, url, ctx); }

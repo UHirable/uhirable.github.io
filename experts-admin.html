@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Experts review | U Hirable</title>
+  <link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6ff;color:#0d1240}
+    .wrap{max-width:900px;margin:0 auto;padding:22px 16px 60px}
+    h1{font-size:1.4rem;margin:0 0 14px}
+    .box{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:18px;margin:0 0 14px}
+    input[type=password],input[type=url]{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;margin:4px 0 10px}
+    button{font:inherit;font-weight:700;border:0;border-radius:12px;height:42px;padding:0 16px;cursor:pointer}
+    .p{background:#0112ff;color:#fff}.g{background:#e6f7ee;color:#0b5c36}.r{background:#fcebeb;color:#791f1f}.q{background:#eef0ff;color:#0112ff}.gold{background:#ffc93c;color:#0d1240}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.tabs button.on{background:#0d1240;color:#fff}
+    .row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:flex-start}
+    .n{font-weight:800;font-size:1.05rem;margin:0}.m{margin:2px 0;color:#5b6290;font-size:.9rem}
+    .s{white-space:pre-line;overflow-wrap:anywhere;line-height:1.55;margin:10px 0}
+    .st{font-size:.75rem;font-weight:800;padding:4px 10px;border-radius:999px}
+    .pending{background:#fff3cf;color:#6b4a00}.approved{background:#dbe4ff;color:#1b3a8f}.live{background:#e6f7ee;color:#0b5c36}.rejected{background:#fcebeb;color:#791f1f}
+    .fnd{background:#ffc93c;color:#0d1240;font-size:.72rem;font-weight:800;padding:3px 9px;border-radius:999px}
+    .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .plans h2{font-size:1.05rem;margin:0 0 8px}.plans label{font-size:.85rem;font-weight:700;color:#141a52}
+    #err{color:#791f1f;font-weight:700}
+    details.plans summary{cursor:pointer;font-weight:800}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Experts review</h1>
+  <div class="box" id="login">
+    <label for="pw"><b>Review password</b></label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <button class="p" id="go">Open</button>
+    <p id="err" hidden></p>
+  </div>
+  <div id="app" hidden>
+    <details class="box plans" id="plansbox">
+      <summary>PayPal subscription plan links <span id="planstate" class="m"></span></summary>
+      <p class="m">The subscribe link each approved expert sees on the status check. Founding = the locked price for the first 5 of each kind.</p>
+      <label>Consultant — founding ($19/mo)</label><input type="url" id="pp_cons_f" placeholder="https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=...">
+      <label>Consultant — regular ($25/mo)</label><input type="url" id="pp_cons_r">
+      <label>Living there — founding ($7/mo)</label><input type="url" id="pp_local_f">
+      <label>Living there — regular ($10/mo)</label><input type="url" id="pp_local_r">
+      <button class="gold" id="saveplans">Save plan links</button>
+    </details>
+    <div class="m" id="found"></div>
+    <div class="tabs" id="tabs"></div>
+    <div id="rows"></div>
+  </div>
+</div>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  let pw = "", all = [], plans = {}, founding = {}, tab = "pending";
+  const call = async (action, id, extra) => {
+    const r = await fetch("/api/experts/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id, ...(extra || {}) }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || "Something went wrong.");
+    all = d.experts || []; plans = d.plans || {}; founding = d.founding || {}; draw();
+  };
+  const draw = () => {
+    const n = (s) => all.filter((t) => t.status === s).length;
+    $("#tabs").innerHTML = [["pending", "Waiting"], ["approved", "Approved, unpaid"], ["live", "Live"], ["rejected", "Rejected"]].map(([k, l]) => `<button class="q ${tab === k ? "on" : ""}" data-tab="${k}">${l} (${n(k)})</button>`).join("");
+    $("#found").textContent = "Founding slots used: consultants " + (founding.consultant || 0) + "/5 · living there " + (founding.local || 0) + "/5";
+    ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].forEach((k) => { if (document.activeElement !== $("#" + k)) $("#" + k).value = plans[k] || ""; });
+    $("#planstate").textContent = ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].every((k) => plans[k]) ? "— all set" : "— NOT set yet";
+    const rows = all.filter((t) => t.status === tab);
+    $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div>
+      <p class="n">${esc(t.name)} ${t.founding ? '<span class="fnd">FOUNDING</span>' : ""}</p>
+      <p class="m">${t.kind === "consultant" ? "Licensed immigration consultant" : "Living there"} · ${esc(t.countries)} · ${t.years} yrs · ${esc(t.languages)}</p>
+      ${t.kind === "consultant" ? `<p class="m"><b>License: ${esc(t.license)}</b> — check it on the official register before approving.</p>` : `<p class="m">Role: ${esc(t.role)}</p>`}
+      ${t.linkedin ? `<p class="m"><a href="${esc(t.linkedin)}" target="_blank" rel="noopener">${esc(t.linkedin)}</a></p>` : ""}
+      <p class="m">Email: ${esc(t.email)} · $${t.price}/session · <a href="${esc(t.booking)}" target="_blank" rel="noopener">booking link</a></p>
+      </div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
+      <p class="s">${esc(t.bio)}</p><div class="acts">
+      ${t.status === "pending" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve (verified)</button>` : ""}
+      ${t.status === "approved" ? `<button class="g" data-act="live" data-id="${esc(t.id)}">Mark paid → live</button>` : ""}
+      ${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "live" ? "Take down" : "Reject"}</button>` : ""}
+      <button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
+  };
+  const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
+    try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
+    catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
+  $("#go").addEventListener("click", open);
+  $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  $("#saveplans").addEventListener("click", async () => {
+    const p = {}; ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].forEach((k) => { p[k] = $("#" + k).value.trim(); });
+    try { await call("setplans", "", { plans: p }); $("#saveplans").textContent = "Saved"; setTimeout(() => { $("#saveplans").textContent = "Save plan links"; }, 1500); }
+    catch (e) { alert(e.message); }
+  });
+  document.addEventListener("click", async (e) => {
+    const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; return draw(); }
+    const a = e.target.closest("[data-act]"); if (!a) return;
+    if (a.dataset.act === "delete" && a.dataset.sure !== "1") { a.dataset.sure = "1"; a.textContent = "Press again to delete"; return; }
+    a.disabled = true;
+    try { await call(a.dataset.act, a.dataset.id); } catch (x) { a.disabled = false; a.textContent = x.message; }
+  });
+})();
+</script>
+<script src="/track.js?v=3" defer></script>
+</body>
+</html>
