@@ -24,9 +24,19 @@ EXTRA_CSS = """/*xp-v3*/
 .xp-card.ex{border:2px dashed #aab1e8;box-shadow:none;position:relative;margin-top:12px}
 .xp-exlab{position:absolute;top:-12px;left:14px;background:#ffc93c;color:#0d1240;font-size:.7rem;font-weight:800;padding:3px 10px;border-radius:999px;letter-spacing:.4px;text-transform:uppercase}
 .xp-card.ex .xp-book{pointer-events:none;opacity:.55}
+.xp-disc{background:#f3f5ff;border:1px solid #dde1ff;border-radius:16px;padding:16px 18px;margin:28px 0 0;color:#4a5180;font-size:.88rem;line-height:1.65}
+.xp-disc b{color:#0d1240}
+.xp-form small a,.xp-plan a{color:#ffc93c;font-weight:800}
 .xp-trial{margin:8px 0 0;font-weight:800;color:#6fe3a5;font-size:.92rem;line-height:1.5}
 """
 if "/*xp-v3*/" not in style: style += EXTRA_CSS
+EXTRA_CSS4 = """/*xp-v4*/
+.xp-disc{background:#f3f5ff;border:1px solid #dde1ff;border-radius:16px;padding:16px 18px;margin:28px 0 0;color:#4a5180;font-size:.88rem;line-height:1.65}
+.xp-disc b{color:#0d1240}
+.xp-form small a{color:#2a40ff;font-weight:800}
+.xp-plan a{color:#ffc93c;font-weight:800}
+"""
+if "/*xp-v4*/" not in style: style += EXTRA_CSS4
 
 CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>'
 
@@ -61,7 +71,7 @@ PAGES = {
         <p class="xp-bio">Express Entry, study permits and family sponsorship. In a session we review your eligibility, pick the right route and list exactly what to prepare.</p>
         <p class="xp-price">$120 <small>per session &middot; paid to them directly</small></p>
         <span class="xp-book">Book a session</span></article>""",
-    need="""<li>Your name and email</li><li>The countries you advise on</li><li>Your licensing body and license number — we check it on the official register</li><li>Years of experience, languages, and your price per session</li><li>Your booking link (Calendly / Cal.com) — clients book and pay you there</li><li>A short bio: who you help and what a session covers</li>""",
+    need="""<li>Your name and email</li><li>The countries you advise on</li><li>Your licensing body and license number — we check it on the official register</li><li>Years of experience, languages, and your price per session</li><li>Your booking link (Calendly or <a href="https://refer.cal.com/amel-moussa-tqcyvi-laz2" target="_blank" rel="sponsored noopener">Cal.com (get 20% off)</a>) — clients book and pay you there</li><li>A short bio: who you help and what a session covers</li>""",
     form="""<label>Full name<input type="text" name="name" maxlength="60" autocomplete="name" required></label>
         <label>Email <small>Private — for your application status only.</small><input type="email" name="email" maxlength="120" autocomplete="email" required></label>
         <label>Countries you advise on<input type="text" name="countries" maxlength="120" placeholder="Canada, UK" required></label>
@@ -71,11 +81,12 @@ PAGES = {
         <label>Years of experience<input type="number" name="years" min="0" max="60" inputmode="numeric" required></label>
         <label>Languages you speak<input type="text" name="languages" maxlength="120" placeholder="English, Arabic" required></label>
         <label>Price per session (USD)<input type="number" name="price" min="5" max="2000" inputmode="numeric" placeholder="100" required></label>
-        <label>Your booking link<input type="url" name="booking" maxlength="300" placeholder="https://calendly.com/your-name/session" required></label>""",
+        <label>Your booking link <small>From Calendly or <a href="https://refer.cal.com/amel-moussa-tqcyvi-laz2" target="_blank" rel="sponsored noopener">Cal.com (get 20% off)</a> — no booking page yet? Both have a free plan.</small><input type="url" name="booking" maxlength="300" placeholder="https://cal.com/your-name/session" required></label>""",
     faq="""<details><summary>Am I paying for a job or a visa?</summary><p>No, never. You pay for the consultant's time and advice only. Only governments issue visas.</p></details>
       <details><summary>How are consultants verified?</summary><p>Each one gives a license number and U Hirable checks it on the official public register (CICC, OISC/IAA, MARA and others) before the profile appears. No match, no profile.</p></details>
       <details><summary>How do I book and pay?</summary><p>On the consultant's own booking link, directly. U Hirable holds no money and takes no commission from your session.</p></details>
       <details><summary>What if a session goes badly?</summary><p>Email hello@uhirable.com — every complaint is reviewed and a profile can be taken down.</p></details>""",
+    disc_check="Licenses are checked on the official register when a consultant joins and can change later.",
     other=("ask-someone-living-there.html", "Want life advice instead? Ask someone living there →"),
     ldfaq='[{"@type":"Question","name":"Am I paying for a job or a visa?","acceptedAnswer":{"@type":"Answer","text":"No, never. You pay for the consultant\\u2019s time and advice only. Only governments issue visas, and anyone selling one is a scam."}},{"@type":"Question","name":"How are consultants verified?","acceptedAnswer":{"@type":"Answer","text":"Each consultant gives a license number and U Hirable checks it on the official public register (CICC for Canada, OISC/IAA for the UK, MARA for Australia and others) before the profile appears."}},{"@type":"Question","name":"How do I book and pay?","acceptedAnswer":{"@type":"Answer","text":"On the consultant\\u2019s own booking link, directly. U Hirable never holds your money and takes no commission from your session."}}]'),
   "local": dict(
@@ -108,7 +119,7 @@ PAGES = {
         <p class="xp-bio">Moved from Cairo in 2022. I can tell you what rent and groceries really cost, how I found my job, and what I wish I knew before the flight.</p>
         <p class="xp-price">$25 <small>per call &middot; paid to them directly</small></p>
         <span class="xp-book">Book a session</span></article>""",
-    need="""<li>Your name and email</li><li>Your city and country, and what you do there</li><li>Your LinkedIn profile — it must show real work in that country</li><li>Years living there, languages, and your price per call</li><li>Your booking link (Calendly / Cal.com) — clients book and pay you there</li><li>A short bio: what you can help with</li>""",
+    need="""<li>Your name and email</li><li>Your city and country, and what you do there</li><li>Your LinkedIn profile — it must show real work in that country</li><li>Years living there, languages, and your price per call</li><li>Your booking link (Calendly or <a href="https://refer.cal.com/amel-moussa-tqcyvi-laz2" target="_blank" rel="sponsored noopener">Cal.com (get 20% off)</a>) — clients book and pay you there</li><li>A short bio: what you can help with</li>""",
     form="""<label>Full name<input type="text" name="name" maxlength="60" autocomplete="name" required></label>
         <label>Email <small>Private — for your application status only.</small><input type="email" name="email" maxlength="120" autocomplete="email" required></label>
         <label>Your city and country<input type="text" name="countries" maxlength="120" placeholder="Toronto, Canada" required></label>
@@ -118,11 +129,12 @@ PAGES = {
         <label>Years living there<input type="number" name="years" min="0" max="60" inputmode="numeric" required></label>
         <label>Languages you speak<input type="text" name="languages" maxlength="120" placeholder="English, Arabic" required></label>
         <label>Price per call (USD)<input type="number" name="price" min="5" max="2000" inputmode="numeric" placeholder="25" required></label>
-        <label>Your booking link<input type="url" name="booking" maxlength="300" placeholder="https://calendly.com/your-name/call" required></label>""",
+        <label>Your booking link <small>From Calendly or <a href="https://refer.cal.com/amel-moussa-tqcyvi-laz2" target="_blank" rel="sponsored noopener">Cal.com (get 20% off)</a> — no booking page yet? Both have a free plan.</small><input type="url" name="booking" maxlength="300" placeholder="https://cal.com/your-name/call" required></label>""",
     faq="""<details><summary>Is this legal or immigration advice?</summary><p>No — it's life advice from a real person living there. For visa rules, see our <a href="immigration-experts.html">licensed immigration consultants</a>.</p></details>
       <details><summary>How are people verified?</summary><p>Through their public LinkedIn history showing real work in that country, plus a short video call, before the profile appears.</p></details>
       <details><summary>How do I book and pay?</summary><p>On their own booking link, directly. U Hirable holds no money and takes no commission from your call.</p></details>
       <details><summary>What if a call goes badly?</summary><p>Email hello@uhirable.com — every complaint is reviewed and a profile can be taken down.</p></details>""",
+    disc_check="People are verified when they join; what they share is their own personal experience.",
     other=("immigration-experts.html", "Need visa rules instead? Talk to a licensed consultant →"),
     ldfaq='[{"@type":"Question","name":"Is this legal or immigration advice?","acceptedAnswer":{"@type":"Answer","text":"No. It is life advice from a verified person living in that country. For visa rules, U Hirable lists licensed immigration consultants separately."}},{"@type":"Question","name":"How are people verified?","acceptedAnswer":{"@type":"Answer","text":"Through their public LinkedIn history showing real work in that country, plus a short video call, before the profile appears."}},{"@type":"Question","name":"How do I book and pay?","acceptedAnswer":{"@type":"Answer","text":"On their own booking link, directly. U Hirable never holds your money and takes no commission."}}]'),
 }
@@ -209,6 +221,9 @@ TPL = """<!DOCTYPE html>
     <section class="xp-faq" aria-label="Questions and answers">
       <h2>Questions and answers</h2>
       {faq}
+    </section>
+    <section class="xp-disc" aria-label="Disclaimer">
+      <b>Disclaimer.</b> U Hirable is a directory only. We are not a party to any session, agreement or payment between you and the person you book, and we are not responsible for the advice given, its outcome, refunds or disputes. Listed people are independent — they do not work for or speak for U Hirable. {disc_check} Always confirm details yourself before you pay. Nothing on this page is legal or immigration advice from U Hirable.
     </section>
   </section>
   </main>

@@ -96,6 +96,11 @@
 .xp-exlab{position:absolute;top:-12px;left:14px;background:#ffc93c;color:#0d1240;font-size:.7rem;font-weight:800;padding:3px 10px;border-radius:999px;letter-spacing:.4px;text-transform:uppercase}
 .xp-card.ex .xp-book{pointer-events:none;opacity:.55}
 .xp-trial{margin:8px 0 0;font-weight:800;color:#6fe3a5;font-size:.92rem;line-height:1.5}
+/*xp-v4*/
+.xp-disc{background:#f3f5ff;border:1px solid #dde1ff;border-radius:16px;padding:16px 18px;margin:28px 0 0;color:#4a5180;font-size:.88rem;line-height:1.65}
+.xp-disc b{color:#0d1240}
+.xp-form small a{color:#2a40ff;font-weight:800}
+.xp-plan a{color:#ffc93c;font-weight:800}
 </style>
 </head>
 <body data-xp="consultant">
@@ -160,7 +165,7 @@
       <p>One flat subscription. No commission — clients book your calendar and pay you directly, and you keep 100% of what you charge. Cancel anytime.</p>
       <div class="xp-plans">
         <div class="xp-plan"><h3>Monthly listing</h3><p class="pr">$25<small> / month</small></p><p class="xp-trial">First month free to try — cancel during the trial and pay nothing.</p><p class="was">License checked on the official register before you go live.</p><span class="xp-found" id="xp-found" hidden></span></div>
-        <div class="xp-plan"><h3>What we need from you</h3><ul style="margin:8px 0 0;padding-left:18px;color:#dfe4ff;line-height:1.7;font-size:.92rem"><li>Your name and email</li><li>The countries you advise on</li><li>Your licensing body and license number — we check it on the official register</li><li>Years of experience, languages, and your price per session</li><li>Your booking link (Calendly / Cal.com) — clients book and pay you there</li><li>A short bio: who you help and what a session covers</li></ul></div>
+        <div class="xp-plan"><h3>What we need from you</h3><ul style="margin:8px 0 0;padding-left:18px;color:#dfe4ff;line-height:1.7;font-size:.92rem"><li>Your name and email</li><li>The countries you advise on</li><li>Your licensing body and license number — we check it on the official register</li><li>Years of experience, languages, and your price per session</li><li>Your booking link (Calendly or <a href="https://refer.cal.com/amel-moussa-tqcyvi-laz2" target="_blank" rel="sponsored noopener">Cal.com (get 20% off)</a>) — clients book and pay you there</li><li>A short bio: who you help and what a session covers</li></ul></div>
       </div>
       <form class="xp-form" id="xp-form" novalidate>
         <label>Full name<input type="text" name="name" maxlength="60" autocomplete="name" required></label>
@@ -172,7 +177,7 @@
         <label>Years of experience<input type="number" name="years" min="0" max="60" inputmode="numeric" required></label>
         <label>Languages you speak<input type="text" name="languages" maxlength="120" placeholder="English, Arabic" required></label>
         <label>Price per session (USD)<input type="number" name="price" min="5" max="2000" inputmode="numeric" placeholder="100" required></label>
-        <label>Your booking link<input type="url" name="booking" maxlength="300" placeholder="https://calendly.com/your-name/session" required></label>
+        <label>Your booking link <small>From Calendly or <a href="https://refer.cal.com/amel-moussa-tqcyvi-laz2" target="_blank" rel="sponsored noopener">Cal.com (get 20% off)</a> — no booking page yet? Both have a free plan.</small><input type="url" name="booking" maxlength="300" placeholder="https://cal.com/your-name/session" required></label>
         <label class="xp-full">About your sessions <small>Who you help and what a session covers. No links. <span id="xp-count">0 / 700</span></small><textarea name="bio" minlength="80" maxlength="700" id="xp-bio" required></textarea></label>
         <div class="xp-hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
         <label class="xp-full xp-consent"><input type="checkbox" name="consent" required><span>I agree that the details above (except my email) will be shown publicly on U Hirable, that my application is verified before my profile appears, and that listing costs a monthly subscription I can cancel anytime. U Hirable is a directory only: sessions and payments are between me and my clients, and I will never charge anyone for a job or a visa. I can ask for removal anytime at hello@uhirable.com.</span></label>
@@ -194,6 +199,9 @@
       <details><summary>How are consultants verified?</summary><p>Each one gives a license number and U Hirable checks it on the official public register (CICC, OISC/IAA, MARA and others) before the profile appears. No match, no profile.</p></details>
       <details><summary>How do I book and pay?</summary><p>On the consultant's own booking link, directly. U Hirable holds no money and takes no commission from your session.</p></details>
       <details><summary>What if a session goes badly?</summary><p>Email hello@uhirable.com — every complaint is reviewed and a profile can be taken down.</p></details>
+    </section>
+    <section class="xp-disc" aria-label="Disclaimer">
+      <b>Disclaimer.</b> U Hirable is a directory only. We are not a party to any session, agreement or payment between you and the person you book, and we are not responsible for the advice given, its outcome, refunds or disputes. Listed people are independent — they do not work for or speak for U Hirable. Licenses are checked on the official register when a consultant joins and can change later. Always confirm details yourself before you pay. Nothing on this page is legal or immigration advice from U Hirable.
     </section>
   </section>
   </main>
