@@ -29,7 +29,7 @@
     const slots = d.slots || 5, left = slots - ((d.founding || {})[PK] || 0);
     const price = d.prices && d.prices[PK] ? d.prices[PK].f : 0;
     const b = $("#xp-found");
-    if (b && left > 0 && price) { b.textContent = `Founding offer: first month free, then $${price}/month locked for good — ${left} of ${slots} spots left`; b.hidden = false; }
+    if (b && left > 0 && price) { b.textContent = `Founding offer for the first 5 to apply: first month free, then $${price}/month locked for good — ${left} of ${slots} spots left`; b.hidden = false; }
   }).catch(() => {});
 
   document.addEventListener("click", (e) => {

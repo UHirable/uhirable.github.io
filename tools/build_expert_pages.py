@@ -47,7 +47,7 @@ PAGES = {
       <h2>Are you a licensed consultant? The whole deal, upfront:</h2>
       <ul>
         <li><b>First month is free</b> for every consultant — try it, cancel during the trial, pay nothing.</li>
-        <li><b>The first 5 consultants lock $19/month for good</b> (after the free month). From number 6 on it's $25/month.</li>
+        <li><b>The first 5 consultants to apply lock $19/month for good</b> (after the free month). From applicant no. 6 it's $25/month.</li>
         <li><b>No commission, ever.</b> Clients book your calendar and pay you directly — you keep 100% of what you charge.</li>
         <li><b>Cancel anytime</b> — one click in PayPal.</li>
       </ul>
@@ -94,7 +94,7 @@ PAGES = {
       <h2>Living and working abroad? Earn from your experience — the whole deal, upfront:</h2>
       <ul>
         <li><b>First month is free</b> for everyone — try it, cancel during the trial, pay nothing.</li>
-        <li><b>The first 5 locals lock $7/month for good</b> (after the free month). From number 6 on it's $10/month.</li>
+        <li><b>The first 5 locals to apply lock $7/month for good</b> (after the free month). From applicant no. 6 it's $10/month.</li>
         <li><b>No commission, ever.</b> People book your calendar and pay you directly — you keep 100% of what you charge.</li>
         <li><b>Cancel anytime</b> — one click in PayPal.</li>
       </ul>
@@ -217,7 +217,7 @@ TPL = """<!DOCTYPE html>
 
   <script src="script.js?v=88"></script>
   {countries}
-  <script src="experts.js?v=3"></script>
+  <script src="experts.js?v=4"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/track.js?v=3" defer></script>
 </body>
