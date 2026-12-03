@@ -2,6 +2,7 @@
 # Bing asks for a URL only when its content really changed, so this workflow:
 # - On every push: sends pages that are new, or whose own content changed (text, title, description).
 #   A change only in the shared header, footer, menu, scripts, styles or file versions (?v=) does not count.
+#   Structured data (JSON-LD, such as JobPosting) counts as the page's own content.
 # - Sends the same URL at most once every 7 days (memory kept in the Actions cache).
 # - Sends at most 300 URLs per push.
 # - Manual run (Actions > IndexNow > Run workflow): sends every URL in sitemap.xml, ignoring the 7-day rule.
@@ -67,7 +68,7 @@ jobs:
               except subprocess.CalledProcessError:
                   return None
 
-          SHARED = [r"<header\b.*?</header>", r"<footer\b.*?</footer>", r"<nav\b.*?</nav>", r"<script\b.*?</script>", r"<link\b[^>]*>", r"<style\b.*?</style>", r"\?v=\d+"]
+          SHARED = [r"<header\b.*?</header>", r"<footer\b.*?</footer>", r"<nav\b.*?</nav>", r"<script\b(?![^>]*application/ld\+json).*?</script>", r"<link\b[^>]*>", r"<style\b.*?</style>", r"\?v=\d+"]
           def own_content(html):
               for p in SHARED:
                   html = re.sub(p, "", html, flags=re.S | re.I)
@@ -162,7 +163,7 @@ jobs:
           before, after = os.environ["BEFORE"], os.environ["AFTER"]
           if subprocess.run(["git", "cat-file", "-e", before + "^{commit}"]).returncode != 0:
               raise SystemExit(0)
-          SHARED = [r"<header\b.*?</header>", r"<footer\b.*?</footer>", r"<nav\b.*?</nav>", r"<script\b.*?</script>", r"<link\b[^>]*>", r"<style\b.*?</style>"]
+          SHARED = [r"<header\b.*?</header>", r"<footer\b.*?</footer>", r"<nav\b.*?</nav>", r"<script\b(?![^>]*application/ld\+json).*?</script>", r"<link\b[^>]*>", r"<style\b.*?</style>"]
           def own(html):
               for p in SHARED:
                   html = re.sub(p, "", html, flags=re.S | re.I)
