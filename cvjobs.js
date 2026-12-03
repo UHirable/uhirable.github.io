@@ -60,10 +60,10 @@
     if (jobs.length) {
       const n = Math.max(res.total, res.jobs.length);
       status.innerHTML = `<b>${n.toLocaleString()}${res.total ? "" : "+"}</b> live jobs${kw ? ` for <b>${esc(kw)}</b>` : ""} in ${esc(NAME[cc])}`;
-      all.hidden = false; all.textContent = "See all " + (kw ? kw + " " : "") + "jobs in " + NAME[cc] + " →";
+      all.hidden = false; all.style.display = ""; all.textContent = "See all " + (kw ? kw + " " : "") + "jobs in " + NAME[cc] + " →";
     } else {
       status.className = "js-bar empty"; status.innerHTML = `No live jobs${kw ? ` for <b>${esc(kw)}</b>` : ""} in ${esc(NAME[cc])} right now. Try a shorter job title or another country.`;
-      all.hidden = true; // the search form above already does this
+      all.hidden = true; all.style.display = "none"; // the search form above already does this
     }
     count((auto ? (D.page ? "guide-jobs/" + D.page + "/" : "cv-jobs/") : "cv-jobs-search/") + cc, (auto ? "CV page jobs " : "CV page job search ") + cc);
     if (D.cc) tell(!jobs.length, kw);

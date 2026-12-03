@@ -378,7 +378,7 @@ function addSimilarJobs(title, countries) {
   (async () => {
     if (!window.UHVisitor) await load("next-step.js?v=10");
     await load("wjfeed.js?v=7");
-    await load("cvjobs.js?v=14");
+    await load("cvjobs.js?v=15");
   })();
 }
 
