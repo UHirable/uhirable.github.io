@@ -360,19 +360,25 @@ function addSimilarJobs(title, countries) {
   // The block opens on the job's own country (the first one listed), not on the visitor's country.
   const CC = { "United States": "us", "United Kingdom": "uk", "Canada": "ca", "Germany": "de", "UAE": "ae", "United Arab Emirates": "ae", "Saudi Arabia": "sa", "Qatar": "qa", "Kuwait": "kw", "Bahrain": "bh", "Egypt": "eg", "India": "in", "Pakistan": "pk", "South Africa": "za", "Spain": "es", "Philippines": "ph", "Indonesia": "id", "Kenya": "ke", "France": "fr", "Netherlands": "nl", "Belgium": "be", "Portugal": "pt", "Brazil": "br", "Mexico": "mx", "Argentina": "ar", "Oman": "om", "Uganda": "ug", "Greece": "gr", "Nigeria": "ng", "Morocco": "ma" };
   const first = (countries || []).find((c) => CC[c]), jobCc = first ? CC[first] : "";
-  const kw = String(title || "").replace(/\([^)]*\)/g, " ").replace(/\b(senior|sr|lead|staff|principal|junior|jr|associate|head of)\b\.?/gi, " ")
-    .replace(/[^\p{L}\p{N}+# ]+/gu, " ").replace(/\s+/g, " ").trim().split(" ").slice(0, 3).join(" ");
+  // Job title only: drop "(…)", anything after " – " / " | " / ", ", and a trailing "in <place>" / "at <company>" / "for <…>",
+  // then seniority words, keep up to 3 words and start each with a capital (Production Operator in Russia -> Production Operator).
+  const kw = String(title || "").replace(/\([^)]*\)/g, " ").split(/\s[–—|-]\s|,\s|\s\/\s/)[0]
+    .replace(/\s+(in|at|for|from|with)\s+.*$/i, "")
+    .replace(/\b(senior|sr|lead|staff|principal|junior|jr|associate|head of)\b\.?/gi, " ")
+    .replace(/[^\p{L}\p{N}+# ]+/gu, " ").replace(/\s+/g, " ").trim().split(" ").slice(0, 3)
+    .filter((w, i, a) => !(i === a.length - 1 && /^(and|of|the|to)$/i.test(w)))
+    .map((w) => (w.length > 2 && w === w.toUpperCase() ? w : w.charAt(0).toUpperCase() + w.slice(1))).join(" ");
   const host = document.getElementById("job-body");
   const sec = document.createElement("section");
   sec.className = "page-body";
   sec.style.paddingTop = "0";
-  sec.innerHTML = '<div class="container"><section id="cv-jobs" aria-label="Similar live jobs" data-page="job" data-title="Similar live jobs" data-sub="' + (jobCc ? "Open now in the same country as this job." : "Open now in your country.") + ' Every card opens the original ad."' + (jobCc ? ' data-cc="' + jobCc + '"' : "") + ' data-q="' + kw.replace(/"/g, "") + '"></section></div>';
+  sec.innerHTML = '<div class="container"><section id="cv-jobs" aria-label="Similar jobs" data-page="job" data-title="Similar jobs" data-sub=""' + (jobCc ? ' data-cc="' + jobCc + '"' : "") + ' data-q="' + kw.replace(/"/g, "") + '"></section></div>';
   (host && host.closest("section") ? host.closest("section") : document.body).insertAdjacentElement("afterend", sec);
   const load = (src) => new Promise((ok) => { const e = document.createElement("script"); e.src = src; e.onload = e.onerror = ok; document.body.appendChild(e); });
   (async () => {
     if (!window.UHVisitor) await load("next-step.js?v=10");
     await load("wjfeed.js?v=7");
-    await load("cvjobs.js?v=9");
+    await load("cvjobs.js?v=14");
   })();
 }
 

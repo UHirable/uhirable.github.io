@@ -19,9 +19,9 @@
   // Guide pages can fix the country, keyword and heading: <section id="cv-jobs" data-cc="uk" data-q="nurse" data-title="…" data-sub="…">
   const D = box.dataset;
   let cc = D.cc && NAME[D.cc] ? D.cc : geo && NAME[geo.cc] ? geo.cc : "us";
-  const TITLE = D.title || "Your CV is ready. Now apply.", SUB = D.sub || "Live jobs from our job-search partners. Every card opens the original ad.";
+  const TITLE = D.title || "Your CV is ready. Now apply.", SUB = "sub" in D ? D.sub : "Live jobs from our job-search partners. Every card opens the original ad.";
   box.classList.add("cvj");
-  box.innerHTML = `<div class="cvj-head"><span class="eyebrow"><span class="dot"></span> Next step · Live openings</span><h2>${esc(TITLE)}</h2><p>${esc(SUB)}</p></div>
+  box.innerHTML = `<div class="cvj-head"><h2>${esc(TITLE)}</h2>${SUB ? `<p>${esc(SUB)}</p>` : ""}</div>
     <form class="cvj-form" id="cvj-form"><label>Job title<input type="search" id="cvj-q" placeholder="e.g. Accountant, Nurse, Developer" autocomplete="off"></label><label>Country<select id="cvj-cc">${COUNTRIES.map(([c, n]) => `<option value="${c}"${c === cc ? " selected" : ""}>${n}</option>`).join("")}</select></label><button type="submit" class="btn btn-primary">Search jobs</button></form>
     <p class="js-bar" id="cvj-status">Loading live jobs…</p>
     <div class="jobs-list" id="cvj-list"></div>
@@ -60,10 +60,10 @@
     if (jobs.length) {
       const n = Math.max(res.total, res.jobs.length);
       status.innerHTML = `<b>${n.toLocaleString()}${res.total ? "" : "+"}</b> live jobs${kw ? ` for <b>${esc(kw)}</b>` : ""} in ${esc(NAME[cc])}`;
-      all.textContent = "See all " + (kw ? kw + " " : "") + "jobs in " + NAME[cc] + " →";
+      all.hidden = false; all.textContent = "See all " + (kw ? kw + " " : "") + "jobs in " + NAME[cc] + " →";
     } else {
       status.className = "js-bar empty"; status.innerHTML = `No live jobs${kw ? ` for <b>${esc(kw)}</b>` : ""} in ${esc(NAME[cc])} right now. Try a shorter job title or another country.`;
-      all.textContent = "Open the job search →";
+      all.hidden = true; // the search form above already does this
     }
     count((auto ? (D.page ? "guide-jobs/" + D.page + "/" : "cv-jobs/") : "cv-jobs-search/") + cc, (auto ? "CV page jobs " : "CV page job search ") + cc);
     if (D.cc) tell(!jobs.length, kw);
