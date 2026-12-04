@@ -38,6 +38,11 @@
   const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const count = (path, title) => { try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path, title, event: true }); } catch (e) {} };
   const join = "ask-someone-living-there.html#join";
+  // Country pages of the Experts section (tools/build_expert_country_pages.py).
+  const LOCALS = { ca: "canada", uk: "uk", us: "usa", au: "australia", de: "germany", ae: "uae", nz: "new-zealand", nl: "netherlands" };
+  const CONS = { ca: "canada", uk: "uk", us: "usa", au: "australia", nz: "new-zealand" };
+  const more = (LOCALS[cc] ? `<a href="talk-to-someone-living-in-${LOCALS[cc]}.html">See locals in ${esc(place)} →</a>` : "") +
+    (CONS[cc] ? `<a href="immigration-consultants-${CONS[cc]}.html">Visa questions? Licensed consultants →</a>` : "");
 
   if (!document.getElementById("lx-css")) {
     const st = document.createElement("style"); st.id = "lx-css";
@@ -51,6 +56,7 @@
 .lx .go{background:#0112ff;color:#fff;border:0;border-radius:11px;padding:11px 18px;font-weight:700;cursor:pointer;font:inherit;font-weight:700}
 .lx .gold{display:inline-block;background:#ffd34d;color:#0b1240;border-radius:11px;padding:11px 18px;font-weight:800;text-decoration:none}
 .lx .ok{margin:12px 0 0;font-weight:600;color:#0a7a3d}.lx .ok a{color:#0112ff}
+.lx .more{margin:14px 0 0;display:flex;gap:16px;flex-wrap:wrap;font-size:.92rem}.lx .more a{color:#0112ff;font-weight:700;text-decoration:none}
 .lx .tag{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;margin-bottom:8px;opacity:.85}
 @media (max-width:760px){.lx{grid-template-columns:1fr;margin:22px 14px 6px}}`;
     document.head.appendChild(st);
@@ -60,7 +66,7 @@
     <p>Ask about rent, salaries, neighbourhoods and daily life, from someone who lives there now. Tell us the city and we will bring locals there.</p>
     <form id="lx-form"><input id="lx-city" list="lx-cities" maxlength="40" placeholder="City in ${esc(place)}" aria-label="City" autocomplete="off" required>
     <datalist id="lx-cities">${cities.map((c) => `<option value="${esc(c)}">`).join("")}</datalist><button class="go" type="submit">Ask for a local</button></form>
-    <p class="ok" id="lx-ok" hidden></p></div>`;
+    <p class="ok" id="lx-ok" hidden></p>${more ? `<p class="more">${more}</p>` : ""}</div>`;
   const be = `<div class="be"><span class="tag">Living in ${esc(place)}?</span><h3>Earn from what you already know</h3>
     <p>People planning to move to ${esc(place)} will pay for a short call with someone who lives there.</p>
     <ul><li>You set your own price and your own hours</li><li>Clients pay you directly</li><li>First month free to try</li></ul>

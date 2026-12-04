@@ -1,0 +1,193 @@
+"""Country pages for the Experts section, built from one template (get-immigration-clients.html):
+  talk-to-someone-living-in-<country>.html   -> locals for that country, live jobs there, "ask for a local" box
+  immigration-consultants-<country>.html     -> licensed consultants for that country and the official register to check them
+Each page lists the live experts for its country by itself (xpcountry.js) and is added to the sitemap and the site search.
+Run from the repo root: python3 tools/build_expert_country_pages.py"""
+import re, json, html
+
+DATE = "2026-12-04"
+T = open("get-immigration-clients.html", encoding="utf-8").read()
+XP_CSS = re.search(r"<style>(.*?)</style>", open("ask-someone-living-there.html", encoding="utf-8").read(), re.S).group(1)
+XP_CSS = "\n".join(l for l in XP_CSS.split("\n") if l.startswith((".xp-list", ".xp-card", ".xp-head", ".xp-av", ".xp-name", ".xp-role", ".xp-ver", ".xp-chip", ".xp-bio", ".xp-price", ".xp-book", "@media")))
+
+# cc = the code used by the job search on this site; xcc = the code experts pick in the join form
+LOCAL = [
+ dict(slug="canada", cc="ca", xcc="ca", name="Canada", the="Canada", cities="Toronto, Vancouver, Calgary or Montreal",
+      links=[("jobs-for-international-students-canada.html", "Jobs for international students in Canada"), ("pgwp-jobs-canada.html", "PGWP jobs in Canada"), ("canada-lmia-employers.html", "Canada LMIA employers list")]),
+ dict(slug="uk", cc="uk", xcc="gb", name="the UK", the="the United Kingdom", cities="London, Manchester, Birmingham or Edinburgh",
+      links=[("jobs-for-international-students-uk.html", "Jobs for international students in the UK"), ("graduate-visa-jobs-uk.html", "Graduate visa jobs in the UK"), ("uk-visa-sponsors.html", "UK visa sponsorship companies")]),
+ dict(slug="usa", cc="us", xcc="us", name="the USA", the="the United States", cities="New York, Houston, Chicago or the Bay Area",
+      links=[("jobs-for-international-students-usa.html", "Jobs for international students in the USA"), ("us-h1b-sponsors.html", "US H-1B sponsors")]),
+ dict(slug="australia", cc="au", xcc="au", name="Australia", the="Australia", cities="Sydney, Melbourne, Brisbane or Perth",
+      links=[("jobs-for-international-students-australia.html", "Jobs for international students in Australia"), ("working-holiday-visa-jobs-australia.html", "Working holiday visa jobs in Australia"), ("australia-labour-agreement-sponsors.html", "Australia labour agreement sponsors")]),
+ dict(slug="germany", cc="de", xcc="de", name="Germany", the="Germany", cities="Berlin, Munich, Frankfurt or Hamburg",
+      links=[("jobs-for-international-students-germany.html", "Jobs for international students in Germany"), ("germany-opportunity-card.html", "Germany Opportunity Card"), ("germany-shortage-occupations.html", "Germany shortage occupations")]),
+ dict(slug="uae", cc="ae", xcc="ae", name="the UAE", the="the United Arab Emirates", cities="Dubai, Abu Dhabi or Sharjah",
+      links=[("uae-jobseeker-visa-jobs.html", "UAE jobseeker visa jobs"), ("uae.html", "Jobs in the UAE")]),
+ dict(slug="new-zealand", cc="nz", xcc="nz", name="New Zealand", the="New Zealand", cities="Auckland, Wellington or Christchurch",
+      links=[("new-zealand-accredited-employers.html", "New Zealand accredited employers")]),
+ dict(slug="netherlands", cc="nl", xcc="nl", name="the Netherlands", the="the Netherlands", cities="Amsterdam, Rotterdam, The Hague or Eindhoven",
+      links=[("netherlands-recognised-sponsors.html", "Netherlands recognised sponsors")]),
+]
+CONS = [
+ dict(slug="canada", cc="ca", xcc="ca", name="Canada", h1="Licensed immigration consultants for Canada (RCIC)",
+      who="In Canada, paid immigration advice may only come from a licensed consultant (an RCIC, licensed by the College of Immigration and Citizenship Consultants, CICC), a lawyer or a Quebec notary.",
+      reg=("CICC public register", "https://register.college-ic.ca/Public-Register-EN/RCIC_Search.aspx"), lic="College ID (for example R123456)"),
+ dict(slug="uk", cc="uk", xcc="gb", name="the UK", h1="Regulated immigration advisers for the UK (IAA, formerly OISC)",
+      who="In the UK, immigration advisers must be registered with the Immigration Advice Authority (IAA), which was called the OISC until January 2025, unless they are a solicitor, barrister or other regulated legal professional.",
+      reg=("GOV.UK: find an immigration adviser", "https://www.gov.uk/find-an-immigration-adviser"), lic="IAA registration number"),
+ dict(slug="australia", cc="au", xcc="au", name="Australia", h1="Registered migration agents for Australia (MARA)",
+      who="In Australia, paid immigration assistance may only come from a registered migration agent (registered with the Office of the Migration Agents Registration Authority, OMARA) or a legal practitioner.",
+      reg=("OMARA register of migration agents", "https://portal.mara.gov.au/search-the-register-of-migration-agents/"), lic="MARN (Migration Agents Registration Number)"),
+ dict(slug="new-zealand", cc="nz", xcc="nz", name="New Zealand", h1="Licensed immigration advisers for New Zealand (IAA)",
+      who="In New Zealand, immigration advice must come from an adviser licensed by the Immigration Advisers Authority (IAA), unless the person is exempt, such as a New Zealand lawyer.",
+      reg=("Immigration Advisers Authority", "https://www.iaa.govt.nz/"), lic="IAA licence number"),
+ dict(slug="usa", cc="us", xcc="us", name="the USA", h1="US immigration attorneys and DOJ accredited representatives",
+      who="In the United States, only a licensed attorney or a Department of Justice accredited representative working for a recognized organization may give immigration legal advice. An \"immigration consultant\" or \"notario\" may not.",
+      reg=("US Department of Justice, EOIR", "https://www.justice.gov/eoir"), lic="state bar number or DOJ accreditation"),
+]
+CONS_BY = {c["slug"]: c for c in CONS}
+LOCAL_BY = {c["slug"]: c for c in LOCAL}
+e = html.escape
+
+def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb_parent, cc):
+    url = f"https://uhirable.com/{slug}.html"
+    p = T.replace("https://uhirable.com/get-immigration-clients.html", url)
+    p = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", p, flags=re.S)
+    for a in ('<meta name="description" content="', '<meta property="og:title" content="', '<meta property="og:description" content="'):
+        v = title if "og:title" in a else desc
+        p = re.sub(re.escape(a) + '.*?">', a + e(v) + '">', p)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "name": title, "description": desc, "url": url},
+        {"@type": "Service", "name": h1, "serviceType": eyebrow, "provider": {"@type": "Organization", "name": "U Hirable", "url": "https://uhirable.com/"}, "areaServed": cc.upper() if cc != "uk" else "GB", "url": url, "description": desc},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://uhirable.com/"},
+            {"@type": "ListItem", "position": 2, "name": crumb_parent[0], "item": "https://uhirable.com/" + crumb_parent[1]}, {"@type": "ListItem", "position": 3, "name": h1, "item": url}]}]}
+    p = re.sub(r'<script type="application/ld\+json">.*?</script>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>", p, count=1, flags=re.S)
+    p = p.replace("</head>", "<style>" + XP_CSS + "\n.xpc-empty{background:#f3f5ff;border:1px solid #dde1ff;border-radius:16px;padding:16px 18px;color:#3a4270;line-height:1.6}.xpc-empty a{font-weight:800;color:#0112ff}.xpc-dem{margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff8e1;border:1px solid #f0d27a;color:#5a4500;font-weight:600}@media(max-width:760px){.xp-list{grid-template-columns:1fr}}</style>\n</head>", 1)
+    main = f'''<main>
+    <section class="page-hero">
+      <div class="shapes" aria-hidden="true"><div class="sphere gold s1"></div><div class="sphere s3"></div><div class="ring"></div></div>
+      <div class="container">
+        <span class="eyebrow"><span class="dot"></span> {e(eyebrow)}</span>
+        <h1>{e(h1)}</h1>
+        <p class="lead">{e(lead)}</p>
+      </div>
+    </section>
+    <section class="page-body">
+      <div class="container">
+{body}
+      </div>
+    </section>
+  </main>'''
+    p = re.sub(r"<main>.*?</main>", lambda m: main, p, count=1, flags=re.S)
+    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=17"></script>\n  <script src="xpcountry.js?v=1"></script>\n  <script src="script.js', 1)
+    open(slug + ".html", "w", encoding="utf-8").write(p)
+    return slug + ".html"
+
+made = []
+for c in LOCAL:
+    slug = "talk-to-someone-living-in-" + c["slug"]
+    cons = CONS_BY.get(c["slug"])
+    faq = [(f"Who will I talk to?", f"Someone who lives and works in {c['the']} now. U Hirable checks their LinkedIn history there and speaks to them on a short video call before the profile is shown."),
+           ("Is this legal or immigration advice?", "No. It is life advice from personal experience: rent, salaries, neighbourhoods, the job hunt and daily life. For visa rules, talk to a licensed immigration consultant."),
+           ("How much does a call cost and who do I pay?", "Each local sets their own price, shown on their profile. You book their calendar and pay them directly. U Hirable takes no commission and holds no money."),
+           (f"I live in {c['the']}. Can I take calls?", "Yes. Apply on the Ask Someone Living There page. Your first month is free, then a flat monthly listing fee. You set your own price and clients pay you directly.")]
+    rel = "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in c["links"])
+    if cons: rel += f'<li><a href="immigration-consultants-{c["slug"]}.html">{e(cons["h1"])}</a></li>'
+    body = f'''        <div class="gd">
+          <p class="gd-answer">Before you accept a job or move to {e(c["the"])}, talk to someone who already lives there. On U Hirable you can book a 1:1 call with a verified person living and working in {e(c["cities"])} and ask what no job advert tells you.</p>
+          <h2>What you can ask</h2>
+          <ul>
+            <li>Is this salary enough to live on in that city?</li>
+            <li>What does rent really cost, and which areas do newcomers live in?</li>
+            <li>How long did the job hunt take, and what worked?</li>
+            <li>What surprised you in the first months: banking, phone, transport, healthcare?</li>
+            <li>What would you do differently if you moved again?</li>
+          </ul>
+          <h2>Locals in {e(c["name"])} you can book</h2>
+          <div id="xpc" data-kind="local" data-cc="{c["cc"]}" data-xcc="{c["xcc"]}" data-name="{e(c["name"])}">
+            <div class="xp-list" id="xpc-list"></div>
+            <p class="xpc-empty" id="xpc-empty">The first locals in {e(c["name"])} are being verified now. Tell us the city you want in the box under the jobs on this page and we will bring locals there. Live in {e(c["name"])} yourself? <a href="ask-someone-living-there.html#join">Become a Local Expert</a>, first month free.</p>
+            <p class="xpc-dem" id="xpc-dem" hidden></p>
+          </div>
+          <h2>How it works</h2>
+          <ol class="gd-steps">
+            <li><b>Pick a verified person.</b> Every profile shows the city, how long they have lived there, their languages and their price.</li>
+            <li><b>Book their calendar.</b> The booking link is theirs. Pick a time that works for you.</li>
+            <li><b>Pay them directly.</b> Not U Hirable. We take no commission from your call.</li>
+          </ol>
+          <p class="gd-note"><b>You pay for someone's time and experience, never for a job or a visa.</b> Only governments issue visas. U Hirable is a directory: calls and payments are between you and the person you book.</p>
+        </div>
+        <section id="cv-jobs" aria-label="Live jobs" data-cc="{c["cc"]}" data-q="" data-title="Live jobs in {e(c["name"])}" data-sub="Current openings from our job-search partners. Type your job title to narrow the list." data-page="{slug}"></section>
+        <div class="gd">
+          <h2>More for {e(c["name"])}</h2>
+          <ul>{rel}<li><a href="ask-someone-living-there.html">Ask someone living there: all countries</a></li></ul>
+          <h2>Questions people ask</h2>
+          {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
+        </div>'''
+    f = page(slug, f"Talk to Someone Living in {c['name']}: 1:1 Calls Before You Move | U Hirable",
+             f"Book a 1:1 call with a verified person living and working in {c['the']}. Ask about rent, salaries, neighbourhoods and the job hunt before you move. You pay them directly.",
+             f"Ask someone living there · {c['name'][4:] if c['name'].startswith('the ') else c['name']}", f"Talk to someone living in {c['name']}",
+             f"Real answers about life and work in {c['the']}, from a verified person who lives there now. Book a 1:1 call before you accept an offer or move.",
+             body, faq, ("Ask Someone Living There", "ask-someone-living-there.html"), c["cc"])
+    made.append((f, f"Talk to someone living in {c['name']}", f"1:1 calls with verified people living in {c['the']}", c["name"]))
+
+for c in CONS:
+    slug = "immigration-consultants-" + c["slug"]
+    loc = LOCAL_BY.get(c["slug"])
+    faq = [("How do I know the consultant is really licensed?", f"Every profile on U Hirable shows the license number, and it is checked on the official register before the profile appears. You can check it yourself too: {c['reg'][0]} ({c['reg'][1]})."),
+           ("Am I paying for a job or a visa?", "No, never. You pay for the consultant's time and advice only. Only governments issue visas. Anyone who sells a visa or a job offer is running a scam."),
+           ("How do I book and pay?", "Each profile has the consultant's own booking link and price. You book their calendar and pay them directly. U Hirable takes no commission and holds no money."),
+           ("I am a licensed consultant. How do I get listed?", "Apply on the page for immigration consultants. Your license is checked on the official register, your first month is free, and clients book and pay you directly.")]
+    rel = (f'<li><a href="talk-to-someone-living-in-{c["slug"]}.html">Talk to someone living in {e(loc["name"])}</a></li>' if loc else "") + "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in (loc["links"] if loc else []))
+    body = f'''        <div class="gd">
+          <p class="gd-note"><b>Last checked: December 2026.</b> This page is general information, not legal or immigration advice. Confirm who may advise you on the official site: <a href="{c["reg"][1]}" target="_blank" rel="noopener">{e(c["reg"][0])}</a></p>
+          <p class="gd-answer">{e(c["who"])} On U Hirable, every consultant's license is checked on the official register before the profile appears, and you can book a 1:1 session and pay them directly.</p>
+          <h2>Consultants for {e(c["name"])} you can book</h2>
+          <div id="xpc" data-kind="consultant" data-cc="{c["cc"]}" data-xcc="{c["xcc"]}" data-name="{e(c["name"])}">
+            <div class="xp-list" id="xpc-list"></div>
+            <p class="xpc-empty" id="xpc-empty">The first consultants for {e(c["name"])} are being verified on the official register now. See <a href="immigration-experts.html">all licensed immigration consultants</a>. Licensed yourself? <a href="get-immigration-clients.html">Get listed</a>, first month free.</p>
+          </div>
+          <h2>Check any consultant yourself</h2>
+          <ol class="gd-steps">
+            <li><b>Ask for the number.</b> A real professional gives you their {e(c["lic"])} without hesitation.</li>
+            <li><b>Search the official register.</b> <a href="{c["reg"][1]}" target="_blank" rel="noopener">{e(c["reg"][0])}</a>. The name and the status must match.</li>
+            <li><b>Never pay for a visa or a job offer.</b> You pay for advice and for preparing your application. Only the government decides and issues the visa.</li>
+          </ol>
+          <h2>What a session can cover</h2>
+          <ul>
+            <li>Which visa or permit route fits your situation</li>
+            <li>Whether you meet the eligibility rules, and what is missing</li>
+            <li>Which documents to prepare, and in what order</li>
+            <li>What the process and the government fees look like</li>
+          </ul>
+          <p class="gd-warn"><b>Only governments issue visas.</b> U Hirable is a directory: sessions and payments are between you and the consultant, and listed consultants agree never to charge anyone for a job or a visa.</p>
+        </div>
+        <section id="cv-jobs" aria-label="Live jobs" data-cc="{c["cc"]}" data-q="" data-title="Live jobs in {e(c["name"])}" data-sub="Current openings from our job-search partners. Type your job title to narrow the list." data-page="{slug}"></section>
+        <div class="gd">
+          <h2>More for {e(c["name"])}</h2>
+          <ul>{rel}<li><a href="immigration-experts.html">Licensed immigration consultants: all countries</a></li></ul>
+          <h2>Questions people ask</h2>
+          {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
+        </div>'''
+    nm = c["name"][4:] if c["name"].startswith("the ") else c["name"]
+    f = page(slug, f"{c['h1']}: Book a 1:1 Session | U Hirable",
+             f"Book a 1:1 session with a licensed immigration professional for {c['name']}. Every license is checked on the official register. You pay the consultant directly.",
+             f"Immigration experts · {nm}", c["h1"],
+             f"Every license is checked on the official register before the profile appears. Book a 1:1 session on visa routes, eligibility and paperwork, and pay the consultant directly.",
+             body, faq, ("Immigration Experts", "immigration-experts.html"), c["cc"])
+    made.append((f, c["h1"], "Book a 1:1 session; every license checked on the official register", c["name"]))
+
+# sitemap + site search
+for fn in ("sitemap.xml", "sitemap-pages.xml"):
+    x = open(fn, encoding="utf-8").read()
+    add = "".join(f"\n<url><loc>https://uhirable.com/{f}</loc><lastmod>{DATE}</lastmod></url>" for f, *_ in made if f"/{f}<" not in x)
+    a = "<url><loc>https://uhirable.com/get-immigration-clients.html</loc>"
+    k = x.index("</url>", x.index(a)) + 6
+    open(fn, "w", encoding="utf-8").write(x[:k] + add + x[k:])
+x = open("search-index.js", encoding="utf-8").read()
+add = "".join(json.dumps({"t": t[0].upper() + t[1:], "d": d, "u": f, "k": "Page"}, ensure_ascii=False) + "," for f, t, d, _ in made if f'"{f}"' not in x)
+open("search-index.js", "w", encoding="utf-8").write(x.replace("window.SEARCH_INDEX=[", "window.SEARCH_INDEX=[" + add, 1))
+json.dump([{"file": f, "title": t, "country": n} for f, t, _, n in made], open("/tmp/xp_country_pages.json", "w"))
+print("ok", len(made))

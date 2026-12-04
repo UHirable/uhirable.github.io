@@ -186,7 +186,7 @@ TPL = """<!DOCTYPE html>
     <p class="xp-empty" id="xp-empty">{empty}</p>
     <div class="xp-list" id="xp-grid">{example}</div>
 
-    <h2 class="xp-h2">How it works</h2>
+    {bycountry}<h2 class="xp-h2">How it works</h2>
     <div class="xp-how">
       <div><b>1</b><h3>Pick a verified person</h3><p>Every profile shows who they are and what they charge.</p></div>
       <div><b>2</b><h3>Book their calendar</h3><p>The booking link is theirs — pick a time that works.</p></div>
@@ -230,9 +230,9 @@ TPL = """<!DOCTYPE html>
 
   {footer}
 
-  <script src="script.js?v=91"></script>
+  <script src="script.js?v=92"></script>
   {countries}
-  <script src="experts.js?v=6"></script>
+  <script src="experts.js?v=7"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/track.js?v=3" defer></script>
 </body>
@@ -240,7 +240,8 @@ TPL = """<!DOCTYPE html>
 """
 
 for kind, p in PAGES.items():
-    html = TPL.format(kind=kind, style=style, topbar=topbar, footer=footer, countries=countries,
+    BYCOUNTRY = {"local": '<h2 class="xp-h2">Browse by country</h2><p><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="talk-to-someone-living-in-canada.html">Canada</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="talk-to-someone-living-in-uk.html">UK</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="talk-to-someone-living-in-usa.html">USA</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="talk-to-someone-living-in-australia.html">Australia</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="talk-to-someone-living-in-germany.html">Germany</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="talk-to-someone-living-in-uae.html">UAE</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="talk-to-someone-living-in-new-zealand.html">New Zealand</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="talk-to-someone-living-in-netherlands.html">Netherlands</a></p>\n\n    ', "consultant": '<h2 class="xp-h2">Browse by country</h2><p><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="immigration-consultants-canada.html">Canada (RCIC)</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="immigration-consultants-uk.html">UK (IAA / OISC)</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="immigration-consultants-australia.html">Australia (MARA)</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="immigration-consultants-new-zealand.html">New Zealand (IAA)</a><a style="display:inline-block;margin:0 8px 8px 0;padding:8px 14px;border-radius:999px;background:#eef0ff;color:#0112ff;font-weight:700;text-decoration:none;font-size:.92rem" href="immigration-consultants-usa.html">USA (attorneys)</a></p>\n\n    '}  # country pages: tools/build_expert_country_pages.py
+    html = TPL.format(bycountry=BYCOUNTRY.get(kind, ""), kind=kind, style=style, topbar=topbar, footer=footer, countries=countries,
                       other_href=p["other"][0], other_text=p["other"][1],
                       **{k: (v.replace("{CHECK}", CHECK) if k == "example" else v) for k, v in p.items() if k != "other"})
     open(os.path.join(ROOT, p["file"]), "w", encoding="utf-8").write(html)

@@ -25,7 +25,11 @@
   const grid = $("#xp-grid");
   if (grid && PK) fetch("/api/experts").then((r) => r.json()).then((d) => {
     const mine = (d.experts || []).filter((x) => x.kind === PK);
-    if (mine.length) { grid.innerHTML = mine.map(cardHtml).join(""); const e = $("#xp-empty"); if (e) e.hidden = true; }
+    if (mine.length) { grid.innerHTML = mine.map(cardHtml).join(""); const e = $("#xp-empty"); if (e) e.hidden = true;
+      const ld = document.createElement("script"); ld.type = "application/ld+json";
+      ld.textContent = JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", name: document.title, itemListElement: mine.map((x, i) => ({ "@type": "ListItem", position: i + 1,
+        item: { "@type": "Person", name: x.name, jobTitle: x.kind === "consultant" ? "Licensed immigration consultant" : x.role, knowsLanguage: x.languages, description: x.bio } })) });
+      document.head.appendChild(ld); }
     const slots = d.slots || 5, left = slots - ((d.founding || {})[PK] || 0);
     const price = d.prices && d.prices[PK] ? d.prices[PK].f : 0;
     const b = $("#xp-found");
