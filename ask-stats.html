@@ -62,7 +62,6 @@
     <p id="err" hidden></p>
   </div>
   <div id="app" hidden>
-    <div class="box" id="plink" hidden style="background:#fff8e1;border-color:#ffc93c"><b>Your private link to the stats pages.</b> Save it as a bookmark: it opens the stats without the password, and it cannot approve or change anything. This device now opens the stats pages directly.<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><input id="plink-url" readonly style="flex:1;min-width:220px;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff"><button class="q" id="plink-copy">Copy</button></div></div>
     <div class="box">
       <div class="ranges" id="ranges"></div>
       <div class="custom"><label>From <input type="date" id="from"></label><label>To <input type="date" id="to"></label><button class="q" id="apply-range">Show</button><button class="q" id="reload" title="Load the latest answers">Refresh</button></div>
@@ -87,7 +86,7 @@
   try { localStorage.setItem("uh_owner", "1"); } catch (e) {}
   const names = (() => { try { return new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) { return null; } })();
   const cname = (c) => (c === "XX" || c === "T1" ? "Unknown" : (names && names.of(c)) || c);
-  let pw = "", key = "", today = "", range = "7", from = "", to = "";
+  let pw = "", today = "", range = "7", from = "", to = "";
   const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
   const RANGES = [
     ["7", "Last 7 days", () => [add(today, -6), today]],
@@ -105,7 +104,7 @@
   const fmt = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); } catch (e) { return iso; } };
 
   const load = async () => {
-    const r = await fetch("/api/site/qstats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, key, from, to }) });
+    const r = await fetch("/api/site/qstats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, from, to }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.error || "Something went wrong.");
     return d;
@@ -175,30 +174,9 @@
   };
 
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
-    try { await show(); link(); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
+    try { await show(); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
     catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
   $("#go").addEventListener("click", open);
-  // The private link (…#k=<key>) opens this page without the password. The key only reads stats and is remembered on this device.
-  const KEYNAME = "uh_stats_key";
-  const link = async () => {
-    try {
-      const r = await fetch("/api/site/statslink", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw }) });
-      const d = await r.json();
-      if (!d.key) return;
-      key = d.key; pw = "";
-      try { localStorage.setItem(KEYNAME, key); } catch (e) {}
-      $("#plink-url").value = location.origin + location.pathname.replace(/\.html$/, "") + "#k=" + key;
-      $("#plink").hidden = false;
-    } catch (e) {}
-  };
-  $("#plink-copy").addEventListener("click", async () => { const i = $("#plink-url"); i.select(); try { await navigator.clipboard.writeText(i.value); } catch (e) { document.execCommand("copy"); } $("#plink-copy").textContent = "Copied"; });
-  try {
-    const m = /[#&]k=([a-f0-9]{48})/.exec(location.hash);
-    if (m) { localStorage.setItem(KEYNAME, m[1]); history.replaceState(null, "", location.pathname); }
-    key = localStorage.getItem(KEYNAME) || "";
-  } catch (e) {}
-  if (key) show().then(() => { $("#login").hidden = true; $("#app").hidden = false; })
-    .catch(() => { key = ""; try { localStorage.removeItem(KEYNAME); } catch (e) {} $("#err").hidden = false; $("#err").textContent = "The private link no longer works. Enter the review password once to get a new one."; });
   $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
   $("#ranges").addEventListener("click", (e) => {
     const one = e.target.closest("[data-d]");

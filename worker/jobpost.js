@@ -13,7 +13,6 @@ import { announceJob, announceJobs } from "./indexing.js";
 //
 // Uses the same settings as worker/talent.js: DB, TURNSTILE_SECRET, TALENT_ADMIN_PASSWORD, and MAIL + TALENT_NOTIFY_EMAIL for the notice.
 
-import { statsAllowed } from "./statskey.js";
 const SITE = "https://uhirable.com";
 const MAX_PENDING = 200; // waiting posts allowed at once; more than that means the form is being abused
 const WORKPLACES = ["On-site", "Hybrid", "Remote"];
@@ -171,8 +170,7 @@ export async function jobPostApi(request, env, url, ctx) {
 
   if (path === "/api/jobpost/admin") {
     if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
-    // The stats of the job posts can also be read with the key of the private stats link; every other action needs the password.
-    if (!(await same(String(b.password || ""), env.TALENT_ADMIN_PASSWORD)) && !(b.action === "stats" && (await statsAllowed(env, { key: b.key })))) {
+    if (!(await same(String(b.password || ""), env.TALENT_ADMIN_PASSWORD))) {
       await new Promise((ok) => setTimeout(ok, 800)); // slows down guessing
       return json({ error: "Wrong password." }, 401);
     }

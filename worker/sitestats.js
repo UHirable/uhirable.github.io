@@ -7,7 +7,6 @@
 //   POST /api/site/qstats  -> those answers for a range of days, for ask-stats.html (needs the review password),
 //                             plus the "talk to a local" requests of the same days
 //   POST /api/site/want    -> "I want to talk to someone who lives in <city>" (locals.js): {cc, city}; counted once per visitor per city per day
-//   POST /api/site/statslink -> the key of the private stats link, for the review password (worker/statskey.js)
 //   POST /api/site/xpstats -> the Experts section alone, for experts-stats.html: its pages, visitors, clicks and applications
 //   POST /api/site/demand  -> public: the cities asked for in the last 7 days with at least DEMAND_MIN requests (ask-someone-living-there.html)
 //
@@ -31,7 +30,7 @@ const MAX_EVENTS = 10000;      // per day, for the whole site (about 60,000 rows
 const MAX_PER_VISITOR = 300;   // per day, for one visitor
 const FREE_WRITES = 100000, FREE_READS = 5000000; // Cloudflare D1 Workers Free plan, per day (reset 00:00 UTC)
 
-import { statsKey, statsAllowed, passwordOk } from "./statskey.js";
+import { statsAllowed } from "./statskey.js";
 
 const BOT = /bot|crawl|spider|slurp|scrape|headless|lighthouse|preview|facebookexternalhit|whatsapp|telegram|slack|discord|curl|wget|python|java\/|go-http|axios|node-fetch/i;
 const cairoDay = (d = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
@@ -244,15 +243,6 @@ export async function siteStatsApi(request, env, url, ctx) {
     await env.DB.prepare(STATS).run();
     const { results: wants } = await env.DB.prepare("SELECT key, SUM(n) AS n FROM site_stats WHERE day >= ? AND day <= ? AND dim = 'wantfrom' GROUP BY key ORDER BY n DESC LIMIT 500").bind(from, to).all();
     return json({ today, from, to, answers: results, needs: NEEDS, wants });
-  }
-
-  if (url.pathname === "/api/site/statslink") {
-    if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
-    if (!(await passwordOk(env, b))) {
-      await new Promise((r) => setTimeout(r, 800));
-      return json({ error: "Wrong password." }, 401);
-    }
-    return json({ key: await statsKey(env) });
   }
 
   if (url.pathname === "/api/site/xpstats") {
