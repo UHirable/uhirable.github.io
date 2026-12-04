@@ -47,6 +47,7 @@
       <label>Living there — regular ($10/mo)</label><input type="url" id="pp_local_r">
       <button class="gold" id="saveplans">Save plan links</button>
     </details>
+    <div class="m" id="ppstate"></div>
     <div class="m" id="found"></div>
     <div class="tabs" id="tabs"></div>
     <div id="rows"></div>
@@ -56,12 +57,23 @@
 (() => {
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  let pw = "", all = [], plans = {}, founding = {}, tab = "pending";
+  let pw = "", all = [], plans = {}, founding = {}, prices = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } }, tab = "pending";
+  // The approval email, ready to send from your own mail app: one press on "Email the subscribe link".
+  const mail = (t) => { const price = prices[t.kind][t.founding ? "f" : "r"], first = String(t.name).split(/\s+/)[0];
+    const link = "https://uhirable.com/api/experts/start?id=" + t.id;
+    const body = ["Hi " + first + ",", "", "Good news: your U Hirable profile is verified and approved.", "",
+      (t.founding ? "You got one of the 5 founding spots: your first month is free, then $" + price + " a month, locked for good." : "Your plan: your first month is free, then $" + price + " a month.") + " You can cancel anytime in PayPal, and you are not charged during the free month.", "",
+      "Start your free month here:", link, "", "Your profile goes live on U Hirable right after you subscribe. Clients book your calendar and pay you directly, and U Hirable takes no commission.", "",
+      "Best regards,"].join("\n");
+    return "mailto:" + encodeURIComponent(t.email) + "?subject=" + encodeURIComponent("Your U Hirable profile is approved") + "&body=" + encodeURIComponent(body); };
   const call = async (action, id, extra) => {
     const r = await fetch("/api/experts/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id, ...(extra || {}) }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.error || "Something went wrong.");
-    all = d.experts || []; plans = d.plans || {}; founding = d.founding || {}; draw();
+    all = d.experts || []; plans = d.plans || {}; founding = d.founding || {}; if (d.prices) prices = d.prices;
+    if (d.paypal) $("#ppstate").innerHTML = d.paypal.ok && d.paypal.webhook ? "<b style=\"color:#0b5c36\">PayPal connected:</b> an approved expert who subscribes goes live by itself, and comes down if the subscription ends."
+      : "<b style=\"color:#791f1f\">PayPal not connected</b> (" + (!d.paypal.keys ? "PAYPAL_CLIENT_ID / PAYPAL_SECRET missing" : !d.paypal.ok ? "PayPal did not accept the Client ID and Secret" : "PAYPAL_WEBHOOK_ID missing") + "). Going live needs the \"Mark paid\" button until this is fixed.";
+    draw();
   };
   const draw = () => {
     const n = (s) => all.filter((t) => t.status === s).length;
@@ -79,7 +91,7 @@
       </div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
       <p class="s">${esc(t.bio)}</p><div class="acts">
       ${t.status === "pending" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve (verified)</button>` : ""}
-      ${t.status === "approved" ? `<button class="g" data-act="live" data-id="${esc(t.id)}">Mark paid → live</button>` : ""}
+      ${t.status === "approved" ? `<a class="g" style="display:inline-block;text-decoration:none;padding:9px 14px;border-radius:9px" href="${esc(mail(t))}">Email the subscribe link</a><button class="q" data-act="live" data-id="${esc(t.id)}">Mark paid → live (manual)</button>` : ""}
       ${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "live" ? "Take down" : "Reject"}</button>` : ""}
       <button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
   };
@@ -98,7 +110,7 @@
     const a = e.target.closest("[data-act]"); if (!a) return;
     if (a.dataset.act === "delete" && a.dataset.sure !== "1") { a.dataset.sure = "1"; a.textContent = "Press again to delete"; return; }
     a.disabled = true;
-    try { await call(a.dataset.act, a.dataset.id); } catch (x) { a.disabled = false; a.textContent = x.message; }
+    try { if (a.dataset.act === "approve") tab = "approved"; await call(a.dataset.act, a.dataset.id); } catch (x) { a.disabled = false; a.textContent = x.message; }
   });
 })();
 </script>

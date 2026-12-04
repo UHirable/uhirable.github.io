@@ -95,6 +95,9 @@
     btn.disabled = false; btn.textContent = "Apply to get listed";
   });
 
+  // Back from PayPal after subscribing.
+  if (/[?&]subscribed=1/.test(location.search)) { const m = $("#xp-st-msg"); if (m) { m.hidden = false; m.className = "xp-msg ok"; m.textContent = "Thank you! Your subscription has started and your profile goes live within a minute. Refresh this page to see it."; } count("expert-subscribed/" + PK, "Expert subscribed"); }
+
   // ---- status check ----
   const stMsg = $("#xp-st-msg"), stSub = $("#xp-st-sub");
   const stSay = (t, ok) => { stMsg.hidden = false; stMsg.className = "xp-msg " + (ok ? "ok" : "bad"); stMsg.textContent = t; };
