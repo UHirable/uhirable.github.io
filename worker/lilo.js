@@ -155,6 +155,8 @@ const PAGES = [
   ["Jobs with visa sponsorship in the UAE (Live adverts that say the employer sponsors the visa; the employer pays for the visa and recruitment fees are illegal)", "uae-visa-sponsorship-jobs.html"],
   ["Licensed immigration consultants for paid 1:1 sessions, every license checked on the official register; the consultant is paid directly and nobody can sell a job or a visa", "immigration-experts.html"],
   ["Ask someone living there: paid 1:1 calls with verified people already living and working in the destination country (real salaries, rent and job-hunt advice; you pay for their time, never for a job or a visa)", "ask-someone-living-there.html"],
+  ["Become a Local Expert: people already living in a country can earn from paid calls with people planning to move there (they set their own price, clients pay them directly, first month free)", "ask-someone-living-there.html#join"],
+  ["For licensed immigration consultants (RCIC, MARA, OISC/IAA, US attorneys): get a verified profile and clients on U Hirable, no commission, first month free", "get-immigration-clients.html"],
   ["Jobs for international students in the UK (Hours you can work in term time and holidays, and live part-time jobs)", "jobs-for-international-students-uk.html"],
   ["Graduate visa jobs in the UK (18 months from 2027, what you can work as, and finding a sponsor in time)", "graduate-visa-jobs-uk.html"],
   ["Jobs for international students in Canada (The 24 hours a week rule, scheduled breaks, the SIN, and live part-time jobs)", "jobs-for-international-students-canada.html"],

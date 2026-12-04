@@ -75,6 +75,7 @@
     <div class="box"><h2>By country</h2><div class="tw" id="countries"></div></div>
     <div class="box"><h2>Comments</h2><div class="tw" id="comments"></div></div>
     <div class="box"><h2>By page</h2><div class="tw" id="pages"></div></div>
+    <div class="box"><h2>Asked to talk to a local</h2><div class="tw" id="wants"></div></div>
     <div class="box"><p class="note">Days follow Cairo time. The question appears when a visitor is about to leave or after about 45 seconds on the site, then stays on every page of that visit until they answer. The country comes from Cloudflare; visitors are never asked for it or for any personal details. Your own browser does not see the question (open a page with ?askq=1 to check it). Answering started on 2 December 2026.</p></div>
   </div>
 </div>
@@ -116,6 +117,7 @@
     const d = await load();
     today = d.today;
     draw(d);
+    drawWants(d);
   };
 
   const draw = (d) => {
@@ -156,6 +158,17 @@
     $("#pages").innerHTML = pl.length ? `<table><thead><tr><th>Page</th><th class="n">Found it</th><th class="n">Didn't find</th></tr></thead><tbody>` +
       pl.map(([p, x]) => `<tr><td class="pg"><a href="${esc(p)}" target="_blank" rel="noopener">${esc(pname(p))}</a></td><td class="n y">${x.y}</td><td class="n x">${x.n}</td></tr>`).join("") + "</tbody></table>"
       : '<p class="empty">No answers in this period yet.</p>';
+  };
+
+  // "Talk to someone who lives there" requests (locals.js): city asked for, and where the request came from.
+  const drawWants = (d) => {
+    const w = {}; (d.wants || []).forEach((r) => { const [cc, city, from] = String(r.key).split("|"); const k = cc + "|" + city;
+      const x = w[k] = w[k] || { cc, city, n: 0, from: {} }; x.n += r.n; x.from[from] = (x.from[from] || 0) + r.n; });
+    const l = Object.values(w).sort((p, q) => q.n - p.n);
+    const cn = (c) => c === "uk" ? "United Kingdom" : cname(c.toUpperCase());
+    $("#wants").innerHTML = l.length ? `<table><thead><tr><th>City</th><th>Country</th><th class="n">Requests</th><th>Asked from</th></tr></thead><tbody>` +
+      l.map((x) => `<tr><td>${esc(x.city)}</td><td>${esc(cn(x.cc))}</td><td class="n">${x.n}</td><td>${Object.entries(x.from).sort((p, q) => q[1] - p[1]).map(([c, n]) => esc(cname(c)) + " (" + n + ")").join(", ")}</td></tr>`).join("") + "</tbody></table>"
+      : '<p class="empty">Nobody asked for a local in this period yet.</p>';
   };
 
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;

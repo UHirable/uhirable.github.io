@@ -86,4 +86,7 @@
 
   // Careerjet job box at the end of the page, on guide pages that fix a country. cjbox.js decides which countries it is switched on for.
   if (D.cc && !document.querySelector('script[src^="cjbox.js"]')) { const s = document.createElement("script"); s.src = "cjbox.js?v=6"; document.head.appendChild(s); }
+
+  // "Talk to someone who lives there" block under the jobs, on pages that fix a country (locals.js).
+  if (D.cc && !document.querySelector('script[src^="locals.js"]')) { const s = document.createElement("script"); s.src = "locals.js?v=1"; document.head.appendChild(s); }
 })();

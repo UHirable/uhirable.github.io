@@ -32,6 +32,29 @@
     if (b && left > 0 && price) { b.textContent = `Founding offer for the first 5 to apply: first month free, then $${price}/month locked for good — ${left} of ${slots} spots left`; b.hidden = false; }
   }).catch(() => {});
 
+  // Locals page: the cities visitors asked for in the last 7 days (locals.js -> /api/site/want), so a local can see the demand.
+  if (PK === "local" && grid) {
+    const dm = document.createElement("section");
+    dm.className = "xp-demand"; dm.setAttribute("aria-label", "Most requested cities this week");
+    dm.innerHTML = `<style>.xp-demand{margin:26px 0 6px;padding:20px 22px;border-radius:16px;background:#fff;border:1.5px solid #cfd6ff}
+.xp-demand h2{margin:0 0 4px;font-size:1.2rem}.xp-demand p{margin:0 0 12px;color:#3a4270}.xp-demand table{width:100%;border-collapse:collapse}
+.xp-demand td,.xp-demand th{padding:9px 6px;border-bottom:1px solid #e6e9ff;text-align:left}.xp-demand th{font-size:.82rem;text-transform:uppercase;letter-spacing:.04em;color:#5a6290}
+.xp-demand td.n{text-align:right;font-weight:800;color:#0112ff}.xp-demand a{font-weight:700;color:#0112ff}</style>
+      <h2>Most requested cities this week</h2><p id="xp-dm-sub">Loading…</p><div id="xp-dm"></div>`;
+    (grid.nextElementSibling && grid.nextElementSibling.classList.contains("xp-empty") ? grid.nextElementSibling : grid).after(dm);
+    const ccName = (c) => { if (c === "uk") return "United Kingdom"; const r = (window.OW_COUNTRIES || []).find((x) => x[0] === c); return r ? r[1] : c.toUpperCase(); };
+    fetch("/api/site/demand", { method: "POST", headers: { "content-type": "application/json" }, body: "{}" }).then((r) => r.json()).then((d) => {
+      const c = d.cities || [];
+      if (c.length) {
+        dm.querySelector("#xp-dm-sub").textContent = "People planning to move asked to talk to someone living in these cities in the last 7 days.";
+        dm.querySelector("#xp-dm").innerHTML = `<table><thead><tr><th>City</th><th>Country</th><th style="text-align:right">Requests</th></tr></thead><tbody>${
+          c.map((x) => `<tr><td>${esc(x.city)}</td><td>${esc(ccName(x.cc))}</td><td class="n">${x.n}</td></tr>`).join("")}</tbody></table>`;
+      } else {
+        dm.querySelector("#xp-dm-sub").innerHTML = `Visitors are starting to ask for locals in cities around the world. Be one of the first locals listed in yours: <a href="#join">get listed</a>.`;
+      }
+    }).catch(() => { dm.hidden = true; });
+  }
+
   document.addEventListener("click", (e) => {
     const a = e.target.closest("a.xp-book"); if (a) count("expert-book/" + a.dataset.k, "Expert booking click: " + a.dataset.n);
     const s = e.target.closest("#xp-st-sub"); if (s) count("expert-subscribe/" + PK, "Expert subscribe click");

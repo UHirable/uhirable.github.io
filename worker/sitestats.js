@@ -4,7 +4,10 @@
 //   POST /api/site/stats   -> the counts for a range of days, plus today's use of the free database allowance (needs the review password)
 //   POST /api/site/q       -> one answer to the "Found what you need?" card (askq.js): {a: "yes"|"no", p} makes a row and returns its id,
 //                             then {id, need, other} adds what a "No" visitor was looking for to that same row
-//   POST /api/site/qstats  -> those answers for a range of days, for ask-stats.html (needs the review password)
+//   POST /api/site/qstats  -> those answers for a range of days, for ask-stats.html (needs the review password),
+//                             plus the "talk to a local" requests of the same days
+//   POST /api/site/want    -> "I want to talk to someone who lives in <city>" (locals.js): {cc, city}; counted once per visitor per city per day
+//   POST /api/site/demand  -> public: the cities asked for in the last 7 days with at least DEMAND_MIN requests (ask-someone-living-there.html)
 //
 // Only counts are kept: day (Cairo time), what was counted (a page, a country, a source, a click) and how many.
 // No IP, browser or personal data is stored. To tell one visitor from another for a day, a one-way code is made
@@ -19,7 +22,9 @@ const VIS = `CREATE TABLE IF NOT EXISTS site_vis (k TEXT PRIMARY KEY, day TEXT N
 const ASKQ = `CREATE TABLE IF NOT EXISTS askq (id TEXT PRIMARY KEY, created_at TEXT NOT NULL, day TEXT NOT NULL, found TEXT NOT NULL,
   need TEXT NOT NULL DEFAULT '', other TEXT NOT NULL DEFAULT '', country TEXT NOT NULL, page TEXT NOT NULL, vk TEXT NOT NULL)`;
 const NEEDS = ["Jobs in my country", "Remote jobs", "Visa sponsorship", "CV help", "Other"];
-const MAX_ASKQ = 2000;         // answers per day for the whole site
+const MAX_ASKQ = 2000;
+const MAX_WANT = 1500;         // "talk to a local" requests per day for the whole site
+const DEMAND_MIN = 3;          // a city shows on the public list once it has this many requests in 7 days         // answers per day for the whole site
 const MAX_EVENTS = 10000;      // per day, for the whole site (about 60,000 rows written at most)
 const MAX_PER_VISITOR = 300;   // per day, for one visitor
 const FREE_WRITES = 100000, FREE_READS = 5000000; // Cloudflare D1 Workers Free plan, per day (reset 00:00 UTC)
@@ -161,6 +166,35 @@ async function askq(request, env, b) {
   return json({ ok: true, id });
 }
 
+// "Talk to someone who lives there": a count per city, per day, and the country the request came from. Nothing personal is kept.
+const cityName = (v) => clean(v, 40).replace(/[^\p{L}\p{M} .'\-]/gu, "").replace(/\s+/g, " ").trim()
+  .toLowerCase().replace(/(^|[\s\-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
+async function want(request, env, b) {
+  const ua = request.headers.get("user-agent") || "";
+  if (!ua || BOT.test(ua) || !env.DB) return json({ ok: true });
+  const cc = String(b.cc || "").toLowerCase(), city = cityName(b.city);
+  if (!/^[a-z]{2}$/.test(cc) || city.length < 2) return json({ error: "Type a city." }, 400);
+  const day = cairoDay();
+  await env.DB.batch([env.DB.prepare(STATS), env.DB.prepare(VIS)]);
+  const total = await env.DB.prepare("INSERT INTO site_stats (day, dim, key, n) VALUES (?, 'wanttotal', '', 1) ON CONFLICT (day, dim, key) DO UPDATE SET n = n + 1 RETURNING n").bind(day).first();
+  if (!total || total.n > MAX_WANT) return json({ ok: true });
+  const ip = request.headers.get("cf-connecting-ip") || "";
+  const k = await digest([env.TALENT_ADMIN_PASSWORD || "uhirable", day, ip, ua, "want", cc, city].join("|"));
+  const first = await env.DB.prepare("INSERT OR IGNORE INTO site_vis (k, day, n) VALUES (?, ?, 1)").bind(k, day).run();
+  if (!first.meta || !first.meta.changes) return json({ ok: true });
+  const from = String((request.cf && request.cf.country) || "XX").toUpperCase().slice(0, 2);
+  await env.DB.batch([bump(env, day, "want", cc + "|" + city), bump(env, day, "wantfrom", cc + "|" + city + "|" + from)]);
+  return json({ ok: true });
+}
+async function demand(env) {
+  if (!env.DB) return json({ cities: [] });
+  await env.DB.prepare(STATS).run();
+  const since = cairoDay(new Date(Date.now() - 6 * 864e5));
+  const { results } = await env.DB.prepare("SELECT key, SUM(n) AS n FROM site_stats WHERE dim = 'want' AND day >= ? GROUP BY key HAVING SUM(n) >= ? ORDER BY n DESC LIMIT 20").bind(since, DEMAND_MIN).all();
+  return new Response(JSON.stringify({ min: DEMAND_MIN, cities: (results || []).map((r) => { const [cc, city] = r.key.split("|"); return { cc, city, n: r.n }; }) }),
+    { headers: { "content-type": "application/json; charset=utf-8", "cache-control": "public, max-age=600" } });
+}
+
 export async function siteStatsApi(request, env, url, ctx) {
   if (request.method !== "POST") return json({ error: "Not found." }, 404);
   const origin = request.headers.get("origin");
@@ -177,6 +211,14 @@ export async function siteStatsApi(request, env, url, ctx) {
     try { return await askq(request, env, b); } catch (e) { return json({ ok: true }); }
   }
 
+  if (url.pathname === "/api/site/want") {
+    try { return await want(request, env, b); } catch (e) { return json({ ok: true }); }
+  }
+
+  if (url.pathname === "/api/site/demand") {
+    try { return await demand(env); } catch (e) { return json({ cities: [] }); }
+  }
+
   if (url.pathname === "/api/site/qstats") {
     if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
     if (!(await same(String(b.password || ""), env.TALENT_ADMIN_PASSWORD))) {
@@ -186,7 +228,9 @@ export async function siteStatsApi(request, env, url, ctx) {
     await env.DB.prepare(ASKQ).run();
     const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
     const { results } = await env.DB.prepare("SELECT created_at, day, found, need, other, country, page FROM askq WHERE day >= ? AND day <= ? ORDER BY created_at DESC LIMIT 5000").bind(from, to).all();
-    return json({ today, from, to, answers: results, needs: NEEDS });
+    await env.DB.prepare(STATS).run();
+    const { results: wants } = await env.DB.prepare("SELECT key, SUM(n) AS n FROM site_stats WHERE day >= ? AND day <= ? AND dim = 'wantfrom' GROUP BY key ORDER BY n DESC LIMIT 500").bind(from, to).all();
+    return json({ today, from, to, answers: results, needs: NEEDS, wants });
   }
 
   if (url.pathname === "/api/site/stats") {

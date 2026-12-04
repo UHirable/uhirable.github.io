@@ -230,9 +230,9 @@ TPL = """<!DOCTYPE html>
 
   {footer}
 
-  <script src="script.js?v=90"></script>
+  <script src="script.js?v=91"></script>
   {countries}
-  <script src="experts.js?v=4"></script>
+  <script src="experts.js?v=5"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/track.js?v=3" defer></script>
 </body>
