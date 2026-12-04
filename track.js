@@ -69,11 +69,25 @@
       else if (u.protocol === "blob:" || u.protocol === "data:") label = "Download: " + (a.getAttribute("download") || "file");
       else if (!own(u.hostname)) { const h = host(u.hostname); label = named2(h + u.pathname) || h; }
       else if (/post-a-job/.test(u.pathname)) label = "Post a Job";
+      // The Experts section (experts-stats.html): the buttons that show interest from clients and from experts.
+      else if (/ask-someone-living-there/.test(u.pathname) && u.hash === "#join") label = "XP Become a Local Expert";
+      else if (/get-immigration-clients/.test(u.pathname)) label = "XP Get listed (consultants)";
+      else if (/immigration-experts/.test(u.pathname) && u.hash === "#join") label = "XP Get listed (consultants)";
+      else if (/talk-to-someone-living-in-/.test(u.pathname)) label = "XP See locals for a country";
+      else if (/immigration-(consultants|lawyers|solicitors)-/.test(u.pathname)) label = "XP See consultants for a country";
       else return;
     }
+    if (a.classList.contains("xp-book")) label = "XP Book a session with an expert";
     if (a.classList.contains("apply-btn")) label = "Apply → " + label;
     send({ e: "clk", p: page, k: label.slice(0, 80) });
   }, true);
+  // Starting to fill in the join form of the Experts section.
+  document.addEventListener("focusin", (ev) => {
+    const f = ev.target && ev.target.closest ? ev.target.closest("#xp-form, form.xp-form, #join form") : null;
+    if (!f || f.dataset.xpStarted) return;
+    f.dataset.xpStarted = "1";
+    send({ e: "clk", p: page, k: "XP Started the join form" });
+  });
   function named2(t) { for (const [re, n] of BRANDS) if (re.test(t)) return n; return ""; }
 
   // Time on the page: only while the page is in front of the visitor.

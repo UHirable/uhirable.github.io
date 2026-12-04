@@ -7,6 +7,8 @@
 //   POST /api/site/qstats  -> those answers for a range of days, for ask-stats.html (needs the review password),
 //                             plus the "talk to a local" requests of the same days
 //   POST /api/site/want    -> "I want to talk to someone who lives in <city>" (locals.js): {cc, city}; counted once per visitor per city per day
+//   POST /api/site/statslink -> the key of the private stats link, for the review password (worker/statskey.js)
+//   POST /api/site/xpstats -> the Experts section alone, for experts-stats.html: its pages, visitors, clicks and applications
 //   POST /api/site/demand  -> public: the cities asked for in the last 7 days with at least DEMAND_MIN requests (ask-someone-living-there.html)
 //
 // Only counts are kept: day (Cairo time), what was counted (a page, a country, a source, a click) and how many.
@@ -29,6 +31,8 @@ const MAX_EVENTS = 10000;      // per day, for the whole site (about 60,000 rows
 const MAX_PER_VISITOR = 300;   // per day, for one visitor
 const FREE_WRITES = 100000, FREE_READS = 5000000; // Cloudflare D1 Workers Free plan, per day (reset 00:00 UTC)
 
+import { statsKey, statsAllowed, passwordOk } from "./statskey.js";
+
 const BOT = /bot|crawl|spider|slurp|scrape|headless|lighthouse|preview|facebookexternalhit|whatsapp|telegram|slack|discord|curl|wget|python|java\/|go-http|axios|node-fetch/i;
 const cairoDay = (d = new Date()) => new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
 const isDay = (v) => /^\d{4}-\d{2}-\d{2}$/.test(String(v || ""));
@@ -49,6 +53,10 @@ async function same(a, b) {
   for (let i = 0; i < p.length; i++) diff |= p[i] ^ q[i];
   return diff === 0;
 }
+
+// Pages of the Experts section: the two main pages, the page for consultants, and the country pages.
+const XP_PAGES = ["/ask-someone-living-there", "/immigration-experts", "/get-immigration-clients", "/talk-to-someone-living-in-", "/immigration-consultants-", "/immigration-lawyers-", "/immigration-solicitors-"];
+const isXp = (page) => XP_PAGES.some((x) => page.startsWith(x));
 
 // Adds n (and seconds) to one count.
 const bump = (env, day, dim, key, n = 1, secs = 0) =>
@@ -85,6 +93,11 @@ async function countEvent(request, env, ctx, b) {
     const fresh = await env.DB.prepare("INSERT OR IGNORE INTO site_vis (k, day, n) VALUES (?, ?, 1)").bind(vk, day).run();
     if (fresh.meta && fresh.meta.changes) out.push(bump(env, day, "visitors", ""), bump(env, day, "vcountry", country));
     if (b.land) out.push(bump(env, day, "visits", ""), bump(env, day, "source", clean(b.src, 60) || "Direct"));
+    // The Experts section alone (experts-stats.html): where its readers are, and where visits that start on it come from.
+    if (isXp(page)) {
+      out.push(bump(env, day, "xpcountry", country));
+      if (b.land) out.push(bump(env, day, "xpsource", clean(b.src, 60) || "Direct"));
+    }
   } else if (e === "clk") {
     const label = clean(b.k, 80);
     if (!label) return;
@@ -221,7 +234,7 @@ export async function siteStatsApi(request, env, url, ctx) {
 
   if (url.pathname === "/api/site/qstats") {
     if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
-    if (!(await same(String(b.password || ""), env.TALENT_ADMIN_PASSWORD))) {
+    if (!(await statsAllowed(env, b))) {
       await new Promise((r) => setTimeout(r, 800));
       return json({ error: "Wrong password." }, 401);
     }
@@ -233,9 +246,41 @@ export async function siteStatsApi(request, env, url, ctx) {
     return json({ today, from, to, answers: results, needs: NEEDS, wants });
   }
 
+  if (url.pathname === "/api/site/statslink") {
+    if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
+    if (!(await passwordOk(env, b))) {
+      await new Promise((r) => setTimeout(r, 800));
+      return json({ error: "Wrong password." }, 401);
+    }
+    return json({ key: await statsKey(env) });
+  }
+
+  if (url.pathname === "/api/site/xpstats") {
+    if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
+    if (!(await statsAllowed(env, b))) {
+      await new Promise((r) => setTimeout(r, 800));
+      return json({ error: "Wrong password." }, 401);
+    }
+    await env.DB.prepare(STATS).run();
+    const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
+    const like = XP_PAGES.map(() => "key LIKE ?").join(" OR "), likes = XP_PAGES.map((x) => x + "%");
+    const [pages, others, wants] = await Promise.all([
+      env.DB.prepare(`SELECT day, dim, key, n, secs FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('page', 'time') AND (${like})`).bind(from, to, ...likes).all(),
+      env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND (dim IN ('xpcountry', 'xpsource', 'xpev') OR (dim IN ('click', 'clickpage') AND key LIKE 'XP %'))").bind(from, to).all(),
+      env.DB.prepare("SELECT key, SUM(n) AS n FROM site_stats WHERE day >= ? AND day <= ? AND dim = 'want' GROUP BY key ORDER BY n DESC LIMIT 300").bind(from, to).all(),
+    ]);
+    // Applications: numbers only, never a name or an email.
+    let status = [], applied = [];
+    try {
+      status = (await env.DB.prepare("SELECT kind, status, COUNT(*) AS n FROM experts GROUP BY kind, status").all()).results;
+      applied = (await env.DB.prepare("SELECT substr(created_at, 1, 10) AS day, kind, COUNT(*) AS n FROM experts WHERE substr(created_at, 1, 10) >= ? AND substr(created_at, 1, 10) <= ? GROUP BY day, kind").bind(from, to).all()).results;
+    } catch (e) {}
+    return json({ today, from, to, pages: pages.results, rows: others.results, wants: wants.results, status, applied });
+  }
+
   if (url.pathname === "/api/site/stats") {
     if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
-    if (!(await same(String(b.password || ""), env.TALENT_ADMIN_PASSWORD))) {
+    if (!(await statsAllowed(env, b))) {
       await new Promise((r) => setTimeout(r, 800));
       return json({ error: "Wrong password." }, 401);
     }

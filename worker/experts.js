@@ -149,6 +149,11 @@ async function startSubscription(env, id) {
   if (!r) return html("This link is not valid. Check your status on the page where you applied, or email hello@uhirable.com.");
   if (r.status === "live") return html("Your subscription is already active and your profile is live. Thank you!");
   if (r.status !== "approved") return html("Your application is not approved yet. We verify every profile within a day or two.");
+  // Counted for experts-stats.html: an approved expert opened their subscribe link.
+  try {
+    const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+    await env.DB.prepare("INSERT INTO site_stats (day, dim, key, n, secs) VALUES (?, 'xpev', ?, 1, 0) ON CONFLICT (day, dim, key) DO UPDATE SET n = n + 1").bind(day, "Opened the subscribe link (" + r.kind + ")").run();
+  } catch (e) {}
   const plan = await planUrl(env, r.kind, r.founding === 1);
   if (!plan) return html("The subscription link is being set up. Please try again within a day.");
   const planId = (plan.match(/[?&]plan_id=([A-Z0-9-]+)/i) || [])[1];

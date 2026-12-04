@@ -57,7 +57,7 @@
 <body>
 <div class="wrap">
   <h1>Site stats</h1>
-  <p class="sub">Visits, countries, sources, clicks and time on uhirable.com. <a href="job-stats.html">Job post clicks</a> · <a href="ask-stats.html">Found what you need?</a> · <a href="jobs-admin.html">Review job posts</a></p>
+  <p class="sub">Visits, countries, sources, clicks and time on uhirable.com. <a href="job-stats.html">Job post clicks</a> · <a href="ask-stats.html">Found what you need?</a> · <a href="experts-stats.html">Experts section</a> · <a href="jobs-admin.html">Review job posts</a></p>
   <div class="box" id="login">
     <label for="pw"><b>Review password</b></label>
     <input type="password" id="pw" autocomplete="current-password">
@@ -65,6 +65,7 @@
     <p id="err" hidden></p>
   </div>
   <div id="app" hidden>
+    <div class="box" id="plink" hidden style="background:#fff8e1;border-color:#ffc93c"><b>Your private link to the stats pages.</b> Save it as a bookmark: it opens the stats without the password, and it cannot approve or change anything. This device now opens the stats pages directly.<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><input id="plink-url" readonly style="flex:1;min-width:220px;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff"><button class="q" id="plink-copy">Copy</button></div></div>
     <div class="box quota" id="quota"></div>
     <div class="box">
       <div class="ranges" id="ranges"></div>
@@ -97,19 +98,21 @@
   const fmt = (n) => Number(n || 0).toLocaleString("en-US");
   const dur = (s) => { s = Math.round(s); if (!s) return "–"; const m = Math.floor(s / 60), r = s % 60; return m ? `${m}m ${String(r).padStart(2, "0")}s` : `${r}s`; };
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
-  let pw = "", today = "", range = "today", from = "", to = "";
+  let pw = "", key = "", today = "", range = "7", from = "", to = "";
   const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
   const RANGES = [
-    ["today", "Today", () => [today, today]],
-    ["yesterday", "Yesterday", () => [add(today, -1), add(today, -1)]],
     ["7", "Last 7 days", () => [add(today, -6), today]],
     ["month", "This month", () => [today.slice(0, 8) + "01", today]],
     ["last", "Last month", () => { const end = add(today.slice(0, 8) + "01", -1); return [end.slice(0, 8) + "01", end]; }],
   ];
-  const drawRanges = () => { $("#ranges").innerHTML = RANGES.map(([k, l]) => `<button class="q ${range === k ? "on" : ""}" data-r="${k}">${l}</button>`).join(""); };
+  const dayName = (d, i) => (i === 0 ? "Today" : new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }));
+  const drawRanges = () => {
+    const days = [0, 1, 2, 3, 4, 5, 6].map((i) => { const d = add(today, -i); return `<button class="q ${range === "custom" && from === d && to === d ? "on" : ""}" data-d="${d}">${dayName(d, i)}</button>`; }).join("");
+    $("#ranges").innerHTML = RANGES.map(([k, l]) => `<button class="q ${range === k ? "on" : ""}" data-r="${k}">${l}</button>`).join("") + '<span style="flex-basis:100%;height:0"></span>' + days;
+  };
 
   const load = async () => {
-    const r = await fetch("/api/site/stats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, from, to }) });
+    const r = await fetch("/api/site/stats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, key, from, to }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.error || "Something went wrong.");
     return d;
@@ -194,11 +197,35 @@
   };
 
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
-    try { await show(); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
+    try { await show(); link(); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
     catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
   $("#go").addEventListener("click", open);
+  // The private link (…#k=<key>) opens this page without the password. The key only reads stats and is remembered on this device.
+  const KEYNAME = "uh_stats_key";
+  const link = async () => {
+    try {
+      const r = await fetch("/api/site/statslink", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw }) });
+      const d = await r.json();
+      if (!d.key) return;
+      key = d.key; pw = "";
+      try { localStorage.setItem(KEYNAME, key); } catch (e) {}
+      $("#plink-url").value = location.origin + location.pathname.replace(/\.html$/, "") + "#k=" + key;
+      $("#plink").hidden = false;
+    } catch (e) {}
+  };
+  $("#plink-copy").addEventListener("click", async () => { const i = $("#plink-url"); i.select(); try { await navigator.clipboard.writeText(i.value); } catch (e) { document.execCommand("copy"); } $("#plink-copy").textContent = "Copied"; });
+  try {
+    const m = /[#&]k=([a-f0-9]{48})/.exec(location.hash);
+    if (m) { localStorage.setItem(KEYNAME, m[1]); history.replaceState(null, "", location.pathname); }
+    key = localStorage.getItem(KEYNAME) || "";
+  } catch (e) {}
+  if (key) show().then(() => { $("#login").hidden = true; $("#app").hidden = false; })
+    .catch(() => { key = ""; try { localStorage.removeItem(KEYNAME); } catch (e) {} $("#err").hidden = false; $("#err").textContent = "The private link no longer works. Enter the review password once to get a new one."; });
   $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
-  $("#ranges").addEventListener("click", (e) => { const b = e.target.closest("[data-r]"); if (!b) return; range = b.dataset.r; show().catch((x) => alert(x.message)); });
+  $("#ranges").addEventListener("click", (e) => {
+    const one = e.target.closest("[data-d]");
+    if (one) { range = "custom"; from = to = one.dataset.d; show().catch((x) => alert(x.message)); return; }
+    const b = e.target.closest("[data-r]"); if (!b) return; range = b.dataset.r; show().catch((x) => alert(x.message)); });
   $("#apply-range").addEventListener("click", () => {
     const f = $("#from").value, t = $("#to").value; if (!f || !t) return;
     range = "custom"; from = f <= t ? f : t; to = f <= t ? t : f; show().catch((x) => alert(x.message));

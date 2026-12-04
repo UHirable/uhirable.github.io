@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Experts section stats | U Hirable</title>
+  <link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6ff;color:#0d1240}
+    .wrap{max-width:980px;margin:0 auto;padding:22px 16px 60px}
+    h1{font-size:1.4rem;margin:0 0 4px}
+    .sub{margin:0 0 14px;color:#5b6290;font-size:.92rem}
+    .sub a{color:#0112ff;font-weight:700;margin-right:12px}
+    h2{font-size:1.05rem;margin:0 0 10px}
+    .box{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:18px;margin:0 0 14px}
+    input[type=password],input[type=date]{box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
+    input[type=password]{width:100%;margin:8px 0 12px}
+    button{font:inherit;font-weight:700;border:0;border-radius:12px;height:40px;padding:0 14px;cursor:pointer}
+    .p{background:#0112ff;color:#fff}.q{background:#eef0ff;color:#0112ff}
+    .ranges{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.ranges button.on{background:#0d1240;color:#fff}
+    .custom{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.9rem;color:#5b6290}
+    .quota .qrow{margin:0 0 14px}.quota .qrow:last-of-type{margin-bottom:6px}
+    .qtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.92rem;margin:0 0 6px}
+    .qtop b{font-size:1.02rem}
+    .qbar{height:14px;border-radius:99px;background:#eef0ff;overflow:hidden}
+    .qbar>span{display:block;height:100%;border-radius:99px;background:#0c8f4d}
+    .qbar.warn>span{background:#e0a100}.qbar.bad>span{background:#c62828}
+    .left{font-weight:800}.left.warn{color:#8a6200}.left.bad{color:#c62828}.left.ok{color:#0c8f4d}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
+    .kpi{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:14px 16px}
+    .kpi b{display:block;font-size:1.8rem;line-height:1.1}
+    .kpi span{color:#5b6290;font-size:.85rem;font-weight:600}
+    .kpi.hl{background:#0112ff;border-color:#0112ff;color:#fff}.kpi.hl span{color:#cfd6ff}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .grid2 .box{margin:0}
+    .tw{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;font-size:.92rem}
+    th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #eef0ff;vertical-align:top}
+    th{font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;color:#5b6290}
+    td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+    td.a{font-weight:800;color:#0112ff}
+    td.pg{overflow-wrap:anywhere}
+    .pages-on{font-size:.8rem;color:#5b6290;margin-top:3px;overflow-wrap:anywhere}
+    .bar{height:8px;border-radius:99px;background:#eef0ff;overflow:hidden;min-width:50px}
+    .bar>span{display:block;height:100%;background:#0112ff}.bar.g>span{background:#ffc93c}
+    .more{margin-top:10px}
+    .empty{color:#5b6290}
+    .note{font-size:.82rem;color:#5b6290;line-height:1.55;margin:0}
+    #err{color:#791f1f;font-weight:700}
+    @media (max-width:720px){.grid2{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.kpi b{font-size:1.4rem}.kpis{gap:8px}.kpi{padding:12px}th.hide,td.hide{display:none}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Experts section stats</h1>
+  <p class="sub">Immigration consultants and "Ask someone living there": visits, interest and applications. <a href="experts-admin.html">Review experts</a> · <a href="site-stats.html">Site stats</a> · <a href="job-stats.html">Job post clicks</a> · <a href="ask-stats.html">Found what you need?</a></p>
+  <div class="box" id="login">
+    <label for="pw"><b>Review password</b></label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <button class="p" id="go">Open</button>
+    <p id="err" hidden></p>
+  </div>
+  <div id="app" hidden>
+    <div class="box" id="plink" hidden style="background:#fff8e1;border-color:#ffc93c"><b>Your private link to the stats pages.</b> Save it as a bookmark: it opens the stats without the password, and it cannot approve or change anything. This device now opens the stats pages directly.<div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><input id="plink-url" readonly style="flex:1;min-width:220px;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff"><button class="q" id="plink-copy">Copy</button></div></div>
+    <div class="box">
+      <div class="ranges" id="ranges"></div>
+      <div class="custom"><label>From <input type="date" id="from"></label><label>To <input type="date" id="to"></label><button class="q" id="apply-range">Show</button><button class="q" id="reload">Refresh</button></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b id="k-views">0</b><span>Page views in the section</span></div>
+      <div class="kpi"><b id="k-wants">0</b><span>Asked to talk to a local</span></div>
+      <div class="kpi hl"><b id="k-applied">0</b><span>Applications sent</span></div>
+      <div class="kpi"><b id="k-live">0</b><span>Experts live now</span></div>
+    </div>
+    <div class="box"><h2>Pages</h2><div class="tw" id="pages"></div></div>
+    <div class="grid2">
+      <div class="box"><h2>Countries of the readers</h2><div class="tw" id="countries"></div></div>
+      <div class="box"><h2>Where visits that start in the section came from</h2><div class="tw" id="sources"></div></div>
+    </div>
+    <div class="grid2" style="margin-top:14px">
+      <div class="box"><h2>Interest from clients</h2><div class="tw" id="clients"></div></div>
+      <div class="box"><h2>Interest from experts</h2><div class="tw" id="experts"></div></div>
+    </div>
+    <div class="box" style="margin-top:14px"><h2>Cities people asked for</h2><div class="tw" id="wants"></div></div>
+    <div class="box"><h2>Applications and subscriptions</h2><div class="tw" id="apps"></div></div>
+    <div class="box"><h2>By day</h2><div class="tw" id="days"></div></div>
+    <div class="box"><p class="note">Days follow Cairo time. Page views and time are counted since the pages went live. Countries, sources and the click counts on this page are counted from 4 December 2026, the day this page was added. A click counts once per visitor per button per day. Applications and experts are numbers only: names stay on the review page. Your own browser is not counted.</p></div>
+  </div>
+</div>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  try { localStorage.setItem("uh_owner", "1"); } catch (e) {}
+  const names = (() => { try { return new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) { return null; } })();
+  const cname = (c) => { c = String(c || "").toUpperCase(); if (c === "UK") c = "GB"; return c === "XX" || c === "T1" ? "Unknown" : (names && names.of(c)) || c; };
+  const fmt = (n) => Number(n || 0).toLocaleString("en-US");
+  const dur = (s) => { s = Math.round(s); if (!s) return "–"; const m = Math.floor(s / 60), r = s % 60; return m ? `${m}m ${String(r).padStart(2, "0")}s` : `${r}s`; };
+  let pw = "", key = "", today = "", range = "7", from = "", to = "";
+  const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+  const RANGES = [
+    ["7", "Last 7 days", () => [add(today, -6), today]],
+    ["month", "This month", () => [today.slice(0, 8) + "01", today]],
+    ["last", "Last month", () => { const end = add(today.slice(0, 8) + "01", -1); return [end.slice(0, 8) + "01", end]; }],
+  ];
+  const dayName = (d, i) => (i === 0 ? "Today" : new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }));
+  const drawRanges = () => {
+    const days = [0, 1, 2, 3, 4, 5, 6].map((i) => { const d = add(today, -i); return `<button class="q ${range === "custom" && from === d && to === d ? "on" : ""}" data-d="${d}">${dayName(d, i)}</button>`; }).join("");
+    $("#ranges").innerHTML = RANGES.map(([k, l]) => `<button class="q ${range === k ? "on" : ""}" data-r="${k}">${l}</button>`).join("") + '<span style="flex-basis:100%;height:0"></span>' + days;
+  };
+  const load = async () => {
+    const r = await fetch("/api/site/xpstats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, key, from, to }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || "Something went wrong.");
+    return d;
+  };
+  const show = async () => {
+    if (!today) { const d = await load(); today = d.today; }
+    if (range !== "custom") [from, to] = RANGES.find((x) => x[0] === range)[2]();
+    $("#from").value = from; $("#to").value = to;
+    drawRanges();
+    const d = await load();
+    today = d.today;
+    draw(d);
+  };
+  const table = (head, rows, empty) => rows.length ? `<table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>` : `<p class="empty">${empty}</p>`;
+  const sum = (list, f) => { const o = {}; list.forEach((r) => { const k = f(r); if (k == null) return; o[k] = (o[k] || 0) + r.n; }); return Object.entries(o).sort((a, b) => b[1] - a[1]); };
+  const bars = (id, head, list, empty, label) => {
+    const max = Math.max(1, ...list.map((x) => x[1]));
+    $(id).innerHTML = table(`<th>${head}</th><th class="n">Count</th><th class="hide"></th>`, list.map(([k, n]) => `<tr><td>${label ? label(k) : esc(k)}</td><td class="n a">${fmt(n)}</td><td class="hide" style="width:30%"><div class="bar"><span style="width:${Math.round((n / max) * 100)}%"></span></div></td></tr>`), empty);
+  };
+  // What each kind of page is, so the list reads by purpose and not only by address.
+  const kindOf = (p) => /^\/talk-to-someone-living-in-/.test(p) ? "Locals, country page" : /^\/ask-someone-living-there/.test(p) ? "Locals, main page" : /^\/immigration-experts/.test(p) ? "Consultants, main page"
+    : /^\/get-immigration-clients/.test(p) ? "For consultants (get listed)" : "Consultants, country page";
+  const CLIENT = /^XP (Book|See|Ask)/, EXPERT = /^XP (Become|Get listed|Started)/;
+
+  const draw = (d) => {
+    const pages = (d.pages || []).map((r) => ({ ...r, key: r.key.replace(/\.html$/, "") })), rows = d.rows || [];
+    const pv = {}, tm = {};
+    pages.forEach((r) => { const o = r.dim === "page" ? pv : tm; o[r.key] = o[r.key] || { n: 0, secs: 0 }; o[r.key].n += r.n; o[r.key].secs += r.secs || 0; });
+    const views = Object.values(pv).reduce((a, v) => a + v.n, 0);
+    const wantTotal = (d.wants || []).reduce((a, r) => a + r.n, 0);
+    const applied = (d.applied || []).reduce((a, r) => a + r.n, 0);
+    const st = (kind, status) => (d.status || []).filter((r) => r.kind === kind && r.status === status).reduce((a, r) => a + r.n, 0);
+    $("#k-views").textContent = fmt(views);
+    $("#k-wants").textContent = fmt(wantTotal);
+    $("#k-applied").textContent = fmt(applied);
+    $("#k-live").textContent = fmt(st("consultant", "live") + st("local", "live"));
+
+    const pl = Object.entries(pv).sort((a, b) => b[1].n - a[1].n);
+    $("#pages").innerHTML = table('<th>Page</th><th>What it is</th><th class="n">Views</th><th class="n">Avg time</th>', pl.map(([p, v]) => { const t = tm[p];
+      return `<tr><td class="pg"><a href="${esc(p)}" target="_blank" rel="noopener">${esc(p)}</a></td><td>${kindOf(p)}</td><td class="n a">${fmt(v.n)}</td><td class="n">${t && t.n ? dur(t.secs / t.n) : "–"}</td></tr>`; }), "No visits to the section in this period yet.");
+
+    bars("#countries", "Country", sum(rows.filter((r) => r.dim === "xpcountry"), (r) => r.key), "Nothing counted in this period yet.", (k) => esc(cname(k)));
+    bars("#sources", "Source", sum(rows.filter((r) => r.dim === "xpsource"), (r) => r.key), "No visit started in the section in this period yet.");
+    const clicks = sum(rows.filter((r) => r.dim === "click"), (r) => r.key.replace(/^XP /, ""));
+    const raw = sum(rows.filter((r) => r.dim === "click"), (r) => r.key);
+    const pick = (re) => raw.filter(([k]) => re.test(k)).map(([k, n]) => [k.replace(/^XP /, ""), n]);
+    const client = pick(CLIENT); if (wantTotal) client.unshift(["Asked to talk to a local (sent a city)", wantTotal]);
+    bars("#clients", "What they did", client.sort((a, b) => b[1] - a[1]), "No client interest counted in this period yet.");
+    const ev = sum(rows.filter((r) => r.dim === "xpev"), (r) => r.key);
+    const expert = pick(EXPERT).concat(applied ? [["Sent the application", applied]] : [], ev);
+    bars("#experts", "What they did", expert.sort((a, b) => b[1] - a[1]), "No expert interest counted in this period yet.");
+
+    bars("#wants", "City", (d.wants || []).map((r) => { const [cc, city] = String(r.key).split("|"); return [`${city || "?"}, ${cname(cc)}`, r.n]; }), "Nobody asked for a city in this period yet.");
+
+    const KINDS = [["consultant", "Immigration consultants"], ["local", "Someone living there"]];
+    const inRange = (kind) => (d.applied || []).filter((r) => r.kind === kind).reduce((a, r) => a + r.n, 0);
+    $("#apps").innerHTML = table('<th>Kind</th><th class="n">Applied in this period</th><th class="n">Waiting for review</th><th class="n">Approved, not subscribed</th><th class="n">Live (subscribed)</th><th class="n">Rejected</th>',
+      KINDS.map(([k, l]) => `<tr><td>${l}</td><td class="n a">${fmt(inRange(k))}</td><td class="n">${fmt(st(k, "pending"))}</td><td class="n">${fmt(st(k, "approved"))}</td><td class="n">${fmt(st(k, "live"))}</td><td class="n">${fmt(st(k, "rejected"))}</td></tr>`), "") +
+      '<p class="note">The last four columns show how things stand now, whatever period is chosen.</p>';
+
+    const ds = {};
+    const put = (day, f, n) => { ds[day] = ds[day] || { views: 0, clicks: 0, wants: 0, applied: 0 }; ds[day][f] += n; };
+    pages.forEach((r) => { if (r.dim === "page") put(r.day, "views", r.n); });
+    rows.forEach((r) => { if (r.dim === "click") put(r.day, "clicks", r.n); });
+    (d.applied || []).forEach((r) => put(r.day, "applied", r.n));
+    const days = []; for (let x = d.to; x >= d.from && days.length < 400; x = add(x, -1)) days.push(x);
+    const maxV = Math.max(1, ...days.map((x) => (ds[x] ? ds[x].views : 0)));
+    $("#days").innerHTML = table('<th>Day</th><th class="n">Views</th><th class="n">Clicks</th><th class="n">Applications</th><th class="hide"></th>', days.map((x) => { const v = ds[x] || { views: 0, clicks: 0, applied: 0 };
+      return `<tr><td>${esc(x)}${x === d.today ? " <b>(today)</b>" : ""}</td><td class="n a">${fmt(v.views)}</td><td class="n">${fmt(v.clicks)}</td><td class="n">${fmt(v.applied)}</td><td class="hide" style="width:28%"><div class="bar"><span style="width:${Math.round((v.views / maxV) * 100)}%"></span></div></td></tr>`; }), "");
+  };
+
+  const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
+    try { await show(); link(); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
+    catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
+  $("#go").addEventListener("click", open);
+  const KEYNAME = "uh_stats_key";
+  const link = async () => {
+    try {
+      const r = await fetch("/api/site/statslink", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw }) });
+      const d = await r.json();
+      if (!d.key) return;
+      key = d.key; pw = "";
+      try { localStorage.setItem(KEYNAME, key); } catch (e) {}
+      $("#plink-url").value = location.origin + location.pathname.replace(/\.html$/, "") + "#k=" + key;
+      $("#plink").hidden = false;
+    } catch (e) {}
+  };
+  $("#plink-copy").addEventListener("click", async () => { const i = $("#plink-url"); i.select(); try { await navigator.clipboard.writeText(i.value); } catch (e) { document.execCommand("copy"); } $("#plink-copy").textContent = "Copied"; });
+  try {
+    const m = /[#&]k=([a-f0-9]{48})/.exec(location.hash);
+    if (m) { localStorage.setItem(KEYNAME, m[1]); history.replaceState(null, "", location.pathname); }
+    key = localStorage.getItem(KEYNAME) || "";
+  } catch (e) {}
+  if (key) show().then(() => { $("#login").hidden = true; $("#app").hidden = false; })
+    .catch(() => { key = ""; try { localStorage.removeItem(KEYNAME); } catch (e) {} $("#err").hidden = false; $("#err").textContent = "The private link no longer works. Enter the review password once to get a new one."; });
+  $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  $("#ranges").addEventListener("click", (e) => {
+    const one = e.target.closest("[data-d]");
+    if (one) { range = "custom"; from = to = one.dataset.d; show().catch((x) => alert(x.message)); return; }
+    const b = e.target.closest("[data-r]"); if (!b) return; range = b.dataset.r; show().catch((x) => alert(x.message)); });
+  $("#apply-range").addEventListener("click", () => {
+    const f = $("#from").value, t = $("#to").value; if (!f || !t) return;
+    range = "custom"; from = f <= t ? f : t; to = f <= t ? t : f; show().catch((x) => alert(x.message));
+  });
+  $("#reload").addEventListener("click", () => show().catch((x) => alert(x.message)));
+})();
+</script>
+</body>
+</html>
