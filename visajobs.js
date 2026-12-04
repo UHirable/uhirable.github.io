@@ -52,6 +52,8 @@
 .vj-m{display:block;width:100%;margin:6px 0 0;background:#eef0ff;color:#0112ff;border:0;border-radius:12px;padding:10px;font:inherit;font-weight:700;cursor:pointer}
 .vj-n{background:#fff6cc;border:1.5px solid #f5d77a;border-radius:14px;padding:11px 14px;color:#5a4a1a;font-size:.9rem;line-height:1.5;margin:12px 0 0}.vj-n b{color:#3d3000}
 .vj-n.solo{margin:6px 0 22px}
+.vj-cs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}.vj-c{background:#0112ff;color:#fff!important;font-weight:700;font-size:.88rem;border-radius:99px;padding:8px 14px;text-decoration:none}
+.vj-c.alt{background:#fff;color:#0112ff!important;border:1.5px solid #dde1ff;padding:7px 13px}
 .vj-next{margin:28px auto 8px;max-width:1160px}.vj-next h2{font-size:1.25rem;color:#050b3f;margin:0 0 12px}
 .vj-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.vj-g a{display:block;background:#fff;border:1.5px solid #dde1ff;border-radius:18px;padding:15px 16px;text-decoration:none;color:#0d1240}
 .vj-g a:hover{border-color:#0112ff}.vj-g b{display:block;color:#0112ff;margin-bottom:3px}.vj-g span{font-size:.9rem;color:#5b6290;line-height:1.45}
@@ -65,7 +67,14 @@
   const note = cc === "ae"
     ? `<b>Never pay for a job or a visa.</b> In the UAE the employer pays for your recruitment, travel and residency permit, and charging a worker recruitment fees is illegal. <a href="check-uae-job-offer.html">Check a job offer</a>`
     : `<b>These companies are not job adverts.</b> They are on an official government list of employers that can sponsor visas. Look for open roles on each company's own careers page. A genuine employer never asks you to pay for a job offer or a visa.`;
-  const noteEl = document.createElement("p"); noteEl.className = "vj-n solo"; noteEl.innerHTML = note; place(noteEl);
+  // A clear next step for people who came for a job with sponsorship, not only a list of employers ("Found what you need?":
+  // every visitor who said no on these pages was looking for visa sponsorship). Canada has no sponsored adverts in the feed,
+  // so it points to Job Bank's official list of adverts from employers recruiting candidates from abroad.
+  const btn = (h, t, ext) => `<a class="vj-c${ext ? "" : " alt"}" href="${h}"${ext ? ' target="_blank" rel="noopener"' : ""}>${t}</a>`;
+  const cta = `<span class="vj-cs">${cc === "ca"
+    ? btn("https://www.jobbank.gc.ca/findajob/foreign-candidates", "Jobs from employers recruiting from abroad (Job Bank) &rarr;", true)
+    : btn("visa-sponsorship-jobs.html", "Jobs that offer visa sponsorship &rarr;", false).replace(" alt", "")}${box ? btn("#cv-jobs", "Live jobs on this page &darr;", false) : ""}</span>`;
+  const noteEl = document.createElement("p"); noteEl.className = "vj-n solo"; noteEl.innerHTML = note + cta; place(noteEl);
 
   // Visitors from a country WhatJobs pays in get a "Hiring now in <their country>" box at the top of the page,
   // above the visa jobs box, since those are the jobs (and clicks) from where they actually are (homejobs.js).
@@ -136,7 +145,7 @@
 <p class="vj-sub">Current adverts that say the employer sponsors a visa. Read each advert before you apply.</p>
 <ul class="vj-l">${jobs.map((j, i) => `<li${i >= FIRST ? " hidden" : ""}><div class="vj-x"><a class="vj-t" href="${esc(j.link)}" target="_blank" rel="noopener nofollow sponsored">${esc(j.title)}</a><span class="vj-s">${esc(j.snippet)}</span></div><a class="vj-a apply-btn" href="${esc(j.link)}" target="_blank" rel="noopener nofollow sponsored">Apply</a></li>`).join("")}</ul>
 ${jobs.length > FIRST ? `<button type="button" class="vj-m">Show ${jobs.length - FIRST} more jobs</button>` : ""}
-<p class="vj-n">${note}</p>`;
+<p class="vj-n">${note}${cta}</p>`;
     noteEl.replaceWith(el);
     const more = el.querySelector(".vj-m");
     if (more) more.addEventListener("click", () => { el.querySelectorAll(".vj-l li[hidden]").forEach((li) => { li.hidden = false; }); more.remove(); count("visa-jobs/more/" + cc, "Visa jobs: show more"); });

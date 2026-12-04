@@ -69,6 +69,8 @@
       else if (u.protocol === "blob:" || u.protocol === "data:") label = "Download: " + (a.getAttribute("download") || "file");
       else if (!own(u.hostname)) { const h = host(u.hostname); label = named2(h + u.pathname) || h; }
       else if (/post-a-job/.test(u.pathname)) label = "Post a Job";
+      else if (a.closest("#visa-strip")) label = "Visa strip: " + a.textContent.replace(/\s+/g, " ").trim();
+      else if (a.closest(".vj-cs")) label = "Visa next step: " + a.textContent.replace(/\s+/g, " ").trim();
       // The Experts section (experts-stats.html): the buttons that show interest from clients and from experts.
       else if (/ask-someone-living-there/.test(u.pathname) && u.hash === "#join") label = "XP Become a Local Expert";
       else if (/get-immigration-clients/.test(u.pathname)) label = "XP Get listed (consultants)";

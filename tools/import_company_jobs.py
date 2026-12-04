@@ -479,7 +479,7 @@ def job_page(j, sh, v):
   <script src="cvjobs.js?v=%(vc)s"></script>
   <script src="script.js?v=%(sv)s"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script src="/track.js?v=3" defer></script>
+<script src="/track.js?v=4" defer></script>
 </body>
 </html>
 """ % {"url": url, "title": e(title), "desc": e(desc), "links": head_links, "ld": dump(posting(j, url)), "crumbs": dump(crumbs),
@@ -554,7 +554,7 @@ def list_page(jobs, sh):
 %(foot)s  <script>(function(){var q=document.getElementById("cj-q"),li=[].slice.call(document.querySelectorAll(".cj-l li")),none=document.getElementById("cj-none");q.addEventListener("input",function(){var t=q.value.trim().toLowerCase(),n=0;li.forEach(function(x){var ok=!t||x.getAttribute("data-t").indexOf(t)>-1;x.hidden=!ok;if(ok)n++});[].forEach.call(document.querySelectorAll(".cj-l"),function(u){var any=u.querySelector("li:not([hidden])");u.hidden=!any;u.previousElementSibling.hidden=!any});none.hidden=n>0})})();</script>
   <script src="script.js?v=%(sv)s"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script src="/track.js?v=3" defer></script>
+<script src="/track.js?v=4" defer></script>
 </body>
 </html>
 """ % {"n": n, "nc": len(companies), "desc": e(desc), "url": url, "links": head_links, "ld": json.dumps(ld), "top": top,
