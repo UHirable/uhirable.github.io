@@ -133,6 +133,7 @@ const PAGES = [
   ["Search Jobs (live jobs by country)", "jobs.html"],
   ["Remote Jobs", "remote-jobs.html"],
   ["Jobs posted directly by employers", "direct-from-employers.html"],
+  ["Jobs on company careers pages: open roles at well-known companies (for example Stripe, Spotify, Monzo, Datadog), refreshed every day; you apply on the company's own site", "company-jobs.html"],
   ["Visa sponsorship jobs", "visa-sponsorship-jobs.html"],
   ["UK visa sponsor companies", "uk-visa-sponsors.html"],
   ["VanHack: tech jobs abroad and Move to Canada (keep your remote job, relocate to Canada)", "vanhack.html"],
