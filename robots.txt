@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://uhirable.com/sitemap.xml
 Sitemap: https://uhirable.com/sitemap-jobs.xml
+Sitemap: https://uhirable.com/sitemap-company-jobs.xml
