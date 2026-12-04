@@ -40,9 +40,9 @@
   const join = "ask-someone-living-there.html#join";
   // Country pages of the Experts section (tools/build_expert_country_pages.py).
   const LOCALS = { ca: "canada", uk: "uk", us: "usa", au: "australia", de: "germany", ae: "uae", nz: "new-zealand", nl: "netherlands" };
-  const CONS = { ca: "canada", uk: "uk", us: "usa", au: "australia", nz: "new-zealand" };
+  const CONS = { ca: "immigration-consultants-canada", uk: "immigration-consultants-uk", us: "immigration-consultants-usa", au: "immigration-consultants-australia", nz: "immigration-consultants-new-zealand", de: "immigration-lawyers-germany", ie: "immigration-solicitors-ireland" };
   const more = (LOCALS[cc] ? `<a href="talk-to-someone-living-in-${LOCALS[cc]}.html">See locals in ${esc(place)} →</a>` : "") +
-    (CONS[cc] ? `<a href="immigration-consultants-${CONS[cc]}.html">Visa questions? Licensed consultants →</a>` : "");
+    (CONS[cc] ? `<a href="${CONS[cc]}.html">Visa questions? Licensed ${cc === "de" ? "lawyers" : cc === "ie" ? "solicitors" : "consultants"} →</a>` : "");
 
   if (!document.getElementById("lx-css")) {
     const st = document.createElement("style"); st.id = "lx-css";

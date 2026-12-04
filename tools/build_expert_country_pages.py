@@ -45,6 +45,12 @@ CONS = [
  dict(slug="usa", cc="us", xcc="us", name="the USA", h1="US immigration attorneys and DOJ accredited representatives",
       who="In the United States, only a licensed attorney or a Department of Justice accredited representative working for a recognized organization may give immigration legal advice. An \"immigration consultant\" or \"notario\" may not.",
       reg=("US Department of Justice, EOIR", "https://www.justice.gov/eoir"), lic="state bar number or DOJ accreditation"),
+ dict(slug="germany", file="immigration-lawyers-germany", cc="de", xcc="de", name="Germany", h1="Immigration lawyers for Germany (Rechtsanwalt)", n="lawyers", s="lawyer",
+      who="In Germany, paid legal advice on immigration is reserved for admitted lawyers (Rechtsanwalt or Rechtsanwältin) under the Legal Services Act (RDG). Every admitted lawyer appears in the official nationwide directory kept by the German Federal Bar (BRAK).",
+      reg=("Official German lawyer directory (BRAK)", "https://bravsearch.bea-brak.de/bravsearch/"), lic="full name and bar association (Rechtsanwaltskammer)"),
+ dict(slug="ireland", file="immigration-solicitors-ireland", cc="ie", xcc="ie", name="Ireland", h1="Immigration solicitors for Ireland", n="solicitors", s="solicitor",
+      who="Ireland has no separate register of immigration consultants. Legal advice on immigration comes from solicitors, who must hold a current practising certificate from the Law Society of Ireland.",
+      reg=("Law Society of Ireland: Find a Solicitor", "https://www.lawsociety.ie/find-a-solicitor"), lic="full name and firm, as shown on the Law Society register"),
 ]
 CONS_BY = {c["slug"]: c for c in CONS}
 LOCAL_BY = {c["slug"]: c for c in LOCAL}
@@ -134,24 +140,25 @@ for c in LOCAL:
     made.append((f, f"Talk to someone living in {c['name']}", f"1:1 calls with verified people living in {c['the']}", c["name"]))
 
 for c in CONS:
-    slug = "immigration-consultants-" + c["slug"]
+    slug = c.get("file") or "immigration-consultants-" + c["slug"]
+    N, S = c.get("n", "consultants"), c.get("s", "consultant")
     loc = LOCAL_BY.get(c["slug"])
-    faq = [("How do I know the consultant is really licensed?", f"Every profile on U Hirable shows the license number, and it is checked on the official register before the profile appears. You can check it yourself too: {c['reg'][0]} ({c['reg'][1]})."),
-           ("Am I paying for a job or a visa?", "No, never. You pay for the consultant's time and advice only. Only governments issue visas. Anyone who sells a visa or a job offer is running a scam."),
-           ("How do I book and pay?", "Each profile has the consultant's own booking link and price. You book their calendar and pay them directly. U Hirable takes no commission and holds no money."),
-           ("I am a licensed consultant. How do I get listed?", "Apply on the page for immigration consultants. Your license is checked on the official register, your first month is free, and clients book and pay you directly.")]
+    faq = [(f"How do I know the {S} is really licensed?", f"Every profile on U Hirable shows the license details, and they are checked on the official register before the profile appears. You can check it yourself too: {c['reg'][0]} ({c['reg'][1]})."),
+           ("Am I paying for a job or a visa?", f"No, never. You pay for the {S}'s time and advice only. Only governments issue visas. Anyone who sells a visa or a job offer is running a scam."),
+           ("How do I book and pay?", f"Each profile has the {S}'s own booking link and price. You book their calendar and pay them directly. U Hirable takes no commission and holds no money."),
+           (f"I am a licensed {S}. How do I get listed?", "Apply on the page for immigration consultants. Your license is checked on the official register, your first month is free, and clients book and pay you directly.")]
     rel = (f'<li><a href="talk-to-someone-living-in-{c["slug"]}.html">Talk to someone living in {e(loc["name"])}</a></li>' if loc else "") + "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in (loc["links"] if loc else []))
     body = f'''        <div class="gd">
           <p class="gd-note"><b>Last checked: December 2026.</b> This page is general information, not legal or immigration advice. Confirm who may advise you on the official site: <a href="{c["reg"][1]}" target="_blank" rel="noopener">{e(c["reg"][0])}</a></p>
-          <p class="gd-answer">{e(c["who"])} On U Hirable, every consultant's license is checked on the official register before the profile appears, and you can book a 1:1 session and pay them directly.</p>
-          <h2>Consultants for {e(c["name"])} you can book</h2>
+          <p class="gd-answer">{e(c["who"])} On U Hirable, every {S}'s license is checked on the official register before the profile appears, and you can book a 1:1 session and pay them directly.</p>
+          <h2>{N.capitalize()} for {e(c["name"])} you can book</h2>
           <div id="xpc" data-kind="consultant" data-cc="{c["cc"]}" data-xcc="{c["xcc"]}" data-name="{e(c["name"])}">
             <div class="xp-list" id="xpc-list"></div>
-            <p class="xpc-empty" id="xpc-empty">The first consultants for {e(c["name"])} are being verified on the official register now. See <a href="immigration-experts.html">all licensed immigration consultants</a>. Licensed yourself? <a href="get-immigration-clients.html">Get listed</a>, first month free.</p>
+            <p class="xpc-empty" id="xpc-empty">The first {N} for {e(c["name"])} are being verified on the official register now. See <a href="immigration-experts.html">all licensed immigration consultants</a>. Licensed yourself? <a href="get-immigration-clients.html">Get listed</a>, first month free.</p>
           </div>
-          <h2>Check any consultant yourself</h2>
+          <h2>Check any {S} yourself</h2>
           <ol class="gd-steps">
-            <li><b>Ask for the number.</b> A real professional gives you their {e(c["lic"])} without hesitation.</li>
+            <li><b>Ask for the details.</b> A real professional gives you their {e(c["lic"])} without hesitation.</li>
             <li><b>Search the official register.</b> <a href="{c["reg"][1]}" target="_blank" rel="noopener">{e(c["reg"][0])}</a>. The name and the status must match.</li>
             <li><b>Never pay for a visa or a job offer.</b> You pay for advice and for preparing your application. Only the government decides and issues the visa.</li>
           </ol>
@@ -162,7 +169,7 @@ for c in CONS:
             <li>Which documents to prepare, and in what order</li>
             <li>What the process and the government fees look like</li>
           </ul>
-          <p class="gd-warn"><b>Only governments issue visas.</b> U Hirable is a directory: sessions and payments are between you and the consultant, and listed consultants agree never to charge anyone for a job or a visa.</p>
+          <p class="gd-warn"><b>Only governments issue visas.</b> U Hirable is a directory: sessions and payments are between you and the {S}, and listed {N} agree never to charge anyone for a job or a visa.</p>
         </div>
         <section id="cv-jobs" aria-label="Live jobs" data-cc="{c["cc"]}" data-q="" data-title="Live jobs in {e(c["name"])}" data-sub="Current openings from our job-search partners. Type your job title to narrow the list." data-page="{slug}"></section>
         <div class="gd">
@@ -173,9 +180,9 @@ for c in CONS:
         </div>'''
     nm = c["name"][4:] if c["name"].startswith("the ") else c["name"]
     f = page(slug, f"{c['h1']}: Book a 1:1 Session | U Hirable",
-             f"Book a 1:1 session with a licensed immigration professional for {c['name']}. Every license is checked on the official register. You pay the consultant directly.",
+             f"Book a 1:1 session with a licensed immigration professional for {c['name']}. Every license is checked on the official register. You pay the {S} directly.",
              f"Immigration experts · {nm}", c["h1"],
-             f"Every license is checked on the official register before the profile appears. Book a 1:1 session on visa routes, eligibility and paperwork, and pay the consultant directly.",
+             f"Every license is checked on the official register before the profile appears. Book a 1:1 session on visa routes, eligibility and paperwork, and pay the {S} directly.",
              body, faq, ("Immigration Experts", "immigration-experts.html"), c["cc"])
     made.append((f, c["h1"], "Book a 1:1 session; every license checked on the official register", c["name"]))
 

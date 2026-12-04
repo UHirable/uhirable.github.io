@@ -26,7 +26,7 @@ import { EmailMessage } from "cloudflare:email";
 const FOUNDING_SLOTS = 5;
 const PRICES = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } };
 const PLAN_KEYS = { consultant: { f: "pp_cons_f", r: "pp_cons_r" }, local: { f: "pp_local_f", r: "pp_local_r" } };
-const BODIES = ["CICC (Canada)", "OISC/IAA (UK)", "MARA (Australia)", "IAA (New Zealand)", "US attorney / DOJ accredited", "Other official register"];
+const BODIES = ["CICC (Canada)", "OISC/IAA (UK)", "MARA (Australia)", "IAA (New Zealand)", "US attorney / DOJ accredited", "Rechtsanwalt (Germany)", "Solicitor (Ireland)", "Other official register"];
 const MAX_PENDING = 200;
 
 const json = (body, status = 200, headers = {}) =>

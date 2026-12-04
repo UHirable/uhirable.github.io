@@ -160,6 +160,8 @@ const PAGES = [
   ["Cost of living in Toronto for newcomers (pages also exist for vancouver, calgary and montreal: cost-of-living-{city}-newcomers.html)", "cost-of-living-toronto-newcomers.html"],
   ["Talk to someone living in a specific country before moving there (Canada, UK, USA, Australia, Germany, UAE, New Zealand, Netherlands): pages follow talk-to-someone-living-in-{country}.html, for example Canada", "talk-to-someone-living-in-canada.html"],
   ["Talk to someone living in the UK before you move", "talk-to-someone-living-in-uk.html"],
+  ["Immigration lawyers for Germany (Rechtsanwalt), each checked on the official German lawyer directory", "immigration-lawyers-germany.html"],
+  ["Immigration solicitors for Ireland, each checked on the Law Society of Ireland register", "immigration-solicitors-ireland.html"],
   ["Licensed immigration consultants by country, with the official register to check them (Canada RCIC, UK IAA/OISC, Australia MARA, New Zealand IAA, US attorneys): pages follow immigration-consultants-{country}.html, for example Canada", "immigration-consultants-canada.html"],
   ["Become a Local Expert: people already living in a country can earn from paid calls with people planning to move there (they set their own price, clients pay them directly, first month free)", "ask-someone-living-there.html#join"],
   ["For licensed immigration consultants (RCIC, MARA, OISC/IAA, US attorneys): get a verified profile and clients on U Hirable, no commission, first month free", "get-immigration-clients.html"],
