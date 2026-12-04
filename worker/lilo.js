@@ -156,6 +156,8 @@ const PAGES = [
   ["Jobs with visa sponsorship in the UAE (Live adverts that say the employer sponsors the visa; the employer pays for the visa and recruitment fees are illegal)", "uae-visa-sponsorship-jobs.html"],
   ["Licensed immigration consultants for paid 1:1 sessions, every license checked on the official register; the consultant is paid directly and nobody can sell a job or a visa", "immigration-experts.html"],
   ["Ask someone living there: paid 1:1 calls with verified people already living and working in the destination country (real salaries, rent and job-hunt advice; you pay for their time, never for a job or a visa)", "ask-someone-living-there.html"],
+  ["Cost of living in Canada for newcomers: official average rent, transit pass and minimum wage in Toronto, Vancouver, Calgary and Montreal, side by side", "cost-of-living-canada-newcomers.html"],
+  ["Cost of living in Toronto for newcomers (pages also exist for vancouver, calgary and montreal: cost-of-living-{city}-newcomers.html)", "cost-of-living-toronto-newcomers.html"],
   ["Talk to someone living in a specific country before moving there (Canada, UK, USA, Australia, Germany, UAE, New Zealand, Netherlands): pages follow talk-to-someone-living-in-{country}.html, for example Canada", "talk-to-someone-living-in-canada.html"],
   ["Talk to someone living in the UK before you move", "talk-to-someone-living-in-uk.html"],
   ["Licensed immigration consultants by country, with the official register to check them (Canada RCIC, UK IAA/OISC, Australia MARA, New Zealand IAA, US attorneys): pages follow immigration-consultants-{country}.html, for example Canada", "immigration-consultants-canada.html"],

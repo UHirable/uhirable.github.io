@@ -13,7 +13,7 @@ XP_CSS = "\n".join(l for l in XP_CSS.split("\n") if l.startswith((".xp-list", ".
 # cc = the code used by the job search on this site; xcc = the code experts pick in the join form
 LOCAL = [
  dict(slug="canada", cc="ca", xcc="ca", name="Canada", the="Canada", cities="Toronto, Vancouver, Calgary or Montreal",
-      links=[("jobs-for-international-students-canada.html", "Jobs for international students in Canada"), ("pgwp-jobs-canada.html", "PGWP jobs in Canada"), ("canada-lmia-employers.html", "Canada LMIA employers list")]),
+      links=[("cost-of-living-canada-newcomers.html", "Cost of living in Canada for newcomers"), ("jobs-for-international-students-canada.html", "Jobs for international students in Canada"), ("pgwp-jobs-canada.html", "PGWP jobs in Canada"), ("canada-lmia-employers.html", "Canada LMIA employers list")]),
  dict(slug="uk", cc="uk", xcc="gb", name="the UK", the="the United Kingdom", cities="London, Manchester, Birmingham or Edinburgh",
       links=[("jobs-for-international-students-uk.html", "Jobs for international students in the UK"), ("graduate-visa-jobs-uk.html", "Graduate visa jobs in the UK"), ("uk-visa-sponsors.html", "UK visa sponsorship companies")]),
  dict(slug="usa", cc="us", xcc="us", name="the USA", the="the United States", cities="New York, Houston, Chicago or the Bay Area",
