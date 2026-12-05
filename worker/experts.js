@@ -4,7 +4,9 @@
 //   kind "local"      -> people living in the destination country who take 1:1 calls
 //
 //   GET  /api/experts         -> live expert cards + how many founding slots are used
-//   POST /api/experts         -> an expert sends the join form (checked by Turnstile); saved as "pending"
+//   POST /api/experts         -> an expert sends the join form (checked by Turnstile); saved as "pending".
+//                                Someone living there also attaches a CV (PDF): it is emailed to the owner with the
+//                                notification and is never written to the database or kept anywhere on the site.
 //                                with "short": true only the few sign-up fields are needed (experts.html); the rest comes later
 //   POST /api/experts/profile -> { id } tells what that expert still has to fill in; with the fields it saves them
 //                                (price, booking link, languages, years, bio, and the role for locals)
@@ -31,6 +33,7 @@ const PRICES = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } };
 const PLAN_KEYS = { consultant: { f: "pp_cons_f", r: "pp_cons_r" }, local: { f: "pp_local_f", r: "pp_local_r" } };
 const BODIES = ["CICC (Canada)", "OISC/IAA (UK)", "MARA (Australia)", "IAA (New Zealand)", "US attorney / DOJ accredited", "Rechtsanwalt (Germany)", "Solicitor (Ireland)", "Other official register"];
 const MAX_PENDING = 200;
+const CV_MAX = 3 * 1024 * 1024; // the CV of someone living there: PDF, 3 MB at most
 
 const json = (body, status = 200, headers = {}) =>
   new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", ...headers } });
@@ -72,6 +75,7 @@ function readForm(b) {
   const licenseNo = line(b.licenseNo, 40), licenseBody = line(b.licenseBody, 60);
   const linkedin = String(b.linkedin || "").trim().slice(0, 200), booking = String(b.booking || "").trim().slice(0, 300);
   const years = whole(b.years, 60), price = whole(b.price, 2000), bio = text(b.bio, 700);
+  const video = String(b.video || "").trim().slice(0, 300);
   if (!kind) return { error: "Choose which kind of expert you are." };
   if (name.length < 2) return { error: "Enter your name." };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return { error: "Enter your email address." };
@@ -84,16 +88,17 @@ function readForm(b) {
     if (b.short !== true && role.length < 2) return { error: "Enter what you do there (your job or role)." };
     if (!/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\/[^\s/?#]{2,100}\/?$/i.test(linkedin)) return { error: "Enter your LinkedIn profile link, like https://www.linkedin.com/in/your-name" };
   }
+  if (kind === "local" && video && !okUrl(video)) return { error: "The video link must start with https://. It is optional: leave it empty if you have none." };
   if (b.consent !== true) return { error: "Tick the box to agree before you sign up." };
   // The short sign-up: the card details are asked for after approval (readProfile).
-  if (b.short === true) return { row: { kind, name, email, countries, cc, role: "", licenseNo, licenseBody, linkedin: linkedin.replace(/\/$/, ""), years: 0, languages: "", price: 0, booking: "", bio: "", short: true } };
+  if (b.short === true) return { row: { kind, name, email, countries, cc, role: "", licenseNo, licenseBody, linkedin: linkedin.replace(/\/$/, ""), years: 0, languages: "", price: 0, booking: "", bio: "", short: true, video: kind === "local" ? video : "" } };
   if (Number.isNaN(years)) return { error: "Enter your years of experience" + (kind === "local" ? " living there" : "") + " as a number." };
   if (languages.length < 2) return { error: "Enter the languages you speak." };
   if (Number.isNaN(price) || price < 5) return { error: "Enter your price per session in US dollars (at least 5)." };
   if (!okUrl(booking)) return { error: "Enter your booking link (https://...), such as a Calendly or Cal.com page where clients book and pay you." };
   if (bio.length < 80) return { error: "Write at least 80 characters about who you help and how a session works." };
   if (/(https?:\/\/|www\.)/i.test(bio)) return { error: "Links are not allowed in the bio. Your booking link has its own field." };
-  return { row: { kind, name, email, countries, cc, role, licenseNo, licenseBody, linkedin: linkedin.replace(/\/$/, ""), years, languages, price, booking, bio } };
+  return { row: { kind, name, email, countries, cc, role, licenseNo, licenseBody, linkedin: linkedin.replace(/\/$/, ""), years, languages, price, booking, bio, video: kind === "local" ? video : "" } };
 }
 
 async function human(env, token, ip) {
@@ -105,19 +110,26 @@ async function human(env, token, ip) {
 }
 
 // Tells the owner that an expert application is waiting. A failure here never blocks the form.
-async function notify(env, r) {
+async function notify(env, r, cv) {
   const note = (v) => env.DB.prepare("INSERT INTO meta (k, v) VALUES ('last_notify_expert', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(new Date().toISOString() + " " + v).run().catch(() => {});
   if (!env.MAIL || !env.TALENT_NOTIFY_EMAIL) return note("skipped: " + (!env.MAIL ? "no MAIL binding" : "no TALENT_NOTIFY_EMAIL"));
   const from = "talent@uhirable.com", to = env.TALENT_NOTIFY_EMAIL;
   const subject = "New expert application: " + r.name + " (" + (r.kind === "consultant" ? "Immigration consultant" : "Living there") + ")";
-  const body = ["A new expert application is waiting for your review.", "", "Kind: " + (r.kind === "consultant" ? "Licensed immigration consultant" : "Someone living there"),
+  let body = ["A new expert application is waiting for your review.", "", "Kind: " + (r.kind === "consultant" ? "Licensed immigration consultant" : "Someone living there"),
     "Name: " + r.name, "Email: " + r.email, "Countries: " + r.countries,
     r.kind === "consultant" ? "License: " + r.licenseBody + " " + r.licenseNo : "Role there: " + r.role,
     r.linkedin ? "LinkedIn: " + r.linkedin : "",
+    r.video ? "Intro video: " + r.video : "",
+    cv ? "CV: attached to this email. It is not kept on the site, so save it from here." : "",
     ...(r.short ? ["", "Short sign-up: price, booking link and bio are filled in by the expert after you approve."]
       : ["Experience: " + r.years + " years", "Languages: " + r.languages, "Price: $" + r.price + " per session", "Booking: " + r.booking, "", "Bio:", r.bio]), "",
     "Review it here: https://uhirable.com/experts-admin.html"].filter((l) => l !== "").join("\n");
-  try { await env.MAIL.send({ from, to, subject, text: body }); await note("sent"); }
+  // The CV travels only as an attachment on this one email. If the attachment is refused, the note still goes out and says so.
+  if (cv) {
+    try { await env.MAIL.send({ from, to, subject, text: body, attachments: [{ content: cv.data, filename: cv.name, type: "application/pdf", disposition: "attachment" }] }); return note("sent with CV"); }
+    catch (e) { body = body.replace("CV: attached to this email. It is not kept on the site, so save it from here.", "CV: could NOT be attached (" + String((e && e.message) || e).slice(0, 120) + "). Ask the applicant to email it to you."); }
+  }
+  try { await env.MAIL.send({ from, to, subject, text: body }); await note(cv ? "sent WITHOUT the CV" : "sent"); }
   catch (e) {
     try {
       const b64 = btoa(String.fromCharCode(...new TextEncoder().encode(body))).replace(/(.{76})/g, "$1\r\n");
@@ -251,7 +263,7 @@ export async function expertsApi(request, env, url, ctx) {
     id TEXT PRIMARY KEY, created_at TEXT NOT NULL, status TEXT NOT NULL, kind TEXT NOT NULL,
     name TEXT NOT NULL, email TEXT NOT NULL, countries TEXT NOT NULL, cc TEXT, role TEXT,
     license_no TEXT, license_body TEXT, linkedin TEXT, years INTEGER, languages TEXT, price INTEGER,
-    booking_url TEXT NOT NULL, bio TEXT NOT NULL, founding INTEGER DEFAULT 0, decided_at TEXT, consent_at TEXT)`).run();
+    booking_url TEXT NOT NULL, bio TEXT NOT NULL, founding INTEGER DEFAULT 0, decided_at TEXT, consent_at TEXT, sub_id TEXT, video_url TEXT)`).run();
 
   if (path === "/api/experts" && request.method === "GET") {
     const { results } = await env.DB.prepare("SELECT * FROM experts WHERE status = 'live' ORDER BY founding DESC, decided_at ASC LIMIT 200").all();
@@ -265,7 +277,18 @@ export async function expertsApi(request, env, url, ctx) {
   if (path === "/api/experts/paypal") return paypalHook(request, env);
   const origin = request.headers.get("origin");
   if (origin && new URL(origin).host !== url.host) return json({ error: "Not allowed." }, 403);
-  const b = await request.json().catch(() => null);
+  // The join form of someone living there comes as a form with a file (the CV); everything else is JSON.
+  let b = null, cvFile = null;
+  if (path === "/api/experts" && /^multipart\/form-data/i.test(request.headers.get("content-type") || "")) {
+    if (Number(request.headers.get("content-length") || 0) > CV_MAX + 200000) return json({ error: "The CV is too large. Attach a PDF under 3 MB." }, 413);
+    const fd = await request.formData().catch(() => null);
+    if (fd) {
+      b = {};
+      for (const [k, v] of fd) if (typeof v === "string") b[k] = v;
+      b.short = b.short === "true"; b.consent = b.consent === "true";
+      const f = fd.get("cv"); if (f && typeof f !== "string") cvFile = f;
+    }
+  } else b = await request.json().catch(() => null);
   if (!b || typeof b !== "object") return json({ error: "Bad request." }, 400);
 
   if (path === "/api/experts") {
@@ -273,16 +296,25 @@ export async function expertsApi(request, env, url, ctx) {
     if (b.website) return json({ ok: true }); // hidden field only robots fill in
     const f = readForm(b);
     if (f.error) return json({ error: f.error }, 400);
+    // Someone living there: the CV is required, a real PDF, under 3 MB. It is only passed on by email below.
+    let cv = null;
+    if (f.row.kind === "local") {
+      if (!cvFile || !cvFile.size) return json({ error: "Attach your CV as a PDF." }, 400);
+      if (cvFile.size > CV_MAX) return json({ error: "The CV is too large. Attach a PDF under 3 MB." }, 400);
+      const data = await cvFile.arrayBuffer(), head = new Uint8Array(data.slice(0, 5));
+      if (!(head[0] === 0x25 && head[1] === 0x50 && head[2] === 0x44 && head[3] === 0x46 && head[4] === 0x2d)) return json({ error: "The CV must be a PDF file." }, 400);
+      cv = { data, name: "CV - " + (f.row.name.replace(/[^A-Za-z0-9 ._-]/g, "").trim() || "expert") + ".pdf" };
+    }
     if (!(await human(env, b.token, request.headers.get("cf-connecting-ip")))) return json({ error: "The robot check did not pass. Please try it again." }, 400);
     const waiting = await env.DB.prepare("SELECT COUNT(*) AS n FROM experts WHERE status = 'pending'").first();
     if (waiting && waiting.n >= MAX_PENDING) return json({ error: "We are reviewing many applications right now. Please try again tomorrow." }, 429);
     const dup = await env.DB.prepare("SELECT id FROM experts WHERE lower(email) = ? AND status != 'rejected'").bind(f.row.email).first();
     if (dup) return json({ error: "An application with this email has already been sent. Check your status below on this page." }, 409);
     const r = f.row, now = new Date().toISOString();
-    await env.DB.prepare(`INSERT INTO experts (id, created_at, status, kind, name, email, countries, cc, role, license_no, license_body, linkedin, years, languages, price, booking_url, bio, consent_at)
-      VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
-      .bind(crypto.randomUUID(), now, r.kind, r.name, r.email, r.countries, r.cc, r.role, r.licenseNo, r.licenseBody, r.linkedin, r.years, r.languages, r.price, r.booking, r.bio, now).run();
-    if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, r)); else await notify(env, r);
+    await env.DB.prepare(`INSERT INTO experts (id, created_at, status, kind, name, email, countries, cc, role, license_no, license_body, linkedin, years, languages, price, booking_url, bio, consent_at, video_url)
+      VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
+      .bind(crypto.randomUUID(), now, r.kind, r.name, r.email, r.countries, r.cc, r.role, r.licenseNo, r.licenseBody, r.linkedin, r.years, r.languages, r.price, r.booking, r.bio, now, r.video || "").run();
+    if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, r, cv)); else await notify(env, r, cv);
     return json({ ok: true });
   }
 
@@ -346,7 +378,7 @@ export async function expertsApi(request, env, url, ctx) {
       paypal = { keys: ppReady(env), webhook: !!env.PAYPAL_WEBHOOK_ID, ok: false };
       if (paypal.keys) { try { paypal.ok = !!(await ppToken(env)); } catch (e) {} }
     }
-    return json({ experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, complete: complete(r), created: r.created_at.slice(0, 10) })), plans, paypal, prices: PRICES,
+    return json({ experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, complete: complete(r), created: r.created_at.slice(0, 10), video: r.video_url || "" })), plans, paypal, prices: PRICES,
       founding: { consultant: await foundingUsed(env, "consultant"), local: await foundingUsed(env, "local") } });
   }
 

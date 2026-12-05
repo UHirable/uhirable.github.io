@@ -88,6 +88,7 @@
       <p class="m">${t.kind === "consultant" ? "Licensed immigration consultant" : "Living there"} · ${esc(t.countries)} · ${t.years} yrs · ${esc(t.languages)}</p>
       ${t.kind === "consultant" ? `<p class="m"><b>License: ${esc(t.license)}</b> — check it on the official register before approving.</p>` : `<p class="m">Role: ${esc(t.role)}</p>`}
       ${t.linkedin ? `<p class="m"><a href="${esc(t.linkedin)}" target="_blank" rel="noopener">${esc(t.linkedin)}</a></p>` : ""}
+      ${t.kind === "local" ? `<p class="m"><b>CV:</b> attached to the "New expert application" email for this person (not kept on the site).${t.video ? ` · <a href="${esc(t.video)}" target="_blank" rel="noopener">Intro video</a>` : " · No intro video"}</p>` : ""}
       <p class="m">Email: ${esc(t.email)} · ${t.complete ? `$${t.price}/session · <a href="${esc(t.booking)}" target="_blank" rel="noopener">booking link</a>` : "<b>Short sign-up:</b> they add price, booking link and bio from the link in your approval email, before PayPal"}</p>
       </div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
       <p class="s">${esc(t.bio)}</p><div class="acts">

@@ -162,7 +162,7 @@ const PAGES = [
   ["Immigration solicitors for Ireland, each checked on the Law Society of Ireland register", "immigration-solicitors-ireland.html"],
   ["Licensed immigration consultants by country, with the official register to check them (Canada RCIC, UK IAA/OISC, Australia MARA, New Zealand IAA, US attorneys): pages follow immigration-consultants-{country}.html, for example Canada", "immigration-consultants-canada.html"],
   ["Join U Hirable as a licensed immigration consultant or as a local expert: one short sign-up page, first month free, clients pay the expert directly", "experts.html"],
-  ["Become a Local Expert: people already living in a country can earn from paid calls with people planning to move there (they set their own price, clients pay them directly, first month free)", "experts.html#local"],
+  ["Become a Local Expert: people already living in a country can earn from paid calls with people planning to move there (they set their own price, clients pay them directly, first month free; U Hirable reviews their LinkedIn profile and CV, and may ask for a short video call if needed)", "experts.html#local"],
   ["For licensed immigration consultants (RCIC, MARA, OISC/IAA, US attorneys): get a verified profile and clients on U Hirable, no commission, first month free", "get-immigration-clients.html"],
   ["Jobs for international students in the UK (Hours you can work in term time and holidays, and live part-time jobs)", "jobs-for-international-students-uk.html"],
   ["Graduate visa jobs in the UK (18 months from 2027, what you can work as, and finding a sponsor in time)", "graduate-visa-jobs-uk.html"],

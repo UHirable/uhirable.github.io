@@ -2,7 +2,7 @@
 """Builds experts.html: the one simple sign-up page for experts (white page, two halves, blue buttons), and turns
 immigration-experts.html and ask-someone-living-there.html into small pages that send visitors to it.
   left half   licensed immigration consultants  (short form: name, email, country, licensing body, licence number)
-  right half  people living abroad              (short form: name, email, country, city, LinkedIn)
+  right half  people living abroad              (short form: name, email, country, city, LinkedIn, CV as a PDF, optional video link)
 The rest of the profile (price, booking link, bio) is asked for after approval: experts.html?finish=<id>.
 Clients looking for an expert use the country pages (tools/build_expert_country_pages.py).
 The header, footer and head links are taken from the current experts.html. Run from the repo root."""
@@ -25,7 +25,7 @@ BODIES = ["CICC (Canada)", "OISC/IAA (UK)", "MARA (Australia)", "IAA (New Zealan
 FAQ = [
     ("What does it cost?", "The first month is free. After that it is a flat monthly listing: $19 for the first 5 consultants and $7 for the first 5 locals (kept for as long as they stay), then $25 and $10. You pay by PayPal and can cancel any time."),
     ("Does U Hirable take a commission?", "No. Clients book on your own calendar and pay you directly. U Hirable is a directory and holds no money."),
-    ("How are experts checked?", "A consultant's licence is checked on the official register of their regulator. Someone living abroad is checked through their LinkedIn profile and a short video call. Nothing from the call is recorded or stored."),
+    ("How are experts checked?", "A consultant's licence is checked on the official register of their regulator. For someone living abroad, we review their LinkedIn profile and their CV ourselves. If needed, we may ask for a short video call. The CV goes to our review team by email and is not kept on the site or shown publicly."),
     ("What happens after I sign up?", "We check your application within a day or two and email you one link. There you add your price, your booking link and a few lines about your sessions, then start your free month. Your profile goes live right after."),
     ("Can I charge for a job or a visa?", "Never. Experts sell their time and advice only. Only governments issue visas, and nobody genuine sells a job."),
 ]
@@ -53,6 +53,10 @@ CSS = """
 .xs form .xs-ok input[type=checkbox]{display:inline-block;width:16px;height:16px;min-width:16px;margin:3px 0 0;padding:0;flex:none}.xs-ok span{flex:1}
 .xs-btn{display:block;width:100%;border:0;cursor:pointer;text-align:center;background:#0112ff;color:#fff!important;font:inherit;font-weight:700;font-size:1rem;border-radius:10px;padding:14px;margin-top:6px;text-decoration:none}
 .xs-btn:hover{background:#000ed6}.xs-btn:disabled{opacity:.6}
+.xs form input[type=file]{display:block;width:100%;box-sizing:border-box;margin-top:5px;padding:9px 10px;border:1.5px dashed #b9c0d6;border-radius:10px;background:#fff;color:#111318;font:inherit;font-weight:500;font-size:.88rem}.xs form input[type=file]::file-selector-button{margin-right:10px;border:0;border-radius:8px;background:#0112ff;color:#fff;font:inherit;font-weight:700;font-size:.82rem;padding:7px 12px;cursor:pointer}
+.xs-hint{display:block;margin-top:5px;font-weight:500;font-size:.76rem;color:#5b6172;line-height:1.4}
+.xs-vid{display:inline-flex;align-items:center;gap:8px;margin:0 0 12px;padding:9px 14px;border:1.5px solid #cfd4e2;border-radius:10px;background:#fff;color:#0112ff;font:inherit;font-weight:700;font-size:.86rem;cursor:pointer}.xs-vid:hover{border-color:#0112ff}
+.xs-rev{margin:12px 0 0;font-size:.82rem;color:#4a5060;line-height:1.5;text-align:center}
 .xs-hp{position:absolute;left:-9999px}.xs-ts{margin:0 0 8px}
 .xs-msg{margin:12px 0 0;padding:11px 14px;border-radius:10px;font-size:.92rem;line-height:1.5}
 .xs-msg.ok{background:#eaf7ef;color:#11663a}.xs-msg.bad{background:#fdecec;color:#a11919}
@@ -91,14 +95,18 @@ MAIN = f"""<main class="xs">
       <span class="xs-free">FIRST MONTH FREE</span>
       <p class="xs-k">For people living abroad</p>
       <h2>Get paid for short calls about life in your city</h2>
-      <ul class="xs-pts"><li data-price="local">First month free, then $7 a month</li><li>You set your own price and hours</li><li>A short video call confirms who you are</li></ul>
+      <ul class="xs-pts"><li data-price="local">First month free, then $7 a month</li><li>You set your own price and hours</li><li>We review your LinkedIn profile and CV</li></ul>
       <form class="xp-form" data-kind="local" novalidate>
         <label>Full name<input type="text" name="name" maxlength="60" autocomplete="name" required></label>
         <label>Email<input type="email" name="email" maxlength="120" autocomplete="email" required></label>
         <label>Country you live in<select name="cc" required></select></label>
         <label>City<input type="text" name="city" maxlength="60" required></label>
         <label>LinkedIn profile link<input type="url" name="linkedin" maxlength="200" placeholder="https://www.linkedin.com/in/your-name" required></label>
+        <label>Your CV (PDF, up to 3 MB)<input type="file" name="cv" accept="application/pdf,.pdf" required><small class="xs-hint">Sent to our review team only. Not kept on the site and never shown publicly.</small></label>
+        <button type="button" class="xs-vid" aria-expanded="false" aria-controls="xs-vidf"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="13" height="12" rx="3"/><path d="M15.5 10.5l6-3.5v10l-6-3.5z"/></svg>Add a short intro video (optional)</button>
+        <label id="xs-vidf" hidden>Link to your video (Loom, YouTube or Google Drive)<input type="url" name="video" maxlength="300" placeholder="https://"></label>
         {TAIL}
+        <p class="xs-rev">We review every application. If needed, we may ask for a short video call.</p>
       </form>
     </div></section>
   </div>
@@ -127,7 +135,7 @@ MAIN = f"""<main class="xs">
     </details>
     <details id="details"><summary>More details: how it works, prices and questions</summary>
       <h3>How it works</h3>
-      <ol><li>Sign up above. It takes a minute.</li><li>We check your licence or your LinkedIn profile within a day or two.</li><li>You get one link by email: add your price and booking link, then start your free month.</li><li>Your profile goes live. Clients book your calendar and pay you directly.</li></ol>
+      <ol><li>Sign up above. It takes a minute.</li><li>We review your licence, or your LinkedIn profile and CV, within a day or two.</li><li>You get one link by email: add your price and booking link, then start your free month.</li><li>Your profile goes live. Clients book your calendar and pay you directly.</li></ol>
       {"".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in FAQ)}
     </details>
   </div>
@@ -159,7 +167,7 @@ page = f"""<!DOCTYPE html>
 {foot.strip()}
 {countries}
   <script src="script.js?v={script_v}"></script>
-  <script src="experts-signup.js?v=2"></script>
+  <script src="experts-signup.js?v=3"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 {track}
 </body>

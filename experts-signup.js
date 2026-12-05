@@ -27,6 +27,9 @@
   const ready = new Promise((ok) => { window.xsTsReady = ok; });
   const loadCheck = () => { if (document.getElementById("xs-ts-js")) return; const s = document.createElement("script"); s.id = "xs-ts-js"; s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=xsTsReady"; s.async = true; document.head.appendChild(s); };
 
+  // The optional video link stays folded away until someone asks for it.
+  document.querySelectorAll(".xs-vid").forEach((t) => t.addEventListener("click", () => { const f = document.getElementById(t.getAttribute("aria-controls")); f.hidden = !f.hidden; t.setAttribute("aria-expanded", String(!f.hidden)); if (!f.hidden) f.querySelector("input").focus(); }));
+
   document.querySelectorAll("form.xp-form").forEach((form) => {
     const kind = form.dataset.kind, msg = $(".xs-msg", form), btn = $("button[type=submit]", form);
     form.addEventListener("focusin", () => { loadCheck(); ready.then(() => { if (widgets[kind] === undefined) widgets[kind] = turnstile.render($(".xs-ts", form), { sitekey: SITE_KEY }); }); }, { once: true });
@@ -38,10 +41,22 @@
         licenseBody: val("licenseBody"), licenseNo: val("licenseNo"), linkedin: val("linkedin"), website: val("website"), consent: form.consent.checked,
         token: window.turnstile && widgets[kind] !== undefined ? turnstile.getResponse(widgets[kind]) : "" };
       if (kind === "local" && city.length < 2) return say(msg, "Enter the city you live in.");
+      // Someone living there attaches a CV (PDF). It is passed on to the review team by email and is not kept on the site.
+      let fd = null;
+      if (kind === "local") {
+        const cv = form.cv && form.cv.files[0], video = val("video");
+        if (!cv) return say(msg, "Attach your CV as a PDF.");
+        if (!/\.pdf$/i.test(cv.name) && cv.type !== "application/pdf") return say(msg, "The CV must be a PDF file.");
+        if (cv.size > 3 * 1024 * 1024) return say(msg, "The CV is too large. Attach a PDF under 3 MB.");
+        if (video && !/^https:\/\/\S{6,}$/i.test(video)) return say(msg, "The video link must start with https://. It is optional: leave it empty if you have none.");
+        fd = new FormData();
+        Object.entries({ ...b, video }).forEach(([k, v]) => fd.append(k, String(v)));
+        fd.append("cv", cv, "cv.pdf");
+      }
       btn.disabled = true; btn.textContent = "Sending…";
       try {
-        const { ok, d } = await post("/api/experts", b);
-        if (ok && d.ok) { form.reset(); say(msg, "Thank you! We check every application within a day or two. You then get an email with one link to finish your profile and start your free month.", true); count("expert-apply/" + kind, "Expert application"); }
+        const { ok, d } = fd ? await fetch("/api/experts", { method: "POST", body: fd }).then(async (r) => ({ ok: r.ok, d: await r.json().catch(() => ({})) })) : await post("/api/experts", b);
+        if (ok && d.ok) { form.reset(); const vf = form.querySelector("#xs-vidf"); if (vf) vf.hidden = true; say(msg, "Thank you! We check every application within a day or two. You then get an email with one link to finish your profile and start your free month.", true); count("expert-apply/" + kind, "Expert application"); }
         else { say(msg, d.error || "Couldn't send it. Please try again."); if (window.turnstile && widgets[kind] !== undefined) turnstile.reset(widgets[kind]); }
       } catch (x) { say(msg, "Couldn't send it. Please check your connection and try again."); }
       btn.disabled = false; btn.textContent = "Sign up";

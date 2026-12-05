@@ -95,7 +95,7 @@ made = []
 for c in LOCAL:
     slug = "talk-to-someone-living-in-" + c["slug"]
     cons = CONS_BY.get(c["slug"])
-    faq = [(f"Who will I talk to?", f"Someone who lives and works in {c['the']} now. U Hirable checks their LinkedIn history there and speaks to them on a short video call before the profile is shown."),
+    faq = [(f"Who will I talk to?", f"Someone who lives and works in {c['the']} now. U Hirable reviews their LinkedIn history there and their CV before the profile is shown, and asks for a short video call if needed."),
            ("Is this legal or immigration advice?", "No. It is life advice from personal experience: rent, salaries, neighbourhoods, the job hunt and daily life. For visa rules, talk to a licensed immigration consultant."),
            ("How much does a call cost and who do I pay?", "Each local sets their own price, shown on their profile. You book their calendar and pay them directly. U Hirable takes no commission and holds no money."),
            (f"I live in {c['the']}. Can I take calls?", "Yes. Apply on the Ask Someone Living There page. Your first month is free, then a flat monthly listing fee. You set your own price and clients pay you directly.")]
