@@ -79,7 +79,7 @@
   document.querySelectorAll(".rv-stars button").forEach((b) => b.addEventListener("click", () => { stars = +b.dataset.s; document.querySelectorAll(".rv-stars button").forEach((x) => x.classList.toggle("on", +x.dataset.s <= stars)); }));
   post({ t }).then(({ ok, d }) => {
     if (!ok) return say(d.error || "This review link is not valid.");
-    $("#rv-h").textContent = "How was your session with " + d.name + "?"; f.hidden = false;
+    $("#rv-h").textContent = (d.first ? d.first + ", how" : "How") + " was your session with " + d.name + "?"; if (d.first) f.name.value = d.first; f.hidden = false;
   }).catch(() => say("Couldn't open this page. Please try again."));
   f.addEventListener("submit", async (e) => {
     e.preventDefault();

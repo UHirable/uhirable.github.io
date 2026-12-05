@@ -53,7 +53,7 @@
     <div class="tabs" id="tabs"></div>
     <div id="rows"></div>
     <h2 style="margin:28px 0 6px">Review requests to send</h2>
-    <p class="m">Clients who left their email when booking. The site emails them the review link 2 days later by itself; if a request shows here, the automatic email could not go out, so send it from Gmail and press "Sent". <span id="rq-wait"></span></p>
+    <p class="m">Clients who gave their name and email before booking. The site emails them the review link 2 days later by itself; if a request shows here, the automatic email could not go out, so send it from Gmail and press "Sent". <span id="rq-wait"></span></p>
     <div id="rq"></div>
     <h2 style="margin:28px 0 6px">Reviews and reports</h2>
     <p class="m">A review appears on the consultant's card only after you press "Show it". Reports (something went wrong) are never shown publicly.</p>
@@ -108,7 +108,7 @@
   const gmail = (q) => "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(q.email) + "&su=" + encodeURIComponent(q.subject) + "&body=" + encodeURIComponent(q.body);
   const drawReviews = () => {
     $("#rq-wait").textContent = waitingReqs ? waitingReqs + " more not due yet." : "";
-    $("#rq").innerHTML = toSend.length ? toSend.map((q) => `<div class="box"><p class="n">${esc(q.email)}</p><p class="m">Session with ${esc(q.ename || "?")} · due ${esc(String(q.due_at).slice(0, 10))}${q.sent_how ? " · automatic email failed (" + esc(q.sent_how.replace(/^manual: /, "")) + ")" : ""}</p>
+    $("#rq").innerHTML = toSend.length ? toSend.map((q) => `<div class="box"><p class="n">${esc(((q.first || "") + " " + (q.last || "")).trim() || "No name")} · ${esc(q.email)}</p><p class="m">Session with ${esc(q.ename || "?")} · due ${esc(String(q.due_at).slice(0, 10))}${q.sent_how ? " · automatic email failed (" + esc(q.sent_how.replace(/^manual: /, "")) + ")" : ""}</p>
       <div class="acts"><a class="g" style="display:inline-block;text-decoration:none;padding:9px 14px;border-radius:9px" href="${esc(gmail(q))}" target="_blank" rel="noopener">Send from Gmail</a><button class="q" data-copy="${esc(q.link)}">Copy link</button><button class="q" data-act="req_sent" data-id="${esc(q.token)}">Sent</button></div></div>`).join("") : '<div class="box">Nothing to send.</div>';
     $("#rv").innerHTML = reviews.length ? reviews.map((v) => `<div class="box"><div class="row"><div>
       <p class="n">${v.problem ? '<span style="color:#a11919">Report</span>' : "★".repeat(v.stars) + "☆".repeat(5 - v.stars)} · ${esc(v.ename || "?")}</p>

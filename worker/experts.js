@@ -18,8 +18,8 @@
 //   POST /api/experts/admin   -> review page: list, approve, reject, live, delete, setplans (admin password)
 //   GET  /api/experts/start?id=<expert id> -> the link in the approval email and on the status check: starts that expert's
 //                                PayPal subscription (their own plan, tagged with their id) and sends them to PayPal
-//   POST /api/experts/reviewreq -> a client pressed "Book a session" and left an email: { id, email } (optional for the
-//                                client). Two days later the daily run (expertsCron, from the Worker's cron trigger) emails
+//   POST /api/experts/reviewreq -> a client pressed "Book a session": { id, first, last, email }, all required before
+//                                the booking page opens. Two days later the daily run (expertsCron, from the Worker's cron trigger) emails
 //                                them one review link. The email is cleared 30 days after that.
 //   POST /api/experts/review  -> { t } -> the consultant this review link is for; with { t, stars, comment, name, problem }
 //                                saves the review as "pending" (one review per link). Shown on the card once approved.
@@ -286,11 +286,11 @@ async function paypalHook(request, env) {
 const REVIEW_AFTER_DAYS = 2;
 const reviewLink = (t) => "https://uhirable.com/review.html?t=" + t;
 const REVIEW_SUBJECT = (name) => "How was your session with " + name + "?";
-const reviewBody = (name, t) => ["Hi,", "", "You booked a session with " + name + " through U Hirable. How did it go?", "",
+const reviewBody = (name, t, first) => ["Hi" + (first ? " " + first : "") + ",", "", "You booked a session with " + name + " through U Hirable. How did it go?", "",
   "It takes a minute and helps the next person choose well:", reviewLink(t), "",
   "If something went wrong, you can tell us on the same page.", "", "U Hirable"].join("\n");
 async function reviewTables(env) {
-  await env.DB.prepare("CREATE TABLE IF NOT EXISTS xp_reqs (token TEXT PRIMARY KEY, expert_id TEXT NOT NULL, email TEXT NOT NULL, created_at TEXT NOT NULL, due_at TEXT NOT NULL, sent_at TEXT, sent_how TEXT, review_id TEXT)").run();
+  await env.DB.prepare("CREATE TABLE IF NOT EXISTS xp_reqs (token TEXT PRIMARY KEY, expert_id TEXT NOT NULL, email TEXT NOT NULL, first TEXT, last TEXT, created_at TEXT NOT NULL, due_at TEXT NOT NULL, sent_at TEXT, sent_how TEXT, review_id TEXT)").run();
   await env.DB.prepare("CREATE TABLE IF NOT EXISTS xp_reviews (id TEXT PRIMARY KEY, expert_id TEXT NOT NULL, token TEXT, stars INTEGER, comment TEXT, name TEXT, problem INTEGER DEFAULT 0, created_at TEXT NOT NULL, status TEXT NOT NULL)").run();
 }
 
@@ -302,12 +302,12 @@ export async function expertsCron(env) {
   await reviewTables(env);
   const now = new Date().toISOString();
   // Privacy: the client's email is cleared 30 days after the review link went out.
-  await env.DB.prepare("UPDATE xp_reqs SET email = '' WHERE sent_at IS NOT NULL AND sent_at < ?").bind(new Date(Date.now() - 30 * 864e5).toISOString()).run();
+  await env.DB.prepare("UPDATE xp_reqs SET email = '', last = '' WHERE sent_at IS NOT NULL AND sent_at < ?").bind(new Date(Date.now() - 30 * 864e5).toISOString()).run();
   if (!env.MAIL) return;
-  const { results } = await env.DB.prepare("SELECT q.token, q.email, e.name AS ename FROM xp_reqs q JOIN experts e ON e.id = q.expert_id WHERE q.sent_at IS NULL AND (q.sent_how IS NULL OR q.sent_how = '') AND q.due_at <= ? AND q.email != '' LIMIT 50").bind(now).all();
+  const { results } = await env.DB.prepare("SELECT q.token, q.email, q.first, e.name AS ename FROM xp_reqs q JOIN experts e ON e.id = q.expert_id WHERE q.sent_at IS NULL AND (q.sent_how IS NULL OR q.sent_how = '') AND q.due_at <= ? AND q.email != '' LIMIT 50").bind(now).all();
   for (const q of results) {
     try {
-      await env.MAIL.send({ from: "talent@uhirable.com", to: q.email, subject: REVIEW_SUBJECT(q.ename), text: reviewBody(q.ename, q.token) });
+      await env.MAIL.send({ from: "talent@uhirable.com", to: q.email, subject: REVIEW_SUBJECT(q.ename), text: reviewBody(q.ename, q.token, q.first) });
       await env.DB.prepare("UPDATE xp_reqs SET sent_at = ?, sent_how = 'auto' WHERE token = ?").bind(new Date().toISOString(), q.token).run();
     } catch (e) {
       await env.DB.prepare("UPDATE xp_reqs SET sent_how = ? WHERE token = ?").bind("manual: " + String((e && (e.code || e.message)) || e).slice(0, 80), q.token).run();
@@ -398,8 +398,9 @@ export async function expertsApi(request, env, url, ctx) {
 
   if (path === "/api/experts/reviewreq") {
     if (b.website) return json({ ok: true }); // hidden field only robots fill in
-    const email = line(b.email, 120).toLowerCase(), id = String(b.id || "");
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json({ error: "Enter a valid email, or press Skip." }, 400);
+    const email = line(b.email, 120).toLowerCase(), id = String(b.id || ""), first = line(b.first, 40), last = line(b.last, 40);
+    if (first.length < 2 || last.length < 2) return json({ error: "Enter your first and last name." }, 400);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json({ error: "Enter a valid email." }, 400);
     const x = /^[0-9a-f-]{36}$/i.test(id) ? await env.DB.prepare("SELECT id FROM experts WHERE id = ? AND status = 'live'").bind(id).first() : null;
     if (!x) return json({ error: "This consultant is not listed any more." }, 404);
     await reviewTables(env);
@@ -408,8 +409,8 @@ export async function expertsApi(request, env, url, ctx) {
     const dup = await env.DB.prepare("SELECT token FROM xp_reqs WHERE expert_id = ? AND email = ? AND created_at > ?").bind(id, email, new Date(Date.now() - 30 * 864e5).toISOString()).first();
     if (!dup) {
       const now = new Date();
-      await env.DB.prepare("INSERT INTO xp_reqs (token, expert_id, email, created_at, due_at) VALUES (?, ?, ?, ?, ?)")
-        .bind(crypto.randomUUID().replace(/-/g, ""), id, email, now.toISOString(), new Date(now.getTime() + REVIEW_AFTER_DAYS * 864e5).toISOString()).run();
+      await env.DB.prepare("INSERT INTO xp_reqs (token, expert_id, email, first, last, created_at, due_at) VALUES (?, ?, ?, ?, ?, ?, ?)")
+        .bind(crypto.randomUUID().replace(/-/g, ""), id, email, first, last, now.toISOString(), new Date(now.getTime() + REVIEW_AFTER_DAYS * 864e5).toISOString()).run();
     }
     return json({ ok: true });
   }
@@ -420,8 +421,8 @@ export async function expertsApi(request, env, url, ctx) {
     const q = /^[0-9a-f]{32}$/i.test(t) ? await env.DB.prepare("SELECT q.*, e.name AS ename, e.license_body AS lic FROM xp_reqs q JOIN experts e ON e.id = q.expert_id WHERE q.token = ?").bind(t).first() : null;
     if (!q) return json({ error: "This review link is not valid. Email hello@uhirable.com if you need help." }, 404);
     if (q.review_id) return json({ error: "Thank you, your review for this session has already been sent." }, 409);
-    if (b.save !== true) return json({ name: q.ename, license: q.lic || "" });
-    const stars = whole(b.stars, 5), comment = text(b.comment, 600), who = line(b.name, 40), problem = b.problem === true ? 1 : 0;
+    if (b.save !== true) return json({ name: q.ename, license: q.lic || "", first: q.first || "" });
+    const stars = whole(b.stars, 5), comment = text(b.comment, 600), who = line(b.name, 40) || line(q.first, 40), problem = b.problem === true ? 1 : 0;
     if (!problem && (Number.isNaN(stars) || stars < 1)) return json({ error: "Choose from 1 to 5 stars." }, 400);
     if (problem && comment.length < 10) return json({ error: "Tell us what went wrong, in a few words." }, 400);
     if (/(https?:\/\/|www\.)/i.test(comment)) return json({ error: "Links are not allowed in a review." }, 400);
@@ -487,8 +488,8 @@ export async function expertsApi(request, env, url, ctx) {
     }
     await reviewTables(env);
     const reviews = (await env.DB.prepare("SELECT v.*, e.name AS ename FROM xp_reviews v LEFT JOIN experts e ON e.id = v.expert_id ORDER BY v.created_at DESC LIMIT 200").all()).results;
-    const toSend = (await env.DB.prepare("SELECT q.token, q.email, q.due_at, q.sent_how, e.name AS ename FROM xp_reqs q LEFT JOIN experts e ON e.id = q.expert_id WHERE q.sent_at IS NULL AND q.due_at <= ? AND q.email != '' ORDER BY q.due_at LIMIT 100").bind(now).all()).results
-      .map((q) => ({ ...q, link: reviewLink(q.token), subject: REVIEW_SUBJECT(q.ename), body: reviewBody(q.ename, q.token) }));
+    const toSend = (await env.DB.prepare("SELECT q.token, q.email, q.first, q.last, q.due_at, q.sent_how, e.name AS ename FROM xp_reqs q LEFT JOIN experts e ON e.id = q.expert_id WHERE q.sent_at IS NULL AND q.due_at <= ? AND q.email != '' ORDER BY q.due_at LIMIT 100").bind(now).all()).results
+      .map((q) => ({ ...q, link: reviewLink(q.token), subject: REVIEW_SUBJECT(q.ename), body: reviewBody(q.ename, q.token, q.first) }));
     const waitingReqs = (await env.DB.prepare("SELECT COUNT(*) AS n FROM xp_reqs WHERE sent_at IS NULL AND due_at > ?").bind(now).first()).n;
     return json({ reviews, toSend, waitingReqs, experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, complete: complete(r), created: r.created_at.slice(0, 10), video: r.video_url || "" })), plans, paypal, prices: PRICES,
       founding: { consultant: await foundingUsed(env, "consultant"), local: await foundingUsed(env, "local") } });

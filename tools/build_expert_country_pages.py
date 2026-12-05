@@ -89,7 +89,7 @@ def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb_parent, cc):
     </section>
   </main>'''
     p = re.sub(r"<main>.*?</main>", lambda m: main, p, count=1, flags=re.S)
-    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=18"></script>\n  <script src="xpcountry.js?v=3"></script>\n  <script src="script.js', 1)
+    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=18"></script>\n  <script src="xpcountry.js?v=4"></script>\n  <script src="script.js', 1)
     open(slug + ".html", "w", encoding="utf-8").write(p)
     return slug + ".html"
 
