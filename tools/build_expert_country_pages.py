@@ -166,7 +166,8 @@ for c in CONS:
 # The directory: every live consultant, with a filter by country.
 chips = "".join(f'<span class="xpd-chip">{e(c["name"][4:] if c["name"].startswith("the ") else c["name"])}</span>' for c in CONS)
 pages = "".join(f'<li><a href="{c.get("file") or "immigration-consultants-" + c["slug"]}.html">{e(c["h1"])}</a></li>' for c in CONS)
-faq = [("Is every consultant on U Hirable licensed?", "Yes. Every licence is checked on the official register of the country's regulator before the profile appears, and the licence details are shown on the profile so you can check it yourself too."),
+faq = [("What is U Hirable's role between me and the consultant?", "U Hirable only connects you with the consultant. We check every licence on the official register before a profile appears. We are not part of the session or the payment: the time, the price and the advice are between you and the consultant."),
+       ("Is every consultant on U Hirable licensed?", "Yes. Every licence is checked on the official register of the country's regulator before the profile appears, and the licence details are shown on the profile so you can check it yourself too."),
        ("How do I book and pay?", "Each consultant has their own booking page (Cal.com or Calendly) with their price. You book a time and pay them there, directly. U Hirable takes no commission and holds no money."),
        ("Is it safe to pay?", "Pay only through the consultant's booking page. Never send money any other way, and never pay anyone for a job offer or a visa: only governments issue visas."),
        ("Something went wrong with a consultant. What do I do?", "Email hello@uhirable.com with the consultant's name and what happened. A consultant who breaks the rules is removed from U Hirable.")]
@@ -175,7 +176,18 @@ body = f'''        <div class="gd">
           <div class="xpd-chips" aria-label="Countries covered">{chips}</div>
           <div id="xpc" data-kind="consultant" data-cc="" data-name="">
             <div class="xp-list" id="xpc-list"></div>
-            <p class="xpc-empty" id="xpc-empty">The first licensed consultants are being checked on the official registers now. Licensed yourself? <a href="experts.html">Get listed</a>, first month free.</p>
+            <div id="xpc-empty">
+              <p class="xpc-soon">We are working with licensed consultants to list them here very soon. This is how a profile will look:</p>
+              <div class="xp-list"><article class="xp-card ex" aria-label="Example profile">
+                <span class="xp-extag">Example</span>
+                <div class="xp-head"><div class="xp-av" aria-hidden="true">SC</div><div><p class="xp-name">Sample Consultant</p><p class="xp-role">CICC licence R000000</p></div></div>
+                <span class="xp-ver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Licence Checked</span>
+                <div class="xp-chips"><span class="xp-chip c">Canada</span><span class="xp-chip">English, French</span></div>
+                <p class="xp-stars">★★★★★ <small>5 · 12 reviews</small></p>
+                <p class="xp-price">$60 <small>per session · paid to them on their booking page</small></p>
+                <span class="xp-book">Book a session</span>
+              </article></div>
+            </div>
           </div>
           <h2>How it works</h2>
           <ol class="gd-steps">
@@ -183,10 +195,10 @@ body = f'''        <div class="gd">
             <li><b>Book on their page.</b> The booking page is theirs: pick a time and pay there.</li>
             <li><b>Meet online.</b> Ask about visa routes, eligibility and your documents.</li>
           </ol>
-          <h2>Consultants by country</h2>
-          <ul>{pages}</ul>
           <h2>Questions people ask</h2>
           {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
+          <h2>Consultants by country</h2>
+          <ul>{pages}</ul>
           <p class="gd-note">Are you a licensed immigration consultant? <a href="experts.html">Get listed on U Hirable</a>, first month free.</p>
         </div>'''
 f = page("immigration-experts", "Licensed Immigration Consultants: Book a 1:1 Session | U Hirable",
@@ -196,7 +208,7 @@ f = page("immigration-experts", "Licensed Immigration Consultants: Book a 1:1 Se
          body, faq, ("Career Guides", "guides.html"), "ca")
 x = open(f, encoding="utf-8").read()
 x = x.replace('"areaServed": "CA", ', "")
-x = x.replace("</head>", "<style>.xpd-red{background:#fdecec;border:1px solid #f3b6b6;color:#8f1414;border-radius:14px;padding:13px 16px;line-height:1.6;margin:0 0 18px}.xpd-red b{color:#a11919}.xpd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.xpd-chip{background:#0112ff;color:#fff;font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:99px}</style>\n</head>", 1)
+x = x.replace("</head>", "<style>.xpd-red{background:#fdecec;border:1px solid #f3b6b6;color:#8f1414;border-radius:14px;padding:13px 16px;line-height:1.6;margin:0 0 18px}.xpd-red b{color:#a11919}.xpd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.xpd-chip{background:#0112ff;color:#fff;font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:99px}.xpc-soon{background:#fff8e1;border:1px solid #f0d27a;color:#5a4500;font-weight:600;border-radius:14px;padding:12px 16px;line-height:1.6;margin:0 0 6px}.xp-card.ex{border:2px dashed #aab1e8;box-shadow:none;position:relative;margin-top:12px}.xp-card.ex .xp-book{pointer-events:none;opacity:.55}.xp-extag{position:absolute;top:-12px;right:14px;background:#0d1240;color:#ffc93c;font-size:.72rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:99px}.xp-stars{color:#f5a400;margin:0 0 8px}.xp-stars small{color:#5b6290}</style>\n</head>", 1)
 x = re.sub(r'\s*<section id="cv-jobs"[^>]*></section>', "", x)
 open(f, "w", encoding="utf-8").write(x)
 made.append((f, "Licensed immigration consultants", "Book a 1:1 session; every licence checked on the official register", "All countries"))
