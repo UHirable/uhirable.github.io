@@ -7,7 +7,7 @@ import re, json, html
 
 DATE = "2026-12-04"
 T = open("get-immigration-clients.html", encoding="utf-8").read()
-XP_CSS = re.search(r"<style>(.*?)</style>", open("ask-someone-living-there.html", encoding="utf-8").read(), re.S).group(1)
+XP_CSS = re.search(r"<style>(.*?)</style>", "<style>" + open("tools/xp_cards.css", encoding="utf-8").read() + "</style>", re.S).group(1)
 XP_CSS = "\n".join(l for l in XP_CSS.split("\n") if l.startswith((".xp-list", ".xp-card", ".xp-head", ".xp-av", ".xp-name", ".xp-role", ".xp-ver", ".xp-chip", ".xp-bio", ".xp-price", ".xp-book", "@media")))
 
 # cc = the code used by the job search on this site; xcc = the code experts pick in the join form
@@ -114,7 +114,7 @@ for c in LOCAL:
           <h2>Locals in {e(c["name"])} you can book</h2>
           <div id="xpc" data-kind="local" data-cc="{c["cc"]}" data-xcc="{c["xcc"]}" data-name="{e(c["name"])}">
             <div class="xp-list" id="xpc-list"></div>
-            <p class="xpc-empty" id="xpc-empty">The first locals in {e(c["name"])} are being verified now. Tell us the city you want in the box under the jobs on this page and we will bring locals there. Live in {e(c["name"])} yourself? <a href="ask-someone-living-there.html#join">Become a Local Expert</a>, first month free.</p>
+            <p class="xpc-empty" id="xpc-empty">The first locals in {e(c["name"])} are being verified now. Tell us the city you want in the box under the jobs on this page and we will bring locals there. Live in {e(c["name"])} yourself? <a href="experts.html#local">Become a Local Expert</a>, first month free.</p>
             <p class="xpc-dem" id="xpc-dem" hidden></p>
           </div>
           <h2>How it works</h2>
@@ -128,7 +128,7 @@ for c in LOCAL:
         <section id="cv-jobs" aria-label="Live jobs" data-cc="{c["cc"]}" data-q="" data-title="Live jobs in {e(c["name"])}" data-sub="Current openings from our job-search partners. Type your job title to narrow the list." data-page="{slug}"></section>
         <div class="gd">
           <h2>More for {e(c["name"])}</h2>
-          <ul>{rel}<li><a href="ask-someone-living-there.html">Ask someone living there: all countries</a></li></ul>
+          <ul>{rel}<li><a href="guides.html">All countries and guides</a></li></ul>
           <h2>Questions people ask</h2>
           {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
         </div>'''
@@ -136,7 +136,7 @@ for c in LOCAL:
              f"Book a 1:1 call with a verified person living and working in {c['the']}. Ask about rent, salaries, neighbourhoods and the job hunt before you move. You pay them directly.",
              f"Ask someone living there · {c['name'][4:] if c['name'].startswith('the ') else c['name']}", f"Talk to someone living in {c['name']}",
              f"Real answers about life and work in {c['the']}, from a verified person who lives there now. Book a 1:1 call before you accept an offer or move.",
-             body, faq, ("Ask Someone Living There", "ask-someone-living-there.html"), c["cc"])
+             body, faq, ("Career Guides", "guides.html"), c["cc"])
     made.append((f, f"Talk to someone living in {c['name']}", f"1:1 calls with verified people living in {c['the']}", c["name"]))
 
 for c in CONS:
@@ -154,7 +154,7 @@ for c in CONS:
           <h2>{N.capitalize()} for {e(c["name"])} you can book</h2>
           <div id="xpc" data-kind="consultant" data-cc="{c["cc"]}" data-xcc="{c["xcc"]}" data-name="{e(c["name"])}">
             <div class="xp-list" id="xpc-list"></div>
-            <p class="xpc-empty" id="xpc-empty">The first {N} for {e(c["name"])} are being verified on the official register now. See <a href="immigration-experts.html">all licensed immigration consultants</a>. Licensed yourself? <a href="get-immigration-clients.html">Get listed</a>, first month free.</p>
+            <p class="xpc-empty" id="xpc-empty">The first {N} for {e(c["name"])} are being verified on the official register now. Licensed yourself? <a href="experts.html#consultant">Get listed</a>, first month free.</p>
           </div>
           <h2>Check any {S} yourself</h2>
           <ol class="gd-steps">
@@ -174,7 +174,7 @@ for c in CONS:
         <section id="cv-jobs" aria-label="Live jobs" data-cc="{c["cc"]}" data-q="" data-title="Live jobs in {e(c["name"])}" data-sub="Current openings from our job-search partners. Type your job title to narrow the list." data-page="{slug}"></section>
         <div class="gd">
           <h2>More for {e(c["name"])}</h2>
-          <ul>{rel}<li><a href="immigration-experts.html">Licensed immigration consultants: all countries</a></li></ul>
+          <ul>{rel}<li><a href="guides.html">All countries and guides</a></li></ul>
           <h2>Questions people ask</h2>
           {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
         </div>'''
@@ -183,7 +183,7 @@ for c in CONS:
              f"Book a 1:1 session with a licensed immigration professional for {c['name']}. Every license is checked on the official register. You pay the {S} directly.",
              f"Immigration experts · {nm}", c["h1"],
              f"Every license is checked on the official register before the profile appears. Book a 1:1 session on visa routes, eligibility and paperwork, and pay the {S} directly.",
-             body, faq, ("Immigration Experts", "immigration-experts.html"), c["cc"])
+             body, faq, ("Career Guides", "guides.html"), c["cc"])
     made.append((f, c["h1"], "Book a 1:1 session; every license checked on the official register", c["name"]))
 
 # sitemap + site search

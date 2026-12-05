@@ -5,6 +5,9 @@
 //
 //   GET  /api/experts         -> live expert cards + how many founding slots are used
 //   POST /api/experts         -> an expert sends the join form (checked by Turnstile); saved as "pending"
+//                                with "short": true only the few sign-up fields are needed (experts.html); the rest comes later
+//   POST /api/experts/profile -> { id } tells what that expert still has to fill in; with the fields it saves them
+//                                (price, booking link, languages, years, bio, and the role for locals)
 //   POST /api/experts/status  -> { email } -> where the application stands; when approved, the subscribe link
 //   POST /api/experts/admin   -> review page: list, approve, reject, live, delete, setplans (admin password)
 //   GET  /api/experts/start?id=<expert id> -> the link in the approval email and on the status check: starts that expert's
@@ -43,6 +46,24 @@ const card = (r) => ({ id: r.id, kind: r.kind, name: r.name, countries: r.countr
   linkedin: r.linkedin || "", years: r.years, languages: r.languages, price: r.price, booking: r.booking_url,
   bio: r.bio, founding: r.founding === 1, since: (r.decided_at || r.created_at).slice(0, 10) });
 
+// A profile can be shown and subscribed to only when the part the client sees is filled in.
+const complete = (r) => !!(r && r.booking_url && r.bio && r.price >= 5 && (r.kind === "consultant" || r.role));
+const finishUrl = (id) => "https://uhirable.com/experts?finish=" + id + "#finish";
+
+// The second step (experts.html?finish=<id>): what clients see on the card. Returns { row } or { error }.
+function readProfile(b, kind) {
+  const role = line(b.role, 90), languages = line(b.languages, 120), booking = String(b.booking || "").trim().slice(0, 300);
+  const years = whole(b.years, 60), price = whole(b.price, 2000), bio = text(b.bio, 700);
+  if (kind === "local" && role.length < 2) return { error: "Enter what you do there (your job or role)." };
+  if (Number.isNaN(years)) return { error: "Enter your years of experience" + (kind === "local" ? " living there" : "") + " as a number." };
+  if (languages.length < 2) return { error: "Enter the languages you speak." };
+  if (Number.isNaN(price) || price < 5) return { error: "Enter your price per session in US dollars (at least 5)." };
+  if (!okUrl(booking)) return { error: "Enter your booking link (https://...), such as a Calendly or Cal.com page where clients book and pay you." };
+  if (bio.length < 80) return { error: "Write at least 80 characters about who you help and how a session works." };
+  if (/(https?:\/\/|www\.)/i.test(bio)) return { error: "Links are not allowed in the bio. Your booking link has its own field." };
+  return { row: { role, years, languages, price, booking, bio } };
+}
+
 // Reads and checks the join form. Returns { row } or { error }.
 function readForm(b) {
   const kind = b.kind === "consultant" || b.kind === "local" ? b.kind : "";
@@ -60,16 +81,18 @@ function readForm(b) {
     if (!BODIES.includes(licenseBody)) return { error: "Choose your licensing body." };
     if (licenseNo.length < 3) return { error: "Enter your license or registration number. It is checked on the official register." };
   } else {
-    if (role.length < 2) return { error: "Enter what you do there (your job or role)." };
+    if (b.short !== true && role.length < 2) return { error: "Enter what you do there (your job or role)." };
     if (!/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\/[^\s/?#]{2,100}\/?$/i.test(linkedin)) return { error: "Enter your LinkedIn profile link, like https://www.linkedin.com/in/your-name" };
   }
+  if (b.consent !== true) return { error: "Tick the box to agree before you sign up." };
+  // The short sign-up: the card details are asked for after approval (readProfile).
+  if (b.short === true) return { row: { kind, name, email, countries, cc, role: "", licenseNo, licenseBody, linkedin: linkedin.replace(/\/$/, ""), years: 0, languages: "", price: 0, booking: "", bio: "", short: true } };
   if (Number.isNaN(years)) return { error: "Enter your years of experience" + (kind === "local" ? " living there" : "") + " as a number." };
   if (languages.length < 2) return { error: "Enter the languages you speak." };
   if (Number.isNaN(price) || price < 5) return { error: "Enter your price per session in US dollars (at least 5)." };
   if (!okUrl(booking)) return { error: "Enter your booking link (https://...), such as a Calendly or Cal.com page where clients book and pay you." };
   if (bio.length < 80) return { error: "Write at least 80 characters about who you help and how a session works." };
   if (/(https?:\/\/|www\.)/i.test(bio)) return { error: "Links are not allowed in the bio. Your booking link has its own field." };
-  if (b.consent !== true) return { error: "Tick the consent box to continue." };
   return { row: { kind, name, email, countries, cc, role, licenseNo, licenseBody, linkedin: linkedin.replace(/\/$/, ""), years, languages, price, booking, bio } };
 }
 
@@ -90,8 +113,9 @@ async function notify(env, r) {
   const body = ["A new expert application is waiting for your review.", "", "Kind: " + (r.kind === "consultant" ? "Licensed immigration consultant" : "Someone living there"),
     "Name: " + r.name, "Email: " + r.email, "Countries: " + r.countries,
     r.kind === "consultant" ? "License: " + r.licenseBody + " " + r.licenseNo : "Role there: " + r.role,
-    r.linkedin ? "LinkedIn: " + r.linkedin : "", "Experience: " + r.years + " years", "Languages: " + r.languages,
-    "Price: $" + r.price + " per session", "Booking: " + r.booking, "", "Bio:", r.bio, "",
+    r.linkedin ? "LinkedIn: " + r.linkedin : "",
+    ...(r.short ? ["", "Short sign-up: price, booking link and bio are filled in by the expert after you approve."]
+      : ["Experience: " + r.years + " years", "Languages: " + r.languages, "Price: $" + r.price + " per session", "Booking: " + r.booking, "", "Bio:", r.bio]), "",
     "Review it here: https://uhirable.com/experts-admin.html"].filter((l) => l !== "").join("\n");
   try { await env.MAIL.send({ from, to, subject, text: body }); await note("sent"); }
   catch (e) {
@@ -139,7 +163,7 @@ async function ppToken(env) {
 async function tell(env, subject, lines) {
   try { if (env.MAIL && env.TALENT_NOTIFY_EMAIL) await env.MAIL.send({ from: "talent@uhirable.com", to: env.TALENT_NOTIFY_EMAIL, subject, text: lines.join("\n") }); } catch (e) {}
 }
-const pageOf = (kind) => "https://uhirable.com/" + (kind === "consultant" ? "immigration-experts" : "ask-someone-living-there");
+const pageOf = () => "https://uhirable.com/experts";
 
 // The approved expert presses the link: make their subscription (tagged with their id, so the webhook knows whose it is) and go to PayPal.
 async function startSubscription(env, id) {
@@ -149,6 +173,7 @@ async function startSubscription(env, id) {
   if (!r) return html("This link is not valid. Check your status on the page where you applied, or email hello@uhirable.com.");
   if (r.status === "live") return html("Your subscription is already active and your profile is live. Thank you!");
   if (r.status !== "approved") return html("Your application is not approved yet. We verify every profile within a day or two.");
+  if (!complete(r)) return Response.redirect(finishUrl(r.id), 302); // the card details first, then PayPal
   // Counted for experts-stats.html: an approved expert opened their subscribe link.
   try {
     const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
@@ -231,7 +256,7 @@ export async function expertsApi(request, env, url, ctx) {
   if (path === "/api/experts" && request.method === "GET") {
     const { results } = await env.DB.prepare("SELECT * FROM experts WHERE status = 'live' ORDER BY founding DESC, decided_at ASC LIMIT 200").all();
     const founding = { consultant: await foundingUsed(env, "consultant"), local: await foundingUsed(env, "local") };
-    return json({ experts: results.map(card), founding, slots: FOUNDING_SLOTS, prices: PRICES }, 200, { "cache-control": "public, max-age=60" });
+    return json({ experts: results.filter(complete).map(card), founding, slots: FOUNDING_SLOTS, prices: PRICES }, 200, { "cache-control": "public, max-age=60" });
   }
 
   if (path === "/api/experts/start" && request.method === "GET") return startSubscription(env, String(url.searchParams.get("id") || ""));
@@ -259,6 +284,21 @@ export async function expertsApi(request, env, url, ctx) {
       .bind(crypto.randomUUID(), now, r.kind, r.name, r.email, r.countries, r.cc, r.role, r.licenseNo, r.licenseBody, r.linkedin, r.years, r.languages, r.price, r.booking, r.bio, now).run();
     if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, r)); else await notify(env, r);
     return json({ ok: true });
+  }
+
+  if (path === "/api/experts/profile") {
+    const id = String(b.id || "");
+    const r = /^[0-9a-f-]{36}$/i.test(id) ? await env.DB.prepare("SELECT * FROM experts WHERE id = ?").bind(id).first() : null;
+    if (!r || r.status === "rejected") return json({ error: "This link is not valid. Email hello@uhirable.com and we will help." }, 404);
+    const next = r.status === "approved" ? "https://uhirable.com/api/experts/start?id=" + r.id : null;
+    if (b.save !== true) return json({ kind: r.kind, first: String(r.name).split(/\s+/)[0], status: r.status, complete: complete(r), next });
+    if (r.status === "live" && complete(r)) return json({ error: "Your profile is already live. To change it, email hello@uhirable.com." }, 409);
+    const f = readProfile(b, r.kind);
+    if (f.error) return json({ error: f.error }, 400);
+    const p = f.row;
+    await env.DB.prepare("UPDATE experts SET role = ?, years = ?, languages = ?, price = ?, booking_url = ?, bio = ? WHERE id = ?")
+      .bind(r.kind === "local" ? p.role : r.role, p.years, p.languages, p.price, p.booking, p.bio, r.id).run();
+    return json({ ok: true, status: r.status, next });
   }
 
   if (path === "/api/experts/status") {
@@ -306,7 +346,7 @@ export async function expertsApi(request, env, url, ctx) {
       paypal = { keys: ppReady(env), webhook: !!env.PAYPAL_WEBHOOK_ID, ok: false };
       if (paypal.keys) { try { paypal.ok = !!(await ppToken(env)); } catch (e) {} }
     }
-    return json({ experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, created: r.created_at.slice(0, 10) })), plans, paypal, prices: PRICES,
+    return json({ experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, complete: complete(r), created: r.created_at.slice(0, 10) })), plans, paypal, prices: PRICES,
       founding: { consultant: await foundingUsed(env, "consultant"), local: await foundingUsed(env, "local") } });
   }
 

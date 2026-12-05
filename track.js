@@ -72,9 +72,9 @@
       else if (a.closest("#visa-strip")) label = "Visa strip: " + a.textContent.replace(/\s+/g, " ").trim();
       else if (a.closest(".vj-cs")) label = "Visa next step: " + a.textContent.replace(/\s+/g, " ").trim();
       // The Experts section (experts-stats.html): the buttons that show interest from clients and from experts.
-      else if (/ask-someone-living-there/.test(u.pathname) && u.hash === "#join") label = "XP Become a Local Expert";
+      else if ((/ask-someone-living-there/.test(u.pathname) && u.hash === "#join") || (/\/experts(\.html)?$/.test(u.pathname) && u.hash === "#local")) label = "XP Become a Local Expert";
       else if (/get-immigration-clients/.test(u.pathname)) label = "XP Get listed (consultants)";
-      else if (/immigration-experts/.test(u.pathname) && u.hash === "#join") label = "XP Get listed (consultants)";
+      else if ((/immigration-experts/.test(u.pathname) && u.hash === "#join") || (/\/experts(\.html)?$/.test(u.pathname) && u.hash === "#consultant")) label = "XP Get listed (consultants)";
       else if (/talk-to-someone-living-in-/.test(u.pathname)) label = "XP See locals for a country";
       else if (/immigration-(consultants|lawyers|solicitors)-/.test(u.pathname)) label = "XP See consultants for a country";
       else return;

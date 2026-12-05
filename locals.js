@@ -1,7 +1,7 @@
 // "Talk to someone who lives there" block, under the live jobs on pages that fix a country (<section id="cv-jobs" data-cc="ca">).
 // Loaded by cvjobs.js. Two parts:
 //   - for people planning to move: type a city and ask for a local there. Only the city is sent (/api/site/want), counted once per visitor per day.
-//   - for people already living there: become a Local Expert on ask-someone-living-there.html (first month free).
+//   - for people already living there: become a Local Expert on experts.html (first month free).
 // On guide pages for people already in the country (students, graduates, working holiday...) the "become a local" part comes first.
 (() => {
   const box = document.getElementById("cv-jobs");
@@ -37,7 +37,7 @@
   const inside = INSIDE.includes(slug);
   const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const count = (path, title) => { try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path, title, event: true }); } catch (e) {} };
-  const join = "ask-someone-living-there.html#join";
+  const join = "experts.html#local";
   // Country pages of the Experts section (tools/build_expert_country_pages.py).
   const LOCALS = { ca: "canada", uk: "uk", us: "usa", au: "australia", de: "germany", ae: "uae", nz: "new-zealand", nl: "netherlands" };
   const CONS = { ca: "immigration-consultants-canada", uk: "immigration-consultants-uk", us: "immigration-consultants-usa", au: "immigration-consultants-australia", nz: "immigration-consultants-new-zealand", de: "immigration-lawyers-germany", ie: "immigration-solicitors-ireland" };
@@ -83,7 +83,7 @@
     fetch("/api/site/want", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ cc, city }) }).catch(() => {});
     count("local-want/" + cc, "Asked for a local: " + cc);
     form.style.display = "none"; ok.hidden = false;
-    ok.innerHTML = `Thanks. We are bringing locals in ${esc(city)}. <a href="ask-someone-living-there.html">See who is already listed →</a>`;
+    ok.innerHTML = `Thanks. We are bringing locals in ${esc(city)}.`;
   });
   wrap.querySelector("#lx-be").addEventListener("click", () => count("local-become/" + cc + (inside ? "/inside" : ""), "Become a Local Expert click: " + cc));
 })();

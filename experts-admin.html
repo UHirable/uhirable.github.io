@@ -88,7 +88,7 @@
       <p class="m">${t.kind === "consultant" ? "Licensed immigration consultant" : "Living there"} · ${esc(t.countries)} · ${t.years} yrs · ${esc(t.languages)}</p>
       ${t.kind === "consultant" ? `<p class="m"><b>License: ${esc(t.license)}</b> — check it on the official register before approving.</p>` : `<p class="m">Role: ${esc(t.role)}</p>`}
       ${t.linkedin ? `<p class="m"><a href="${esc(t.linkedin)}" target="_blank" rel="noopener">${esc(t.linkedin)}</a></p>` : ""}
-      <p class="m">Email: ${esc(t.email)} · $${t.price}/session · <a href="${esc(t.booking)}" target="_blank" rel="noopener">booking link</a></p>
+      <p class="m">Email: ${esc(t.email)} · ${t.complete ? `$${t.price}/session · <a href="${esc(t.booking)}" target="_blank" rel="noopener">booking link</a>` : "<b>Short sign-up:</b> they add price, booking link and bio from the link in your approval email, before PayPal"}</p>
       </div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
       <p class="s">${esc(t.bio)}</p><div class="acts">
       ${t.status === "pending" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve (verified)</button>` : ""}
@@ -115,6 +115,6 @@
   });
 })();
 </script>
-<script src="/track.js?v=4" defer></script>
+<script src="/track.js?v=5" defer></script>
 </body>
 </html>

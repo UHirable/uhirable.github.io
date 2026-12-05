@@ -55,7 +55,7 @@ async function same(a, b) {
 
 // Pages of the Experts section: the two main pages, the page for consultants, and the country pages.
 const XP_PAGES = ["/ask-someone-living-there", "/immigration-experts", "/get-immigration-clients", "/talk-to-someone-living-in-", "/immigration-consultants-", "/immigration-lawyers-", "/immigration-solicitors-"];
-const isXp = (page) => XP_PAGES.some((x) => page.startsWith(x));
+const isXp = (page) => page === "/experts" || page === "/experts.html" || XP_PAGES.some((x) => page.startsWith(x));
 
 // Adds n (and seconds) to one count.
 const bump = (env, day, dim, key, n = 1, secs = 0) =>
@@ -253,7 +253,7 @@ export async function siteStatsApi(request, env, url, ctx) {
     }
     await env.DB.prepare(STATS).run();
     const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
-    const like = XP_PAGES.map(() => "key LIKE ?").join(" OR "), likes = XP_PAGES.map((x) => x + "%");
+    const like = XP_PAGES.map(() => "key LIKE ?").join(" OR ") + " OR key IN ('/experts', '/experts.html')", likes = XP_PAGES.map((x) => x + "%");
     const [pages, others, wants] = await Promise.all([
       env.DB.prepare(`SELECT day, dim, key, n, secs FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('page', 'time') AND (${like})`).bind(from, to, ...likes).all(),
       env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND (dim IN ('xpcountry', 'xpsource', 'xpev') OR (dim IN ('click', 'clickpage') AND key LIKE 'XP %'))").bind(from, to).all(),

@@ -133,7 +133,7 @@
     $(id).innerHTML = table(`<th>${head}</th><th class="n">Count</th><th class="hide"></th>`, list.map(([k, n]) => `<tr><td>${label ? label(k) : esc(k)}</td><td class="n a">${fmt(n)}</td><td class="hide" style="width:30%"><div class="bar"><span style="width:${Math.round((n / max) * 100)}%"></span></div></td></tr>`), empty);
   };
   // What each kind of page is, so the list reads by purpose and not only by address.
-  const kindOf = (p) => /^\/talk-to-someone-living-in-/.test(p) ? "Locals, country page" : /^\/ask-someone-living-there/.test(p) ? "Locals, main page" : /^\/immigration-experts/.test(p) ? "Consultants, main page"
+  const kindOf = (p) => p === "/experts" ? "Sign-up page for experts" : /^\/talk-to-someone-living-in-/.test(p) ? "Locals, country page" : /^\/ask-someone-living-there/.test(p) ? "Locals, main page" : /^\/immigration-experts/.test(p) ? "Consultants, main page"
     : /^\/get-immigration-clients/.test(p) ? "For consultants (get listed)" : "Consultants, country page";
   const CLIENT = /^XP (Book|See|Ask)/, EXPERT = /^XP (Become|Get listed|Started)/;
 
