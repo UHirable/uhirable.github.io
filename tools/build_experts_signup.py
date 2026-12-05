@@ -160,7 +160,7 @@ page = f"""<!DOCTYPE html>
 {foot.strip()}
 {countries}
   <script src="script.js?v={script_v}"></script>
-  <script src="experts-signup.js?v=1"></script>
+  <script src="experts-signup.js?v=2"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 {track}
 </body>

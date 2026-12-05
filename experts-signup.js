@@ -18,7 +18,7 @@
     ["consultant", "local"].forEach((k) => {
       const left = slots - ((d.founding || {})[k] || 0), p = (d.prices || {})[k]; if (!p) return;
       const el = $(`[data-price="${k}"]`); if (!el) return;
-      el.textContent = left > 0 ? `First month free, then $${p.f} a month (${left} of ${slots} founding places left; $${p.r} after that)` : `First month free, then $${p.r} a month`;
+      el.textContent = `First month free, then $${left > 0 ? p.f : p.r} a month`;
     });
   }).catch(() => {});
 
