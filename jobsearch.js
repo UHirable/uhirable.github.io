@@ -129,7 +129,7 @@
     const above = !!(ownList.querySelector(".job-card") || vhList.querySelector(".job-card") || (!wrap.hidden && list.querySelector(".job-card")));
     if (!UHCj.search(allJobs || wrap, c, kw, city, above ? "More " : "")) return;
     status.hidden = true; if (!above) clearOwnEmpty(); };
-  { const s = document.createElement("script"); s.src = "cjbox.js?v=6"; s.onload = () => { if (cjArgs) cjShow(...cjArgs); }; document.head.appendChild(s); }
+  // (The Careerjet box was removed on 5 December 2026, so UHCj is never loaded and cjShow does nothing.)
 
   // "All countries" with a keyword: our own cards, then WhatJobs jobs from several countries at once, then the Careerjet box.
   // WhatJobs has one feed per country, so the visitor's own country is asked first (its clicks are the ones that count for us)

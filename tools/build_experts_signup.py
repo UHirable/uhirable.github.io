@@ -130,7 +130,6 @@ MAIN = f"""<main class="xs">
       <ol><li>Sign up above. It takes a minute.</li><li>We check your licence or your LinkedIn profile within a day or two.</li><li>You get one link by email: add your price and booking link, then start your free month.</li><li>Your profile goes live. Clients book your calendar and pay you directly.</li></ol>
       {"".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in FAQ)}
     </details>
-    <p class="xs-find">Looking for an expert instead? <a href="talk-to-someone-living-in-canada.html">People living abroad</a> · <a href="immigration-consultants-canada.html">Immigration consultants</a> · <a href="guides.html">All countries</a></p>
   </div>
 </main>"""
 
