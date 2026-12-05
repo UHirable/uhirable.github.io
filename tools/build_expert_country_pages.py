@@ -1,7 +1,9 @@
-"""Country pages for the Experts section, built from one template (get-immigration-clients.html):
-  talk-to-someone-living-in-<country>.html   -> locals for that country, live jobs there, "ask for a local" box
+"""Pages for clients looking for a licensed immigration consultant, built from one template (get-immigration-clients.html):
+  immigration-experts.html                   -> the directory: every live consultant, with a filter by country
   immigration-consultants-<country>.html     -> licensed consultants for that country and the official register to check them
-Each page lists the live experts for its country by itself (xpcountry.js) and is added to the sitemap and the site search.
+  talk-to-someone-living-in-<country>.html   -> since 5 Dec 2026 only a small page that sends visitors to the consultants
+                                                for that country (people living abroad are no longer listed)
+Each page lists the live consultants by itself (xpcountry.js) and is added to the sitemap and the site search.
 Run from the repo root: python3 tools/build_expert_country_pages.py"""
 import re, json, html
 
@@ -70,7 +72,7 @@ def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb_parent, cc):
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://uhirable.com/"},
             {"@type": "ListItem", "position": 2, "name": crumb_parent[0], "item": "https://uhirable.com/" + crumb_parent[1]}, {"@type": "ListItem", "position": 3, "name": h1, "item": url}]}]}
     p = re.sub(r'<script type="application/ld\+json">.*?</script>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>", p, count=1, flags=re.S)
-    p = p.replace("</head>", "<style>" + XP_CSS + "\n.xpc-empty{background:#f3f5ff;border:1px solid #dde1ff;border-radius:16px;padding:16px 18px;color:#3a4270;line-height:1.6}.xpc-empty a{font-weight:800;color:#0112ff}.xpc-dem{margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff8e1;border:1px solid #f0d27a;color:#5a4500;font-weight:600}@media(max-width:760px){.xp-list{grid-template-columns:1fr}}</style>\n</head>", 1)
+    p = p.replace("</head>", "<style>" + XP_CSS + "\n.xpc-empty{background:#f3f5ff;border:1px solid #dde1ff;border-radius:16px;padding:16px 18px;color:#3a4270;line-height:1.6}.xpc-empty a{font-weight:800;color:#0112ff}.gd a.xp-book,.gd a.xp-book:hover{color:#fff!important;text-decoration:none!important}.xpc-dem{margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff8e1;border:1px solid #f0d27a;color:#5a4500;font-weight:600}@media(max-width:760px){.xp-list{grid-template-columns:1fr}}</style>\n</head>", 1)
     main = f'''<main>
     <section class="page-hero">
       <div class="shapes" aria-hidden="true"><div class="sphere gold s1"></div><div class="sphere s3"></div><div class="ring"></div></div>
@@ -87,57 +89,32 @@ def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb_parent, cc):
     </section>
   </main>'''
     p = re.sub(r"<main>.*?</main>", lambda m: main, p, count=1, flags=re.S)
-    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=17"></script>\n  <script src="xpcountry.js?v=1"></script>\n  <script src="script.js', 1)
+    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=18"></script>\n  <script src="xpcountry.js?v=2"></script>\n  <script src="script.js', 1)
     open(slug + ".html", "w", encoding="utf-8").write(p)
     return slug + ".html"
 
 made = []
+gone = []
+# People living abroad are no longer listed: their country pages send visitors to the consultants for that country.
 for c in LOCAL:
     slug = "talk-to-someone-living-in-" + c["slug"]
     cons = CONS_BY.get(c["slug"])
-    faq = [(f"Who will I talk to?", f"Someone who lives and works in {c['the']} now. U Hirable reviews their LinkedIn history there and their CV before the profile is shown, and asks for a short video call if needed."),
-           ("Is this legal or immigration advice?", "No. It is life advice from personal experience: rent, salaries, neighbourhoods, the job hunt and daily life. For visa rules, talk to a licensed immigration consultant."),
-           ("How much does a call cost and who do I pay?", "Each local sets their own price, shown on their profile. You book their calendar and pay them directly. U Hirable takes no commission and holds no money."),
-           (f"I live in {c['the']}. Can I take calls?", "Yes. Apply on the Ask Someone Living There page. Your first month is free, then a flat monthly listing fee. You set your own price and clients pay you directly.")]
-    rel = "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in c["links"])
-    if cons: rel += f'<li><a href="immigration-consultants-{c["slug"]}.html">{e(cons["h1"])}</a></li>'
-    body = f'''        <div class="gd">
-          <p class="gd-answer">Before you accept a job or move to {e(c["the"])}, talk to someone who already lives there. On U Hirable you can book a 1:1 call with a verified person living and working in {e(c["cities"])} and ask what no job advert tells you.</p>
-          <h2>What you can ask</h2>
-          <ul>
-            <li>Is this salary enough to live on in that city?</li>
-            <li>What does rent really cost, and which areas do newcomers live in?</li>
-            <li>How long did the job hunt take, and what worked?</li>
-            <li>What surprised you in the first months: banking, phone, transport, healthcare?</li>
-            <li>What would you do differently if you moved again?</li>
-          </ul>
-          <h2>Locals in {e(c["name"])} you can book</h2>
-          <div id="xpc" data-kind="local" data-cc="{c["cc"]}" data-xcc="{c["xcc"]}" data-name="{e(c["name"])}">
-            <div class="xp-list" id="xpc-list"></div>
-            <p class="xpc-empty" id="xpc-empty">The first locals in {e(c["name"])} are being verified now. Tell us the city you want in the box under the jobs on this page and we will bring locals there. Live in {e(c["name"])} yourself? <a href="experts.html#local">Become a Local Expert</a>, first month free.</p>
-            <p class="xpc-dem" id="xpc-dem" hidden></p>
-          </div>
-          <h2>How it works</h2>
-          <ol class="gd-steps">
-            <li><b>Pick a verified person.</b> Every profile shows the city, how long they have lived there, their languages and their price.</li>
-            <li><b>Book their calendar.</b> The booking link is theirs. Pick a time that works for you.</li>
-            <li><b>Pay them directly.</b> Not U Hirable. We take no commission from your call.</li>
-          </ol>
-          <p class="gd-note"><b>You pay for someone's time and experience, never for a job or a visa.</b> Only governments issue visas. U Hirable is a directory: calls and payments are between you and the person you book.</p>
-        </div>
-        <section id="cv-jobs" aria-label="Live jobs" data-cc="{c["cc"]}" data-q="" data-title="Live jobs in {e(c["name"])}" data-sub="Current openings from our job-search partners. Type your job title to narrow the list." data-page="{slug}"></section>
-        <div class="gd">
-          <h2>More for {e(c["name"])}</h2>
-          <ul>{rel}<li><a href="guides.html">All countries and guides</a></li></ul>
-          <h2>Questions people ask</h2>
-          {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
-        </div>'''
-    f = page(slug, f"Talk to Someone Living in {c['name']}: 1:1 Calls Before You Move | U Hirable",
-             f"Book a 1:1 call with a verified person living and working in {c['the']}. Ask about rent, salaries, neighbourhoods and the job hunt before you move. You pay them directly.",
-             f"Ask someone living there · {c['name'][4:] if c['name'].startswith('the ') else c['name']}", f"Talk to someone living in {c['name']}",
-             f"Real answers about life and work in {c['the']}, from a verified person who lives there now. Book a 1:1 call before you accept an offer or move.",
-             body, faq, ("Career Guides", "guides.html"), c["cc"])
-    made.append((f, f"Talk to someone living in {c['name']}", f"1:1 calls with verified people living in {c['the']}", c["name"]))
+    to = ((cons.get("file") or "immigration-consultants-" + c["slug"]) if cons else "immigration-experts") + ".html"
+    open(slug + ".html", "w", encoding="utf-8").write(f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Licensed immigration consultants | U Hirable</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://uhirable.com/{to}">
+  <script>location.replace("{to}");</script>
+  <meta http-equiv="refresh" content="0;url={to}">
+</head>
+<body><p>This page has moved: <a href="{to}">Licensed immigration consultants</a>.</p></body>
+</html>
+""")
+    gone.append(slug + ".html")
 
 for c in CONS:
     slug = c.get("file") or "immigration-consultants-" + c["slug"]
@@ -147,7 +124,7 @@ for c in CONS:
            ("Am I paying for a job or a visa?", f"No, never. You pay for the {S}'s time and advice only. Only governments issue visas. Anyone who sells a visa or a job offer is running a scam."),
            ("How do I book and pay?", f"Each profile has the {S}'s own booking link and price. You book their calendar and pay them directly. U Hirable takes no commission and holds no money."),
            (f"I am a licensed {S}. How do I get listed?", "Apply on the page for immigration consultants. Your license is checked on the official register, your first month is free, and clients book and pay you directly.")]
-    rel = (f'<li><a href="talk-to-someone-living-in-{c["slug"]}.html">Talk to someone living in {e(loc["name"])}</a></li>' if loc else "") + "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in (loc["links"] if loc else []))
+    rel = "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in (loc["links"] if loc else []))
     body = f'''        <div class="gd">
           <p class="gd-note"><b>Last checked: December 2026.</b> This page is general information, not legal or immigration advice. Confirm who may advise you on the official site: <a href="{c["reg"][1]}" target="_blank" rel="noopener">{e(c["reg"][0])}</a></p>
           <p class="gd-answer">{e(c["who"])} On U Hirable, every {S}'s license is checked on the official register before the profile appears, and you can book a 1:1 session and pay them directly.</p>
@@ -174,7 +151,7 @@ for c in CONS:
         <section id="cv-jobs" aria-label="Live jobs" data-cc="{c["cc"]}" data-q="" data-title="Live jobs in {e(c["name"])}" data-sub="Current openings from our job-search partners. Type your job title to narrow the list." data-page="{slug}"></section>
         <div class="gd">
           <h2>More for {e(c["name"])}</h2>
-          <ul>{rel}<li><a href="guides.html">All countries and guides</a></li></ul>
+          <ul>{rel}<li><a href="immigration-experts.html">Licensed immigration consultants for all countries</a></li><li><a href="guides.html">All countries and guides</a></li></ul>
           <h2>Questions people ask</h2>
           {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
         </div>'''
@@ -186,14 +163,54 @@ for c in CONS:
              body, faq, ("Career Guides", "guides.html"), c["cc"])
     made.append((f, c["h1"], "Book a 1:1 session; every license checked on the official register", c["name"]))
 
+# The directory: every live consultant, with a filter by country.
+chips = "".join(f'<button type="button" class="xpd-chip" data-cc="{c["xcc"]}">{e(c["name"][4:] if c["name"].startswith("the ") else c["name"])}</button>' for c in CONS)
+pages = "".join(f'<li><a href="{c.get("file") or "immigration-consultants-" + c["slug"]}.html">{e(c["h1"])}</a></li>' for c in CONS)
+faq = [("Is every consultant on U Hirable licensed?", "Yes. Every licence is checked on the official register of the country's regulator before the profile appears, and the licence details are shown on the profile so you can check it yourself too."),
+       ("How do I book and pay?", "Each consultant has their own booking page (Cal.com or Calendly) with their price. You book a time and pay them there, directly. U Hirable takes no commission and holds no money."),
+       ("Is it safe to pay?", "Pay only through the consultant's booking page. Never send money any other way, and never pay anyone for a job offer or a visa: only governments issue visas."),
+       ("Something went wrong with a consultant. What do I do?", "Email hello@uhirable.com with the consultant's name and what happened. A consultant who breaks the rules is removed from U Hirable.")]
+body = f'''        <div class="gd">
+          <p class="xpd-red"><b>Pay only through the consultant's booking page. Never send money outside it.</b> Bookings and payments are between you and the consultant. U Hirable takes no commission, and never sells jobs or visas.</p>
+          <div class="xpd-chips" role="group" aria-label="Filter by country"><button type="button" class="xpd-chip on" data-cc="">All countries</button>{chips}</div>
+          <div id="xpc" data-kind="consultant" data-cc="" data-name="">
+            <div class="xp-list" id="xpc-list"></div>
+            <p class="xpc-empty" id="xpc-empty">The first licensed consultants are being checked on the official registers now. Licensed yourself? <a href="experts.html">Get listed</a>, first month free.</p>
+          </div>
+          <h2>How it works</h2>
+          <ol class="gd-steps">
+            <li><b>Pick a licensed consultant.</b> Every profile shows the licence, the languages and the price.</li>
+            <li><b>Book on their page.</b> The booking page is theirs: pick a time and pay there.</li>
+            <li><b>Meet online.</b> Ask about visa routes, eligibility and your documents.</li>
+          </ol>
+          <h2>Consultants by country</h2>
+          <ul>{pages}</ul>
+          <h2>Questions people ask</h2>
+          {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
+          <p class="gd-note">Are you a licensed immigration consultant? <a href="experts.html">Get listed on U Hirable</a>, first month free.</p>
+        </div>'''
+f = page("immigration-experts", "Licensed Immigration Consultants: Book a 1:1 Session | U Hirable",
+         "Book a 1:1 session with a licensed immigration consultant for Canada, the UK, Australia, New Zealand, the USA, Germany or Ireland. Every licence is checked on the official register. You pay the consultant directly.",
+         "Immigration experts", "Licensed immigration consultants",
+         "Every licence is checked on the official register before the profile appears. Book a 1:1 session and pay the consultant directly.",
+         body, faq, ("Career Guides", "guides.html"), "ca")
+x = open(f, encoding="utf-8").read()
+x = x.replace('"areaServed": "CA", ', "")
+x = x.replace("</head>", "<style>.xpd-red{background:#fdecec;border:1px solid #f3b6b6;color:#8f1414;border-radius:14px;padding:13px 16px;line-height:1.6;margin:0 0 18px}.xpd-red b{color:#a11919}.xpd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.xpd-chip{border:1.5px solid #cfd6ff;background:#fff;color:#0112ff;font:inherit;font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:99px;cursor:pointer}.xpd-chip.on{background:#0112ff;border-color:#0112ff;color:#fff}</style>\n</head>", 1)
+x = re.sub(r'\s*<section id="cv-jobs"[^>]*></section>', "", x)
+open(f, "w", encoding="utf-8").write(x)
+made.append((f, "Licensed immigration consultants", "Book a 1:1 session; every licence checked on the official register", "All countries"))
+
 # sitemap + site search
 for fn in ("sitemap.xml", "sitemap-pages.xml"):
     x = open(fn, encoding="utf-8").read()
+    for g in gone + ["ask-someone-living-there.html"]: x = re.sub(r"\s*<url><loc>https://uhirable\.com/" + re.escape(g) + r"</loc>.*?</url>", "", x)
     add = "".join(f"\n<url><loc>https://uhirable.com/{f}</loc><lastmod>{DATE}</lastmod></url>" for f, *_ in made if f"/{f}<" not in x)
     a = "<url><loc>https://uhirable.com/get-immigration-clients.html</loc>"
     k = x.index("</url>", x.index(a)) + 6
     open(fn, "w", encoding="utf-8").write(x[:k] + add + x[k:])
 x = open("search-index.js", encoding="utf-8").read()
+for g in gone + ["ask-someone-living-there.html"]: x = re.sub(r'\{[^{}]*"u": "' + re.escape(g) + r'"[^{}]*\},?', "", x)
 add = "".join(json.dumps({"t": t[0].upper() + t[1:], "d": d, "u": f, "k": "Page"}, ensure_ascii=False) + "," for f, t, d, _ in made if f'"{f}"' not in x)
 open("search-index.js", "w", encoding="utf-8").write(x.replace("window.SEARCH_INDEX=[", "window.SEARCH_INDEX=[" + add, 1))
 json.dump([{"file": f, "title": t, "country": n} for f, t, _, n in made], open("/tmp/xp_country_pages.json", "w"))

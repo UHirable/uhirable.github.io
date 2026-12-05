@@ -1,7 +1,11 @@
-// Experts: paid advice from verified people. Two kinds of expert pay U Hirable a monthly
-// subscription to be listed; clients book and pay the expert directly. U Hirable holds no money.
-//   kind "consultant" -> licensed immigration consultants (license checked on the official register)
-//   kind "local"      -> people living in the destination country who take 1:1 calls
+// Experts: paid advice from licensed immigration consultants. A consultant pays U Hirable a monthly
+// subscription to be listed; clients book and pay the consultant directly (on the consultant's own Cal.com or
+// Calendly page). U Hirable holds no money.
+//   kind "consultant" -> licensed immigration consultants (license checked on the official register). Since 5 Dec 2026
+//                        they sign up in ONE form (experts.html): name, email, country, licensing, licence number,
+//                        price per session, booking link (Cal.com / Calendly) and languages. No second step.
+//   kind "local"      -> people living in the destination country. Closed to new sign-ups on 5 Dec 2026; the
+//                        rows already saved stay in the database and are not shown publicly.
 //
 //   GET  /api/experts         -> live expert cards + how many founding slots are used
 //   POST /api/experts         -> an expert sends the join form (checked by Turnstile); saved as "pending".
@@ -32,6 +36,12 @@ const FOUNDING_SLOTS = 5;
 const PRICES = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } };
 const PLAN_KEYS = { consultant: { f: "pp_cons_f", r: "pp_cons_r" }, local: { f: "pp_local_f", r: "pp_local_r" } };
 const BODIES = ["CICC (Canada)", "OISC/IAA (UK)", "MARA (Australia)", "IAA (New Zealand)", "US attorney / DOJ accredited", "Rechtsanwalt (Germany)", "Solicitor (Ireland)", "Other official register"];
+// The only countries a consultant can sign up for, each with the licensing it accepts (same order as experts.html).
+const LICENSING = { ca: ["CICC (Canada)"], gb: ["OISC/IAA (UK)"], au: ["MARA (Australia)"], nz: ["IAA (New Zealand)"],
+  us: ["US attorney / DOJ accredited"], de: ["Rechtsanwalt (Germany)"], ie: ["Solicitor (Ireland)"] };
+const CNAME = { ca: "Canada", gb: "United Kingdom", au: "Australia", nz: "New Zealand", us: "United States", de: "Germany", ie: "Ireland" };
+// Clients book and pay on the consultant's own scheduling page: Cal.com or Calendly only (no meeting-room links).
+const okBooking = (v) => { try { const u = new URL(String(v || "").trim()); return u.protocol === "https:" && /(^|\.)(cal\.com|cal\.eu|calendly\.com)$/i.test(u.hostname) && u.pathname.length > 1; } catch (e) { return false; } };
 const MAX_PENDING = 200;
 const CV_MAX = 3 * 1024 * 1024; // the CV of someone living there: PDF, 3 MB at most
 
@@ -50,7 +60,8 @@ const card = (r) => ({ id: r.id, kind: r.kind, name: r.name, countries: r.countr
   bio: r.bio, founding: r.founding === 1, since: (r.decided_at || r.created_at).slice(0, 10) });
 
 // A profile can be shown and subscribed to only when the part the client sees is filled in.
-const complete = (r) => !!(r && r.booking_url && r.bio && r.price >= 5 && (r.kind === "consultant" || r.role));
+// Consultant: a booking link and languages (the price is set in the same form; 0 means a free first session).
+const complete = (r) => !!(r && (r.kind === "consultant" ? r.booking_url && r.languages : r.booking_url && r.bio && r.price >= 5 && r.role));
 const finishUrl = (id) => "https://uhirable.com/experts?finish=" + id + "#finish";
 
 // The second step (experts.html?finish=<id>): what clients see on the card. Returns { row } or { error }.
@@ -71,19 +82,26 @@ function readProfile(b, kind) {
 function readForm(b) {
   const kind = b.kind === "consultant" || b.kind === "local" ? b.kind : "";
   const name = line(b.name, 60), email = line(b.email, 120).toLowerCase(), countries = line(b.countries, 120);
-  const cc = String(b.cc || "").toLowerCase(), role = line(b.role, 90), languages = line(b.languages, 120);
+  const cc = String(b.cc || "").toLowerCase(), role = line(b.role, 90), languages = line(b.languages, 200);
   const licenseNo = line(b.licenseNo, 40), licenseBody = line(b.licenseBody, 60);
   const linkedin = String(b.linkedin || "").trim().slice(0, 200), booking = String(b.booking || "").trim().slice(0, 300);
   const years = whole(b.years, 60), price = whole(b.price, 2000), bio = text(b.bio, 700);
   const video = String(b.video || "").trim().slice(0, 300);
   if (!kind) return { error: "Choose which kind of expert you are." };
+  if (kind === "local") return { error: "Sign-ups for people living abroad are closed. U Hirable now lists licensed immigration consultants only." };
   if (name.length < 2) return { error: "Enter your name." };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return { error: "Enter your email address." };
-  if (countries.length < 2) return { error: kind === "consultant" ? "Enter the countries you advise on." : "Enter your city and country." };
-  if (!/^[a-z]{2}$/.test(cc)) return { error: "Choose the main country." };
+  if (kind === "local" && countries.length < 2) return { error: "Enter your city and country." };
+  if (!/^[a-z]{2}$/.test(cc)) return { error: "Choose the country you advise on." };
   if (kind === "consultant") {
-    if (!BODIES.includes(licenseBody)) return { error: "Choose your licensing body." };
-    if (licenseNo.length < 3) return { error: "Enter your license or registration number. It is checked on the official register." };
+    if (!LICENSING[cc]) return { error: "Choose the country you advise on." };
+    if (!LICENSING[cc].includes(licenseBody)) return { error: "Choose your licensing." };
+    if (licenseNo.length < 3) return { error: "Enter your licence or registration number. It is checked on the official register." };
+    if (String(b.price == null ? "" : b.price).trim() === "" || Number.isNaN(price)) return { error: "Enter your price per session in US dollars (0 if the first session is free)." };
+    if (!okBooking(booking)) return { error: "Enter your booking link from Cal.com or Calendly, like https://cal.com/your-name. Clients book and pay you there." };
+    if (languages.length < 2) return { error: "Choose the languages you speak." };
+    if (b.consent !== true) return { error: "Tick the box to agree before you sign up." };
+    return { row: { kind, name, email, countries: CNAME[cc], cc, role: "", licenseNo, licenseBody, linkedin: "", years: 0, languages, price, booking, bio: "", video: "" } };
   } else {
     if (b.short !== true && role.length < 2) return { error: "Enter what you do there (your job or role)." };
     if (!/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\/[^\s/?#]{2,100}\/?$/i.test(linkedin)) return { error: "Enter your LinkedIn profile link, like https://www.linkedin.com/in/your-name" };
@@ -122,6 +140,7 @@ async function notify(env, r, cv) {
     r.video ? "Intro video: " + r.video : "",
     cv ? "CV: attached to this email. It is not kept on the site, so save it from here." : "",
     ...(r.short ? ["", "Short sign-up: price, booking link and bio are filled in by the expert after you approve."]
+      : r.kind === "consultant" ? ["Languages: " + r.languages, "Price: " + (r.price ? "$" + r.price + " per session" : "free first session"), "Booking: " + r.booking]
       : ["Experience: " + r.years + " years", "Languages: " + r.languages, "Price: $" + r.price + " per session", "Booking: " + r.booking, "", "Bio:", r.bio]), "",
     "Review it here: https://uhirable.com/experts-admin.html"].filter((l) => l !== "").join("\n");
   // The CV travels only as an attachment on this one email. If the attachment is refused, the note still goes out and says so.
@@ -185,7 +204,9 @@ async function startSubscription(env, id) {
   if (!r) return html("This link is not valid. Check your status on the page where you applied, or email hello@uhirable.com.");
   if (r.status === "live") return html("Your subscription is already active and your profile is live. Thank you!");
   if (r.status !== "approved") return html("Your application is not approved yet. We verify every profile within a day or two.");
-  if (!complete(r)) return Response.redirect(finishUrl(r.id), 302); // the card details first, then PayPal
+  if (!complete(r)) return r.kind === "consultant"
+    ? html("Your profile is missing your booking link or languages. Email hello@uhirable.com with them and we will add them, then this link takes you to PayPal.")
+    : Response.redirect(finishUrl(r.id), 302); // older local profiles: the card details first, then PayPal
   // Counted for experts-stats.html: an approved expert opened their subscribe link.
   try {
     const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
@@ -268,7 +289,7 @@ export async function expertsApi(request, env, url, ctx) {
   if (path === "/api/experts" && request.method === "GET") {
     const { results } = await env.DB.prepare("SELECT * FROM experts WHERE status = 'live' ORDER BY founding DESC, decided_at ASC LIMIT 200").all();
     const founding = { consultant: await foundingUsed(env, "consultant"), local: await foundingUsed(env, "local") };
-    return json({ experts: results.filter(complete).map(card), founding, slots: FOUNDING_SLOTS, prices: PRICES }, 200, { "cache-control": "public, max-age=60" });
+    return json({ experts: results.filter((r) => r.kind === "consultant" && complete(r)).map(card), founding, slots: FOUNDING_SLOTS, prices: PRICES }, 200, { "cache-control": "public, max-age=60" });
   }
 
   if (path === "/api/experts/start" && request.method === "GET") return startSubscription(env, String(url.searchParams.get("id") || ""));
@@ -357,7 +378,11 @@ export async function expertsApi(request, env, url, ctx) {
       const r = await env.DB.prepare("SELECT kind FROM experts WHERE id = ?").bind(id).first();
       const founding = r && (await foundingUsed(env, r.kind)) < FOUNDING_SLOTS ? 1 : 0;
       await env.DB.prepare("UPDATE experts SET status = 'approved', founding = ?, decided_at = ? WHERE id = ?").bind(founding, now, id).run();
-    } else if (b.action === "live") await env.DB.prepare("UPDATE experts SET status = 'live', decided_at = ? WHERE id = ?").bind(now, id).run();
+    } else if (b.action === "live") {
+      const r = await env.DB.prepare("SELECT * FROM experts WHERE id = ?").bind(id).first();
+      if (r && !complete(r)) return json({ error: "This profile is missing " + (r.kind === "consultant" ? (!r.booking_url ? "the booking link" : "the languages") : "the price, booking link or bio") + ", so it cannot go live. It would not show on the site." }, 400);
+      await env.DB.prepare("UPDATE experts SET status = 'live', decided_at = ? WHERE id = ?").bind(now, id).run();
+    }
     else if (b.action === "reject") await env.DB.prepare("UPDATE experts SET status = 'rejected', founding = 0, decided_at = ? WHERE id = ?").bind(now, id).run();
     else if (b.action === "delete") await env.DB.prepare("DELETE FROM experts WHERE id = ?").bind(id).run();
     else if (b.action === "setplans") {

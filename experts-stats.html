@@ -57,7 +57,7 @@
 <body>
 <div class="wrap">
   <h1>Experts section stats</h1>
-  <p class="sub">Immigration consultants and "Ask someone living there": visits, interest and applications. <a href="experts-admin.html">Review experts</a> · <a href="site-stats.html">Site stats</a> · <a href="job-stats.html">Job post clicks</a> · <a href="ask-stats.html">Found what you need?</a></p>
+  <p class="sub">Licensed immigration consultants: visits, interest and applications. <a href="experts-admin.html">Review experts</a> · <a href="site-stats.html">Site stats</a> · <a href="job-stats.html">Job post clicks</a> · <a href="ask-stats.html">Found what you need?</a></p>
   <div class="box" id="login">
     <label for="pw"><b>Review password</b></label>
     <input type="password" id="pw" autocomplete="current-password">
@@ -133,7 +133,7 @@
     $(id).innerHTML = table(`<th>${head}</th><th class="n">Count</th><th class="hide"></th>`, list.map(([k, n]) => `<tr><td>${label ? label(k) : esc(k)}</td><td class="n a">${fmt(n)}</td><td class="hide" style="width:30%"><div class="bar"><span style="width:${Math.round((n / max) * 100)}%"></span></div></td></tr>`), empty);
   };
   // What each kind of page is, so the list reads by purpose and not only by address.
-  const kindOf = (p) => p === "/experts" ? "Sign-up page for experts" : /^\/talk-to-someone-living-in-/.test(p) ? "Locals, country page" : /^\/ask-someone-living-there/.test(p) ? "Locals, main page" : /^\/immigration-experts/.test(p) ? "Consultants, main page"
+  const kindOf = (p) => p === "/experts" ? "Sign-up page for consultants" : /^\/talk-to-someone-living-in-/.test(p) ? "Old locals page (moved)" : /^\/ask-someone-living-there/.test(p) ? "Old locals page (moved)" : /^\/immigration-experts/.test(p) ? "Consultants directory"
     : /^\/get-immigration-clients/.test(p) ? "For consultants (get listed)" : "Consultants, country page";
   const CLIENT = /^XP (Book|See|Ask)/, EXPERT = /^XP (Become|Get listed|Started)/;
 

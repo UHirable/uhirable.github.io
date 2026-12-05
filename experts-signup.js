@@ -1,6 +1,6 @@
-// U Hirable, experts.html: the short sign-up for the two kinds of expert (licensed immigration consultants and
-// people living abroad), the status check, and the second step after approval (?finish=<id>: price, booking link, bio).
-// Data: /api/experts (worker/experts.js). Clients pay the expert directly; U Hirable holds no money.
+// U Hirable, experts.html: the sign-up for licensed immigration consultants (one form: licence, price, booking link,
+// languages) and the status check. After the licence is checked, the approval email link goes straight to PayPal.
+// Data: /api/experts (worker/experts.js). Clients book and pay the consultant directly; U Hirable holds no money.
 (() => {
   const $ = (s, r) => (r || document).querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -8,59 +8,88 @@
   const SITE_KEY = "0x4AAAAAAGIpG5SuSLHIIrse"; // Turnstile site key (public)
   const post = async (path, body) => { const r = await fetch(path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }); return { ok: r.ok, d: await r.json().catch(() => ({})) }; };
   const say = (el, t, ok) => { el.hidden = false; el.className = "xs-msg " + (ok ? "ok" : "bad"); el.textContent = t; el.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
-  const countries = window.OW_COUNTRIES || [];
-  const cname = (c) => (countries.find((x) => x[0] === c) || [])[1] || "";
-  document.querySelectorAll("select[name=cc]").forEach((s) => { s.innerHTML = '<option value="">Choose…</option>' + countries.map(([c, n]) => `<option value="${c}">${esc(n)}</option>`).join(""); });
 
-  // The price shown is the one the next expert really gets: the founding price while founding places are left.
+  // The price shown is the one the next consultant really gets: the founding price while founding places are left.
   fetch("/api/experts").then((r) => r.json()).then((d) => {
-    const slots = d.slots || 5;
-    ["consultant", "local"].forEach((k) => {
-      const left = slots - ((d.founding || {})[k] || 0), p = (d.prices || {})[k]; if (!p) return;
-      const el = $(`[data-price="${k}"]`); if (!el) return;
-      el.textContent = `First month free, then $${left > 0 ? p.f : p.r} a month`;
-    });
+    const left = (d.slots || 5) - ((d.founding || {}).consultant || 0), p = (d.prices || {}).consultant; if (!p) return;
+    const el = $('[data-price="consultant"]'); if (el) el.textContent = `First month free, then $${left > 0 ? p.f : p.r} a month`;
   }).catch(() => {});
 
-  // ---- the robot check: one per form, loaded when the visitor first touches a form ----
-  const widgets = {};
+  const form = $("form.xp-form"); if (!form) return;
+  const msg = $(".xs-msg", form), btn = $("button[type=submit]", form);
+  const val = (n) => (form[n] ? String(form[n].value).trim() : "");
+
+  // ---- licensing follows the country (one licensing per country) ----
+  const cc = form.cc, lic = form.licenseBody;
+  cc.addEventListener("change", () => {
+    const o = cc.selectedOptions[0], l = o && o.dataset.lic;
+    lic.innerHTML = l ? `<option value="${esc(l)}">${esc(l)}</option>` : '<option value="">Choose the country first</option>';
+  });
+
+  // ---- languages: type to search, pick several ----
+  const ALL = window.XS_LANGS || [];
+  const lgIn = $("#xs-lg-in"), lgList = $("#xs-lg-list"), lgBox = $(".xs-lg-box"), hidden = form.languages;
+  let picked = [], hits = [], at = 0;
+  const sync = () => { hidden.value = picked.join(", "); };
+  const drawChips = () => {
+    lgBox.querySelectorAll(".xs-lg-chip").forEach((c) => c.remove());
+    picked.forEach((l) => { const c = document.createElement("span"); c.className = "xs-lg-chip"; c.innerHTML = `${esc(l)}<button type="button" aria-label="Remove ${esc(l)}">×</button>`;
+      c.querySelector("button").addEventListener("click", () => { picked = picked.filter((x) => x !== l); drawChips(); sync(); lgIn.focus(); }); lgBox.insertBefore(c, lgIn); });
+    lgIn.placeholder = picked.length ? "Add another language" : "Type to search, pick as many as you speak";
+  };
+  const close = () => { lgList.hidden = true; lgIn.setAttribute("aria-expanded", "false"); };
+  const open = () => {
+    const q = lgIn.value.trim().toLowerCase();
+    hits = ALL.filter((l) => !picked.includes(l) && (!q || l.toLowerCase().includes(q)))
+      .sort((a, b) => (q ? (b.toLowerCase().startsWith(q) - a.toLowerCase().startsWith(q)) : 0)).slice(0, 50);
+    at = 0;
+    lgList.innerHTML = hits.length ? hits.map((l, i) => `<li role="option" data-i="${i}"${i === 0 ? ' class="on"' : ""}>${esc(l)}</li>`).join("") : '<li aria-disabled="true">No language found</li>';
+    lgList.hidden = false; lgIn.setAttribute("aria-expanded", "true");
+  };
+  const pick = (l) => { if (!l || picked.includes(l)) return; picked.push(l); lgIn.value = ""; drawChips(); sync(); open(); };
+  lgBox.addEventListener("click", () => lgIn.focus());
+  lgIn.addEventListener("focus", open);
+  lgIn.addEventListener("input", open);
+  lgIn.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); if (!hits.length) return; at = (at + (e.key === "ArrowDown" ? 1 : hits.length - 1)) % hits.length;
+      lgList.querySelectorAll("li").forEach((li, i) => li.classList.toggle("on", i === at)); const on = lgList.querySelector("li.on"); if (on) on.scrollIntoView({ block: "nearest" }); }
+    else if (e.key === "Enter") { e.preventDefault(); if (!lgList.hidden && hits[at]) pick(hits[at]); }
+    else if (e.key === "Backspace" && !lgIn.value && picked.length) { picked.pop(); drawChips(); sync(); }
+    else if (e.key === "Escape") close();
+  });
+  lgList.addEventListener("mousedown", (e) => { const li = e.target.closest("li[data-i]"); if (li) { e.preventDefault(); pick(hits[+li.dataset.i]); } });
+  document.addEventListener("click", (e) => { if (!e.target.closest("#xs-lg")) close(); });
+
+  // ---- the robot check, loaded when the visitor first touches the form ----
+  let widget;
   const ready = new Promise((ok) => { window.xsTsReady = ok; });
-  const loadCheck = () => { if (document.getElementById("xs-ts-js")) return; const s = document.createElement("script"); s.id = "xs-ts-js"; s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=xsTsReady"; s.async = true; document.head.appendChild(s); };
+  form.addEventListener("focusin", () => {
+    if (!document.getElementById("xs-ts-js")) { const s = document.createElement("script"); s.id = "xs-ts-js"; s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=xsTsReady"; s.async = true; document.head.appendChild(s); }
+    ready.then(() => { if (widget === undefined) widget = turnstile.render($(".xs-ts", form), { sitekey: SITE_KEY }); });
+  }, { once: true });
 
-  // The optional video link stays folded away until someone asks for it.
-  document.querySelectorAll(".xs-vid").forEach((t) => t.addEventListener("click", () => { const f = document.getElementById(t.getAttribute("aria-controls")); f.hidden = !f.hidden; t.setAttribute("aria-expanded", String(!f.hidden)); if (!f.hidden) f.querySelector("input").focus(); }));
-
-  document.querySelectorAll("form.xp-form").forEach((form) => {
-    const kind = form.dataset.kind, msg = $(".xs-msg", form), btn = $("button[type=submit]", form);
-    form.addEventListener("focusin", () => { loadCheck(); ready.then(() => { if (widgets[kind] === undefined) widgets[kind] = turnstile.render($(".xs-ts", form), { sitekey: SITE_KEY }); }); }, { once: true });
-    const val = (n) => (form[n] ? form[n].value.trim() : "");
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const cc = val("cc"), city = val("city");
-      const b = { short: true, kind, name: val("name"), email: val("email"), cc, countries: (city ? city + ", " : "") + cname(cc),
-        licenseBody: val("licenseBody"), licenseNo: val("licenseNo"), linkedin: val("linkedin"), website: val("website"), consent: form.consent.checked,
-        token: window.turnstile && widgets[kind] !== undefined ? turnstile.getResponse(widgets[kind]) : "" };
-      if (kind === "local" && city.length < 2) return say(msg, "Enter the city you live in.");
-      // Someone living there attaches a CV (PDF). It is passed on to the review team by email and is not kept on the site.
-      let fd = null;
-      if (kind === "local") {
-        const cv = form.cv && form.cv.files[0], video = val("video");
-        if (!cv) return say(msg, "Attach your CV as a PDF.");
-        if (!/\.pdf$/i.test(cv.name) && cv.type !== "application/pdf") return say(msg, "The CV must be a PDF file.");
-        if (cv.size > 3 * 1024 * 1024) return say(msg, "The CV is too large. Attach a PDF under 3 MB.");
-        if (video && !/^https:\/\/\S{6,}$/i.test(video)) return say(msg, "The video link must start with https://. It is optional: leave it empty if you have none.");
-        fd = new FormData();
-        Object.entries({ ...b, video }).forEach(([k, v]) => fd.append(k, String(v)));
-        fd.append("cv", cv, "cv.pdf");
-      }
-      btn.disabled = true; btn.textContent = "Sending…";
-      try {
-        const { ok, d } = fd ? await fetch("/api/experts", { method: "POST", body: fd }).then(async (r) => ({ ok: r.ok, d: await r.json().catch(() => ({})) })) : await post("/api/experts", b);
-        if (ok && d.ok) { form.reset(); const vf = form.querySelector("#xs-vidf"); if (vf) vf.hidden = true; say(msg, "Thank you! We check every application within a day or two. You then get an email with one link to finish your profile and start your free month.", true); count("expert-apply/" + kind, "Expert application"); }
-        else { say(msg, d.error || "Couldn't send it. Please try again."); if (window.turnstile && widgets[kind] !== undefined) turnstile.reset(widgets[kind]); }
-      } catch (x) { say(msg, "Couldn't send it. Please check your connection and try again."); }
-      btn.disabled = false; btn.textContent = "Sign up";
-    });
+  const BOOKING = /^https:\/\/([a-z0-9-]+\.)*(cal\.com|cal\.eu|calendly\.com)\/\S+$/i;
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (val("name").length < 2) return say(msg, "Enter your name.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val("email"))) return say(msg, "Enter your email address.");
+    if (!val("cc")) return say(msg, "Choose the country you advise on.");
+    if (val("licenseNo").length < 3) return say(msg, "Enter your licence or registration number.");
+    if (val("price") === "" || !/^\d{1,4}$/.test(val("price"))) return say(msg, "Enter your price per session in US dollars (0 if the first session is free).");
+    if (!BOOKING.test(val("booking"))) return say(msg, "Enter your booking link from Cal.com or Calendly, like https://cal.com/your-name.");
+    if (!picked.length) return say(msg, "Choose the languages you speak.");
+    if (!form.consent.checked) return say(msg, "Tick the box to agree before you sign up.");
+    const b = { kind: "consultant", name: val("name"), email: val("email"), cc: val("cc"), countries: (cc.selectedOptions[0] || {}).textContent || "",
+      licenseBody: val("licenseBody"), licenseNo: val("licenseNo"), price: val("price"), booking: val("booking"), languages: val("languages"),
+      website: val("website"), consent: true, token: window.turnstile && widget !== undefined ? turnstile.getResponse(widget) : "" };
+    btn.disabled = true; btn.textContent = "Sending…";
+    try {
+      const { ok, d } = await post("/api/experts", b);
+      if (ok && d.ok) { form.reset(); picked = []; drawChips(); sync(); cc.dispatchEvent(new Event("change"));
+        say(msg, "Thank you! We check your licence within a day or two. You then get one email with one link to start your free month.", true); count("expert-apply/consultant", "Consultant application"); }
+      else { say(msg, d.error || "Couldn't send it. Please try again."); if (window.turnstile && widget !== undefined) turnstile.reset(widget); }
+    } catch (x) { say(msg, "Couldn't send it. Please check your connection and try again."); }
+    btn.disabled = false; btn.textContent = "Sign up";
   });
 
   // ---- status check ----
@@ -75,38 +104,11 @@
       const { d } = await post("/api/experts/status", { email });
       if (d.error) return say(stMsg, d.error);
       if (d.status === "none") return say(stMsg, "No application found with this email.");
-      if (d.status === "pending") return say(stMsg, "Your application is being checked. This usually takes a day or two.", true);
+      if (d.status === "pending") return say(stMsg, "Your licence is being checked. This usually takes a day or two.", true);
       if (d.status === "rejected") return say(stMsg, "Your application was not approved. If you think this is a mistake, email hello@uhirable.com.");
       if (d.status === "live") return say(stMsg, "Your profile is live. Thank you!", true);
-      if (d.subscribe) { say(stMsg, "You are approved! Your first month is free, then $" + d.price + " a month. Press the button to finish your profile and start.", true); stNext.href = d.subscribe; stNext.hidden = false; }
+      if (d.subscribe) { say(stMsg, "You are approved! Your first month is free, then $" + d.price + " a month. Press the button to start.", true); stNext.href = d.subscribe; stNext.hidden = false; }
       else say(stMsg, "You are approved! The subscription link is being set up. Check back here within a day.", true);
     } catch (x) { say(stMsg, "Couldn't check right now. Please try again."); }
   });
-
-  // ---- second step after approval: the details clients see on the card ----
-  const id = (/[?&]finish=([0-9a-f-]{36})/i.exec(location.search) || [])[1];
-  const fin = $("#finish");
-  if (id && fin) (async () => {
-    const fMsg = $("#xs-fin-msg"), form = $("#xs-fin-form");
-    fin.hidden = false; $("#xs-halves").hidden = true; fin.scrollIntoView();
-    const { ok, d } = await post("/api/experts/profile", { id }).catch(() => ({ ok: false, d: {} }));
-    if (!ok) { form.hidden = true; return say(fMsg, d.error || "Couldn't open this link. Please try again, or email hello@uhirable.com."); }
-    if (d.complete && d.next) { location.replace(d.next); return; }
-    $("#xs-fin-h").textContent = "One last step" + (d.first ? ", " + d.first : "");
-    $("#xs-fin-role").hidden = d.kind !== "local";
-    const bio = form.bio; bio.addEventListener("input", () => { $("#xs-fin-count").textContent = bio.value.length + " / 700"; });
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const v = (n) => form[n].value.trim(), btn = $("button[type=submit]", form);
-      btn.disabled = true;
-      try {
-        const r = await post("/api/experts/profile", { id, save: true, role: v("role"), years: v("years"), languages: v("languages"), price: v("price"), booking: v("booking"), bio: v("bio") });
-        if (r.ok && r.d.ok) { count("expert-profile-done", "Expert finished the profile");
-          if (r.d.next) { say(fMsg, "Saved. Taking you to PayPal to start your free month…", true); location.href = r.d.next; }
-          else { form.hidden = true; say(fMsg, "Saved. Thank you! We will email you as soon as your application is approved.", true); } }
-        else say(fMsg, r.d.error || "Couldn't save. Please try again.");
-      } catch (x) { say(fMsg, "Couldn't save. Please check your connection and try again."); }
-      btn.disabled = false;
-    });
-  })();
 })();

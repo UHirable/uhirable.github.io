@@ -2,7 +2,7 @@
   cost-of-living-<city>-newcomers.html     -> rent (CMHC), transit pass (the city's transit agency), minimum wage (the province)
   cost-of-living-canada-newcomers.html     -> the same figures for all cities side by side
 Every figure carries its source and date. Our own arithmetic (monthly pay, rent share) is labelled as a calculation.
-Each page has the live jobs box for the country, so the "talk to someone who lives there" box appears under it.
+Each page has the live jobs box for the country, so the "talk to a licensed consultant" box appears under it.
 To refresh: change the numbers in CITIES and CHECKED, then run from the repo root: python3 tools/build_cost_pages.py"""
 import re, json, html
 
@@ -80,15 +80,15 @@ def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb):
     </section>
   </main>'''
     p = re.sub(r"<main>.*?</main>", lambda _: main, p, count=1, flags=re.S)
-    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=17"></script>\n  <script src="script.js', 1)
+    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=18"></script>\n  <script src="script.js', 1)
     open(slug + ".html", "w", encoding="utf-8").write(p)
     return slug + ".html"
 
 
 CTA = '''          <div class="col-cta">
-            <h2>What these figures cannot tell you</h2>
-            <p>Which areas newcomers really live in, what a landlord asks from someone with no Canadian credit history, how long the job hunt takes in your field. Ask someone who lives there.</p>
-            <a class="btn btn-gold" href="talk-to-someone-living-in-canada.html">Talk to someone living in Canada</a>
+            <h2>Planning the move? Check your visa route first</h2>
+            <p>Which permit fits you, whether you meet the rules, and which documents to prepare. Book a 1:1 session with a licensed immigration consultant (RCIC), checked on the official register.</p>
+            <a class="btn btn-gold" href="immigration-consultants-canada.html">Talk to a licensed consultant for Canada</a>
           </div>'''
 HUB = "cost-of-living-canada-newcomers"
 made = []
@@ -130,7 +130,7 @@ for c in CITIES:
           <h2>Compare with other Canadian cities</h2>
           <ul>{"".join(f'<li><a href="cost-of-living-{o["slug"]}-newcomers.html">Cost of living in {e(o["name"])}</a>: 2-bedroom {m(o["rent"])}, minimum wage {m(o["wage"])}</li>' for o in others)}<li><a href="{HUB}.html">All four cities side by side</a></li></ul>
           <h2>More for Canada</h2>
-          <ul><li><a href="talk-to-someone-living-in-canada.html">Talk to someone living in Canada</a></li><li><a href="immigration-consultants-canada.html">Licensed immigration consultants for Canada (RCIC)</a></li><li><a href="canada-lmia-employers.html">Canada LMIA employers list</a></li><li><a href="jobs-for-international-students-canada.html">Jobs for international students in Canada</a></li></ul>
+          <ul><li><a href="immigration-consultants-canada.html">Licensed immigration consultants for Canada (RCIC)</a></li><li><a href="canada-lmia-employers.html">Canada LMIA employers list</a></li><li><a href="jobs-for-international-students-canada.html">Jobs for international students in Canada</a></li></ul>
           <h2>Questions people ask</h2>
           {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
           <h2>Sources</h2>
@@ -171,7 +171,7 @@ body = f'''        <div class="gd">
           <h2>City by city</h2>
           <ul>{"".join(f'<li><a href="cost-of-living-{c["slug"]}-newcomers.html">Cost of living in {e(c["name"])} for newcomers</a></li>' for c in CITIES)}</ul>
           <h2>More for Canada</h2>
-          <ul><li><a href="talk-to-someone-living-in-canada.html">Talk to someone living in Canada</a></li><li><a href="immigration-consultants-canada.html">Licensed immigration consultants for Canada (RCIC)</a></li><li><a href="canada-lmia-employers.html">Canada LMIA employers list</a></li></ul>
+          <ul><li><a href="immigration-consultants-canada.html">Licensed immigration consultants for Canada (RCIC)</a></li><li><a href="canada-lmia-employers.html">Canada LMIA employers list</a></li></ul>
           <h2>Questions people ask</h2>
           {"".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in faq)}
         </div>'''

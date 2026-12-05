@@ -59,14 +59,15 @@
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   let pw = "", all = [], plans = {}, founding = {}, prices = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } }, tab = "pending";
-  // The approval email, ready to send from your own mail app: one press on "Email the subscribe link".
+  // The approval email, ready to send: "Email the subscribe link" opens it in Gmail (in the browser), "Copy link" copies only the link.
   const mail = (t) => { const price = prices[t.kind][t.founding ? "f" : "r"], first = String(t.name).split(/\s+/)[0];
     const link = "https://uhirable.com/api/experts/start?id=" + t.id;
     const body = ["Hi " + first + ",", "", "Good news: your U Hirable profile is verified and approved.", "",
       (t.founding ? "You got one of the 5 founding spots: your first month is free, then $" + price + " a month, locked for good." : "Your plan: your first month is free, then $" + price + " a month.") + " You can cancel anytime in PayPal, and you are not charged during the free month.", "",
       "Start your free month here:", link, "", "Your profile goes live on U Hirable right after you subscribe. Clients book your calendar and pay you directly, and U Hirable takes no commission.", "",
       "Best regards,"].join("\n");
-    return "mailto:" + encodeURIComponent(t.email) + "?subject=" + encodeURIComponent("Your U Hirable profile is approved") + "&body=" + encodeURIComponent(body); };
+    return "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(t.email) + "&su=" + encodeURIComponent("Your U Hirable profile is approved") + "&body=" + encodeURIComponent(body); };
+  const startLink = (t) => "https://uhirable.com/api/experts/start?id=" + t.id;
   const call = async (action, id, extra) => {
     const r = await fetch("/api/experts/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id, ...(extra || {}) }) });
     const d = await r.json().catch(() => ({}));
@@ -79,21 +80,21 @@
   const draw = () => {
     const n = (s) => all.filter((t) => t.status === s).length;
     $("#tabs").innerHTML = [["pending", "Waiting"], ["approved", "Approved, unpaid"], ["live", "Live"], ["rejected", "Rejected"]].map(([k, l]) => `<button class="q ${tab === k ? "on" : ""}" data-tab="${k}">${l} (${n(k)})</button>`).join("");
-    $("#found").textContent = "Founding slots used: consultants " + (founding.consultant || 0) + "/5 · living there " + (founding.local || 0) + "/5";
+    $("#found").textContent = "Founding slots used: consultants " + (founding.consultant || 0) + "/5";
     ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].forEach((k) => { if (document.activeElement !== $("#" + k)) $("#" + k).value = plans[k] || ""; });
     $("#planstate").textContent = ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].every((k) => plans[k]) ? "— all set" : "— NOT set yet";
     const rows = all.filter((t) => t.status === tab);
     $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div>
       <p class="n">${esc(t.name)} ${t.founding ? '<span class="fnd">FOUNDING</span>' : ""}</p>
-      <p class="m">${t.kind === "consultant" ? "Licensed immigration consultant" : "Living there"} · ${esc(t.countries)} · ${t.years} yrs · ${esc(t.languages)}</p>
+      <p class="m">${t.kind === "consultant" ? "Licensed immigration consultant" : "Living there (closed service)"} · ${esc(t.countries)}${t.years ? " · " + t.years + " yrs" : ""} · ${esc(t.languages || "no languages")}</p>
       ${t.kind === "consultant" ? `<p class="m"><b>License: ${esc(t.license)}</b> — check it on the official register before approving.</p>` : `<p class="m">Role: ${esc(t.role)}</p>`}
       ${t.linkedin ? `<p class="m"><a href="${esc(t.linkedin)}" target="_blank" rel="noopener">${esc(t.linkedin)}</a></p>` : ""}
       ${t.kind === "local" ? `<p class="m"><b>CV:</b> attached to the "New expert application" email for this person (not kept on the site).${t.video ? ` · <a href="${esc(t.video)}" target="_blank" rel="noopener">Intro video</a>` : " · No intro video"}</p>` : ""}
-      <p class="m">Email: ${esc(t.email)} · ${t.complete ? `$${t.price}/session · <a href="${esc(t.booking)}" target="_blank" rel="noopener">booking link</a>` : "<b>Short sign-up:</b> they add price, booking link and bio from the link in your approval email, before PayPal"}</p>
+      <p class="m">Email: ${esc(t.email)} · ${t.complete ? `${t.price ? "$" + t.price + "/session" : "Free first session"} · <a href="${esc(t.booking)}" target="_blank" rel="noopener">booking link</a>` : `<b style="color:#791f1f">Missing ${t.kind === "consultant" ? (t.booking ? "languages" : "booking link") : "price, booking link or bio"}:</b> this profile cannot go live and would not show on the site.`}</p>
       </div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
       <p class="s">${esc(t.bio)}</p><div class="acts">
       ${t.status === "pending" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve (verified)</button>` : ""}
-      ${t.status === "approved" ? `<a class="g" style="display:inline-block;text-decoration:none;padding:9px 14px;border-radius:9px" href="${esc(mail(t))}">Email the subscribe link</a><button class="q" data-act="live" data-id="${esc(t.id)}">Mark paid → live (manual)</button>` : ""}
+      ${t.status === "approved" ? `<a class="g" style="display:inline-block;text-decoration:none;padding:9px 14px;border-radius:9px" href="${esc(mail(t))}" target="_blank" rel="noopener">Email the subscribe link (Gmail)</a><button class="q" data-copy="${esc(startLink(t))}">Copy link</button><button class="q" data-act="live" data-id="${esc(t.id)}">Mark paid → live (manual)</button>` : ""}
       ${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "live" ? "Take down" : "Reject"}</button>` : ""}
       <button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
   };
@@ -109,6 +110,8 @@
   });
   document.addEventListener("click", async (e) => {
     const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; return draw(); }
+    const c = e.target.closest("[data-copy]");
+    if (c) { try { await navigator.clipboard.writeText(c.dataset.copy); c.textContent = "Copied"; } catch (x) { prompt("Copy this link:", c.dataset.copy); } setTimeout(() => { c.textContent = "Copy link"; }, 1500); return; }
     const a = e.target.closest("[data-act]"); if (!a) return;
     if (a.dataset.act === "delete" && a.dataset.sure !== "1") { a.dataset.sure = "1"; a.textContent = "Press again to delete"; return; }
     a.disabled = true;
