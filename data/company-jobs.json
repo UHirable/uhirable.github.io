@@ -104,13 +104,6 @@
 "file": "careers-harvey-head-of-commercial-sales-apac-c0bb9972a90b.html",
 "title": "Head of Commercial Sales, APAC"
 },
-"ashby:linear:7ee0355b-85dd-4019-8e7f-8f3f38dc17cb": {
-"company": "Linear",
-"country": "GB",
-"date": "2026-11-06",
-"file": "careers-linear-account-executive-growth-emea-8f3f38dc17cb.html",
-"title": "Account Executive, Growth (EMEA)"
-},
 "ashby:linear:aa0673c5-9e06-42f8-a720-6c2e43930c5a": {
 "company": "Linear",
 "country": "AU",
@@ -340,7 +333,7 @@
 "country": "US",
 "date": "2026-12-04",
 "file": "careers-posthog-talent-partner-b4b5be320129.html",
-"title": "Talent Partner"
+"title": "Talent Partner - North America"
 },
 "ashby:posthog:b0362f5c-ce12-42cd-9e8d-f2d3085b00a0": {
 "company": "PostHog",
@@ -531,6 +524,13 @@
 "file": "careers-adyen-project-operations-manager-8444501.html",
 "title": "Project Operations Manager"
 },
+"greenhouse:adyen:8447135": {
+"company": "Adyen",
+"country": "NL",
+"date": "2026-12-04",
+"file": "careers-adyen-senior-payments-partnerships-manager-mastercard-8447135.html",
+"title": "Senior Payments Partnerships Manager - Mastercard"
+},
 "greenhouse:affirm:8196691003": {
 "company": "Affirm",
 "country": "CA",
@@ -572,6 +572,20 @@
 "date": "2026-12-02",
 "file": "careers-affirm-staff-software-engineer-frontend-marketing-and-privacy-engin-8208590003.html",
 "title": "Staff Software Engineer, Frontend (Marketing and Privacy Engineering)"
+},
+"greenhouse:affirm:8222343003": {
+"company": "Affirm",
+"country": "CA",
+"date": "2026-12-04",
+"file": "careers-affirm-gtm-enablement-lead-8222343003.html",
+"title": "GTM Enablement Lead"
+},
+"greenhouse:airbnb:8378197": {
+"company": "Airbnb",
+"country": "IE",
+"date": "2026-11-11",
+"file": "careers-airbnb-manager-quality-row-8378197.html",
+"title": "Manager, Quality ROW"
 },
 "greenhouse:airbnb:8383026": {
 "company": "Airbnb",
@@ -1595,13 +1609,6 @@
 "file": "careers-okta-senior-software-engineer-8401257.html",
 "title": "Senior Software Engineer"
 },
-"greenhouse:okta:8402072": {
-"company": "Okta",
-"country": "CA",
-"date": "2026-12-01",
-"file": "careers-okta-staff-software-engineer-8402072.html",
-"title": "Staff Software Engineer"
-},
 "greenhouse:okta:8433252": {
 "company": "Okta",
 "country": "IE",
@@ -1916,13 +1923,6 @@
 "date": "2026-06-23",
 "file": "careers-trade-republic-working-student-corporate-it-operations-london-berlin-7781222003.html",
 "title": "Working Student - Corporate IT & Operations (London/Berlin)"
-},
-"greenhouse:traderepublicbank:8218005003": {
-"company": "Trade Republic",
-"country": "GB",
-"date": "2026-11-26",
-"file": "careers-trade-republic-process-operations-intern-f-d-m-8218005003.html",
-"title": "Process Operations Intern (f/d/m)"
 },
 "greenhouse:twilio:8393933": {
 "company": "Twilio",
