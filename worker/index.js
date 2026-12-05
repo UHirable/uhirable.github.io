@@ -21,7 +21,7 @@ import { applyApi } from "./apply.js";
 import { jobPostApi, jobPostPage, jobPostSitemap } from "./jobpost.js";
 import { liloApi, mcpApi } from "./lilo.js";
 import { siteStatsApi } from "./sitestats.js";
-import { expertsApi } from "./experts.js";
+import { expertsApi, expertsCron } from "./experts.js";
 import { indexJobPagesApi } from "./indexing.js";
 
 // Same address as the request, with another path and no query string.
@@ -79,6 +79,9 @@ const EVENT_SHARE = {
 };
 
 export default {
+  // Once a day (wrangler.jsonc "triggers"): email the expert review links that are due.
+  async scheduled(event, env, ctx) { ctx.waitUntil(expertsCron(env)); },
+
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const path = url.pathname;

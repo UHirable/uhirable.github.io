@@ -89,7 +89,7 @@ def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb_parent, cc):
     </section>
   </main>'''
     p = re.sub(r"<main>.*?</main>", lambda m: main, p, count=1, flags=re.S)
-    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=18"></script>\n  <script src="xpcountry.js?v=2"></script>\n  <script src="script.js', 1)
+    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=18"></script>\n  <script src="xpcountry.js?v=3"></script>\n  <script src="script.js', 1)
     open(slug + ".html", "w", encoding="utf-8").write(p)
     return slug + ".html"
 
@@ -164,7 +164,7 @@ for c in CONS:
     made.append((f, c["h1"], "Book a 1:1 session; every license checked on the official register", c["name"]))
 
 # The directory: every live consultant, with a filter by country.
-chips = "".join(f'<button type="button" class="xpd-chip" data-cc="{c["xcc"]}">{e(c["name"][4:] if c["name"].startswith("the ") else c["name"])}</button>' for c in CONS)
+chips = "".join(f'<span class="xpd-chip">{e(c["name"][4:] if c["name"].startswith("the ") else c["name"])}</span>' for c in CONS)
 pages = "".join(f'<li><a href="{c.get("file") or "immigration-consultants-" + c["slug"]}.html">{e(c["h1"])}</a></li>' for c in CONS)
 faq = [("Is every consultant on U Hirable licensed?", "Yes. Every licence is checked on the official register of the country's regulator before the profile appears, and the licence details are shown on the profile so you can check it yourself too."),
        ("How do I book and pay?", "Each consultant has their own booking page (Cal.com or Calendly) with their price. You book a time and pay them there, directly. U Hirable takes no commission and holds no money."),
@@ -172,7 +172,7 @@ faq = [("Is every consultant on U Hirable licensed?", "Yes. Every licence is che
        ("Something went wrong with a consultant. What do I do?", "Email hello@uhirable.com with the consultant's name and what happened. A consultant who breaks the rules is removed from U Hirable.")]
 body = f'''        <div class="gd">
           <p class="xpd-red"><b>Pay only through the consultant's booking page. Never send money outside it.</b> Bookings and payments are between you and the consultant. U Hirable takes no commission, and never sells jobs or visas.</p>
-          <div class="xpd-chips" role="group" aria-label="Filter by country"><button type="button" class="xpd-chip on" data-cc="">All countries</button>{chips}</div>
+          <div class="xpd-chips" aria-label="Countries covered">{chips}</div>
           <div id="xpc" data-kind="consultant" data-cc="" data-name="">
             <div class="xp-list" id="xpc-list"></div>
             <p class="xpc-empty" id="xpc-empty">The first licensed consultants are being checked on the official registers now. Licensed yourself? <a href="experts.html">Get listed</a>, first month free.</p>
@@ -191,12 +191,12 @@ body = f'''        <div class="gd">
         </div>'''
 f = page("immigration-experts", "Licensed Immigration Consultants: Book a 1:1 Session | U Hirable",
          "Book a 1:1 session with a licensed immigration consultant for Canada, the UK, Australia, New Zealand, the USA, Germany or Ireland. Every licence is checked on the official register. You pay the consultant directly.",
-         "Immigration experts", "Licensed immigration consultants",
+         "Immigration experts", "Licensed Immigration Consultants",
          "Every licence is checked on the official register before the profile appears. Book a 1:1 session and pay the consultant directly.",
          body, faq, ("Career Guides", "guides.html"), "ca")
 x = open(f, encoding="utf-8").read()
 x = x.replace('"areaServed": "CA", ', "")
-x = x.replace("</head>", "<style>.xpd-red{background:#fdecec;border:1px solid #f3b6b6;color:#8f1414;border-radius:14px;padding:13px 16px;line-height:1.6;margin:0 0 18px}.xpd-red b{color:#a11919}.xpd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.xpd-chip{border:1.5px solid #cfd6ff;background:#fff;color:#0112ff;font:inherit;font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:99px;cursor:pointer}.xpd-chip.on{background:#0112ff;border-color:#0112ff;color:#fff}</style>\n</head>", 1)
+x = x.replace("</head>", "<style>.xpd-red{background:#fdecec;border:1px solid #f3b6b6;color:#8f1414;border-radius:14px;padding:13px 16px;line-height:1.6;margin:0 0 18px}.xpd-red b{color:#a11919}.xpd-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.xpd-chip{background:#0112ff;color:#fff;font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:99px}</style>\n</head>", 1)
 x = re.sub(r'\s*<section id="cv-jobs"[^>]*></section>', "", x)
 open(f, "w", encoding="utf-8").write(x)
 made.append((f, "Licensed immigration consultants", "Book a 1:1 session; every licence checked on the official register", "All countries"))

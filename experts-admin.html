@@ -52,13 +52,19 @@
     <div class="m" id="found"></div>
     <div class="tabs" id="tabs"></div>
     <div id="rows"></div>
+    <h2 style="margin:28px 0 6px">Review requests to send</h2>
+    <p class="m">Clients who left their email when booking. The site emails them the review link 2 days later by itself; if a request shows here, the automatic email could not go out, so send it from Gmail and press "Sent". <span id="rq-wait"></span></p>
+    <div id="rq"></div>
+    <h2 style="margin:28px 0 6px">Reviews and reports</h2>
+    <p class="m">A review appears on the consultant's card only after you press "Show it". Reports (something went wrong) are never shown publicly.</p>
+    <div id="rv"></div>
   </div>
 </div>
 <script>
 (() => {
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  let pw = "", all = [], plans = {}, founding = {}, prices = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } }, tab = "pending";
+  let pw = "", all = [], reviews = [], toSend = [], waitingReqs = 0, plans = {}, founding = {}, prices = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } }, tab = "pending";
   // The approval email, ready to send: "Email the subscribe link" opens it in Gmail (in the browser), "Copy link" copies only the link.
   const mail = (t) => { const price = prices[t.kind][t.founding ? "f" : "r"], first = String(t.name).split(/\s+/)[0];
     const link = "https://uhirable.com/api/experts/start?id=" + t.id;
@@ -72,7 +78,7 @@
     const r = await fetch("/api/experts/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id, ...(extra || {}) }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.error || "Something went wrong.");
-    all = d.experts || []; plans = d.plans || {}; founding = d.founding || {}; if (d.prices) prices = d.prices;
+    all = d.experts || []; reviews = d.reviews || []; toSend = d.toSend || []; waitingReqs = d.waitingReqs || 0; plans = d.plans || {}; founding = d.founding || {}; if (d.prices) prices = d.prices;
     if (d.paypal) $("#ppstate").innerHTML = d.paypal.ok && d.paypal.webhook ? "<b style=\"color:#0b5c36\">PayPal connected:</b> an approved expert who subscribes goes live by itself, and comes down if the subscription ends."
       : "<b style=\"color:#791f1f\">PayPal not connected</b> (" + (!d.paypal.keys ? "PAYPAL_CLIENT_ID / PAYPAL_SECRET missing" : !d.paypal.ok ? "PayPal did not accept the Client ID and Secret" : "PAYPAL_WEBHOOK_ID missing") + "). Going live needs the \"Mark paid\" button until this is fixed.";
     draw();
@@ -83,6 +89,7 @@
     $("#found").textContent = "Founding slots used: consultants " + (founding.consultant || 0) + "/5";
     ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].forEach((k) => { if (document.activeElement !== $("#" + k)) $("#" + k).value = plans[k] || ""; });
     $("#planstate").textContent = ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].every((k) => plans[k]) ? "— all set" : "— NOT set yet";
+    drawReviews();
     const rows = all.filter((t) => t.status === tab);
     $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div>
       <p class="n">${esc(t.name)} ${t.founding ? '<span class="fnd">FOUNDING</span>' : ""}</p>
@@ -97,6 +104,17 @@
       ${t.status === "approved" ? `<a class="g" style="display:inline-block;text-decoration:none;padding:9px 14px;border-radius:9px" href="${esc(mail(t))}" target="_blank" rel="noopener">Email the subscribe link (Gmail)</a><button class="q" data-copy="${esc(startLink(t))}">Copy link</button><button class="q" data-act="live" data-id="${esc(t.id)}">Mark paid → live (manual)</button>` : ""}
       ${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "live" ? "Take down" : "Reject"}</button>` : ""}
       <button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
+  };
+  const gmail = (q) => "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(q.email) + "&su=" + encodeURIComponent(q.subject) + "&body=" + encodeURIComponent(q.body);
+  const drawReviews = () => {
+    $("#rq-wait").textContent = waitingReqs ? waitingReqs + " more not due yet." : "";
+    $("#rq").innerHTML = toSend.length ? toSend.map((q) => `<div class="box"><p class="n">${esc(q.email)}</p><p class="m">Session with ${esc(q.ename || "?")} · due ${esc(String(q.due_at).slice(0, 10))}${q.sent_how ? " · automatic email failed (" + esc(q.sent_how.replace(/^manual: /, "")) + ")" : ""}</p>
+      <div class="acts"><a class="g" style="display:inline-block;text-decoration:none;padding:9px 14px;border-radius:9px" href="${esc(gmail(q))}" target="_blank" rel="noopener">Send from Gmail</a><button class="q" data-copy="${esc(q.link)}">Copy link</button><button class="q" data-act="req_sent" data-id="${esc(q.token)}">Sent</button></div></div>`).join("") : '<div class="box">Nothing to send.</div>';
+    $("#rv").innerHTML = reviews.length ? reviews.map((v) => `<div class="box"><div class="row"><div>
+      <p class="n">${v.problem ? '<span style="color:#a11919">Report</span>' : "★".repeat(v.stars) + "☆".repeat(5 - v.stars)} · ${esc(v.ename || "?")}</p>
+      <p class="m">${esc(v.name || "No name")} · ${esc(String(v.created_at).slice(0, 10))}</p></div><div><span class="st">${esc(v.status)}</span></div></div>
+      <p class="s">${esc(v.comment || "(no comment)")}</p>
+      <div class="acts">${!v.problem && v.status !== "approved" ? `<button class="g" data-act="review_ok" data-id="${esc(v.id)}">Show it</button>` : ""}${v.status !== "hidden" ? `<button class="r" data-act="review_hide" data-id="${esc(v.id)}">${v.problem ? "Done" : "Hide"}</button>` : ""}</div></div>`).join("") : '<div class="box">No reviews yet.</div>';
   };
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
     try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }

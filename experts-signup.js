@@ -12,19 +12,19 @@
   // The price shown is the one the next consultant really gets: the founding price while founding places are left.
   fetch("/api/experts").then((r) => r.json()).then((d) => {
     const left = (d.slots || 5) - ((d.founding || {}).consultant || 0), p = (d.prices || {}).consultant; if (!p) return;
-    const el = $('[data-price="consultant"]'); if (el) el.textContent = `First month free, then $${left > 0 ? p.f : p.r} a month`;
+    const el = $('[data-price="consultant"]'); if (el) el.textContent = left > 0
+      ? `First month free. Then $${p.f} a month for the first 5 consultants (${left} ${left === 1 ? "place" : "places"} left), $${p.r} a month after`
+      : `First month free, then $${p.r} a month`;
   }).catch(() => {});
 
   const form = $("form.xp-form"); if (!form) return;
   const msg = $(".xs-msg", form), btn = $("button[type=submit]", form);
   const val = (n) => (form[n] ? String(form[n].value).trim() : "");
 
-  // ---- licensing follows the country (one licensing per country) ----
-  const cc = form.cc, lic = form.licenseBody;
-  cc.addEventListener("change", () => {
-    const o = cc.selectedOptions[0], l = o && o.dataset.lic;
-    lic.innerHTML = l ? `<option value="${esc(l)}">${esc(l)}</option>` : '<option value="">Choose the country first</option>';
-  });
+  // ---- one "Licensing" list: each option is a country and its licensing (data-lic is the licensing the Worker expects) ----
+  const cc = form.cc;
+  const licOf = () => { const o = cc.selectedOptions[0]; return (o && o.dataset.lic) || ""; };
+  const countryOf = () => { const o = cc.selectedOptions[0]; return o && o.value ? o.textContent.replace(/\s*\(.*\)\s*$/, "") : ""; };
 
   // ---- languages: type to search, pick several ----
   const ALL = window.XS_LANGS || [];
@@ -73,19 +73,19 @@
     e.preventDefault();
     if (val("name").length < 2) return say(msg, "Enter your name.");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val("email"))) return say(msg, "Enter your email address.");
-    if (!val("cc")) return say(msg, "Choose the country you advise on.");
+    if (!val("cc")) return say(msg, "Choose your licensing.");
     if (val("licenseNo").length < 3) return say(msg, "Enter your licence or registration number.");
     if (val("price") === "" || !/^\d{1,4}$/.test(val("price"))) return say(msg, "Enter your price per session in US dollars (0 if the first session is free).");
     if (!BOOKING.test(val("booking"))) return say(msg, "Enter your booking link from Cal.com or Calendly, like https://cal.com/your-name.");
     if (!picked.length) return say(msg, "Choose the languages you speak.");
     if (!form.consent.checked) return say(msg, "Tick the box to agree before you sign up.");
-    const b = { kind: "consultant", name: val("name"), email: val("email"), cc: val("cc"), countries: (cc.selectedOptions[0] || {}).textContent || "",
-      licenseBody: val("licenseBody"), licenseNo: val("licenseNo"), price: val("price"), booking: val("booking"), languages: val("languages"),
+    const b = { kind: "consultant", name: val("name"), email: val("email"), cc: val("cc"), countries: countryOf(),
+      licenseBody: licOf(), licenseNo: val("licenseNo"), price: val("price"), booking: val("booking"), languages: val("languages"),
       website: val("website"), consent: true, token: window.turnstile && widget !== undefined ? turnstile.getResponse(widget) : "" };
     btn.disabled = true; btn.textContent = "Sending…";
     try {
       const { ok, d } = await post("/api/experts", b);
-      if (ok && d.ok) { form.reset(); picked = []; drawChips(); sync(); cc.dispatchEvent(new Event("change"));
+      if (ok && d.ok) { form.reset(); picked = []; drawChips(); sync();
         say(msg, "Thank you! We check your licence within a day or two. You then get one email with one link to start your free month.", true); count("expert-apply/consultant", "Consultant application"); }
       else { say(msg, d.error || "Couldn't send it. Please try again."); if (window.turnstile && widget !== undefined) turnstile.reset(widget); }
     } catch (x) { say(msg, "Couldn't send it. Please check your connection and try again."); }

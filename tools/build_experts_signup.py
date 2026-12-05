@@ -27,7 +27,7 @@ COUNTRIES = [("ca", "Canada", "CICC (Canada)"), ("gb", "United Kingdom", "OISC/I
              ("de", "Germany", "Rechtsanwalt (Germany)"), ("ie", "Ireland", "Solicitor (Ireland)")]
 LANGS = ["Abkhazian", "Afar", "Afrikaans", "Akan", "Albanian", "Amharic", "Arabic", "Aragonese", "Armenian", "Assamese", "Aymara", "Azerbaijani", "Bambara", "Bangla", "Bashkir", "Basque", "Belarusian", "Bislama", "Bosnian", "Breton", "Bulgarian", "Burmese", "Cantonese", "Catalan", "Chamorro", "Chechen", "Chinese", "Chuvash", "Cornish", "Corsican", "Cree", "Croatian", "Czech", "Danish", "Divehi", "Dutch", "Dzongkha", "English", "Esperanto", "Estonian", "Ewe", "Faroese", "Fijian", "Filipino", "Finnish", "French", "Fula", "Galician", "Ganda", "Georgian", "German", "Greek", "Guarani", "Gujarati", "Haitian Creole", "Hausa", "Hebrew", "Herero", "Hindi", "Hiri Motu", "Hokkien", "Hungarian", "Icelandic", "Igbo", "Indonesian", "Inuktitut", "Inupiaq", "Irish", "Italian", "Japanese", "Javanese", "Kalaallisut", "Kannada", "Kashmiri", "Kazakh", "Khmer", "Kikuyu", "Kinyarwanda", "Komi", "Kongo", "Korean", "Kuanyama", "Kurdish", "Kyrgyz", "Lao", "Latin", "Latvian", "Limburgish", "Lingala", "Lithuanian", "Luba-Katanga", "Luxembourgish", "Macedonian", "Malagasy", "Malay", "Malayalam", "Maltese", "Mandarin", "Manx", "Marathi", "Marshallese", "Mongolian", "Māori", "Nauru", "Navajo", "Ndonga", "Nepali", "North Ndebele", "Northern Sami", "Norwegian", "Norwegian Bokmål", "Norwegian Nynorsk", "Nyanja", "Occitan", "Odia", "Oromo", "Ossetic", "Pashto", "Persian", "Polish", "Portuguese", "Punjabi", "Quechua", "Romanian", "Romansh", "Rundi", "Russian", "Samoan", "Sango", "Sanskrit", "Sardinian", "Scottish Gaelic", "Serbian", "Serbo-Croatian", "Shona", "Sichuan Yi", "Sindhi", "Sinhala", "Slovak", "Slovenian", "Somali", "South Ndebele", "Southern Sotho", "Spanish", "Sundanese", "Swahili", "Swati", "Swedish", "Tagalog", "Tahitian", "Tajik", "Tamil", "Tatar", "Telugu", "Thai", "Tibetan", "Tigrinya", "Tongan", "Tsonga", "Tswana", "Turkish", "Turkmen", "Twi", "Ukrainian", "Urdu", "Uyghur", "Uzbek", "Venda", "Vietnamese", "Walloon", "Welsh", "Western Frisian", "Wolof", "Xhosa", "Yiddish", "Yoruba", "Zhuang", "Zulu"]
 FAQ = [
-    ("What does it cost?", "The first month is free. After that it is a flat monthly listing: $19 a month for the first 5 consultants (kept for as long as you stay), then $25. You pay by PayPal and can cancel any time."),
+    ("What does it cost?", "The first month is free. After that it is a flat monthly listing: $19 a month for the first 5 consultants who join (kept for as long as they stay), and $25 a month for everyone after. You pay by PayPal and can cancel any time."),
     ("Does U Hirable take a commission?", "No. Clients book and pay you on your own Cal.com or Calendly page. U Hirable is a directory and holds no money."),
     ("I don't have a booking page yet.", "Cal.com is free for individuals and lets clients pay you when they book. Make your page there, set your price, and paste the link in the form."),
     ("How is my licence checked?", "We look up your licence number on the official register of your regulator, usually within a day or two."),
@@ -86,16 +86,18 @@ CSS = """
 @media (max-width:420px){.xs-two{grid-template-columns:1fr}}
 """
 CONSENT = '<label class="xs-ok"><input type="checkbox" name="consent" required><span>I agree that my profile is shown publicly after my licence is checked, and that the listing is a monthly subscription I can cancel any time. I will never charge anyone for a job or a visa.</span></label>'
-copts = "".join(f'<option value="{c}" data-lic="{l}">{n}</option>' for c, n, l in COUNTRIES)
+SHORT = {"CICC (Canada)": "CICC", "OISC/IAA (UK)": "OISC/IAA", "MARA (Australia)": "MARA", "IAA (New Zealand)": "IAA",
+         "US attorney / DOJ accredited": "US attorney / DOJ accredited", "Rechtsanwalt (Germany)": "Rechtsanwalt", "Solicitor (Ireland)": "Solicitor"}
+copts = "".join(f'<option value="{c}" data-lic="{l}">{n} ({SHORT[l]})</option>' for c, n, l in COUNTRIES)
 
 MAIN = f"""<main class="xs">
   <h1 class="xs-h1">Join U Hirable as a licensed immigration consultant</h1>
   <div class="xs-halves" id="xs-halves">
     <section class="xs-half a"><div class="xs-in">
       <span class="xs-free">FIRST MONTH FREE</span>
-      <p class="xs-k">For licensed immigration consultants</p>
+      <p class="xs-k">For Licensed Immigration Consultants</p>
       <h2>Get clients who are planning to move</h2>
-      <ul class="xs-pts"><li data-price="consultant">First month free, then $19 a month</li><li>Clients book and pay you directly. No commission</li><li>Your licence is checked on the official register</li></ul>
+      <ul class="xs-pts"><li data-price="consultant">First month free. Then $19 a month for the first 5 consultants, $25 a month after</li><li>Clients book and pay you directly. No commission</li><li>Your licence is checked on the official register</li></ul>
       <div class="xs-how"><h3 style="font-size:1rem;margin:22px 0 10px;color:#111318">How it works</h3>
       <ol class="xs-steps">
         <li><b>Fill in the form.</b> It takes two minutes.</li>
@@ -109,10 +111,7 @@ MAIN = f"""<main class="xs">
       <form class="xp-form" data-kind="consultant" novalidate>
         <label>Full name<input type="text" name="name" maxlength="60" autocomplete="name" required></label>
         <label>Email<input type="email" name="email" maxlength="120" autocomplete="email" required></label>
-        <div class="xs-two">
-          <label>Country you advise on<select name="cc" required><option value="">Choose…</option>{copts}</select></label>
-          <label>Licensing<select name="licenseBody" required><option value="">Choose the country first</option></select></label>
-        </div>
+        <label>Licensing<select name="cc" required><option value="">Choose the country and licensing…</option>{copts}</select></label>
         <label>Licence number<input type="text" name="licenseNo" maxlength="40" required></label>
         <label>Price per session (US dollars)<span class="xs-pre"><span>$</span><input type="number" name="price" min="0" max="2000" step="1" inputmode="numeric" placeholder="120" required></span><small class="xs-hint">Put 0 if your first session is free.</small></label>
         <label>Your booking link (Cal.com or Calendly)<input type="url" name="booking" maxlength="300" placeholder="https://cal.com/your-name" required><small class="xs-hint">Where clients pick a time and pay you. No booking page yet? <a href="https://cal.com/signup" target="_blank" rel="noopener">Cal.com</a> is free for individuals.</small></label>

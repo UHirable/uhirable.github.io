@@ -22,5 +22,7 @@
   // Lets worker/talent.js email the owner when a new profile is waiting (through the domain's Email Routing).
   "send_email": [{ "name": "MAIL" }],
   // Workers AI writes Lilo's answers (worker/lilo.js). It runs on the free daily allowance.
-  "ai": { "binding": "AI" }
+  "ai": { "binding": "AI" },
+  // Once a day at 09:17 UTC: email the expert review links that are due (worker/experts.js, expertsCron).
+  "triggers": { "crons": ["17 9 * * *"] }
 }
