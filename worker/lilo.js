@@ -270,7 +270,7 @@ export async function liloApi(request, env, url, ctx) {
   // Claude first (monthly API credits), then the free Workers AI model if Claude is not set up, is over its daily cap, or fails.
   if (hasClaude(env)) {
     const t0 = Date.now();
-    const text = await askClaude(env, { system: messages[0].content, messages: msgs.slice(msgs.findIndex((m) => m.role === "user")), maxTokens: 350, use: "lilo", timeoutMs: 6000 });
+    const text = await askClaude(env, { system: messages[0].content, messages: msgs.slice(msgs.findIndex((m) => m.role === "user")), maxTokens: 500, use: "lilo", timeoutMs: 6000 });
     if (text) { note("claude", Date.now() - t0, true, ""); return json({ reply: keepKnownLinks(text, allowed).slice(0, 2500) }, 200, { "cache-control": "no-store" }); }
     note("claude", Date.now() - t0, false, "no answer (no credits, cap, timeout or error)");
   }
