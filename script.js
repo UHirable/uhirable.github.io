@@ -461,6 +461,15 @@ document.querySelectorAll(".dd-t").forEach((b) => {
 });
 document.addEventListener("click", () => document.querySelectorAll(".dd.open").forEach((d) => d.classList.remove("open")));
 
+// ---------- Header search: rotating placeholder ----------
+(function(){
+  const q=document.getElementById("hs-q");
+  if(!q)return;
+  const items=["Search career guides","Search CV tools","Search walk-in interviews","Search remote jobs","Search visa sponsors","Search job sites","Search CV templates","Search hiring events","Search hiring partners","Search immigration experts"];
+  let i=0;
+  setInterval(()=>{if(document.activeElement===q||q.value)return;i=(i+1)%items.length;q.placeholder=items[i];},2200);
+})();
+
 // ---------- Site search (header) ----------
 (function(){
   const q=document.getElementById("hs-q"),res=document.getElementById("hs-res");
