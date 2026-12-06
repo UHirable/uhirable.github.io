@@ -153,13 +153,6 @@
 "file": "careers-lovable-product-marketing-manager-growth-ce4961108dfd.html",
 "title": "Product Marketing Manager, Growth"
 },
-"ashby:lovable:c02c4ac0-77e4-4f7e-aad1-506c8a910170": {
-"company": "Lovable",
-"country": "GB",
-"date": "2026-11-13",
-"file": "careers-lovable-people-operations-manager-uk-506c8a910170.html",
-"title": "People Operations Manager, UK"
-},
 "ashby:lovable:fdd4c0a3-8b9f-45c4-82b9-865b444d5d8c": {
 "company": "Lovable",
 "country": "GB",
@@ -481,6 +474,13 @@
 "date": "2026-11-04",
 "file": "careers-synthesia-senior-lifecycle-manager-3710e60b2f42.html",
 "title": "Senior Lifecycle Manager"
+},
+"greenhouse:adyen:8385339": {
+"company": "Adyen",
+"country": "NL",
+"date": "2026-11-30",
+"file": "careers-adyen-team-lead-technical-support-8385339.html",
+"title": "Team Lead - Technical Support"
 },
 "greenhouse:adyen:8396282": {
 "company": "Adyen",
