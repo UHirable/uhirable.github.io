@@ -54,7 +54,7 @@ export async function screenJob(env, r) {
     "Description: " + String(r.description || "").slice(0, 3000),
     "Automatic checks found: " + (flags.length ? flags.map((f) => f[1]).join(" ") : "nothing"),
   ].join("\n");
-  const ai = await askClaudeJson(env, { system: SYSTEM, messages: [{ role: "user", content: facts }], maxTokens: 300, use: "jobscreen", temperature: 0 });
+  const ai = await askClaudeJson(env, { system: SYSTEM, messages: [{ role: "user", content: facts }], maxTokens: 300, use: "jobscreen" });
   if (ai && ["ok", "check", "risky"].includes(ai.level) && Array.isArray(ai.reasons)) {
     // The fixed rules never get overruled downwards: a free-hosting apply link stays at least "check".
     const floor = ruleLevel(flags), rank = { ok: 0, check: 1, risky: 2 };

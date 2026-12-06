@@ -37,7 +37,7 @@ async function count(env, use, ok, usage) {
 }
 
 // Returns Claude's text answer, or null (no key, daily cap reached, credits used up, timeout or any error).
-export async function askClaude(env, { system = "", messages, maxTokens = 400, use = "misc", timeoutMs = 8000, temperature = 0.4 }) {
+export async function askClaude(env, { system = "", messages, maxTokens = 400, use = "misc", timeoutMs = 8000 }) {
   if (!hasClaude(env) || !Array.isArray(messages) || !messages.length) return null;
   if (!(await underCap(env))) return null;
   const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), timeoutMs);
@@ -45,7 +45,7 @@ export async function askClaude(env, { system = "", messages, maxTokens = 400, u
     const r = await fetch(API, {
       method: "POST", signal: ctl.signal,
       headers: { "content-type": "application/json", "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01" },
-      body: JSON.stringify({ model: CLAUDE_MODEL, max_tokens: maxTokens, temperature, system: system || undefined, messages }),
+      body: JSON.stringify({ model: CLAUDE_MODEL, max_tokens: maxTokens, system: system || undefined, messages }), // this model takes no temperature setting
     });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) {
