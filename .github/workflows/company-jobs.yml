@@ -34,6 +34,8 @@ jobs:
           git add -A -- 'careers-*.html' company-jobs.html sitemap-company-jobs.xml data/company-jobs.json _redirects
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git commit -q -m "Company jobs: daily refresh from the companies' careers pages"
+          # Another update may have landed while this ran: put this commit on top of it before pushing.
+          git pull --rebase -q origin main
           git push
           echo "pushed=1" >> "$GITHUB_OUTPUT"
       - name: Tell Bing and the other IndexNow engines about the new pages

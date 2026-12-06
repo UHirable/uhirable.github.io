@@ -44,5 +44,7 @@ jobs:
           git add -A -- data 'uk-visa-sponsors*.html' 'canada-lmia-employers*.html' 'us-h1b-sponsors*.html' sitemap.xml sitemap-pages.xml _redirects
           if git diff --cached --quiet; then echo "No change in the official data"; exit 0; fi
           git commit -q -m "Sponsor data and pages: monthly refresh from GOV.UK, Open Canada and US DOL"
+          # Another update may have landed while this ran: put this commit on top of it before pushing.
+          git pull --rebase -q origin main
           git push
           du -sh data
