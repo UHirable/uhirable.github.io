@@ -48,6 +48,7 @@
     .need{display:flex;align-items:center;gap:10px;margin:0 0 9px;font-size:.92rem}
     .need .l{width:150px;flex:none;font-weight:600}.need .bar{flex:1;height:14px}.need .c{width:58px;text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
     .pg{color:#5b6290;font-size:.85rem;word-break:break-all}
+    .em{font-size:.88rem;word-break:break-all}.em a{color:#0112ff;font-weight:600}.em .none{color:#9aa0c4}
     @media (max-width:560px){.kpi b{font-size:1.45rem}.kpis{gap:8px}.kpi{padding:12px}th.hide,td.hide{display:none}}
   </style>
 </head>
@@ -147,10 +148,10 @@
         return `<tr><td>${esc(cname(c))}</td><td class="n y">${x.y}</td><td class="n x">${x.n}</td><td>${top ? esc(top[0]) + " (" + top[1] + ")" : "–"}</td></tr>`; }).join("") + "</tbody></table>"
       : '<p class="empty">No answers in this period yet.</p>';
 
-    // Comments: every "Other" answer with its country, page and time.
+    // Comments: every written answer with the visitor's email (if they left one), country, page and time.
     const cm = a.filter((x) => x.other);
-    $("#comments").innerHTML = cm.length ? `<table><thead><tr><th>Comment</th><th>Country</th><th class="hide">Page</th><th class="n">When</th></tr></thead><tbody>` +
-      cm.map((x) => `<tr><td>${esc(x.other)}</td><td>${esc(cname(x.country))}</td><td class="hide pg">${esc(pname(x.page))}</td><td class="n">${esc(fmt(x.created_at))}</td></tr>`).join("") + "</tbody></table>"
+    $("#comments").innerHTML = cm.length ? `<table><thead><tr><th>Comment</th><th>Email</th><th>Country</th><th class="hide">Page</th><th class="n">When</th></tr></thead><tbody>` +
+      cm.map((x) => `<tr><td>${esc(x.other)}</td><td class="em">${x.email ? `<a href="mailto:${esc(x.email)}?subject=${encodeURIComponent("Your message on U Hirable")}">${esc(x.email)}</a>` : '<span class="none">–</span>'}</td><td>${esc(cname(x.country))}</td><td class="hide pg">${esc(pname(x.page))}</td><td class="n">${esc(fmt(x.created_at))}</td></tr>`).join("") + "</tbody></table>""
       : '<p class="empty">No comments in this period yet.</p>';
 
     // By page: where visitors were when they answered.

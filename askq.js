@@ -16,7 +16,7 @@
   if (!FORCE && (get(store, "uh_askq_done") || get(sess, "uh_askq_x") || Number(get(store, "uh_askq_x") || 0) >= 3)) return;
   const done = () => { if (!FORCE) { set(store, "uh_askq_done", "1"); set(sess, "uh_askq_on", ""); } };
 
-  const NEEDS = ["Jobs in my country", "Remote jobs", "Visa sponsorship", "CV help", "Other"];
+  const NEEDS = ["Jobs in my country", "Remote jobs", "Visa sponsorship", "CV help"]; // a written answer is saved as "Other"
   const send = (data) => fetch("/api/site/q", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data), keepalive: true })
     .then((r) => r.json()).catch(() => ({}));
 
@@ -37,8 +37,12 @@
 .uhq-chips{display:flex;flex-wrap:wrap;gap:6px}
 .uhq-c{height:36px;padding:0 12px;border-radius:999px;border:1.5px solid #cfd6ff;background:#fff;color:#0d1240;font-weight:700;font-size:.86rem;cursor:pointer}
 .uhq-c:hover,.uhq-c.on{border-color:#0112ff;color:#0112ff;background:#f4f6ff}
-.uhq-in{width:100%;margin-top:10px;height:40px;border-radius:12px;border:1.5px solid #cfd6ff;padding:0 12px;font-size:.92rem;color:#0d1240}
+.uhq-in{width:100%;margin-top:8px;height:40px;border-radius:12px;border:1.5px solid #cfd6ff;padding:0 12px;font-size:.92rem;color:#0d1240}
 .uhq-in:focus{outline:none;border-color:#0112ff}
+.uhq-in::placeholder{color:#8a90b8}
+.uhq-txt{margin-top:10px}
+.uhq-lb{display:block;margin:10px 0 0;font-size:.8rem;font-weight:600;color:#4a5080;line-height:1.35}
+.uhq-mail{margin-top:5px}
 .uhq-send{width:100%;margin-top:8px}
 .uhq-err{color:#a32d2d;font-size:.8rem;margin:6px 0 0}
 .uhq-ok{font-weight:800;margin:4px 28px 2px 0}
@@ -56,23 +60,34 @@
     box.querySelector(".uhq-x").onclick = close;
     setTimeout(close, 2200);
   };
+  // After "No": four needs to tap (each sends at once), or a few words of their own with an optional email for a reply.
   const step2 = () => {
     box.innerHTML = `<button class="uhq-x" aria-label="Close">&times;</button><p class="uhq-t">What were you looking for?</p>
-      <div class="uhq-chips">${NEEDS.map((n) => `<button class="uhq-c" data-n="${n}">${n}</button>`).join("")}</div>`;
+      <div class="uhq-chips">${NEEDS.map((n) => `<button class="uhq-c" data-n="${n}">${n}</button>`).join("")}</div>
+      <input class="uhq-in uhq-txt" maxlength="300" placeholder="Or tell us what you're looking for" aria-label="Or tell us what you're looking for">
+      <p class="uhq-err uhq-e1" hidden>Write a few words first.</p>
+      <label class="uhq-lb" for="uhq-mail">Your email, so we can contact you if needed (optional)</label>
+      <input class="uhq-in uhq-mail" id="uhq-mail" type="email" maxlength="120" autocomplete="email" placeholder="name@email.com">
+      <p class="uhq-err uhq-e2" hidden>Check your email, or leave it empty.</p>
+      <button class="uhq-b p uhq-send">Send</button>`;
     box.querySelector(".uhq-x").onclick = close;
     box.querySelectorAll(".uhq-c").forEach((b) => b.onclick = () => {
       const need = b.dataset.n;
-      if (need !== "Other") { rowP.then((id) => id && send({ id, need })); thanks(); return; }
-      box.querySelectorAll(".uhq-c").forEach((x) => x.classList.toggle("on", x === b));
-      if (box.querySelector(".uhq-in")) return;
-      box.insertAdjacentHTML("beforeend", `<input class="uhq-in" maxlength="300" placeholder="Tell us in a few words"><p class="uhq-err" hidden>Write a few words first.</p><button class="uhq-b p uhq-send">Send</button>`);
-      const inp = box.querySelector(".uhq-in"), err = box.querySelector(".uhq-err");
-      inp.focus();
-      inp.oninput = () => { err.hidden = true; };
-      const go = () => { const t = inp.value.trim(); if (!t) { err.hidden = false; return; } rowP.then((id) => id && send({ id, need: "Other", other: t })); thanks(); };
-      box.querySelector(".uhq-send").onclick = go;
-      inp.onkeydown = (e) => { if (e.key === "Enter") go(); };
+      rowP.then((id) => id && send({ id, need })); thanks();
     });
+    const inp = box.querySelector(".uhq-txt"), mail = box.querySelector(".uhq-mail");
+    const e1 = box.querySelector(".uhq-e1"), e2 = box.querySelector(".uhq-e2");
+    inp.oninput = () => { e1.hidden = true; };
+    mail.oninput = () => { e2.hidden = true; };
+    const go = () => {
+      const t = inp.value.trim(), m = mail.value.trim();
+      if (!t) { e1.hidden = false; inp.focus(); return; }
+      if (m && !/^[^\s@<>"',;]{1,64}@[^\s@<>"',;]+\.[a-z]{2,24}$/i.test(m)) { e2.hidden = false; mail.focus(); return; }
+      rowP.then((id) => id && send({ id, need: "Other", other: t, email: m }));
+      thanks();
+    };
+    box.querySelector(".uhq-send").onclick = go;
+    inp.onkeydown = mail.onkeydown = (e) => { if (e.key === "Enter") go(); };
   };
   const show = () => {
     if (shown || document.visibilityState !== "visible") return;

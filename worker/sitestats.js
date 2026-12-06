@@ -3,7 +3,8 @@
 //   POST /api/site/t       -> one event from track.js on a page: a view ("pv"), a click ("clk") or time on the page ("tm")
 //   POST /api/site/stats   -> the counts for a range of days, plus today's use of the free database allowance (needs the review password)
 //   POST /api/site/q       -> one answer to the "Found what you need?" card (askq.js): {a: "yes"|"no", p} makes a row and returns its id,
-//                             then {id, need, other} adds what a "No" visitor was looking for to that same row
+//                             then {id, need, other, email} adds what a "No" visitor was looking for to that same row
+//                             (email is optional: the visitor leaves it only if they want a reply)
 //   POST /api/site/qstats  -> those answers for a range of days, for ask-stats.html (needs the review password),
 //                             plus the "talk to a local" requests of the same days
 //   POST /api/site/want    -> "I want to talk to someone who lives in <city>" (locals.js): {cc, city}; counted once per visitor per city per day
@@ -11,7 +12,7 @@
 //   POST /api/site/demand  -> public: the cities asked for in the last 7 days with at least DEMAND_MIN requests (ask-someone-living-there.html)
 //
 // Only counts are kept: day (Cairo time), what was counted (a page, a country, a source, a click) and how many.
-// No IP, browser or personal data is stored. To tell one visitor from another for a day, a one-way code is made
+// No IP or browser is stored. The only personal data is an email a visitor chooses to leave on the card, so the owner can reply. To tell one visitor from another for a day, a one-way code is made
 // from the IP and browser with a secret; it cannot be turned back into them and is deleted after a day.
 //
 // The free database allowance is shared with job posts and Open to Work, so counting stops for the day once
@@ -21,7 +22,17 @@ const STATS = `CREATE TABLE IF NOT EXISTS site_stats (day TEXT NOT NULL, dim TEX
   n INTEGER NOT NULL DEFAULT 0, secs INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, dim, key)) WITHOUT ROWID`;
 const VIS = `CREATE TABLE IF NOT EXISTS site_vis (k TEXT PRIMARY KEY, day TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0) WITHOUT ROWID`;
 const ASKQ = `CREATE TABLE IF NOT EXISTS askq (id TEXT PRIMARY KEY, created_at TEXT NOT NULL, day TEXT NOT NULL, found TEXT NOT NULL,
-  need TEXT NOT NULL DEFAULT '', other TEXT NOT NULL DEFAULT '', country TEXT NOT NULL, page TEXT NOT NULL, vk TEXT NOT NULL)`;
+  need TEXT NOT NULL DEFAULT '', other TEXT NOT NULL DEFAULT '', country TEXT NOT NULL, page TEXT NOT NULL, vk TEXT NOT NULL,
+  email TEXT NOT NULL DEFAULT '')`;
+// Tables made before the email field get the column once per worker start.
+let askqEmail = false;
+async function askqTable(env) {
+  await env.DB.prepare(ASKQ).run();
+  if (askqEmail) return;
+  try { await env.DB.prepare("ALTER TABLE askq ADD COLUMN email TEXT NOT NULL DEFAULT ''").run(); } catch (e) { /* already there */ }
+  askqEmail = true;
+}
+const EMAIL = /^[^\s@<>"',;]{1,64}@[^\s@<>"',;]+\.[a-z]{2,24}$/i;
 const NEEDS = ["Jobs in my country", "Remote jobs", "Visa sponsorship", "CV help", "Other"];
 const MAX_ASKQ = 2000;
 const MAX_WANT = 1500;         // "talk to a local" requests per day for the whole site
@@ -151,13 +162,15 @@ async function quota(env) {
 async function askq(request, env, b) {
   const ua = request.headers.get("user-agent") || "";
   if (!ua || BOT.test(ua) || !env.DB) return json({ ok: true });
-  await env.DB.prepare(ASKQ).run();
+  await askqTable(env);
   if (b.id) {
     const id = clean(b.id, 40), need = NEEDS.includes(b.need) ? b.need : "";
     if (!need) return json({ ok: true });
     const other = need === "Other" ? clean(b.other, 300) : "";
+    let email = need === "Other" ? clean(b.email, 120).toLowerCase() : "";
+    if (email && !EMAIL.test(email)) email = "";
     const since = new Date(Date.now() - 30 * 60000).toISOString();
-    await env.DB.prepare("UPDATE askq SET need = ?, other = ? WHERE id = ? AND found = 'no' AND need = '' AND created_at > ?").bind(need, other, id, since).run();
+    await env.DB.prepare("UPDATE askq SET need = ?, other = ?, email = ? WHERE id = ? AND found = 'no' AND need = '' AND created_at > ?").bind(need, other, email, id, since).run();
     return json({ ok: true });
   }
   const found = b.a === "yes" ? "yes" : b.a === "no" ? "no" : "";
@@ -237,9 +250,9 @@ export async function siteStatsApi(request, env, url, ctx) {
       await new Promise((r) => setTimeout(r, 800));
       return json({ error: "Wrong password." }, 401);
     }
-    await env.DB.prepare(ASKQ).run();
+    await askqTable(env);
     const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
-    const { results } = await env.DB.prepare("SELECT created_at, day, found, need, other, country, page FROM askq WHERE day >= ? AND day <= ? ORDER BY created_at DESC LIMIT 5000").bind(from, to).all();
+    const { results } = await env.DB.prepare("SELECT created_at, day, found, need, other, email, country, page FROM askq WHERE day >= ? AND day <= ? ORDER BY created_at DESC LIMIT 5000").bind(from, to).all();
     await env.DB.prepare(STATS).run();
     const { results: wants } = await env.DB.prepare("SELECT key, SUM(n) AS n FROM site_stats WHERE day >= ? AND day <= ? AND dim = 'wantfrom' GROUP BY key ORDER BY n DESC LIMIT 500").bind(from, to).all();
     return json({ today, from, to, answers: results, needs: NEEDS, wants });
