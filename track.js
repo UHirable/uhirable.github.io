@@ -8,6 +8,8 @@
       const q = document.createElement("script"); q.src = "/askq.js?v=4"; q.defer = true; document.head.appendChild(q);
     }
   } catch (e) {}
+  // "Weekly jobs in your inbox" sign-up (subscribe.js): one form per page, for everyone.
+  try { const w = document.createElement("script"); w.src = "/subscribe.js?v=1"; w.defer = true; document.head.appendChild(w); } catch (e) {}
   try { if (localStorage.getItem("uh_owner") === "1") return; } catch (e) {}
   if (navigator.webdriver) return;
 

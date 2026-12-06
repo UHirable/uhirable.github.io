@@ -133,6 +133,7 @@ export function jobSearchLink(text) {
 const PAGES = [
   ["Search Jobs (live jobs by country)", "/jobs"],
   ["Remote Jobs", "/remote-jobs"],
+  ["Weekly jobs by email: the newest jobs in your country every Monday (sign-up form on Search Jobs, the visa-sponsorship pages and above the footer)", "/jobs#subscribe"],
   ["Jobs posted directly by employers", "/direct-from-employers"],
   ["Jobs on company careers pages: open roles at well-known companies (for example Stripe, Spotify, Monzo, Datadog), refreshed every day; you apply on the company's own site", "/company-jobs"],
   ["Visa sponsorship jobs", "/visa-sponsorship-jobs"],

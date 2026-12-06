@@ -13,6 +13,7 @@
 //   /api/jobpost...          -> free job posts sent by employers (worker/jobpost.js)
 //   /job-post-<id>           -> an approved job post's own page (the old .html form redirects); /sitemap-jobs.xml lists them
 //   /api/lilo                -> Lilo's AI answers (worker/lilo.js)
+//   /api/subscribe           -> the weekly jobs email sign-up, with a confirm link (worker/subscribe.js)
 //   /api/backup              -> the owner's copy of the database, behind the review password (worker/backup.js)
 //   /api/site/...            -> visits, sources, clicks and time on the site, for the stats page (worker/sitestats.js)
 //   /mcp                     -> the U Hirable connector for AI apps such as ChatGPT and Claude (worker/lilo.js)
@@ -27,6 +28,7 @@ import { siteStatsApi } from "./sitestats.js";
 import { expertsApi, expertsCron } from "./experts.js";
 import { indexJobPagesApi } from "./indexing.js";
 import { backupApi } from "./backup.js";
+import { subscribeApi } from "./subscribe.js";
 
 // Same address as the request, with another path and no query string.
 function at(url, path) {
