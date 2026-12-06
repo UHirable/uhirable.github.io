@@ -48,7 +48,15 @@ export async function askClaude(env, { system = "", messages, maxTokens = 400, u
       body: JSON.stringify({ model: CLAUDE_MODEL, max_tokens: maxTokens, temperature, system: system || undefined, messages }),
     });
     const d = await r.json().catch(() => ({}));
-    if (!r.ok) { await count(env, use, false, null); return null; }
+    if (!r.ok) {
+      await count(env, use, false, null);
+      // The API's own error message (never the prompt), so a wrong key or model name can be seen in the claude_errors table.
+      if (env.DB) { try {
+        await env.DB.prepare("CREATE TABLE IF NOT EXISTS claude_errors (at TEXT, use TEXT, status INTEGER, msg TEXT)").run();
+        await env.DB.prepare("INSERT INTO claude_errors (at, use, status, msg) VALUES (?, ?, ?, ?)").bind(new Date().toISOString(), use, r.status, String((d.error && (d.error.type + ": " + d.error.message)) || "").slice(0, 300)).run();
+      } catch (e) {} }
+      return null;
+    }
     const text = (d.content || []).filter((c) => c && c.type === "text").map((c) => c.text).join("").trim();
     await count(env, use, !!text, d.usage);
     return text || null;
