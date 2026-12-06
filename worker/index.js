@@ -121,6 +121,11 @@ export default {
       catch (e) { return new Response(JSON.stringify({ error: "Something went wrong. Please try again." }), { status: 500, headers: { "content-type": "application/json" } }); }
     }
 
+    // "Weekly jobs in your inbox": sign-up and its confirm link (worker/subscribe.js).
+    if (path === "/api/subscribe" || path === "/api/subscribe/confirm") {
+      try { return await subscribeApi(request, env, url); }
+      catch (e) { return new Response(JSON.stringify({ error: "Something went wrong. Please try again." }), { status: 500, headers: { "content-type": "application/json" } }); }
+    }
     // The owner's database backup (/backup), behind the review password.
     if (path === "/api/backup") {
       try { return await backupApi(request, env); }
