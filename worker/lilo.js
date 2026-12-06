@@ -1,3 +1,4 @@
+import { askClaude, hasClaude } from "./claude.js";
 // Lilo, the site's assistant, and the U Hirable connector for AI apps.
 //
 //   POST /api/lilo   -> Lilo's answer to a visitor, written by Workers AI (free daily allowance).
@@ -235,7 +236,7 @@ export async function liloApi(request, env, url, ctx) {
   if (request.method !== "POST") return json({ error: "Not found." }, 404);
   const origin = request.headers.get("origin");
   if (origin) { try { if (new URL(origin).host !== url.host) return json({ error: "Not allowed." }, 403); } catch (e) { return json({ error: "Not allowed." }, 403); } }
-  if (!env.AI) return json({ error: "unavailable" }, 503);
+  if (!env.AI && !hasClaude(env)) return json({ error: "unavailable" }, 503);
   if (tooMany(request.headers.get("cf-connecting-ip") || "x")) return json({ error: "busy" }, 429);
 
   let body; try { body = await request.json(); } catch (e) { return json({ error: "Bad request." }, 400); }
@@ -266,6 +267,14 @@ export async function liloApi(request, env, url, ctx) {
     })());
   };
 
+  // Claude first (monthly API credits), then the free Workers AI model if Claude is not set up, is over its daily cap, or fails.
+  if (hasClaude(env)) {
+    const t0 = Date.now();
+    const text = await askClaude(env, { system: messages[0].content, messages: msgs.slice(msgs.findIndex((m) => m.role === "user")), maxTokens: 350, use: "lilo", timeoutMs: 6000, temperature: 0.6 });
+    if (text) { note("claude", Date.now() - t0, true, ""); return json({ reply: keepKnownLinks(text, allowed).slice(0, 2500) }, 200, { "cache-control": "no-store" }); }
+    note("claude", Date.now() - t0, false, "no answer (no credits, cap, timeout or error)");
+  }
+  if (!env.AI) return json({ error: "unavailable" }, 503);
   for (const [model, limit] of MODELS) {
     const t0 = Date.now();
     try {

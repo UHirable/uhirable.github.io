@@ -1,4 +1,6 @@
 import { announceJob, announceJobs } from "./indexing.js";
+import { screenJob } from "./jobscreen.js";
+import { claudeUsage, hasClaude } from "./claude.js";
 // Free job posts: an employer sends a job, U Hirable reviews it, and the approved job stays listed until the employer asks for it to be removed.
 // Candidates apply straight to the employer (their link or their email). No candidate data passes through here.
 // The posts live in the D1 database (binding DB), never in the site's files.
@@ -100,6 +102,22 @@ function readForm(b) {
   return { row: { company, website, contactEmail, title, country, city, workplace, type, description, salary, applyUrl, applyEmail } };
 }
 
+// The automatic check's result: ai_level (ok / check / risky) and ai_note (JSON list of reasons, plus who made it).
+let columnsOk = false;
+async function checkColumns(env) {
+  if (columnsOk) return;
+  for (const c of ["ai_level TEXT", "ai_note TEXT"]) { try { await env.DB.prepare("ALTER TABLE job_posts ADD COLUMN " + c).run(); } catch (e) {} }
+  columnsOk = true;
+}
+async function screenAndSave(env, id, r) {
+  let check = null;
+  try {
+    check = await screenJob(env, r);
+    await env.DB.prepare("UPDATE job_posts SET ai_level = ?, ai_note = ? WHERE id = ?").bind(check.level, JSON.stringify({ by: check.by, reasons: check.reasons }), id).run();
+  } catch (e) {}
+  return check;
+}
+
 async function human(env, token, ip) {
   const body = new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: String(token || "") });
   if (ip) body.set("remoteip", ip);
@@ -119,19 +137,22 @@ async function same(a, b) {
 }
 
 // Tells the owner that a job is waiting. A failure here never blocks the employer's form.
-async function notify(env, r) {
+async function notify(env, r, check) {
   if (!env.MAIL || !env.TALENT_NOTIFY_EMAIL) return;
-  const body = ["A new job post is waiting for your review.", "", "Job: " + r.title, "Company: " + r.company + (r.website ? " (" + r.website + ")" : ""),
+  const label = check ? { ok: "OK", check: "CHECK BEFORE APPROVING", risky: "RISKY, LIKELY FAKE" }[check.level] : "";
+  const body = ["A new job post is waiting for your review.", "",
+    check ? "Automatic check: " + label + (check.by === "claude" ? " (Claude)" : " (rules)") : "", ...(check ? check.reasons.map((x) => "- " + x) : []), check ? " " : "", "Job: " + r.title, "Company: " + r.company + (r.website ? " (" + r.website + ")" : ""),
     "Where: " + [r.city, r.country].filter(Boolean).join(", ") + " · " + r.workplace + " · " + r.type, r.salary ? "Salary: " + r.salary : "",
     "Candidates apply by: " + (r.applyUrl || r.applyEmail), "Sent by: " + r.contactEmail, "", "Description:", r.description, "",
     "Approve or reject it here: " + SITE + "/jobs-admin.html"].filter((l) => l !== "").join("\n");
-  try { await env.MAIL.send({ from: "talent@uhirable.com", to: env.TALENT_NOTIFY_EMAIL, subject: "New job post: " + r.title + " at " + r.company, text: body }); } catch (e) {}
+  try { await env.MAIL.send({ from: "talent@uhirable.com", to: env.TALENT_NOTIFY_EMAIL, subject: (check && check.level !== "ok" ? "[" + label + "] " : "") + "New job post: " + r.title + " at " + r.company, text: body }); } catch (e) {}
 }
 
 export async function jobPostApi(request, env, url, ctx) {
   const path = url.pathname.replace(/\/+$/, "");
   if (!env.DB) return json({ error: "Not set up yet." }, 503);
   await env.DB.prepare(TABLE).run();
+  await checkColumns(env);
 
   if (path === "/api/jobpost" && request.method === "GET") {
     const { results } = await env.DB.prepare("SELECT * FROM job_posts WHERE status = 'approved' ORDER BY decided_at DESC LIMIT 200").all();
@@ -164,7 +185,9 @@ export async function jobPostApi(request, env, url, ctx) {
     const id = (slug(r.title + " " + r.company).slice(0, 70).replace(/-+$/, "") || "job") + "-" + crypto.randomUUID().slice(0, 6);
     await env.DB.prepare("INSERT INTO job_posts (id, created_at, status, company, website, contact_email, title, country, city, workplace, type, description, salary, apply_url, apply_email, agreed_at) VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
       .bind(id, now, r.company, r.website, r.contactEmail, r.title, r.country, r.city, r.workplace, r.type, r.description, r.salary, r.applyUrl, r.applyEmail, now).run();
-    if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, r)); else await notify(env, r);
+    const row = { ...r, apply_url: r.applyUrl, apply_email: r.applyEmail, contact_email: r.contactEmail };
+    const after = async () => notify(env, r, await screenAndSave(env, id, row));
+    if (ctx && ctx.waitUntil) ctx.waitUntil(after()); else await after();
     return json({ ok: true });
   }
 
@@ -186,6 +209,10 @@ export async function jobPostApi(request, env, url, ctx) {
     else if (b.action === "reject") await env.DB.prepare("UPDATE job_posts SET status = 'rejected', decided_at = ? WHERE id = ?").bind(now, id).run();
     else if (b.action === "check" || b.action === "uncheck") await env.DB.prepare("UPDATE job_posts SET website_checked = ? WHERE id = ?").bind(b.action === "check" ? 1 : 0, id).run();
     else if (b.action === "delete") await env.DB.prepare("DELETE FROM job_posts WHERE id = ?").bind(id).run();
+    else if (b.action === "screen") {
+      const one = await env.DB.prepare("SELECT * FROM job_posts WHERE id = ?").bind(id).first();
+      if (one) await screenAndSave(env, id, one);
+    }
     else if (b.action === "reindex") {
       // Sends every approved job to Google (Indexing API) and Bing (IndexNow) again, e.g. after first setting up the Google key.
       const { results: live } = await env.DB.prepare("SELECT id FROM job_posts WHERE status = 'approved' ORDER BY decided_at DESC LIMIT 100").all();
@@ -198,8 +225,10 @@ export async function jobPostApi(request, env, url, ctx) {
       if (ctx && ctx.waitUntil) ctx.waitUntil(job.catch(() => {})); else await job.catch(() => {});
     }
     const { results } = await env.DB.prepare("SELECT * FROM job_posts ORDER BY created_at DESC LIMIT 1000").all();
+    const note = (r) => { try { return JSON.parse(r.ai_note || "null"); } catch (e) { return null; } };
     return json({ jobs: results.map((r) => ({ ...pub(r), contactEmail: r.contact_email, created: day(r.created_at),
-      status: r.status })) });
+      status: r.status, check: r.ai_level ? { level: r.ai_level, ...(note(r) || {}) } : null })),
+      claude: { on: hasClaude(env), month: await claudeUsage(env) } });
   }
 
   return json({ error: "Not found." }, 404);

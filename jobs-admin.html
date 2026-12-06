@@ -24,6 +24,8 @@
     .pending{background:#fff3cf;color:#6b4a00}.expired{background:#eceef5;color:#4a4f6b}.approved{background:#e6f7ee;color:#0b5c36}.rejected{background:#fcebeb;color:#791f1f}
     .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
     #err{color:#791f1f;font-weight:700}
+    .ck{margin:10px 0;padding:10px 12px;border-radius:12px;line-height:1.5;font-size:.92rem}.ck b{display:block;margin-bottom:3px}.ck ul{margin:4px 0 0 18px;padding:0}
+    .ck-ok{background:#e6f7ee;color:#0b5c36;border:1px solid #b9e6cc}.ck-check{background:#fff3cf;color:#6b4a00;border:1px solid #f0d27a}.ck-risky{background:#fcebeb;color:#791f1f;border:1px solid #f3b6b6}.ck-none{background:#f3f5ff;color:#3a4270;border:1px solid #dde1ff}
   </style>
 </head>
 <body>
@@ -54,7 +56,15 @@
     const r = await fetch("/api/jobpost/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.error || "Something went wrong.");
-    all = d.jobs || []; draw();
+    all = d.jobs || []; claude = d.claude || null; draw();
+  };
+  let claude = null;
+  const claudeLine = () => {
+    if (!claude) return "";
+    if (!claude.on) return '<p class="m">Claude check: off (no API key yet). The automatic rules still run.</p>';
+    const m = claude.month || [], sum = (k) => m.reduce((a, r) => a + (r[k] || 0), 0);
+    const by = m.map((r) => esc(r.use) + " " + r.calls).join(", ");
+    return `<p class="m">Claude this month: ${sum("calls")} calls${by ? " (" + by + ")" : ""}, ${sum("in_tok") + sum("out_tok")} tokens.</p>`;
   };
   // Sends every live job to Google (Indexing API) and Bing (IndexNow) and shows how each answered (200 = accepted).
   document.addEventListener("click", async (e) => {
@@ -71,13 +81,16 @@
   });
   const draw = () => {
     const n = (s) => all.filter((t) => t.status === s).length;
-    $("#tabs").innerHTML = [["pending", "Waiting"], ["approved", "Live"], ["rejected", "Rejected"]].map(([k, l]) => `<button class="q ${tab === k ? "on" : ""}" data-tab="${k}">${l} (${n(k)})</button>`).join("");
+    $("#tabs").innerHTML = claudeLine() + [["pending", "Waiting"], ["approved", "Live"], ["rejected", "Rejected"]].map(([k, l]) => `<button class="q ${tab === k ? "on" : ""}" data-tab="${k}">${l} (${n(k)})</button>`).join("");
+    const LBL = { ok: "Looks OK", check: "Check before approving", risky: "Risky: likely fake" };
+    const ck = (t) => !t.check ? `<div class="ck ck-none"><b>Not checked yet</b>Press "Check again" to run the automatic check.</div>`
+      : `<div class="ck ck-${esc(t.check.level)}"><b>${esc(LBL[t.check.level] || t.check.level)} <small>(${t.check.by === "claude" ? "checked by Claude" : "automatic rules"})</small></b><ul>${(t.check.reasons || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
     const rows = all.filter((t) => t.status === tab);
     $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div><p class="n">${esc(t.title)}</p><p class="m">${esc(t.company)}${t.website ? ` · <a href="${esc(t.website)}" target="_blank" rel="noopener noreferrer">${esc(t.website)}</a>` : ""}</p>
       <p class="m">${esc([t.city, t.country].filter(Boolean).join(", "))} · ${esc(t.workplace)} · ${esc(t.type)}${t.salary ? " · " + esc(t.salary) : ""}</p>
       <p class="m">Candidates apply by: ${t.applyUrl ? `<a href="${esc(t.applyUrl)}" target="_blank" rel="noopener noreferrer">${esc(t.applyUrl)}</a>` : esc(t.applyEmail)}</p>
       <p class="m">Sent by: ${esc(t.contactEmail)}</p>${t.status === "approved" ? `<p class="m"><a href="/job-post-${esc(t.id)}.html" target="_blank" rel="noopener">Open the live page</a></p>` : ""}</div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
-      <p class="s">${esc(t.description)}</p><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
+      ${ck(t)}<p class="s">${esc(t.description)}</p><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-act="screen" data-id="${esc(t.id)}">Check again</button><button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
   };
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
     try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
