@@ -101,7 +101,7 @@
   };
   const pct = (a, v) => (v ? Math.round((a / v) * 100) + "%" : "–");
   // Page names people can read: "/" is the home page, and ".html" is dropped.
-  const pname = (p) => (p === "/" || p === "/" ? "Home page" : String(p).replace(/^\//, "").replace(/\.html$/, ""));
+  const pname = (p) => (p === "/" || p === "/index.html" ? "Home page" : String(p).replace(/^\//, "").replace(/\.html$/, ""));
   const fmt = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); } catch (e) { return iso; } };
 
   const load = async () => {
@@ -151,7 +151,7 @@
     // Comments: every written answer with the visitor's email (if they left one), country, page and time.
     const cm = a.filter((x) => x.other);
     $("#comments").innerHTML = cm.length ? `<table><thead><tr><th>Comment</th><th>Email</th><th>Country</th><th class="hide">Page</th><th class="n">When</th></tr></thead><tbody>` +
-      cm.map((x) => `<tr><td>${esc(x.other)}</td><td class="em">${x.email ? `<a href="mailto:${esc(x.email)}?subject=${encodeURIComponent("Your message on U Hirable")}">${esc(x.email)}</a>` : '<span class="none">–</span>'}</td><td>${esc(cname(x.country))}</td><td class="hide pg">${esc(pname(x.page))}</td><td class="n">${esc(fmt(x.created_at))}</td></tr>`).join("") + "</tbody></table>""
+      cm.map((x) => `<tr><td>${esc(x.other)}</td><td class="em">${x.email ? `<a href="mailto:${esc(x.email)}?subject=${encodeURIComponent("Your message on U Hirable")}">${esc(x.email)}</a>` : '<span class="none">–</span>'}</td><td>${esc(cname(x.country))}</td><td class="hide pg">${esc(pname(x.page))}</td><td class="n">${esc(fmt(x.created_at))}</td></tr>`).join("") + "</tbody></table>"
       : '<p class="empty">No comments in this period yet.</p>';
 
     // By page: where visitors were when they answered.
