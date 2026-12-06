@@ -1,6 +1,6 @@
 // U Hirable "Weekly jobs in your inbox": the email sign-up on /jobs, the visa-sponsorship pages and above the footer (subscribe.js).
 //
-//   POST /api/subscribe           {email, country, page, hp}  -> keeps the sign-up as "pending" and emails a confirm link
+//   POST /api/subscribe           {email, countries[], page, hp}  -> keeps the sign-up as "pending" and emails a confirm link
 //   GET  /api/subscribe/confirm?t=<token>                     -> confirms it, adds the person to the Brevo list "Weekly jobs",
 //                                                                then sends them to /subscribed
 //
@@ -66,7 +66,7 @@ async function listId(env) {
 }
 
 function confirmEmail(link, country) {
-  const where = country ? "jobs in " + esc(country) : "new jobs";
+  const where = country ? "jobs in " + esc(country.replace(/, ([^,]*)$/, " and $1")) : "new jobs";
   return `<!DOCTYPE html><html><body style="margin:0;background:#eef2f8;font-family:Arial,Helvetica,sans-serif">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eef2f8" style="background:#eef2f8;padding:16px 0"><tr><td align="center">
 <table role="presentation" width="560" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:560px;max-width:100%;background:#ffffff;border-radius:14px;overflow:hidden;color:#1a2233">
@@ -108,8 +108,10 @@ export async function subscribeApi(request, env, url) {
   if (!ua || BOT.test(ua) || b.hp) return json({ ok: true }); // robots and the hidden trap field: quietly ignored
   const email = clean(b.email, 120).toLowerCase();
   if (!EMAIL.test(email)) return json({ error: "Check your email address." }, 400);
-  const country = clean(b.country, 60);
-  if (!country) return json({ error: "Choose a country." }, 400);
+  // One or more countries (up to 5), kept as "United Kingdom, Canada".
+  const list = (Array.isArray(b.countries) ? b.countries : [b.country]).map((c) => clean(c, 40).replace(/,/g, " ")).filter(Boolean);
+  const country = [...new Set(list)].slice(0, 5).join(", ");
+  if (!country) return json({ error: "Choose at least one country." }, 400);
   let page = clean(b.page, 150).toLowerCase().split(/[?#]/)[0] || "/";
   if (!env.BREVO_API_KEY) return json({ error: "Sign-up is not open yet. Please try again later." }, 503);
 

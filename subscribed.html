@@ -27,24 +27,13 @@
 
   <main>
   <section class="page-hero"><div class="container">
-    <span class="eyebrow"><span class="dot"></span> Weekly jobs</span>
-    <h1 id="sb-h">You're in. See you on Monday.</h1>
-    <p class="lead" id="sb-p">Your email is confirmed. Every Monday you'll get the newest jobs in your country, with visa routes and free tools that help you get hired.</p>
-  </div></section>
-  <section class="page-body"><div class="container" style="max-width:760px">
-    <div class="panel" style="text-align:center">
-      <p style="margin:0 0 14px;font-weight:700">While you wait for Monday:</p>
-      <p style="margin:0;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-        <a class="btn btn-primary" href="/jobs">Search jobs now</a>
-        <a class="btn" href="/visa-sponsorship-jobs">Visa sponsorship jobs</a>
-        <a class="btn" href="/career-boost">Free tools to get hired</a>
-      </p>
-    </div>
+    <h1 id="sb-h">You're in. Your email is confirmed.</h1>
+    <p class="lead" id="sb-p" hidden></p>
   </div></section>
   </main>
   <script>
-  (function(){var s=new URLSearchParams(location.search).get("s");if(!s)return;var h=document.getElementById("sb-h"),p=document.getElementById("sb-p");
-  if(s==="bad"){h.textContent="This link didn't work";p.textContent="It may be old or already used. Sign up again at the bottom of any page and we'll send a new link.";}
+  (function(){var s=new URLSearchParams(location.search).get("s");if(!s)return;var h=document.getElementById("sb-h"),p=document.getElementById("sb-p");p.hidden=false;
+  if(s==="bad"){h.textContent="This link didn't work";p.textContent="It may be old or already used. Sign up again on any page and we'll send a new link.";}
   else if(s==="later"){h.textContent="Almost there";p.textContent="We couldn't finish just now. Please press the link in the email again in a few minutes.";}})();
   </script>
 <script>
