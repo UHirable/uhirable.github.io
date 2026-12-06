@@ -169,7 +169,7 @@ const postCountries = (raw) => {
   POST_COUNTRY_ALIASES.forEach(([name, re]) => { if (re.test(t)) out.push(name); });
   let rest = t;
   POST_COUNTRY_ALIASES.forEach(([, re]) => { rest = rest.replace(new RegExp(re.source, "gi"), ","); });
-  rest.split(/[,;\/]|\band\b/i).map((x) => x.replace(/preferred|considered|overseas|only/gi, "").trim()).filter((x) => /^[A-Za-z][A-Za-z .'-]{2,}$/.test(x))
+  rest.split(/[,;\/]|\band\b|\bor\b/i).map((x) => x.replace(/preferred|considered|overseas|only/gi, "").trim()).filter((x) => /^[A-Za-z][A-Za-z .'-]{2,}$/.test(x))
     .forEach((x) => { x = x.replace(/\b\w/g, (c) => c.toUpperCase()); if (!out.includes(x)) out.push(x); });
   return out.length ? out : [t.trim()].filter(Boolean);
 };

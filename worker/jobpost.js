@@ -244,7 +244,7 @@ export const _test = { baseSalary };
 const WORLD = ["United States", "United Kingdom", "Canada", "Australia", "Germany", "Netherlands", "Ireland", "United Arab Emirates", "Saudi Arabia",
   "Egypt", "Nigeria", "Kenya", "South Africa", "India", "Pakistan", "Philippines", "Indonesia", "Brazil", "Mexico", "Spain", "Portugal", "France"];
 const applicantCountries = (raw) => {
-  const list = String(raw || "").split(/[,;\/]| and /).map((c) => c.trim()).filter(Boolean);
+  const list = String(raw || "").split(/[,;\/]| and | or /i).map((c) => c.replace(/^(and|or)\s+/i, "")).map((c) => c.trim()).filter(Boolean);
   if (!list.length || list.some((c) => /^(worldwide|anywhere|global)$/i.test(c))) return WORLD;
   return [...new Set(list)];
 };
