@@ -8,7 +8,7 @@
 (() => {
   const FORCE = /[?&]askq=1/.test(location.search);
   const page = location.pathname.toLowerCase();
-  if (!FORCE && /(^\/apply|post-a-job|open-to-work|admin|stats|cv-builder)/.test(page)) return;
+  if (!FORCE && /(^\/apply|post-a-job|open-to-work|admin|stats|backup|cv-builder)/.test(page)) return;
   const store = (() => { try { return window.localStorage; } catch (e) { return null; } })();
   const sess = (() => { try { return window.sessionStorage; } catch (e) { return null; } })();
   const get = (st, k) => { try { return st ? st.getItem(k) : null; } catch (e) { return null; } };

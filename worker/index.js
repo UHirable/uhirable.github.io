@@ -13,6 +13,7 @@
 //   /api/jobpost...          -> free job posts sent by employers (worker/jobpost.js)
 //   /job-post-<id>           -> an approved job post's own page (the old .html form redirects); /sitemap-jobs.xml lists them
 //   /api/lilo                -> Lilo's AI answers (worker/lilo.js)
+//   /api/backup              -> the owner's copy of the database, behind the review password (worker/backup.js)
 //   /api/site/...            -> visits, sources, clicks and time on the site, for the stats page (worker/sitestats.js)
 //   /mcp                     -> the U Hirable connector for AI apps such as ChatGPT and Claude (worker/lilo.js)
 //   removed list pages       -> permanent redirect to the nearest page that still exists (see removedPage)
@@ -25,6 +26,7 @@ import { liloApi, mcpApi } from "./lilo.js";
 import { siteStatsApi } from "./sitestats.js";
 import { expertsApi, expertsCron } from "./experts.js";
 import { indexJobPagesApi } from "./indexing.js";
+import { backupApi } from "./backup.js";
 
 // Same address as the request, with another path and no query string.
 function at(url, path) {
@@ -117,6 +119,11 @@ export default {
       catch (e) { return new Response(JSON.stringify({ error: "Something went wrong. Please try again." }), { status: 500, headers: { "content-type": "application/json" } }); }
     }
 
+    // The owner's database backup (/backup), behind the review password.
+    if (path === "/api/backup") {
+      try { return await backupApi(request, env); }
+      catch (e) { return new Response(JSON.stringify({ error: "Backup failed. Try again." }), { status: 500, headers: { "content-type": "application/json" } }); }
+    }
     if (path.startsWith("/api/site/")) {
       return siteStatsApi(request, env, url, ctx);
     }

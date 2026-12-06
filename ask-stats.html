@@ -101,7 +101,7 @@
   };
   const pct = (a, v) => (v ? Math.round((a / v) * 100) + "%" : "–");
   // Page names people can read: "/" is the home page, and ".html" is dropped.
-  const pname = (p) => (p === "/" || p === "/index.html" ? "Home page" : String(p).replace(/^\//, "").replace(/\.html$/, ""));
+  const pname = (p) => (/^\/(index\.html)?$/.test(p) ? "Home page" : String(p).replace(/^\//, "").replace(/\.html$/, ""));
   const fmt = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); } catch (e) { return iso; } };
 
   const load = async () => {

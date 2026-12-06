@@ -266,7 +266,7 @@ export async function siteStatsApi(request, env, url, ctx) {
     }
     await env.DB.prepare(STATS).run();
     const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
-    const like = XP_PAGES.map(() => "key LIKE ?").join(" OR ") + " OR key IN ('/experts', '/experts')", likes = XP_PAGES.map((x) => x + "%");
+    const like = XP_PAGES.map(() => "key LIKE ?").join(" OR ") + " OR key IN ('/experts', '/experts' || '.html')", likes = XP_PAGES.map((x) => x + "%");
     const [pages, others, wants] = await Promise.all([
       env.DB.prepare(`SELECT day, dim, key, n, secs FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('page', 'time') AND (${like})`).bind(from, to, ...likes).all(),
       env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND (dim IN ('xpcountry', 'xpsource', 'xpev') OR (dim IN ('click', 'clickpage') AND key LIKE 'XP %'))").bind(from, to).all(),
