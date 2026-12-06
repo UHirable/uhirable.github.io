@@ -64,7 +64,7 @@ for sm in ("sitemap.xml", "sitemap-pages.xml"):
         s = f.read()
     if "experts.html" in s:
         continue
-    url = "<url><loc>https://uhirable.com/experts.html</loc><lastmod>2026-12-03</lastmod></url>"
+    url = "<url><loc>https://uhirable.com/experts</loc><lastmod>2026-12-03</lastmod></url>"
     s = s.replace("</urlset>", url + "\n</urlset>", 1)
     with open(p, "w", encoding="utf-8") as f:
         f.write(s)

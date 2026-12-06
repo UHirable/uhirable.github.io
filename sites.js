@@ -1,5 +1,5 @@
 // =========================================================
-//  Job Sites around the world (list view on job-sites.html)
+//  Job Sites around the world (list view on /job-sites)
 //  To add a site: copy one line, paste it and change the values.
 //  region: Worldwide, Remote, Middle East & Gulf, North Africa, Africa, Europe,
 //          UK & Ireland, US & Canada, Latin America & Caribbean, Asia & Pacific

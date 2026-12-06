@@ -55,7 +55,7 @@
 <body>
 <div class="wrap">
   <h1>Found what you need?</h1>
-  <p class="sub">Answers to the short question visitors see before they leave. <a href="site-stats.html">Site stats</a> · <a href="job-stats.html">Job post clicks</a> · <a href="experts-stats.html">Experts section</a> · <a href="/?askq=1" target="_blank" rel="noopener">See the question</a></p>
+  <p class="sub">Answers to the short question visitors see before they leave. <a href="/site-stats">Site stats</a> · <a href="/job-stats">Job post clicks</a> · <a href="/experts-stats">Experts section</a> · <a href="/?askq=1" target="_blank" rel="noopener">See the question</a></p>
   <div class="box" id="login">
     <label for="pw"><b>Review password</b></label>
     <input type="password" id="pw" autocomplete="current-password">
@@ -101,7 +101,7 @@
   };
   const pct = (a, v) => (v ? Math.round((a / v) * 100) + "%" : "–");
   // Page names people can read: "/" is the home page, and ".html" is dropped.
-  const pname = (p) => (p === "/" || p === "/index.html" ? "Home page" : String(p).replace(/^\//, "").replace(/\.html$/, ""));
+  const pname = (p) => (p === "/" || p === "/" ? "Home page" : String(p).replace(/^\//, "").replace(/\.html$/, ""));
   const fmt = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); } catch (e) { return iso; } };
 
   const load = async () => {

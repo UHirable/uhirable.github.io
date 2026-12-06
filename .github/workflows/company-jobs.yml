@@ -25,12 +25,13 @@ jobs:
         run: |
           cp data/company-jobs.json /tmp/before.json 2>/dev/null || echo '{}' > /tmp/before.json
           python3 tools/import_company_jobs.py
+          python3 tools/clean_links.py  # page links without .html, and a 301 line in _redirects for each page
       - name: Commit the pages
         id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- 'careers-*.html' company-jobs.html sitemap-company-jobs.xml data/company-jobs.json
+          git add -A -- 'careers-*.html' company-jobs.html sitemap-company-jobs.xml data/company-jobs.json _redirects
           if git diff --cached --quiet; then echo "No change"; exit 0; fi
           git commit -q -m "Company jobs: daily refresh from the companies' careers pages"
           git push
@@ -43,9 +44,9 @@ jobs:
           import json, urllib.request
           before = json.load(open("/tmp/before.json"))
           now = json.load(open("data/company-jobs.json"))
-          urls = ["https://uhirable.com/company-jobs.html", "https://uhirable.com/sitemap-company-jobs.xml"]
-          urls += ["https://uhirable.com/" + v["file"] for k, v in now.items() if k not in before]
-          urls += ["https://uhirable.com/" + v["file"] for k, v in before.items() if k not in now]
+          urls = ["https://uhirable.com/company-jobs", "https://uhirable.com/sitemap-company-jobs.xml"]
+          urls += ["https://uhirable.com/" + v["file"].removesuffix(".html") for k, v in now.items() if k not in before]
+          urls += ["https://uhirable.com/" + v["file"].removesuffix(".html") for k, v in before.items() if k not in now]
           key = "434f71970dc81e7739833b344ceb4e15"
           body = json.dumps({"host": "uhirable.com", "key": key, "keyLocation": "https://uhirable.com/%s.txt" % key, "urlList": urls[:9000]}).encode()
           req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"content-type": "application/json; charset=utf-8"})

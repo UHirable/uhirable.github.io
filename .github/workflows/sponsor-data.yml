@@ -34,12 +34,14 @@ jobs:
       - name: Download the US H-1B (LCA) disclosure files and rebuild data/us
         run: python3 tools/build_h1b_data.py
       - name: Rebuild the city, province and job pages from the data
-        run: python3 tools/build_sponsor_pages.py
+        run: |
+          python3 tools/build_sponsor_pages.py
+          python3 tools/clean_links.py  # page links without .html, and a 301 line in _redirects for each page
       - name: Commit data and its pages
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- data 'uk-visa-sponsors*.html' 'canada-lmia-employers*.html' 'us-h1b-sponsors*.html' sitemap.xml sitemap-pages.xml
+          git add -A -- data 'uk-visa-sponsors*.html' 'canada-lmia-employers*.html' 'us-h1b-sponsors*.html' sitemap.xml sitemap-pages.xml _redirects
           if git diff --cached --quiet; then echo "No change in the official data"; exit 0; fi
           git commit -q -m "Sponsor data and pages: monthly refresh from GOV.UK, Open Canada and US DOL"
           git push

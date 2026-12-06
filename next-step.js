@@ -9,12 +9,12 @@
   const CA = /^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Montreal|Moncton|Glace_Bay|Goose_Bay|Iqaluit|Whitehorse|Yellowknife|Dawson|Dawson_Creek|Fort_Nelson|Swift_Current|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Atikokan|Creston|Blanc-Sablon)$/;
   const US = /^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Sitka|Nome|Adak|Metlakatla|Yakutat|Menominee|Indiana\/.+|Kentucky\/.+|North_Dakota\/.+)$|^Pacific\/Honolulu$/;
   const TZ = {
-    "Africa/Cairo": ["eg", "Egypt", "Egypt", "egypt.html"],
-    "Asia/Riyadh": ["sa", "Saudi Arabia", "Saudi Arabia", "saudi-arabia.html"],
-    "Asia/Dubai": ["ae", "United Arab Emirates", "the UAE", "uae.html"],
-    "Asia/Qatar": ["qa", "Qatar", "Qatar", "qatar.html"],
-    "Asia/Kuwait": ["kw", "Kuwait", "Kuwait", "kuwait.html"],
-    "Asia/Bahrain": ["bh", "Bahrain", "Bahrain", "bahrain.html"],
+    "Africa/Cairo": ["eg", "Egypt", "Egypt", "/egypt"],
+    "Asia/Riyadh": ["sa", "Saudi Arabia", "Saudi Arabia", "/saudi-arabia"],
+    "Asia/Dubai": ["ae", "United Arab Emirates", "the UAE", "/uae"],
+    "Asia/Qatar": ["qa", "Qatar", "Qatar", "/qatar"],
+    "Asia/Kuwait": ["kw", "Kuwait", "Kuwait", "/kuwait"],
+    "Asia/Bahrain": ["bh", "Bahrain", "Bahrain", "/bahrain"],
     "Europe/London": ["uk", "United Kingdom", "the UK", ""],
     "Europe/Belfast": ["uk", "United Kingdom", "the UK", ""],
     "Europe/Berlin": ["de", "Germany", "Germany", ""],
@@ -75,8 +75,8 @@
   // shared with cvjobs.js: { cc, country, label } or null when the country is not one we cover
   window.UHVisitor = g ? { cc: g[0], country: g[1], label: g[2] } : null;
   let region, sub, btn, href;
-  if (g) { region = g[0]; sub = `Next step: put it to work. We have live openings in ${g[2]} right now.`; btn = `See jobs in ${g[2]} →`; href = g[3] || "jobs.html?country=" + encodeURIComponent(g[1]); }
-  else { region = "other"; sub = "Next step: put it to work. Browse open jobs from hundreds of job sites."; btn = "Browse open jobs →"; href = "jobs.html"; }
+  if (g) { region = g[0]; sub = `Next step: put it to work. We have live openings in ${g[2]} right now.`; btn = `See jobs in ${g[2]} →`; href = g[3] || "/jobs?country=" + encodeURIComponent(g[1]); }
+  else { region = "other"; sub = "Next step: put it to work. Browse open jobs from hundreds of job sites."; btn = "Browse open jobs →"; href = "/jobs"; }
 
   let shown = false;
   function show(source) {

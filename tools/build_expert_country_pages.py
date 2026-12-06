@@ -60,7 +60,7 @@ e = html.escape
 
 def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb_parent, cc):
     url = f"https://uhirable.com/{slug}.html"
-    p = T.replace("https://uhirable.com/get-immigration-clients.html", url)
+    p = T.replace("https://uhirable.com/get-immigration-clients", url)
     p = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", p, flags=re.S)
     for a in ('<meta name="description" content="', '<meta property="og:title" content="', '<meta property="og:description" content="'):
         v = title if "og:title" in a else desc
@@ -216,9 +216,9 @@ made.append((f, "Licensed immigration consultants", "Book a 1:1 session; every l
 # sitemap + site search
 for fn in ("sitemap.xml", "sitemap-pages.xml"):
     x = open(fn, encoding="utf-8").read()
-    for g in gone + ["ask-someone-living-there.html"]: x = re.sub(r"\s*<url><loc>https://uhirable\.com/" + re.escape(g) + r"</loc>.*?</url>", "", x)
-    add = "".join(f"\n<url><loc>https://uhirable.com/{f}</loc><lastmod>{DATE}</lastmod></url>" for f, *_ in made if f"/{f}<" not in x)
-    a = "<url><loc>https://uhirable.com/get-immigration-clients.html</loc>"
+    for g in gone + ["ask-someone-living-there.html"]: x = re.sub(r"\s*<url><loc>https://uhirable\.com/" + re.escape(g[:-5] if g.endswith(".html") else g) + r"(?:\.html)?</loc>.*?</url>", "", x)
+    add = "".join(f"\n<url><loc>https://uhirable.com/{f[:-5]}</loc><lastmod>{DATE}</lastmod></url>" for f, *_ in made if f"/{f[:-5]}<" not in x and f"/{f}<" not in x)
+    a = "<url><loc>https://uhirable.com/get-immigration-clients</loc>"
     k = x.index("</url>", x.index(a)) + 6
     open(fn, "w", encoding="utf-8").write(x[:k] + add + x[k:])
 x = open("search-index.js", encoding="utf-8").read()

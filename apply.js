@@ -36,7 +36,7 @@
         ${field("How soon can you start?", `<div class="ap-chips">${NOTICE.map((n) => `<label><input type="radio" name="notice" value="${n}" required><span>${n}</span></label>`).join("")}</div>`)}
         ${field("Are you willing to relocate for this job?", yn("relocate"))}`;
 
-  const closed = () => { box.innerHTML = '<p class="ap-note">This role is not open for applications. <a href="jobs.html">See all open jobs</a></p>'; };
+  const closed = () => { box.innerHTML = '<p class="ap-note">This role is not open for applications. <a href="/jobs">See all open jobs</a></p>'; };
 
   const draw = (role) => {
     document.title = "Apply: " + role.title + " | U Hirable";
@@ -58,7 +58,7 @@
         ${role.questions.map((q, i) => field(esc(q.q), q.type === "text" ? `<textarea name="q${i}" maxlength="1500" required></textarea>` : q.type === "yn" ? yn("q" + i) : `<input name="q${i}" maxlength="200" required>`)).join("")}
         ${field("Desired total compensation (base salary and commission or bonus)", '<input name="compensation" maxlength="200" required>')}`}
         <input name="website" class="ap-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="ap-ck"><input type="checkbox" name="consent" required><span>I agree that U Hirable may share my application with its recruiting partner and the hiring employer for this role only. I can ask for my data to be deleted at any time at hello@uhirable.com. See the <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a>.</span></label>
+        <label class="ap-ck"><input type="checkbox" name="consent" required><span>I agree that U Hirable may share my application with its recruiting partner and the hiring employer for this role only. I can ask for my data to be deleted at any time at hello@uhirable.com. See the <a href="/privacy" target="_blank" rel="noopener">privacy policy</a>.</span></label>
         <div id="ap-ts"></div>
         <p id="ap-msg" class="ap-msg" role="status" hidden></p>
         <button class="btn btn-gold btn-full" id="ap-send" type="submit">Send application</button>
@@ -97,7 +97,7 @@
       try {
         const r = await fetch("/api/apply", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
         const out = await r.json().catch(() => ({}));
-        if (r.ok && out.ok) { box.innerHTML = `<div class="ap-done"><h2>Application received</h2><p>Thank you. If your profile fits the role, we will contact you by email or phone with the next step and the employer's name.</p><p><a class="btn btn-primary" href="jobs.html">See more open jobs</a></p></div>`; box.scrollIntoView({ block: "start" }); return; }
+        if (r.ok && out.ok) { box.innerHTML = `<div class="ap-done"><h2>Application received</h2><p>Thank you. If your profile fits the role, we will contact you by email or phone with the next step and the employer's name.</p><p><a class="btn btn-primary" href="/jobs">See more open jobs</a></p></div>`; box.scrollIntoView({ block: "start" }); return; }
         say(out.error || "Couldn't send the application. Please try again.");
       } catch (x) { say("Couldn't send the application. Please check your connection and try again."); }
       if (window.turnstile && widget !== null) turnstile.reset(widget);

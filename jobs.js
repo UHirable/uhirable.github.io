@@ -23,7 +23,7 @@ const ABOUT = "EliseAI builds agentic AI for housing and healthcare: $250M Serie
 const JOBS = [
   {
     id: "hematology-oncology-physician-ai-training-remote-us",
-    page: "job-hematology-oncology-physician-ai-training-remote-us.html",
+    page: "/job-hematology-oncology-physician-ai-training-remote-us",
     title: "Hematology / Oncology Physician (AI Training, Remote)",
     company: "Confidential employer",
     industry: "AI training · Healthcare",
@@ -32,7 +32,7 @@ const JOBS = [
     tags: ["Remote", "Contract", "Part-time hours", "Physicians"],
     brief: "Use your outpatient hematology/oncology experience to review and improve AI-written clinical notes, on flexible hours from anywhere in the US.",
     eligibility: "For physicians based in the United States. Flexible hours, and it can be done alongside a full-time job. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=hematology-oncology-physician-ai-training-remote-us",
+    applyLink: "/apply?job=hematology-oncology-physician-ai-training-remote-us",
     overview: "An AI company is engaging Hematology/Oncology Physicians for a project that trains AI systems used in clinical documentation. You review AI-generated transcripts and notes from outpatient hematology/oncology visits and give feedback on accuracy, clinical completeness and clarity. It is a remote contract of about three months, with flexible hours that can sit alongside a full-time clinical job.",
     responsibilities: [
       "Review and annotate AI-generated transcripts of outpatient hematology/oncology visits for accuracy, completeness and clarity.",
@@ -52,7 +52,7 @@ const JOBS = [
   },
   {
     id: "mathematics-expert-ai-training-remote",
-    page: "job-mathematics-expert-ai-training-remote.html",
+    page: "/job-mathematics-expert-ai-training-remote",
     title: "Mathematics Expert, MSc or PhD (AI Training, Remote)",
     company: "Confidential employer",
     industry: "AI training · Mathematics",
@@ -61,7 +61,7 @@ const JOBS = [
     tags: ["Remote", "Contract", "About 15 hours a week", "Python"],
     brief: "Create, solve and check advanced maths tasks with Python for an AI training project, on flexible hours.",
     eligibility: "For candidates living in the UK, France, Germany, Switzerland, Poland, Romania, Hungary, Italy, Spain or India. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=mathematics-expert-ai-training-remote",
+    applyLink: "/apply?job=mathematics-expert-ai-training-remote",
     overview: "An AI company needs Mathematics Experts for a project that trains AI on advanced mathematical problem solving. You create, solve, review and validate maths tasks that are completed with Python and command-line tools: turning a problem into a computational procedure, implementing the equations, getting a reproducible result and checking it is mathematically and numerically valid. Remote contract, about 15 hours a week, with flexible hours including weekends. Pay is per accepted task.",
     responsibilities: [
       "Solve and validate advanced mathematical and computational problems.",
@@ -79,7 +79,7 @@ const JOBS = [
   },
   {
     id: "ai-trainer-mathematics-statistics-remote",
-    page: "job-ai-trainer-mathematics-statistics-remote.html",
+    page: "/job-ai-trainer-mathematics-statistics-remote",
     title: "AI Trainer, Mathematics and Statistics (Remote)",
     company: "Confidential employer",
     industry: "AI training · Mathematics",
@@ -88,7 +88,7 @@ const JOBS = [
     tags: ["Remote", "Contract", "15+ hours a week", "Python"],
     brief: "For mathematicians and statisticians who have already done paid AI training work: build hard tasks and check AI answers.",
     eligibility: "Open to candidates in any country. Earlier paid AI training or model evaluation work is required. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=ai-trainer-mathematics-statistics-remote",
+    applyLink: "/apply?job=ai-trainer-mathematics-statistics-remote",
     overview: "An AI company is looking for computational mathematicians, statisticians and optimisation experts who have already done paid AI training or model evaluation. You create challenging technical tasks, write reference solutions and grading criteria, and check AI-generated proofs, calculations, code and models for errors. Remote contract, 15+ hours a week on a flexible schedule. Pay is per accepted task.",
     responsibilities: [
       "Create realistic computational maths and statistics tasks that challenge advanced AI models.",
@@ -107,7 +107,7 @@ const JOBS = [
   },
   {
     id: "ai-trainer-physical-sciences-remote",
-    page: "job-ai-trainer-physical-sciences-remote.html",
+    page: "/job-ai-trainer-physical-sciences-remote",
     title: "AI Trainer, Physical Sciences (Remote)",
     company: "Confidential employer",
     industry: "AI training · Physics and chemistry",
@@ -116,7 +116,7 @@ const JOBS = [
     tags: ["Remote", "Contract", "15+ hours a week", "Python"],
     brief: "For physicists, chemists and materials scientists with paid AI training experience: build hard science tasks and check AI work.",
     eligibility: "Open to candidates in any country. Earlier paid AI training or model evaluation work is required. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=ai-trainer-physical-sciences-remote",
+    applyLink: "/apply?job=ai-trainer-physical-sciences-remote",
     overview: "An AI company is looking for computational physical scientists who have already done paid AI training or model evaluation. You create challenging science tasks, write reference solutions and grading criteria, and check AI-generated calculations, code, simulations and models. Fields include physics, astronomy, materials science, chemistry and scientific simulation. Remote contract, 15+ hours a week on a flexible schedule. Pay is per accepted task.",
     responsibilities: [
       "Create realistic computational physical-science tasks that challenge advanced AI models.",
@@ -135,7 +135,7 @@ const JOBS = [
   },
   {
     id: "mechanical-engineering-expert-ai-training-remote",
-    page: "job-mechanical-engineering-expert-ai-training-remote.html",
+    page: "/job-mechanical-engineering-expert-ai-training-remote",
     title: "Mechanical Engineering Expert (AI Training, Remote)",
     company: "Confidential employer",
     industry: "AI training · Engineering",
@@ -144,7 +144,7 @@ const JOBS = [
     tags: ["Remote", "Contract", "About 15 hours a week", "Python"],
     brief: "Model, simulate and check mechanical engineering tasks with Python and coding agents for an AI training project.",
     eligibility: "Open to candidates in any country. Strong coding and experience with coding agents are required. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=mechanical-engineering-expert-ai-training-remote",
+    applyLink: "/apply?job=mechanical-engineering-expert-ai-training-remote",
     overview: "An AI company needs Mechanical Engineering Experts for an AI training project covering design, physical modelling, simulation and technical problem solving. You turn physical requirements into computational models, build geometry and meshes, set materials, loads and boundary conditions, run simulations, and judge whether the result meets the design constraints. This is a coding-heavy role. Remote contract, about 15 hours a week, with flexible hours. Pay is per accepted task.",
     responsibilities: [
       "Solve and validate mechanical engineering problems in design, analysis, simulation, testing or R&D.",
@@ -162,7 +162,7 @@ const JOBS = [
   },
   {
     id: "family-practice-physician-new-mexico",
-    page: "job-family-practice-physician-new-mexico.html",
+    page: "/job-family-practice-physician-new-mexico",
     title: "Family Practice Physician (New Mexico)",
     company: "Confidential employer",
     industry: "Healthcare · Federal health service",
@@ -171,7 +171,7 @@ const JOBS = [
     tags: ["On-site", "Contract", "1 year", "Physicians"],
     brief: "Primary care for a federal rural health facility in New Mexico, Monday to Friday, on a one-year contract.",
     eligibility: "For physicians with a full, unrestricted US medical license, current DEA registration, BLS and ACLS. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=family-practice-physician-new-mexico",
+    applyLink: "/apply?job=family-practice-physician-new-mexico",
     overview: "A federal healthcare facility in Crownpoint, New Mexico, with satellite clinics in Thoreau and Pueblo Pintado, needs Family Practice Physicians for primary care in a rural community. Monday to Friday, 8 am to 5 pm, 40 to 50 hours a week, fully on-site. The base period runs from October 2026 to September 2027, with an option year after it.",
     responsibilities: [
       "Provide primary care, same-day and follow-up visits.",
@@ -190,7 +190,7 @@ const JOBS = [
   },
   {
     id: "registered-nurse-shiprock-new-mexico",
-    page: "job-registered-nurse-shiprock-new-mexico.html",
+    page: "/job-registered-nurse-shiprock-new-mexico",
     title: "Registered Nurse (Shiprock, New Mexico)",
     company: "Confidential employer",
     industry: "Healthcare · Federal health service",
@@ -199,7 +199,7 @@ const JOBS = [
     tags: ["On-site", "Contract", "1 year", "Nursing"],
     brief: "Long-term federal nursing assignment in Shiprock, New Mexico, with up to $2,000 relocation support. 15 openings.",
     eligibility: "For US nationals with an active RN license from any US state. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=registered-nurse-shiprock-new-mexico",
+    applyLink: "/apply?job=registered-nurse-shiprock-new-mexico",
     overview: "A federal health service hospital in Shiprock, New Mexico, needs experienced Registered Nurses for a long-term assignment of one year. There are 15 openings. The role is in person, with a flexible schedule, health insurance and up to $2,000 of relocation support.",
     responsibilities: [
       "Provide nursing care in a federal healthcare setting.",
@@ -218,7 +218,7 @@ const JOBS = [
   },
   {
     id: "registered-nurse-inpatient-pediatrics-new-mexico",
-    page: "job-registered-nurse-inpatient-pediatrics-new-mexico.html",
+    page: "/job-registered-nurse-inpatient-pediatrics-new-mexico",
     title: "Registered Nurse, Inpatient Pediatrics (New Mexico)",
     company: "Confidential employer",
     industry: "Healthcare · Federal health service",
@@ -227,7 +227,7 @@ const JOBS = [
     tags: ["On-site", "Contract", "Immediate start", "Nursing"],
     brief: "Two immediate openings for pediatric inpatient RNs at a federal medical center, 12-hour rotating shifts, with relocation support.",
     eligibility: "For US nationals with an active, unrestricted RN license. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=registered-nurse-inpatient-pediatrics-new-mexico",
+    applyLink: "/apply?job=registered-nurse-inpatient-pediatrics-new-mexico",
     overview: "A federal medical center in Shiprock, New Mexico, needs two Registered Nurses for its Inpatient Pediatrics department, starting immediately. Full-time contract for one year, on 12-hour rotating shifts, with up to $2,000 of relocation support.",
     responsibilities: [
       "Provide direct inpatient pediatric nursing care.",
@@ -247,7 +247,7 @@ const JOBS = [
   },
   {
     id: "rn-tour-coordinator-new-mexico",
-    page: "job-rn-tour-coordinator-new-mexico.html",
+    page: "/job-rn-tour-coordinator-new-mexico",
     title: "Registered Nurse, Tour Coordinator (New Mexico)",
     company: "Confidential employer",
     industry: "Healthcare · Federal health service",
@@ -256,7 +256,7 @@ const JOBS = [
     tags: ["On-site", "Contract", "1 year", "Nursing leadership"],
     brief: "Coordinate nursing operations, patient flow and staffing at a federal medical center in New Mexico.",
     eligibility: "For experienced nurses with a BSN, an unrestricted RN license and charge nurse or supervisor experience. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=rn-tour-coordinator-new-mexico",
+    applyLink: "/apply?job=rn-tour-coordinator-new-mexico",
     overview: "A federal medical center in Shiprock, New Mexico, needs an experienced RN Tour Coordinator to run nursing operations and patient-care coordination on shift: patient flow, staffing, admissions and transfers, urgent situations, and communication between departments. One-year contract on rotating shifts, including nights, weekends and holidays.",
     responsibilities: [
       "Coordinate daily patient-care activities and nursing operations.",
@@ -276,7 +276,7 @@ const JOBS = [
   },
   {
     id: "diagnostic-ultrasound-technologist-arizona",
-    page: "job-diagnostic-ultrasound-technologist-arizona.html",
+    page: "/job-diagnostic-ultrasound-technologist-arizona",
     title: "Diagnostic Ultrasound Technologist (Arizona)",
     company: "Confidential employer",
     industry: "Healthcare · Federal health service",
@@ -285,7 +285,7 @@ const JOBS = [
     tags: ["On-site", "Contract", "1 year", "ARDMS"],
     brief: "Full-time ultrasound technologist for a federal health facility in Kayenta, Arizona. ARDMS and 3 years of experience needed.",
     eligibility: "For ARDMS-certified technologists who can work full-time in Kayenta, Arizona. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=diagnostic-ultrasound-technologist-arizona",
+    applyLink: "/apply?job=diagnostic-ultrasound-technologist-arizona",
     overview: "A federal health facility in Kayenta, Arizona, needs a Diagnostic Ultrasound Technologist for a full-time, one-year assignment. You perform a broad range of diagnostic ultrasound exams on your own and work with radiologists.",
     responsibilities: [
       "Perform abdominal, RUQ, renal, pelvic and endovaginal exams.",
@@ -305,7 +305,7 @@ const JOBS = [
   },
   {
     id: "account-executive-commercial-furniture-chicago",
-    page: "job-account-executive-commercial-furniture-chicago.html",
+    page: "/job-account-executive-commercial-furniture-chicago",
     title: "Account Executive (Commercial Furniture)",
     company: "Confidential employer",
     industry: "Commercial furniture & workplace interiors",
@@ -314,7 +314,7 @@ const JOBS = [
     tags: ["Hybrid", "Full-time", "B2B sales", "No visa sponsorship"],
     brief: "Win new accounts and grow existing ones for a commercial furniture and workplace interiors dealer in the Chicago area.",
     eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=account-executive-commercial-furniture-chicago",
+    applyLink: "/apply?job=account-executive-commercial-furniture-chicago",
     overview: "A commercial furniture and workplace interiors dealer serving the Chicago and Milwaukee markets is hiring an Account Executive. Reporting to the Vice President of Sales, you develop new accounts and manage existing ones: you learn what each customer expects, set standards of performance, measure results and keep improving. The office is in Chicago's western suburbs and the role is hybrid.",
     responsibilities: [
       "Find, develop and win new business with new accounts, and maintain and grow existing accounts.",
@@ -336,7 +336,7 @@ const JOBS = [
   },
   {
     id: "new-business-development-commercial-furniture-chicago",
-    page: "job-new-business-development-commercial-furniture-chicago.html",
+    page: "/job-new-business-development-commercial-furniture-chicago",
     title: "New Business Development (Real Estate, Architecture & Design)",
     company: "Confidential employer",
     industry: "Commercial furniture & workplace interiors",
@@ -345,7 +345,7 @@ const JOBS = [
     tags: ["Hybrid", "Full-time", "Lead generation", "No visa sponsorship"],
     brief: "Find and track sales opportunities that come through real estate, architecture and design, and project management firms in the Chicago area.",
     eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=new-business-development-commercial-furniture-chicago",
+    applyLink: "/apply?job=new-business-development-commercial-furniture-chicago",
     overview: "A commercial furniture and workplace interiors dealer in the Chicago area is hiring for New Business Development. You identify, track and manage sales opportunities influenced by the real estate, architecture and design (A&D), and project management communities, in the firms and territories assigned by the VP of Sales. Your work positions the company's account executives and account managers to complete the sale, installation and service. The role is hybrid, with routine travel to customer locations across Chicago and the suburban five-county area.",
     responsibilities: [
       "Identify, qualify and build relationships with decision makers at key real estate, A&D and project management firms.",
@@ -369,7 +369,7 @@ const JOBS = [
   },
   {
     id: "sales-intelligence-growth-analyst-chicago",
-    page: "job-sales-intelligence-growth-analyst-chicago.html",
+    page: "/job-sales-intelligence-growth-analyst-chicago",
     title: "Sales Intelligence & Growth Analyst",
     company: "Confidential employer",
     industry: "Commercial furniture & workplace interiors",
@@ -378,7 +378,7 @@ const JOBS = [
     tags: ["Hybrid", "Full-time", "Sales analytics & AI tools", "No visa sponsorship"],
     brief: "Turn CRM, market and company data into sales intelligence that tells a sales team where to spend its time.",
     eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=sales-intelligence-growth-analyst-chicago",
+    applyLink: "/apply?job=sales-intelligence-growth-analyst-chicago",
     overview: "A commercial furniture and workplace interiors dealer in the Chicago area is hiring a Sales Intelligence & Growth Analyst. Reporting to the Vice President of Operations and Administration, you help the company identify, prioritise and pursue its best growth opportunities by turning internal and external data into sales intelligence. You work closely with sales leadership, business development and account executives, using AI, CRM, digital research tools and market data to answer one question: where should the sales team spend its time to create the most growth? The role is hybrid.",
     responsibilities: [
       "Use AI, digital research tools and market databases to identify prospective customers and emerging sales opportunities.",
@@ -399,7 +399,7 @@ const JOBS = [
   },
   {
     id: "strategic-account-project-manager-chicago",
-    page: "job-strategic-account-project-manager-chicago.html",
+    page: "/job-strategic-account-project-manager-chicago",
     title: "Strategic Account Project Manager (Commercial Furniture)",
     company: "Confidential employer",
     industry: "Commercial furniture & workplace interiors",
@@ -408,7 +408,7 @@ const JOBS = [
     tags: ["Hybrid", "Full-time", "Account & project management", "No visa sponsorship"],
     brief: "Support key accounts for a commercial furniture dealer, from bids and RFPs to delivery, installation and close-out.",
     eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=strategic-account-project-manager-chicago",
+    applyLink: "/apply?job=strategic-account-project-manager-chicago",
     overview: "A commercial furniture and workplace interiors dealer in the Chicago area is hiring a Strategic Account Project Manager. Reporting to the Vice President of Sales, you support the VP of Sales and the account executives on their accounts to keep and grow the business, and you represent the company at project and client meetings. On designated projects you are the customer's main point of contact. The role is hybrid, with travel to customer sites around Chicagoland and occasionally out of state.",
     responsibilities: [
       "Run sales calls with or without the VP of Sales or the account executives.",
@@ -432,7 +432,7 @@ const JOBS = [
   },
   {
     id: "director-of-sales-development-chicago",
-    page: "job-director-of-sales-development-chicago.html",
+    page: "/job-director-of-sales-development-chicago",
     title: "Director of Sales Development (Commercial Furniture)",
     company: "Confidential employer",
     industry: "Commercial furniture & workplace interiors",
@@ -441,7 +441,7 @@ const JOBS = [
     tags: ["Hybrid", "Full-time", "Sales leadership & coaching", "No visa sponsorship"],
     brief: "Lead and coach a team of 7 to 10 sales professionals toward consistent $4M+ annual sales each. A leadership role with no personal quota.",
     eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=director-of-sales-development-chicago",
+    applyLink: "/apply?job=director-of-sales-development-chicago",
     overview: "A commercial furniture and workplace interiors dealer serving the Chicago and Milwaukee markets is hiring a Director of Sales Development. Reporting to the Senior Vice President of Sales, you lead a focused group of sales professionals who are building toward consistent $4M+ annual sales. Most are newer to the company or have fewer than five years in a sales role. This is a people-development and sales-leadership role, not an individual producer position: you carry no personal accounts and no sales quota. Success is measured by the growth, readiness, pipeline quality and sustained production of your team. The role is hybrid.",
     responsibilities: [
       "Lead, manage and hold accountable a team of 7 to 10 sales professionals, with weekly one-on-ones and monthly progress reviews.",
@@ -465,7 +465,7 @@ const JOBS = [
   },
   {
     id: "interior-designer-commercial-furniture-chicago",
-    page: "job-interior-designer-commercial-furniture-chicago.html",
+    page: "/job-interior-designer-commercial-furniture-chicago",
     title: "Interior Designer (Commercial Furniture)",
     company: "Confidential employer",
     industry: "Commercial furniture & workplace interiors",
@@ -474,7 +474,7 @@ const JOBS = [
     tags: ["Hybrid", "Full-time", "CET & AutoCAD", "No visa sponsorship"],
     brief: "Design and specify commercial furniture projects for a workplace interiors dealer: space plans, CET specifications and client presentations.",
     eligibility: "For candidates in or near the Chicago area, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=interior-designer-commercial-furniture-chicago",
+    applyLink: "/apply?job=interior-designer-commercial-furniture-chicago",
     overview: "A commercial furniture and workplace interiors dealer in the Chicago area is hiring a Designer. You manage several projects at once, on your own, through the whole design process: design development, specification, presentations, renderings and site visits. You are treated as a product expert inside the company. The role is hybrid: normally 3 days in the office and 2 days remote, with Wednesday as the anchor day, plus extra office days during training.",
     responsibilities: [
       "Present and lead client tours, showroom tours and design meetings.",
@@ -497,7 +497,7 @@ const JOBS = [
   },
   {
     id: "inside-sales-manager-mortgage-chicago",
-    page: "job-inside-sales-manager-mortgage-chicago.html",
+    page: "/job-inside-sales-manager-mortgage-chicago",
     title: "Inside Sales Manager (Mortgage)",
     company: "Confidential employer",
     industry: "Mortgage lending",
@@ -506,7 +506,7 @@ const JOBS = [
     tags: ["Hybrid", "Full-time", "Team leadership", "No visa sponsorship"],
     brief: "Lead a team of inside-sales Loan Officers in a consumer direct mortgage business and drive production, conversion and customer experience.",
     eligibility: "For candidates in or near Chicago, IL, or ready to relocate at their own cost (no relocation assistance). The employer does not offer visa sponsorship. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=inside-sales-manager-mortgage-chicago",
+    applyLink: "/apply?job=inside-sales-manager-mortgage-chicago",
     overview: "A US mortgage company is hiring an Inside Sales Manager in Chicago. Reporting to the EVP, Inside Sales, you lead the company's consumer direct sales strategy and a team of Loan Officers. You are accountable for lead conversion, pipeline management, forecasting, workforce planning, customer experience and the development of your team. This is a hybrid role.",
     responsibilities: [
       "Prepare team sales forecasts from pipeline activity and report progress, variances and issues to the EVP, Inside Sales.",
@@ -530,7 +530,7 @@ const JOBS = [
   },
   {
     id: "regional-sales-manager-western-us",
-    page: "job-regional-sales-manager-western-us.html",
+    page: "/job-regional-sales-manager-western-us",
     title: "Regional Sales Manager, Western US",
     company: "Confidential employer",
     industry: "Industrial machinery & machine tools",
@@ -539,7 +539,7 @@ const JOBS = [
     tags: ["Remote", "Full-time", "About 70% travel", "US-based candidates"],
     brief: "Grow sales of technical manufacturing equipment across the Western US, managing existing accounts and winning new business.",
     eligibility: "For candidates based in the Western United States who can travel across CA, OR, WA, AZ, NV, ID and UT. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=regional-sales-manager-western-us",
+    applyLink: "/apply?job=regional-sales-manager-western-us",
     overview: "A supplier of highly technical manufacturing equipment and solutions is hiring a Regional Sales Manager for the Western United States. You manage existing customer relationships, find new business, and give consultative sales support across a large territory. This is a remote, home-office role with about 70% travel throughout California, Oregon, Washington, Arizona, Nevada, Idaho and Utah.",
     responsibilities: [
       "Build and run a strategic sales plan to grow revenue in the territory, and meet quarterly and annual sales goals.",
@@ -563,7 +563,7 @@ const JOBS = [
   },
   {
     id: "regional-sales-manager-great-lakes",
-    page: "job-regional-sales-manager-great-lakes.html",
+    page: "/job-regional-sales-manager-great-lakes",
     title: "Regional Sales Manager, Great Lakes",
     company: "Confidential employer",
     industry: "Industrial pumps & machinery",
@@ -572,7 +572,7 @@ const JOBS = [
     tags: ["Remote", "Full-time", "About 75% travel", "US-based candidates"],
     brief: "Grow sales of industrial pumps and control panels through distributors across the Great Lakes region.",
     eligibility: "For candidates based in the Great Lakes region of the United States (IN, KY, MI, OH, West PA, WV, West NY). The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=regional-sales-manager-great-lakes",
+    applyLink: "/apply?job=regional-sales-manager-great-lakes",
     overview: "A manufacturer of industrial pumps is hiring a Regional Sales Manager for its Great Lakes territory. You build and run the channel strategy for the region, manage existing distributors, and bring in new channel partners. This is a field role for someone who wins new business, not only maintains accounts.",
     responsibilities: [
       "Meet or exceed annual sales and orders growth for the region.",
@@ -593,7 +593,7 @@ const JOBS = [
   },
   {
     id: "avp-inside-sales-manager-mortgage",
-    page: "job-avp-inside-sales-manager-mortgage.html",
+    page: "/job-avp-inside-sales-manager-mortgage",
     title: "AVP, Inside Sales Manager (Mortgage)",
     company: "Confidential employer",
     industry: "Mortgage lending",
@@ -602,7 +602,7 @@ const JOBS = [
     tags: ["Remote", "Full-time", "Team leadership", "US-based candidates"],
     brief: "Lead a call-centre team of account executives originating mortgage loans, and drive loan production.",
     eligibility: "For candidates in the United States. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=avp-inside-sales-manager-mortgage",
+    applyLink: "/apply?job=avp-inside-sales-manager-mortgage",
     overview: "A US mortgage lender is hiring an AVP, Inside Sales Manager. You manage a team of Account Executives and Senior Account Executives who originate mortgage loans through a call-centre model. You drive loan production, improve lead conversion, coach the team and keep the work within lending regulations. Hands-on experience in business-purpose lending, especially Fix & Flip loans, is a priority.",
     responsibilities: [
       "Lead the sales team, set daily priorities and deliver the production targets set by senior leadership.",
@@ -624,7 +624,7 @@ const JOBS = [
   },
   {
     id: "outside-loan-officer-private-lending",
-    page: "job-outside-loan-officer-private-lending.html",
+    page: "/job-outside-loan-officer-private-lending",
     title: "Outside Loan Officer, Private Lending (BPL / DSCR)",
     company: "Confidential employer",
     industry: "Private real estate lending",
@@ -633,7 +633,7 @@ const JOBS = [
     tags: ["Remote", "Full-time", "Existing book of business", "US-based candidates"],
     brief: "Originate and close business-purpose real estate loans nationwide, building on your own investor relationships.",
     eligibility: "For candidates in the United States with an established book of business in private lending. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=outside-loan-officer-private-lending",
+    applyLink: "/apply?job=outside-loan-officer-private-lending",
     overview: "A US private lender is hiring Outside Loan Officers nationwide. The role is for proven private lending, BPL and DSCR originators who already generate their own business, hold strong investor relationships and close at high volume. Company-provided leads add to your existing business. They do not replace it. You handle DSCR rental, Fix & Flip, bridge, ground-up construction and rental portfolio loans from first contact to funding.",
     responsibilities: [
       "Originate and manage DSCR, Fix & Flip, bridge, ground-up construction and other business-purpose loans through application, underwriting and closing.",
@@ -655,7 +655,7 @@ const JOBS = [
   },
   {
     id: "director-of-sales-professional-staffing",
-    page: "job-director-of-sales-professional-staffing.html",
+    page: "/job-director-of-sales-professional-staffing",
     title: "Director of Sales, Professional Staffing",
     company: "Confidential employer",
     industry: "Staffing & recruiting",
@@ -664,7 +664,7 @@ const JOBS = [
     tags: ["Remote", "Full-time", "Individual contributor", "Must live in the US"],
     brief: "Win new enterprise and mid-market clients for professional staffing services. A senior sales role with no team to manage.",
     eligibility: "You must live in the United States. The application asks about your US work authorisation. The employer's name is shared with shortlisted candidates.",
-    applyLink: "apply.html?job=director-of-sales-professional-staffing",
+    applyLink: "/apply?job=director-of-sales-professional-staffing",
     overview: "A US staffing company is hiring a Director of Sales for its fully remote national sales team. This is a senior individual-contributor role focused on new client acquisition and revenue. It is not a people-management position. You sell a managed service for direct-hire recruiting, plus direct hire and contingent staffing services, to enterprise and mid-sized organisations across the United States. The role is for a hunter with an established network in professional staffing.",
     responsibilities: [
       "Prospect and win new Fortune 1000 and mid-market clients.",
@@ -686,7 +686,7 @@ const JOBS = [
   },
   {
     id: "tabs-staff-infrastructure-engineer",
-    page: "job-tabs-staff-infrastructure-engineer.html",
+    page: "/job-tabs-staff-infrastructure-engineer",
     title: "Staff Infrastructure Engineer",
     company: "Tabs",
     industry: "AI Revenue Platform for Finance Teams",
@@ -714,7 +714,7 @@ const JOBS = [
   },
   {
     id: "rowspace-infrastructure-engineer",
-    page: "job-rowspace-infrastructure-engineer.html",
+    page: "/job-rowspace-infrastructure-engineer",
     title: "Infrastructure Engineer",
     company: "Rowspace",
     industry: "AI Data Platform for Investors",
@@ -743,7 +743,7 @@ const JOBS = [
   },
   {
     id: "poetic-forward-deployed-strategist",
-    page: "job-poetic-forward-deployed-strategist.html",
+    page: "/job-poetic-forward-deployed-strategist",
     title: "Forward Deployed Strategist",
     company: "Poetic",
     industry: "Enterprise AI Automation",
@@ -771,7 +771,7 @@ const JOBS = [
   },
   {
     id: "tessera-labs-ai-infrastructure-engineer",
-    page: "job-tessera-labs-ai-infrastructure-engineer.html",
+    page: "/job-tessera-labs-ai-infrastructure-engineer",
     title: "AI Infrastructure Engineer",
     company: "Tessera Labs",
     industry: "Enterprise AI Agents",
@@ -799,7 +799,7 @@ const JOBS = [
   },
   {
     id: "lumos-senior-software-engineer-rl-environments",
-    page: "job-lumos-senior-software-engineer-rl-environments.html",
+    page: "/job-lumos-senior-software-engineer-rl-environments",
     title: "Senior Software Engineer, RL Environments & Sandboxes",
     company: "Lumos",
     industry: "AI for Science & Biology",
@@ -826,7 +826,7 @@ const JOBS = [
   },
   {
     id: "glasslake-senior-ai-engineer-testing",
-    page: "job-glasslake-senior-ai-engineer-testing.html",
+    page: "/job-glasslake-senior-ai-engineer-testing",
     title: "Senior AI Engineer, Testing",
     company: "Glasslake",
     industry: "Agentic Platform for SAP Projects",
@@ -853,7 +853,7 @@ const JOBS = [
   },
   {
     id: "bland-software-engineer-full-stack-agentic-ai",
-    page: "job-bland-software-engineer-full-stack-agentic-ai.html",
+    page: "/job-bland-software-engineer-full-stack-agentic-ai",
     title: "Software Engineer, Full Stack (Agentic AI)",
     company: "Bland",
     industry: "AI Phone Agents",
@@ -881,7 +881,7 @@ const JOBS = [
   },
   {
     id: "granola-enterprise-account-executive",
-    page: "job-granola-enterprise-account-executive.html",
+    page: "/job-granola-enterprise-account-executive",
     title: "Enterprise Account Executive",
     company: "Granola",
     industry: "AI Meeting Notes & Team Workspace",
@@ -906,7 +906,7 @@ const JOBS = [
   },
   {
     id: "rox-strategic-account-executive-sf",
-    page: "job-rox-strategic-account-executive-sf.html",
+    page: "/job-rox-strategic-account-executive-sf",
     title: "Strategic Account Executive",
     company: "Rox",
     industry: "AI Revenue Agents",
@@ -932,7 +932,7 @@ const JOBS = [
   },
   {
     id: "dealops-founding-account-executive",
-    page: "job-dealops-founding-account-executive.html",
+    page: "/job-dealops-founding-account-executive",
     title: "Founding Account Executive",
     company: "Dealops",
     industry: "AI Pricing & Quoting (CPQ)",
@@ -958,7 +958,7 @@ const JOBS = [
   },
   {
     id: "infinite-founding-gtm-lead",
-    page: "job-infinite-founding-gtm-lead.html",
+    page: "/job-infinite-founding-gtm-lead",
     title: "Founding GTM Lead",
     company: "Infinite",
     industry: "Stablecoin Payments Infrastructure",
@@ -985,7 +985,7 @@ const JOBS = [
   },
   {
     id: "david-ai-deployment-strategist",
-    page: "job-david-ai-deployment-strategist.html",
+    page: "/job-david-ai-deployment-strategist",
     title: "Deployment Strategist",
     company: "David AI",
     industry: "Audio Data for AI Labs",
@@ -1012,7 +1012,7 @@ const JOBS = [
   },
   {
     id: "squad-health-operations-associate",
-    page: "job-squad-health-operations-associate.html",
+    page: "/job-squad-health-operations-associate",
     title: "Operations Associate",
     company: "Squad Health",
     industry: "AI for Specialty Medication Access",
@@ -1039,7 +1039,7 @@ const JOBS = [
   },
   {
     id: "valon-deployment-strategist",
-    page: "job-valon-deployment-strategist.html",
+    page: "/job-valon-deployment-strategist",
     title: "Deployment Strategist",
     company: "Valon",
     industry: "AI for Mortgage Servicing",
@@ -1068,7 +1068,7 @@ const JOBS = [
   },
   {
     id: "gc-ai-solutions-advisor",
-    page: "job-gc-ai-solutions-advisor.html",
+    page: "/job-gc-ai-solutions-advisor",
     title: "Solutions Advisor",
     company: "GC AI",
     industry: "Legal AI for In-House Teams",
@@ -1096,7 +1096,7 @@ const JOBS = [
   },
   {
     id: "onegc-legal-engineer",
-    page: "job-onegc-legal-engineer.html",
+    page: "/job-onegc-legal-engineer",
     title: "Legal Engineer",
     company: "OneGC",
     industry: "Legal Services for Startups (AI)",
@@ -1124,7 +1124,7 @@ const JOBS = [
   },
   {
     id: "assemble-product-manager",
-    page: "job-assemble-product-manager.html",
+    page: "/job-assemble-product-manager",
     title: "Product Manager",
     company: "Assemble",
     industry: "AI Software for Healthcare Teams",
@@ -1152,7 +1152,7 @@ const JOBS = [
   },
   {
     id: "altimate-ai-technical-product-manager",
-    page: "job-altimate-ai-technical-product-manager.html",
+    page: "/job-altimate-ai-technical-product-manager",
     title: "Technical Product Manager",
     company: "Altimate AI",
     industry: "AI Agents for Data Teams",
@@ -1179,7 +1179,7 @@ const JOBS = [
   },
   {
     id: "jampack-ai-founding-product-engineer",
-    page: "job-jampack-ai-founding-product-engineer.html",
+    page: "/job-jampack-ai-founding-product-engineer",
     title: "Founding Product Engineer",
     company: "Jampack AI",
     industry: "AI for Wholesale (CPG Brands)",
@@ -1207,7 +1207,7 @@ const JOBS = [
   },
   {
     id: "nimbus-health-outpatient-pulmonary-physician",
-    page: "job-nimbus-health-outpatient-pulmonary-physician.html",
+    page: "/job-nimbus-health-outpatient-pulmonary-physician",
     title: "Outpatient Pulmonary Physician",
     company: "Nimbus Health",
     industry: "Pulmonary Care Clinics",
@@ -1234,7 +1234,7 @@ const JOBS = [
   },
   {
     id: "hightouch-software-engineer-distributed-systems-core",
-    page: "job-hightouch-software-engineer-distributed-systems-core.html",
+    page: "/job-hightouch-software-engineer-distributed-systems-core",
     title: "Software Engineer, Distributed Systems (Core)",
     company: "Hightouch",
     industry: "Customer Data Platform",
@@ -1262,7 +1262,7 @@ const JOBS = [
   },
   {
     id: "hightouch-software-engineer-customer-studio-backend",
-    page: "job-hightouch-software-engineer-customer-studio-backend.html",
+    page: "/job-hightouch-software-engineer-customer-studio-backend",
     title: "Software Engineer, Customer Studio Backend",
     company: "Hightouch",
     industry: "Customer Data Platform",
@@ -1289,7 +1289,7 @@ const JOBS = [
   },
   {
     id: "beacon-software-forward-deployed-engineer-toronto",
-    page: "job-beacon-software-forward-deployed-engineer-toronto.html",
+    page: "/job-beacon-software-forward-deployed-engineer-toronto",
     title: "Forward Deployed Engineer",
     company: "Beacon Software",
     industry: "Vertical Software Holding Company",
@@ -1318,7 +1318,7 @@ const JOBS = [
   },
   {
     id: "motion-senior-software-engineer-infrastructure",
-    page: "job-motion-senior-software-engineer-infrastructure.html",
+    page: "/job-motion-senior-software-engineer-infrastructure",
     title: "Senior Software Engineer (Infrastructure)",
     company: "Motion",
     industry: "AI Creative Strategy for Advertisers",
@@ -1346,7 +1346,7 @@ const JOBS = [
   },
   {
     id: "relex-forward-deployed-engineer-montreal",
-    page: "job-relex-forward-deployed-engineer-montreal.html",
+    page: "/job-relex-forward-deployed-engineer-montreal",
     title: "Forward Deployed Engineer",
     company: "RELEX Solutions",
     industry: "Retail & Supply Chain Planning Software",
@@ -1375,7 +1375,7 @@ const JOBS = [
   },
   {
     id: "lanart-forward-deployed-software-engineer",
-    page: "job-lanart-forward-deployed-software-engineer.html",
+    page: "/job-lanart-forward-deployed-software-engineer",
     title: "Forward Deployed Software Engineer",
     company: "Lanart",
     industry: "Textile Manufacturing",
@@ -1403,7 +1403,7 @@ const JOBS = [
   },
   {
     id: "aran-industries-founding-thermal-hvac-mechanical-engineer",
-    page: "job-aran-industries-founding-thermal-hvac-mechanical-engineer.html",
+    page: "/job-aran-industries-founding-thermal-hvac-mechanical-engineer",
     title: "Founding Member of Technical Staff, Thermal / HVAC / Mechanical Engineer",
     company: "Aran Industries",
     industry: "AI-Native Engineering & Construction",
@@ -1431,7 +1431,7 @@ const JOBS = [
   },
   {
     id: "publicus-senior-founding-engineer-platform-ai",
-    page: "job-publicus-senior-founding-engineer-platform-ai.html",
+    page: "/job-publicus-senior-founding-engineer-platform-ai",
     title: "Senior Founding Engineer, Platform & AI",
     company: "Publicus",
     industry: "GovTech / AI for Procurement",
@@ -1457,7 +1457,7 @@ const JOBS = [
   },
   {
     id: "homebase-senior-product-manager-growth",
-    page: "job-homebase-senior-product-manager-growth.html",
+    page: "/job-homebase-senior-product-manager-growth",
     title: "Senior Product Manager, Growth",
     company: "Homebase",
     industry: "HR & Scheduling Software for Small Business",
@@ -1485,7 +1485,7 @@ const JOBS = [
   },
   {
     id: "hightouch-staff-product-designer-ai-creative-tools",
-    page: "job-hightouch-staff-product-designer-ai-creative-tools.html",
+    page: "/job-hightouch-staff-product-designer-ai-creative-tools",
     title: "Staff Product Designer, AI Creative Tools",
     company: "Hightouch",
     industry: "Customer Data Platform",
@@ -1511,7 +1511,7 @@ const JOBS = [
   },
   {
     id: "lanart-chief-of-staff-to-founder",
-    page: "job-lanart-chief-of-staff-to-founder.html",
+    page: "/job-lanart-chief-of-staff-to-founder",
     title: "Chief of Staff to Founder",
     company: "Lanart",
     industry: "Textile Manufacturing",
@@ -1541,7 +1541,7 @@ const JOBS = [
   },
   {
     id: "lanart-general-manager-consumer-brands-growth",
-    page: "job-lanart-general-manager-consumer-brands-growth.html",
+    page: "/job-lanart-general-manager-consumer-brands-growth",
     title: "General Manager, Consumer Brands & Growth",
     company: "Lanart",
     industry: "Textile Manufacturing",
@@ -1569,7 +1569,7 @@ const JOBS = [
   },
   {
     id: "flagright-senior-enterprise-account-executive-emea",
-    page: "job-flagright-senior-enterprise-account-executive-emea.html",
+    page: "/job-flagright-senior-enterprise-account-executive-emea",
     title: "Senior Enterprise Account Executive, EMEA",
     company: "Flagright",
     industry: "Financial Crime Compliance (RegTech)",
@@ -1598,7 +1598,7 @@ const JOBS = [
   },
   {
     id: "katana-senior-sales-manager-toronto",
-    page: "job-katana-senior-sales-manager-toronto.html",
+    page: "/job-katana-senior-sales-manager-toronto",
     title: "Senior Sales Manager",
     company: "Katana Cloud Inventory",
     industry: "Manufacturing & Inventory Software (SaaS)",
@@ -1626,7 +1626,7 @@ const JOBS = [
   },
   {
     id: "turtles-head-of-customer-support",
-    page: "job-turtles-head-of-customer-support.html",
+    page: "/job-turtles-head-of-customer-support",
     title: "Head of Customer Support",
     company: "Turtles",
     industry: "AI Platform for Marketplaces",
@@ -1653,7 +1653,7 @@ const JOBS = [
   },
   {
     id: "moresby-group-negotiator-toronto",
-    page: "job-moresby-group-negotiator-toronto.html",
+    page: "/job-moresby-group-negotiator-toronto",
     title: "Negotiator",
     company: "The Moresby Group",
     industry: "Procurement & Cost Reduction",
@@ -1681,7 +1681,7 @@ const JOBS = [
   },
   {
     id: "asha-health-senior-ai-product-manager",
-    page: "job-asha-health-senior-ai-product-manager.html",
+    page: "/job-asha-health-senior-ai-product-manager",
     title: "Senior AI Product Manager",
     company: "Asha Health",
     industry: "AI Healthcare (Outpatient Care)",
@@ -1709,7 +1709,7 @@ const JOBS = [
   },
   {
     id: "arca-product-manager-new-york",
-    page: "job-arca-product-manager-new-york.html",
+    page: "/job-arca-product-manager-new-york",
     title: "Product Manager",
     company: "Arca",
     industry: "AI Wealth Management",
@@ -1737,7 +1737,7 @@ const JOBS = [
   },
   {
     id: "ironflow-ai-product-manager-finance-accounting",
-    page: "job-ironflow-ai-product-manager-finance-accounting.html",
+    page: "/job-ironflow-ai-product-manager-finance-accounting",
     title: "Product Manager, Finance & Accounting",
     company: "Ironflow AI",
     industry: "AI-Native ERP for Manufacturing",
@@ -1764,7 +1764,7 @@ const JOBS = [
   },
   {
     id: "thesis-care-clinical-agent-lead-product",
-    page: "job-thesis-care-clinical-agent-lead-product.html",
+    page: "/job-thesis-care-clinical-agent-lead-product",
     title: "Clinical Agent Lead (Product)",
     company: "Thesis Care",
     industry: "AI Healthcare",
@@ -1792,7 +1792,7 @@ const JOBS = [
   },
   {
     id: "colare-founding-product-designer",
-    page: "job-colare-founding-product-designer.html",
+    page: "/job-colare-founding-product-designer",
     title: "Founding Product Designer",
     company: "Colare",
     industry: "Hiring Platform for Hardtech",
@@ -1819,7 +1819,7 @@ const JOBS = [
   },
   {
     id: "pangram-labs-senior-visual-designer",
-    page: "job-pangram-labs-senior-visual-designer.html",
+    page: "/job-pangram-labs-senior-visual-designer",
     title: "Senior Visual Designer",
     company: "Pangram Labs",
     industry: "AI Detection",
@@ -1847,7 +1847,7 @@ const JOBS = [
   },
   {
     id: "alta-staff-product-designer",
-    page: "job-alta-staff-product-designer.html",
+    page: "/job-alta-staff-product-designer",
     title: "Staff Product Designer",
     company: "Alta",
     industry: "AI Fashion App",
@@ -1875,7 +1875,7 @@ const JOBS = [
   },
   {
     id: "vi-applied-data-scientist",
-    page: "job-vi-applied-data-scientist.html",
+    page: "/job-vi-applied-data-scientist",
     title: "Applied Data Scientist",
     company: "Vi",
     industry: "AI for Healthcare & Life Sciences",
@@ -1903,7 +1903,7 @@ const JOBS = [
   },
   {
     id: "mending-healthcare-claims-data-analyst",
-    page: "job-mending-healthcare-claims-data-analyst.html",
+    page: "/job-mending-healthcare-claims-data-analyst",
     title: "Healthcare Claims Data Analyst",
     company: "Mending",
     industry: "Direct Primary Care Technology",
@@ -1929,7 +1929,7 @@ const JOBS = [
   },
   {
     id: "soma-capital-investor-relations",
-    page: "job-soma-capital-investor-relations.html",
+    page: "/job-soma-capital-investor-relations",
     title: "Investor Relations",
     company: "Soma Capital",
     industry: "Venture Capital",
@@ -1956,7 +1956,7 @@ const JOBS = [
   },
   {
     id: "interface-ai-vp-of-finance",
-    page: "job-interface-ai-vp-of-finance.html",
+    page: "/job-interface-ai-vp-of-finance",
     title: "VP of Finance",
     company: "interface.ai",
     industry: "AI for Banks & Credit Unions",
@@ -1986,7 +1986,7 @@ const JOBS = [
   },
   {
     id: "double-implementation-specialist",
-    page: "job-double-implementation-specialist.html",
+    page: "/job-double-implementation-specialist",
     title: "Implementation Specialist",
     company: "Double",
     industry: "Accounting Software (SaaS)",
@@ -2013,7 +2013,7 @@ const JOBS = [
   },
   {
     id: "psyrin-clinical-implementation-lead",
-    page: "job-psyrin-clinical-implementation-lead.html",
+    page: "/job-psyrin-clinical-implementation-lead",
     title: "Clinical Implementation Lead",
     company: "Psyrin",
     industry: "AI for Behavioral Health",
@@ -2042,7 +2042,7 @@ const JOBS = [
   },
   {
     id: "kickoff-registered-dietitian-remote",
-    page: "job-kickoff-registered-dietitian-remote.html",
+    page: "/job-kickoff-registered-dietitian-remote",
     title: "Registered Dietitian (Remote)",
     company: "Kickoff",
     industry: "Health & Fitness (Telehealth)",
@@ -2071,7 +2071,7 @@ const JOBS = [
   },
   {
     id: "united-accountants-founding-deployment-strategist",
-    page: "job-united-accountants-founding-deployment-strategist.html",
+    page: "/job-united-accountants-founding-deployment-strategist",
     title: "Founding Deployment Strategist",
     company: "United Accountants",
     industry: "AI-Powered Accounting Firms",
@@ -2099,7 +2099,7 @@ const JOBS = [
   },
   {
     id: "assort-health-senior-agent-strategy-manager",
-    page: "job-assort-health-senior-agent-strategy-manager.html",
+    page: "/job-assort-health-senior-agent-strategy-manager",
     title: "Senior Agent Strategy Manager",
     company: "Assort Health",
     industry: "AI for Healthcare Patient Access",
@@ -2127,7 +2127,7 @@ const JOBS = [
   },
   {
     id: "flowgen-labs-chief-of-staff-founders-office",
-    page: "job-flowgen-labs-chief-of-staff-founders-office.html",
+    page: "/job-flowgen-labs-chief-of-staff-founders-office",
     title: "Chief of Staff, Founder's Office",
     company: "FlowGen Labs",
     industry: "AI for ERP Operations",
@@ -2154,7 +2154,7 @@ const JOBS = [
   },
   {
     id: "polynomic-founding-deployment-strategist",
-    page: "job-polynomic-founding-deployment-strategist.html",
+    page: "/job-polynomic-founding-deployment-strategist",
     title: "Founding Deployment Strategist",
     company: "Polynomic",
     industry: "AI Performance Marketing",
@@ -2182,7 +2182,7 @@ const JOBS = [
   },
   {
     id: "antares-labs-business-development-lead",
-    page: "job-antares-labs-business-development-lead.html",
+    page: "/job-antares-labs-business-development-lead",
     title: "Business Development Lead",
     company: "Antares Labs",
     industry: "AI for Commercial Real Estate",
@@ -2210,7 +2210,7 @@ const JOBS = [
   },
   {
     id: "abacus-intelligence-founding-account-executive",
-    page: "job-abacus-intelligence-founding-account-executive.html",
+    page: "/job-abacus-intelligence-founding-account-executive",
     title: "Founding Account Executive",
     company: "Abacus Intelligence",
     industry: "AI for Accounting Firms",
@@ -2237,7 +2237,7 @@ const JOBS = [
   },
   {
     id: "profound-product-marketing-manager",
-    page: "job-profound-product-marketing-manager.html",
+    page: "/job-profound-product-marketing-manager",
     title: "Product Marketing Manager",
     company: "Profound",
     industry: "AI Search Visibility for Brands",
@@ -2264,7 +2264,7 @@ const JOBS = [
   },
   {
     id: "magic-leap-senior-counsel-products-commercial",
-    page: "job-magic-leap-senior-counsel-products-commercial.html",
+    page: "/job-magic-leap-senior-counsel-products-commercial",
     title: "Senior Counsel, Products and Commercial Transactions",
     company: "Magic Leap",
     industry: "AR Optics & Display Technology",
@@ -2290,7 +2290,7 @@ const JOBS = [
   },
   {
     id: "rilla-software-engineer-new-york",
-    page: "job-rilla-software-engineer-new-york.html",
+    page: "/job-rilla-software-engineer-new-york",
     title: "Software Engineer",
     company: "Rilla",
     industry: "AI Sales Coaching",
@@ -2316,7 +2316,7 @@ const JOBS = [
   },
   {
     id: "omnifold-applied-ai-scientist",
-    page: "job-omnifold-applied-ai-scientist.html",
+    page: "/job-omnifold-applied-ai-scientist",
     title: "Applied AI Scientist",
     company: "Omnifold",
     industry: "AI for Supply Chain Forecasting",
@@ -2343,7 +2343,7 @@ const JOBS = [
   },
   {
     id: "sentilink-senior-engineering-manager-core-services",
-    page: "job-sentilink-senior-engineering-manager-core-services.html",
+    page: "/job-sentilink-senior-engineering-manager-core-services",
     title: "Senior Engineering Manager (Core Services)",
     company: "SentiLink",
     industry: "Identity Verification & Fraud",
@@ -2372,7 +2372,7 @@ const JOBS = [
   },
   {
     id: "vannevar-labs-engineering-manager-security-platform",
-    page: "job-vannevar-labs-engineering-manager-security-platform.html",
+    page: "/job-vannevar-labs-engineering-manager-security-platform",
     title: "Engineering Manager, Security Platform",
     company: "Vannevar Labs",
     industry: "Defense Technology",
@@ -2400,7 +2400,7 @@ const JOBS = [
   },
   {
     id: "cora-ai-founding-full-stack-engineer-applied-ai",
-    page: "job-cora-ai-founding-full-stack-engineer-applied-ai.html",
+    page: "/job-cora-ai-founding-full-stack-engineer-applied-ai",
     title: "Founding Full Stack Engineer (Applied AI)",
     company: "Cora AI",
     industry: "AI Customer Operations",
@@ -2428,7 +2428,7 @@ const JOBS = [
   },
   {
     id: "compute-exchange-senior-full-stack-engineer",
-    page: "job-compute-exchange-senior-full-stack-engineer.html",
+    page: "/job-compute-exchange-senior-full-stack-engineer",
     title: "Senior Full-Stack Engineer",
     company: "Compute Exchange",
     industry: "GPU Compute Marketplace",
@@ -2457,7 +2457,7 @@ const JOBS = [
   },
   {
     id: "luminary-solutions-engineer-physics-ai-cfd",
-    page: "job-luminary-solutions-engineer-physics-ai-cfd.html",
+    page: "/job-luminary-solutions-engineer-physics-ai-cfd",
     title: "Senior / Principal Solutions Engineer, Physics AI (CFD)",
     company: "Luminary",
     industry: "Physics AI & Simulation",
@@ -2487,7 +2487,7 @@ const JOBS = [
   },
   {
     id: "actai-machine-learning-engineer-ranking-retrieval",
-    page: "job-actai-machine-learning-engineer-ranking-retrieval.html",
+    page: "/job-actai-machine-learning-engineer-ranking-retrieval",
     title: "Machine Learning Engineer, Ranking & Retrieval",
     company: "ActAI",
     industry: "Consumer AI Apps",
@@ -2515,7 +2515,7 @@ const JOBS = [
   },
   {
     id: "p-1-ai-founding-account-executive",
-    page: "job-p-1-ai-founding-account-executive.html",
+    page: "/job-p-1-ai-founding-account-executive",
     title: "Founding Account Executive",
     company: "P-1 AI",
     industry: "AI for Engineering",
@@ -2541,7 +2541,7 @@ const JOBS = [
   },
   {
     id: "alt-senior-fullstack-engineer-payments",
-    page: "job-alt-senior-fullstack-engineer-payments.html",
+    page: "/job-alt-senior-fullstack-engineer-payments",
     title: "Senior Fullstack Engineer, Payments",
     company: "Alt",
     industry: "Trading Card Marketplace",
@@ -2568,7 +2568,7 @@ const JOBS = [
   },
   {
     id: "future-senior-product-designer",
-    page: "job-future-senior-product-designer.html",
+    page: "/job-future-senior-product-designer",
     title: "Senior Product Designer",
     company: "Future",
     industry: "Fitness & Coaching App",
@@ -2598,7 +2598,7 @@ const JOBS = [
   },
   {
     id: "albert-invent-lead-integrations-engineer",
-    page: "job-albert-invent-lead-integrations-engineer.html",
+    page: "/job-albert-invent-lead-integrations-engineer",
     title: "Lead Integrations Engineer",
     company: "Albert Invent",
     industry: "AI for Chemistry R&D",
@@ -2627,7 +2627,7 @@ const JOBS = [
   },
   {
     id: "hex-senior-software-engineer",
-    page: "job-hex-senior-software-engineer.html",
+    page: "/job-hex-senior-software-engineer",
     title: "Senior Software Engineer",
     company: "Hex",
     logo: "logo-co-hex.png",
@@ -2657,7 +2657,7 @@ const JOBS = [
   },
   {
     id: "semgrep-senior-solutions-engineer",
-    page: "job-semgrep-senior-solutions-engineer.html",
+    page: "/job-semgrep-senior-solutions-engineer",
     title: "Senior Solutions Engineer, Digital Native/Mid-Market",
     company: "Semgrep",
     logo: "logo-co-semgrep.png",
@@ -2688,7 +2688,7 @@ const JOBS = [
   },
   {
     id: "nooks-agent-product-engineer",
-    page: "job-nooks-agent-product-engineer.html",
+    page: "/job-nooks-agent-product-engineer",
     title: "Agent Product Engineer",
     company: "Nooks",
     logo: "logo-co-nooks.png",
@@ -2719,7 +2719,7 @@ const JOBS = [
   },
   {
     id: "serval-forward-deployed-engineer",
-    page: "job-serval-forward-deployed-engineer.html",
+    page: "/job-serval-forward-deployed-engineer",
     title: "Forward Deployed Engineer",
     company: "Serval",
     logo: "logo-co-serval.png",
@@ -2749,7 +2749,7 @@ const JOBS = [
   },
   {
     id: "llamaindex-technical-lead-manager-platform-engineering",
-    page: "job-llamaindex-technical-lead-manager-platform-engineering.html",
+    page: "/job-llamaindex-technical-lead-manager-platform-engineering",
     title: "Technical Lead Manager, Platform Engineering",
     company: "LlamaIndex",
     logo: "logo-co-llamaindex.png",
@@ -2781,7 +2781,7 @@ const JOBS = [
   },
   {
     id: "hippocratic-ai-forward-deployed-engineer",
-    page: "job-hippocratic-ai-forward-deployed-engineer.html",
+    page: "/job-hippocratic-ai-forward-deployed-engineer",
     title: "Forward Deployed Engineer",
     company: "Hippocratic AI",
     logo: "logo-co-hippocratic-ai.png",
@@ -2809,7 +2809,7 @@ const JOBS = [
   },
   {
     id: "secureframe-senior-staff-software-engineer",
-    page: "job-secureframe-senior-staff-software-engineer.html",
+    page: "/job-secureframe-senior-staff-software-engineer",
     title: "Senior/Staff Software Engineer",
     company: "Secureframe",
     logo: "logo-co-secureframe.png",
@@ -2839,7 +2839,7 @@ const JOBS = [
   },
   {
     id: "opal-security-software-engineer-infrastructure",
-    page: "job-opal-security-software-engineer-infrastructure.html",
+    page: "/job-opal-security-software-engineer-infrastructure",
     title: "Software Engineer, Infrastructure",
     company: "Opal Security",
     logo: "logo-co-opal-security.png",
@@ -2870,7 +2870,7 @@ const JOBS = [
   },
   {
     id: "fieldguide-senior-staff-software-engineer-agents",
-    page: "job-fieldguide-senior-staff-software-engineer-agents.html",
+    page: "/job-fieldguide-senior-staff-software-engineer-agents",
     title: "Senior/Staff Software Engineer, Agents",
     company: "Fieldguide",
     logo: "logo-co-fieldguide.png",
@@ -2900,7 +2900,7 @@ const JOBS = [
   },
   {
     id: "traba-product-engineer",
-    page: "job-traba-product-engineer.html",
+    page: "/job-traba-product-engineer",
     title: "Product Engineer (Mid-Senior)",
     company: "Traba",
     logo: "logo-co-traba.png",
@@ -2931,7 +2931,7 @@ const JOBS = [
   },
   {
     id: "harvey-staff-software-engineer-officejs",
-    page: "job-harvey-staff-software-engineer-officejs.html",
+    page: "/job-harvey-staff-software-engineer-officejs",
     title: "Staff Software Engineer, OfficeJS",
     company: "Harvey",
     logo: "logo-co-harvey.png",
@@ -2962,7 +2962,7 @@ const JOBS = [
   },
   {
     id: "hightouch-full-stack-product-engineer",
-    page: "job-hightouch-full-stack-product-engineer.html",
+    page: "/job-hightouch-full-stack-product-engineer",
     title: "Full Stack Product Engineer",
     company: "Hightouch",
     logo: "logo-co-hightouch.png",
@@ -2993,7 +2993,7 @@ const JOBS = [
   },
   {
     id: "baseten-technical-recruiter",
-    page: "job-baseten-technical-recruiter.html",
+    page: "/job-baseten-technical-recruiter",
     title: "Technical Recruiter",
     company: "Baseten",
     logo: "logo-co-baseten.png",
@@ -3024,7 +3024,7 @@ const JOBS = [
   },
   {
     id: "together-ai-solutions-architect-san-francisco",
-    page: "job-together-ai-solutions-architect-san-francisco.html",
+    page: "/job-together-ai-solutions-architect-san-francisco",
     title: "Solutions Architect",
     company: "Together AI",
     logo: "logo-co-together-ai.png",
@@ -3055,7 +3055,7 @@ const JOBS = [
   },
   {
     id: "skild-ai-robotics-engineer",
-    page: "job-skild-ai-robotics-engineer.html",
+    page: "/job-skild-ai-robotics-engineer",
     title: "Robotics Engineer",
     company: "Skild AI",
     logo: "logo-co-skild-ai.png",
@@ -3086,7 +3086,7 @@ const JOBS = [
   },
   {
     id: "commure-full-stack-engineer-ambient-ai",
-    page: "job-commure-full-stack-engineer-ambient-ai.html",
+    page: "/job-commure-full-stack-engineer-ambient-ai",
     title: "Full-Stack Engineer (Ambient AI)",
     company: "Commure",
     logo: "logo-co-commure.png",
@@ -3117,7 +3117,7 @@ const JOBS = [
   },
   {
     id: "saildrone-software-engineer-vehicle-platform",
-    page: "job-saildrone-software-engineer-vehicle-platform.html",
+    page: "/job-saildrone-software-engineer-vehicle-platform",
     title: "Software Engineer, Vehicle Platform",
     company: "Saildrone",
     logo: "logo-co-saildrone.png",
@@ -3148,7 +3148,7 @@ const JOBS = [
   },
   {
     id: "inworld-senior-machine-learning-engineer-inference",
-    page: "job-inworld-senior-machine-learning-engineer-inference.html",
+    page: "/job-inworld-senior-machine-learning-engineer-inference",
     title: "Senior Machine Learning Engineer, Inference",
     company: "Inworld",
     logo: "logo-co-inworld.png",
@@ -3179,7 +3179,7 @@ const JOBS = [
   },
   {
     id: "reducto-forward-deployed-engineer",
-    page: "job-reducto-forward-deployed-engineer.html",
+    page: "/job-reducto-forward-deployed-engineer",
     title: "Forward Deployed Engineer",
     company: "Reducto",
     logo: "logo-co-reducto.png",
@@ -3210,7 +3210,7 @@ const JOBS = [
   },
   {
     id: "listen-labs-member-of-technical-staff-platform",
-    page: "job-listen-labs-member-of-technical-staff-platform.html",
+    page: "/job-listen-labs-member-of-technical-staff-platform",
     title: "Member of Technical Staff (Platform)",
     company: "Listen Labs",
     logo: "logo-co-listen-labs.png",
@@ -3241,7 +3241,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-chief-of-staff",
-    page: "job-canadavisa-chief-of-staff.html",
+    page: "/job-canadavisa-chief-of-staff",
     title: "Chief of Staff",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3271,7 +3271,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-senior-client-growth-lawyer",
-    page: "job-canadavisa-senior-client-growth-lawyer.html",
+    page: "/job-canadavisa-senior-client-growth-lawyer",
     title: "Senior Client Growth Lawyer",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3301,7 +3301,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-associate-client-growth-lawyer",
-    page: "job-canadavisa-associate-client-growth-lawyer.html",
+    page: "/job-canadavisa-associate-client-growth-lawyer",
     title: "Associate Client Growth Lawyer",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3331,7 +3331,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-lawyer-permanent-residence-practice-lead",
-    page: "job-canadavisa-lawyer-permanent-residence-practice-lead.html",
+    page: "/job-canadavisa-lawyer-permanent-residence-practice-lead",
     title: "Lawyer, Permanent Residence Practice Lead",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3361,7 +3361,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-lawyer-citizenship-practice-lead",
-    page: "job-canadavisa-lawyer-citizenship-practice-lead.html",
+    page: "/job-canadavisa-lawyer-citizenship-practice-lead",
     title: "Lawyer, Citizenship Practice Lead",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3391,7 +3391,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-head-of-operations-service-delivery",
-    page: "job-canadavisa-head-of-operations-service-delivery.html",
+    page: "/job-canadavisa-head-of-operations-service-delivery",
     title: "Head of Operations, Service Delivery",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3421,7 +3421,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-general-immigration-lawyer",
-    page: "job-canadavisa-general-immigration-lawyer.html",
+    page: "/job-canadavisa-general-immigration-lawyer",
     title: "Immigration Lawyer (General Application)",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3450,7 +3450,7 @@ const JOBS = [
   },
   {
     id: "clio-legal-architect-enterprise",
-    page: "job-clio-legal-architect-enterprise.html",
+    page: "/job-clio-legal-architect-enterprise",
     title: "Legal Architect, Enterprise",
     company: "Clio",
     logo: "logo-co-clio.png",
@@ -3480,7 +3480,7 @@ const JOBS = [
   },
   {
     id: "seamflow-forward-deployed-engineer-london",
-    page: "job-seamflow-forward-deployed-engineer-london.html",
+    page: "/job-seamflow-forward-deployed-engineer-london",
     title: "Forward Deployed Engineer",
     company: "Seamflow",
     industry: "AI for Testing, Inspection & Certification",
@@ -3511,7 +3511,7 @@ const JOBS = [
   },
   {
     id: "penelope-health-founding-engineer-london",
-    page: "job-penelope-health-founding-engineer-london.html",
+    page: "/job-penelope-health-founding-engineer-london",
     title: "Founding Engineer",
     company: "Penelope Health",
     industry: "Healthcare AI",
@@ -3540,7 +3540,7 @@ const JOBS = [
   },
   {
     id: "uncountable-enterprise-account-manager-london",
-    page: "job-uncountable-enterprise-account-manager-london.html",
+    page: "/job-uncountable-enterprise-account-manager-london",
     title: "Enterprise Account Manager",
     company: "Uncountable",
     industry: "R&D Software",
@@ -3570,7 +3570,7 @@ const JOBS = [
   },
   {
     id: "rivan-cnc-machinist-london",
-    page: "job-rivan-cnc-machinist-london.html",
+    page: "/job-rivan-cnc-machinist-london",
     title: "CNC Machinist",
     company: "Rivan",
     industry: "Synthetic Fuels & Hardware",
@@ -3600,7 +3600,7 @@ const JOBS = [
   },
   {
     id: "ifs-software-engineer-agentic-systems",
-    page: "job-ifs-software-engineer-agentic-systems.html",
+    page: "/job-ifs-software-engineer-agentic-systems",
     title: "Software Engineer, Agentic Systems",
     company: "IFS",
     industry: "Industrial AI Software",
@@ -3631,7 +3631,7 @@ const JOBS = [
   },
   {
     id: "runway-senior-staff-product-engineer-europe",
-    page: "job-runway-senior-staff-product-engineer-europe.html",
+    page: "/job-runway-senior-staff-product-engineer-europe",
     title: "Senior/Staff Product Engineer",
     company: "Runway",
     industry: "Generative AI Video",
@@ -3660,7 +3660,7 @@ const JOBS = [
   },
   {
     id: "decagon-agent-deployment-engineer-london",
-    page: "job-decagon-agent-deployment-engineer-london.html",
+    page: "/job-decagon-agent-deployment-engineer-london",
     title: "Agent Deployment Engineer",
     company: "Decagon",
     industry: "Conversational AI",
@@ -3691,7 +3691,7 @@ const JOBS = [
   },
   {
     id: "duvo-ai-forward-deployed-engineer-uk",
-    page: "job-duvo-ai-forward-deployed-engineer-uk.html",
+    page: "/job-duvo-ai-forward-deployed-engineer-uk",
     title: "Forward Deployed Engineer",
     company: "Duvo AI",
     industry: "AI · Retail Operations",
@@ -3722,7 +3722,7 @@ const JOBS = [
   },
   {
     id: "duvo-ai-transformation-strategist-uk",
-    page: "job-duvo-ai-transformation-strategist-uk.html",
+    page: "/job-duvo-ai-transformation-strategist-uk",
     title: "Transformation Strategist",
     company: "Duvo AI",
     industry: "AI · Retail Operations",
@@ -3751,7 +3751,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-chief-technology-officer",
-    page: "job-canadavisa-chief-technology-officer.html",
+    page: "/job-canadavisa-chief-technology-officer",
     title: "Chief Technology Officer",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3782,7 +3782,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-head-of-engineering",
-    page: "job-canadavisa-head-of-engineering.html",
+    page: "/job-canadavisa-head-of-engineering",
     title: "Head of Engineering",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3813,7 +3813,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-head-of-product",
-    page: "job-canadavisa-head-of-product.html",
+    page: "/job-canadavisa-head-of-product",
     title: "Head of Product",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -3844,7 +3844,7 @@ const JOBS = [
   },
   {
     id: "compiled-health-member-of-technical-staff-compiler",
-    page: "job-compiled-health-member-of-technical-staff-compiler.html",
+    page: "/job-compiled-health-member-of-technical-staff-compiler",
     title: "Member of Technical Staff, Compiler",
     company: "Compiled Health",
     logo: "logo-co-compiled-health.png",
@@ -3863,7 +3863,7 @@ const JOBS = [
   },
   {
     id: "timely-schools-senior-software-engineer-optimizer",
-    page: "job-timely-schools-senior-software-engineer-optimizer.html",
+    page: "/job-timely-schools-senior-software-engineer-optimizer",
     title: "Senior Software Engineer, Optimizer",
     company: "Timely Schools",
     logo: "logo-co-timely-schools.png",
@@ -3882,7 +3882,7 @@ const JOBS = [
   },
   {
     id: "timely-schools-director-of-engineering",
-    page: "job-timely-schools-director-of-engineering.html",
+    page: "/job-timely-schools-director-of-engineering",
     title: "Director of Engineering (Product)",
     company: "Timely Schools",
     logo: "logo-co-timely-schools.png",
@@ -3901,7 +3901,7 @@ const JOBS = [
   },
   {
     id: "goldsand-friedberg-senior-healthcare-attorney",
-    page: "job-goldsand-friedberg-senior-healthcare-attorney.html",
+    page: "/job-goldsand-friedberg-senior-healthcare-attorney",
     title: "Senior Healthcare Attorney (Non-Equity Partner)",
     company: "Goldsand Friedberg",
     logo: "logo-co-goldsand-friedberg.png",
@@ -3920,7 +3920,7 @@ const JOBS = [
   },
   {
     id: "modern-health-staff-software-engineer-growth",
-    page: "job-modern-health-staff-software-engineer-growth.html",
+    page: "/job-modern-health-staff-software-engineer-growth",
     title: "Staff Software Engineer, Growth Engineering",
     company: "Modern Health",
     logo: "logo-co-modern-health.png",
@@ -3939,7 +3939,7 @@ const JOBS = [
   },
   {
     id: "elise-ai-solutions-engineer-implementation-delivery",
-    page: "job-elise-ai-solutions-engineer-implementation-delivery.html",
+    page: "/job-elise-ai-solutions-engineer-implementation-delivery",
     title: "Solutions Engineer, Implementation & Delivery",
     company: "Elise AI",
     logo: "logo-co-elise-ai.png",
@@ -3958,7 +3958,7 @@ const JOBS = [
   },
   {
     id: "elise-ai-solutions-engineer-product-expert-toronto",
-    page: "job-elise-ai-solutions-engineer-product-expert-toronto.html",
+    page: "/job-elise-ai-solutions-engineer-product-expert-toronto",
     title: "Solutions Engineer (Product Expert), Housing",
     company: "Elise AI",
     logo: "logo-co-elise-ai.png",
@@ -3977,7 +3977,7 @@ const JOBS = [
   },
   {
     id: "elise-ai-solutions-engineer-product-expert-ny-sf",
-    page: "job-elise-ai-solutions-engineer-product-expert-ny-sf.html",
+    page: "/job-elise-ai-solutions-engineer-product-expert-ny-sf",
     title: "Solutions Engineer (Product Expert), Housing",
     company: "Elise AI",
     logo: "logo-co-elise-ai.png",
@@ -3996,7 +3996,7 @@ const JOBS = [
   },
   {
     id: "elise-ai-product-strategy-operations-sr-associate",
-    page: "job-elise-ai-product-strategy-operations-sr-associate.html",
+    page: "/job-elise-ai-product-strategy-operations-sr-associate",
     title: "Product Strategy & Operations Sr. Associate, New Verticals",
     company: "Elise AI",
     logo: "logo-co-elise-ai.png",
@@ -4015,7 +4015,7 @@ const JOBS = [
   },
   {
     id: "elise-ai-engagement-lead-future-platforms-accounting",
-    page: "job-elise-ai-engagement-lead-future-platforms-accounting.html",
+    page: "/job-elise-ai-engagement-lead-future-platforms-accounting",
     title: "Engagement Lead, Future Platforms (Accounting)",
     company: "Elise AI",
     logo: "logo-co-elise-ai.png",
@@ -4034,7 +4034,7 @@ const JOBS = [
   },
   {
     id: "elise-ai-mid-market-account-executive",
-    page: "job-elise-ai-mid-market-account-executive.html",
+    page: "/job-elise-ai-mid-market-account-executive",
     title: "Mid-Market Account Executive",
     company: "Elise AI",
     logo: "logo-co-elise-ai.png",
@@ -4053,7 +4053,7 @@ const JOBS = [
   },
   {
     id: "loancrate-senior-staff-software-engineer",
-    page: "job-loancrate-senior-staff-software-engineer.html",
+    page: "/job-loancrate-senior-staff-software-engineer",
     title: "Senior/Staff Software Engineer",
     company: "Loancrate",
     logo: "logo-co-loancrate.png",
@@ -4072,7 +4072,7 @@ const JOBS = [
   },
   {
     id: "loancrate-senior-staff-software-engineer-security",
-    page: "job-loancrate-senior-staff-software-engineer-security.html",
+    page: "/job-loancrate-senior-staff-software-engineer-security",
     title: "Senior/Staff Software Engineer – Security",
     company: "Loancrate",
     logo: "logo-co-loancrate.png",
@@ -4091,7 +4091,7 @@ const JOBS = [
   },
   {
     id: "loancrate-engineering-manager",
-    page: "job-loancrate-engineering-manager.html",
+    page: "/job-loancrate-engineering-manager",
     title: "Engineering Manager",
     company: "Loancrate",
     logo: "logo-co-loancrate.png",
@@ -4110,7 +4110,7 @@ const JOBS = [
   },
   {
     id: "loancrate-senior-product-designer",
-    page: "job-loancrate-senior-product-designer.html",
+    page: "/job-loancrate-senior-product-designer",
     title: "Senior Product Designer",
     company: "Loancrate",
     logo: "logo-co-loancrate.png",
@@ -4129,7 +4129,7 @@ const JOBS = [
   },
   {
     id: "loancrate-senior-software-engineer-design",
-    page: "job-loancrate-senior-software-engineer-design.html",
+    page: "/job-loancrate-senior-software-engineer-design",
     title: "Senior Software Engineer – Design",
     company: "Loancrate",
     logo: "logo-co-loancrate.png",
@@ -4148,7 +4148,7 @@ const JOBS = [
   },
   {
     id: "loancrate-senior-technical-product-manager",
-    page: "job-loancrate-senior-technical-product-manager.html",
+    page: "/job-loancrate-senior-technical-product-manager",
     title: "Senior Technical Product Manager",
     company: "Loancrate",
     logo: "logo-co-loancrate.png",
@@ -4167,7 +4167,7 @@ const JOBS = [
   },
   {
     id: "afterquery-strategic-projects-lead-ai-safety",
-    page: "job-afterquery-strategic-projects-lead-ai-safety.html",
+    page: "/job-afterquery-strategic-projects-lead-ai-safety",
     title: "Strategic Projects Lead – AI Safety",
     company: "AfterQuery",
     logo: "logo-co-afterquery.png",
@@ -4186,7 +4186,7 @@ const JOBS = [
   },
   {
     id: "afterquery-strategic-projects-lead-coding",
-    page: "job-afterquery-strategic-projects-lead-coding.html",
+    page: "/job-afterquery-strategic-projects-lead-coding",
     title: "Strategic Projects Lead – Coding",
     company: "AfterQuery",
     logo: "logo-co-afterquery.png",
@@ -4205,7 +4205,7 @@ const JOBS = [
   },
   {
     id: "afterquery-strategic-projects-lead-healthcare",
-    page: "job-afterquery-strategic-projects-lead-healthcare.html",
+    page: "/job-afterquery-strategic-projects-lead-healthcare",
     title: "Strategic Projects Lead – Healthcare",
     company: "AfterQuery",
     logo: "logo-co-afterquery.png",
@@ -4224,7 +4224,7 @@ const JOBS = [
   },
   {
     id: "afterquery-strategic-projects-lead-legal",
-    page: "job-afterquery-strategic-projects-lead-legal.html",
+    page: "/job-afterquery-strategic-projects-lead-legal",
     title: "Strategic Projects Lead – Legal",
     company: "AfterQuery",
     logo: "logo-co-afterquery.png",
@@ -4243,7 +4243,7 @@ const JOBS = [
   },
   {
     id: "afterquery-strategic-projects-lead",
-    page: "job-afterquery-strategic-projects-lead.html",
+    page: "/job-afterquery-strategic-projects-lead",
     title: "Strategic Projects Lead",
     company: "AfterQuery",
     logo: "logo-co-afterquery.png",
@@ -4262,7 +4262,7 @@ const JOBS = [
   },
   {
     id: "afterquery-strategic-projects-associate-coding",
-    page: "job-afterquery-strategic-projects-associate-coding.html",
+    page: "/job-afterquery-strategic-projects-associate-coding",
     title: "Strategic Projects Associate – Coding",
     company: "AfterQuery",
     logo: "logo-co-afterquery.png",
@@ -4281,7 +4281,7 @@ const JOBS = [
   },
   {
     id: "pantheon-foundational-rl-researcher",
-    page: "job-pantheon-foundational-rl-researcher.html",
+    page: "/job-pantheon-foundational-rl-researcher",
     title: "Member of Technical Staff: Foundational RL Researcher",
     company: "Pantheon",
     logo: "logo-co-pantheon.png",
@@ -4300,7 +4300,7 @@ const JOBS = [
   },
   {
     id: "stealth-biotech-ai-applied-researcher",
-    page: "job-stealth-biotech-ai-applied-researcher.html",
+    page: "/job-stealth-biotech-ai-applied-researcher",
     title: "Applied Researcher",
     company: "Stealth Biotech AI Startup",
     industry: "AI · Life Sciences",
@@ -4318,7 +4318,7 @@ const JOBS = [
   },
   {
     id: "nexttoken-mts-post-training-research",
-    page: "job-nexttoken-mts-post-training-research.html",
+    page: "/job-nexttoken-mts-post-training-research",
     title: "Member of Technical Staff – Post-Training Research",
     company: "NextToken",
     logo: "logo-co-nexttoken.png",
@@ -4337,7 +4337,7 @@ const JOBS = [
   },
   {
     id: "nexttoken-mts-research-engineering",
-    page: "job-nexttoken-mts-research-engineering.html",
+    page: "/job-nexttoken-mts-research-engineering",
     title: "Member of Technical Staff – Research Engineering",
     company: "NextToken",
     logo: "logo-co-nexttoken.png",
@@ -4356,7 +4356,7 @@ const JOBS = [
   },
   {
     id: "rumi-machine-learning-researcher",
-    page: "job-rumi-machine-learning-researcher.html",
+    page: "/job-rumi-machine-learning-researcher",
     title: "Machine Learning Researcher",
     company: "Rumi",
     industry: "Fintech · Emerging Markets",
@@ -4374,7 +4374,7 @@ const JOBS = [
   },
   {
     id: "river-founding-ai-engineer",
-    page: "job-river-founding-ai-engineer.html",
+    page: "/job-river-founding-ai-engineer",
     title: "Founding AI Engineer",
     company: "River",
     logo: "logo-co-river.png",
@@ -4393,7 +4393,7 @@ const JOBS = [
   },
   {
     id: "hyphenate-private-equity-partnerships-lead",
-    page: "job-hyphenate-private-equity-partnerships-lead.html",
+    page: "/job-hyphenate-private-equity-partnerships-lead",
     title: "Private Equity Partnerships Lead",
     company: "Hyphenate",
     logo: "logo-co-hyphenate.png",
@@ -4412,7 +4412,7 @@ const JOBS = [
   },
   {
     id: "pylon-lending-controller",
-    page: "job-pylon-lending-controller.html",
+    page: "/job-pylon-lending-controller",
     title: "Controller",
     company: "Pylon Lending",
     logo: "logo-co-pylon-lending.png",
@@ -4431,7 +4431,7 @@ const JOBS = [
   },
   {
     id: "happyrobot-strategic-finance-business-operations",
-    page: "job-happyrobot-strategic-finance-business-operations.html",
+    page: "/job-happyrobot-strategic-finance-business-operations",
     title: "Strategic Finance & Business Operations",
     company: "HappyRobot",
     logo: "logo-co-happyrobot.png",
@@ -4450,7 +4450,7 @@ const JOBS = [
   },
   {
     id: "hedgineer-forward-deployed-research-analyst",
-    page: "job-hedgineer-forward-deployed-research-analyst.html",
+    page: "/job-hedgineer-forward-deployed-research-analyst",
     title: "Forward Deployed Research Analyst",
     company: "Hedgineer Technologies",
     logo: "logo-co-hedgineer.png",
@@ -4469,7 +4469,7 @@ const JOBS = [
   },
   {
     id: "basis-controller",
-    page: "job-basis-controller.html",
+    page: "/job-basis-controller",
     title: "Controller",
     company: "Basis",
     logo: "logo-co-basis.png",
@@ -4488,7 +4488,7 @@ const JOBS = [
   },
   {
     id: "the-village-project-acquisitions-development",
-    page: "job-the-village-project-acquisitions-development.html",
+    page: "/job-the-village-project-acquisitions-development",
     title: "Acquisitions & Development",
     company: "The Village Project",
     logo: "logo-co-the-village-project.png",
@@ -4507,7 +4507,7 @@ const JOBS = [
   },
   {
     id: "patterniq-senior-data-ml-engineer",
-    page: "job-patterniq-senior-data-ml-engineer.html",
+    page: "/job-patterniq-senior-data-ml-engineer",
     title: "Senior Data & Machine Learning Engineer",
     company: "PatternIQ",
     logo: "logo-co-patterniq.png",
@@ -4539,7 +4539,7 @@ const JOBS = [
   },
   {
     id: "orderful-senior-staff-data-engineer",
-    page: "job-orderful-senior-staff-data-engineer.html",
+    page: "/job-orderful-senior-staff-data-engineer",
     title: "Sr/Staff Data Engineer",
     company: "Orderful",
     logo: "logo-co-orderful.png",
@@ -4570,7 +4570,7 @@ const JOBS = [
   },
   {
     id: "petra-security-quantitative-researcher",
-    page: "job-petra-security-quantitative-researcher.html",
+    page: "/job-petra-security-quantitative-researcher",
     title: "Quantitative Researcher",
     company: "Petra Security",
     logo: "logo-co-petra-security.png",
@@ -4600,7 +4600,7 @@ const JOBS = [
   },
   {
     id: "apartment-list-senior-data-engineer-ii",
-    page: "job-apartment-list-senior-data-engineer-ii.html",
+    page: "/job-apartment-list-senior-data-engineer-ii",
     title: "Senior Data Engineer II",
     company: "Apartment List",
     logo: "logo-co-apartment-list.png",
@@ -4630,7 +4630,7 @@ const JOBS = [
   },
   {
     id: "sparrow-partner-data-analyst",
-    page: "job-sparrow-partner-data-analyst.html",
+    page: "/job-sparrow-partner-data-analyst",
     title: "Partner Data Analyst",
     company: "Sparrow",
     logo: "logo-co-sparrow.png",
@@ -4661,7 +4661,7 @@ const JOBS = [
   },
   {
     id: "systemzero-senior-data-engineer",
-    page: "job-systemzero-senior-data-engineer.html",
+    page: "/job-systemzero-senior-data-engineer",
     title: "Senior Data Engineer (AI & Data Products)",
     company: "systemzero",
     logo: "logo-co-systemzero.png",
@@ -4691,7 +4691,7 @@ const JOBS = [
   },
   {
     id: "palantir-forward-deployed-software-engineer-us-government",
-    page: "job-palantir-forward-deployed-software-engineer-us-government.html",
+    page: "/job-palantir-forward-deployed-software-engineer-us-government",
     title: "Forward Deployed Software Engineer, US Government",
     company: "Palantir",
     logo: "logo-co-palantir.png",
@@ -4720,7 +4720,7 @@ const JOBS = [
   },
   {
     id: "palantir-senior-software-engineer-autonomous-systems",
-    page: "job-palantir-senior-software-engineer-autonomous-systems.html",
+    page: "/job-palantir-senior-software-engineer-autonomous-systems",
     title: "Senior Software Engineer, Autonomous Systems",
     company: "Palantir",
     logo: "logo-co-palantir.png",
@@ -4750,7 +4750,7 @@ const JOBS = [
   },
   {
     id: "palantir-forward-deployed-software-engineer-edge-autonomous-systems",
-    page: "job-palantir-forward-deployed-software-engineer-edge-autonomous-systems.html",
+    page: "/job-palantir-forward-deployed-software-engineer-edge-autonomous-systems",
     title: "Forward Deployed Software Engineer, Edge Autonomous Systems",
     company: "Palantir",
     logo: "logo-co-palantir.png",
@@ -4780,7 +4780,7 @@ const JOBS = [
   },
   {
     id: "palantir-front-end-engineer-defense",
-    page: "job-palantir-front-end-engineer-defense.html",
+    page: "/job-palantir-front-end-engineer-defense",
     title: "Front-End Engineer, Defense",
     company: "Palantir",
     logo: "logo-co-palantir.png",
@@ -4809,7 +4809,7 @@ const JOBS = [
   },
   {
     id: "palantir-forward-deployed-infrastructure-engineer-uk-government",
-    page: "job-palantir-forward-deployed-infrastructure-engineer-uk-government.html",
+    page: "/job-palantir-forward-deployed-infrastructure-engineer-uk-government",
     title: "Forward Deployed Infrastructure Engineer, UK Government",
     company: "Palantir",
     logo: "logo-co-palantir.png",
@@ -4839,7 +4839,7 @@ const JOBS = [
   },
   {
     id: "palantir-forward-deployed-infrastructure-engineer-us-government",
-    page: "job-palantir-forward-deployed-infrastructure-engineer-us-government.html",
+    page: "/job-palantir-forward-deployed-infrastructure-engineer-us-government",
     title: "Forward Deployed Infrastructure Engineer, US Government",
     company: "Palantir",
     logo: "logo-co-palantir.png",
@@ -4870,7 +4870,7 @@ const JOBS = [
   // ================= Paraform roles – batch 3 (GTM, 26 Oct 2026) =================
   {
     id: "ancep-founding-gtm",
-    page: "job-ancep-founding-gtm.html",
+    page: "/job-ancep-founding-gtm",
     title: "Founding GTM",
     company: "Ancep",
     industry: "AI for Commercial Insurance",
@@ -4897,7 +4897,7 @@ const JOBS = [
   },
   {
     id: "fireworks-ai-enterprise-account-executive",
-    page: "job-fireworks-ai-enterprise-account-executive.html",
+    page: "/job-fireworks-ai-enterprise-account-executive",
     title: "Enterprise Account Executive",
     company: "Fireworks AI",
     industry: "Generative AI Infrastructure",
@@ -4925,7 +4925,7 @@ const JOBS = [
   },
   {
     id: "elise-ai-senior-enterprise-sales-manager",
-    page: "job-elise-ai-senior-enterprise-sales-manager.html",
+    page: "/job-elise-ai-senior-enterprise-sales-manager",
     title: "Senior Enterprise Sales Manager, Housing",
     company: "EliseAI",
     industry: "Agentic AI for Housing & Healthcare",
@@ -4953,7 +4953,7 @@ const JOBS = [
   },
   {
     id: "candex-head-of-product-marketing",
-    page: "job-candex-head-of-product-marketing.html",
+    page: "/job-candex-head-of-product-marketing",
     title: "Head of Product Marketing",
     company: "Candex",
     industry: "B2B Fintech · Procurement",
@@ -4981,7 +4981,7 @@ const JOBS = [
   },
   {
     id: "pointr-senior-enterprise-account-executive",
-    page: "job-pointr-senior-enterprise-account-executive.html",
+    page: "/job-pointr-senior-enterprise-account-executive",
     title: "Sr. Enterprise Account Executive",
     company: "Pointr",
     industry: "Indoor Location Technology · Healthcare",
@@ -5009,7 +5009,7 @@ const JOBS = [
   },
   {
     id: "govdash-account-executive",
-    page: "job-govdash-account-executive.html",
+    page: "/job-govdash-account-executive",
     title: "Account Executive",
     company: "GovDash",
     industry: "AI for Government Contracting",
@@ -5037,7 +5037,7 @@ const JOBS = [
   },
   {
     id: "timescapes-account-executive",
-    page: "job-timescapes-account-executive.html",
+    page: "/job-timescapes-account-executive",
     title: "Account Executive",
     company: "Timescapes",
     industry: "Construction Tech",
@@ -5065,7 +5065,7 @@ const JOBS = [
   },
   {
     id: "garage-account-executive",
-    page: "job-garage-account-executive.html",
+    page: "/job-garage-account-executive",
     title: "Account Executive",
     company: "Garage",
     industry: "AI Marketplace · Y Combinator",
@@ -5093,7 +5093,7 @@ const JOBS = [
   },
   {
     id: "first-resonance-senior-account-executive",
-    page: "job-first-resonance-senior-account-executive.html",
+    page: "/job-first-resonance-senior-account-executive",
     title: "Senior Account Executive",
     company: "First Resonance",
     industry: "Manufacturing Software · Factory OS",
@@ -5122,7 +5122,7 @@ const JOBS = [
   // ================= Paraform roles – batch 2 (AI/ML, 26 Oct 2026) =================
   {
     id: "ifs-senior-applied-ai-engineer",
-    page: "job-ifs-senior-applied-ai-engineer.html",
+    page: "/job-ifs-senior-applied-ai-engineer",
     title: "Senior Applied AI Engineer",
     company: "IFS",
     industry: "Industrial AI · Enterprise Software",
@@ -5151,7 +5151,7 @@ const JOBS = [
   },
   {
     id: "dwelly-ai-applied-engineer",
-    page: "job-dwelly-ai-applied-engineer.html",
+    page: "/job-dwelly-ai-applied-engineer",
     title: "AI Applied Engineer",
     company: "Dwelly",
     industry: "PropTech · AI-First Property Management",
@@ -5180,7 +5180,7 @@ const JOBS = [
   },
   {
     id: "altas-ai-engineer",
-    page: "job-altas-ai-engineer.html",
+    page: "/job-altas-ai-engineer",
     title: "AI Engineer",
     company: "Altas Partners",
     industry: "Private Equity · Applied AI",
@@ -5209,7 +5209,7 @@ const JOBS = [
   },
   {
     id: "protege-forward-deployed-ml-engineer",
-    page: "job-protege-forward-deployed-ml-engineer.html",
+    page: "/job-protege-forward-deployed-ml-engineer",
     title: "Forward Deployed ML Engineer",
     company: "Protege",
     industry: "AI Training Data Infrastructure",
@@ -5239,7 +5239,7 @@ const JOBS = [
   // ================= Paraform roles – batch 1 =================
   {
     id: "blacksmith-staff-product-engineer",
-    page: "job-blacksmith-staff-product-engineer.html",
+    page: "/job-blacksmith-staff-product-engineer",
     title: "Staff Product Engineer",
     company: "Blacksmith",
     industry: "Developer Tools · AI-Native CI Infrastructure",
@@ -5268,7 +5268,7 @@ const JOBS = [
   },
   {
     id: "castelion-tooling-engineer",
-    page: "job-castelion-tooling-engineer.html",
+    page: "/job-castelion-tooling-engineer",
     title: "Tooling Engineer",
     company: "Castelion",
     industry: "Aerospace & Defense Manufacturing",
@@ -5296,7 +5296,7 @@ const JOBS = [
   },
   {
     id: "retell-ai-full-stack-software-engineer",
-    page: "job-retell-ai-full-stack-software-engineer.html",
+    page: "/job-retell-ai-full-stack-software-engineer",
     title: "Full-Stack Software Engineer",
     company: "Retell AI",
     industry: "Voice AI · Y Combinator",
@@ -5323,7 +5323,7 @@ const JOBS = [
   },
   {
     id: "apollo-senior-software-engineer",
-    page: "job-apollo-senior-software-engineer.html",
+    page: "/job-apollo-senior-software-engineer",
     title: "Senior Software Engineer",
     company: "Apollo.io",
     industry: "AI-Powered Go-to-Market Platform",
@@ -5350,7 +5350,7 @@ const JOBS = [
   },
   {
     id: "genesis-computing-head-of-marketing",
-    page: "job-genesis-computing-head-of-marketing.html",
+    page: "/job-genesis-computing-head-of-marketing",
     title: "Head of Marketing",
     company: "Genesis Computing",
     industry: "Enterprise AI Data Agents",
@@ -5379,7 +5379,7 @@ const JOBS = [
   },
   {
     id: "workos-solutions-engineer",
-    page: "job-workos-solutions-engineer.html",
+    page: "/job-workos-solutions-engineer",
     title: "Solutions Engineer",
     company: "WorkOS",
     industry: "Developer Tools · Identity & Auth",
@@ -5406,7 +5406,7 @@ const JOBS = [
   },
   {
     id: "rippling-product-design-lead-design-systems",
-    page: "job-rippling-product-design-lead-design-systems.html",
+    page: "/job-rippling-product-design-lead-design-systems",
     title: "Product Design Lead, Design Systems",
     company: "Rippling",
     logo: "logo-co-rippling.png",
@@ -5435,7 +5435,7 @@ const JOBS = [
   },
   {
     id: "rippling-product-design-lead",
-    page: "job-rippling-product-design-lead.html",
+    page: "/job-rippling-product-design-lead",
     title: "Product Design Lead",
     company: "Rippling",
     logo: "logo-co-rippling.png",
@@ -5464,7 +5464,7 @@ const JOBS = [
   },
   {
     id: "airbnb-engineering-manager",
-    page: "job-airbnb-engineering-manager.html",
+    page: "/job-airbnb-engineering-manager",
     title: "Engineering Manager",
     company: "Airbnb",
     industry: "Travel & Marketplace Technology",
@@ -5492,7 +5492,7 @@ const JOBS = [
   },
   {
     id: "general-analysis-member-of-technical-staff-research",
-    page: "job-general-analysis-member-of-technical-staff-research.html",
+    page: "/job-general-analysis-member-of-technical-staff-research",
     title: "Member of Technical Staff – Research (AI Security)",
     company: "General Analysis",
     industry: "AI Safety & Security Research",
@@ -5519,7 +5519,7 @@ const JOBS = [
   },
   {
     id: "compound-law-senior-partner",
-    page: "job-compound-law-senior-partner.html",
+    page: "/job-compound-law-senior-partner",
     title: "Senior Partner",
     company: "Compound Law",
     logo: "logo-co-compound-law.png",
@@ -5549,7 +5549,7 @@ const JOBS = [
   },
   {
     id: "fonoa-solutions-engineer-london",
-    page: "job-fonoa-solutions-engineer-london.html",
+    page: "/job-fonoa-solutions-engineer-london",
     title: "Solutions Engineer",
     company: "Fonoa",
     industry: "Tax Technology · E-Invoicing",
@@ -5576,7 +5576,7 @@ const JOBS = [
   },
   {
     id: "distyl-ai-engineer-london",
-    page: "job-distyl-ai-engineer-london.html",
+    page: "/job-distyl-ai-engineer-london",
     title: "AI Engineer",
     company: "Distyl",
     industry: "Enterprise AI",
@@ -5603,7 +5603,7 @@ const JOBS = [
   },
   {
     id: "canadavisa-head-of-partnerships",
-    page: "job-canadavisa-head-of-partnerships.html",
+    page: "/job-canadavisa-head-of-partnerships",
     title: "Head of Partnerships",
     company: "CanadaVisa",
     logo: "logo-co-canadavisa.png",
@@ -5632,7 +5632,7 @@ const JOBS = [
   },
   {
     id: "plasmidsaurus-senior-it-engineer",
-    page: "job-plasmidsaurus-senior-it-engineer.html",
+    page: "/job-plasmidsaurus-senior-it-engineer",
     title: "Senior IT Engineer",
     company: "Plasmidsaurus",
     logo: "logo-co-plasmidsaurus.png",
@@ -5665,7 +5665,7 @@ const JOBS = [
   },
   {
     id: "plasmidsaurus-platform-engineer-devsecops",
-    page: "job-plasmidsaurus-platform-engineer-devsecops.html",
+    page: "/job-plasmidsaurus-platform-engineer-devsecops",
     title: "Platform Engineer (Lab Infrastructure / DevSecOps)",
     company: "Plasmidsaurus",
     logo: "logo-co-plasmidsaurus.png",
@@ -5698,7 +5698,7 @@ const JOBS = [
   },
   {
     id: "hercules-staff-software-engineer-infrastructure",
-    page: "job-hercules-staff-software-engineer-infrastructure.html",
+    page: "/job-hercules-staff-software-engineer-infrastructure",
     title: "Staff Software Engineer, Infrastructure",
     company: "Hercules",
     logo: "logo-co-hercules.png",
@@ -5731,7 +5731,7 @@ const JOBS = [
   },
   {
     id: "hercules-staff-software-engineer-product",
-    page: "job-hercules-staff-software-engineer-product.html",
+    page: "/job-hercules-staff-software-engineer-product",
     title: "Staff Software Engineer, Product",
     company: "Hercules",
     logo: "logo-co-hercules.png",
@@ -5764,7 +5764,7 @@ const JOBS = [
   },
   {
     id: "hercules-staff-software-engineer-billing-monetization",
-    page: "job-hercules-staff-software-engineer-billing-monetization.html",
+    page: "/job-hercules-staff-software-engineer-billing-monetization",
     title: "Staff Software Engineer, Billing & Monetization",
     company: "Hercules",
     logo: "logo-co-hercules.png",

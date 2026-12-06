@@ -15,12 +15,12 @@ TITLE = "Post a Job for Free – Reach Job Seekers Worldwide | U Hirable"
 DESC = "Post your job on U Hirable for free. No fees and no account. We review every post, it stays listed until you ask us to remove it, and candidates apply to you directly."
 head = f'''  <title>{TITLE}</title>
   <meta name="description" content="{DESC}">
-  <link rel="canonical" href="https://uhirable.com/post-a-job.html">
+  <link rel="canonical" href="https://uhirable.com/post-a-job">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="U Hirable">
   <meta property="og:title" content="Post a job for free on U Hirable">
   <meta property="og:description" content="{DESC}">
-  <meta property="og:url" content="https://uhirable.com/post-a-job.html">
+  <meta property="og:url" content="https://uhirable.com/post-a-job">
   <meta property="og:image" content="https://uhirable.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">'''
 a, n = re.subn(r'  <title>.*?</title>\s*<meta name="description"[^>]*>\s*<meta name="robots"[^>]*>', lambda m: head, a, count=1, flags=re.S)
@@ -80,12 +80,12 @@ write("post-a-job.html", a)
 
 # ---------- posted-job.html ----------
 j = read("job-traba-product-engineer.html")
-j, n = re.subn(r'<link rel="canonical"[^>]*>', '<link rel="canonical" href="https://uhirable.com/jobs.html">', j, count=1); assert n == 1
+j, n = re.subn(r'<link rel="canonical"[^>]*>', '<link rel="canonical" href="https://uhirable.com/jobs">', j, count=1); assert n == 1
 j, n = re.subn(r"<title>.*?</title>", "<title>Job | U Hirable</title>", j, count=1, flags=re.S); assert n == 1
 j, n = re.subn(r'<meta name="description"[^>]*>', '<meta name="description" content="A job posted on U Hirable.">\n  <meta name="robots" content="noindex, follow">', j, count=1); assert n == 1
 j = re.sub(r'<meta property="og:title"[^>]*>', '<meta property="og:title" content="Job on U Hirable">', j, count=1)
 j = re.sub(r'<meta property="og:description"[^>]*>', '<meta property="og:description" content="A job posted on U Hirable.">', j, count=1)
-j = re.sub(r'<meta property="og:url"[^>]*>', '<meta property="og:url" content="https://uhirable.com/jobs.html">', j, count=1)
+j = re.sub(r'<meta property="og:url"[^>]*>', '<meta property="og:url" content="https://uhirable.com/jobs">', j, count=1)
 j = re.sub(r'<meta property="og:image" content="[^"]*">', '<meta property="og:image" content="https://uhirable.com/og-image.png">', j, count=1)
 j, n = re.subn(r'\s*<script type="application/ld\+json" id="ld-schema">.*?</script>', '\n  <script type="application/ld+json" id="pj-ld">{}</script>', j, count=1, flags=re.S); assert n == 1
 j, n = re.subn(r'\s*<script type="application/ld\+json" id="ld-crumbs">.*?</script>', "", j, count=1, flags=re.S); assert n == 1

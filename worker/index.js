@@ -1,15 +1,17 @@
 // U Hirable: handles the addresses that match no file, plus the Open to Work page.
-// Every other real file (all .html pages, CSS, JS, images, data) is served by Cloudflare directly and never reaches this script.
+// Every other real file (pages, CSS, JS, images, data) is served by Cloudflare directly and never reaches this script.
+// Page addresses are clean: /jobs is served from /jobs (html_handling in wrangler.jsonc), and old .html
+// addresses get a permanent 301 to the clean one from _redirects (written by tools/clean_links.py).
 //
 // What it does:
-//   /                        -> the home page (index.html)
-//   /jobs/remote-jobs.html   -> permanent redirect to /remote-jobs.html (old links from uhirable.github.io/jobs/...)
+//   /                        -> the home page (/)
+//   /jobs/remote-jobs.html   -> permanent redirect to /remote-jobs (old links from uhirable.github.io/jobs/...)
 //   /jobs/                   -> permanent redirect to the home page (it was the old site's home)
-//   /cv-match, /jobs         -> permanent redirect to /cv-match.html, /jobs.html when that page exists
+//   /some-page.html          -> permanent redirect to /some-page when _redirects has no line for it
 //   /api/talent...           -> the Open to Work profiles (worker/talent.js)
-//   /open-to-work.html       -> the page, with the approved profile cards written into it
+//   /open-to-work       -> the page, with the approved profile cards written into it
 //   /api/jobpost...          -> free job posts sent by employers (worker/jobpost.js)
-//   /job-post-<id>.html      -> an approved job post's own page; /sitemap-jobs.xml lists them
+//   /job-post-<id>           -> an approved job post's own page (the old .html form redirects); /sitemap-jobs.xml lists them
 //   /api/lilo                -> Lilo's AI answers (worker/lilo.js)
 //   /api/site/...            -> visits, sources, clicks and time on the site, for the stats page (worker/sitestats.js)
 //   /mcp                     -> the U Hirable connector for AI apps such as ChatGPT and Claude (worker/lilo.js)
@@ -46,29 +48,26 @@ function moved(url, path) {
   return Response.redirect(target.toString(), 301);
 }
 
-// A path that ends in a file extension, such as ".html" or ".xml".
-const hasExtension = (path) => /\.[A-Za-z0-9]+$/.test(path);
-
 // Removed pages: returns the pages to try instead, best first, or null when the path is not one of them.
-const UK_HUB = "/uk-visa-sponsors.html";
-const UK_CARE = "/care-homes-with-visa-sponsorship-uk.html";
+const UK_HUB = "/uk-visa-sponsors";
+const UK_CARE = "/care-homes-with-visa-sponsorship-uk";
 const UK_REMOVED = new Set(["care-homes", "nhs-hospitals", "universities", "schools-colleges", "technology", "hotels", "restaurants",
   "pharmacies", "dental-practices", "law-firms", "accountants", "engineering", "construction", "sports-clubs"]);
 function removedPage(path) {
   // "Hire Talent" became the free "Post a Job" page.
-  if (path === "/employer.html") return ["/post-a-job.html"];
+  if (path === "/employer.html" || path === "/employer") return ["/post-a-job"];
   // Care home pages (the main one and one per city) are back since Dec 2026; this only catches a city page
   // that drops off in a monthly refresh, sending it to the guide that answers the same search.
-  if (/^\/uk-visa-sponsors-care-homes(-[a-z0-9-]+)?\.html$/.test(path)) return [UK_CARE, UK_HUB];
-  let m = path.match(/^\/uk-visa-sponsors-([a-z0-9-]+)\.html$/);
+  if (/^\/uk-visa-sponsors-care-homes(-[a-z0-9-]+)?(?:\.html)?$/.test(path)) return [UK_CARE, UK_HUB];
+  let m = path.match(/^\/uk-visa-sponsors-([a-z0-9-]+?)(?:\.html)?$/);
   if (m && UK_REMOVED.has(m[1])) return [UK_HUB];
-  if (/^\/netherlands-recognised-sponsors-[a-z0-9-]+\.html$/.test(path)) return ["/netherlands-recognised-sponsors.html"];
-  if (/^\/ireland-work-permit-companies-[a-z0-9-]+\.html$/.test(path)) return ["/ireland-work-permit-companies.html"];
-  if (/^\/denmark-fast-track-companies-[a-z0-9-]+\.html$/.test(path)) return ["/denmark-fast-track-certified-companies.html"];
+  if (/^\/netherlands-recognised-sponsors-[a-z0-9-]+(?:\.html)?$/.test(path)) return ["/netherlands-recognised-sponsors"];
+  if (/^\/ireland-work-permit-companies-[a-z0-9-]+(?:\.html)?$/.test(path)) return ["/ireland-work-permit-companies"];
+  if (/^\/denmark-fast-track-companies-[a-z0-9-]+(?:\.html)?$/.test(path)) return ["/denmark-fast-track-certified-companies"];
   // A US city, state or job page that drops off after a monthly refresh of the DOL data.
-  if (/^\/us-h1b-sponsors-[a-z0-9-]+\.html$/.test(path)) return ["/us-h1b-sponsors.html"];
+  if (/^\/us-h1b-sponsors-[a-z0-9-]+(?:\.html)?$/.test(path)) return ["/us-h1b-sponsors"];
   // A Canada page that drops off after a monthly refresh of the LMIA data.
-  if (/^\/canada-lmia-employers-[a-z0-9-]+\.html$/.test(path)) return ["/canada-lmia-employers.html"];
+  if (/^\/canada-lmia-employers-[a-z0-9-]+(?:\.html)?$/.test(path)) return ["/canada-lmia-employers"];
   return null;
 }
 
@@ -87,19 +86,19 @@ export default {
     const path = url.pathname;
 
     if (path === "/") {
-      return env.ASSETS.fetch(new Request(at(url, "/index.html"), request));
+      return env.ASSETS.fetch(new Request(at(url, "/"), request));
     }
 
     // The Open to Work page is the one real file that passes through here (see run_worker_first in wrangler.jsonc):
     // the approved profile cards are written into it so search engines can read them.
-    if (path === "/open-to-work.html") return talentPage(request, env);
+    if (path === "/open-to-work") return talentPage(request, env);
 
-    // The Events page for one country: /events/uk, /events/canada, /events/saudi-arabia (the old form events.html?country=UK still works).
+    // The Events page for one country: /events/uk, /events/canada, /events/saudi-arabia (the old form /events?country=UK still works).
     // It is the same page; the list opens on that country, and Canada and the UK get their own share image and title.
     const evPath = path.match(/^\/events\/([a-z0-9-]+)\/?$/i);
-    if (path === "/events.html" || evPath) {
+    if (path === "/events" || evPath) {
       const slug = (evPath ? evPath[1] : url.searchParams.get("country") || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-      const page = await env.ASSETS.fetch(evPath ? new Request(at(url, "/events.html")) : request);
+      const page = await env.ASSETS.fetch(evPath ? new Request(at(url, "/events")) : request);
       const share = EVENT_SHARE[slug];
       if (!share || page.status !== 200) return page;
       try {
@@ -161,7 +160,8 @@ export default {
     if (path === "/sitemap-jobs.xml") return jobPostSitemap(env);
     if (path === "/api/index-job-pages") { try { return await indexJobPagesApi(request, env); } catch (e) { return new Response(JSON.stringify({ error: "unavailable" }), { status: 503, headers: { "content-type": "application/json" } }); } }
     // An approved job post's page. A job that is not live (never approved, taken down, or older than 30 days) falls through to the 404 page.
-    const posted = path.match(/^\/job-post-([a-z0-9-]{3,90})(?:\.html)?$/); // works with or without .html
+    const posted = path.match(/^\/job-post-([a-z0-9-]{3,90})(\.html)?$/);
+    if (posted && posted[2]) return moved(url, "/job-post-" + posted[1]); // old address with .html
     if (posted) {
       const page = await jobPostPage(request, env, url, posted[1]).catch(() => null);
       if (page) return page;
@@ -175,13 +175,10 @@ export default {
     // Old links from when the whole site lived under /jobs/ (uhirable.github.io/jobs/...):
     // the same page now sits one level up.
     if (path.startsWith("/jobs/")) {
-      const rest = "/" + path.slice("/jobs/".length).replace(/^\/+/, "");
-      if (rest === "/" || rest === "/index.html") return moved(url, "/");
-      if (await exists(env, url, rest)) return moved(url, rest);
+      const rest = ("/" + path.slice("/jobs/".length).replace(/^\/+/, "")).replace(/(^|\/)index\.html$/, "/").replace(/\.html$/, "");
+      if (rest === "/") return moved(url, "/");
       const short = rest.replace(/\/+$/, "");
-      if (short && !hasExtension(short) && (await exists(env, url, short + ".html"))) {
-        return moved(url, short + ".html");
-      }
+      if (await exists(env, url, short)) return moved(url, short);
     }
 
     // Pages that were removed in November 2026 (lists grouped by words in company names, which is not
@@ -194,13 +191,13 @@ export default {
       }
     }
 
-    // Addresses typed without ".html" (GitHub Pages used to accept them).
-    const bare = path.replace(/\/+$/, "");
-    if (bare && !hasExtension(bare) && (await exists(env, url, bare + ".html"))) {
-      return moved(url, bare + ".html");
+    // An old .html address that _redirects has no line for: send it to the clean address when that page exists.
+    if (/\.html$/.test(path)) {
+      const clean = path.replace(/\/index\.html$/, "/").replace(/\.html$/, "");
+      if (clean === "/" || (await exists(env, url, clean))) return moved(url, clean);
     }
 
-    const page = await env.ASSETS.fetch(new Request(at(url, "/404.html")));
+    const page = await env.ASSETS.fetch(new Request(at(url, "/404")));
     if (page.status !== 200) return new Response("Not found", { status: 404 });
     return new Response(request.method === "HEAD" ? null : page.body, { status: 404, headers: page.headers });
   },

@@ -179,7 +179,7 @@
   ["dragleave", "drop"].forEach((ev) => drop.addEventListener(ev, (e) => { e.preventDefault(); drop.classList.remove("over"); }));
   drop.addEventListener("drop", (e) => loadFile(e.dataTransfer.files[0]));
   async function jobFromLink(u) {
-    const m = u.match(/job-([a-z0-9-]+)\.html/); if (!m) return null;
+    const m = u.match(/job-([a-z0-9-]+?)(?:\.html)?(?:$|[?#])/); if (!m) return null;
     if (!window.JOBS) { const r = await fetch("jobs.js?v=42").then((x) => x.text()); window.JOBS = new Function(r + ";return JOBS;")(); }
     const j = window.JOBS.find((x) => x.id === m[1]); if (!j) return null;
     return [j.title, j.company, j.brief, j.overview, ...(j.requirements || []), ...(j.responsibilities || []), j.compensation].filter(Boolean).join("\n");
@@ -252,7 +252,7 @@
     x.fillStyle = "#fff"; x.font = "700 26px Plus Jakarta Sans, Arial, sans-serif"; x.fillText("uhirable.com/cv-match", W / 2, 975);
     x.font = "800 24px Plus Jakarta Sans, Arial, sans-serif"; x.fillStyle = "rgba(255,255,255,.7)"; x.fillText("U HIRABLE", W / 2, 1030);
     const blob = await new Promise((r) => cv2.toBlob(r, "image/png")); const file = new File([blob], "my-cv-match-score.png", { type: "image/png" });
-    const text = `My CV scored ${lastResult.pct}% against the job I'm applying to. Free check, no sign-up: https://uhirable.com/cv-match.html`;
+    const text = `My CV scored ${lastResult.pct}% against the job I'm applying to. Free check, no sign-up: https://uhirable.com/cv-match`;
     if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], text, title: "My CV match score" }); return; } catch (e) { if (e.name === "AbortError") return; } }
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "my-cv-match-score.png"; a.click();
     const li = $("#cm-share-li"); if (li) { li.hidden = false; li.href = "https://www.linkedin.com/feed/?shareActive=true&text=" + encodeURIComponent(text); }

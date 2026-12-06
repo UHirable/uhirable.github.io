@@ -25,7 +25,7 @@
     <form class="cvj-form" id="cvj-form"><label>Job title<input type="search" id="cvj-q" placeholder="e.g. Accountant, Nurse, Developer" autocomplete="off"></label><label>Country<select id="cvj-cc">${COUNTRIES.map(([c, n]) => `<option value="${c}"${c === cc ? " selected" : ""}>${n}</option>`).join("")}</select></label><button type="submit" class="btn btn-primary">Search jobs</button></form>
     <p class="js-bar" id="cvj-status">Loading live jobs…</p>
     <div class="jobs-list" id="cvj-list"></div>
-    <div class="cvj-all"><a class="btn btn-soft" id="cvj-all" href="jobs.html">See all jobs →</a></div>`;
+    <div class="cvj-all"><a class="btn btn-soft" id="cvj-all" href="/jobs">See all jobs →</a></div>`;
   const $ = (s) => box.querySelector(s);
   const qEl = $("#cvj-q"), ccEl = $("#cvj-cc"), status = $("#cvj-status"), list = $("#cvj-list"), all = $("#cvj-all");
   // Pre-fill the job title from the CV builder form when there is one
@@ -55,7 +55,7 @@
     if (JOOBLE && auto && !D.cc && !res.jobs.length && cc !== "us") { cc = "us"; ccEl.value = "us"; res = await fetchJobs("us", kw); if (my !== seq) return; }
     const jobs = res.jobs.slice(0, SHOW);
     list.innerHTML = jobs.map(card).join("");
-    const link = "jobs.html?country=" + encodeURIComponent(NAME[cc]) + (kw ? "&q=" + encodeURIComponent(kw) : "");
+    const link = "/jobs?country=" + encodeURIComponent(NAME[cc]) + (kw ? "&q=" + encodeURIComponent(kw) : "");
     all.href = link;
     if (jobs.length) {
       const n = Math.max(res.total, res.jobs.length);

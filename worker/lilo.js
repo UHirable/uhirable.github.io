@@ -41,7 +41,7 @@ function offers(text, skip) {
   for (const p of parts) {
     const name = p.slice(0, p.indexOf('"'));
     const get = (k) => { const m = p.match(new RegExp("\\b" + k + ':\\s*"((?:[^"\\\\]|\\\\.)*)"')); return m ? m[1].replace(/\\"/g, '"') : ""; };
-    const o = { name, what: get("tag"), about: get("tagline"), offer: get("deal"), details: get("perk"), link: /^mailto:/i.test(get("link")) ? SITE + "partners.html" : get("link") };
+    const o = { name, what: get("tag"), about: get("tagline"), offer: get("deal"), details: get("perk"), link: /^mailto:/i.test(get("link")) ? SITE + "partners" : get("link") };
     if (o.link && !(skip || []).includes(name)) out.push(o);
   }
   return out;
@@ -94,7 +94,7 @@ async function employerJobs(env, url, ctx) {
     const j = await r.json();
     return (j.jobs || []).map((x) => ({
       title: x.title, company: x.company, country: x.country, city: x.city || "", workplace: x.workplace, type: x.type,
-      salary: x.salary || "", url: SITE + "job-post-" + x.id + ".html",
+      salary: x.salary || "", url: SITE + "job-post-" + x.id,
     }));
   } catch (e) { return []; }
 }
@@ -125,63 +125,63 @@ export function jobSearchLink(text) {
     const used = new Set(Object.keys(JOB_COUNTRIES).filter((k) => JOB_COUNTRIES[k] === country).join(" ").split(" "));
     field = (t.match(/[a-z][a-z+#.]{1,}/g) || []).filter((w) => !JOB_SKIP.has(w) && !used.has(w)).slice(0, 3).join(" ");
   }
-  return { country, field, url: SITE + "jobs.html?country=" + encodeURIComponent(country) + (field ? "&q=" + encodeURIComponent(field) : "") };
+  return { country, field, url: SITE + "jobs?country=" + encodeURIComponent(country) + (field ? "&q=" + encodeURIComponent(field) : "") };
 }
 
 // ---------- Lilo ----------
 
 const PAGES = [
-  ["Search Jobs (live jobs by country)", "jobs.html"],
-  ["Remote Jobs", "remote-jobs.html"],
-  ["Jobs posted directly by employers", "direct-from-employers.html"],
-  ["Jobs on company careers pages: open roles at well-known companies (for example Stripe, Spotify, Monzo, Datadog), refreshed every day; you apply on the company's own site", "company-jobs.html"],
-  ["Visa sponsorship jobs", "visa-sponsorship-jobs.html"],
-  ["UK visa sponsor companies", "uk-visa-sponsors.html"],
-  ["VanHack: tech jobs abroad and Move to Canada (keep your remote job, relocate to Canada)", "vanhack.html"],
-  ["New UK visa sponsors this month (companies newly licensed)", "uk-visa-sponsors-new.html"],
-  ["Canada LMIA employers", "canada-lmia-employers.html"],
-  ["Fresher jobs in India (The free NCS portal, the PM Internship Scheme, and live jobs)", "fresher-jobs-india.html"],
-  ["Apprenticeships in India (NAPS and NATS, how the stipend is paid, and live openings)", "apprenticeships-india.html"],
-  ["Jobs after NYSC in Nigeria (The certificate employers must ask for, exemptions, and live jobs)", "jobs-after-nysc-nigeria.html"],
-  ["Nigeria Jubilee Fellows Programme (12 month paid placements for recent graduates, and live jobs)", "nigeria-jubilee-fellows-programme.html"],
-  ["Jobs for international students in Germany (140 full days or 280 half days a year, and live student jobs)", "jobs-for-international-students-germany.html"],
-  ["Jobs after graduation in Germany (Up to 18 months to look for work, when to apply, and live jobs)", "jobs-after-graduation-germany.html"],
-  ["Jobs for international students in Spain (Up to 30 hours a week, who is authorised automatically, and live jobs)", "jobs-for-international-students-spain.html"],
-  ["Jobs after graduation in Spain (24 months to look for work, who can apply, and live jobs)", "jobs-after-graduation-spain.html"],
-  ["Jobs for international students in the USA (F-1 work rules: on-campus hours, CPT and OPT, and live internships)", "jobs-for-international-students-usa.html"],
-  ["OPT jobs in the USA (The 12 months, filing deadlines, the 90 day rule, and live jobs)", "opt-jobs-usa.html"],
-  ["Learnerships in South Africa (How they work, why you never pay, and live openings)", "learnerships-south-africa.html"],
-  ["Graduate and first jobs in South Africa (SAYouth.mobi, ESSA and YES, how to avoid scams, and live jobs)", "graduate-jobs-south-africa.html"],
-  ["Looking for a job in the UAE on a visit visa (The 60 to 120 day jobseeker visa, what is not allowed, and live jobs)", "uae-jobseeker-visa-jobs.html"],
-  ["Fresh graduate jobs in the UAE (The work permit, who pays, the 6 month probation limit, and live jobs)", "fresh-graduate-jobs-uae.html"],
-  ["Jobs with visa sponsorship in the UAE (Live adverts that say the employer sponsors the visa; the employer pays for the visa and recruitment fees are illegal)", "uae-visa-sponsorship-jobs.html"],
-  ["Cost of living in Canada for newcomers: official average rent, transit pass and minimum wage in Toronto, Vancouver, Calgary and Montreal, side by side", "cost-of-living-canada-newcomers.html"],
-  ["Cost of living in Toronto for newcomers (pages also exist for vancouver, calgary and montreal: cost-of-living-{city}-newcomers.html)", "cost-of-living-toronto-newcomers.html"],
-  ["Licensed immigration consultants for every country U Hirable covers (Canada, UK, Australia, New Zealand, USA, Germany, Ireland), with a filter by country: book a 1:1 session and pay the consultant directly on their own booking page", "immigration-experts.html"],
-  ["Immigration lawyers for Germany (Rechtsanwalt), each checked on the official German lawyer directory", "immigration-lawyers-germany.html"],
-  ["Immigration solicitors for Ireland, each checked on the Law Society of Ireland register", "immigration-solicitors-ireland.html"],
-  ["Licensed immigration consultants by country, with the official register to check them (Canada RCIC, UK IAA/OISC, Australia MARA, New Zealand IAA, US attorneys): pages follow immigration-consultants-{country}.html, for example Canada", "immigration-consultants-canada.html"],
-  ["Join U Hirable as a licensed immigration consultant: one form (licence, price per session, Cal.com or Calendly booking link, languages), licence checked on the official register, first month free, clients book and pay the consultant directly", "experts.html"],
-  ["For licensed immigration consultants (RCIC, MARA, OISC/IAA, US attorneys): get a verified profile and clients on U Hirable, no commission, first month free", "get-immigration-clients.html"],
-  ["Jobs for international students in the UK (Hours you can work in term time and holidays, and live part-time jobs)", "jobs-for-international-students-uk.html"],
-  ["Graduate visa jobs in the UK (18 months from 2027, what you can work as, and finding a sponsor in time)", "graduate-visa-jobs-uk.html"],
-  ["Jobs for international students in Canada (The 24 hours a week rule, scheduled breaks, the SIN, and live part-time jobs)", "jobs-for-international-students-canada.html"],
-  ["PGWP jobs in Canada (The 180 day deadline, language levels, how long it lasts, and live jobs)", "pgwp-jobs-canada.html"],
-  ["Jobs for international students in Australia (48 hours a fortnight, how a fortnight is counted, and live casual jobs)", "jobs-for-international-students-australia.html"],
-  ["Working holiday visa jobs in Australia (The 6 months with one employer rule, its exemptions, and live jobs)", "working-holiday-visa-jobs-australia.html"],
-  ["Walk-in interviews", "walk-in-interviews.html"],
-  ["Job fairs and hiring events", "events.html"],
-  ["Job sites by country", "job-sites.html"],
-  ["Free CV templates", "cv-templates.html"],
-  ["CV Builder", "cv-builder.html"],
-  ["CV Match (compare your CV with open jobs)", "cv-match.html"],
-  ["CV Tools", "cv-tools.html"],
-  ["Career Boost (tools and offers for job seekers)", "career-boost.html"],
-  ["Get paid to train AI (Mercor, Terac and micro1 for professionals with experience in a field; Clickworker for small paid tasks from a phone or computer: surveys, voice recordings, photos, web research, app testing)", "get-paid-to-train-ai.html"],
-  ["Open to Work (add your profile so employers can find you)", "open-to-work.html"],
-  ["Post a Job for free (employers)", "post-a-job.html"],
-  ["Hiring Partners (tools and offers for companies)", "partners.html"],
-  ["Contact", "contact.html"],
+  ["Search Jobs (live jobs by country)", "/jobs"],
+  ["Remote Jobs", "/remote-jobs"],
+  ["Jobs posted directly by employers", "/direct-from-employers"],
+  ["Jobs on company careers pages: open roles at well-known companies (for example Stripe, Spotify, Monzo, Datadog), refreshed every day; you apply on the company's own site", "/company-jobs"],
+  ["Visa sponsorship jobs", "/visa-sponsorship-jobs"],
+  ["UK visa sponsor companies", "/uk-visa-sponsors"],
+  ["VanHack: tech jobs abroad and Move to Canada (keep your remote job, relocate to Canada)", "/vanhack"],
+  ["New UK visa sponsors this month (companies newly licensed)", "/uk-visa-sponsors-new"],
+  ["Canada LMIA employers", "/canada-lmia-employers"],
+  ["Fresher jobs in India (The free NCS portal, the PM Internship Scheme, and live jobs)", "/fresher-jobs-india"],
+  ["Apprenticeships in India (NAPS and NATS, how the stipend is paid, and live openings)", "/apprenticeships-india"],
+  ["Jobs after NYSC in Nigeria (The certificate employers must ask for, exemptions, and live jobs)", "/jobs-after-nysc-nigeria"],
+  ["Nigeria Jubilee Fellows Programme (12 month paid placements for recent graduates, and live jobs)", "/nigeria-jubilee-fellows-programme"],
+  ["Jobs for international students in Germany (140 full days or 280 half days a year, and live student jobs)", "/jobs-for-international-students-germany"],
+  ["Jobs after graduation in Germany (Up to 18 months to look for work, when to apply, and live jobs)", "/jobs-after-graduation-germany"],
+  ["Jobs for international students in Spain (Up to 30 hours a week, who is authorised automatically, and live jobs)", "/jobs-for-international-students-spain"],
+  ["Jobs after graduation in Spain (24 months to look for work, who can apply, and live jobs)", "/jobs-after-graduation-spain"],
+  ["Jobs for international students in the USA (F-1 work rules: on-campus hours, CPT and OPT, and live internships)", "/jobs-for-international-students-usa"],
+  ["OPT jobs in the USA (The 12 months, filing deadlines, the 90 day rule, and live jobs)", "/opt-jobs-usa"],
+  ["Learnerships in South Africa (How they work, why you never pay, and live openings)", "/learnerships-south-africa"],
+  ["Graduate and first jobs in South Africa (SAYouth.mobi, ESSA and YES, how to avoid scams, and live jobs)", "/graduate-jobs-south-africa"],
+  ["Looking for a job in the UAE on a visit visa (The 60 to 120 day jobseeker visa, what is not allowed, and live jobs)", "/uae-jobseeker-visa-jobs"],
+  ["Fresh graduate jobs in the UAE (The work permit, who pays, the 6 month probation limit, and live jobs)", "/fresh-graduate-jobs-uae"],
+  ["Jobs with visa sponsorship in the UAE (Live adverts that say the employer sponsors the visa; the employer pays for the visa and recruitment fees are illegal)", "/uae-visa-sponsorship-jobs"],
+  ["Cost of living in Canada for newcomers: official average rent, transit pass and minimum wage in Toronto, Vancouver, Calgary and Montreal, side by side", "/cost-of-living-canada-newcomers"],
+  ["Cost of living in Toronto for newcomers (pages also exist for vancouver, calgary and montreal: cost-of-living-{city}-newcomers)", "/cost-of-living-toronto-newcomers"],
+  ["Licensed immigration consultants for every country U Hirable covers (Canada, UK, Australia, New Zealand, USA, Germany, Ireland), with a filter by country: book a 1:1 session and pay the consultant directly on their own booking page", "/immigration-experts"],
+  ["Immigration lawyers for Germany (Rechtsanwalt), each checked on the official German lawyer directory", "/immigration-lawyers-germany"],
+  ["Immigration solicitors for Ireland, each checked on the Law Society of Ireland register", "/immigration-solicitors-ireland"],
+  ["Licensed immigration consultants by country, with the official register to check them (Canada RCIC, UK IAA/OISC, Australia MARA, New Zealand IAA, US attorneys): pages follow immigration-consultants-{country}, for example Canada", "/immigration-consultants-canada"],
+  ["Join U Hirable as a licensed immigration consultant: one form (licence, price per session, Cal.com or Calendly booking link, languages), licence checked on the official register, first month free, clients book and pay the consultant directly", "/experts"],
+  ["For licensed immigration consultants (RCIC, MARA, OISC/IAA, US attorneys): get a verified profile and clients on U Hirable, no commission, first month free", "/get-immigration-clients"],
+  ["Jobs for international students in the UK (Hours you can work in term time and holidays, and live part-time jobs)", "/jobs-for-international-students-uk"],
+  ["Graduate visa jobs in the UK (18 months from 2027, what you can work as, and finding a sponsor in time)", "/graduate-visa-jobs-uk"],
+  ["Jobs for international students in Canada (The 24 hours a week rule, scheduled breaks, the SIN, and live part-time jobs)", "/jobs-for-international-students-canada"],
+  ["PGWP jobs in Canada (The 180 day deadline, language levels, how long it lasts, and live jobs)", "/pgwp-jobs-canada"],
+  ["Jobs for international students in Australia (48 hours a fortnight, how a fortnight is counted, and live casual jobs)", "/jobs-for-international-students-australia"],
+  ["Working holiday visa jobs in Australia (The 6 months with one employer rule, its exemptions, and live jobs)", "/working-holiday-visa-jobs-australia"],
+  ["Walk-in interviews", "/walk-in-interviews"],
+  ["Job fairs and hiring events", "/events"],
+  ["Job sites by country", "/job-sites"],
+  ["Free CV templates", "/cv-templates"],
+  ["CV Builder", "/cv-builder"],
+  ["CV Match (compare your CV with open jobs)", "/cv-match"],
+  ["CV Tools", "/cv-tools"],
+  ["Career Boost (tools and offers for job seekers)", "/career-boost"],
+  ["Get paid to train AI (Mercor, Terac and micro1 for professionals with experience in a field; Clickworker for small paid tasks from a phone or computer: surveys, voice recordings, photos, web research, app testing)", "/get-paid-to-train-ai"],
+  ["Open to Work (add your profile so employers can find you)", "/open-to-work"],
+  ["Post a Job for free (employers)", "/post-a-job"],
+  ["Hiring Partners (tools and offers for companies)", "/partners"],
+  ["Contact", "/contact"],
 ];
 
 function systemPrompt(d, found, jobs, live) {
@@ -198,7 +198,7 @@ function systemPrompt(d, found, jobs, live) {
     live ? `LIVE JOB SEARCH FOR THIS REQUEST (give this link first when they ask for jobs${live.field ? " in this field" : ""} in ${live.country}; do not send them to job sites instead): ${live.url}` : "",
     "",
     "MAIN PAGES:",
-    ...PAGES.map(([t, u]) => `- ${t}: ${SITE}${u}`),
+    ...PAGES.map(([t, u]) => `- ${t}: ${full(u)}`),
     `- WhatsApp channel: ${WHATSAPP}`,
     "",
     "OFFERS FOR JOB SEEKERS (suggest one only when it fits what they asked):",
@@ -250,7 +250,7 @@ export async function liloApi(request, env, url, ctx) {
   const found = search(d.index, last.content, null, 8);
   const jobs = await employerJobs(env, url, ctx);
   const live = jobSearchLink(last.content);
-  const allowed = new Set([WHATSAPP, SITE, SITE.slice(0, -1), ...PAGES.map(([, u]) => SITE + u),
+  const allowed = new Set([WHATSAPP, SITE, SITE.slice(0, -1), ...PAGES.map(([, u]) => full(u)),
     ...d.seekers.map((o) => o.link), ...d.companies.map((o) => o.link), ...found.map((f) => f.url), ...jobs.map((j) => j.url)]);
   if (live) allowed.add(live.url);
   const messages = [{ role: "system", content: systemPrompt(d, found, jobs, live) }, ...msgs];
@@ -343,23 +343,23 @@ async function callTool(name, args, env, url, ctx) {
   const a = args || {};
   if (name === "search_uhirable") {
     const r = search(d.index, a.query, a.type ? [a.type] : null, 10);
-    return r.length ? r : { message: "Nothing matched. Browse all jobs at " + SITE + "jobs.html" };
+    return r.length ? r : { message: "Nothing matched. Browse all jobs at " + SITE + "jobs" };
   }
   if (name === "list_job_fairs") {
     const p = String(a.place || "").toLowerCase().trim();
     const ev = d.index.filter((e) => e.k === "Event" && (!p || ((e.t || "") + " " + (e.d || "")).toLowerCase().includes(p)))
       .slice(0, 40).map((e) => ({ name: e.t, details: e.d || "", url: full(e.u) }));
-    return ev.length ? { events: ev, all: SITE + "events.html" } : { message: "No events listed for that place.", all: SITE + "events.html" };
+    return ev.length ? { events: ev, all: SITE + "events" } : { message: "No events listed for that place.", all: SITE + "events" };
   }
   if (name === "list_employer_jobs") {
     const c = String(a.country || "").toLowerCase().trim();
     const jobs = (await employerJobs(env, url, ctx)).filter((j) => !c || (j.country || "").toLowerCase().includes(c));
-    return { jobs, all: SITE + "direct-from-employers.html", note: "Posted by employers. U Hirable is not a recruitment agency and does not handle applications. Never pay a fee to apply." };
+    return { jobs, all: SITE + "direct-from-employers", note: "Posted by employers. U Hirable is not a recruitment agency and does not handle applications. Never pay a fee to apply." };
   }
   if (name === "list_offers") {
     return a.audience === "companies"
-      ? { offers: d.companies, all: SITE + "partners.html" }
-      : { offers: d.seekers, all: SITE + "career-boost.html" };
+      ? { offers: d.companies, all: SITE + "partners" }
+      : { offers: d.seekers, all: SITE + "career-boost" };
   }
   return null;
 }

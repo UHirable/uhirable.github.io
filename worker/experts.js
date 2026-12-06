@@ -2,7 +2,7 @@
 // subscription to be listed; clients book and pay the consultant directly (on the consultant's own Cal.com or
 // Calendly page). U Hirable holds no money.
 //   kind "consultant" -> licensed immigration consultants (license checked on the official register). Since 5 Dec 2026
-//                        they sign up in ONE form (experts.html): name, email, country, licensing, licence number,
+//                        they sign up in ONE form (/experts): name, email, country, licensing, licence number,
 //                        price per session, booking link (Cal.com / Calendly) and languages. No second step.
 //   kind "local"      -> people living in the destination country. Closed to new sign-ups on 5 Dec 2026; the
 //                        rows already saved stay in the database and are not shown publicly.
@@ -11,7 +11,7 @@
 //   POST /api/experts         -> an expert sends the join form (checked by Turnstile); saved as "pending".
 //                                Someone living there also attaches a CV (PDF): it is emailed to the owner with the
 //                                notification and is never written to the database or kept anywhere on the site.
-//                                with "short": true only the few sign-up fields are needed (experts.html); the rest comes later
+//                                with "short": true only the few sign-up fields are needed (/experts); the rest comes later
 //   POST /api/experts/profile -> { id } tells what that expert still has to fill in; with the fields it saves them
 //                                (price, booking link, languages, years, bio, and the role for locals)
 //   POST /api/experts/status  -> { email } -> where the application stands; when approved, the subscribe link
@@ -41,7 +41,7 @@ const FOUNDING_SLOTS = 5;
 const PRICES = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } };
 const PLAN_KEYS = { consultant: { f: "pp_cons_f", r: "pp_cons_r" }, local: { f: "pp_local_f", r: "pp_local_r" } };
 const BODIES = ["CICC (Canada)", "OISC/IAA (UK)", "MARA (Australia)", "IAA (New Zealand)", "US attorney / DOJ accredited", "Rechtsanwalt (Germany)", "Solicitor (Ireland)", "Other official register"];
-// The only countries a consultant can sign up for, each with the licensing it accepts (same order as experts.html).
+// The only countries a consultant can sign up for, each with the licensing it accepts (same order as /experts).
 const LICENSING = { ca: ["CICC (Canada)"], gb: ["OISC/IAA (UK)"], au: ["MARA (Australia)"], nz: ["IAA (New Zealand)"],
   us: ["US attorney / DOJ accredited"], de: ["Rechtsanwalt (Germany)"], ie: ["Solicitor (Ireland)"] };
 const CNAME = { ca: "Canada", gb: "United Kingdom", au: "Australia", nz: "New Zealand", us: "United States", de: "Germany", ie: "Ireland" };
@@ -69,7 +69,7 @@ const card = (r, rate) => ({ rating: rate && rate[r.id] ? rate[r.id] : null, id:
 const complete = (r) => !!(r && (r.kind === "consultant" ? r.booking_url && r.languages : r.booking_url && r.bio && r.price >= 5 && r.role));
 const finishUrl = (id) => "https://uhirable.com/experts?finish=" + id + "#finish";
 
-// The second step (experts.html?finish=<id>): what clients see on the card. Returns { row } or { error }.
+// The second step (/experts?finish=<id>): what clients see on the card. Returns { row } or { error }.
 function readProfile(b, kind) {
   const role = line(b.role, 90), languages = line(b.languages, 120), booking = String(b.booking || "").trim().slice(0, 300);
   const years = whole(b.years, 60), price = whole(b.price, 2000), bio = text(b.bio, 700);
@@ -147,7 +147,7 @@ async function notify(env, r, cv) {
     ...(r.short ? ["", "Short sign-up: price, booking link and bio are filled in by the expert after you approve."]
       : r.kind === "consultant" ? ["Languages: " + r.languages, "Price: " + (r.price ? "$" + r.price + " per session" : "free first session"), "Booking: " + r.booking]
       : ["Experience: " + r.years + " years", "Languages: " + r.languages, "Price: $" + r.price + " per session", "Booking: " + r.booking, "", "Bio:", r.bio]), "",
-    "Review it here: https://uhirable.com/experts-admin.html"].filter((l) => l !== "").join("\n");
+    "Review it here: https://uhirable.com/experts-admin"].filter((l) => l !== "").join("\n");
   // The CV travels only as an attachment on this one email. If the attachment is refused, the note still goes out and says so.
   if (cv) {
     try { await env.MAIL.send({ from, to, subject, text: body, attachments: [{ content: cv.data, filename: cv.name, type: "application/pdf", disposition: "attachment" }] }); return note("sent with CV"); }
@@ -269,7 +269,7 @@ async function paypalHook(request, env) {
       await tell(env, "Expert subscribed and is now live: " + x.name, [x.name + " (" + x.email + ") started the PayPal subscription.", "The profile is live on " + pageOf(x.kind), "Subscription: " + subId, "", "Nothing for you to do."]);
     } else {
       await tell(env, "PayPal subscription started, but no matching expert", ["A subscription started in PayPal and could not be matched to an approved application.", "PayPal email: " + (payer || "unknown"), "Subscription: " + subId, "",
-        "If this is one of your approved experts, press \"Mark paid -> live\" on https://uhirable.com/experts-admin.html"]);
+        "If this is one of your approved experts, press \"Mark paid -> live\" on https://uhirable.com/experts-admin"]);
     }
   } else if (["BILLING.SUBSCRIPTION.CANCELLED", "BILLING.SUBSCRIPTION.SUSPENDED", "BILLING.SUBSCRIPTION.EXPIRED"].includes(type)) {
     if (x && x.status === "live" && (!x.sub_id || x.sub_id === subId)) {
@@ -284,7 +284,7 @@ async function paypalHook(request, env) {
 
 // ---- reviews: the client leaves an email when booking; two days later one review link is emailed ----
 const REVIEW_AFTER_DAYS = 2;
-const reviewLink = (t) => "https://uhirable.com/review.html?t=" + t;
+const reviewLink = (t) => "https://uhirable.com/review?t=" + t;
 const REVIEW_SUBJECT = (name) => "How was your session with " + name + "?";
 const reviewBody = (name, t, first) => ["Hi" + (first ? " " + first : "") + ",", "", "You booked a session with " + name + " through U Hirable. How did it go?", "",
   "It takes a minute and helps the next person choose well:", reviewLink(t), "",
@@ -296,7 +296,7 @@ async function reviewTables(env) {
 
 // Runs once a day from the Worker's cron trigger (wrangler.jsonc). Emails the review links that are due.
 // If the email service refuses (for example: sending only to verified addresses on the free plan), the request
-// stays on experts-admin.html under "Review requests to send", with a Gmail button.
+// stays on /experts-admin under "Review requests to send", with a Gmail button.
 export async function expertsCron(env) {
   if (!env.DB) return;
   await reviewTables(env);
@@ -431,7 +431,7 @@ export async function expertsApi(request, env, url, ctx) {
       .bind(rid, q.expert_id, t, problem ? 0 : stars, comment, who, problem, now).run();
     await env.DB.prepare("UPDATE xp_reqs SET review_id = ? WHERE token = ?").bind(rid, t).run();
     const note = problem ? "A client reported a problem with " + q.ename : "New review for " + q.ename + ": " + stars + " stars";
-    if (ctx && ctx.waitUntil) ctx.waitUntil(tell(env, note, [note, "", comment || "(no comment)", who ? "From: " + who : "", "", "Approve or hide it on https://uhirable.com/experts-admin.html"]));
+    if (ctx && ctx.waitUntil) ctx.waitUntil(tell(env, note, [note, "", comment || "(no comment)", who ? "From: " + who : "", "", "Approve or hide it on https://uhirable.com/experts-admin"]));
     return json({ ok: true });
   }
 

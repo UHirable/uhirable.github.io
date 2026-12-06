@@ -24,7 +24,7 @@
   const open = (title, text) => {
     try { sessionStorage.setItem("uh-cm-job", (title ? title + "\n" : "") + (text || "")); } catch (e) {}
     ttl.textContent = title ? "Check my CV fit · " + title : "Check my CV fit";
-    fr.src = "cv-match.html#from-card"; ov.hidden = false; document.body.style.overflow = "hidden";
+    fr.src = "/cv-match#from-card"; ov.hidden = false; document.body.style.overflow = "hidden";
   };
   ov.addEventListener("click", (e) => { if (e.target === ov || e.target.closest(".uhcv-x")) close(); });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !ov.hidden) close(); });
@@ -42,12 +42,12 @@
   });
   window.UHCvPop = { open, close };
 
-  // Arabic-market country pages (egypt.html, uae.html, …): show a template link above the footer. Not on the "X jobs in <city>" pages.
+  // Arabic-market country pages (/egypt, /uae, …): show a template link above the footer. Not on the "X jobs in <city>" pages.
   const f = (location.pathname.split("/").pop() || "");
-  if (/^(egypt|uae|saudi-arabia|qatar|kuwait|bahrain)\.html$/.test(f)) {
+  if (/^(egypt|uae|saudi-arabia|qatar|kuwait|bahrain)(\.html)?$/.test(f)) {
     const ft = document.querySelector("footer");
     if (ft && !document.querySelector(".uhcv-tpl")) {
-      const a = document.createElement("a"); a.className = "uhcv-tpl"; a.href = "cv-templates.html";
+      const a = document.createElement("a"); a.className = "uhcv-tpl"; a.href = "/cv-templates";
       a.innerHTML = "<b>Need a CV?</b> Get a free ATS-friendly CV template →";
       ft.parentNode.insertBefore(a, ft);
       const css2 = ".uhcv-tpl{display:block;max-width:1100px;margin:18px auto;padding:14px 18px;border-radius:16px;background:#fff;border:1.5px dashed #8b97ff;color:#0112ff;font-weight:700;text-align:center;text-decoration:none}.uhcv-tpl b{font-weight:900}.uhcv-tpl:hover{background:#f4f6ff}";

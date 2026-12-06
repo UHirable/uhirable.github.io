@@ -93,7 +93,7 @@ ld = {"@context": "https://schema.org", "@graph": [
     {"@type": "WebPage", "name": TITLE, "description": DESC, "url": URL},
     {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://uhirable.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Remote Jobs", "item": "https://uhirable.com/remote-jobs.html"},
+        {"@type": "ListItem", "position": 2, "name": "Remote Jobs", "item": "https://uhirable.com/remote-jobs"},
         {"@type": "ListItem", "position": 3, "name": "Remote expert work", "item": URL}]}]}
 head = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: '<script type="application/ld+json">' + json.dumps(ld) + "</script>", head, count=1, flags=re.S)
 track = '  <script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-src]");if(!a)return;try{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:"out/"+a.dataset.src,title:"Referral click: "+a.dataset.src,event:true});}catch(x){}});</script>\n'

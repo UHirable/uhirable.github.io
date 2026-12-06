@@ -31,7 +31,7 @@
 <body>
 <div class="wrap">
   <h1>Job posts review</h1>
-  <p style="margin:-6px 0 14px"><a href="job-stats.html" style="color:#0112ff;font-weight:700">Views and Apply clicks per job →</a> · <a href="site-stats.html" style="color:#0112ff;font-weight:700">Site stats →</a></p>
+  <p style="margin:-6px 0 14px"><a href="/job-stats" style="color:#0112ff;font-weight:700">Views and Apply clicks per job →</a> · <a href="/site-stats" style="color:#0112ff;font-weight:700">Site stats →</a></p>
   <div class="box" id="login">
     <label for="pw"><b>Review password</b></label>
     <input type="password" id="pw" autocomplete="current-password">
@@ -47,7 +47,7 @@
 <script>
 (() => {
   const $ = (s) => document.querySelector(s);
-  // This browser belongs to the owner: the job pages stop counting its views and Apply clicks (see job-stats.html).
+  // This browser belongs to the owner: the job pages stop counting its views and Apply clicks (see /job-stats).
   try { localStorage.setItem("uh_owner", "1"); } catch (e) {}
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
@@ -89,7 +89,7 @@
     $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div><p class="n">${esc(t.title)}</p><p class="m">${esc(t.company)}${t.website ? ` · <a href="${esc(t.website)}" target="_blank" rel="noopener noreferrer">${esc(t.website)}</a>` : ""}</p>
       <p class="m">${esc([t.city, t.country].filter(Boolean).join(", "))} · ${esc(t.workplace)} · ${esc(t.type)}${t.salary ? " · " + esc(t.salary) : ""}</p>
       <p class="m">Candidates apply by: ${t.applyUrl ? `<a href="${esc(t.applyUrl)}" target="_blank" rel="noopener noreferrer">${esc(t.applyUrl)}</a>` : esc(t.applyEmail)}</p>
-      <p class="m">Sent by: ${esc(t.contactEmail)}</p>${t.status === "approved" ? `<p class="m"><a href="/job-post-${esc(t.id)}.html" target="_blank" rel="noopener">Open the live page</a></p>` : ""}</div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
+      <p class="m">Sent by: ${esc(t.contactEmail)}</p>${t.status === "approved" ? `<p class="m"><a href="/job-post-${esc(t.id)}" target="_blank" rel="noopener">Open the live page</a></p>` : ""}</div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
       ${ck(t)}<p class="s">${esc(t.description)}</p><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-act="screen" data-id="${esc(t.id)}">Check again</button><button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
   };
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;

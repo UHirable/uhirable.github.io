@@ -1,4 +1,4 @@
-// "Post a Job" form (post-a-job.html). The form is sent to /api/jobpost (worker/jobpost.js) and waits for U Hirable's review.
+// "Post a Job" form (/post-a-job). The form is sent to /api/jobpost (worker/jobpost.js) and waits for U Hirable's review.
 // Nothing is stored in the browser.
 (() => {
   const SITE_KEY = "0x4AAAAAAGIpG5SuSLHIIrse"; // Turnstile site key (public), the same widget as the other forms

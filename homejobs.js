@@ -73,7 +73,7 @@
         box.innerHTML = '<div class="uhh-top"><span class="uhh-dot"></span><h3>Hiring now in ' + esc(where) + "</h3></div>" +
           '<p class="uhh-sub">Live openings where you are, while you plan your next move.</p>' +
           '<div class="jobs-list">' + jobs.map(card).join("") + "</div>" +
-          '<p class="uhh-more"><a href="jobs.html?country=' + encodeURIComponent(v.country) + '">See more jobs in ' + esc(where) + " →</a></p>";
+          '<p class="uhh-more"><a href="/jobs?country=' + encodeURIComponent(v.country) + '">See more jobs in ' + esc(where) + " →</a></p>";
         var ref = (window.__uhhTop && window.__uhhTop()) || null; // sponsor pages: the box goes at the top, above the visa jobs box
         if (ref && ref.parentNode) ref.parentNode.insertBefore(box, ref); else el.parentNode.insertBefore(box, el.nextSibling);
       });

@@ -123,7 +123,7 @@ NAME_TO_ISO.update({"uk": "GB", "usa": "US", "us": "US", "united states of ameri
 
 
 def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "UHirable-jobs/1.0 (+https://uhirable.com/company-jobs.html)", "Accept": "application/json"})
+    req = urllib.request.Request(url, headers={"User-Agent": "UHirable-jobs/1.0 (+https://uhirable.com/company-jobs)", "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=40) as r:
         return json.loads(r.read().decode("utf-8", "replace"))
 

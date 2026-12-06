@@ -54,7 +54,7 @@ CSS = """.col-t{overflow-x:auto;margin:10px 0 6px}.col-t table{min-width:520px}.
 
 def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb):
     url = f"https://uhirable.com/{slug}.html"
-    p = T.replace("https://uhirable.com/get-immigration-clients.html", url)
+    p = T.replace("https://uhirable.com/get-immigration-clients", url)
     p = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", p, flags=re.S)
     for a in ('<meta name="description" content="', '<meta property="og:title" content="', '<meta property="og:description" content="'):
         p = re.sub(re.escape(a) + '.*?">', a + e(title if "og:title" in a else desc) + '">', p)

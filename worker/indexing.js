@@ -50,7 +50,7 @@ async function googlePublish(token, url, type) {
   return r.status;
 }
 
-const jobUrl = (id) => `https://${HOST}/job-post-${id}.html`;
+const jobUrl = (id) => `https://${HOST}/job-post-${id}`;
 
 // Several jobs at once, kept under the Worker's limit on outgoing requests:
 // one IndexNow call for all of them, one Google token, then one Google call per job.
@@ -68,14 +68,14 @@ export async function announceJobs(env, ids, type) {
 
 export async function announceJob(env, id, type) { return announceJobs(env, [id], type); }
 
-// ---- The site's other job pages (job-<slug>.html, built from tools/confidential_jobs.py and similar) ----
+// ---- The site's other job pages (/job-<slug>, built from tools/confidential_jobs.py and similar) ----
 // The IndexNow GitHub workflow calls POST /api/index-job-pages with the job pages a push added or changed.
 // To stay inside Google's rules for the Indexing API, a URL is only sent when:
-//  - it is one of our own job pages (https://uhirable.com/job-<slug>.html), and
+//  - it is one of our own job pages (https://uhirable.com/job-<slug>), and
 //  - the live page really carries JobPosting data (checked here, not trusted from the caller), and
 //  - it was not already sent in the last 24 hours.
 // A page that no longer exists (404/410) is reported to Google as removed.
-const JOB_PAGE = /^https:\/\/uhirable\.com\/job-(?!post-)[a-z0-9-]{3,140}\.html$/;
+const JOB_PAGE = /^https:\/\/uhirable\.com\/job-(?!post-)[a-z0-9-]{3,140}$/;
 export async function indexJobPagesApi(request, env) {
   const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { "content-type": "application/json" } });
   if (request.method !== "POST") return json({ error: "POST only" }, 405);

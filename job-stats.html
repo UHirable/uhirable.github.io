@@ -49,7 +49,7 @@
 <body>
 <div class="wrap">
   <h1>Job post clicks</h1>
-  <p class="sub">Views and Apply clicks on the jobs employers posted (Direct from employers). <a href="jobs-admin.html">Review job posts</a> · <a href="site-stats.html">Site stats</a> · <a href="ask-stats.html">Found what you need?</a> · <a href="experts-stats.html">Experts section</a></p>
+  <p class="sub">Views and Apply clicks on the jobs employers posted (Direct from employers). <a href="/jobs-admin">Review job posts</a> · <a href="/site-stats">Site stats</a> · <a href="/ask-stats">Found what you need?</a> · <a href="/experts-stats">Experts section</a></p>
   <div class="box" id="login">
     <label for="pw"><b>Review password</b></label>
     <input type="password" id="pw" autocomplete="current-password">
@@ -138,7 +138,7 @@
         const vtop = Object.entries(j.cv).sort((a, b) => b[1] - a[1]);
         const chips = top.length ? `<div class="flags">${top.map(([c, n]) => `<span class="fl">${flag(c)}${esc(cname(c))} <i>${n} apply</i></span>`).join("")}</div>`
           : vtop.length ? `<div class="flags">${vtop.slice(0, 6).map(([c, n]) => `<span class="fl">${flag(c)}${esc(cname(c))} · ${n} views</span>`).join("")}</div>` : "";
-        return `<tr><td><a class="jt" href="/job-post-${esc(j.id)}.html" target="_blank" rel="noopener">${esc(j.title)}</a><div class="jc">${esc(j.company)}${j.country ? " · " + esc(j.country) : ""}${j.posted ? " · live since " + esc(j.posted) : ""}${j.status !== "approved" ? " · " + esc(j.status) : ""}</div>${chips}</td><td class="n">${j.v}</td><td class="n a">${j.a}</td><td class="n hide">${pct(j.a, j.v)}</td></tr>`;
+        return `<tr><td><a class="jt" href="/job-post-${esc(j.id)}" target="_blank" rel="noopener">${esc(j.title)}</a><div class="jc">${esc(j.company)}${j.country ? " · " + esc(j.country) : ""}${j.posted ? " · live since " + esc(j.posted) : ""}${j.status !== "approved" ? " · " + esc(j.status) : ""}</div>${chips}</td><td class="n">${j.v}</td><td class="n a">${j.a}</td><td class="n hide">${pct(j.a, j.v)}</td></tr>`;
       }).join("") + "</tbody></table>" : '<p class="empty">No live job posts.</p>';
 
     // By country: where the people who viewed and pressed Apply are.

@@ -59,8 +59,8 @@ jobs:
           listed = set(re.findall(r"<loc>([^<]+)</loc>", sitemap))
 
           def url_of(path):
-              u = f"https://{host}/{path}"
-              return f"https://{host}/" if path == "index.html" else u
+              # Clean page addresses: jobs.html is https://uhirable.com/jobs, index.html is the home page.
+              return f"https://{host}/" if path == "index.html" else f"https://{host}/" + re.sub(r"\.html$", "", path)
 
           def git_show(rev, path):
               try:
@@ -102,9 +102,9 @@ jobs:
           else:
               picked = sorted(listed)
 
-          # Job pages (job-<slug>.html, not the employer posts) that were added, changed or deleted go to Google's Indexing API too
+          # Job pages (/job-<slug>, from job-<slug>.html; not the employer posts) that were added, changed or deleted go to Google's Indexing API too
           # (next step, through the site's /api/index-job-pages, which checks each page really has JobPosting data).
-          jobs_for_google = [u for u in picked if re.match(rf"https://{re.escape(host)}/job-(?!post-)[a-z0-9-]+\.html$", u)]
+          jobs_for_google = [u for u in picked if re.match(rf"https://{re.escape(host)}/job-(?!post-)[a-z0-9-]+$", u)]
           if event == "push" and subprocess.run(["git", "cat-file", "-e", before + "^{commit}"]).returncode == 0:
               for line in subprocess.run(["git", "diff", "--name-status", before, after, "--", "job-*.html"], capture_output=True, text=True).stdout.splitlines():
                   parts = line.split("\t")
@@ -187,7 +187,7 @@ jobs:
                   continue
               s = open(sm, encoding="utf-8").read()
               for path in changed:
-                  url = "https://uhirable.com/" + ("" if path == "index.html" else path)
+                  url = "https://uhirable.com/" + ("" if path == "index.html" else re.sub(r"\.html$", "", path))
                   pat = re.compile(r"(<loc>" + re.escape(url) + r"</loc>\s*<lastmod>)[^<]*(</lastmod>)")
                   s, k = pat.subn(r"\g<1>" + today + r"\g<2>", s)
                   n += k

@@ -85,7 +85,7 @@
     return `<article class="job-card live-card"><div class="job-head"><div class="icon3d ${i % 2 ? "gold" : ""} js-ini">${esc(((String(j.company || j.title || "").trim().match(/[\p{L}\p{N}]/u) || ["•"])[0].toUpperCase()))}</div><div><h3>${esc(j.title)}</h3><p class="meta">${j.source === "whatjobs" ? "via WhatJobs" : esc(j.company || "Company not listed")}</p></div></div><div class="chips">${chips}</div><p class="desc">${esc(desc)}${desc.length >= 170 ? "…" : ""}</p><div class="job-actions"><a class="btn btn-primary btn-sm apply-btn" href="${esc(j.link)}" target="_blank" rel="noopener nofollow${j.source === "whatjobs" ? " sponsored" : ""}" data-src="${esc(j.source || "")}">Apply</a></div></article>`; };
 
 
-  // VanHack tech jobs. Their cards are stored in the hidden #tech-jobs block of jobs.html and drawn here as normal job cards,
+  // VanHack tech jobs. Their cards are stored in the hidden #tech-jobs block of /jobs and drawn here as normal job cards,
   // in the same list as every other job (no heading or section of their own).
   const techSec = $("#tech-jobs"), allJobs = $("#all-jobs");
   const vhCard = (c) => { const g = (s) => ((c.querySelector(s) || {}).textContent || "").trim(), a = c.querySelector("a");

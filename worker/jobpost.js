@@ -7,11 +7,11 @@ import { claudeUsage, hasClaude } from "./claude.js";
 //
 //   GET  /api/jobpost            -> approved, live posts (public fields only)
 //   POST /api/jobpost            -> an employer sends the form (checked by Turnstile); saved as "pending"
-//   POST /api/jobpost/admin      -> the review page (jobs-admin.html): list, approve, reject, delete (needs the review password)
-//   GET  /job-post-<id>.html     -> the job's own page, written from the database (see jobPostPage)
+//   POST /api/jobpost/admin      -> the review page (/jobs-admin): list, approve, reject, delete (needs the review password)
+//   GET  /job-post-<id>          -> the job's own page, written from the database (see jobPostPage)
 //   GET  /sitemap-jobs.xml       -> the live job pages, for search engines
 //   POST /api/jobpost/hit        -> one view (job page opened) or one apply (Apply pressed) for a live post, counted per day and country
-//   POST /api/jobpost/admin      -> also { action: "stats", from, to }: the daily counts for the stats page (job-stats.html)
+//   POST /api/jobpost/admin      -> also { action: "stats", from, to }: the daily counts for the stats page (/job-stats)
 //
 // Uses the same settings as worker/talent.js: DB, TURNSTILE_SECRET, TALENT_ADMIN_PASSWORD, and MAIL + TALENT_NOTIFY_EMAIL for the notice.
 
@@ -144,7 +144,7 @@ async function notify(env, r, check) {
     check ? "Automatic check: " + label + (check.by === "claude" ? " (Claude)" : " (rules)") : "", ...(check ? check.reasons.map((x) => "- " + x) : []), check ? " " : "", "Job: " + r.title, "Company: " + r.company + (r.website ? " (" + r.website + ")" : ""),
     "Where: " + [r.city, r.country].filter(Boolean).join(", ") + " · " + r.workplace + " · " + r.type, r.salary ? "Salary: " + r.salary : "",
     "Candidates apply by: " + (r.applyUrl || r.applyEmail), "Sent by: " + r.contactEmail, "", "Description:", r.description, "",
-    "Approve or reject it here: " + SITE + "/jobs-admin.html"].filter((l) => l !== "").join("\n");
+    "Approve or reject it here: " + SITE + "/jobs-admin"].filter((l) => l !== "").join("\n");
   try { await env.MAIL.send({ from: "talent@uhirable.com", to: env.TALENT_NOTIFY_EMAIL, subject: (check && check.level !== "ok" ? "[" + label + "] " : "") + "New job post: " + r.title + " at " + r.company, text: body }); } catch (e) {}
 }
 
@@ -234,8 +234,8 @@ export async function jobPostApi(request, env, url, ctx) {
   return json({ error: "Not found." }, 404);
 }
 
-// ---- The job's own page: /job-post-<id>.html ----
-// The page is the site's file posted-job.html with this job written into it: the title and description for people and search engines,
+// ---- The job's own page: /job-post-<id> ----
+// The page is the site's file /posted-job with this job written into it: the title and description for people and search engines,
 // the JobPosting data for Google, and the job itself for the page's script (script.js draws it like every other job page).
 const paragraphs = (t) => String(t).split(/\n{2,}/).map((p) => "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>").join("");
 const inScript = (v) => JSON.stringify(v).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
@@ -296,10 +296,10 @@ export async function jobPostPage(request, env, url, id) {
   let r;
   try { r = await env.DB.prepare("SELECT * FROM job_posts WHERE id = ? AND status = 'approved'").bind(id).first(); } catch (e) { return null; }
   if (!r) return null;
-  const tpl = new URL(url); tpl.pathname = "/posted-job.html"; tpl.search = "";
+  const tpl = new URL(url); tpl.pathname = "/posted-job"; tpl.search = "";
   const page = await env.ASSETS.fetch(new Request(tpl));
   if (page.status !== 200) return null;
-  const j = pub(r), pageUrl = SITE + "/job-post-" + j.id + ".html", where = place(j);
+  const j = pub(r), pageUrl = SITE + "/job-post-" + j.id, where = place(j);
   const title = j.title + " at " + j.company + " – " + where, short = j.description.replace(/\s+/g, " ").slice(0, 150);
   const desc = [where, j.workplace, j.type, j.salary].filter(Boolean).join(" · ") + ". " + short;
   const attr = (name, value) => ({ element(e) { e.setAttribute(name, value); } });
@@ -335,6 +335,6 @@ export async function jobPostSitemap(env) {
   let rows = [];
   try { rows = (await env.DB.prepare("SELECT id, decided_at FROM job_posts WHERE status = 'approved' ORDER BY decided_at DESC LIMIT 1000").all()).results; } catch (e) {}
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + rows.map((r) => "  <url><loc>" + SITE + "/job-post-" + esc(r.id) + ".html</loc><lastmod>" + day(r.decided_at) + "</lastmod></url>\n").join("") + "</urlset>\n";
+    + rows.map((r) => "  <url><loc>" + SITE + "/job-post-" + esc(r.id) + "</loc><lastmod>" + day(r.decided_at) + "</lastmod></url>\n").join("") + "</urlset>\n";
   return new Response(xml, { headers: { "content-type": "application/xml; charset=utf-8", "cache-control": "public, max-age=3600" } });
 }

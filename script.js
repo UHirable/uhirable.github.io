@@ -117,7 +117,7 @@ const escapeHTML = (s = "") =>
 const WORLDWIDE = "Worldwide";
 const jobCountries = (j) => arr(j.countries || j.locations || j.country).map((c) => (c === "UAE" ? "United Arab Emirates" : c));
 const jobId = (j) => j.id || String(j.title).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-const jobPage = (j) => UA_BASE + (j.page || `job.html?id=${encodeURIComponent(jobId(j))}`);
+const jobPage = (j) => UA_BASE + (j.page || `/job?id=${encodeURIComponent(jobId(j))}`);
 const jobApply = (j) => {
   const link = j.applyLink || (typeof APPLY_FORM !== "undefined" ? APPLY_FORM : "");
   // Tally forms: pass the job name into the hidden "job" field
@@ -175,7 +175,7 @@ const postCountries = (raw) => {
 };
 const postedJob = (p, note) => {
   const flat = String(p.description || "").replace(/\s+/g, " ").trim();
-  return { id: p.id, page: "job-post-" + p.id + ".html", posted: true, websiteChecked: !!(p.websiteChecked && p.website), website: p.website || "", title: p.title, company: p.company, countries: postCountries(p.country),
+  return { id: p.id, page: "job-post-" + p.id, posted: true, websiteChecked: !!(p.websiteChecked && p.website), website: p.website || "", title: p.title, company: p.company, countries: postCountries(p.country),
     location: p.workplace === "Remote" ? "" : [p.city, postCountries(p.country).join(", ")].filter(Boolean).join(", "), tags: [p.workplace, p.type].filter(Boolean),
     brief: flat.slice(0, 170) + (flat.length > 170 ? "…" : ""), overview: p.description, compensation: p.salary || "", eligibility: note || "",
     applyLink: p.applyUrl || ("mailto:" + p.applyEmail + "?subject=" + encodeURIComponent("Application: " + p.title) +
@@ -271,7 +271,7 @@ function fillRemotive() {
 }
 document.addEventListener("DOMContentLoaded", fillRemotive);
 
-// ---------- Jobs list + country filter (jobs.html) ----------
+// ---------- Jobs list + country filter (/jobs) ----------
 const list = document.getElementById("jobs-list");
 if (list && typeof JOBS !== "undefined") {
   const countrySelect = document.getElementById("country-filter");
@@ -382,7 +382,7 @@ function addSimilarJobs(title, countries) {
   })();
 }
 
-// ---------- Single job page (job.html) ----------
+// ---------- Single job page (/job) ----------
 const jobContent = document.getElementById("job-content");
 // On an employer's job post (/job-post-<id>.html) the job comes from the page itself (window.POSTED_JOB), not from jobs.js.
 const POSTED = window.POSTED_JOB ? postedJob(window.POSTED_JOB, window.POSTED_NOTE) : null;
@@ -394,7 +394,7 @@ if (jobContent && (POSTED || typeof JOBS !== "undefined")) {
     document.getElementById("job-title").textContent = "This position has been filled";
     document.getElementById("job-meta").textContent = "Thanks for your interest! Browse our other open roles.";
     document.getElementById("job-body").innerHTML =
-      `<div class="panel" style="text-align:center"><a class="btn btn-primary" href="${UA_BASE}jobs.html">See all open jobs</a></div>`;
+      `<div class="panel" style="text-align:center"><a class="btn btn-primary" href="/jobs">See all open jobs</a></div>`;
     addSimilarJobs("");
   } else {
     if (!window.JOB_ID && !POSTED) document.title = `${j.title} – U Hirable`;
@@ -488,7 +488,7 @@ document.addEventListener("click", () => document.querySelectorAll(".dd.open").f
       let s=0;if(t.startsWith(v))s+=6;if(t.includes(v))s+=3;words.forEach(w=>{if(t.includes(w))s+=2;});
       return {e,s};}).filter(Boolean).sort((a,b)=>b.s-a.s||ORDER[a.e.k]-ORDER[b.e.k]).slice(0,8);
     // last row: every job with this word, from our own cards and the live job feeds (the Search Jobs page)
-    const all=`<a class="hs-all" href="${UA_BASE}jobs.html?q=${encodeURIComponent(q.value.trim())}"><span class="hs-k k-job">Search</span><span class="hs-t"><b>Search all jobs for “${esc(q.value.trim())}”</b><small>Our jobs and live jobs from job sites, all countries</small></span><i>→</i></a>`;
+    const all=`<a class="hs-all" href="/jobs?q=${encodeURIComponent(q.value.trim())}"><span class="hs-k k-job">Search</span><span class="hs-t"><b>Search all jobs for “${esc(q.value.trim())}”</b><small>Our jobs and live jobs from job sites, all countries</small></span><i>→</i></a>`;
     res.innerHTML=(hits.length?hits.map(({e})=>`<a href="${esc(e.u)}"${e.x?' target="_blank" rel="noopener"':""}><span class="hs-k k-${esc(e.k.replace(/\s+/g,"-").toLowerCase())}">${esc(e.k)}</span><span class="hs-t"><b>${esc(e.t)}</b><small>${esc(e.d)}</small></span>${e.x?"<i>↗</i>":""}</a>`).join("")
       :"")+all;
     res.hidden=false;
@@ -545,16 +545,16 @@ document.addEventListener("click", () => document.querySelectorAll(".dd.open").f
     const has = (...w) => w.some((x) => t.includes(norm(x)));
     const WAL = L(ar ? "واتساب" : "WhatsApp", WA);
     if ((/(^|[^a-z])(hi|hello|hey)([^a-z]|$)/.test(t) || has("مرحبا", "اهلا", "السلام", "هاي", "ازيك")) && t.length < 25) return (ar ? "أهلاً! أنا Lilo. ارفع السي في وهلاقيلك أقرب وظايف ليك في ثواني، أو اسألني عن وظايف ريموت، أو وظايف فيها فيزا، أو أدوات سي في مجانية، أو مواقع التوظيف في بلدك." : "Hi, I'm Lilo! Upload your CV and I'll find your closest roles in seconds, or ask me about remote jobs, visas, free CV tools and job sites.");
-    if (has("visa", "sponsor", "h1b", "h-1b", "relocat", "فيزا", "كفاله", "اقامه", "تأشيره", "تاشيره", "سفر", "هجره")) return (ar ? "دي الوظايف اللي فيها كفالة فيزا أو بتقبل نقل فيزا: " : "These roles sponsor a work visa or accept a visa transfer: ") + L(ar ? "وظايف فيها فيزا" : "Jobs with visa sponsorship", "visa-sponsorship-jobs.html") + (ar ? "<br>اقرا سطر \"Who can apply\" في كل وظيفة قبل ما تقدّم." : "<br>Always read the \"Who can apply\" line on each job before applying.");
-    if (has("train ai", "ai training", "training ai", "clickworker", "mercor", "terac", "micro task", "microtask", "small task", "side income", "extra income", "survey", "تدريب الذكاء", "مهام صغير", "دخل جانبي", "دخل اضافي", "استبيان")) return (ar ? "في 3 منصات بتدفع على شغل الـ AI من البيت: Mercor و Terac للي عندهم خبرة في مجال، و Clickworker لمهام صغيرة من الموبايل (استبيانات، تسجيل صوت، صور، تجربة تطبيقات). التفاصيل والدول وطرق القبض هنا: " : "Three platforms pay for AI work from home: Mercor and Terac for people with experience in a field, and Clickworker for small tasks from your phone (surveys, voice recordings, photos, app testing). Details, countries and payment methods: ") + L("Get Paid to Train AI", "get-paid-to-train-ai.html");
-    if (has("remote", "work from home", "wfh", "anywhere", "ريموت", "من البيت", "عن بعد", "اونلاين", "اون لاين", "من المنزل")) return (ar ? "كل الوظايف الريموت هنا، وكل وظيفة مكتوب عليها الدول المسموح تقدّم منها: " : "All fully remote roles are here, each showing the countries you can apply from: ") + L(ar ? "وظايف ريموت" : "Remote jobs", "remote-jobs.html") + "<br>" + (ar ? "وكمان مواقع الوظايف الريموت: " : "More remote job sites: ") + L(ar ? "مواقع الوظايف الريموت" : "Job Sites → Remote", "job-sites.html");
-    if (has("career boost", "boost", "كارير بوست")) return (ar ? "أدوات تساعدك تتوظف أسرع (لينكدإن، تقديم أوتوماتيك، فحص السي في)، وكل أداة مكتوب عليها العرض بتاعها: " : "Tools that help you get hired faster (LinkedIn, auto-apply, resume checks), each with its offer: ") + L("Career Boost", "career-boost.html");
-    if (has("cv", "resume", "ats", "cover letter", "سي في", "سيره", "سيفي", "cv ", "الcv", "ريزومي")) return (ar ? "أدوات مجانية تبني بيها السي في وتتأكد إنه يعدّي الـ ATS (كل أداة مكتوب عليها إيه المجاني فيها): " : "Free tools to build your CV and check it passes ATS filters (each one shows what's free): ") + L(ar ? "أدوات السي في" : "CV Tools", "cv-tools.html") + (ar ? "<br>وعايز تعرف لو السي في مناسب لوظيفة معينة؟ " + L("CV Match Checker", "cv-match.html") + " بيقولك في 30 ثانية.<br>أو ارفع السي في هنا من 📎 وهطابقه بالوظايف المفتوحة.<br>نصيحة: خلي أول تلت في السي في مطابق لعنوان الوظيفة وكلماتها." : "<br>Checking your CV against one job ad? Use the " + L("CV Match Checker", "cv-match.html") + " (30 seconds).<br>Or upload your CV here with the 📎 clip and I'll match it to open roles.<br>Tip: match the top third of your CV to the job title and keywords.");
+    if (has("visa", "sponsor", "h1b", "h-1b", "relocat", "فيزا", "كفاله", "اقامه", "تأشيره", "تاشيره", "سفر", "هجره")) return (ar ? "دي الوظايف اللي فيها كفالة فيزا أو بتقبل نقل فيزا: " : "These roles sponsor a work visa or accept a visa transfer: ") + L(ar ? "وظايف فيها فيزا" : "Jobs with visa sponsorship", "/visa-sponsorship-jobs") + (ar ? "<br>اقرا سطر \"Who can apply\" في كل وظيفة قبل ما تقدّم." : "<br>Always read the \"Who can apply\" line on each job before applying.");
+    if (has("train ai", "ai training", "training ai", "clickworker", "mercor", "terac", "micro task", "microtask", "small task", "side income", "extra income", "survey", "تدريب الذكاء", "مهام صغير", "دخل جانبي", "دخل اضافي", "استبيان")) return (ar ? "في 3 منصات بتدفع على شغل الـ AI من البيت: Mercor و Terac للي عندهم خبرة في مجال، و Clickworker لمهام صغيرة من الموبايل (استبيانات، تسجيل صوت، صور، تجربة تطبيقات). التفاصيل والدول وطرق القبض هنا: " : "Three platforms pay for AI work from home: Mercor and Terac for people with experience in a field, and Clickworker for small tasks from your phone (surveys, voice recordings, photos, app testing). Details, countries and payment methods: ") + L("Get Paid to Train AI", "/get-paid-to-train-ai");
+    if (has("remote", "work from home", "wfh", "anywhere", "ريموت", "من البيت", "عن بعد", "اونلاين", "اون لاين", "من المنزل")) return (ar ? "كل الوظايف الريموت هنا، وكل وظيفة مكتوب عليها الدول المسموح تقدّم منها: " : "All fully remote roles are here, each showing the countries you can apply from: ") + L(ar ? "وظايف ريموت" : "Remote jobs", "/remote-jobs") + "<br>" + (ar ? "وكمان مواقع الوظايف الريموت: " : "More remote job sites: ") + L(ar ? "مواقع الوظايف الريموت" : "Job Sites → Remote", "/job-sites");
+    if (has("career boost", "boost", "كارير بوست")) return (ar ? "أدوات تساعدك تتوظف أسرع (لينكدإن، تقديم أوتوماتيك، فحص السي في)، وكل أداة مكتوب عليها العرض بتاعها: " : "Tools that help you get hired faster (LinkedIn, auto-apply, resume checks), each with its offer: ") + L("Career Boost", "/career-boost");
+    if (has("cv", "resume", "ats", "cover letter", "سي في", "سيره", "سيفي", "cv ", "الcv", "ريزومي")) return (ar ? "أدوات مجانية تبني بيها السي في وتتأكد إنه يعدّي الـ ATS (كل أداة مكتوب عليها إيه المجاني فيها): " : "Free tools to build your CV and check it passes ATS filters (each one shows what's free): ") + L(ar ? "أدوات السي في" : "CV Tools", "/cv-tools") + (ar ? "<br>وعايز تعرف لو السي في مناسب لوظيفة معينة؟ " + L("CV Match Checker", "/cv-match") + " بيقولك في 30 ثانية.<br>أو ارفع السي في هنا من 📎 وهطابقه بالوظايف المفتوحة.<br>نصيحة: خلي أول تلت في السي في مطابق لعنوان الوظيفة وكلماتها." : "<br>Checking your CV against one job ad? Use the " + L("CV Match Checker", "/cv-match") + " (30 seconds).<br>Or upload your CV here with the 📎 clip and I'll match it to open roles.<br>Tip: match the top third of your CV to the job title and keywords.");
     if (has("linkedin", "profile", "لينكد", "بروفايل")) return (ar ? "عشان الريكروترز يلاقوك على لينكدإن: حط عنوان واضح فيه الوظيفة اللي بتدور عليها، وفعّل Open to Work، وانشر مرة في الأسبوع. وتابع " : "To get found by recruiters on LinkedIn: use a clear headline with the role you want, turn on Open to Work, and post once a week. Also follow ") + L(ar ? "U Hirable على لينكدإن" : "U Hirable on LinkedIn", "https://www.linkedin.com/company/uhirable") + (ar ? " عشان الوظايف الأسبوعية." : " for weekly roles.");
-    if (has("hire talent", "browse talent", "find talent", "find candidates", "عايز مرشحين", "ادور على مرشحين")) return (ar ? "تقدر تتصفح المرشحين اللي متاحين للشغل دلوقتي: " : "Browse candidates who are open to work right now: ") + L(ar ? "المرشحين المتاحين" : "Browse Talents", "open-to-work.html") + (ar ? "، أو انشر وظيفتك مجاناً والمتقدمين يوصلوا ليك مباشرة: " : ", or post your job for free and candidates apply to you directly: ") + L(ar ? "انشر وظيفة" : "Post a Job", "post-a-job.html");
-    if (has("hire", "recruit", "post a job", "employer", "candidates", "توظيف", "اوظف", "محتاج موظف", "عاوز موظف", "عايز موظف", "مرشحين")) return (ar ? "عايز توظف؟ انشر وظيفتك مجاناً، والمتقدمين يبعتولك مباشرة: " : "Hiring? Post your job for free. Candidates apply to you directly: ") + L(ar ? "انشر وظيفة مجاناً" : "Post a Job", "post-a-job.html") + "<br>" + (ar ? "وأدوات التوظيف والرواتب بعروض خاصة: " : "Hiring, payroll and EOR tools with exclusive perks: ") + L(ar ? "شركاء التوظيف" : "Hiring Partners", "partners.html");
-    if (has("partner", "payroll", "eor", "oyster", "staffing", "ats software", "crm")) return "Hiring tools with exclusive perks (EOR, payroll, staffing, recruiting software): " + L("Hiring Partners", "partners.html");
-    if (has("event", "conference", "fair", "summit", "معرض", "مؤتمر", "فعاليات", "ايفنت")) return (ar ? "فعاليات التوظيف ومعارض الوظايف ومؤتمرات الـ HR حوالين العالم: " : "Hiring events, career fairs and HR conferences around the world: ") + L(ar ? "الفعاليات" : "Events", "events.html");
+    if (has("hire talent", "browse talent", "find talent", "find candidates", "عايز مرشحين", "ادور على مرشحين")) return (ar ? "تقدر تتصفح المرشحين اللي متاحين للشغل دلوقتي: " : "Browse candidates who are open to work right now: ") + L(ar ? "المرشحين المتاحين" : "Browse Talents", "/open-to-work") + (ar ? "، أو انشر وظيفتك مجاناً والمتقدمين يوصلوا ليك مباشرة: " : ", or post your job for free and candidates apply to you directly: ") + L(ar ? "انشر وظيفة" : "Post a Job", "/post-a-job");
+    if (has("hire", "recruit", "post a job", "employer", "candidates", "توظيف", "اوظف", "محتاج موظف", "عاوز موظف", "عايز موظف", "مرشحين")) return (ar ? "عايز توظف؟ انشر وظيفتك مجاناً، والمتقدمين يبعتولك مباشرة: " : "Hiring? Post your job for free. Candidates apply to you directly: ") + L(ar ? "انشر وظيفة مجاناً" : "Post a Job", "/post-a-job") + "<br>" + (ar ? "وأدوات التوظيف والرواتب بعروض خاصة: " : "Hiring, payroll and EOR tools with exclusive perks: ") + L(ar ? "شركاء التوظيف" : "Hiring Partners", "/partners");
+    if (has("partner", "payroll", "eor", "oyster", "staffing", "ats software", "crm")) return "Hiring tools with exclusive perks (EOR, payroll, staffing, recruiting software): " + L("Hiring Partners", "/partners");
+    if (has("event", "conference", "fair", "summit", "معرض", "مؤتمر", "فعاليات", "ايفنت")) return (ar ? "فعاليات التوظيف ومعارض الوظايف ومؤتمرات الـ HR حوالين العالم: " : "Hiring events, career fairs and HR conferences around the world: ") + L(ar ? "الفعاليات" : "Events", "/events");
     if (has("newsletter", "subscribe", "shortlist", "نشره", "نيوزليتر")) return (ar ? "نشرتنا الأسبوعية اسمها The Shortlist على لينكدإن: " : "Our weekly newsletter is The Shortlist, on LinkedIn: ") + L(ar ? "U Hirable على لينكدإن" : "U Hirable on LinkedIn", "https://www.linkedin.com/company/uhirable") + (ar ? ". كل عدد فيه أدوات مجانية ونصايح سي في ومين يقدر يقدّم فعلًا." : ". Each issue: free tools, CV tips and who can actually apply.");
     if (has("contact", "whatsapp", "email", "talk", "human", "تواصل", "واتس", "ايميل", "اكلم حد", "كلمني", "بني ادم")) return (ar ? "تقدر تكلمنا على " : "You can reach us on ") + WAL + (ar ? " أو إيميل " : " or email ") + "<a href=\"mailto:hello@uhirable.com\">hello@uhirable.com</a>.";
     let c = COUNTRIES.filter((x) => new RegExp("(^|[^a-z])" + x + "($|[^a-z])").test(t)).sort((a, b) => b.length - a.length)[0];
@@ -569,26 +569,26 @@ document.addEventListener("click", () => document.querySelectorAll(".dd.open").f
       const used = new Set((c + " " + (ALIAS[c] || "") + " " + name.toLowerCase() + " dubai riyadh london").split(" "));
       const field = fk ? F[fk] : (t.match(/[a-z][a-z+#.]{1,}/g) || []).filter((w) => !SKIP.has(w) && !used.has(w)).slice(0, 3).join(" ");
       const label = field ? (ar ? `وظايف ${escapeHTML(field)} في ${escapeHTML(name)}` : `${escapeHTML(field)} jobs in ${escapeHTML(name)}`) : (ar ? `الوظايف المفتوحة في ${escapeHTML(name)}` : `Open jobs in ${escapeHTML(name)}`);
-      return { name, field, label, url: "jobs.html?country=" + encodeURIComponent(name) + (field ? "&q=" + encodeURIComponent(field) : "") };
+      return { name, field, label, url: "/jobs?country=" + encodeURIComponent(name) + (field ? "&q=" + encodeURIComponent(field) : "") };
     })();
-    if (has("salary", "pay", "مرتب", "راتب", "فلوس", "بيدفع", "الاجر")) return (ar ? "كل وظيفة في " : "Every role on ") + (liveJobs ? L(liveJobs.label, liveJobs.url) : L(ar ? "الوظايف المفتوحة" : "Search Jobs", "jobs.html")) + (ar ? " مكتوب على الكارت بتاعها نطاق المرتب، فتقدر تفلتر قبل ما تقدّم." : " shows the salary range on its card, so you can filter before you apply.");
-    if (has("top talent", "experienced", "senior", "get matched", "paraform", "خبره كبيره", "سينيور")) return (ar ? "عندك 5 سنين خبرة أو أكتر؟ شارك بروفايلك مرة واحدة واتطابق مع شركات كبيرة: " : "5+ years of experience? Share your profile once and get matched with top companies: ") + L(ar ? "Top Talent" : "Top Talent", "talent.html");
-    if (has("free", "مجاني", "ببلاش", "مجانا", "بلاش")) return (ar ? "كل حاجة على U Hirable مجانية: الوظايف، وأنا، ومطابقة السي في. وفي أدوات مجانية بالكامل أو ليها خطة مجانية هنا: " : "Everything on U Hirable is free: the jobs, me, and the CV match. Tools that are 100% free or have a free plan are here: ") + L(ar ? "أدوات السي في" : "CV Tools", "cv-tools.html") + " · " + L("Career Boost", "career-boost.html");
+    if (has("salary", "pay", "مرتب", "راتب", "فلوس", "بيدفع", "الاجر")) return (ar ? "كل وظيفة في " : "Every role on ") + (liveJobs ? L(liveJobs.label, liveJobs.url) : L(ar ? "الوظايف المفتوحة" : "Search Jobs", "/jobs")) + (ar ? " مكتوب على الكارت بتاعها نطاق المرتب، فتقدر تفلتر قبل ما تقدّم." : " shows the salary range on its card, so you can filter before you apply.");
+    if (has("top talent", "experienced", "senior", "get matched", "paraform", "خبره كبيره", "سينيور")) return (ar ? "عندك 5 سنين خبرة أو أكتر؟ شارك بروفايلك مرة واحدة واتطابق مع شركات كبيرة: " : "5+ years of experience? Share your profile once and get matched with top companies: ") + L(ar ? "Top Talent" : "Top Talent", "/talent");
+    if (has("free", "مجاني", "ببلاش", "مجانا", "بلاش")) return (ar ? "كل حاجة على U Hirable مجانية: الوظايف، وأنا، ومطابقة السي في. وفي أدوات مجانية بالكامل أو ليها خطة مجانية هنا: " : "Everything on U Hirable is free: the jobs, me, and the CV match. Tools that are 100% free or have a free plan are here: ") + L(ar ? "أدوات السي في" : "CV Tools", "/cv-tools") + " · " + L("Career Boost", "/career-boost");
     const wantsSites = has("job site", "job board", "where to search", "sites", "websites", "مواقع", "موقع", "ادور فين", "ابحث فين", "منين");
     // "accounting jobs in Egypt": the live job search for that country and field comes first; job sites only when they ask for sites.
-    if (liveJobs && !wantsSites) return (ar ? "دي الوظايف المفتوحة دلوقتي" + (liveJobs.field ? " في مجالك" : "") + ":" : "Here are the live jobs" + (liveJobs.field ? " in your field" : "") + ":") + "<br><b>" + L(liveJobs.label + (ar ? " ←" : " →"), liveJobs.url) + "</b><br><br>" + (ar ? "ولو عايز مواقع توظيف في نفس البلد: " : "Job sites for the same country: ") + L(ar ? "مواقع التوظيف" : "Job sites", "job-sites.html");
+    if (liveJobs && !wantsSites) return (ar ? "دي الوظايف المفتوحة دلوقتي" + (liveJobs.field ? " في مجالك" : "") + ":" : "Here are the live jobs" + (liveJobs.field ? " in your field" : "") + ":") + "<br><b>" + L(liveJobs.label + (ar ? " ←" : " →"), liveJobs.url) + "</b><br><br>" + (ar ? "ولو عايز مواقع توظيف في نفس البلد: " : "Job sites for the same country: ") + L(ar ? "مواقع التوظيف" : "Job sites", "/job-sites");
     if (c || wantsSites) {
       const key = ALIAS[c] || c; const sites = key ? find([key], ["Job Site"], 6) : [], jobs = key ? find([key], ["Job"], 4) : [];
-      let out = key ? (ar ? `ده اللي لقيته لـ <b>${escapeHTML(key)}</b>:` : `Here's what I found for <b>${escapeHTML(key)}</b>:`) : (ar ? "مواقع التوظيف حسب المنطقة (100+ موقع): " : "Browse 100+ job sites by region: ") + L(ar ? "مواقع التوظيف" : "Job Sites", "job-sites.html");
+      let out = key ? (ar ? `ده اللي لقيته لـ <b>${escapeHTML(key)}</b>:` : `Here's what I found for <b>${escapeHTML(key)}</b>:`) : (ar ? "مواقع التوظيف حسب المنطقة (100+ موقع): " : "Browse 100+ job sites by region: ") + L(ar ? "مواقع التوظيف" : "Job Sites", "/job-sites");
       if (jobs.length) out += "<br><b>" + (ar ? "وظايف مفتوحة" : "Open roles") + "</b>" + list(jobs);
       if (sites.length) out += "<br><b>" + (ar ? "مواقع توظيف" : "Job sites") + "</b>" + list(sites);
-      if (key && !jobs.length && !sites.length) out += (ar ? " مفيش حاجة محددة لسه. جرب " : " nothing specific yet. Try ") + L(ar ? "الوظايف المفتوحة" : "Search Jobs", "jobs.html") + (ar ? " أو " : " or ") + L(ar ? "مواقع التوظيف" : "Job Sites", "job-sites.html") + ".";
-      else if (key) out += "<br>" + L(ar ? "كل مواقع التوظيف ←" : "All job sites →", "job-sites.html");
+      if (key && !jobs.length && !sites.length) out += (ar ? " مفيش حاجة محددة لسه. جرب " : " nothing specific yet. Try ") + L(ar ? "الوظايف المفتوحة" : "Search Jobs", "/jobs") + (ar ? " أو " : " or ") + L(ar ? "مواقع التوظيف" : "Job Sites", "/job-sites") + ".";
+      else if (key) out += "<br>" + L(ar ? "كل مواقع التوظيف ←" : "All job sites →", "/job-sites");
       return out;
     }
     if (has("job", "role", "vacanc", "hiring", "وظيف", "وظايف", "شغل", "شغلانه", "فرص", "عمل", "فرصه", "تقديم", "اقدم", "تدريب", "انترن")) {
       const r = find(t.split(/\s+/).filter((w) => w.length > 3 && !/^(وظيف|وظايف|شغل|عمل|فرص)/.test(w)), ["Job"], 5);
-      return r.length ? (ar ? "وظايف قريبة من اللي بتدور عليه:" : "Roles matching your search:") + list(r) + L(ar ? "كل الوظايف المفتوحة ←" : "See all open roles →", "jobs.html") : (ar ? "كل الوظايف المفتوحة هنا: " : "Browse all open roles here: ") + L(ar ? "الوظايف المفتوحة" : "Search Jobs", "jobs.html") + (ar ? " — فلتر بالدولة أو ابحث بعنوان الوظيفة. أو ارفع السي في وهطابقه ليك." : " — filter by country or search a title. Or upload your CV and I'll match it for you.");
+      return r.length ? (ar ? "وظايف قريبة من اللي بتدور عليه:" : "Roles matching your search:") + list(r) + L(ar ? "كل الوظايف المفتوحة ←" : "See all open roles →", "/jobs") : (ar ? "كل الوظايف المفتوحة هنا: " : "Browse all open roles here: ") + L(ar ? "الوظايف المفتوحة" : "Search Jobs", "/jobs") + (ar ? " — فلتر بالدولة أو ابحث بعنوان الوظيفة. أو ارفع السي في وهطابقه ليك." : " — filter by country or search a title. Or upload your CV and I'll match it for you.");
     }
     const r = find(t.split(/\s+/).filter((w) => w.length > 3), null, 5);
     if (r.length) return (ar ? "ده اللي لقيته:" : "Here's what I found:") + list(r);
@@ -617,9 +617,9 @@ document.addEventListener("click", () => document.querySelectorAll(".dd.open").f
       return { j, pct, missing: jSkills.filter((k) => !low.includes(k)).slice(0, 5), hit: hitSkills };
     }).filter((x) => x.pct > 12).sort((a, b) => b.pct - a.pct).slice(0, 3);
     let out = `<b>Your CV:</b> ${mySkills.length ? mySkills.slice(0, 8).map(escapeHTML).join(", ") : "I couldn't find clear skills"}${years ? ` · ${escapeHTML(years)}+ years` : ""}.<br>`;
-    if (!scored.length) return out + `No close match in our open roles right now. Try the ${L("Remote jobs", "remote-jobs.html")} page, or strengthen your CV with ${L("CV Tools", "cv-tools.html")}.`;
-    out += `<b>Your top matches:</b><ul>` + scored.map((x) => `<li>${L(escapeHTML(x.j.title + " · " + x.j.company), x.j.page || "jobs.html")} <span class="k">${x.pct}% match</span>${x.missing.length ? `<br><small>Missing keywords: ${x.missing.map(escapeHTML).join(", ")}</small>` : ""}</li>`).join("") + "</ul>";
-    out += `Add the missing keywords with ${L("SkillSyncer", "career-boost.html")} (free), then apply.`;
+    if (!scored.length) return out + `No close match in our open roles right now. Try the ${L("Remote jobs", "/remote-jobs")} page, or strengthen your CV with ${L("CV Tools", "/cv-tools")}.`;
+    out += `<b>Your top matches:</b><ul>` + scored.map((x) => `<li>${L(escapeHTML(x.j.title + " · " + x.j.company), x.j.page || "/jobs")} <span class="k">${x.pct}% match</span>${x.missing.length ? `<br><small>Missing keywords: ${x.missing.map(escapeHTML).join(", ")}</small>` : ""}</li>`).join("") + "</ul>";
+    out += `Add the missing keywords with ${L("SkillSyncer", "/career-boost")} (free), then apply.`;
     return out;
   }
   async function readDocx(f) {
@@ -751,7 +751,7 @@ document.addEventListener("click", (e) => {
   var at = document.getElementById("all-jobs") || document.getElementById("pj-list");
   if (!at || document.getElementById("otw-line")) return;
   var a = document.createElement("a");
-  a.id = "otw-line"; a.href = "open-to-work.html#join";
+  a.id = "otw-line"; a.href = "/open-to-work#join";
   a.style.cssText = "display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;background:#0d1240;color:#fff;border-radius:14px;padding:11px 16px;margin:0 0 16px;font-weight:700;font-size:.92rem;text-decoration:none;text-align:center;line-height:1.4";
   a.innerHTML = '<span>Open to work? Add your free profile and let companies find you.</span><b style="color:#ffc93c;white-space:nowrap">Join as talent \u2192</b>';
   a.addEventListener("click", function () { try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "open-to-work/line-click", title: "Open to Work line clicked", event: true }); } catch (e) {} });
@@ -777,7 +777,7 @@ document.addEventListener("click", (e) => {
   function bar() {
     var d = document.createElement("div"); d.id = "uh-consent"; d.setAttribute("role", "dialog"); d.setAttribute("aria-label", "Analytics consent");
     d.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;z-index:9998;max-width:560px;margin:0 auto;background:#0b1170;color:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 12px 32px rgba(5,11,63,.35);font-size:.88rem;line-height:1.45;display:flex;gap:12px;align-items:center;flex-wrap:wrap";
-    d.innerHTML = '<span style="flex:1 1 240px">We use Google Analytics to count visits and see which pages help job seekers. <a href="' + UA_BASE + 'privacy.html" style="color:#ffc93c">Privacy policy</a></span><span style="display:flex;gap:8px"><button type="button" data-a="no" style="font:inherit;font-weight:700;border:1.5px solid rgba(255,255,255,.5);background:none;color:#fff;border-radius:10px;padding:8px 14px;cursor:pointer">No thanks</button><button type="button" data-a="yes" style="font:inherit;font-weight:800;border:0;background:#ffc93c;color:#0b1170;border-radius:10px;padding:8px 16px;cursor:pointer">OK</button></span>';
+    d.innerHTML = '<span style="flex:1 1 240px">We use Google Analytics to count visits and see which pages help job seekers. <a href="' + UA_BASE + '/privacy" style="color:#ffc93c">Privacy policy</a></span><span style="display:flex;gap:8px"><button type="button" data-a="no" style="font:inherit;font-weight:700;border:1.5px solid rgba(255,255,255,.5);background:none;color:#fff;border-radius:10px;padding:8px 14px;cursor:pointer">No thanks</button><button type="button" data-a="yes" style="font:inherit;font-weight:800;border:0;background:#ffc93c;color:#0b1170;border-radius:10px;padding:8px 16px;cursor:pointer">OK</button></span>';
     d.addEventListener("click", function (e) { var b = e.target.closest("button[data-a]"); if (!b) return; try { localStorage.setItem(KEY, b.getAttribute("data-a")); } catch (x) {} d.remove(); if (b.getAttribute("data-a") === "yes") load(); });
     document.body.appendChild(d);
   }

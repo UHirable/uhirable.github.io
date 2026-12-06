@@ -20,7 +20,7 @@
     }).catch(function (e) { delete cache[file]; if (String(e.message) === "404") return []; throw e; });
     return cache[file];
   };
-  var jobsLink = function (country, q) { return "jobs.html?country=" + encodeURIComponent(country) + "&q=" + encodeURIComponent(q); };
+  var jobsLink = function (country, q) { return "/jobs?country=" + encodeURIComponent(country) + "&q=" + encodeURIComponent(q); };
   var careers = function (n) { return '<a class="sp-co" href="https://www.google.com/search?q=' + encodeURIComponent(shortName(n) + " careers") + '" target="_blank" rel="noopener nofollow" title="Open this company\'s jobs">' + esc(n) + ' <span aria-hidden="true">↗</span></a>'; };
   var shortName = function (n) { return n.replace(/\b(ltd|limited|plc|llp|llc|inc|incorporated|corp|corporation|t\/a.*)\.?$/i, "").replace(/[.,\s]+$/, "").trim() || n; };
 

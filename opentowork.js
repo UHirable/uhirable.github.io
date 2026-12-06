@@ -1,4 +1,4 @@
-// Open to Work page (open-to-work.html): candidate cards, the summary window and the "Join as talent" form.
+// Open to Work page (/open-to-work): candidate cards, the summary window and the "Join as talent" form.
 // The cards come from /api/talent (worker/talent.js). Nothing about a candidate is stored in the site's files.
 (() => {
   const $ = (s) => document.querySelector(s);

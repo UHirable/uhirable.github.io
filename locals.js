@@ -31,7 +31,7 @@
   wrap.className = "lx"; wrap.id = "lx"; wrap.setAttribute("aria-label", "Talk to a licensed immigration " + c[2]);
   wrap.innerHTML = `<div><span class="tag">Visa questions for ${c[1]}?</span><h3>Book a session with a licensed immigration ${c[2]}</h3>
     <p>Every ${c[2]} on U Hirable is ${c[3]}, checked on the official register. You book and pay them directly on their own booking page.</p></div>
-    <a class="gold" id="lx-go" href="${c[0]}.html">See licensed ${c[2]}s</a>`;
+    <a class="gold" id="lx-go" href="/${c[0]}">See licensed ${c[2]}s</a>`;
   box.after(wrap);
   wrap.querySelector("#lx-go").addEventListener("click", () => count("consultant-box/" + cc, "Consultant box click: " + cc));
 })();

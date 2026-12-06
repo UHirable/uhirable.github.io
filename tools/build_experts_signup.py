@@ -18,7 +18,7 @@ script_v = re.search(r"script\.js\?v=(\d+)", src).group(1)
 track = re.search(r'<script src="/track\.js\?v=\d+" defer></script>', src).group(0)
 countries = re.search(r"<script>window\.OW_COUNTRIES=.*?</script>", open("open-to-work.html", encoding="utf-8").read(), re.S).group(0)
 
-URL = "https://uhirable.com/experts.html"
+URL = "https://uhirable.com/experts"
 TITLE = "Join U Hirable as a Licensed Immigration Consultant"
 DESC = "Licensed immigration consultants: get clients who are planning to move. One short form, your licence checked on the official register, clients book and pay you directly. First month free."
 # Same order and wording as LICENSING / CNAME in worker/experts.js
@@ -182,7 +182,7 @@ open("ask-someone-living-there.html", "w", encoding="utf-8").write("""<!DOCTYPE 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Licensed immigration consultants | U Hirable</title>
   <meta name="robots" content="noindex">
-  <link rel="canonical" href="https://uhirable.com/immigration-experts.html">
+  <link rel="canonical" href="https://uhirable.com/immigration-experts">
   <script>location.replace("immigration-experts.html");</script>
   <meta http-equiv="refresh" content="0;url=immigration-experts.html">
 </head>

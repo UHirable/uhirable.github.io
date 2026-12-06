@@ -150,5 +150,5 @@
   function track(k) { if (window.goatcounter && goatcounter.count) try { goatcounter.count({ path: "cv-builder/" + k, title: "CV builder " + k, event: true }); } catch (e) {} }
   $("#cb-docx").addEventListener("click", exportDocx); $("#cb-docx2").addEventListener("click", exportDocx);
   $("#cb-pdf").addEventListener("click", exportPdf); $("#cb-pdf2").addEventListener("click", exportPdf);
-  $("#cb-match").addEventListener("click", () => { try { sessionStorage.setItem("uh-cv-text", plainText()); } catch (e) {} location.href = "cv-match.html#from-builder"; });
+  $("#cb-match").addEventListener("click", () => { try { sessionStorage.setItem("uh-cv-text", plainText()); } catch (e) {} location.href = "/cv-match#from-builder"; });
 })();

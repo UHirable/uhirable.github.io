@@ -465,7 +465,7 @@ def entry(j):
     arr = lambda xs: "[\n" + ",\n".join("      " + js(x) for x in xs) + "\n    ]"
     return f'''  {{
     id: {js(j["id"])},
-    page: {js("job-" + j["id"] + ".html")},
+    page: {js("/job-" + j["id"])},
     title: {js(j["title"])},
     company: "Confidential employer",
     industry: {js(j["industry"])},
@@ -513,7 +513,7 @@ def posting(j):
           "datePosted": d0,
           "validThrough": (datetime.date.fromisoformat(d0) + datetime.timedelta(days=60)).isoformat() + "T23:59:59Z",
           "hiringOrganization": {"@type": "Organization", "name": "Confidential"},
-          "directApply": True, "url": "https://uhirable.com/job-" + j["id"] + ".html"}
+          "directApply": True, "url": "https://uhirable.com/job-" + j["id"]}
     et = [v for k, v in (("full-time", "FULL_TIME"), ("part-time", "PART_TIME"), ("contract", "CONTRACTOR")) if any(t.startswith(k) for t in tags)]
     if et: ld["employmentType"] = et if len(et) > 1 else et[0]
     if loc.lower().startswith("remote"):
@@ -548,17 +548,17 @@ for j in JOBS:
     open("job-" + j["id"] + ".html", "w", encoding="utf-8").write(p)
 
 # 3) the application form's questions
-data = {j["id"]: {"title": j["title"], "where": j["location"], "page": "job-" + j["id"] + ".html", "note": j["eligibility"], **({"form": j["form"]} if j.get("form") else {}),
+data = {j["id"]: {"title": j["title"], "where": j["location"], "page": "/job-" + j["id"], "note": j["eligibility"], **({"form": j["form"]} if j.get("form") else {}),
                   "questions": [{"type": t, "q": q} for t, q in j["questions"]]} for j in JOBS}
 open("apply-jobs.json", "w", encoding="utf-8").write(json.dumps(data, ensure_ascii=False, indent=1))
 
 # 4) sitemap and site search
 for fn in ("sitemap.xml", "sitemap-pages.xml"):
     x = open(fn, encoding="utf-8").read()
-    add = "".join(f'  <url><loc>https://uhirable.com/job-{j["id"]}.html</loc><lastmod>{DATE}</lastmod><priority>0.6</priority></url>\n' for j in JOBS if f'job-{j["id"]}.html' not in x)
+    add = "".join(f'  <url><loc>https://uhirable.com/job-{j["id"]}</loc><lastmod>{DATE}</lastmod><priority>0.6</priority></url>\n' for j in JOBS if f'/job-{j["id"]}<' not in x and f'job-{j["id"]}.html' not in x)
     k = x.index("  <url><loc>https://uhirable.com/job-")
     open(fn, "w", encoding="utf-8").write(x[:k] + add + x[k:])
 x = open("search-index.js", encoding="utf-8").read()
-add = "".join(js({"t": j["title"], "d": "Confidential employer · " + j["location"], "u": "job-" + j["id"] + ".html", "k": "Job"}) + "," for j in JOBS if f'job-{j["id"]}.html' not in x)
+add = "".join(js({"t": j["title"], "d": "Confidential employer · " + j["location"], "u": "/job-" + j["id"], "k": "Job"}) + "," for j in JOBS if f'"/job-{j["id"]}"' not in x and f'job-{j["id"]}.html' not in x)
 open("search-index.js", "w", encoding="utf-8").write(x.replace("window.SEARCH_INDEX=[", "window.SEARCH_INDEX=[" + add, 1))
 print("ok", len(JOBS))

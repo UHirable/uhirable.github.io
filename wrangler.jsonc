@@ -9,11 +9,12 @@
   "assets": {
     "directory": "./",
     "binding": "ASSETS",
-    // Keep every link exactly as it is today: /jobs.html stays /jobs.html (no automatic redirect).
-    "html_handling": "none",
+    // Clean page addresses: /jobs is served from jobs.html, and /jobs/ goes to /jobs.
+    // Old /jobs.html links get a permanent 301 from _redirects (tools/clean_links.py writes it).
+    "html_handling": "drop-trailing-slash",
     // The Events page also goes through it: a link with ?country=Canada or ?country=UK gets that country's share image.
     // The Open to Work page goes through worker/index.js, which writes the approved profile cards into it.
-    "run_worker_first": ["/open-to-work.html", "/events.html"]
+    "run_worker_first": ["/open-to-work", "/events"]
   },
   // Open to Work profiles (worker/talent.js). The database holds candidates' data, so it is not part of this repository.
   "d1_databases": [

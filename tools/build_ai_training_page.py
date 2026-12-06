@@ -7,7 +7,7 @@ import re, json
 
 MERCOR = "https://t.mercor.com/vU87Z"
 TERAC = "https://terac.com/refer/bc955b86"
-URL = "https://uhirable.com/get-paid-to-train-ai.html"
+URL = "https://uhirable.com/get-paid-to-train-ai"
 TITLE = "Get Paid to Train AI: Who Qualifies, Pay and Countries | U Hirable"
 H1 = "Get paid to train AI: who qualifies, pay and countries"
 DESC = "Mercor and Terac pay professionals to help train and evaluate AI. Compare the work, who qualifies, the countries each one accepts and how you are paid."
@@ -84,7 +84,7 @@ h = re.sub(r'<meta property="og:url"[^>]*>', f'<meta property="og:url" content="
 ld = {"@context": "https://schema.org", "@graph": [
   {"@type": "WebPage", "name": H1[0].upper() + H1[1:], "description": DESC, "url": URL, "dateModified": "2026-11-23"},
   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://uhirable.com/"},
-     {"@type": "ListItem", "position": 2, "name": "Remote Jobs", "item": "https://uhirable.com/remote-jobs.html"}, {"@type": "ListItem", "position": 3, "name": "Get paid to train AI", "item": URL}]},
+     {"@type": "ListItem", "position": 2, "name": "Remote Jobs", "item": "https://uhirable.com/remote-jobs"}, {"@type": "ListItem", "position": 3, "name": "Get paid to train AI", "item": URL}]},
   {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}]}
 lds = re.findall(r'<script type="application/ld\+json">.*?</script>', h, flags=re.S)
 assert lds, "no JSON-LD in the shell"

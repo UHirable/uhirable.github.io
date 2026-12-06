@@ -8,7 +8,7 @@ t = re.sub(r"<title>.*?</title>", f"<title>{TITLE}</title>", t)
 t = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{DESC}">', t)
 t = re.sub(r'<meta property="og:title" content=".*?">', '<meta property="og:title" content="Jobs posted directly by employers">', t)
 t = re.sub(r'<meta property="og:description" content=".*?">', f'<meta property="og:description" content="{DESC}">', t)
-t = t.replace("https://uhirable.com/post-a-job.html", "https://uhirable.com/direct-from-employers.html")
+t = t.replace("https://uhirable.com/post-a-job", "https://uhirable.com/direct-from-employers")
 t = re.sub(r"<style>.*?</style>", """<style>
 .de-wrap{max-width:1120px;margin:0 auto}.de-wc{color:#0c8f4d;font-weight:800;white-space:nowrap}.chip.de-d{background:#ffc93c;color:#0d1240}#de-list .de-msg{grid-column:1/-1}
 .de-top{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff8e1;border:1.5px solid #ffc93c;border-radius:18px;padding:16px 18px;margin:0 0 18px}

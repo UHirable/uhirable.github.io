@@ -25,7 +25,7 @@ for cc, (country, cslug, cities, roles) in COUNTRIES.items():
         title = f"{name} Jobs in {cname}: Live Openings Updated Daily"
         desc = f"Live {q} jobs in {country}, collected from hundreds of job sites and updated daily. Every card opens the original ad. Free to use, no sign-up."
         p = T
-        p = p.replace("https://uhirable.com/driver-jobs-in-cairo.html", SITE + fname)
+        p = p.replace("https://uhirable.com/driver-jobs-in-cairo", SITE + fname)
         p = re.sub(r"<title>.*?</title>", lambda m: f"<title>{esc(title)}</title>", p, 1, flags=re.S)
         p = re.sub(r'<meta name="description" content="[^"]*">', lambda m: f'<meta name="description" content="{esc(desc)}">', p, 1)
         p = re.sub(r'<meta property="og:title" content="[^"]*">', lambda m: f'<meta property="og:title" content="{esc(title)}">', p, 1)

@@ -129,19 +129,19 @@ def main():
         for i, l in zip(mi, blk):  # the month's lines may not sit together, so swap them in place
             lines[i] = l
         js = "\n".join(lines)
-        entry = json.dumps({"t": e["name"], "d": e["city"] + " · " + e["date"], "u": "event-" + sl + ".html", "k": "Event"},
+        entry = json.dumps({"t": e["name"], "d": e["city"] + " · " + e["date"], "u": "/event-" + sl, "k": "Event"},
                            ensure_ascii=False, separators=(",", ":"))
         anchor = '{"t":"HR Screening, Safety & Strategy Conference"'
         assert anchor in idx
         idx = idx.replace(anchor, entry + "," + anchor, 1)
-        url = "  <url><loc>%sevent-%s.html</loc><lastmod>%s</lastmod><priority>0.6</priority></url>\n" % (B, sl, TODAY)
+        url = "  <url><loc>%sevent-%s</loc><lastmod>%s</lastmod><priority>0.6</priority></url>\n" % (B, sl, TODAY)
         sm = sm.replace("</urlset>", url + "</urlset>")
         added.append(sl)
     if not added:
         print("nothing to add"); return
     open("events.js", "w", encoding="utf-8").write(js)
     open("search-index.js", "w", encoding="utf-8").write(idx)
-    sm = re.sub(r"(<loc>%sevents\.html</loc><lastmod>)[^<]*" % re.escape(B), r"\g<1>" + TODAY, sm)
+    sm = re.sub(r"(<loc>%sevents(?:\.html)?</loc><lastmod>)[^<]*" % re.escape(B), r"\g<1>" + TODAY, sm)
     open("sitemap.xml", "w", encoding="utf-8").write(sm)
     # every page loads events.js with a version number; raise it so browsers fetch the new list
     n = 0

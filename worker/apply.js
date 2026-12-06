@@ -2,7 +2,7 @@
 // Candidates' data is kept in the D1 database only. Nothing here is written to the repository.
 //
 //   POST /api/apply          a candidate sends the form
-//   POST /api/apply/admin    the owner's review page (applications-admin.html), with the review password
+//   POST /api/apply/admin    the owner's review page (/applications-admin), with the review password
 //
 // Uses the same settings as worker/talent.js: DB, TURNSTILE_SECRET, TALENT_ADMIN_PASSWORD, and MAIL + TALENT_NOTIFY_EMAIL for the notice.
 
@@ -142,7 +142,7 @@ async function notify(env, title, partner) {
   try {
     if (!env.MAIL || !env.TALENT_NOTIFY_EMAIL) return;
     await env.MAIL.send({ from: "talent@uhirable.com", to: env.TALENT_NOTIFY_EMAIL, subject: "New job application (" + partner + "): " + title,
-      text: "A new application is waiting for: " + title + "\nRecruiting partner: " + partner + "\n\nOpen the review page to read it:\nhttps://uhirable.com/applications-admin.html\n" });
+      text: "A new application is waiting for: " + title + "\nRecruiting partner: " + partner + "\n\nOpen the review page to read it:\nhttps://uhirable.com/applications-admin\n" });
   } catch (e) { /* the application is already saved */ }
 }
 

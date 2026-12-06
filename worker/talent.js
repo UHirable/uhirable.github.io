@@ -70,7 +70,7 @@ async function notify(env, r) {
   const from = "talent@uhirable.com", to = env.TALENT_NOTIFY_EMAIL, subject = "New Open to Work profile: " + r.name + ", " + r.title;
   const text = ["A new profile is waiting for your review.", "", "Name: " + r.name, "Title: " + r.title, "Industry: " + r.industry, "Country: " + r.country,
     "Experience: " + r.yearsCorp + " years corporate" + (r.yearsProj ? ", " + r.yearsProj + " years projects" : ""), "Open for: " + r.openFor.join(", "), "Skills: " + r.skills.join(", "), "LinkedIn: " + r.linkedin,
-    "", "Summary:", r.summary, "", "Approve or reject it here: https://uhirable.com/talent-admin.html"].join("\n");
+    "", "Summary:", r.summary, "", "Approve or reject it here: https://uhirable.com/talent-admin"].join("\n");
   try { await env.MAIL.send({ from, to, subject, text }); await note("sent"); }
   catch (e) {
     try {

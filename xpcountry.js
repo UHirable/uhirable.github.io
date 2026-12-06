@@ -1,7 +1,7 @@
-// Pages for clients looking for a licensed immigration consultant: immigration-experts.html (every country, with a filter)
+// Pages for clients looking for a licensed immigration consultant: /immigration-experts (every country, with a filter)
 // and immigration-consultants-*.html (one country). Lists the live consultants from /api/experts.
 // Clients book and pay the consultant directly on the consultant's own booking page; U Hirable holds no money.
-// "Book a session" first asks for the client's first name, last name and email (all required): two days later they get one review link (review.html).
+// "Book a session" first asks for the client's first name, last name and email (all required): two days later they get one review link (/review).
 (() => {
   const box = document.getElementById("xpc"); if (!box) return;
   const kind = box.dataset.kind || "consultant", cc = box.dataset.cc || "", xcc = box.dataset.xcc || cc;

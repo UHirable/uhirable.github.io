@@ -1,15 +1,15 @@
-// U Hirable: visits, countries, sources, clicks and time on the whole site, counted per day, for the owner's stats page (site-stats.html).
+// U Hirable: visits, countries, sources, clicks and time on the whole site, counted per day, for the owner's stats page (/site-stats).
 //
 //   POST /api/site/t       -> one event from track.js on a page: a view ("pv"), a click ("clk") or time on the page ("tm")
 //   POST /api/site/stats   -> the counts for a range of days, plus today's use of the free database allowance (needs the review password)
 //   POST /api/site/q       -> one answer to the "Found what you need?" card (askq.js): {a: "yes"|"no", p} makes a row and returns its id,
 //                             then {id, need, other, email} adds what a "No" visitor was looking for to that same row
 //                             (email is optional: the visitor leaves it only if they want a reply)
-//   POST /api/site/qstats  -> those answers for a range of days, for ask-stats.html (needs the review password),
+//   POST /api/site/qstats  -> those answers for a range of days, for /ask-stats (needs the review password),
 //                             plus the "talk to a local" requests of the same days
 //   POST /api/site/want    -> "I want to talk to someone who lives in <city>" (locals.js): {cc, city}; counted once per visitor per city per day
 //   POST /api/site/xpstats -> the Experts section alone, for experts-stats.html: its pages, visitors, clicks and applications
-//   POST /api/site/demand  -> public: the cities asked for in the last 7 days with at least DEMAND_MIN requests (ask-someone-living-there.html)
+//   POST /api/site/demand  -> public: the cities asked for in the last 7 days with at least DEMAND_MIN requests (/ask-someone-living-there)
 //
 // Only counts are kept: day (Cairo time), what was counted (a page, a country, a source, a click) and how many.
 // No IP or browser is stored. The only personal data is an email a visitor chooses to leave on the card, so the owner can reply. To tell one visitor from another for a day, a one-way code is made
@@ -66,7 +66,7 @@ async function same(a, b) {
 
 // Pages of the Experts section: the two main pages, the page for consultants, and the country pages.
 const XP_PAGES = ["/ask-someone-living-there", "/immigration-experts", "/get-immigration-clients", "/talk-to-someone-living-in-", "/immigration-consultants-", "/immigration-lawyers-", "/immigration-solicitors-"];
-const isXp = (page) => page === "/experts" || page === "/experts.html" || XP_PAGES.some((x) => page.startsWith(x));
+const isXp = (page) => page === "/experts" || XP_PAGES.some((x) => page.startsWith(x));
 
 // Adds n (and seconds) to one count.
 const bump = (env, day, dim, key, n = 1, secs = 0) =>
@@ -80,7 +80,7 @@ async function countEvent(request, env, ctx, b) {
   if (!ua || BOT.test(ua)) return;
   let page = clean(b.p, 150).toLowerCase().split(/[?#]/)[0] || "/";
   if (!page.startsWith("/")) return;
-  if (page === "/index.html") page = "/";
+  page = page.replace(/\/index\.html$/, "/").replace(/\.html$/, ""); // the same page before and after clean addresses
   const day = cairoDay();
   await env.DB.batch([env.DB.prepare(STATS), env.DB.prepare(VIS)]);
 
@@ -103,7 +103,7 @@ async function countEvent(request, env, ctx, b) {
     const fresh = await env.DB.prepare("INSERT OR IGNORE INTO site_vis (k, day, n) VALUES (?, ?, 1)").bind(vk, day).run();
     if (fresh.meta && fresh.meta.changes) out.push(bump(env, day, "visitors", ""), bump(env, day, "vcountry", country));
     if (b.land) out.push(bump(env, day, "visits", ""), bump(env, day, "source", clean(b.src, 60) || "Direct"));
-    // The Experts section alone (experts-stats.html): where its readers are, and where visits that start on it come from.
+    // The Experts section alone (/experts-stats): where its readers are, and where visits that start on it come from.
     if (isXp(page)) {
       out.push(bump(env, day, "xpcountry", country));
       if (b.land) out.push(bump(env, day, "xpsource", clean(b.src, 60) || "Direct"));
@@ -177,7 +177,7 @@ async function askq(request, env, b) {
   if (!found) return json({ ok: true });
   let page = clean(b.p, 150).toLowerCase().split(/[?#]/)[0] || "/";
   if (!page.startsWith("/")) page = "/";
-  if (page === "/index.html") page = "/";
+  page = page.replace(/\/index\.html$/, "/").replace(/\.html$/, ""); // the same page before and after clean addresses
   const day = cairoDay();
   const n = await env.DB.prepare("SELECT COUNT(*) AS n FROM askq WHERE day = ?").bind(day).first();
   if (n && n.n >= MAX_ASKQ) return json({ ok: true });
@@ -266,7 +266,7 @@ export async function siteStatsApi(request, env, url, ctx) {
     }
     await env.DB.prepare(STATS).run();
     const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
-    const like = XP_PAGES.map(() => "key LIKE ?").join(" OR ") + " OR key IN ('/experts', '/experts.html')", likes = XP_PAGES.map((x) => x + "%");
+    const like = XP_PAGES.map(() => "key LIKE ?").join(" OR ") + " OR key IN ('/experts', '/experts')", likes = XP_PAGES.map((x) => x + "%");
     const [pages, others, wants] = await Promise.all([
       env.DB.prepare(`SELECT day, dim, key, n, secs FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('page', 'time') AND (${like})`).bind(from, to, ...likes).all(),
       env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND (dim IN ('xpcountry', 'xpsource', 'xpev') OR (dim IN ('click', 'clickpage') AND key LIKE 'XP %'))").bind(from, to).all(),

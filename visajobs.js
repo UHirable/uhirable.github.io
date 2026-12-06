@@ -65,7 +65,7 @@
   const place = (el) => { if (anchor) anchor.after(el); else if (box) box.before(el); else body.prepend(el); };
 
   const note = cc === "ae"
-    ? `<b>Never pay for a job or a visa.</b> In the UAE the employer pays for your recruitment, travel and residency permit, and charging a worker recruitment fees is illegal. <a href="check-uae-job-offer.html">Check a job offer</a>`
+    ? `<b>Never pay for a job or a visa.</b> In the UAE the employer pays for your recruitment, travel and residency permit, and charging a worker recruitment fees is illegal. <a href="/check-uae-job-offer">Check a job offer</a>`
     : `<b>These companies are not job adverts.</b> They are on an official government list of employers that can sponsor visas. Look for open roles on each company's own careers page. A genuine employer never asks you to pay for a job offer or a visa.`;
   // A clear next step for people who came for a job with sponsorship, not only a list of employers ("Found what you need?":
   // every visitor who said no on these pages was looking for visa sponsorship). Canada has no sponsored adverts in the feed,
@@ -73,7 +73,7 @@
   const btn = (h, t, ext) => `<a class="vj-c${ext ? "" : " alt"}" href="${h}"${ext ? ' target="_blank" rel="noopener"' : ""}>${t}</a>`;
   const cta = `<span class="vj-cs">${cc === "ca"
     ? btn("https://www.jobbank.gc.ca/findajob/foreign-candidates", "Jobs from employers recruiting from abroad (Job Bank) &rarr;", true)
-    : btn("visa-sponsorship-jobs.html", "Jobs that offer visa sponsorship &rarr;", false).replace(" alt", "")}${box ? btn("#cv-jobs", "Live jobs on this page &darr;", false) : ""}</span>`;
+    : btn("/visa-sponsorship-jobs", "Jobs that offer visa sponsorship &rarr;", false).replace(" alt", "")}${box ? btn("#cv-jobs", "Live jobs on this page &darr;", false) : ""}</span>`;
   const noteEl = document.createElement("p"); noteEl.className = "vj-n solo"; noteEl.innerHTML = note + cta; place(noteEl);
 
   // Visitors from a country WhatJobs pays in get a "Hiring now in <their country>" box at the top of the page,
@@ -89,24 +89,24 @@
   // "Your next step": another country's list (care pages lead to care pages), CV templates and Open to Work.
   const care = /care|caregiver|aged|nurse|health/.test(occ + " " + path);
   const OTHER = care
-    ? { uk: ["australia-labour-agreements-aged-care.html", "Aged care sponsors in Australia", "Employers with an aged care labour agreement."],
-        au: ["uk-nurse-visa-sponsorship-jobs.html", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."],
-        ca: ["uk-nurse-visa-sponsorship-jobs.html", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."],
-        nz: ["canada-lmia-employers-caregivers.html", "Canada caregiver employers", "Employers approved to hire foreign caregivers."],
-        us: ["uk-nurse-visa-sponsorship-jobs.html", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."] }
+    ? { uk: ["/australia-labour-agreements-aged-care", "Aged care sponsors in Australia", "Employers with an aged care labour agreement."],
+        au: ["/uk-nurse-visa-sponsorship-jobs", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."],
+        ca: ["/uk-nurse-visa-sponsorship-jobs", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."],
+        nz: ["/canada-lmia-employers-caregivers", "Canada caregiver employers", "Employers approved to hire foreign caregivers."],
+        us: ["/uk-nurse-visa-sponsorship-jobs", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."] }
     : {};
-  const BASE = { uk: ["canada-lmia-employers.html", "Canada LMIA employers", "Employers approved to hire foreign workers."],
-    ca: ["uk-visa-sponsors.html", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
-    us: ["uk-visa-sponsors.html", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
-    au: ["new-zealand-accredited-employers.html", "New Zealand accredited employers", "Employers that can hire from overseas."],
-    nz: ["australia-labour-agreement-sponsors.html", "Australia labour agreements", "Employers with a labour agreement."],
-    ie: ["uk-visa-sponsors.html", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
-    nl: ["uk-visa-sponsors.html", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
-    ae: ["visa-sponsorship-jobs.html", "Visa sponsorship in other countries", "UK, US, Australia, New Zealand and more."] };
+  const BASE = { uk: ["/canada-lmia-employers", "Canada LMIA employers", "Employers approved to hire foreign workers."],
+    ca: ["/uk-visa-sponsors", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
+    us: ["/uk-visa-sponsors", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
+    au: ["/new-zealand-accredited-employers", "New Zealand accredited employers", "Employers that can hire from overseas."],
+    nz: ["/australia-labour-agreement-sponsors", "Australia labour agreements", "Employers with a labour agreement."],
+    ie: ["/uk-visa-sponsors", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
+    nl: ["/uk-visa-sponsors", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
+    ae: ["/visa-sponsorship-jobs", "Visa sponsorship in other countries", "UK, US, Australia, New Zealand and more."] };
   const o = OTHER[cc] || BASE[cc];
-  const links = [o, ["immigration-experts.html", "Talk to a licensed visa expert", "Immigration consultants checked on the official register. Paid advice — never pay for a job or a visa."],
-    ["cv-templates.html", "Free CV templates", "A clear CV that employers abroad can read fast."],
-    ["open-to-work.html#join", "Let employers find you", "Add your profile to Open to Work. It's free."]];
+  const links = [o, ["/immigration-experts", "Talk to a licensed visa expert", "Immigration consultants checked on the official register. Paid advice — never pay for a job or a visa."],
+    ["/cv-templates", "Free CV templates", "A clear CV that employers abroad can read fast."],
+    ["/open-to-work#join", "Let employers find you", "Add your profile to Open to Work. It's free."]];
   const next = document.createElement("section"); next.className = "vj-next"; next.setAttribute("aria-label", "Your next step");
   next.innerHTML = `<h2>Your next step</h2><div class="vj-g">${links.map(([h, t, s]) => `<a href="${h}"><b>${esc(t)} →</b><span>${esc(s)}</span></a>`).join("")}</div>`;
   body.appendChild(next);

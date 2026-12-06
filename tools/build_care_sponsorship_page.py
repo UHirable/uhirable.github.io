@@ -98,7 +98,7 @@ line = f'  <url><loc>https://uhirable.com/{OUT}</loc><lastmod>{DATE}</lastmod><p
 for f in ("sitemap.xml", "sitemap-pages.xml"):
     x = open(f, encoding="utf-8").read()
     if OUT not in x:
-        k = x.index("  <url><loc>https://uhirable.com/uk-nurse-visa-sponsorship-jobs.html")
+        k = x.index("  <url><loc>https://uhirable.com/uk-nurse-visa-sponsorship-jobs")
         x = x[:k] + line + x[k:]; open(f, "w", encoding="utf-8").write(x)
 x = open("search-index.js", encoding="utf-8").read()
 if OUT not in x:
