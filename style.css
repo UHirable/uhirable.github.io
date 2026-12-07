@@ -1865,3 +1865,6 @@ body.mbx-open{overflow:hidden}
 @media(min-width:981px){.topbar .container{gap:10px}.topbar .tb-sj+.hsearch{margin-right:0}.topbar .tb-sj+.hsearch input{font-size:.78rem;padding-left:33px;padding-right:8px;text-overflow:ellipsis}.topbar .tb-sj+.hsearch svg{left:12px}.topbar .tb-sj{margin-left:8px;padding:9px 14px}}
 /* "Desktop site" on a phone and small tablets (561-980px): the menu wraps to a second line, so the blue bar grows with it instead of covering the page title. */
 @media (min-width:561px) and (max-width:980px){.topbar .container{height:auto;padding-top:12px;padding-bottom:14px;row-gap:12px}}
+
+/* header nav buttons: no shadow under them (Dec 7) */
+.topbar .nav a.nav-home,.topbar .nav a.btn,.topbar .nav .dd-t,.topbar .nav a.nav-home:hover,.topbar .nav a.btn:hover,.topbar .nav .dd-t:hover,.topbar .nav a.btn:active,.topbar .nav .dd-t:active{box-shadow:none!important}
