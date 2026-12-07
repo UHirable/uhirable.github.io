@@ -1868,3 +1868,6 @@ body.mbx-open{overflow:hidden}
 
 /* header nav buttons: no shadow under them (Dec 7) */
 .topbar .nav a.nav-home,.topbar .nav a.btn,.topbar .nav .dd-t,.topbar .nav a.nav-home:hover,.topbar .nav a.btn:hover,.topbar .nav .dd-t:hover,.topbar .nav a.btn:active,.topbar .nav .dd-t:active{box-shadow:none!important}
+/* Events: same shape and size as Job Seekers / Companies, outline kept (Dec 7) */
+.topbar .nav a.btn.btn-events,.topbar .nav a.btn.btn-events:hover{border-radius:12px!important;padding:8px 16px!important;font-size:.9rem!important;font-weight:700!important;line-height:1!important;border-width:2px!important}
+@media (max-width:720px){.topbar .nav a.btn.btn-events,.topbar .nav a.btn.btn-events:hover{padding:6px 10px!important;font-size:.84rem!important}}
