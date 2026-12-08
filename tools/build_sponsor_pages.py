@@ -13,7 +13,7 @@ def tcase(s):
     return " ".join(w if (w.lower() in _SMALL and i) or w.isupper() else w[:1].upper() + w[1:] for i, w in enumerate(s.split()))
 
 SITE = "https://uhirable.com/"
-CSS_V = "98"
+CSS_V = re.search(r"style\.css\?v=(\d+)", open("index.html", encoding="utf-8").read()).group(1)  # follow the live site version
 esc = html.escape
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
 
@@ -190,7 +190,7 @@ UK_NOTE = '          <p class="gd-note"><b>A licence is not a job offer.</b> Bei
 
 
 UK_CARE_RX = re.compile(r"\bcare\b|\bcaring\b|nursing home|homecare|care home|residential home|domiciliary", re.I)
-UK_CARE_MIN = 15
+UK_CARE_MIN = 10  # lowered from 15 on Dec 8, 2026: city care pages bring ChatGPT visits
 UK_CARE_RULE = ('          <p class="gd-note"><b>Important if you are outside the UK.</b> Since 22 July 2025 the UK no longer accepts new applications from overseas for care worker and senior care worker jobs. '
                 'People already in the UK can still switch into these jobs until 22 July 2028 if they have already worked for that employer for at least three months, and the government keeps this under review. '
                 'Nurses and other eligible health roles can still be sponsored from abroad: see our <a href="uk-nurse-visa-sponsorship-jobs.html">UK nurse visa sponsorship guide</a>.</p>\n')
@@ -216,7 +216,12 @@ def uk_care_cities(by_city, routes, sw, meta, sh, sitemap, city_pages):
         lst = [r for r in rs if UK_CARE_RX.search(r[0])]
         if len(lst) >= UK_CARE_MIN:
             short = collections.Counter(r[1] for r in lst).most_common(1)[0][0].replace("-On-", "-on-").replace(" Upon ", " upon ")
-            todo.append((short, None, "uk-visa-sponsors-care-homes-%s.html" % slug(short), lst))
+            fn = "uk-visa-sponsors-care-homes-%s.html" % slug(short)
+            dup = next((t for t in todo if t[2] == fn), None)
+            if dup:  # same town written two ways on the register (e.g. Stoke on Trent / Stoke-on-Trent)
+                dup[3].extend(lst)
+                continue
+            todo.append((short, None, fn, lst))
     for t in todo:
         t[3].sort(key=lambda r: (not r[0][:1].isalpha(), r[0].lower()))
     todo.sort(key=lambda t: (-len(t[3]), t[0]))
@@ -245,6 +250,8 @@ def uk_care_cities(by_city, routes, sw, meta, sh, sitemap, city_pages):
             (f"Which care homes in {short} offer visa sponsorship?", f"{num(n)} care providers with {short} as their town or city are on the Home Office register of licensed sponsors dated {date}. {num(n_sw)} of them are licensed for the Skilled Worker route. The full list is on this page."),
             (f"Can I get a care worker job in {short} with sponsorship from outside the UK?", "Not as a new care worker or senior care worker. Since 22 July 2025 the UK does not accept new applications from overseas for those two jobs. Nurses and other eligible health roles can still be sponsored from abroad."),
             ("I am already in the UK. Can a care home sponsor me?", "Until 22 July 2028 people already in the UK can switch into care worker roles if they have already worked for that employer for at least three months. The government keeps this under review, so check GOV.UK."),
+            (f"Can a care home in {short} sponsor a nurse from abroad?", "Yes. Registered nurses and other eligible health roles can still be sponsored from outside the UK through the Health and Care Worker visa, as long as the employer holds a Skilled Worker licence and the job meets the visa rules."),
+            (f"How do I apply to a care home in {short} that offers sponsorship?", f"Pick a provider from the list on this page, open its careers page and apply to a vacancy that says it offers visa sponsorship. Check that the provider is licensed for the Skilled Worker route before you apply."),
             ("Does a place on this list mean there is a job for me?", "No. The register shows who is allowed to sponsor workers. It does not show vacancies, and a licensed employer can advertise jobs that do not come with sponsorship."),
         ]
         out = render(sh, fname, f"Care Homes With Visa Sponsorship in {short} ({YEAR}): List of {num(n)}",
