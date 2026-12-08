@@ -1902,3 +1902,4 @@ main .btn{max-width:100%;white-space:normal;text-align:center}
 .hs-go:hover{background:#000fd6}
 .hs-tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.hs-tags a{font-size:.85rem;font-weight:700;color:#0112ff;background:#eef0ff;border-radius:99px;padding:6px 12px;text-decoration:none}
 @media (max-width:720px){.hs-row{grid-template-columns:1fr}}
+.hs-tags a.hs-hot{background:#ffc93c;color:#050b3f}
