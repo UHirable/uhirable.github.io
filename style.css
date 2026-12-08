@@ -1893,3 +1893,12 @@ main:has(.gd.sp) .page-hero p{font-size:.95rem}
 .page-hero{overflow:hidden}
 .gd-tw .cm-tbl{min-width:520px}
 main .btn{max-width:100%;white-space:normal;text-align:center}
+/* Homepage: job search first */
+.hh-search{background:#fff;border-radius:22px;padding:18px 18px 14px;box-shadow:0 20px 40px -18px rgba(0,0,30,.45);text-align:left}
+.hs-ttl{color:#050b3f;margin:0 0 12px;font-size:1.3rem;font-weight:800;letter-spacing:-.5px}.hs-ttl i{font-style:normal;color:#0112ff}
+.hs-row{display:grid;grid-template-columns:1.4fr 1fr auto;gap:10px}
+.hs-row input,.hs-row select{width:100%;padding:13px 14px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;font-size:16px;color:#141a52;background:#fff}
+.hs-go{background:#0112ff;color:#fff;border:0;border-radius:12px;padding:0 22px;font:inherit;font-weight:800;cursor:pointer;min-height:48px}
+.hs-go:hover{background:#000fd6}
+.hs-tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.hs-tags a{font-size:.85rem;font-weight:700;color:#0112ff;background:#eef0ff;border-radius:99px;padding:6px 12px;text-decoration:none}
+@media (max-width:720px){.hs-row{grid-template-columns:1fr}}
