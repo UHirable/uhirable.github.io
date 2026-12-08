@@ -125,7 +125,7 @@
 (function(){var q=document.getElementById("ck-q"),st=document.getElementById("ck-st"),L=document.getElementById("ck-list"),D=null;
 var esc=function(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 var slug=function(t){return t.toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")};
-fetch("/data/tools/care-sponsors.json").then(function(r){return r.json()}).then(function(d){D=d;st.textContent=d.rows.length.toLocaleString()+" care providers on the register dated "+new Date(d.updated).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})+". Type at least 3 letters.";var p=new URLSearchParams(location.search).get("q");if(p){q.value=p;run()}}).catch(function(){st.textContent="The list could not load. Please refresh the page."});
+fetch("/data/care-sponsors.json").then(function(r){return r.json()}).then(function(d){D=d;st.textContent=d.rows.length.toLocaleString()+" care providers on the register dated "+new Date(d.updated).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"})+". Type at least 3 letters.";var p=new URLSearchParams(location.search).get("q");if(p){q.value=p;run()}}).catch(function(){st.textContent="The list could not load. Please refresh the page."});
 function run(){if(!D)return;var t=q.value.trim().toLowerCase();if(t.length<3){L.innerHTML="";return}
 var hits=D.rows.filter(function(r){return r[0].toLowerCase().indexOf(t)>-1||r[1].toLowerCase()===t});
 st.innerHTML="<b>"+hits.length.toLocaleString()+"</b> match"+(hits.length===1?"":"es")+(hits.length>40?", showing the first 40":"")+".";
