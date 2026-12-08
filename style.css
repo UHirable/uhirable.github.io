@@ -1871,3 +1871,5 @@ body.mbx-open{overflow:hidden}
 /* Events: same shape and size as Job Seekers / Companies, outline kept (Dec 7) */
 .topbar .nav a.btn.btn-events,.topbar .nav a.btn.btn-events:hover{border-radius:12px!important;padding:8px 16px!important;font-size:.9rem!important;font-weight:700!important;line-height:1!important;border-width:2px!important}
 @media (max-width:720px){.topbar .nav a.btn.btn-events,.topbar .nav a.btn.btn-events:hover{padding:6px 10px!important;font-size:.84rem!important}}
+/* intro line under every page title centred (Dec 8) */
+.page-hero .container > p{margin-left:auto!important;margin-right:auto!important;text-align:center}
