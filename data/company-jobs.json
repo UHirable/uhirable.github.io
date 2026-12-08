@@ -454,26 +454,19 @@
 "file": "careers-synthesia-senior-lifecycle-manager-3710e60b2f42.html",
 "title": "Senior Lifecycle Manager"
 },
+"greenhouse:adyen:8379087": {
+"company": "Adyen",
+"country": "NL",
+"date": "2026-12-07",
+"file": "careers-adyen-commercial-enablement-program-manager-8379087.html",
+"title": "Commercial Enablement Program Manager"
+},
 "greenhouse:adyen:8396282": {
 "company": "Adyen",
 "country": "NL",
 "date": "2026-12-03",
 "file": "careers-adyen-principal-product-manager-data-foundations-8396282.html",
 "title": "Principal Product Manager - Data Foundations"
-},
-"greenhouse:adyen:8402905": {
-"company": "Adyen",
-"country": "NL",
-"date": "2026-11-29",
-"file": "careers-adyen-commercial-academy-trainer-8402905.html",
-"title": "Commercial Academy Trainer"
-},
-"greenhouse:adyen:8406203": {
-"company": "Adyen",
-"country": "NL",
-"date": "2026-12-01",
-"file": "careers-adyen-head-of-corporate-legal-8406203.html",
-"title": "Head of Corporate Legal"
 },
 "greenhouse:adyen:8412175": {
 "company": "Adyen",
@@ -488,13 +481,6 @@
 "date": "2026-12-03",
 "file": "careers-adyen-employee-relations-lead-8420873.html",
 "title": "Employee Relations Lead"
-},
-"greenhouse:adyen:8433464": {
-"company": "Adyen",
-"country": "GB",
-"date": "2026-12-01",
-"file": "careers-adyen-head-of-corporate-legal-8433464.html",
-"title": "Head of Corporate Legal"
 },
 "greenhouse:adyen:8444501": {
 "company": "Adyen",
@@ -629,6 +615,13 @@
 "file": "careers-airtable-account-executive-corporate-7909563002.html",
 "title": "Account Executive, Corporate"
 },
+"greenhouse:airtable:8498915002": {
+"company": "Airtable",
+"country": "US",
+"date": "2026-04-16",
+"file": "careers-airtable-senior-solutions-architect-8498915002.html",
+"title": "Senior Solutions Architect"
+},
 "greenhouse:airtable:8579474002": {
 "company": "Airtable",
 "country": "GB",
@@ -713,6 +706,13 @@
 "file": "careers-anthropic-applied-ai-architect-industries-5502013008.html",
 "title": "Applied AI Architect, Industries"
 },
+"greenhouse:anthropic:5502942008": {
+"company": "Anthropic",
+"country": "GB",
+"date": "2026-12-07",
+"file": "careers-anthropic-applied-ai-architect-beneficial-deployments-global-education-5502942008.html",
+"title": "Applied AI Architect, Beneficial Deployments (Global Education)"
+},
 "greenhouse:asana:8293752": {
 "company": "Asana",
 "country": "CA",
@@ -733,6 +733,13 @@
 "date": "2026-11-16",
 "file": "careers-asana-head-of-content-design-8367544.html",
 "title": "Head of Content Design"
+},
+"greenhouse:asana:8367548": {
+"company": "Asana",
+"country": "CA",
+"date": "2026-12-07",
+"file": "careers-asana-staff-ux-researcher-ai-8367548.html",
+"title": "Staff UX Researcher, AI"
 },
 "greenhouse:asana:8369142": {
 "company": "Asana",
@@ -810,6 +817,13 @@
 "date": "2026-12-04",
 "file": "careers-brex-gtm-systems-lead-8972923002.html",
 "title": "GTM Systems Lead"
+},
+"greenhouse:brex:8974950002": {
+"company": "Brex",
+"country": "CA",
+"date": "2026-12-07",
+"file": "careers-brex-senior-solutions-consultant-8974950002.html",
+"title": "Senior Solutions Consultant"
 },
 "greenhouse:canonical:8186466": {
 "company": "Canonical",
@@ -1567,13 +1581,6 @@
 "file": "careers-monzo-senior-customer-operations-manager-8437963.html",
 "title": "Senior Customer Operations Manager"
 },
-"greenhouse:monzo:8441940": {
-"company": "Monzo",
-"country": "GB",
-"date": "2026-12-03",
-"file": "careers-monzo-seo-website-executive-8441940.html",
-"title": "SEO & Website Executive"
-},
 "greenhouse:n26:8364836": {
 "company": "N26",
 "country": "DE",
@@ -2035,13 +2042,6 @@
 "date": "2026-12-03",
 "file": "careers-spotify-customer-success-manager-ad-sales-897007d57b4a.html",
 "title": "Customer Success Manager, Ad Sales"
-},
-"lever:spotify:ac433bd4-3e8a-4718-924a-3473204933d1": {
-"company": "Spotify",
-"country": "GB",
-"date": "2026-12-03",
-"file": "careers-spotify-data-scientist-audiobooks-analytics-3473204933d1.html",
-"title": "Data Scientist - Audiobooks Analytics"
 },
 "lever:spotify:ae1009f2-ac77-47ea-90c0-e2f88b2019b2": {
 "company": "Spotify",
