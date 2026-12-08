@@ -9,7 +9,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=109">
+  <link rel="stylesheet" href="style.css?v=110">
 </head>
 <body>
   <header class="topbar">
@@ -36,20 +36,7 @@
   if(s==="bad"){h.textContent="This link didn't work";p.textContent="It may be old or already used. Sign up again on any page and we'll send a new link.";}
   else if(s==="later"){h.textContent="Almost there";p.textContent="We couldn't finish just now. Please press the link in the email again in a few minutes.";}})();
   </script>
-<script>
-(function(){
-  const url="https://uhirable.com/privacy";
-  const msg="U Hirable Privacy Policy:";
-  document.getElementById("share-li").href="https://www.linkedin.com/sharing/share-offsite/?url="+encodeURIComponent(url);
-  document.getElementById("share-wa").href="https://wa.me/?text="+encodeURIComponent(msg+" "+url);
-  document.getElementById("share-copy").addEventListener("click",async()=>{
-    const s=document.getElementById("copy-status");
-    try{await navigator.clipboard.writeText(url);s.textContent="Link copied!";}catch(e){s.textContent=url;}
-    setTimeout(()=>s.textContent="",2500);
-  });
-})();
-</script>
-  <footer class="footer f1">
+<footer class="footer f1">
     <div class="container">
       <div class="fcols">
         <div class="fbrand"><img loading="lazy" decoding="async" src="logo-3d.svg" width="571" height="217" alt="U Hirable"><div class="socials">
@@ -66,7 +53,7 @@
 
 
 
-  <script src="script.js?v=98"></script>
+  <script src="script.js?v=99"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/track.js?v=5" defer></script>
 </body>

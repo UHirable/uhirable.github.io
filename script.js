@@ -783,3 +783,24 @@ document.addEventListener("click", (e) => {
   }
   if (document.body) bar(); else document.addEventListener("DOMContentLoaded", bar);
 })();
+
+/* Sponsor list pages on phones: long notes above the list show two lines and open on tap, so the list is reached sooner. */
+(function () {
+  if (!window.matchMedia || !matchMedia("(max-width:720px)").matches) return;
+  var notes = document.querySelectorAll(".gd.sp .gd-note");
+  for (var i = 0; i < notes.length; i++) (function (n) {
+    if (n.textContent.length < 160) return;
+    n.classList.add("uh-clip");
+    n.addEventListener("click", function (e) { if (n.classList.contains("uh-clip")) { n.classList.remove("uh-clip"); if (e.target.tagName !== "A") e.preventDefault(); } });
+  })(notes[i]);
+  /* When live jobs sit above the official list, a first link jumps straight to the list. */
+  var jobs = document.querySelector("main #cv-jobs"), sw = document.querySelector(".gd.sp .sp-switch");
+  if (jobs && sw) {
+    var hs = document.querySelectorAll("main h2"), h = null;
+    for (var k = 0; k < hs.length; k++) if (jobs.compareDocumentPosition(hs[k]) & 4 && !jobs.contains(hs[k])) { h = hs[k]; break; }
+    if (h && !/question|source|how to use|other/i.test(h.textContent)) {
+      if (!h.id) h.id = "the-list";
+      var a = document.createElement("a"); a.className = "uh-jump"; a.href = "#" + h.id; a.textContent = "Go to the list \u2193"; sw.insertBefore(a, sw.firstChild);
+    }
+  }
+})();
