@@ -36,12 +36,17 @@
   const uhh = (el, c, kw) => { const go = () => window.UHHome && UHHome.after(el, c, kw); if (window.UHHome) return go();
     if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=2"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
     window.__uhhLoad.then(go); };
-  let seq = 0, LOC = "";
+  let seq = 0, LOC = "", HITS = -1, TOWN = "";
   async function fetchJobs(c, kw, wide) {
     const L = !wide && c === D.cc ? (LOC || D.l || "") : ""; // guide pages can fix a city or region: data-l="Manchester"; city chips (data-ls) change it
     const jooble = !JOOBLE ? Promise.resolve({ jobs: [] }) : fetch(API + "?src=jooble&cc=" + c + "&q=" + encodeURIComponent((kw + " " + L).trim()) + "&page=1").then((r) => (r.ok ? r.json() : { jobs: [] })).catch(() => ({ jobs: [] }));
     const wj = window.UHWJF && UHWJF.has(c) ? UHWJF.fetch(c, kw, L || null, 1).catch(() => ({ jobs: [] })) : Promise.resolve({ jobs: [] });
     const [j, w] = await Promise.all([jooble, wj]);
+    // The feed does not say where each job is, so a town is shown on a card only when the advert itself names it; those come first.
+    HITS = -1; TOWN = L;
+    if (L && w.jobs && w.jobs.length) { const rx = new RegExp("(^|[^a-z])" + L.toLowerCase().replace(/[^a-z0-9 ]/g, ".") + "([^a-z]|$)"); let n = 0;
+      w.jobs.forEach((x) => { x._h = rx.test((x.title + " " + x.snippet).toLowerCase()); x.location = x._h ? L : NAME[c]; if (x._h) n++; });
+      w.jobs = w.jobs.filter((x) => x._h).concat(w.jobs.filter((x) => !x._h)); HITS = n; }
     // WhatJobs (paying partner) first, then Jooble
     return { jobs: (w.jobs || []).concat((j.jobs || []).filter((x) => !uhBad(x))), total: j.totalCount || 0 };
   }
@@ -63,6 +68,8 @@
     if (jobs.length) {
       const n = Math.max(res.total, res.jobs.length);
       status.innerHTML = `<b>${n.toLocaleString()}${res.total ? "" : "+"}</b> live jobs${kw ? ` for <b>${esc(kw)}</b>` : ""} in ${esc(NAME[cc])}`;
+      { const h = box.querySelector(".cvj-head h2"), none = TOWN && HITS >= 0 && !jobs.some((x) => x._h); if (h && D.l && TITLE.endsWith(" in " + D.l)) h.textContent = none ? TITLE.slice(0, -D.l.length) + NAME[cc] : TITLE; }
+      if (TOWN && HITS >= 0) { const shown = jobs.filter((x) => x._h).length; status.innerHTML += shown ? `. <b>${shown}</b> of the jobs below ${shown === 1 ? "names" : "name"} ${esc(TOWN)}; the rest are elsewhere in ${esc(NAME[cc])}.` : `. None of them names ${esc(TOWN)} right now, so these are from other parts of ${esc(NAME[cc])}.`; }
       all.hidden = false; all.style.display = ""; all.textContent = "See all " + (kw ? kw + " " : "") + "jobs in " + NAME[cc] + " →";
     } else {
       status.className = "js-bar empty"; status.innerHTML = `No live jobs${kw ? ` for <b>${esc(kw)}</b>` : ""} in ${esc(NAME[cc])} right now. Try a shorter job title or another country.`;
