@@ -1,4 +1,11 @@
 {
+"ashby:cohere:1dfe3a84-7870-4f3c-a342-f921847288c8": {
+"company": "Cohere",
+"country": "CA",
+"date": "2026-12-09",
+"file": "careers-cohere-senior-technical-program-manager-gpu-infrastructure-capacity-f921847288c8.html",
+"title": "Senior Technical Program Manager, GPU Infrastructure & Capacity Management"
+},
 "ashby:cohere:1f084b11-4176-487b-ad1a-6c9e5c258f3f": {
 "company": "Cohere",
 "country": "DE",
@@ -298,7 +305,7 @@
 "country": "US",
 "date": "2026-09-14",
 "file": "careers-posthog-finance-manager-revenue-accounting-55db568e68c1.html",
-"title": "Finance Manager, Revenue Accounting"
+"title": "Revenue Accounting Manager"
 },
 "ashby:posthog:8dc3f33a-b930-4c54-b4c4-3e6bd2ff28d3": {
 "company": "PostHog",
@@ -454,12 +461,12 @@
 "file": "careers-synthesia-senior-lifecycle-manager-3710e60b2f42.html",
 "title": "Senior Lifecycle Manager"
 },
-"greenhouse:adyen:8379087": {
+"greenhouse:adyen:8352419": {
 "company": "Adyen",
 "country": "NL",
-"date": "2026-12-07",
-"file": "careers-adyen-commercial-enablement-program-manager-8379087.html",
-"title": "Commercial Enablement Program Manager"
+"date": "2026-12-09",
+"file": "careers-adyen-disputes-specialist-operational-support-8352419.html",
+"title": "Disputes specialist - Operational Support"
 },
 "greenhouse:adyen:8396282": {
 "company": "Adyen",
@@ -601,12 +608,12 @@
 "file": "careers-airbnb-sp-cialiste-au-support-premium-italien-8417975.html",
 "title": "Spécialiste au Support Premium (Italien)"
 },
-"greenhouse:airbnb:8428596": {
+"greenhouse:airbnb:8467045": {
 "company": "Airbnb",
-"country": "IE",
-"date": "2026-12-02",
-"file": "careers-airbnb-support-specialist-safety-8428596.html",
-"title": "Support Specialist, Safety"
+"country": "AU",
+"date": "2026-12-09",
+"file": "careers-airbnb-law-enforcement-engagement-regional-lead-apac-8467045.html",
+"title": "Law Enforcement Engagement Regional Lead, APAC"
 },
 "greenhouse:airtable:7909563002": {
 "company": "Airtable",
@@ -664,13 +671,6 @@
 "file": "careers-airtable-junior-sales-and-account-manager-8970447002.html",
 "title": "Junior Sales and Account Manager"
 },
-"greenhouse:anthropic:5447807008": {
-"company": "Anthropic",
-"country": "AU",
-"date": "2026-12-02",
-"file": "careers-anthropic-data-center-architect-csa-5447807008.html",
-"title": "Data Center Architect, CSA"
-},
 "greenhouse:anthropic:5493884008": {
 "company": "Anthropic",
 "country": "AU",
@@ -712,6 +712,13 @@
 "date": "2026-12-07",
 "file": "careers-anthropic-applied-ai-architect-beneficial-deployments-global-education-5502942008.html",
 "title": "Applied AI Architect, Beneficial Deployments (Global Education)"
+},
+"greenhouse:anthropic:5504935008": {
+"company": "Anthropic",
+"country": "GB",
+"date": "2026-12-08",
+"file": "careers-anthropic-community-engagement-manager-data-centres-united-kingdom-5504935008.html",
+"title": "Community Engagement Manager, Data Centres (United Kingdom)"
 },
 "greenhouse:asana:8293752": {
 "company": "Asana",
@@ -825,6 +832,13 @@
 "file": "careers-brex-senior-solutions-consultant-8974950002.html",
 "title": "Senior Solutions Consultant"
 },
+"greenhouse:canonical:7661586": {
+"company": "Canonical",
+"country": "GB",
+"date": "2026-02-27",
+"file": "careers-canonical-graduate-sales-development-representative-uk-7661586.html",
+"title": "Graduate Sales Development Representative (UK)"
+},
 "greenhouse:canonical:8186466": {
 "company": "Canonical",
 "country": "GB",
@@ -902,6 +916,13 @@
 "file": "careers-celonis-senior-value-engineer-banking-8204798003.html",
 "title": "Senior Value Engineer - Banking"
 },
+"greenhouse:celonis:8207126003": {
+"company": "Celonis",
+"country": "DE",
+"date": "2026-12-09",
+"file": "careers-celonis-associate-principal-product-manager-process-management-8207126003.html",
+"title": "Associate Principal Product Manager, Process Management"
+},
 "greenhouse:celonis:8216843003": {
 "company": "Celonis",
 "country": "DE",
@@ -930,13 +951,6 @@
 "file": "careers-coinbase-international-expansion-operations-associate-8402367.html",
 "title": "International Expansion Operations Associate"
 },
-"greenhouse:coinbase:8414941": {
-"company": "Coinbase",
-"country": "GB",
-"date": "2026-11-25",
-"file": "careers-coinbase-concierge-specialist-iii-8414941.html",
-"title": "Concierge Specialist III"
-},
 "greenhouse:coinbase:8415764": {
 "company": "Coinbase",
 "country": "CA",
@@ -950,6 +964,20 @@
 "date": "2026-12-01",
 "file": "careers-coinbase-complaints-analyst-iii-8434534.html",
 "title": "Complaints Analyst III"
+},
+"greenhouse:coinbase:8443257": {
+"company": "Coinbase",
+"country": "DE",
+"date": "2026-12-07",
+"file": "careers-coinbase-senior-software-engineer-8443257.html",
+"title": "Senior Software Engineer"
+},
+"greenhouse:contentful:8301092": {
+"company": "Contentful",
+"country": "GB",
+"date": "2026-10-19",
+"file": "careers-contentful-mid-market-account-executive-benelux-f-m-d-8301092.html",
+"title": "Mid Market Account Executive - Benelux(f/m/d)"
 },
 "greenhouse:contentful:8327853": {
 "company": "Contentful",
@@ -1028,6 +1056,13 @@
 "file": "careers-databricks-named-enterprise-account-executive-8968292002.html",
 "title": "Named Enterprise Account Executive"
 },
+"greenhouse:databricks:8973050002": {
+"company": "Databricks",
+"country": "AU",
+"date": "2026-12-09",
+"file": "careers-databricks-head-of-marketing-anz-8973050002.html",
+"title": "Head of Marketing, ANZ"
+},
 "greenhouse:datadog:8352757": {
 "company": "Datadog",
 "country": "IE",
@@ -1063,6 +1098,13 @@
 "file": "careers-datadog-commercial-account-executive-france-8418996.html",
 "title": "Commercial Account Executive - France"
 },
+"greenhouse:datadog:8457140": {
+"company": "Datadog",
+"country": "IE",
+"date": "2026-12-08",
+"file": "careers-datadog-customer-success-associate-france-8457140.html",
+"title": "Customer Success Associate - France"
+},
 "greenhouse:deliveroo:8434511": {
 "company": "Deliveroo",
 "country": "GB",
@@ -1097,6 +1139,13 @@
 "date": "2026-12-03",
 "file": "careers-deliveroo-senior-machine-learning-engineer-search-8441622.html",
 "title": "Senior Machine Learning Engineer - Search"
+},
+"greenhouse:deliveroo:8457693": {
+"company": "Deliveroo",
+"country": "GB",
+"date": "2026-12-08",
+"file": "careers-deliveroo-product-manager-merchant-selection-8457693.html",
+"title": "Product Manager, Merchant Selection"
 },
 "greenhouse:discord:8942144002": {
 "company": "Discord",
@@ -1161,6 +1210,13 @@
 "file": "careers-dropbox-developer-marketing-manager-campaigns-ecosystem-8427990.html",
 "title": "Developer Marketing Manager, Campaigns & Ecosystem"
 },
+"greenhouse:dropbox:8430522": {
+"company": "Dropbox",
+"country": "CA",
+"date": "2026-12-09",
+"file": "careers-dropbox-strategic-program-manager-gtm-growth-8430522.html",
+"title": "Strategic Program Manager, GTM Growth"
+},
 "greenhouse:duolingo:8442934002": {
 "company": "Duolingo",
 "country": "GB",
@@ -1195,13 +1251,6 @@
 "date": "2026-12-03",
 "file": "careers-duolingo-learning-designer-indian-languages-8971749002.html",
 "title": "Learning Designer, Indian Languages"
-},
-"greenhouse:elastic:8438064": {
-"company": "Elastic",
-"country": "IE",
-"date": "2026-12-02",
-"file": "careers-elastic-software-engineering-manager-search-relevance-elasticsearch-8438064.html",
-"title": "Software Engineering Manager - Search Relevance - Elasticsearch"
 },
 "greenhouse:elastic:8438485": {
 "company": "Elastic",
@@ -1509,7 +1558,7 @@
 "country": "CA",
 "date": "2026-12-02",
 "file": "careers-lyft-partenaire-commercial-ex-cutif-8966127002.html",
-"title": "Partenaire commercial exécutif"
+"title": "Partenaire exécutif(ve) d’affaires"
 },
 "greenhouse:lyft:8967678002": {
 "company": "Lyft",
@@ -1594,20 +1643,6 @@
 "date": "2026-11-25",
 "file": "careers-n26-senior-product-manager-investments-8416464.html",
 "title": "Senior Product Manager - Investments"
-},
-"greenhouse:n26:8417496": {
-"company": "N26",
-"country": "DE",
-"date": "2026-12-03",
-"file": "careers-n26-conversational-banking-conversation-designer-8417496.html",
-"title": "Conversational Banking : Conversation Designer"
-},
-"greenhouse:okta:8359848": {
-"company": "Okta",
-"country": "CA",
-"date": "2026-11-30",
-"file": "careers-okta-senior-technical-writer-8359848.html",
-"title": "Senior Technical Writer"
 },
 "greenhouse:okta:8359921": {
 "company": "Okta",
@@ -1959,13 +1994,6 @@
 "file": "careers-twilio-strategic-account-executive-3-central-emea-8405815.html",
 "title": "Strategic Account Executive 3 (Central EMEA)"
 },
-"greenhouse:twilio:8437974": {
-"company": "Twilio",
-"country": "IE",
-"date": "2026-12-03",
-"file": "careers-twilio-technical-support-engineer-2-8437974.html",
-"title": "Technical Support Engineer 2"
-},
 "greenhouse:vercel:6111005004": {
 "company": "Vercel",
 "country": "GB",
@@ -2035,34 +2063,6 @@
 "date": "2026-11-04",
 "file": "careers-palantir-intellectual-property-counsel-f8ed7ca4898c.html",
 "title": "Intellectual Property Counsel"
-},
-"lever:spotify:64ec24dc-f277-41b8-929d-897007d57b4a": {
-"company": "Spotify",
-"country": "GB",
-"date": "2026-12-03",
-"file": "careers-spotify-customer-success-manager-ad-sales-897007d57b4a.html",
-"title": "Customer Success Manager, Ad Sales"
-},
-"lever:spotify:ae1009f2-ac77-47ea-90c0-e2f88b2019b2": {
-"company": "Spotify",
-"country": "GB",
-"date": "2026-12-03",
-"file": "careers-spotify-staff-machine-learning-engineer-content-intelligence-e2f88b2019b2.html",
-"title": "Staff Machine Learning Engineer - Content Intelligence"
-},
-"lever:spotify:e0861d42-5d26-4d5a-a946-e69bbaa3bb7d": {
-"company": "Spotify",
-"country": "GB",
-"date": "2026-12-02",
-"file": "careers-spotify-specialist-risk-management-ai-enablement-e69bbaa3bb7d.html",
-"title": "Specialist, Risk Management & AI Enablement"
-},
-"lever:spotify:ea63e888-4901-4116-b4c4-a09bf7e3a301": {
-"company": "Spotify",
-"country": "GB",
-"date": "2026-12-03",
-"file": "careers-spotify-senior-security-grc-manager-platform-a09bf7e3a301.html",
-"title": "Senior Security GRC Manager - Platform"
 },
 "lever:zoox:04519598-88f3-4494-bc0e-755fd7c48342": {
 "company": "Zoox",
