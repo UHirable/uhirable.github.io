@@ -81,6 +81,7 @@
       <div class="box"><h2>Where visits came from</h2><div class="tw" id="sources"></div></div>
     </div>
     <div class="box" style="margin-top:14px"><h2>What they clicked</h2><div class="tw" id="clicks"></div></div>
+    <div class="box" style="margin-top:14px"><h2>Job clicks by page and visitor country</h2><p class="empty" style="margin:0 0 8px">Clicks on WhatJobs jobs, counted from 9 Dec 2026. A click pays only when the visitor is in the job's own country.</p><div class="tw" id="clickpc"></div></div>
     <div class="box"><h2>Pages</h2><div class="tw" id="pages"></div></div>
     <div class="box"><h2>By day</h2><div class="tw" id="days"></div></div>
     <div class="box"><p class="note">Days follow Cairo time; the database allowance follows Cloudflare's day, which starts at 00:00 UTC (2:00 AM in Cairo in winter, 3:00 AM in summer). A visitor is one browser on one day. Clicks count once per visitor per thing per day. "Time on a page" counts only while the page is open in front of the visitor. Search engines, link previews and your own browser are not counted. Counting started on 30 November 2026.</p></div>
@@ -174,6 +175,8 @@
     (d.clickpages || []).forEach((r) => { const i = r.key.lastIndexOf(" | "); const k = r.key.slice(0, i), p = r.key.slice(i + 3); (onPages[k] = onPages[k] || []).push([p, r.n]); });
     const fromCc = {};
     (d.clickcountries || []).forEach((r) => { const i = r.key.lastIndexOf(" | "); const k = r.key.slice(0, i), c = r.key.slice(i + 3); (fromCc[k] = fromCc[k] || []).push([c, r.n]); });
+    const pc = (d.clickpc || []).map((r) => { const i = r.key.lastIndexOf(" | "); return [r.key.slice(0, i), r.key.slice(i + 3), r.n]; });
+    limited("#clickpc", (list) => table('<th>Page</th><th>Visitor country</th><th class="n">Clicks</th>', list.map(([p, c, n]) => `<tr><td>${esc(p)}</td><td>${esc(cname(c))}</td><td class="n a">${fmt(n)}</td></tr>`), "No job clicks counted in this period yet."), pc, 20);
     const ck = Object.entries(clicks).sort((a, b) => b[1].n - a[1].n), cMax = Math.max(1, ...ck.map(([, v]) => v.n));
     limited("#clicks", (list) => table('<th>Clicked</th><th class="n">Clicks</th><th class="hide"></th>', list.map(([k, v]) => {
       const pg = (onPages[k] || []).slice(0, 4).map(([p, n]) => `${esc(p)} (${n})`).join(" · ");
