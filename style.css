@@ -1923,3 +1923,6 @@ main .btn{max-width:100%;white-space:normal;text-align:center}
 .cvj-chips span{font-size:.85rem;font-weight:800;color:#5b6478;margin-right:2px}
 .cvj-chips button{font:inherit;font-size:.9rem;font-weight:700;color:#0112ff;background:#eef0ff;border:1.5px solid #d5daff;border-radius:99px;padding:7px 14px;cursor:pointer}
 .cvj-chips button.on{background:#0112ff;border-color:#0112ff;color:#fff}
+
+.p-deal .d-rate{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 6px;white-space:nowrap;margin-top:8px;background:#fff;color:#06603a;font-size:.86rem;font-weight:700;padding:5px 12px 5px 6px;border-radius:16px;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.p-deal .d-rate b{display:inline-block;font-size:.86rem;font-weight:900;letter-spacing:0;margin:0;background:#ffc93c;color:#050b3f;padding:3px 9px;border-radius:999px}

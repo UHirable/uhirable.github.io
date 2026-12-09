@@ -27,7 +27,9 @@ const PARTNERS = [
     logo: "logo-deel.png",
     tag: "Global Hiring & EOR",
     tagline: "Hire and pay anyone in 150+ countries without opening a local company. Used by 35,000+ companies.",
-    perk: "Rated 4.8/5 on G2 from 13,900+ reviews. Talk to their team about your first hire abroad.",
+    rating: "4.8/5 on G2",
+    ratingNote: "13,900+ reviews",
+    perk: "Talk to their team about your first hire abroad.",
     cta: "Book a Free Call",
     roles: ["Employer of Record (130+ countries)", "Global Payroll (150+ countries)", "Contractors", "Contracts & Local Compliance", "Local Taxes & Benefits", "Equipment for Remote Teams"],
     link: "https://get.deel.com/srcec7c1khud"
