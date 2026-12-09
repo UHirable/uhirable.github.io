@@ -103,8 +103,8 @@ def render(sh, fname, title, desc, eyebrow, h1, sub, body, faq, crumbs, modified
     return head_top + head + top + main + bottom
 
 
-def jobs_block(cc, q, loc, title, sub, page):
-    return (f'        <section id="cv-jobs" aria-label="Live jobs" data-cc="{cc}" data-q="{esc(q)}"' + (f' data-l="{esc(loc)}"' if loc else "") +
+def jobs_block(cc, q, loc, title, sub, page, qs=""):
+    return (f'        <section id="cv-jobs" aria-label="Live jobs" data-cc="{cc}" data-q="{esc(q)}"' + (f' data-l="{esc(loc)}"' if loc else "") + (f' data-qs="{esc(qs)}"' if qs else "") +
             f' data-title="{esc(title)}" data-sub="{esc(sub)}" data-page="{page}"></section>\n')
 
 
@@ -190,7 +190,9 @@ UK_NOTE = '          <p class="gd-note"><b>A licence is not a job offer.</b> Bei
 
 
 UK_CARE_RX = re.compile(r"\bcare\b|\bcaring\b|nursing home|homecare|care home|residential home|domiciliary", re.I)
-UK_CARE_MIN = 10  # lowered from 15 on Dec 8, 2026: city care pages bring ChatGPT visits
+UK_CARE_MIN = 5  # 15 -> 10 on Dec 8, 2026, 10 -> 5 on Dec 9: city care pages bring ChatGPT visits
+UK_COUNTY_SKIP = {"cambridgeshire", "cornwall", "devon", "east sussex", "hampshire", "hertfordshire", "norfolk", "shropshire", "somerset", "west sussex", "lancashire", "suffolk", "dorset", "wiltshire", "berkshire", "lincolnshire", "staffordshire", "derbyshire", "nottinghamshire", "leicestershire", "oxfordshire", "buckinghamshire", "bedfordshire", "northamptonshire", "warwickshire", "worcestershire", "gloucestershire", "cumbria", "county durham", "tyne and wear", "west yorkshire", "south yorkshire", "north yorkshire", "greater manchester", "west midlands", "merseyside", "cheshire", "isle of wight", "fife", "gwent", "powys"}
+UK_CARE_QS = "care assistant|support worker|nurse"  # job-type chips; only types checked to return relevant jobs per town
 UK_CARE_RULE = ('          <p class="gd-note"><b>Important if you are outside the UK.</b> Since 22 July 2025 the UK no longer accepts new applications from overseas for care worker and senior care worker jobs. '
                 'People already in the UK can still switch into these jobs until 22 July 2028 if they have already worked for that employer for at least three months, and the government keeps this under review. '
                 'Nurses and other eligible health roles can still be sponsored from abroad: see our <a href="uk-nurse-visa-sponsorship-jobs.html">UK nurse visa sponsorship guide</a>.</p>\n')
@@ -214,6 +216,8 @@ def uk_care_cities(by_city, routes, sw, meta, sh, sitemap, city_pages):
         if not k or k in used:
             continue
         lst = [r for r in rs if UK_CARE_RX.search(r[0])]
+        if k in UK_COUNTY_SKIP:  # a county written in the town field: the count would understate the county, so no page
+            continue
         if len(lst) >= UK_CARE_MIN:
             short = collections.Counter(r[1] for r in lst).most_common(1)[0][0].replace("-On-", "-on-").replace(" Upon ", " upon ")
             fn = "uk-visa-sponsors-care-homes-%s.html" % slug(short)
@@ -235,7 +239,7 @@ def uk_care_cities(by_city, routes, sw, meta, sh, sitemap, city_pages):
                 f'          <p class="gd-answer">{num(n)} care homes, home care agencies and other care providers in {esc(short)} hold a Home Office licence to sponsor work visas, and {num(n_sw)} of them are licensed for the Skilled Worker route, which includes the Health and Care Worker visa. This page lists them from the official register dated {date}.</p>\n'
                 f'          <p class="sp-switch"><a href="care-home-sponsor-checker.html">Check a care home by name</a><a href="uk-visa-sponsors.html">Search all of the UK</a><a href="uk-visa-sponsors-care-homes.html">All UK care homes</a></p>\n' + UK_CARE_RULE +
                 f'          <p>We pick care providers by words in their registered name, such as care, caring, nursing home and homecare. This is a practical list and not an official classification: a few names may match by coincidence, and providers that trade under a different name will be missing. The town is the one the organisation registered with, often its head office.</p>\n' + UK_NOTE + GD_END +
-                jobs_block("uk", "care assistant", short, f"Live care jobs in {short}", "Current openings from our job-search partners. Check each advert for visa sponsorship before you apply.", "uk-sponsors-care-city") + GD +
+                jobs_block("uk", "care assistant", short, f"Live care jobs in {short}", "Current openings from our job-search partners. Check each advert for visa sponsorship before you apply.", "uk-sponsors-care-city", qs=UK_CARE_QS) + GD +
                 f'          <h2>All {num(n)} care providers in {esc(short)} on the register, A to Z</h2>\n          <p>A note in italics shows a rating other than A, or a route other than Skilled Worker.</p>\n'
                 f'          <ul class="spc-list">' + "".join(uk_item(r, routes, sw) for r in lst) + "</ul>\n"
                 f'          <h2>How to use this list</h2>\n          <ol class="gd-steps">\n'

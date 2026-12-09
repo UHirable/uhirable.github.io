@@ -1918,3 +1918,8 @@ main .btn{max-width:100%;white-space:normal;text-align:center}
 .ua-m.bot::before{content:"";position:absolute;left:-34px;top:2px;width:26px;height:26px;border-radius:50%;background:#fff url(lilo-girl.webp) center/cover;box-shadow:0 0 0 2px #ffc93c}
 @media(max-width:560px){.topbar.no-sj .hsearch{flex:0 0 58px;min-width:58px;max-width:58px;margin-left:auto}.topbar.no-sj .hsearch:focus-within{flex:1 1 auto;max-width:none}}
 @media(max-width:560px){.topbar.no-sj .hsearch:not(:focus-within) input::placeholder{color:transparent}}
+/* Job type and city chips in the live jobs box */
+.cvj-chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.cvj-chips span{font-size:.85rem;font-weight:800;color:#5b6478;margin-right:2px}
+.cvj-chips button{font:inherit;font-size:.9rem;font-weight:700;color:#0112ff;background:#eef0ff;border:1.5px solid #d5daff;border-radius:99px;padding:7px 14px;cursor:pointer}
+.cvj-chips button.on{background:#0112ff;border-color:#0112ff;color:#fff}

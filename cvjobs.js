@@ -23,6 +23,7 @@
   box.classList.add("cvj");
   box.innerHTML = `<div class="cvj-head"><h2>${esc(TITLE)}</h2>${SUB ? `<p>${esc(SUB)}</p>` : ""}</div>
     <form class="cvj-form" id="cvj-form"><label>Job title<input type="search" id="cvj-q" placeholder="e.g. Accountant, Nurse, Developer" autocomplete="off"></label><label>Country<select id="cvj-cc">${COUNTRIES.map(([c, n]) => `<option value="${c}"${c === cc ? " selected" : ""}>${n}</option>`).join("")}</select></label><button type="submit" class="btn btn-primary">Search jobs</button></form>
+    ${D.qs ? `<p class="cvj-chips" id="cvj-qs"><span>Job type</span>${D.qs.split("|").map((k, i) => `<button type="button" data-k="${esc(k)}"${i ? "" : ' class="on"'}>${esc(k)}</button>`).join("")}</p>` : ""}${D.ls ? `<p class="cvj-chips" id="cvj-ls"><span>City</span><button type="button" data-l="" class="on">All</button>${D.ls.split("|").map((k) => `<button type="button" data-l="${esc(k)}">${esc(k)}</button>`).join("")}</p>` : ""}
     <p class="js-bar" id="cvj-status">Loading live jobs…</p>
     <div class="jobs-list" id="cvj-list"></div>
     <div class="cvj-all"><a class="btn btn-soft" id="cvj-all" href="/jobs">See all jobs →</a></div>`;
@@ -35,9 +36,9 @@
   const uhh = (el, c, kw) => { const go = () => window.UHHome && UHHome.after(el, c, kw); if (window.UHHome) return go();
     if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=2"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
     window.__uhhLoad.then(go); };
-  let seq = 0;
-  async function fetchJobs(c, kw) {
-    const L = D.l && c === D.cc ? D.l : ""; // guide pages can fix a city or region: data-l="Manchester"
+  let seq = 0, LOC = "";
+  async function fetchJobs(c, kw, wide) {
+    const L = !wide && c === D.cc ? (LOC || D.l || "") : ""; // guide pages can fix a city or region: data-l="Manchester"; city chips (data-ls) change it
     const jooble = !JOOBLE ? Promise.resolve({ jobs: [] }) : fetch(API + "?src=jooble&cc=" + c + "&q=" + encodeURIComponent((kw + " " + L).trim()) + "&page=1").then((r) => (r.ok ? r.json() : { jobs: [] })).catch(() => ({ jobs: [] }));
     const wj = window.UHWJF && UHWJF.has(c) ? UHWJF.fetch(c, kw, L || null, 1).catch(() => ({ jobs: [] })) : Promise.resolve({ jobs: [] });
     const [j, w] = await Promise.all([jooble, wj]);
@@ -49,6 +50,8 @@
     status.hidden = false; status.className = "js-bar"; status.textContent = "Loading live jobs in " + NAME[cc] + "…";
     let res = await fetchJobs(cc, kw);
     if (my !== seq) return;
+    // A town or city with nothing for this job title: show the same job title across the whole country instead of an empty block.
+    if (D.cc && cc === D.cc && kw && !res.jobs.length && (LOC || D.l)) { const w = await fetchJobs(cc, kw, true); if (my !== seq) return; if (w.jobs.length) res = w; }
     // Guide pages with a fixed country: when the page's own keyword finds nothing, show any live jobs in that country instead of an empty block.
     if (auto && D.cc && kw && !res.jobs.length) { const any = await fetchJobs(cc, ""); if (my !== seq) return; if (any.jobs.length) { res = any; kw = ""; qEl.value = ""; } }
     // First automatic load: if the visitor's country has no live source yet, show US jobs instead of an empty block
@@ -74,6 +77,11 @@
   const tell = (empty, kw) => { box.dataset.loaded = "1"; box.dataset.empty = empty ? "1" : ""; box.dataset.kw = kw || ""; box.dataset.ecc = cc; document.dispatchEvent(new Event("uh:jobs")); };
   $("#cvj-form").addEventListener("submit", (e) => { e.preventDefault(); load(false); });
   ccEl.addEventListener("change", () => load(false));
+  // Quick chips on guide pages: job types (data-qs="care assistant|nurse") and cities (data-ls="Sydney|Perth")
+  box.addEventListener("click", (e) => { const b = e.target.closest && e.target.closest(".cvj-chips button"); if (!b) return;
+    b.parentNode.querySelectorAll("button").forEach((x) => x.classList.toggle("on", x === b));
+    if ("k" in b.dataset) { qEl.value = b.dataset.k; count("cv-jobs-chip/" + b.dataset.k, "Job chip: " + b.dataset.k); } else { LOC = b.dataset.l; if (D.cc) ccEl.value = D.cc; count("cv-jobs-city/" + (LOC || "all"), "Job city chip: " + (LOC || "All")); }
+    load(false); });
   box.addEventListener("click", (e) => { const a = e.target.closest && e.target.closest("a[data-src]"); if (a && a.dataset.src) count("out/" + a.dataset.src, "Job click: " + a.dataset.src); else if (e.target.closest && e.target.closest("#cvj-all")) count("cv-jobs-all/" + cc, "CV page: see all jobs " + cc); });
 
   // Load only when the block is close to the screen, so visitors who never scroll down cost no requests.
