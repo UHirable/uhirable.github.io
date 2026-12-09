@@ -23,7 +23,7 @@
   box.classList.add("cvj");
   box.innerHTML = `<div class="cvj-head"><h2>${esc(TITLE)}</h2>${SUB ? `<p>${esc(SUB)}</p>` : ""}</div>
     <form class="cvj-form" id="cvj-form"><label>Job title<input type="search" id="cvj-q" placeholder="e.g. Accountant, Nurse, Developer" autocomplete="off"></label><label>Country<select id="cvj-cc">${COUNTRIES.map(([c, n]) => `<option value="${c}"${c === cc ? " selected" : ""}>${n}</option>`).join("")}</select></label><button type="submit" class="btn btn-primary">Search jobs</button></form>
-    ${D.qs ? `<p class="cvj-chips" id="cvj-qs"><span>Job type</span>${D.qs.split("|").map((k, i) => `<button type="button" data-k="${esc(k)}"${i ? "" : ' class="on"'}>${esc(k)}</button>`).join("")}</p>` : ""}${D.ls ? `<p class="cvj-chips" id="cvj-ls"><span>City</span><button type="button" data-l="" class="on">All</button>${D.ls.split("|").map((k) => `<button type="button" data-l="${esc(k)}">${esc(k)}</button>`).join("")}</p>` : ""}
+    ${D.qs ? `<p class="cvj-chips" id="cvj-qs"><span>Job type</span>${D.q ? "" : '<button type="button" data-k="" class="on">All jobs</button>'}${D.qs.split("|").map((k, i) => `<button type="button" data-k="${esc(k)}"${D.q ? (k === D.q || (!D.qs.split("|").includes(D.q) && !i) ? ' class="on"' : "") : ""}>${esc(k)}</button>`).join("")}</p>` : ""}${D.ls ? `<p class="cvj-chips" id="cvj-ls"><span>City</span><button type="button" data-l="" class="on">All</button>${D.ls.split("|").map((k) => `<button type="button" data-l="${esc(k)}">${esc(k)}</button>`).join("")}</p>` : ""}
     <p class="js-bar" id="cvj-status">Loading live jobs…</p>
     <div class="jobs-list" id="cvj-list"></div>
     <div class="cvj-all"><a class="btn btn-soft" id="cvj-all" href="/jobs">See all jobs →</a></div>`;
