@@ -1926,3 +1926,10 @@ main .btn{max-width:100%;white-space:normal;text-align:center}
 
 .p-deal .d-rate{display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 6px;white-space:nowrap;margin-top:8px;background:#fff;color:#06603a;font-size:.86rem;font-weight:700;padding:5px 12px 5px 6px;border-radius:16px;box-shadow:0 4px 10px rgba(0,0,0,.15)}
 .p-deal .d-rate b{display:inline-block;font-size:.86rem;font-weight:900;letter-spacing:0;margin:0;background:#ffc93c;color:#050b3f;padding:3px 9px;border-radius:999px}
+/* partner cards on wide screens: 3 per row, and a short last row is centred instead of one card sitting alone (pages with class cols2 keep their 2 columns) */
+@media (min-width:1001px){
+.partners:not(.cols2){grid-template-columns:repeat(6,minmax(0,1fr))!important}
+.partners:not(.cols2)>.partner:not(#z){grid-column:span 2!important;width:auto!important;justify-self:stretch!important}
+.partners:not(.cols2)>.partner:not(#z):nth-child(3n+1):nth-last-child(2){grid-column:2/span 2!important}
+.partners:not(.cols2)>.partner:not(#z):nth-child(3n+1):last-child{grid-column:3/span 2!important}
+}
