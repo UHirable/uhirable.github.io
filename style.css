@@ -1938,3 +1938,8 @@ main .btn{max-width:100%;white-space:normal;text-align:center}
 .pj-err{display:block;color:#d92d20!important;font-weight:700}
 #pj-contact-hint[hidden],#pj-contact-err[hidden]{display:none!important}
 #pj-contact.pj-bad:focus{outline-color:#d92d20!important}
+
+.pj-rules{background:#fff1f0;border:2px solid #d92d20;border-radius:14px;padding:14px 18px;margin:0 0 18px;color:#8a1c12;font-size:.95rem;line-height:1.5}
+.pj-rules b{display:block;font-size:1.05rem;color:#b42318;margin-bottom:4px}
+.pj-rules p{margin:0 0 6px}.pj-rules ul{margin:0 0 8px;padding-left:20px}.pj-rules li{margin:3px 0}
+.pj-rules .pj-rules-end{margin:0;font-weight:800;color:#b42318}
