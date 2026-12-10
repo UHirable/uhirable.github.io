@@ -31,6 +31,11 @@
     sa: { id: "565", pub: "7506", loc: "Saudi Arabia", host: "sa.whatjobs.com", name: "Saudi Arabia" },
     qa: { id: "565", pub: "7507", loc: "Qatar", host: "qa.whatjobs.com", name: "Qatar" },
     lk: { id: "565", pub: "7614", loc: "Sri Lanka", host: "lk.whatjobs.com", name: "Sri Lanka" },
+    ie: { id: "565", pub: "7912", loc: "Ireland", host: "ie.whatjobs.com", name: "Ireland" },
+    sg: { id: "565", pub: "7913", loc: "Singapore", host: "en-sg.whatjobs.com", name: "Singapore" },
+    my: { id: "565", pub: "7914", loc: "Malaysia", host: "en-my.whatjobs.com", name: "Malaysia" },
+    hk: { id: "565", pub: "7915", loc: "Hong Kong", host: "hk.whatjobs.com", name: "Hong Kong" },
+    it: { id: "565", pub: "7916", loc: "Italy", host: "it.whatjobs.com", name: "Italy" },
     om: { id: "565", pub: "7616", loc: "", host: "en-om.whatjobs.com", name: "Oman" }
     // No jobs yet (checked Nov 12, 2026): sa 7506, qa 7507, ua 7608, jp 7613; ru 7606 has 1 job
   };

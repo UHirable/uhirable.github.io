@@ -38,7 +38,7 @@
 
   function loadScript(src) { return new Promise(function (ok) { var s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = ok; document.head.appendChild(s); }); }
   var ready = null;
-  function feed() { if (window.UHWJF) return Promise.resolve(); if (!ready) ready = loadScript("wjfeed.js?v=9"); return ready; }
+  function feed() { if (window.UHWJF) return Promise.resolve(); if (!ready) ready = loadScript("wjfeed.js?v=10"); return ready; }
 
   function addStyle() {
     if (document.getElementById("coj-style")) return;

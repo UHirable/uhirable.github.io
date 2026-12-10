@@ -38,8 +38,14 @@
     sa: { pub: "7506", loc: "Saudi Arabia" },  // returns jobs since Dec 10, 2026
     qa: { pub: "7507", loc: "Qatar" },
     lk: { pub: "7614", loc: "Sri Lanka" },       // returns jobs since Dec 9, 2026 (was empty on Nov 12)
+    ie: { pub: "7912", loc: "Ireland" },     // registered Dec 6, activated by WhatJobs Dec 9, 2026
+    sg: { pub: "7913", loc: "Singapore" },
+    my: { pub: "7914", loc: "Malaysia" },
+    hk: { pub: "7915", loc: "Hong Kong" },
+    it: { pub: "7916", loc: "Italy" },
     om: { pub: "7616", loc: "", label: "Oman" } // this feed returns nothing when the country name is sent as location
     // No jobs yet (checked Nov 12, 2026): ua 7608, jp 7613, bd 7617; ru 7606 has 1 job
+    // Checked Dec 10, 2026: th 7917 has no jobs, vn 7918 has 6
   };
   var API = "https://api.whatjobs.com/api/v1/jobinjector.js";
   var pending = {};
