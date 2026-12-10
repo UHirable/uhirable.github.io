@@ -24,6 +24,12 @@
   const isFreeMail = (v) => { const d = String(v || "").split("@").pop().trim().toLowerCase(); return FREE_MAIL.has(d) || FREE_MAIL_FAMILY.test(d); };
   const isEmail = (v) => /^[^\s@<>"',;]+@[^\s@<>"',;]+\.[a-z]{2,}$/i.test(v);
   const isLink = (v) => { try { const u = new URL(/^[a-z][a-z0-9+.-]*:/i.test(v) ? v : "https://" + v); return /^https?:$/.test(u.protocol) && /\.[a-z]{2,}$/i.test(u.hostname); } catch (e) { return false; } };
+  // As the employer types, a personal email (Gmail, Outlook, Yahoo...) turns the field red with a note under it.
+  const ce = $("#pj-contact"), ceErr = $("#pj-contact-err"), ceHint = $("#pj-contact-hint");
+  const checkContact = () => { const bad = ce && /@[^@\s]+\.[a-z]{2,}$/i.test(ce.value.trim()) && isFreeMail(ce.value);
+    if (!ce) return; ce.classList.toggle("pj-bad", !!bad); ce.setAttribute("aria-invalid", bad ? "true" : "false");
+    if (ceErr) ceErr.hidden = !bad; if (ceHint) ceHint.hidden = !!bad; };
+  if (ce) { ce.addEventListener("input", checkContact); ce.addEventListener("blur", checkContact); }
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     const d = new FormData(form), v = (k) => String(d.get(k) || "").trim();
@@ -34,7 +40,7 @@
     if (!body.website) return say("Please enter your company website, like https://company.com.", "website");
     if (!isLink(body.website)) return say("The company website is not a valid link. Write it like https://company.com.", "website");
     if (!isEmail(body.contactEmail)) return say("Please enter your work email, like you@company.com.", "contactEmail");
-    if (isFreeMail(body.contactEmail)) return say("Please use your work email on your company's domain, like you@company.com. Personal emails such as Gmail, Outlook, Yahoo or Proton are not accepted.", "contactEmail");
+    if (isFreeMail(body.contactEmail)) { checkContact(); return say("Please use your work email on your company's domain, like you@company.com. Personal emails such as Gmail, Outlook, Yahoo or Proton are not accepted.", "contactEmail"); }
     if (!body.title) return say("Please enter the job title.", "title");
     if (!body.country) return say("Please enter the country.", "country");
     if (!body.workplace) return say("Please choose the workplace: On-site, Hybrid or Remote.");

@@ -1933,3 +1933,8 @@ main .btn{max-width:100%;white-space:normal;text-align:center}
 .partners:not(.cols2)>.partner:not(#z):nth-child(3n+1):nth-last-child(2){grid-column:2/span 2!important}
 .partners:not(.cols2)>.partner:not(#z):nth-child(3n+1):last-child{grid-column:3/span 2!important}
 }
+
+#pj-contact.pj-bad{border-color:#d92d20!important;background:#fff5f4!important;box-shadow:0 0 0 3px rgba(217,45,32,.15)!important}
+.pj-err{display:block;color:#d92d20!important;font-weight:700}
+#pj-contact-hint[hidden],#pj-contact-err[hidden]{display:none!important}
+#pj-contact.pj-bad:focus{outline-color:#d92d20!important}
