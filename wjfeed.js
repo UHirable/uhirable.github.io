@@ -34,9 +34,12 @@
     nl: { pub: "7612", loc: "Netherlands" },
     ug: { pub: "7615", loc: "Uganda" },
     gr: { pub: "7504", loc: "Greece" },
-    cn: { pub: "7609", loc: "China" },       // returns jobs since Dec 9, 2026 (was empty on Nov 12)
+    cn: { pub: "7609", loc: "China" },
+    sa: { pub: "7506", loc: "Saudi Arabia" },  // returns jobs since Dec 10, 2026
+    qa: { pub: "7507", loc: "Qatar" },
+    lk: { pub: "7614", loc: "Sri Lanka" },       // returns jobs since Dec 9, 2026 (was empty on Nov 12)
     om: { pub: "7616", loc: "", label: "Oman" } // this feed returns nothing when the country name is sent as location
-    // No jobs yet (checked Nov 12, 2026): sa 7506, qa 7507, ua 7608, jp 7613, lk 7614, bd 7617; ru 7606 has 1 job
+    // No jobs yet (checked Nov 12, 2026): ua 7608, jp 7613, bd 7617; ru 7606 has 1 job
   };
   var API = "https://api.whatjobs.com/api/v1/jobinjector.js";
   var pending = {};

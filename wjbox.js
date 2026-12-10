@@ -28,6 +28,9 @@
     ug: { id: "565", pub: "7615", loc: "Uganda", host: "en-ug.whatjobs.com", name: "Uganda" },
     gr: { id: "565", pub: "7504", loc: "Greece", host: "gr.whatjobs.com", name: "Greece" },
     cn: { id: "565", pub: "7609", loc: "China", host: "cn.whatjobs.com", name: "China" },
+    sa: { id: "565", pub: "7506", loc: "Saudi Arabia", host: "sa.whatjobs.com", name: "Saudi Arabia" },
+    qa: { id: "565", pub: "7507", loc: "Qatar", host: "qa.whatjobs.com", name: "Qatar" },
+    lk: { id: "565", pub: "7614", loc: "Sri Lanka", host: "lk.whatjobs.com", name: "Sri Lanka" },
     om: { id: "565", pub: "7616", loc: "", host: "en-om.whatjobs.com", name: "Oman" }
     // No jobs yet (checked Nov 12, 2026): sa 7506, qa 7507, ua 7608, jp 7613; ru 7606 has 1 job
   };

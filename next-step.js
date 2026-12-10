@@ -34,6 +34,7 @@
     "Africa/Kampala": ["ug", "Uganda", "Uganda", ""],
     "Europe/Athens": ["gr", "Greece", "Greece", ""],
     "Asia/Shanghai": ["cn", "China", "China", ""],
+    "Asia/Colombo": ["lk", "Sri Lanka", "Sri Lanka", ""],
     "Africa/Nairobi": ["ke", "Kenya", "Kenya", ""],
     "Africa/Lagos": ["ng", "Nigeria", "Nigeria", ""],
     "Africa/Casablanca": ["ma", "Morocco", "Morocco", ""],

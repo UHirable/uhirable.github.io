@@ -22,8 +22,8 @@
   function prepare() {
     if (ready) return ready;
     var steps = [];
-    if (window.UHVisitor === undefined) steps.push(loadScript("next-step.js?v=11"));
-    if (!window.UHWJF) steps.push(loadScript("wjfeed.js?v=8"));
+    if (window.UHVisitor === undefined) steps.push(loadScript("next-step.js?v=12"));
+    if (!window.UHWJF) steps.push(loadScript("wjfeed.js?v=9"));
     ready = Promise.all(steps);
     return ready;
   }

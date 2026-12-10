@@ -380,9 +380,9 @@ function addSimilarJobs(title, countries) {
   (host && host.closest("section") ? host.closest("section") : document.body).insertAdjacentElement("afterend", sec);
   const load = (src) => new Promise((ok) => { const e = document.createElement("script"); e.src = src; e.onload = e.onerror = ok; document.body.appendChild(e); });
   (async () => {
-    if (!window.UHVisitor) await load("next-step.js?v=11");
-    await load("wjfeed.js?v=8");
-    await load("cvjobs.js?v=22");
+    if (!window.UHVisitor) await load("next-step.js?v=12");
+    await load("wjfeed.js?v=9");
+    await load("cvjobs.js?v=23");
   })();
 }
 
