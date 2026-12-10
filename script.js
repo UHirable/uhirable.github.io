@@ -160,7 +160,11 @@ const websiteCheckedBadge = (j) => {
 // "Australia, United Kingdom, United States," -> three countries, "United States preferred; overseas considered" -> United States.
 const POST_COUNTRY_ALIASES = [
   ["Worldwide", /worldwide|anywhere|global/i],
-  ["United States", /united states?( of america)?|\bu\.?s\.?a?\.?\b|america/i],
+  ["Latin America", /latin america|\blatam\b/i],
+  ["South America", /south america/i],
+  ["Central America", /central america/i],
+  ["North America", /north america/i],
+  ["United States", /united states?( of america)?|\bu\.?s\.?a?\.?\b|(?<!(latin|south|central|north) )america/i],
   ["United Kingdom", /united kingdom|\bu\.?k\.?\b|england|scotland|wales|britain/i],
   ["United Arab Emirates", /united arab emirates|\buae\b|dubai|abu dhabi/i]
 ];
@@ -169,7 +173,7 @@ const postCountries = (raw) => {
   POST_COUNTRY_ALIASES.forEach(([name, re]) => { if (re.test(t)) out.push(name); });
   let rest = t;
   POST_COUNTRY_ALIASES.forEach(([, re]) => { rest = rest.replace(new RegExp(re.source, "gi"), ","); });
-  rest.split(/[,;\/]|\band\b|\bor\b/i).map((x) => x.replace(/preferred|considered|overseas|only/gi, "").trim()).filter((x) => /^[A-Za-z][A-Za-z .'-]{2,}$/.test(x))
+  rest.split(/[,;\/]|\band\b|\bor\b/i).map((x) => x.replace(/preferred|considered|overseas|only|remote/gi, "").replace(/^[\s-]+|[\s-]+$/g, "").trim()).filter((x) => /^[A-Za-z][A-Za-z .'-]{2,}$/.test(x))
     .forEach((x) => { x = x.replace(/\b\w/g, (c) => c.toUpperCase()); if (!out.includes(x)) out.push(x); });
   return out.length ? out : [t.trim()].filter(Boolean);
 };
