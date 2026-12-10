@@ -33,6 +33,7 @@
     "Asia/Muscat": ["om", "Oman", "Oman", ""],
     "Africa/Kampala": ["ug", "Uganda", "Uganda", ""],
     "Europe/Athens": ["gr", "Greece", "Greece", ""],
+    "Asia/Shanghai": ["cn", "China", "China", ""],
     "Africa/Nairobi": ["ke", "Kenya", "Kenya", ""],
     "Africa/Lagos": ["ng", "Nigeria", "Nigeria", ""],
     "Africa/Casablanca": ["ma", "Morocco", "Morocco", ""],

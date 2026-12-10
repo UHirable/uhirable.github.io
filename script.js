@@ -362,7 +362,7 @@ if (list && typeof JOBS !== "undefined") {
 function addSimilarJobs(title, countries) {
   if (document.getElementById("cv-jobs")) return;
   // The block opens on the job's own country (the first one listed), not on the visitor's country.
-  const CC = { "United States": "us", "United Kingdom": "uk", "Canada": "ca", "Germany": "de", "UAE": "ae", "United Arab Emirates": "ae", "Saudi Arabia": "sa", "Qatar": "qa", "Kuwait": "kw", "Bahrain": "bh", "Egypt": "eg", "India": "in", "Pakistan": "pk", "South Africa": "za", "Spain": "es", "Philippines": "ph", "Indonesia": "id", "Kenya": "ke", "France": "fr", "Netherlands": "nl", "Belgium": "be", "Portugal": "pt", "Brazil": "br", "Mexico": "mx", "Argentina": "ar", "Oman": "om", "Uganda": "ug", "Greece": "gr", "Nigeria": "ng", "Morocco": "ma" };
+  const CC = { "United States": "us", "United Kingdom": "uk", "Canada": "ca", "Germany": "de", "UAE": "ae", "United Arab Emirates": "ae", "Saudi Arabia": "sa", "Qatar": "qa", "Kuwait": "kw", "Bahrain": "bh", "Egypt": "eg", "India": "in", "Pakistan": "pk", "South Africa": "za", "Spain": "es", "Philippines": "ph", "Indonesia": "id", "Kenya": "ke", "France": "fr", "Netherlands": "nl", "Belgium": "be", "Portugal": "pt", "Brazil": "br", "Mexico": "mx", "Argentina": "ar", "Oman": "om", "Uganda": "ug", "Greece": "gr", "China": "cn", "Nigeria": "ng", "Morocco": "ma" };
   const first = (countries || []).find((c) => CC[c]), jobCc = first ? CC[first] : "";
   // Job title only: drop "(…)", anything after " – " / " | " / ", ", and a trailing "in <place>" / "at <company>" / "for <…>",
   // then seniority words, keep up to 3 words and start each with a capital (Production Operator in Russia -> Production Operator).
@@ -380,9 +380,9 @@ function addSimilarJobs(title, countries) {
   (host && host.closest("section") ? host.closest("section") : document.body).insertAdjacentElement("afterend", sec);
   const load = (src) => new Promise((ok) => { const e = document.createElement("script"); e.src = src; e.onload = e.onerror = ok; document.body.appendChild(e); });
   (async () => {
-    if (!window.UHVisitor) await load("next-step.js?v=10");
-    await load("wjfeed.js?v=7");
-    await load("cvjobs.js?v=17");
+    if (!window.UHVisitor) await load("next-step.js?v=11");
+    await load("wjfeed.js?v=8");
+    await load("cvjobs.js?v=22");
   })();
 }
 
