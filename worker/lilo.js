@@ -180,7 +180,7 @@ const PAGES = [
   ["Career Boost (tools and offers for job seekers)", "/career-boost"],
   ["Get paid to train AI (Mercor, Terac and micro1 for professionals with experience in a field; Clickworker for small paid tasks from a phone or computer: surveys, voice recordings, photos, web research, app testing)", "/get-paid-to-train-ai"],
   ["Open to Work (add your profile so employers can find you)", "/open-to-work"],
-  ["Post a Job for free (employers)", "/post-a-job"],
+  ["Post a Job for free (employers; a work email on the company's own domain is required, personal emails like Gmail, Outlook, Yahoo or Proton are not accepted)", "/post-a-job"],
   ["Hiring Partners (tools and offers for companies)", "/partners"],
   ["Contact", "/contact"],
 ];

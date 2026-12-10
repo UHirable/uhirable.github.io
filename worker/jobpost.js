@@ -68,6 +68,15 @@ const line = (v, max) => String(v == null ? "" : v).replace(/[\u0000-\u001f\u007
 const text = (v, max) => String(v == null ? "" : v).replace(/\r/g, "").replace(/[\u0000-\u0009\u000b-\u001f\u007f<>]/g, " ").replace(/[ \t]+/g, " ").replace(/\n{3,}/g, "\n\n").trim().slice(0, max);
 const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const slug = (s) => String(s).toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+// Free / personal email providers. A job post's contact email must be a work email on the company's own domain.
+const FREE_MAIL = new Set(("gmail.com googlemail.com msn.com ymail.com rocketmail.com aol.com aim.com icloud.com me.com mac.com proton.me protonmail.com protonmail.ch pm.me " +
+  "tutanota.com tutanota.de tuta.io tutamail.com web.de mail.com email.com usa.com zoho.com zohomail.com zohomail.in ya.ru mail.ru inbox.ru bk.ru list.ru rambler.ru " +
+  "qq.com 163.com 126.com yeah.net sina.com sohu.com naver.com daum.net hanmail.net rediffmail.com fastmail.com fastmail.fm hey.com libero.it virgilio.it " +
+  "orange.fr wanadoo.fr free.fr laposte.net sfr.fr t-online.de freenet.de seznam.cz wp.pl o2.pl interia.pl onet.pl abv.bg mailinator.com guerrillamail.com " +
+  "yopmail.com 10minutemail.com temp-mail.org tempmail.com sharklasers.com getnada.com btinternet.com sky.com talktalk.net comcast.net att.net verizon.net " +
+  "sbcglobal.net cox.net bellsouth.net shaw.ca rogers.com sympatico.ca bigpond.com optusnet.com.au xtra.co.nz terra.com.br uol.com.br bol.com.br ig.com.br").split(" "));
+const FREE_MAIL_FAMILY = /^(yahoo|hotmail|outlook|live|gmx|yandex|windowslive)\.(com|net|[a-z]{2}|co\.[a-z]{2}|com\.[a-z]{2})$/;
+const isFreeMail = (v) => { const d = String(v || "").split("@").pop().trim().toLowerCase(); return FREE_MAIL.has(d) || FREE_MAIL_FAMILY.test(d); };
 const isEmail = (v) => /^[^\s@<>"',;]+@[^\s@<>"',;]+\.[a-z]{2,}$/i.test(v) && v.length <= 120;
 // A web link the form may store: http or https only, with a real host name. "company.com" is read as "https://company.com".
 const webLink = (v) => { try { const raw = String(v).trim(), u = new URL(/^[a-z][a-z0-9+.-]*:/i.test(raw) ? raw : "https://" + raw); return /^https?:$/.test(u.protocol) && /\.[a-z]{2,}$/i.test(u.hostname) ? u.href.slice(0, 300) : ""; } catch (e) { return ""; } };
@@ -89,6 +98,7 @@ function readForm(b) {
   if (!rawSite) return { error: "Enter your company website." };
   if (!website) return { error: "The company website is not a valid link. Write it like https://company.com." };
   if (!isEmail(contactEmail)) return { error: "Enter your work email." };
+  if (isFreeMail(contactEmail)) return { error: "Please use your work email on your company's domain, like you@company.com. Personal emails such as Gmail, Outlook, Yahoo or Proton are not accepted." };
   if (title.length < 3) return { error: "Enter the job title." };
   if (country.length < 2) return { error: "Enter the country." };
   if (!workplace) return { error: "Choose the workplace." };

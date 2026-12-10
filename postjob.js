@@ -13,6 +13,15 @@
   const say = (t, field) => { msg.hidden = false; msg.textContent = t;
     const el = field && form.elements[field];
     if (el && el.focus) { el.focus({ preventScroll: true }); el.scrollIntoView({ block: "center", behavior: "smooth" }); } else msg.scrollIntoView({ block: "center", behavior: "smooth" }); };
+  // Free / personal email providers. A job post's contact email must be a work email on the company's own domain.
+  const FREE_MAIL = new Set(("gmail.com googlemail.com msn.com ymail.com rocketmail.com aol.com aim.com icloud.com me.com mac.com proton.me protonmail.com protonmail.ch pm.me " +
+    "tutanota.com tutanota.de tuta.io tutamail.com web.de mail.com email.com usa.com zoho.com zohomail.com zohomail.in ya.ru mail.ru inbox.ru bk.ru list.ru rambler.ru " +
+    "qq.com 163.com 126.com yeah.net sina.com sohu.com naver.com daum.net hanmail.net rediffmail.com fastmail.com fastmail.fm hey.com libero.it virgilio.it " +
+    "orange.fr wanadoo.fr free.fr laposte.net sfr.fr t-online.de freenet.de seznam.cz wp.pl o2.pl interia.pl onet.pl abv.bg mailinator.com guerrillamail.com " +
+    "yopmail.com 10minutemail.com temp-mail.org tempmail.com sharklasers.com getnada.com btinternet.com sky.com talktalk.net comcast.net att.net verizon.net " +
+    "sbcglobal.net cox.net bellsouth.net shaw.ca rogers.com sympatico.ca bigpond.com optusnet.com.au xtra.co.nz terra.com.br uol.com.br bol.com.br ig.com.br").split(" "));
+  const FREE_MAIL_FAMILY = /^(yahoo|hotmail|outlook|live|gmx|yandex|windowslive)\.(com|net|[a-z]{2}|co\.[a-z]{2}|com\.[a-z]{2})$/;
+  const isFreeMail = (v) => { const d = String(v || "").split("@").pop().trim().toLowerCase(); return FREE_MAIL.has(d) || FREE_MAIL_FAMILY.test(d); };
   const isEmail = (v) => /^[^\s@<>"',;]+@[^\s@<>"',;]+\.[a-z]{2,}$/i.test(v);
   const isLink = (v) => { try { const u = new URL(/^[a-z][a-z0-9+.-]*:/i.test(v) ? v : "https://" + v); return /^https?:$/.test(u.protocol) && /\.[a-z]{2,}$/i.test(u.hostname); } catch (e) { return false; } };
   form.addEventListener("submit", async (e) => {
@@ -25,6 +34,7 @@
     if (!body.website) return say("Please enter your company website, like https://company.com.", "website");
     if (!isLink(body.website)) return say("The company website is not a valid link. Write it like https://company.com.", "website");
     if (!isEmail(body.contactEmail)) return say("Please enter your work email, like you@company.com.", "contactEmail");
+    if (isFreeMail(body.contactEmail)) return say("Please use your work email on your company's domain, like you@company.com. Personal emails such as Gmail, Outlook, Yahoo or Proton are not accepted.", "contactEmail");
     if (!body.title) return say("Please enter the job title.", "title");
     if (!body.country) return say("Please enter the country.", "country");
     if (!body.workplace) return say("Please choose the workplace: On-site, Hybrid or Remote.");
