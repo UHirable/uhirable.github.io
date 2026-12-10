@@ -34,6 +34,13 @@
 "file": "careers-cohere-business-development-representative-fe5fb48c8a89.html",
 "title": "Business Development Representative"
 },
+"ashby:cohere:abd68512-a6e1-4221-bc60-dec83623408a": {
+"company": "Cohere",
+"country": "DE",
+"date": "2026-12-09",
+"file": "careers-cohere-customer-success-manager-germany-dec83623408a.html",
+"title": "Customer Success Manager - Germany"
+},
 "ashby:cohere:bad49011-f77b-4aa7-860f-0a988a86b55f": {
 "company": "Cohere",
 "country": "CA",
@@ -326,7 +333,7 @@
 "country": "US",
 "date": "2026-11-11",
 "file": "careers-posthog-strategic-finance-f2d3085b00a0.html",
-"title": "Strategic Finance"
+"title": "Strategic Finance Manager"
 },
 "ashby:ramp:0d731586-3626-48fb-9dc5-3061ae5fd240": {
 "company": "Ramp",
@@ -482,6 +489,13 @@
 "file": "careers-adyen-commercial-counsel-8412175.html",
 "title": "Commercial Counsel"
 },
+"greenhouse:adyen:8416465": {
+"company": "Adyen",
+"country": "NL",
+"date": "2026-12-10",
+"file": "careers-adyen-team-lead-product-finance-8416465.html",
+"title": "Team Lead - Product Finance"
+},
 "greenhouse:adyen:8420873": {
 "company": "Adyen",
 "country": "NL",
@@ -622,12 +636,12 @@
 "file": "careers-airtable-account-executive-corporate-7909563002.html",
 "title": "Account Executive, Corporate"
 },
-"greenhouse:airtable:8498915002": {
+"greenhouse:airtable:8403107002": {
 "company": "Airtable",
 "country": "US",
-"date": "2026-04-16",
-"file": "careers-airtable-senior-solutions-architect-8498915002.html",
-"title": "Senior Solutions Architect"
+"date": "2026-03-03",
+"file": "careers-airtable-account-executive-corporate-8403107002.html",
+"title": "Account Executive, Corporate"
 },
 "greenhouse:airtable:8579474002": {
 "company": "Airtable",
@@ -719,6 +733,13 @@
 "date": "2026-12-08",
 "file": "careers-anthropic-community-engagement-manager-data-centres-united-kingdom-5504935008.html",
 "title": "Community Engagement Manager, Data Centres (United Kingdom)"
+},
+"greenhouse:anthropic:5507342008": {
+"company": "Anthropic",
+"country": "AU",
+"date": "2026-12-10",
+"file": "careers-anthropic-data-center-operations-lead-partner-site-operations-5507342008.html",
+"title": "Data Center Operations Lead - Partner Site Operations"
 },
 "greenhouse:asana:8293752": {
 "company": "Asana",
@@ -957,13 +978,6 @@
 "date": "2026-11-24",
 "file": "careers-coinbase-head-of-finance-canada-8415764.html",
 "title": "Head of Finance, Canada"
-},
-"greenhouse:coinbase:8434534": {
-"company": "Coinbase",
-"country": "IE",
-"date": "2026-12-01",
-"file": "careers-coinbase-complaints-analyst-iii-8434534.html",
-"title": "Complaints Analyst III"
 },
 "greenhouse:coinbase:8443257": {
 "company": "Coinbase",
@@ -1637,13 +1651,6 @@
 "file": "careers-n26-senior-product-marketing-manager-8364836.html",
 "title": "Senior Product Marketing Manager"
 },
-"greenhouse:n26:8416464": {
-"company": "N26",
-"country": "DE",
-"date": "2026-11-25",
-"file": "careers-n26-senior-product-manager-investments-8416464.html",
-"title": "Senior Product Manager - Investments"
-},
 "greenhouse:okta:8359921": {
 "company": "Okta",
 "country": "CA",
@@ -1755,13 +1762,6 @@
 "date": "2026-11-02",
 "file": "careers-robinhood-applications-developer-workday-8348035.html",
 "title": "Applications Developer, Workday"
-},
-"greenhouse:robinhood:8368340": {
-"company": "Robinhood",
-"country": "CA",
-"date": "2026-11-10",
-"file": "careers-robinhood-senior-technical-recruiter-data-8368340.html",
-"title": "Senior Technical Recruiter, Data"
 },
 "greenhouse:robinhood:8383140": {
 "company": "Robinhood",
