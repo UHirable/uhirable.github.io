@@ -72,7 +72,10 @@
   // so it points to Job Bank's official list of adverts from employers recruiting candidates from abroad.
   const btn = (h, t, ext) => `<a class="vj-c${ext ? "" : " alt"}" href="${h}"${ext ? ' target="_blank" rel="noopener"' : ""}>${t}</a>`;
   const cta = `<span class="vj-cs">${cc === "ca"
-    ? btn("https://www.jobbank.gc.ca/findajob/foreign-candidates", "Jobs from employers recruiting from abroad (Job Bank) &rarr;", true)
+    // Job Bank's own search filtered to postings open to international candidates (fglo=1), for this page's occupation
+    // (checked 11 Dec 2026: 7,950 postings in all, e.g. 593 for "cook", 109 for "farm worker"; a location filter is ignored).
+    ? btn("https://www.jobbank.gc.ca/jobsearch/jobsearch?fglo=1&sort=M" + (occ ? "&searchstring=" + encodeURIComponent(occ) : ""),
+      (occ ? esc(occ.charAt(0).toUpperCase() + occ.slice(1)) + " jobs" : "Jobs") + " open to international candidates (official Job Bank) &rarr;", true)
     : btn("/visa-sponsorship-jobs", "Jobs that offer visa sponsorship &rarr;", false).replace(" alt", "")}${box ? btn("#cv-jobs", "Live jobs on this page &darr;", false) : ""}</span>`;
   const noteEl = document.createElement("p"); noteEl.className = "vj-n solo"; noteEl.innerHTML = note + cta; place(noteEl);
 
