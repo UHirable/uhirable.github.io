@@ -190,7 +190,7 @@ UK_NOTE = '          <p class="gd-note"><b>A licence is not a job offer.</b> Bei
 
 
 UK_CARE_RX = re.compile(r"\bcare\b|\bcaring\b|nursing home|homecare|care home|residential home|domiciliary", re.I)
-UK_CARE_MIN = 5  # 15 -> 10 on Dec 8, 2026, 10 -> 5 on Dec 9: city care pages bring ChatGPT visits
+UK_CARE_MIN = 3  # 5 -> 3 on Dec 11, 2026 (UK valid clicks come from these pages); 15 -> 10 on Dec 8, 2026, 10 -> 5 on Dec 9: city care pages bring ChatGPT visits
 UK_COUNTY_SKIP = {"cambridgeshire", "cornwall", "devon", "east sussex", "hampshire", "hertfordshire", "norfolk", "shropshire", "somerset", "west sussex", "lancashire", "suffolk", "dorset", "wiltshire", "berkshire", "lincolnshire", "staffordshire", "derbyshire", "nottinghamshire", "leicestershire", "oxfordshire", "buckinghamshire", "bedfordshire", "northamptonshire", "warwickshire", "worcestershire", "gloucestershire", "cumbria", "county durham", "tyne and wear", "west yorkshire", "south yorkshire", "north yorkshire", "greater manchester", "west midlands", "merseyside", "cheshire", "isle of wight", "fife", "gwent", "powys"}
 UK_CARE_QS = "care assistant|support worker|nurse"  # job-type chips; only types checked to return relevant jobs per town
 UK_CARE_RULE = ('          <p class="gd-note"><b>Important if you are outside the UK.</b> Since 22 July 2025 the UK no longer accepts new applications from overseas for care worker and senior care worker jobs. '

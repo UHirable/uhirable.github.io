@@ -36,7 +36,8 @@
       ".uhh h3{margin:0;font-size:1.15rem;line-height:1.25;color:#141a52}.uhh p.uhh-sub{margin:0 0 14px;color:#5b6391;font-size:.92rem}" +
       ".uhh .jobs-list{margin:0}.uhh-more{margin:12px 0 0;text-align:center}.uhh-more a{font-weight:800;color:#0112ff;text-decoration:none}.uhh-more a:hover{text-decoration:underline}" +
       ".uhh .apply-btn{color:#fff!important}" +
-      "@media (max-width:640px){.uhh .job-card:nth-child(n+3){display:none}}";
+      "@media (max-width:640px){.uhh .job-card:nth-child(n+3){display:none}.uhh.uhh-big .job-card:nth-child(-n+4){display:block}}" +
+      ".uhh.uhh-big{border:2px solid #12b76a}.uhh.uhh-big h3{font-size:1.3rem}";
     document.head.appendChild(st);
   }
 
@@ -63,15 +64,16 @@
         return UHWJF.fetch(v.cc, "", null, 1).catch(function () { return { jobs: [] }; }); // too few for the same job title: any live jobs
       }).then(function (r) {
         if (my !== seq) return;
-        var jobs = (r.jobs || []).slice(0, SHOW);
+        var top = !!(window.__uhhTop && window.__uhhTop()); // sponsor pages: bigger box at the top (UK visitors on Canada pages, Dec 11, 2026)
+        var jobs = (r.jobs || []).slice(0, top ? 6 : SHOW);
         var o = document.getElementById("uhh-box"); if (o) o.remove();
         if (!jobs.length) return;
         addStyle();
         var where = v.label || v.country;
         var box = document.createElement("section");
-        box.id = "uhh-box"; box.className = "uhh";
+        box.id = "uhh-box"; box.className = top ? "uhh uhh-big" : "uhh";
         box.innerHTML = '<div class="uhh-top"><span class="uhh-dot"></span><h3>Hiring now in ' + esc(where) + "</h3></div>" +
-          '<p class="uhh-sub">Live openings where you are, while you plan your next move.</p>' +
+          '<p class="uhh-sub">' + (top ? "You are in " + esc(where) + ". These employers are hiring there right now, so you can apply while you plan your move." : "Live openings where you are, while you plan your next move.") + "</p>" +
           '<div class="jobs-list">' + jobs.map(card).join("") + "</div>" +
           '<p class="uhh-more"><a href="/jobs?country=' + encodeURIComponent(v.country) + '">See more jobs in ' + esc(where) + " →</a></p>";
         var ref = (window.__uhhTop && window.__uhhTop()) || null; // sponsor pages: the box goes at the top, above the visa jobs box

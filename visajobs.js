@@ -82,7 +82,7 @@
   const uhh = () => { const el = document.querySelector(".vj") || (noteEl.parentNode ? noteEl : null); if (window.UHHome && el) UHHome.after(el, cc, occ); };
   if (window.UHHome) uhh();
   else {
-    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=2"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
+    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=3"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
     window.__uhhLoad.then(uhh);
   }
 

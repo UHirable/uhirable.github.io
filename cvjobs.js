@@ -34,7 +34,7 @@
 
   // "Hiring now in <visitor's country>" box under the jobs (homejobs.js), loaded only when needed.
   const uhh = (el, c, kw) => { const go = () => window.UHHome && UHHome.after(el, c, kw); if (window.UHHome) return go();
-    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=2"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
+    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=3"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
     window.__uhhLoad.then(go); };
   let seq = 0, LOC = "", HITS = -1, TOWN = "";
   async function fetchJobs(c, kw, wide) {

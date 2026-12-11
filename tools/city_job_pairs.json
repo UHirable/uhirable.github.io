@@ -1,0 +1,754 @@
+{
+"au|aged-care|Sydney": [
+20,
+20
+],
+"au|aged-care|Melbourne": [
+20,
+20
+],
+"au|aged-care|Brisbane": [
+20,
+20
+],
+"au|aged-care|Perth": [
+20,
+20
+],
+"au|aged-care|Adelaide": [
+20,
+20
+],
+"au|aged-care|Gold Coast": [
+20,
+20
+],
+"au|aged-care|Canberra": [
+20,
+20
+],
+"au|aged-care|Newcastle": [
+20,
+20
+],
+"au|aged-care|Hobart": [
+20,
+20
+],
+"au|aged-care|Darwin": [
+20,
+20
+],
+"au|aged-care|Geelong": [
+20,
+20
+],
+"au|aged-care|Townsville": [
+20,
+20
+],
+"au|aged-care|Wollongong": [
+20,
+20
+],
+"au|aged-care|Sunshine Coast": [
+20,
+20
+],
+"au|aged-care|Cairns": [
+20,
+20
+],
+"au|aged-care|Toowoomba": [
+20,
+20
+],
+"au|aged-care|Ballarat": [
+20,
+20
+],
+"au|aged-care|Bendigo": [
+20,
+20
+],
+"au|disability-support-worker|Sydney": [
+20,
+20
+],
+"au|disability-support-worker|Melbourne": [
+20,
+20
+],
+"au|disability-support-worker|Brisbane": [
+20,
+20
+],
+"au|disability-support-worker|Perth": [
+20,
+20
+],
+"au|disability-support-worker|Adelaide": [
+20,
+20
+],
+"au|disability-support-worker|Gold Coast": [
+20,
+20
+],
+"au|disability-support-worker|Canberra": [
+20,
+20
+],
+"au|disability-support-worker|Newcastle": [
+20,
+20
+],
+"au|disability-support-worker|Hobart": [
+20,
+20
+],
+"au|disability-support-worker|Darwin": [
+20,
+20
+],
+"au|disability-support-worker|Geelong": [
+20,
+20
+],
+"au|disability-support-worker|Townsville": [
+20,
+20
+],
+"au|disability-support-worker|Wollongong": [
+20,
+20
+],
+"au|disability-support-worker|Sunshine Coast": [
+20,
+20
+],
+"au|disability-support-worker|Cairns": [
+20,
+20
+],
+"au|disability-support-worker|Toowoomba": [
+20,
+20
+],
+"au|disability-support-worker|Ballarat": [
+20,
+20
+],
+"au|disability-support-worker|Bendigo": [
+20,
+20
+],
+"au|registered-nurse|Sydney": [
+20,
+20
+],
+"au|registered-nurse|Melbourne": [
+20,
+20
+],
+"au|registered-nurse|Brisbane": [
+20,
+20
+],
+"au|registered-nurse|Perth": [
+20,
+20
+],
+"au|registered-nurse|Adelaide": [
+20,
+20
+],
+"au|registered-nurse|Gold Coast": [
+20,
+20
+],
+"au|registered-nurse|Canberra": [
+20,
+20
+],
+"au|registered-nurse|Newcastle": [
+20,
+20
+],
+"au|registered-nurse|Hobart": [
+20,
+20
+],
+"au|registered-nurse|Darwin": [
+20,
+20
+],
+"au|registered-nurse|Geelong": [
+20,
+20
+],
+"au|registered-nurse|Townsville": [
+20,
+20
+],
+"au|registered-nurse|Wollongong": [
+20,
+20
+],
+"au|registered-nurse|Sunshine Coast": [
+20,
+20
+],
+"au|registered-nurse|Cairns": [
+20,
+20
+],
+"au|registered-nurse|Toowoomba": [
+20,
+20
+],
+"au|registered-nurse|Ballarat": [
+20,
+20
+],
+"au|registered-nurse|Bendigo": [
+20,
+20
+],
+"au|assistant-in-nursing|Sydney": [
+20,
+20
+],
+"au|assistant-in-nursing|Brisbane": [
+20,
+20
+],
+"au|assistant-in-nursing|Newcastle": [
+20,
+20
+],
+"us|cdl-truck-driver|Houston": [
+20,
+20
+],
+"us|cdl-truck-driver|Dallas": [
+20,
+20
+],
+"us|cdl-truck-driver|Chicago": [
+20,
+20
+],
+"us|cdl-truck-driver|Phoenix": [
+20,
+20
+],
+"us|cdl-truck-driver|Atlanta": [
+20,
+20
+],
+"us|cdl-truck-driver|Los Angeles": [
+20,
+20
+],
+"us|cdl-truck-driver|New York": [
+20,
+20
+],
+"us|cdl-truck-driver|Philadelphia": [
+20,
+20
+],
+"us|cdl-truck-driver|San Antonio": [
+20,
+20
+],
+"us|cdl-truck-driver|Charlotte": [
+20,
+20
+],
+"us|cdl-truck-driver|Columbus": [
+20,
+20
+],
+"us|cdl-truck-driver|Indianapolis": [
+20,
+20
+],
+"us|cdl-truck-driver|Jacksonville": [
+20,
+20
+],
+"us|cdl-truck-driver|Memphis": [
+20,
+20
+],
+"us|cdl-truck-driver|Las Vegas": [
+20,
+20
+],
+"us|cdl-truck-driver|Denver": [
+20,
+20
+],
+"us|cdl-truck-driver|Nashville": [
+20,
+20
+],
+"us|cdl-truck-driver|Orlando": [
+20,
+20
+],
+"us|cdl-truck-driver|Fort Worth": [
+20,
+20
+],
+"us|cdl-truck-driver|Austin": [
+20,
+20
+],
+"us|warehouse|Houston": [
+20,
+20
+],
+"us|warehouse|Dallas": [
+20,
+20
+],
+"us|warehouse|Phoenix": [
+20,
+20
+],
+"us|warehouse|Atlanta": [
+20,
+20
+],
+"us|warehouse|Los Angeles": [
+20,
+20
+],
+"us|warehouse|New York": [
+20,
+20
+],
+"us|warehouse|Charlotte": [
+20,
+20
+],
+"us|warehouse|Columbus": [
+20,
+20
+],
+"us|warehouse|Indianapolis": [
+20,
+20
+],
+"us|warehouse|Jacksonville": [
+20,
+20
+],
+"us|warehouse|Memphis": [
+20,
+20
+],
+"us|warehouse|Nashville": [
+20,
+20
+],
+"us|warehouse|Fort Worth": [
+20,
+20
+],
+"us|warehouse|Austin": [
+20,
+20
+],
+"us|delivery-driver|Houston": [
+20,
+20
+],
+"us|delivery-driver|Dallas": [
+20,
+20
+],
+"us|delivery-driver|New York": [
+20,
+20
+],
+"us|delivery-driver|Philadelphia": [
+20,
+20
+],
+"us|delivery-driver|San Antonio": [
+20,
+20
+],
+"us|delivery-driver|Charlotte": [
+20,
+20
+],
+"us|delivery-driver|Indianapolis": [
+20,
+20
+],
+"us|delivery-driver|Denver": [
+20,
+20
+],
+"us|delivery-driver|Nashville": [
+20,
+20
+],
+"us|delivery-driver|Fort Worth": [
+20,
+20
+],
+"us|delivery-driver|Austin": [
+20,
+20
+],
+"us|forklift-operator|Houston": [
+20,
+20
+],
+"us|forklift-operator|Dallas": [
+20,
+20
+],
+"us|forklift-operator|Chicago": [
+20,
+20
+],
+"us|forklift-operator|New York": [
+20,
+20
+],
+"us|forklift-operator|Charlotte": [
+20,
+20
+],
+"us|forklift-operator|Fort Worth": [
+20,
+20
+],
+"us|cna|Houston": [
+20,
+20
+],
+"us|cna|Dallas": [
+20,
+20
+],
+"us|cna|Phoenix": [
+20,
+20
+],
+"us|cna|Los Angeles": [
+20,
+20
+],
+"us|cna|New York": [
+20,
+20
+],
+"us|cna|Philadelphia": [
+20,
+20
+],
+"us|cna|Charlotte": [
+20,
+20
+],
+"us|cna|Memphis": [
+20,
+20
+],
+"us|cna|Las Vegas": [
+20,
+20
+],
+"us|cna|Nashville": [
+20,
+20
+],
+"us|cna|Fort Worth": [
+20,
+20
+],
+"us|home-health-aide|Houston": [
+20,
+20
+],
+"us|home-health-aide|Dallas": [
+20,
+20
+],
+"us|home-health-aide|Phoenix": [
+20,
+20
+],
+"us|home-health-aide|Atlanta": [
+20,
+20
+],
+"us|home-health-aide|New York": [
+20,
+20
+],
+"us|home-health-aide|Charlotte": [
+20,
+20
+],
+"us|home-health-aide|Fort Worth": [
+20,
+20
+],
+"us|caregiver|Houston": [
+20,
+20
+],
+"us|caregiver|Dallas": [
+20,
+20
+],
+"us|caregiver|Phoenix": [
+20,
+20
+],
+"us|caregiver|Atlanta": [
+20,
+20
+],
+"us|caregiver|Charlotte": [
+20,
+20
+],
+"us|caregiver|Columbus": [
+20,
+20
+],
+"us|caregiver|Denver": [
+20,
+20
+],
+"us|caregiver|Nashville": [
+20,
+20
+],
+"us|caregiver|Fort Worth": [
+20,
+20
+],
+"us|caregiver|Austin": [
+20,
+20
+],
+"us|registered-nurse|Houston": [
+20,
+20
+],
+"us|registered-nurse|Dallas": [
+20,
+20
+],
+"us|registered-nurse|Chicago": [
+20,
+20
+],
+"us|registered-nurse|Phoenix": [
+20,
+20
+],
+"us|registered-nurse|Atlanta": [
+20,
+20
+],
+"us|registered-nurse|Los Angeles": [
+20,
+20
+],
+"us|registered-nurse|New York": [
+20,
+20
+],
+"us|registered-nurse|Philadelphia": [
+20,
+20
+],
+"us|registered-nurse|San Antonio": [
+20,
+20
+],
+"us|registered-nurse|Charlotte": [
+20,
+20
+],
+"us|registered-nurse|Columbus": [
+20,
+20
+],
+"us|registered-nurse|Indianapolis": [
+20,
+20
+],
+"us|registered-nurse|Jacksonville": [
+20,
+20
+],
+"us|registered-nurse|Memphis": [
+20,
+20
+],
+"us|registered-nurse|Las Vegas": [
+20,
+20
+],
+"us|registered-nurse|Denver": [
+20,
+20
+],
+"us|registered-nurse|Nashville": [
+20,
+20
+],
+"us|registered-nurse|Orlando": [
+20,
+20
+],
+"us|registered-nurse|Fort Worth": [
+20,
+20
+],
+"us|registered-nurse|Austin": [
+20,
+20
+],
+"us|medical-assistant|Houston": [
+20,
+20
+],
+"us|medical-assistant|Dallas": [
+20,
+20
+],
+"us|medical-assistant|Chicago": [
+20,
+20
+],
+"us|medical-assistant|Phoenix": [
+20,
+20
+],
+"us|medical-assistant|Los Angeles": [
+20,
+20
+],
+"us|medical-assistant|New York": [
+20,
+20
+],
+"us|medical-assistant|San Antonio": [
+20,
+20
+],
+"us|medical-assistant|Charlotte": [
+20,
+20
+],
+"us|medical-assistant|Indianapolis": [
+20,
+20
+],
+"us|medical-assistant|Las Vegas": [
+20,
+20
+],
+"us|medical-assistant|Denver": [
+20,
+20
+],
+"us|medical-assistant|Orlando": [
+20,
+20
+],
+"us|medical-assistant|Fort Worth": [
+20,
+20
+],
+"us|medical-assistant|Austin": [
+20,
+20
+],
+"us|customer-service|Houston": [
+20,
+20
+],
+"us|customer-service|Dallas": [
+20,
+20
+],
+"us|customer-service|Atlanta": [
+20,
+20
+],
+"us|customer-service|Los Angeles": [
+20,
+20
+],
+"us|customer-service|New York": [
+20,
+20
+],
+"us|customer-service|Philadelphia": [
+20,
+20
+],
+"us|customer-service|San Antonio": [
+20,
+20
+],
+"us|customer-service|Charlotte": [
+20,
+20
+],
+"us|customer-service|Columbus": [
+20,
+20
+],
+"us|customer-service|Indianapolis": [
+20,
+20
+],
+"us|customer-service|Jacksonville": [
+20,
+20
+],
+"us|customer-service|Memphis": [
+20,
+20
+],
+"us|customer-service|Las Vegas": [
+20,
+20
+],
+"us|customer-service|Denver": [
+20,
+20
+],
+"us|customer-service|Nashville": [
+20,
+20
+],
+"us|customer-service|Orlando": [
+20,
+20
+],
+"us|customer-service|Fort Worth": [
+20,
+20
+],
+"us|customer-service|Austin": [
+20,
+20
+]
+}

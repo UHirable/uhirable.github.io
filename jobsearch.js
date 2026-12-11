@@ -10,7 +10,7 @@
   const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   // "Hiring now in <visitor's country>" box under the jobs (homejobs.js), loaded only when needed.
   const uhh = (el, c, kw) => { const go = () => window.UHHome && UHHome.after(el, c, kw); if (window.UHHome) return go();
-    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=1"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
+    if (!window.__uhhLoad) window.__uhhLoad = new Promise((ok) => { const s = document.createElement("script"); s.src = "homejobs.js?v=3"; s.onload = ok; s.onerror = ok; document.head.appendChild(s); });
     window.__uhhLoad.then(go); };
   const sel = $("#country-filter"), box = $("#search-box"), wrap = $("#live-wrap"), list = $("#live-list"), status = $("#live-status"), more = $("#live-more"), ownList = $("#jobs-list"), countEl = $("#jobs-count");
   if (!sel || !wrap) return;
