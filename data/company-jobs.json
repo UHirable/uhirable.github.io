@@ -55,20 +55,6 @@
 "file": "careers-cohere-technical-program-manager-model-delivery-a9e01d2facf2.html",
 "title": "Technical Program Manager, Model Delivery"
 },
-"ashby:elevenlabs:445bbe06-55ea-4bce-ac3c-2f4b85841872": {
-"company": "ElevenLabs",
-"country": "AU",
-"date": "2026-11-30",
-"file": "careers-elevenlabs-public-sector-partnerships-australia-2f4b85841872.html",
-"title": "Public Sector Partnerships - Australia"
-},
-"ashby:elevenlabs:4aaebda4-53be-424c-8246-cde77ff853bb": {
-"company": "ElevenLabs",
-"country": "GB",
-"date": "2026-11-27",
-"file": "careers-elevenlabs-company-operations-lead-cde77ff853bb.html",
-"title": "Company Operations Lead"
-},
 "ashby:elevenlabs:b3dd0a00-6223-405b-9064-8619e98fa6e6": {
 "company": "ElevenLabs",
 "country": "GB",
@@ -145,13 +131,6 @@
 "date": "2026-12-01",
 "file": "careers-linear-sales-enablement-4634075b3db8.html",
 "title": "Sales Enablement"
-},
-"ashby:lovable:1340bc94-1c11-459b-9e0f-481d5f3a588d": {
-"company": "Lovable",
-"country": "GB",
-"date": "2026-11-12",
-"file": "careers-lovable-head-of-payments-481d5f3a588d.html",
-"title": "Head of Payments"
 },
 "ashby:lovable:85d689a5-3e1d-410e-8aaf-eb6480198a83": {
 "company": "Lovable",
@@ -517,12 +496,12 @@
 "file": "careers-adyen-senior-payments-partnerships-manager-mastercard-8447135.html",
 "title": "Senior Payments Partnerships Manager - Mastercard"
 },
-"greenhouse:affirm:8196691003": {
-"company": "Affirm",
-"country": "CA",
-"date": "2026-11-20",
-"file": "careers-affirm-software-engineer-i-fullstack-disputes-platform-8196691003.html",
-"title": "Software Engineer I, Fullstack (Disputes Platform)"
+"greenhouse:adyen:8456758": {
+"company": "Adyen",
+"country": "NL",
+"date": "2026-12-11",
+"file": "careers-adyen-associate-payment-risk-operations-analyst-8456758.html",
+"title": "Associate Payment Risk Operations Analyst"
 },
 "greenhouse:affirm:8199163003": {
 "company": "Affirm",
@@ -530,13 +509,6 @@
 "date": "2026-11-27",
 "file": "careers-affirm-senior-software-engineer-backend-trust-infra-8199163003.html",
 "title": "Senior Software Engineer, Backend (Trust Infra)"
-},
-"greenhouse:affirm:8201471003": {
-"company": "Affirm",
-"country": "CA",
-"date": "2026-11-20",
-"file": "careers-affirm-software-engineer-i-backend-streaming-infra-8201471003.html",
-"title": "Software Engineer I, Backend (Streaming Infra)"
 },
 "greenhouse:affirm:8206243003": {
 "company": "Affirm",
@@ -572,6 +544,13 @@
 "date": "2026-12-04",
 "file": "careers-affirm-gtm-enablement-lead-8222343003.html",
 "title": "GTM Enablement Lead"
+},
+"greenhouse:affirm:8223056003": {
+"company": "Affirm",
+"country": "CA",
+"date": "2026-12-11",
+"file": "careers-affirm-analytics-lead-full-stack-merchant-pricing-8223056003.html",
+"title": "Analytics Lead, Full Stack (Merchant Pricing)"
 },
 "greenhouse:airbnb:8377478": {
 "company": "Airbnb",
@@ -965,6 +944,13 @@
 "file": "careers-celonis-account-executive-public-sector-germany-8221070003.html",
 "title": "Account Executive - Public Sector Germany"
 },
+"greenhouse:coinbase:8382718": {
+"company": "Coinbase",
+"country": "IE",
+"date": "2026-11-12",
+"file": "careers-coinbase-compliance-international-investigations-associate-8382718.html",
+"title": "Compliance, International Investigations Associate"
+},
 "greenhouse:coinbase:8402367": {
 "company": "Coinbase",
 "country": "GB",
@@ -992,6 +978,13 @@
 "date": "2026-10-19",
 "file": "careers-contentful-mid-market-account-executive-benelux-f-m-d-8301092.html",
 "title": "Mid Market Account Executive - Benelux(f/m/d)"
+},
+"greenhouse:contentful:8301112": {
+"company": "Contentful",
+"country": "GB",
+"date": "2026-10-19",
+"file": "careers-contentful-mid-market-account-executive-dutch-speaking-f-m-d-8301112.html",
+"title": "Mid Market Account Executive - Dutch Speaking (f/m/d)"
 },
 "greenhouse:contentful:8327853": {
 "company": "Contentful",
@@ -1077,6 +1070,13 @@
 "file": "careers-databricks-head-of-marketing-anz-8973050002.html",
 "title": "Head of Marketing, ANZ"
 },
+"greenhouse:databricks:8980913002": {
+"company": "Databricks",
+"country": "DE",
+"date": "2026-12-11",
+"file": "careers-databricks-delivery-solutions-architect-8980913002.html",
+"title": "Delivery Solutions Architect"
+},
 "greenhouse:datadog:8352757": {
 "company": "Datadog",
 "country": "IE",
@@ -1111,6 +1111,13 @@
 "date": "2026-11-30",
 "file": "careers-datadog-commercial-account-executive-france-8418996.html",
 "title": "Commercial Account Executive - France"
+},
+"greenhouse:datadog:8429083": {
+"company": "Datadog",
+"country": "AE",
+"date": "2026-12-11",
+"file": "careers-datadog-director-enterprise-sales-gcc-8429083.html",
+"title": "Director, Enterprise Sales (GCC)"
 },
 "greenhouse:datadog:8457140": {
 "company": "Datadog",
@@ -1161,6 +1168,13 @@
 "file": "careers-deliveroo-product-manager-merchant-selection-8457693.html",
 "title": "Product Manager, Merchant Selection"
 },
+"greenhouse:deliveroo:8463527": {
+"company": "Deliveroo",
+"country": "GB",
+"date": "2026-12-11",
+"file": "careers-deliveroo-director-of-merchant-experience-8463527.html",
+"title": "Director of Merchant Experience"
+},
 "greenhouse:discord:8942144002": {
 "company": "Discord",
 "country": "US",
@@ -1189,6 +1203,20 @@
 "file": "careers-discord-director-global-legal-response-operations-8966200002.html",
 "title": "Director, Global Legal Response Operations"
 },
+"greenhouse:discord:8979792002": {
+"company": "Discord",
+"country": "AU",
+"date": "2026-12-10",
+"file": "careers-discord-apac-law-enforcement-outreach-manager-8979792002.html",
+"title": "APAC Law Enforcement Outreach Manager"
+},
+"greenhouse:dropbox:8328492": {
+"company": "Dropbox",
+"country": "CA",
+"date": "2026-12-11",
+"file": "careers-dropbox-fde-ai-platform-engineering-manager-corp-it-8328492.html",
+"title": "FDE & AI Platform Engineering Manager, Corp IT"
+},
 "greenhouse:dropbox:8381093": {
 "company": "Dropbox",
 "country": "CA",
@@ -1202,13 +1230,6 @@
 "date": "2026-12-03",
 "file": "careers-dropbox-finance-transformation-project-manager-order-to-cash-8386763.html",
 "title": "Finance Transformation Project Manager, Order to Cash"
-},
-"greenhouse:dropbox:8411604": {
-"company": "Dropbox",
-"country": "CA",
-"date": "2026-12-02",
-"file": "careers-dropbox-customer-success-business-operations-manager-8411604.html",
-"title": "Customer Success Business Operations Manager"
 },
 "greenhouse:dropbox:8411611": {
 "company": "Dropbox",
@@ -1230,13 +1251,6 @@
 "date": "2026-12-09",
 "file": "careers-dropbox-strategic-program-manager-gtm-growth-8430522.html",
 "title": "Strategic Program Manager, GTM Growth"
-},
-"greenhouse:duolingo:8442934002": {
-"company": "Duolingo",
-"country": "GB",
-"date": "2026-02-27",
-"file": "careers-duolingo-senior-creative-director-marketing-8442934002.html",
-"title": "Senior Creative Director, Marketing"
 },
 "greenhouse:duolingo:8858333002": {
 "company": "Duolingo",
@@ -1630,13 +1644,6 @@
 "file": "careers-monzo-director-of-conduct-compliance-risk-8411167.html",
 "title": "Director of Conduct & Compliance Risk"
 },
-"greenhouse:monzo:8433229": {
-"company": "Monzo",
-"country": "IE",
-"date": "2026-12-01",
-"file": "careers-monzo-business-recruiter-12-month-fixed-term-contract-8433229.html",
-"title": "Business Recruiter, 12-Month Fixed-Term Contract"
-},
 "greenhouse:monzo:8437963": {
 "company": "Monzo",
 "country": "IE",
@@ -1692,13 +1699,6 @@
 "date": "2026-11-18",
 "file": "careers-pinterest-sr-client-account-manager-home-retail-nordics-english-speaki-8334144.html",
 "title": "Sr. Client Account Manager, Home Retail - Nordics (English Speaking)"
-},
-"greenhouse:pinterest:8384909": {
-"company": "Pinterest",
-"country": "CA",
-"date": "2026-11-16",
-"file": "careers-pinterest-lead-client-partner-retail-12-month-fixed-term-8384909.html",
-"title": "Lead Client Partner, Retail (12 month fixed-term)"
 },
 "greenhouse:pinterest:8395884": {
 "company": "Pinterest",
