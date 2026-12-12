@@ -96,7 +96,7 @@
     box.id = "uhh-box"; box.className = top ? "uhh uhh-big" : "uhh";
     box.innerHTML = '<div class="uhh-top"><span class="uhh-dot"></span><h3>Hiring now in ' + esc(name) + "</h3></div>" +
       '<p class="uhh-sub">' + (top ? "You are in " + esc(name) + ". These employers are hiring there right now, so you can apply while you plan your move." : "Live openings where you are, while you plan your next move.") + "</p>" +
-      '<div class="uhh-cj" style="background:#fff;border-radius:16px;border:1.5px solid #dfe4ff;padding:4px 8px;overflow:hidden;min-height:140px"></div>';
+      '<div class="uhh-cj" style="background:#fff;border-radius:16px;border:1.5px solid #dfe4ff;padding:4px 8px;overflow-x:hidden;overflow-y:auto;min-height:140px;max-height:430px"></div>';
     place(box, el);
     var frame = box.querySelector(".uhh-cj"), tall = false, gone = 0;
     var onMsg = function (e) {
