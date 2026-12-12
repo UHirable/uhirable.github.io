@@ -28,7 +28,16 @@
   const ce = $("#pj-contact"), ceErr = $("#pj-contact-err"), ceHint = $("#pj-contact-hint");
   const checkContact = () => { const bad = ce && /@[^@\s]+\.[a-z]{2,}$/i.test(ce.value.trim()) && isFreeMail(ce.value);
     if (!ce) return; ce.classList.toggle("pj-bad", !!bad); ce.setAttribute("aria-invalid", bad ? "true" : "false");
-    if (ceErr) ceErr.hidden = !bad; if (ceHint) ceHint.hidden = !!bad; };
+    if (ceErr) ceErr.hidden = !bad; if (ceHint) ceHint.hidden = !!bad;
+    if (tipEmail) { tipEmail.hidden = !bad; if (bad) seen("Tip shown: company email (Google Workspace)"); } };
+  // Two notes inside the form, each shown only when it fits (12 Dec 2026): a personal email is typed -> where to get a company email;
+  // Remote is chosen -> paying and finding remote staff. Each is counted once per visit on the site-stats page, so we know how often it is seen.
+  const tipEmail = $("#pj-tip-email"), tipRemote = $("#pj-tip-remote"), seenTips = {};
+  const seen = (k) => { if (seenTips[k]) return; seenTips[k] = 1;
+    try { if (localStorage.getItem("uh_owner") === "1") return; } catch (e) {}
+    try { const body = JSON.stringify({ e: "clk", p: location.pathname, k }); if (!(navigator.sendBeacon && navigator.sendBeacon("/api/site/t", body))) fetch("/api/site/t", { method: "POST", body, keepalive: true }).catch(() => {}); } catch (e) {} };
+  const checkRemote = () => { if (!tipRemote) return; const on = !!form.querySelector('input[name="workplace"][value="Remote"]:checked'); tipRemote.hidden = !on; if (on) seen("Tip shown: hiring remotely (Deel, Remote Leverage)"); };
+  form.querySelectorAll('input[name="workplace"]').forEach((r) => r.addEventListener("change", checkRemote));
   if (ce) { ce.addEventListener("input", checkContact); ce.addEventListener("blur", checkContact); }
   form.addEventListener("submit", async (e) => {
     e.preventDefault();

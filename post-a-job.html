@@ -30,6 +30,7 @@
 .ap-f input[type=file]{padding:9px 10px;font-size:.92rem}.ap-or{margin:18px 0 6px;display:flex;align-items:center;gap:12px;font-size:.9rem;font-weight:800;color:#0b1170}.ap-or:before,.ap-or:after{content:"";flex:1;height:2px;background:#d5d9ff}.ap-or span{background:#ffc93c;border-radius:999px;padding:4px 14px}.ap-hr{border:0;height:2px;background:#0b1170;border-radius:2px;margin:26px 0 0}.ap-pick{margin:6px 0 0;font-size:.9rem;color:#5b6290;line-height:1.5}.ap-pick b{color:#0b1170}
 .ap-f textarea{min-height:92px;resize:vertical}.ap-f small{display:block;margin-top:5px;color:#5b6290;font-size:.82rem}
 .ap-f input:focus,.ap-f textarea:focus{outline:2px solid #0112ff;outline-offset:1px}
+.pj-tip{margin-top:10px;padding:11px 14px;border-radius:12px;background:#f3f6ff;border:1.5px solid #dfe5ff;font-size:.92rem;line-height:1.5;color:#141a52}.pj-tip b{display:block;margin-bottom:3px}.pj-tip div{margin:2px 0}.pj-tip a{color:#0112ff;font-weight:700}
 .ap-yn{display:flex;gap:8px}.ap-yn label{flex:1;position:relative}.ap-yn input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
 .ap-yn span{display:block;text-align:center;border:1.5px solid #d5d9ff;border-radius:12px;padding:10px;font-weight:700;color:#0b1170}
 .ap-yn input:checked+span{background:#0112ff;border-color:#0112ff;color:#fff}.ap-yn input:focus-visible+span{outline:2px solid #0112ff;outline-offset:2px}
@@ -87,13 +88,13 @@
           <h2>Your company</h2>
           <div class="ap-f"><label class="ap-l" for="pj-company">Company name</label><input id="pj-company" name="company" maxlength="80" autocomplete="organization" required></div>
           <div class="ap-f"><label class="ap-l" for="pj-website">Company website</label><input id="pj-website" name="website" type="url" placeholder="https://" maxlength="300" required><small>A company website is required. It helps candidates trust your job post.</small></div>
-          <div class="ap-f"><label class="ap-l" for="pj-contact">Your work email</label><input id="pj-contact" name="contactEmail" type="email" placeholder="you@company.com" autocomplete="email" maxlength="120" required><small id="pj-contact-hint">Use your company email. We don't accept personal emails like Gmail, Outlook or Yahoo.</small><small id="pj-contact-err" class="pj-err" role="alert" hidden>We don't accept personal emails. Please use your company email.</small></div>
+          <div class="ap-f"><label class="ap-l" for="pj-contact">Your work email</label><input id="pj-contact" name="contactEmail" type="email" placeholder="you@company.com" autocomplete="email" maxlength="120" required><small id="pj-contact-hint">Use your company email. We don't accept personal emails like Gmail, Outlook or Yahoo.</small><small id="pj-contact-err" class="pj-err" role="alert" hidden>We don't accept personal emails. Please use your company email.</small><div id="pj-tip-email" class="pj-tip" hidden>No company email yet? Get one on your own domain with <a data-mail="Google Workspace" href="mailto:hello@uhirable.com?subject=Google%20Workspace%2010%25%20code&body=Hi%2C%20I%27d%20like%20the%20Google%20Workspace%2010%25%20code.%0A%0ACompany%20name%3A%0ACountry%3A%0A%0APlease%20choose%20a%20plan%20%28keep%20one%2C%20delete%20the%20others%29%3A%0A-%20Business%20Starter%0A-%20Business%20Standard%0A-%20Business%20Plus">Google Workspace, 10% off the first year →</a></div></div>
           <hr class="ap-hr">
           <h2>The job</h2>
           <div class="ap-f"><label class="ap-l" for="pj-title">Job title</label><input id="pj-title" name="title" maxlength="100" required></div>
           <div class="ap-f"><label class="ap-l" for="pj-country">Country</label><input id="pj-country" name="country" maxlength="60" autocomplete="country-name" required><small>For a remote job, the country candidates must be based in.</small></div>
           <div class="ap-f"><label class="ap-l" for="pj-city">City</label><input id="pj-city" name="city" maxlength="60"><small>Leave empty for a fully remote job.</small></div>
-          <div class="ap-f"><span class="ap-l">Workplace</span><div class="ap-yn" role="radiogroup" aria-label="Workplace"><label><input type="radio" name="workplace" value="On-site" required><span>On-site</span></label><label><input type="radio" name="workplace" value="Hybrid"><span>Hybrid</span></label><label><input type="radio" name="workplace" value="Remote"><span>Remote</span></label></div></div>
+          <div class="ap-f"><span class="ap-l">Workplace</span><div class="ap-yn" role="radiogroup" aria-label="Workplace"><label><input type="radio" name="workplace" value="On-site" required><span>On-site</span></label><label><input type="radio" name="workplace" value="Hybrid"><span>Hybrid</span></label><label><input type="radio" name="workplace" value="Remote"><span>Remote</span></label></div><div id="pj-tip-remote" class="pj-tip" hidden><b>Hiring remotely?</b><div>• Paying someone in another country? <a href="https://get.deel.com/srcec7c1khud" target="_blank" rel="noopener sponsored">Deel handles the contract and payroll →</a></div><div>• Still looking for the person? <a href="https://remoteleverage.com/?via=amel-moussa-tantawy-sx4d" target="_blank" rel="noopener sponsored">Remote Leverage finds pre-vetted remote staff, $500 off →</a></div></div></div>
           <div class="ap-f"><label class="ap-l" for="pj-type">Job type</label><select id="pj-type" name="type" required><option>Full-time</option><option>Part-time</option><option>Contract</option><option>Internship</option></select></div>
           <div class="ap-f"><label class="ap-l" for="pj-desc">Job description and requirements</label><textarea id="pj-desc" name="description" maxlength="6000" style="min-height:190px" required></textarea><small>What the person will do and what you need from them. At least 150 characters.</small></div>
           <div class="ap-f"><label class="ap-l" for="pj-salary">Salary (optional)</label><input id="pj-salary" name="salary" maxlength="80" placeholder="e.g. USD 1,500 to 2,000 a month"></div>
@@ -146,7 +147,7 @@
   <script src="partners.js?v=28"></script>
   <script src="partnercard.js?v=2"></script>
   <script src="mailbox.js?v=2"></script>
-  <script src="postjob.js?v=11"></script>
+  <script src="postjob.js?v=12"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/track.js?v=5" defer></script>
 </body>
