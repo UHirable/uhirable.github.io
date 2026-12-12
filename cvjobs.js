@@ -93,7 +93,30 @@
 
   // Load only when the block is close to the screen, so visitors who never scroll down cost no requests.
   let started = false;
-  const start = () => { if (started) return; started = true; if (!qEl.value) qEl.value = D.q || fromBuilder(); load(true); };
+  // Canada LMIA pages, visitor outside Canada (12 Dec 2026): 181 of 184 clicks on these Canada adverts in December came from
+  // outside Canada, and most of the adverts are for people already there. So these visitors first get Job Bank's official list of
+  // postings open to international candidates; the Canada adverts open only if they ask for them. Visitors in Canada see no change.
+  // The country comes from the device time zone, as in next-step.js; nothing is sent anywhere. Unknown time zone: no change.
+  const TZ = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) { return ""; } })();
+  const IN_CA = /^America\/(Toronto|Vancouver|Edmonton|Winnipeg|Halifax|St_Johns|Regina|Montreal|Moncton|Glace_Bay|Goose_Bay|Iqaluit|Whitehorse|Yellowknife|Dawson|Dawson_Creek|Fort_Nelson|Swift_Current|Rankin_Inlet|Resolute|Cambridge_Bay|Inuvik|Thunder_Bay|Nipigon|Atikokan|Creston|Blanc-Sablon)$|^Canada\//.test(TZ);
+  const ABROAD = D.cc === "ca" && /^\/canada-lmia/.test(location.pathname) && !!TZ && TZ !== "UTC" && !IN_CA;
+  const abroad = () => {
+    const parts = [$("#cvj-form"), $("#cvj-qs"), $("#cvj-ls"), status, list, all.parentNode].filter(Boolean);
+    parts.forEach((x) => { x.style.display = "none"; });
+    const occ = (D.q || "").trim(), jb = "https://www.jobbank.gc.ca/jobsearch/jobsearch?fglo=1&sort=M" + (occ ? "&searchstring=" + encodeURIComponent(occ) : "");
+    const p = document.createElement("div"); p.className = "cvj-abroad";
+    p.style.cssText = "background:#fff;border:1.5px solid #dde1ff;border-radius:18px;padding:18px 18px 16px;margin:6px 0 0;text-align:center";
+    p.innerHTML = `<p style="margin:0 0 6px;font-weight:800;color:#050b3f;font-size:1.05rem">Applying from outside Canada?</p>
+      <p style="margin:0 auto 14px;max-width:620px;color:#3a416f;line-height:1.5">Most live adverts are for people who are already in Canada. Job Bank, the Government of Canada's job site, lists the postings where the employer is open to candidates from abroad.</p>
+      <p style="margin:0 0 12px"><a class="btn btn-primary" href="${esc(jb)}" target="_blank" rel="noopener">${occ ? esc(occ.charAt(0).toUpperCase() + occ.slice(1)) + " jobs" : "Jobs"} open to international candidates (official Job Bank) →</a></p>
+      <p style="margin:0"><button type="button" id="cvj-open" style="font-family:inherit;background:none;border:0;padding:4px;color:#0112ff;font-weight:700;font-size:.92rem;cursor:pointer;text-decoration:underline">I am already in Canada: show the live jobs</button></p>`;
+    box.querySelector(".cvj-head").after(p);
+    p.querySelector("a").addEventListener("click", () => count("ca-abroad/jobbank", "Canada abroad: Job Bank"));
+    p.querySelector("#cvj-open").addEventListener("click", () => { p.remove(); parts.forEach((x) => { x.style.display = ""; }); count("ca-abroad/open", "Canada abroad: show live jobs"); if (!qEl.value) qEl.value = D.q || fromBuilder(); load(true); });
+    count("ca-abroad/shown", "Canada abroad: panel shown");
+    tell(false, D.q || "");
+  };
+  const start = () => { if (started) return; started = true; if (ABROAD) return abroad(); if (!qEl.value) qEl.value = D.q || fromBuilder(); load(true); };
   if ("IntersectionObserver" in window) { const io = new IntersectionObserver((en) => { if (en.some((x) => x.isIntersecting)) { io.disconnect(); start(); } }, { rootMargin: "500px 0px" }); io.observe(box); } else start();
 
   // A fixed country with no live source at all (Jooble off, no WhatJobs feed): nothing to wait for, say so at once.
