@@ -118,13 +118,6 @@
 "file": "careers-linear-product-marketing-manager-10d482d3ad4e.html",
 "title": "Product Marketing Manager"
 },
-"ashby:linear:b4df9dbe-618e-4a3b-874c-c9abf87ca5c0": {
-"company": "Linear",
-"country": "US",
-"date": "2026-11-03",
-"file": "careers-linear-product-support-specialist-eastern-central-time-c9abf87ca5c0.html",
-"title": "Product Support Specialist, Eastern/Central Time"
-},
 "ashby:linear:fd11f7df-e689-466b-ba02-4634075b3db8": {
 "company": "Linear",
 "country": "US",
@@ -552,6 +545,13 @@
 "file": "careers-affirm-analytics-lead-full-stack-merchant-pricing-8223056003.html",
 "title": "Analytics Lead, Full Stack (Merchant Pricing)"
 },
+"greenhouse:affirm:8227155003": {
+"company": "Affirm",
+"country": "CA",
+"date": "2026-12-11",
+"file": "careers-affirm-technical-account-manager-i-8227155003.html",
+"title": "Technical Account Manager I"
+},
 "greenhouse:airbnb:8377478": {
 "company": "Airbnb",
 "country": "AU",
@@ -943,6 +943,13 @@
 "date": "2026-12-01",
 "file": "careers-celonis-account-executive-public-sector-germany-8221070003.html",
 "title": "Account Executive - Public Sector Germany"
+},
+"greenhouse:coinbase:8375692": {
+"company": "Coinbase",
+"country": "IE",
+"date": "2026-11-10",
+"file": "careers-coinbase-senior-sam-analyst-8375692.html",
+"title": "Senior SAM Analyst"
 },
 "greenhouse:coinbase:8382718": {
 "company": "Coinbase",
@@ -1629,13 +1636,6 @@
 "date": "2026-12-03",
 "file": "careers-mongodb-senior-director-product-analytics-8443388.html",
 "title": "Senior Director, Analytics"
-},
-"greenhouse:monzo:8213285": {
-"company": "Monzo",
-"country": "GB",
-"date": "2026-11-30",
-"file": "careers-monzo-senior-director-commercial-operations-8213285.html",
-"title": "Senior Director, Commercial Operations"
 },
 "greenhouse:monzo:8411167": {
 "company": "Monzo",
