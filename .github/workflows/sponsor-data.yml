@@ -2,7 +2,7 @@
 # from the official sources (GOV.UK register of licensed sponsors, Canada positive LMIA list,
 # US Department of Labor LCA disclosure files).
 # It changes files under data/, the pages built from that data (uk-visa-sponsors-*.html,
-# canada-lmia-employers-*.html, us-h1b-sponsors*.html, the browse block on the hub pages) and their sitemap lines.
+# canada-lmia-employers-*.html, us-h1b-sponsors*.html, us-h1b-salaries*.html, the browse block on the hub pages) and their sitemap lines.
 # It never edits any other page, design or text.
 # It also writes data/uk/changes.json and the page uk-visa-sponsors-new.html (new sponsors since the last refresh).
 # Runs on the 1st of every month, or manually from Actions > Sponsor data > Run workflow.
@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- data 'uk-visa-sponsors*.html' 'canada-lmia-employers*.html' 'us-h1b-sponsors*.html' sitemap.xml sitemap-pages.xml _redirects
+          git add -A -- data 'uk-visa-sponsors*.html' 'canada-lmia-employers*.html' 'us-h1b-sponsors*.html' 'us-h1b-salaries*.html' sitemap.xml sitemap-pages.xml _redirects
           if git diff --cached --quiet; then echo "No change in the official data"; exit 0; fi
           git commit -q -m "Sponsor data and pages: monthly refresh from GOV.UK, Open Canada and US DOL"
           # Another update may have landed while this ran: put this commit on top of it before pushing.

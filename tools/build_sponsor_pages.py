@@ -982,6 +982,141 @@ def build_us(sitemap):
 
 
 
+# ---------------------------------------------------------------- US H-1B salary pages for tech jobs (data/us/pay-tech.json)
+# One hub, one page per tech job category and one per employer with enough tech filings. Salaries are the yearly base pay
+# employers wrote on certified Labor Condition Applications (US Department of Labor). Built only when the data file is there.
+PAY_HUB = "us-h1b-salaries.html"
+PAY_LV = [("I", "Level I (entry)"), ("II", "Level II (qualified)"), ("III", "Level III (experienced)"), ("IV", "Level IV (fully competent)")]
+PAY_NOTE = ('          <p class="gd-note"><b>These are base salaries from official filings, not job offers.</b> Each figure is the yearly pay an employer wrote on a certified '
+            'Labor Condition Application for an H-1B worker. Bonuses, stock and benefits are not included, so total pay at large tech companies is often higher.</p>\n')
+PAY_LEVELS = ('          <h2>What the wage levels mean</h2>\n          <p>On each filing the employer picks one of four wage levels set by the Department of Labor. '
+              'Level I is for entry roles, Level II for qualified workers, Level III for experienced workers and Level IV for fully competent, senior workers. '
+              'Some filings use another wage source and carry no level, so the level counts add up to less than the total.</p>\n')
+
+
+def pay_range(a):
+    return f"{us_money(a[2])} to {us_money(a[3])}" if len(a) > 3 and a[2] and a[3] else "-"
+
+
+def pay_job_name(soc):
+    n = re.split(r"/|,| and ", soc)[0].strip()
+    n = n[:-1] if n.endswith("s") and not n.endswith("ss") else n
+    return n[0].lower() + n[1:] if not n.startswith(("Information", "Computer", "Software", "Data", "Network")) else n.lower()
+
+
+def build_us_pay(sitemap):
+    d = json.load(open(os.path.join(US_DIR, "pay-tech.json"), encoding="utf-8"))
+    jobs, emps = d["jobs"], d["employers"]
+    if len(jobs) < 3 or len(emps) < 20:
+        raise RuntimeError("US salary data looks too small: %d jobs, %d employers" % (len(jobs), len(emps)))
+    for old in glob.glob("us-h1b-salaries*.html"):
+        os.remove(old)
+    sh = shell("uk-visa-sponsors.html")
+    my = lambda iso: "%s %s" % (MONTHS[int(iso[5:7]) - 1], iso[:4])
+    period = "%s to %s" % (my(d["from"]), my(d["to"]))
+    mod = max(d["built"], "2026-12-13")
+    names = json.load(open(os.path.join(US_DIR, "meta.json"), encoding="utf-8"))["state_names"]
+    job_order = sorted(jobs, key=lambda j: -jobs[j]["all"][0])
+    job_file = {j: "us-h1b-salaries-%s.html" % slug(j) for j in job_order}
+    emp_file, used = {}, set(job_file.values()) | {PAY_HUB}
+    for e in emps:
+        base = slug(re.sub(r"\b(inc|incorporated|llc|llp|lp|corp|corporation|co|company|ltd|limited|pllc|pc)\b\.?", "", e["name"], flags=re.I)) or slug(e["name"])
+        f, i = "us-h1b-salaries-at-%s.html" % base, 2
+        while f in used:
+            f, i = "us-h1b-salaries-at-%s-%d.html" % (base, i), i + 1
+        used.add(f); emp_file[e["name"]] = f
+    sponsors_page = lambda j: "us-h1b-sponsors-%s.html" % slug(j)
+    TS = '<script src="techstrip.js?v=1"></script>\n  <script src="cvjobs.js'
+    # the tech strip goes in; the sponsor-list note and visa-jobs box (visajobs.js) do not belong on salary pages
+    finish = lambda o: re.sub(r'\s*<script src="visajobs\.js[^"]*"[^>]*></script>', "", o.replace('<script src="cvjobs.js', TS, 1))
+    switch = (f'          <p class="sp-switch"><a href="{PAY_HUB}">All H-1B tech salaries</a><a href="us-h1b-sponsors.html">Search H-1B sponsors</a></p>\n')
+    lv_cells = lambda lv: "".join(f"<td>{us_money(lv[k][1]) if k in lv else '-'}</td>" for k, _ in PAY_LV)
+    lv_head = "".join(f"<th>{esc(n)}</th>" for _, n in PAY_LV)
+    foot = (f'          <h2>Sources</h2><ul class="gd-src"><li><a href="{US_SRC}" target="_blank" rel="noopener">US Department of Labor, Office of Foreign Labor Certification: LCA disclosure data</a>, certified H-1B applications decided {period}.</li></ul>\n'
+            f'          <p class="gd-src">Rebuilt from the official files every month. Last built {nice_date(d["built"])}.</p>\n')
+    common_faq = [
+        ("Where do these salaries come from?", "From Labor Condition Applications that employers file with the US Department of Labor before they sponsor an H-1B worker. The employer must state the yearly pay for the job. The department publishes these filings."),
+        ("Do the figures include bonus and stock?", "No. They are base salaries only. Bonuses, stock and benefits are not part of the filing, so total pay can be higher."),
+    ]
+    top_emp_links = link_list([(e["name"], emp_file[e["name"]]) for e in emps[:24]])
+    job_links = link_list([(j, job_file[j]) for j in job_order])
+    n_pages = 0
+    # one page per job category
+    for j in job_order:
+        a, fname, low = jobs[j], job_file[j], pay_job_name(j)
+        al = a["all"]
+        lv_rows = "".join(f"<tr><td>{esc(n)}</td><td>{num(a['lv'][k][0])}</td><td>{us_money(a['lv'][k][1])}</td><td>{pay_range(a['lv'][k])}</td></tr>" for k, n in PAY_LV if k in a["lv"])
+        st_rows = "".join(f"<tr><td>{esc(names.get(st, st))}</td><td>{num(n)}</td><td>{us_money(m)}</td></tr>" for st, n, m in a["st"])
+        em_rows = "".join(f"<tr><td>{('<a href=' + chr(34) + emp_file[r[0]] + chr(34) + '>' + esc(r[0]) + '</a>') if r[0] in emp_file else esc(r[0])}</td><td>{num(r[1])}</td><td>{us_money(r[2])}</td><td>{pay_range(r[1:5])}</td>{lv_cells(r[5])}</tr>" for r in a["emp"])
+        best = max((r for r in a["emp"] if r[1] >= 20), key=lambda r: r[2], default=a["emp"][0])
+        body = (GD + f'          <p class="gd-answer">The median base salary on certified H-1B filings for {esc(low)}s is {us_money(al[1])} a year. The middle half of filings pay {pay_range(al)}. '
+                f'This comes from {num(al[0])} filings decided {period}, from US Department of Labor data.</p>\n' + switch +
+                f'          <h2>{esc(tcase(low))} salary by wage level</h2>\n          <div class="gd-tw spc-tw"><table><thead><tr><th>Wage level</th><th>Filings</th><th>Median salary</th><th>Middle half</th></tr></thead><tbody>{lv_rows}</tbody></table></div>\n' +
+                PAY_NOTE + GD_END +
+                jobs_block("us", low, "", f"Live {low} jobs in the United States", "Current openings from our job-search partners. Check each advert for visa sponsorship before you apply.", "us-h1b-pay-job") + GD +
+                f'          <h2>{esc(tcase(low))} salary by company</h2>\n          <p>The {len(a["emp"])} employers with the most filings in this category. Open a company to see all its tech salaries.</p>\n'
+                f'          <div class="gd-tw spc-tw"><table class="spc-table"><thead><tr><th>Employer</th><th>Filings</th><th>Median salary</th><th>Middle half</th>{lv_head}</tr></thead><tbody>{em_rows}</tbody></table></div>\n'
+                f'          <h2>{esc(tcase(low))} salary by state</h2>\n          <div class="gd-tw spc-tw"><table><thead><tr><th>State</th><th>Filings</th><th>Median salary</th></tr></thead><tbody>{st_rows}</tbody></table></div>\n' +
+                PAY_LEVELS + '          {FAQ}\n' +
+                (f'          <p>See also: <a href="{sponsors_page(j)}">companies that sponsor H-1B visas for {esc(low)}s</a>.</p>\n' if os.path.exists(sponsors_page(j)) else "") +
+                f'          <h2>H-1B salaries for other tech jobs</h2>\n          {link_list([(x, job_file[x]) for x in job_order if x != j])}\n'
+                f'          <h2>H-1B salaries by company</h2>\n          {top_emp_links}\n' + foot + GD_END)
+        faq = [(f"What is the H-1B salary for a {low}?", f"The median base salary on certified filings is {us_money(al[1])} a year, and the middle half of filings pay {pay_range(al)}, based on {num(al[0])} filings from {period}."),
+               (f"Which company pays {low}s the most on H-1B filings?", f"Among employers with at least 20 filings in this category, {best[0]} has the highest median at {us_money(best[2])} a year.")] + common_faq
+        out = render(sh, fname, f"H-1B {tcase(low)} Salary ({YEAR}): By Company, Level and State", f"Median H-1B base salary for {low}s: {us_money(al[1])} a year. See pay by company, wage level and state, from {num(al[0])} US Department of Labor filings.",
+                     "US Department of Labor data", f"H-1B {low} salaries", f"Base pay on certified H-1B filings, {period}.", body, faq,
+                     [("Home", ""), ("H-1B tech salaries", PAY_HUB), (j, fname)], mod, published="2026-12-13")
+        out = finish(out)
+        open(fname, "w", encoding="utf-8", newline="\n").write(out); sitemap[fname] = mod; n_pages += 1
+    # one page per employer
+    for e in emps:
+        fname, al, nm = emp_file[e["name"]], e["all"], e["name"]
+        soc_rows = "".join(f"<tr><td>{('<a href=' + chr(34) + job_file[r[0]] + chr(34) + '>' + esc(r[0]) + '</a>') if r[0] in job_file else esc(r[0])}</td><td>{num(r[1])}</td><td>{us_money(r[2])}</td><td>{pay_range(r[1:5])}</td>{lv_cells(r[5])}</tr>" for r in e["soc"])
+        ti_rows = "".join(f"<tr><td>{esc(t)}</td><td>{num(n)}</td><td>{us_money(m)}</td></tr>" for t, n, m in e["ti"])
+        st_rows = "".join(f"<tr><td>{esc(names.get(st, st))}</td><td>{num(n)}</td><td>{us_money(m)}</td></tr>" for st, n, m in e["st"])
+        main_soc = e["soc"][0] if e["soc"] else None
+        kw = pay_job_name(main_soc[0]) if main_soc else "software developer"
+        hq = f" (head office: {esc(e['city'])}, {esc(e['state'])})" if e["city"] else ""
+        body = (GD + f'          <p class="gd-answer">{esc(nm)}{hq} had {num(e["n"])} H-1B filings certified for tech jobs from {period}. The median base salary on them is {us_money(al[1])} a year, '
+                f'and the middle half pay {pay_range(al)}. Figures are from US Department of Labor data.</p>\n' + switch +
+                f'          <h2>{esc(nm)} H-1B salaries by job category</h2>\n'
+                f'          <div class="gd-tw spc-tw"><table class="spc-table"><thead><tr><th>Job category</th><th>Filings</th><th>Median salary</th><th>Middle half</th>{lv_head}</tr></thead><tbody>{soc_rows}</tbody></table></div>\n' +
+                (f'          <h2>Most common job titles at {esc(nm)}</h2>\n          <p>Titles exactly as the employer wrote them on its filings.</p>\n'
+                 f'          <div class="gd-tw spc-tw"><table><thead><tr><th>Job title</th><th>Filings</th><th>Median salary</th></tr></thead><tbody>{ti_rows}</tbody></table></div>\n' if ti_rows else "") +
+                PAY_NOTE + GD_END +
+                jobs_block("us", kw, "", f"Live {kw} jobs in the United States", "Current openings from our job-search partners. Check each advert for visa sponsorship before you apply.", "us-h1b-pay-emp") + GD +
+                (f'          <h2>Where {esc(nm)} files for tech workers</h2>\n          <div class="gd-tw spc-tw"><table><thead><tr><th>State</th><th>Filings</th><th>Median salary</th></tr></thead><tbody>{st_rows}</tbody></table></div>\n' if st_rows else "") +
+                PAY_LEVELS + '          {FAQ}\n' +
+                f'          <h2>H-1B salaries at other companies</h2>\n          {link_list([(x["name"], emp_file[x["name"]]) for x in emps[:25] if x["name"] != nm][:24])}\n'
+                f'          <h2>H-1B salaries by tech job</h2>\n          {job_links}\n' + foot + GD_END)
+        faq = [(f"How much does {nm} pay H-1B workers in tech jobs?", f"The median base salary on its certified filings is {us_money(al[1])} a year, and the middle half pay {pay_range(al)}, based on {num(e['n'])} filings from {period}.")]
+        if main_soc:
+            faq.append((f"What is the {pay_job_name(main_soc[0])} salary at {nm}?", f"For the category {main_soc[0]}, the median base salary on its filings is {us_money(main_soc[2])} a year, from {num(main_soc[1])} filings."))
+        faq += [(f"Does {nm} sponsor H-1B visas?", f"It had {num(e['n'])} Labor Condition Applications certified for tech jobs in this period. A certified application is a step before an H-1B petition and does not mean a job is open now.")] + common_faq
+        out = render(sh, fname, f"{nm} H-1B Salaries ({YEAR}): Tech Pay by Job and Level", f"{nm} H-1B base salaries: median {us_money(al[1])} a year across {num(e['n'])} tech filings. See pay by job category, level, title and state, from Department of Labor data.",
+                     "US Department of Labor data", f"H-1B salaries at {nm}", f"Base pay on certified H-1B filings for tech jobs, {period}.", body, faq,
+                     [("Home", ""), ("H-1B tech salaries", PAY_HUB), (nm, fname)], mod, published="2026-12-13")
+        out = finish(out)
+        open(fname, "w", encoding="utf-8", newline="\n").write(out); sitemap[fname] = mod; n_pages += 1
+    # hub
+    jr = "".join(f"<tr><td><a href=\"{job_file[j]}\">{esc(j)}</a></td><td>{num(jobs[j]['all'][0])}</td><td>{us_money(jobs[j]['all'][1])}</td><td>{pay_range(jobs[j]['all'])}</td></tr>" for j in job_order)
+    er = "".join(f"<tr><td><a href=\"{emp_file[e['name']]}\">{esc(e['name'])}</a></td><td>{esc(e['city']) + ', ' + esc(e['state']) if e['city'] else '-'}</td><td>{num(e['n'])}</td><td>{us_money(e['all'][1])}</td><td>{pay_range(e['all'])}</td></tr>" for e in emps)
+    body = (GD + f'          <p class="gd-answer">Real base salaries for tech jobs from {num(sum(jobs[j]["all"][0] for j in jobs))} certified H-1B filings, {period}. Pick a job or a company to see pay by wage level, job title and state.</p>\n'
+            '          <p class="sp-switch"><a href="us-h1b-sponsors.html">Search H-1B sponsors</a></p>\n'
+            f'          <h2>H-1B salaries by tech job</h2>\n          <div class="gd-tw spc-tw"><table><thead><tr><th>Job category</th><th>Filings</th><th>Median salary</th><th>Middle half</th></tr></thead><tbody>{jr}</tbody></table></div>\n' +
+            PAY_NOTE + GD_END +
+            jobs_block("us", "software developer", "", "Live software developer jobs in the United States", "Current openings from our job-search partners. Check each advert for visa sponsorship before you apply.", "us-h1b-pay") + GD +
+            f'          <h2>H-1B salaries by company</h2>\n          <p>The {len(emps)} employers with the most tech filings.</p>\n'
+            f'          <div class="gd-tw spc-tw"><table class="spc-table"><thead><tr><th>Employer</th><th>Head office</th><th>Tech filings</th><th>Median salary</th><th>Middle half</th></tr></thead><tbody>{er}</tbody></table></div>\n' +
+            PAY_LEVELS + '          {FAQ}\n' + foot + GD_END)
+    out = render(sh, PAY_HUB, f"H-1B Tech Salaries ({YEAR}): By Company, Job and Level", f"Base salaries for software and data jobs from certified H-1B filings. Compare {len(emps)} companies and {len(jobs)} tech jobs by wage level, from US Department of Labor data.",
+                 "US Department of Labor data", "H-1B tech salaries", f"What US employers wrote as base pay on certified H-1B filings, {period}.", body, common_faq,
+                 [("Home", ""), ("H-1B tech salaries", PAY_HUB)], mod, published="2026-12-13")
+    out = finish(out)
+    open(PAY_HUB, "w", encoding="utf-8", newline="\n").write(out); sitemap[PAY_HUB] = mod
+    print("US salaries: hub + %d job and employer pages" % n_pages)
+
+
 # ---------------------------------------------------------------- VanHack referral card (tech job pages only)
 LEAF='m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z'
 PLANE='M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z'
@@ -1022,7 +1157,7 @@ def set_browse(hub, block, before):
 
 def update_sitemap(pages):
     s = open("sitemap.xml", encoding="utf-8").read()
-    s = "".join(l for l in s.splitlines(True) if not (m := re.search(r"<loc>" + re.escape(SITE) + r"((?:uk-visa-sponsors-az-|us-h1b-sponsors)[^<]+)</loc>", l)) or os.path.exists(m.group(1)))
+    s = "".join(l for l in s.splitlines(True) if not (m := re.search(r"<loc>" + re.escape(SITE) + r"((?:uk-visa-sponsors-az-|us-h1b-sponsors|us-h1b-salaries)[^<]+)</loc>", l)) or os.path.exists(m.group(1)))
     for fname, date in sorted(pages.items()):
         loc = SITE + fname
         line = f"  <url><loc>{loc}</loc><lastmod>{date}</lastmod><priority>0.7</priority></url>"
@@ -1038,6 +1173,7 @@ def update_sitemap(pages):
 
 failed, sm = 0, {}
 builders = (build_uk, build_ca) + ((build_us,) if os.path.exists(os.path.join(US_DIR, "meta.json")) else ())
+builders += (build_us_pay,) if os.path.exists(os.path.join(US_DIR, "pay-tech.json")) else ()
 for fn in builders:
     try:
         fn(sm)

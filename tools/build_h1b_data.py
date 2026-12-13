@@ -18,6 +18,11 @@ STATES = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "C
 STOP = {"the", "of", "and", "inc", "llc", "ltd", "corp", "co", "company", "corporation", "limited", "lp", "llp", "pllc", "pc", "us", "usa", "a", "for", "at"}
 NEED = ["CASE_NUMBER", "CASE_STATUS", "DECISION_DATE", "VISA_CLASS", "SOC_TITLE", "TOTAL_WORKER_POSITIONS", "EMPLOYER_NAME", "EMPLOYER_CITY",
         "EMPLOYER_STATE", "WORKSITE_CITY", "WORKSITE_STATE", "WAGE_RATE_OF_PAY_FROM", "WAGE_UNIT_OF_PAY"]
+# Read when the file has them (used only for the tech salary pages, pay-tech.json). A file without them still builds everything else.
+OPT = ["JOB_TITLE", "PW_WAGE_LEVEL"]
+TECH = re.compile(r"Software|^Computer|Data Scientist|Database|Network and Computer|Information Security|Information Technology")
+PAY_EMPLOYERS = 200   # employers that get their own salary page
+PAY_MIN = 30          # ... when they have at least this many tech filings with a yearly salary
 
 
 def fetch(url, to=None):
@@ -75,9 +80,30 @@ def read_rows(path):
     if missing:
         raise RuntimeError("columns missing: %r" % missing)
     ix = [head.index(c) for c in NEED]
+    ox = [head.index(c) if c in head else None for c in OPT]
     for r in it:
         if r and len(r) > max(ix):
-            yield [r[i] for i in ix]
+            yield [r[i] for i in ix] + [r[i] if i is not None and i < len(r) else None for i in ox]
+
+
+def pay_stats(v):
+    """[count, median, 25th, 75th] rounded to the nearest 100; the quartiles only from 5 salaries up."""
+    v = sorted(v)
+    if len(v) < 3:
+        return [len(v), 0, 0, 0]
+    r = lambda x: int(round(x, -2))
+    if len(v) < 5:
+        return [len(v), r(statistics.median(v)), 0, 0]
+    q = statistics.quantiles(v, n=4, method="inclusive")
+    return [len(v), r(q[1]), r(q[0]), r(q[2])]
+
+
+def nice_title(t):
+    t = clean(t)
+    t = re.sub(r"\s*[-–(]\s*(JR|JOB\s*ID|REQ)\b.*$", "", t, flags=re.I).strip(" -–,")
+    keep = {"I", "II", "III", "IV", "V", "IT", "AI", "ML", "QA", "UI", "UX", "SAP", "SRE", "SDE", "SDET", "ERP", "CRM", "AWS", "BI", "ETL", "VP", "R&D", "HR"}
+    small = {"AND", "OF", "FOR", "THE", "IN", "TO"}
+    return " ".join(w if w in keep else w.lower() if w in small and i else w.capitalize() for i, w in enumerate(t.upper().split())) if t.isupper() or t.islower() else t
 
 
 def main(paths=None):
@@ -103,7 +129,7 @@ def main(paths=None):
     cases = {}
     for p in paths:
         n = 0
-        for num, status, dec, visa, soc, pos, name, ecity, estate, wcity, wstate, wage, unit in read_rows(p):
+        for num, status, dec, visa, soc, pos, name, ecity, estate, wcity, wstate, wage, unit, jtitle, level in read_rows(p):
             n += 1
             if clean(status) != "Certified" or clean(visa) != "H-1B" or not clean(name):
                 continue
@@ -119,7 +145,8 @@ def main(paths=None):
                     pay = None
                 if pay is not None and not (15000 <= pay <= 2000000):
                     pay = None
-            cases[clean(num)] = (d, clean(name), nice_place(ecity), clean(estate).upper(), nice_place(wcity), clean(wstate).upper(), re.sub(r"\s+", " ", clean(soc)), pos, pay)
+            cases[clean(num)] = (d, clean(name), nice_place(ecity), clean(estate).upper(), nice_place(wcity), clean(wstate).upper(), re.sub(r"\s+", " ", clean(soc)), pos, pay,
+                                 nice_title(jtitle)[:80], clean(level).upper() if clean(level).upper() in ("I", "II", "III", "IV") else "")
         print("read %s: %d rows" % (os.path.basename(p), n))
     if len(cases) < 50000:
         raise RuntimeError("only %d certified H-1B cases, expected far more" % len(cases))
@@ -131,8 +158,24 @@ def main(paths=None):
     by_state, by_city, by_job = collections.defaultdict(collections.Counter), collections.defaultdict(collections.Counter), collections.defaultdict(collections.Counter)
     job_state = collections.defaultdict(collections.Counter)
     state_tot, city_tot, job_tot = collections.Counter(), collections.Counter(), collections.Counter()
-    for d, name, ecity, estate, wcity, wstate, soc, pos, pay in rows:
+    # tech salaries: yearly pay per job category, employer, wage level, state and job title
+    tj = collections.defaultdict(lambda: {"pay": [], "lv": collections.defaultdict(list), "st": collections.defaultdict(list), "emp": collections.defaultdict(list)})
+    te = collections.defaultdict(lambda: {"soc": collections.defaultdict(list), "ti": collections.defaultdict(list), "tn": collections.Counter(), "st": collections.defaultdict(list), "n": 0})
+    for d, name, ecity, estate, wcity, wstate, soc, pos, pay, jtitle, level in rows:
         k = key_of(name)
+        if pay and soc and TECH.search(soc):
+            a = tj[soc]
+            a["pay"].append(pay); a["emp"][k].append((pay, level))
+            if level:
+                a["lv"][level].append(pay)
+            if wstate in STATES:
+                a["st"][wstate].append(pay)
+            b = te[k]
+            b["n"] += 1; b["soc"][soc].append((pay, level))
+            if wstate in STATES:
+                b["st"][wstate].append(pay)
+            if jtitle:
+                b["ti"][jtitle.lower()].append(pay); b["tn"][jtitle] += 1
         e = emp.setdefault(k, {"names": collections.Counter(), "hq": collections.Counter(), "n": 0, "soc": collections.Counter(), "pay": [], "ws": collections.Counter()})
         e["names"][name] += 1
         if ecity and estate in STATES:
@@ -184,6 +227,44 @@ def main(paths=None):
         "state_names": STATES,
     }
     files["meta.json"] = json.dumps(meta, ensure_ascii=False, indent=1)
+
+    def by_level(pairs):
+        lv = collections.defaultdict(list)
+        for p_, l_ in pairs:
+            if l_:
+                lv[l_].append(p_)
+        return {l_: pay_stats(v)[:2] for l_, v in lv.items() if len(v) >= 3}
+
+    def emp_name(k):
+        return nice_name(emp[k]["names"].most_common(1)[0][0])
+
+    pay_emp = [k for k in sorted(te, key=lambda k: (-te[k]["n"], k)) if te[k]["n"] >= PAY_MIN][:PAY_EMPLOYERS]
+    if tj and pay_emp:
+        jobs_out = {}
+        for soc, a in tj.items():
+            if len(a["pay"]) < 50:
+                continue
+            jobs_out[soc] = {
+                "all": pay_stats(a["pay"]),
+                "lv": {l_: pay_stats(v) for l_, v in a["lv"].items() if len(v) >= 3},
+                "st": [[st] + pay_stats(v)[:2] for st, v in sorted(a["st"].items(), key=lambda x: -len(x[1]))[:12] if len(v) >= 5],
+                "emp": [[emp_name(k)] + pay_stats([p_ for p_, _ in v]) + [by_level(v)] for k, v in sorted(a["emp"].items(), key=lambda x: (-len(x[1]), x[0]))[:150] if len(v) >= 3],
+            }
+        emp_out = []
+        for k in pay_emp:
+            b, e = te[k], emp[k]
+            shown = {}
+            for t, c in b["tn"].most_common():  # one display spelling per title
+                shown.setdefault(t.lower(), t)
+            hq = e["hq"].most_common(1)[0][0] if e["hq"] else ("", "")
+            emp_out.append({
+                "name": emp_name(k), "city": hq[0], "state": hq[1], "n": b["n"],
+                "all": pay_stats([p_ for v in b["soc"].values() for p_, _ in v]),
+                "soc": [[s] + pay_stats([p_ for p_, _ in v]) + [by_level(v)] for s, v in sorted(b["soc"].items(), key=lambda x: -len(x[1])) if len(v) >= 3],
+                "ti": [[shown[t]] + pay_stats(v)[:2] for t, v in sorted(b["ti"].items(), key=lambda x: -len(x[1]))[:10] if len(v) >= 5],
+                "st": [[st] + pay_stats(v)[:2] for st, v in sorted(b["st"].items(), key=lambda x: -len(x[1]))[:6] if len(v) >= 5],
+            })
+        files["pay-tech.json"] = json.dumps({"built": TODAY, "from": first.isoformat(), "to": last.isoformat(), "jobs": jobs_out, "employers": emp_out}, ensure_ascii=False, separators=(",", ":"))
     os.makedirs(OUT, exist_ok=True)
     for old in os.listdir(OUT):
         if old not in files:
