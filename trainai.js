@@ -5,9 +5,27 @@
 //  deal: how it pays (big)   dealLabel: small label above it   perk: pay details
 //  countries: one short line   roles: tags (those starting with "AI " show as AI tags)
 //  src: short name used to count clicks
+//  featured: true + headline, stats [[big, label, small]], steps: a wide first card (optional)
 //  Only facts checked on the platform's own pages.
 // =========================================================
 const TRAIN_AI = [
+  {
+    name: "Begun",
+    src: "begun",
+    featured: true,   // shown first as a wide card with the big numbers below
+    tag: "Expert Network · formerly Ethos",
+    headline: "Get paid by the hour for what you already know",
+    tagline: "Begun matches experienced professionals with paid AI training, expert calls and studies, and part-time or full-time roles. You talk to Begun's AI once, then it brings you work that fits your experience.",
+    stats: [["~$100/hr", "AI training", "Begun's example"], ["~$400/hr", "Expert calls", "Begun's example"], ["185+", "Countries", "550K+ experts"]],
+    steps: ["Sign up", "Talk to Begun's AI for about 15 minutes", "Get matched to paid work"],
+    countries: "Open worldwide. Each opportunity sets its own requirements.",
+    deal: "PAID BY THE HOUR",
+    dealLabel: "How it pays",
+    perk: "A rate on each opportunity. Best with several years of experience in your field; work depends on matches",
+    cta: "Join Begun and Get Matched",
+    roles: ["AI Training Tasks", "Expert Calls", "Studies", "Part-Time Roles", "Full-Time Roles", "Finance", "HR & Recruiting", "Remote"],
+    link: "https://app.begun.com/refer/afxv40tnd21b"
+  },
   {
     name: "Mercor",
     src: "mercor",

@@ -617,6 +617,9 @@ def ca_end(others_title, others):
             f'          <p class="gd-src">Contains information licensed under the Open Government Licence – Canada. U Hirable is not connected to the Government of Canada. The official list leaves out employers whose business name is a personal name. We refresh this page from the official files at the start of every month.</p>\n')
 
 
+CA_TECH = re.compile(r"canada-lmia-employers-(software-developers|it-specialists)")
+
+
 def build_ca(sitemap):
     meta = json.load(open("data/ca/meta.json", encoding="utf-8"))
     rows = []
@@ -784,6 +787,8 @@ def build_ca(sitemap):
                      f"{num(len(lst))} employers in Canada approved to hire foreign {lab} with a positive LMIA, listed by province. From the official Government of Canada list. Free, no sign-up.",
                      "Official Government of Canada list", f"LMIA employers hiring {lab} in Canada", f"Employers approved to hire foreign {lab}.", body, faq,
                      [("Home", ""), ("Canada LMIA employers", "canada-lmia-employers.html"), (lab.capitalize(), fname)], meta["published"])
+        if CA_TECH.search(fname):  # tech jobs: the tech partner strip (techstrip.js) above the live jobs
+            out = out.replace('<script src="cvjobs.js', '<script src="techstrip.js?v=1"></script>\n  <script src="cvjobs.js', 1)
         open(fname, "w", encoding="utf-8", newline="\n").write(out)
         sitemap[fname] = max(meta["published"], "2026-11-12")
         n_job += 1
@@ -817,6 +822,8 @@ def build_ca(sitemap):
                      f"List of {num(len(lst))} employers in {pn} approved to hire foreign {lab} with a positive LMIA, with their cities. From the official Government of Canada list. Free, no sign-up.",
                      "Official Government of Canada list", f"LMIA employers hiring {lab} in {pn}", f"Employers in {pn} approved to hire foreign {lab}.", body, faq,
                      [("Home", ""), ("Canada LMIA employers", "canada-lmia-employers.html"), (lab.capitalize(), jf), (pn, fname)], meta["published"])
+        if CA_TECH.search(fname):  # tech jobs: the tech partner strip (techstrip.js) above the live jobs
+            out = out.replace('<script src="cvjobs.js', '<script src="techstrip.js?v=1"></script>\n  <script src="cvjobs.js', 1)
         open(fname, "w", encoding="utf-8", newline="\n").write(out)
         sitemap[fname] = max(meta["published"], "2026-11-17")
         n_combo += 1

@@ -98,6 +98,19 @@
   document.querySelectorAll("[data-join]").forEach((b) => b.addEventListener("click", (e) => { e.preventDefault(); openJoin(true); count("open-to-work/join-open", "Open to Work: join form opened"); }));
   if (location.hash === "#join") openJoin(true);
 
+  // After a profile is sent: one next step for people with experience (Begun expert network, same card as on /get-paid-to-train-ai).
+  const nextStep = () => {
+    if (document.getElementById("ow-next")) return;
+    const d = document.createElement("div");
+    d.id = "ow-next";
+    d.style.cssText = "margin:16px 0 0;border-radius:20px;padding:24px 24px 22px;color:#fff;background:radial-gradient(700px 320px at 90% -10%,rgba(255,201,60,.22),transparent 60%),linear-gradient(135deg,#050b3f 0%,#0112ff 65%,#0a7bff 100%);box-shadow:0 26px 54px -26px rgba(1,18,255,.7)";
+    d.innerHTML = '<p style="margin:0 0 6px;font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#ffc93c">While your profile is reviewed</p>' +
+      '<h3 style="margin:0 0 8px;color:#fff;font-size:1.45rem;line-height:1.15">Your experience can pay by the hour</h3>' +
+      '<p style="margin:0 0 14px;color:#dfe5ff;font-size:.95rem;line-height:1.55">Begun matches experienced professionals with paid AI training, expert calls and part-time roles, in 185+ countries. Begun\'s own examples: about $100 an hour for AI training and about $400 an hour for expert calls. You sign up, talk to Begun\'s AI for about 15 minutes, and it brings you work that fits.</p>' +
+      '<a class="btn btn-gold" href="https://app.begun.com/refer/afxv40tnd21b" target="_blank" rel="sponsored noopener noreferrer" style="font-size:1rem">Join Begun and Get Matched \u2192</a>' +
+      '<p style="margin:12px 0 0;color:#c9d2ff;font-size:.8rem">Best with several years of experience in your field. Work depends on matches.</p>';
+    msg.insertAdjacentElement("afterend", d);
+  };
   const say = (t, ok) => { msg.hidden = false; msg.className = "ow-msg " + (ok ? "ok" : "bad"); msg.textContent = t; };
   form.addEventListener("submit", async (e) => {
     e.preventDefault(); addSkill();
@@ -112,7 +125,7 @@
     try {
       const r = await fetch("/api/talent", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data) });
       const d = await r.json().catch(() => ({}));
-      if (r.ok && d.ok) { form.hidden = true; say("Profile sent. It will appear on this page once U Hirable has reviewed it.", true); count("open-to-work/join-sent", "Open to Work: profile sent"); }
+      if (r.ok && d.ok) { form.hidden = true; say("Profile sent. It will appear on this page once U Hirable has reviewed it.", true); count("open-to-work/join-sent", "Open to Work: profile sent"); nextStep(); }
       else { say(d.error || "Couldn't send the profile. Please try again."); if (window.turnstile && widget !== null) turnstile.reset(widget); }
     } catch (x) { say("Couldn't send the profile. Check your connection and try again."); }
     send.disabled = false; send.textContent = "Send my profile";

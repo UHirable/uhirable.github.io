@@ -4,6 +4,7 @@
 //    occupation come first. The box is not shown when no advert passes.
 // 2. A short note: the companies on the page are an official list, not job adverts, and nobody genuine asks you to pay for a visa.
 // 3. "Your next step" links at the end of the page.
+// 4. Two offer cards before the live jobs: AI auto-apply tools, and paid remote expert work (added 13 Dec 2026).
 // Nothing about the visitor is sent anywhere; the jobs are kept in this browser tab for 30 minutes so other pages open faster.
 (() => {
   const body = document.querySelector(".page-body .container");
@@ -57,6 +58,17 @@
 .vj-next{margin:28px auto 8px;max-width:1160px}.vj-next h2{font-size:1.25rem;color:#050b3f;margin:0 0 12px}
 .vj-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.vj-g a{display:block;background:#fff;border:1.5px solid #dde1ff;border-radius:18px;padding:15px 16px;text-decoration:none;color:#0d1240}
 .vj-g a:hover{border-color:#0112ff}.vj-g b{display:block;color:#0112ff;margin-bottom:3px}.vj-g span{font-size:.9rem;color:#5b6290;line-height:1.45}
+.vj-off{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px auto;max-width:1160px}
+.vj-o{border-radius:22px;padding:24px 24px 22px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
+.vj-o small{font-weight:800;font-size:.74rem;letter-spacing:.13em;text-transform:uppercase}
+.vj-o h3{margin:0;font-size:1.4rem;line-height:1.15;letter-spacing:-.01em}.vj-o p{margin:0;font-size:.95rem;line-height:1.55}
+.vj-o .vj-ob{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}.vj-o .vj-ob a{font-weight:800;font-size:.95rem;border-radius:999px;padding:11px 18px;text-decoration:none;white-space:nowrap}
+.vj-o .vj-of{font-size:.8rem;opacity:.85}
+.vj-o.a{background:linear-gradient(140deg,#fff3c4,#ffd35c);color:#050b3f;box-shadow:0 22px 44px -26px rgba(255,170,0,.8)}.vj-o.a small{color:#7a5200}
+.vj-o.a .vj-ob a{background:#050b3f;color:#fff!important}.vj-o.a .vj-ob a+a{background:#fff;color:#050b3f!important}
+.vj-o.b{color:#fff;background:radial-gradient(520px 260px at 92% -10%,rgba(255,201,60,.25),transparent 60%),linear-gradient(135deg,#050b3f 0%,#0112ff 68%,#0a7bff 100%);box-shadow:0 22px 44px -24px rgba(1,18,255,.75)}
+.vj-o.b small{color:#ffc93c}.vj-o.b h3{color:#fff}.vj-o.b p{color:#dfe5ff}.vj-o.b .vj-ob a{background:#ffc93c;color:#050b3f!important}
+@media (max-width:760px){.vj-off{grid-template-columns:1fr}.vj-o{padding:20px 18px}.vj-o h3{font-size:1.22rem}.vj-o .vj-ob a{flex:1;text-align:center}}
 @media (max-width:700px){.vj{padding:15px 14px 12px}.vj-h h2{font-size:1.05rem}.vj-g{grid-template-columns:1fr}.vj-a{padding:8px 13px}}`;
   document.head.appendChild(css);
 
@@ -114,6 +126,21 @@
   next.innerHTML = `<h2>Your next step</h2><div class="vj-g">${links.map(([h, t, s]) => `<a href="${h}"><b>${esc(t)} →</b><span>${esc(s)}</span></a>`).join("")}</div>`;
   body.appendChild(next);
   next.addEventListener("click", (e) => { const a = e.target.closest("a"); if (a) count("next-step/" + a.getAttribute("href"), "Next step: " + a.textContent); });
+
+  // Two things a visitor can do today, before the live jobs block (or before "Your next step" when the page has none):
+  // tools that apply to jobs for them, and paid remote expert work while they look for a sponsor. The second card takes the
+  // place of the small remote-work line at the end of the page (homejobs.js skips its line when #uhh-remote is already there).
+  const off = document.createElement("section"); off.className = "vj-off"; off.setAttribute("aria-label", "While you look for a sponsor");
+  off.innerHTML = `<div class="vj-o a"><small>Save time</small><h3>Let AI apply to jobs for you</h3>
+<p>These tools find jobs that match your CV, write the cover letter and send the application. Free to start.</p>
+<div class="vj-ob"><a href="https://www.aiapply.co/?via=uhirable" target="_blank" rel="sponsored noopener noreferrer">Try AIApply &rarr;</a><a href="https://loopcv.pro/?via=uhirable" target="_blank" rel="sponsored noopener noreferrer">Try LoopCV &rarr;</a></div>
+<span class="vj-of">They apply to job adverts. Check each one for visa sponsorship.</span></div>
+<div class="vj-o b" id="uhh-remote"><small>Until you find a sponsor</small><h3>Your experience can pay by the hour</h3>
+<p>Remote expert and AI training work, paid in US dollars and open in many countries. Begun, Mercor and micro1 match people with experience in a field to paid projects.</p>
+<div class="vj-ob"><a href="/get-paid-to-train-ai">See who it is open to &rarr;</a></div>
+<span class="vj-of">Best with several years of experience. No visa needed.</span></div>`;
+  if (box) (box.closest("section") || box).before(off); else next.before(off);
+  off.addEventListener("click", (e) => { const a = e.target.closest("a"); if (a) count("sponsor-offer/" + (a.hostname === location.hostname ? "train-ai" : a.hostname), "Sponsor page offer: " + a.textContent.replace(/\s*\u2192\s*$/, "")); });
 
   // The live jobs.
   if (!SEARCH[cc] || !window.UHWJF || !UHWJF.has(cc)) return;
