@@ -138,6 +138,8 @@ const PAGES = [
   ["Jobs on company careers pages: open roles at well-known companies (for example Stripe, Spotify, Monzo, Datadog), refreshed every day; you apply on the company's own site", "/company-jobs"],
   ["Visa sponsorship jobs", "/visa-sponsorship-jobs"],
   ["UK visa sponsor companies", "/uk-visa-sponsors"],
+  ["H-1B tech salaries: real base pay for software engineers, developers and data scientists at US companies (Google, Amazon, Microsoft, Meta and 200 more), by job, wage level and state, from US Department of Labor filings", "/us-h1b-salaries"],
+  ["US H-1B visa sponsors: search US employers that file for H-1B workers", "/us-h1b-sponsors"],
   ["VanHack: tech jobs abroad and Move to Canada (keep your remote job, relocate to Canada)", "/vanhack"],
   ["New UK visa sponsors this month (companies newly licensed)", "/uk-visa-sponsors-new"],
   ["Canada LMIA employers", "/canada-lmia-employers"],

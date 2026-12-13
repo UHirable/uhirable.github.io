@@ -883,7 +883,8 @@ def build_us(sitemap):
     state_file = {s: f for _, f, s in state_pages}
     city_pages = [(c, st, "us-h1b-sponsors-%s-%s.html" % (slug(c), st.lower()), pos, n) for c, st, pos, n in meta["cities"][:49] if "%s|%s" % (c, st) in by_city and "us-h1b-sponsors-%s-%s.html" % (slug(c), st.lower()) not in state_file.values()]
     job_pages = [(j, "us-h1b-sponsors-%s.html" % slug(j), pos, n, sts) for j, pos, n, sts in meta["jobs"][:34] if j in by_job and slug(j) not in {slug(v) for v in names.values()}]
-    switch = '          <p class="sp-switch"><a href="us-h1b-sponsors.html">Search all US sponsors</a><a href="uk-visa-sponsors.html">United Kingdom</a><a href="canada-lmia-employers.html">Canada</a></p>\n'
+    pay_link = '<a href="us-h1b-salaries.html">H-1B tech salaries</a>' if os.path.exists(os.path.join(US_DIR, "pay-tech.json")) else ""  # the salary pages, when they are built
+    switch = '          <p class="sp-switch"><a href="us-h1b-sponsors.html">Search all US sponsors</a>' + pay_link + '<a href="uk-visa-sponsors.html">United Kingdom</a><a href="canada-lmia-employers.html">Canada</a></p>\n'
     links = lambda skip: (link_list([("All US sponsors (search)", HUB)] + [(n, f) for n, f, _ in state_pages[:20] if f != skip]) +
                           "\n          " + link_list([("%s, %s" % (c, st), f) for c, st, f, _, _ in city_pages[:16] if f != skip]) +
                           "\n          " + link_list([(j, f) for j, f, _, _, _ in job_pages[:14] if f != skip]))
@@ -968,7 +969,8 @@ def build_us(sitemap):
             GD +
             '          <!--sp-browse--><h2>Browse H-1B sponsors by state</h2>\n          ' + link_list([(f"{n} ({num(meta['states'][s][1])})", f) for n, f, s in state_pages]) +
             '\n          <h2>Browse by city</h2>\n          ' + link_list([("%s, %s" % (c, st), f) for c, st, f, _, _ in city_pages]) +
-            '\n          <h2>Browse by job</h2>\n          ' + link_list([(j, f) for j, f, _, _, _ in job_pages]) + '<!--/sp-browse-->\n'
+            '\n          <h2>Browse by job</h2>\n          ' + link_list([(j, f) for j, f, _, _, _ in job_pages]) +
+            ('\n          <h2>H-1B salaries for tech jobs</h2>\n          ' + link_list([("H-1B tech salaries by company, job and level", "us-h1b-salaries.html")]) if pay_link else "") + '<!--/sp-browse-->\n'
             f'          <h2>The 50 largest H-1B sponsors in the US</h2>\n          {us_table(top[:50])}\n' + steps +
             '          {FAQ}\n' + US_FOOT + GD_END +
             jobs_block("us", "", "", "Live jobs in the United States", "Type your job title to see current US openings. Check each advert for visa sponsorship before you apply.", "us-h1b"))
