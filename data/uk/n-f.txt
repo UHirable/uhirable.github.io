@@ -25,13 +25,11 @@
 3RD FLOOR HOTEL LIMITED	Shrewsbury	A	0
 4 Fantastic Ltd	London	A	0
 4 Net Technologies LTD (t/a FourNet)	Manchester	A	0
-4-Site Power & Fibre Networks Ltd	Gosport	A	0
 5 Atlantic Ltd t/as Fish bowl Brixton	London	A	0
 5 S Family Limited T/A New Haweli	West Byfleet	A	0
 5 STAR FOOD DISTRIBUTION LTD	London	A	0
 5 Star Fruit and Veg London Ltd	Ilford	A	0
 500 Degrees Ferndale Road Ltd	London,	A	0
-5th Floor	Hounslow	A	0
 7 Days Carpets & Wood Flooring Limited	Uxbridge	A	0
 7 Flavours Ltd T/A Roosters Piri Piri	Eastleigh	A	0
 7 Ice Limited T/A The Jolly Farmers	Purley	A	0
@@ -58,7 +56,7 @@ A & I ORIENTAL FOODS LIMITED	Bracknell	A	0
 A & R Fast Food Ltd	Preston	A	0
 A & S food Store	Luton	A	0
 A & S Future Retail Ltd	Ludworth	A	0
-A and C Fuels Limited	Loughborough	A	0
+A and C Fuels Limited	Birstall	A	0
 A AND Z FASHIONS LTD	Birmingham	A	0
 A C PREMIER FOODS UK LTD	Watlington	A	0
 A City Law Firm Ltd	London	A	0
@@ -233,6 +231,7 @@ ADI Facilities Engineering	Birmingham	A	0
 ADMIN & FINANCIAL CONTROLS LTD	Huddersfield	A	0
 ADNFC Financial Consultants Ltd	York	A	0
 Adonis Smart Foods Ltd	London	A	0,4,7
+ADVANCE FLOORING SOLUTIONS LTD	Bellshill	A	0
 Advanced Fabrications (London) Ltd	Hanwell, London	A	0
 ADVANCED FLOURISH CARE LIMITED	Chatham	A	0
 Advanced Logistics for Aerospace (UK) Ltd	Esher	A	0,4
@@ -251,7 +250,7 @@ AETHER FINANCIAL SERVICES UK LTD	London	A	0
 AFC Asian Food Centre Limited	Hounslow	A	0
 AFC FOOD (UK) LIMITED	Croydon	A	0
 AFD Food and Drink Limited T/A The Espy	Portobello	A	0
-Affinity Associates (Flemmings) Limited T/A Flemmings Chartered Accountants	Croydon	A	0
+Affinity Associates (Flemmings) Limited T/A Flemmings Chartered Accountants	Wembley	A	0
 Affinity Fire Engineering (UK) Limited	London	A	0
 Affinity Fragrances Limited	Iver	A	0
 AFH Independent Financial Services Limited	Bromsgrove	A	0
@@ -387,6 +386,7 @@ Alantra Corporate Finance LLP	Birmingham	A	0
 ALAOMA INT'L FOODS, DRINKS AND SPICES LTD	Sheffield	A	0
 Albert Fry Associates Ltd	Belfast	A	0
 ALBION FOOTBALL CLUB (BURTON-ON-TRENT) LIMITED (THE)	Burton On Trent	A	0,11
+ALCHEMY BRANDS LTD T/A BARNIES FOODS	Norfolk	A	0
 ALCHEMY FINANCIAL SOLUTIONS LIMITED	Surrey	A	0
 Alder Hey Childrens NHS Foundation Trust	Liverpool	A	0
 Aldo Fabrication Ltd	Daventry	A	0
@@ -439,7 +439,6 @@ Alliance Francaise de Manchester	Manchester	A	0,9
 Allison Farming	Cockermouth	A	0
 ALLOY FIX LTD	Romford	A	0
 AllPoints Fibre Networks Limited	Reading	A	0
-ALLSPACE FURNISHINGS LTD	Manchester	A	0
 ALM Foods Limited TA Subway	Manchester	A	0
 ALMA FOOD & WINE	London	A	0
 Alma Fruit & Veg Limited	Wellingborough	A	0
@@ -470,6 +469,7 @@ Alt Fire Ltd	London	A	0
 ALTRIUM FINANCIAL SERVICES Ltd	London	A	0
 Alulbayt Foundation	London	A	0,1,10
 Aluminium & Glass Facades Ltd	Peterborough	A	0
+Alvar Financial Services Limited	London	A	0
 ALYAAN FINANCE SOLUTIONS LTD	Manchester	A	0
 ALYALAIS PROTECTED FALCON LIMITED	Dumfries	A	0
 AM FRESH UK Ltd	Peterborough	A	0,4,7
@@ -599,7 +599,6 @@ ARCH FUTURES LTD	Leicester	A	0
 Archangel Foods Limited T/A German Doner Kebab	London	A	0
 Archibald Frame Limited	Crieff	A	0
 Archies Stores Ltd / Archies News Food and Wine	Washington	A	0
-Architecture for London	London	A	0
 Archway Fitness Limited	London	A	0
 ARCLID FARM LTD	Sandbach, Bereton	A	0
 Arco Frozen Ltd	Manchester	A	0
@@ -645,7 +644,6 @@ ARVEEN FOOD & WINE LTD	Doncaster	A	0
 ARYAN FOODS LICHFIELD LTD T/A Pepes	Lichfield	A	0
 AS & CO LAW FIRM LTD	London	A	0
 AS Facade & Fire Protection Specialists Ltd	Wirral	A	0
-AS Fast Foods Ltd	Dundee	A	0
 AS FOODS ANGUS LIMITED T/A Steeple Fish Bar	Kirriemuir	A	0
 AS Foreign Education Consultants Limited	Birmingham	A	0
 AS-SAFWAH FOODS LTD	Bilston	A	0
@@ -701,6 +699,7 @@ ASTON FOODS LIMITED	Birmingham	A	0
 Aston Villa FC Limited	Birmingham	A	0,11
 Aston Villa Football Club Limited	Birmingham	A	0,4
 Aston Villa Women's Football Club Limited	Birmingham	A	11
+ASTORIA FOODS LIMITED T/A DOMINOS	Birmingham	A	0
 ASU Global Foundation UK Limited	London	A	0
 ASU LONDON CENTRE FOR ADVANCED LEARNING	London	A	0
 ASV (UK) Limited T/A Feast India	Leicester	A	0
@@ -847,6 +846,7 @@ Barton Best Food	Gloucester	A	0
 BARTON FAMILY PRACTICE	Burton On Trent	A	0
 BARTON FIRTOP ENGINEERING CO LIMITED	Kidderminster	A	0
 BASANT FOODS LIMITED	Southall	A	0
+Basement Force	Isleworth	A	0
 Basford United Football Club Limited	Nottingham	A	11
 BASIL CHINESE FOOD LTD	London	A	0
 Basilic Fly Studio UK Private Limited	London	A	0,4
@@ -1144,6 +1144,7 @@ Bright Futures SC Ltd	Harrow	A	0
 Bright Horizons Family Solutions	Northampton	A	0,4
 Bright Star Food & Wine Ltd	Mitcham	A	0
 Brighter Future Services Limited	Dagenham	A	0
+Brighter Futures Homes Limited / Monica House	Whetstone	A	0
 Brighter Hope Fishing (Shetland) Ltd	Lerwick	A	0
 Brighton & Hove Albion Football Club	Brighton	A	0,11
 Brighton & Hove Albion Women's Football Club	Brighton	A	11
@@ -1531,6 +1532,7 @@ Chicos Flame Grilled Chicken Limited	London	A	0
 Chigwell Foods LTD	Woodford Green	A	0
 Child Evangelism Fellowship of Britain	Poole	A	1,10
 Child Evangelism Fellowship of Ireland	Belfast	A	10
+Children and Families Across Borders (CFAB)	London	A	0
 Children of Fire International	Pinner	A	9
 Chilli & Grille Ltd T/A Chilli, Grille, Evoo, The Kebab Factory & Mexigo	Barnsley	A	0
 Chillies Fastfood Ltd t/a Mr Chilli Tandoori	Glasgow	A	0
@@ -1592,7 +1594,6 @@ CK PROPERTIES AND FAMILY OFFICE LIMITED	London	A	0
 CLADMATE FACADE SYSTEMS LTD	London	A	0
 Clapham Discount Food and Wine	Bedford	A	0
 CLARE FOOD SUPERSTORE LIMITED	Cardiff	A	0
-Clarence Food and Wine	Newport	A	0
 Clarke Banks (Fire Engineering) Limited	Wakefield	A	0
 CLARKES FRUIT & VEG LIMITED	Wolverhampton	A	0
 Clarksfields Flooring & Furniture	Oldham	A	0
@@ -1669,7 +1670,6 @@ Compco Fire Systems Ltd	Worcester	A	0
 Competition Line (UK) Ltd t/a Lifestyle Fitness	Durham	A	0
 Complete Fertility Ltd	Eastleigh	A	0,4
 COMPLETE FIX LTD	Dagenham	A	0
-COMPLETE GARDENING & FENCING SERVICES LTD	Southampton	A	0
 Compton & Chanlder's Ford Cricket Club	Winchester	A	11
 CONCEPT FERTILITY LIMITED	London	A	0
 CONCEPT FLOORING NW LTD	Keighley	A	0
@@ -1789,6 +1789,7 @@ CROSSBEAM FINANCIAL SERVICES LTD	Birmingham	A	0
 Crossbow Fashions Limited	London	A	0
 Crosskeys Foodie Limited	Newport	A	0
 Crossroads Caring for Life Ltd	Hitchin	A	0
+Crown Foods (Bradford) LTD	Bradford	A	0
 CROWN FOODS (HAYES) LTD	Hayes	A	0
 CROWN FRESH LIMITED T/A Bondor Bazar Cash and Carry	London	A	0
 Crown Office and Procurator Fiscal Service	Edinburgh	A	0
@@ -1880,6 +1881,7 @@ DAS Fire	Reading	A	0
 Dasht-E Morghab 1&1 Foods UK Limited	London	A	0
 DATA FIDELITY PVT LTD	London	A	0
 DATATEL FIBER LTD	Southampton	A	0
+DAVID FORBES-NIXON FAMILY CHARITABLE FOUNDATION	London	A	0
 David Mwanaka t/a Mwanaka Fresh Farm Foods	Cambridge	A	0
 David Wilson Fishing Limited	Buckie	A	0
 Davonport Furniture Ltd	Colchester	A	0
@@ -2075,7 +2077,6 @@ DRAGGONIX LIMITED T/A XING FU TANG	London	A	0
 DRAGON FLOWER LTD	London	A	0
 Dragonfly Foods Ltd	Willand	A	0
 Drayton Foods Ltd T/As Codfather Fish & Chips	West Drayton	A	0
-Dream Care Norwich Ltd TA Fuchsia Homecare Norwich	Taverham	A	0
 Dream Days For You Ltd	Gravesend	A	0
 DREAM FABRICS LTD	Bradford	A	0
 Dream Factory	London	A	0
@@ -2172,6 +2173,7 @@ EB FROZEN FOODS LTD	Bradford	A	0
 Ebbsfleet United Football Club Ltd	Northfleet	A	0
 EBDAA ISLAMIC FINANCE CONSULTANCY LTD	London	A	0
 EBENEZER GLOBAL FM LTD	Dartford	A	0
+EC MK (GLEBE FARM) LTD	Milton Keynes	A	0
 Eccleston Green Filling Station Limited	Chorley	A	0
 ECO FIT SERVICE LIMITED	Leicester	A	0
 Eco Food Services Limited	Newport	A	0
@@ -2237,6 +2239,7 @@ ELEGANT PEARL FASHION STUDIO LTD	Sutton	A	3
 Elev8 Fire Engineering Ltd	Nottingham	A	0
 Elevate Business Formation Limited	Liverpool	A	0
 ELIA-GREEK STREET FOOD	London	A	0
+Eliko Food Distributors Limited Ltd T/A Eliko Food Distributors	Enfield	A	0
 Elim Foursquare Gospel Alliance	West Malvern	A	0,1,9,10
 Elim Foursquare Gospel Alliance (Nursing Homes Group)	Armagh	A	0
 Elite Construction Force Ltd	London	A	0
@@ -2292,7 +2295,7 @@ ENNIS FOODS LTD	Cardiff	A	0
 Ennismore Fund Management Limited	London	A	0
 Enra Specialist Finance Ltd	Watford	A	0
 Enrish Fernando Ltd	Deven	A	0
-ENSOAURA LTD T/A FUSION CLAN	Warwick	A	0
+ENSOAURA LTD T/A FUSION CLAN	Warwick	B	0
 Enterprise ForLife Limited	London	A	0
 ENTICE FACILITY MANAGEMENT LTD.	Bracknell	A	0
 Enticing Foods Ltd T/A Subway	Coventry	A	0
@@ -2634,6 +2637,7 @@ FAIR FARES 4 U LIMITED	Glasgow	A	0
 Fair Food and Wine	London	A	0
 Fair Isaac Services Limited	London	A	0,4
 Fair Justice System for Scotland Group	West Calder	A	0,4
+FAIR MOVE ESTATE AGENT LIMITED	Bolton	A	0
 Fair Oaks Capital Limited	London	A	0
 FAIR PRICE CASH N CARRY LTD	Norwich	A	0
 FAIR PRICE CONVENIENCE LIMITED	Hounslow	A	0
@@ -2651,6 +2655,7 @@ Fairbanks Traditional Fish & Chips Ltd	Bristol	A	0
 Fairbrother Pharmacy Limited	Wisbech	A	0
 Fairburn Cricket Club	Fairburn	A	11
 Fairburn House	Muir Of Ord	A	0
+Faircross Care Home London Limited	Essex	A	0
 FAIRCROSS LAUNDERETTE LTD	Barking	A	0
 Fairdeal Bradford Ltd	Bradford	A	0
 Fairdeal Electrical Services Limited	London	A	0
@@ -2831,7 +2836,7 @@ Falcon Inn BLA Limited T/A Three Falcons	London	A	0
 Falcon Medical Aesthetics Ltd	Uckfield	A	0
 Falcon Money Limited	Ilford	A	0
 FALCON MONEY MANAGEMENT UK LIMITED	London	A	0
-FALCON PURCHASING SERVICES LIMITED	London	A	0
+FALCON PURCHASING SERVICES LIMITED	London	A	0,4
 Falcon Residential NE Ltd	Newcastle Upon Tyne	A	0
 FALCON RESOURCE AND RECRUITMENT SERVICES LTD	London	A	0
 Falcon Solicitors Ltd	Slough	A	0
@@ -2892,7 +2897,6 @@ Family Choice Fuel (Wales) LTD	Wales	A	0
 Family Choice Golden Limited	Swansea	A	0
 Family Choice R&V LTD	Cardiff	A	0
 FAMILY CIRCLE HOMES LTD	Bexleyheath	A	0
-Family Circles Services Ltd	Herefordshire	A	0
 Family Confident Limited	Edinburgh	A	0
 Family Connect Limited	Bingley	A	0
 Family Dental Care	Chessington	A	0
@@ -2971,6 +2975,7 @@ FARA SERVICES LTD	London	A	0
 Farad.ai	Oxford	A	0
 Faraday Battery	Birmingham	A	0
 Faraday Partners LLP	London	A	0
+FARADAY PREDICTIVE LIMITED	Tunbridge Wells	A	0
 Farago Projects LTD	London	A	0
 Farah Chemists Limited	Newcastle upon Tyne	A	0
 Farah Naz T/a Unique Hair & Beauty	Huddersfield	A	0
@@ -3084,7 +3089,6 @@ Farshid Moussavi Architecture Ltd	London	A	0
 Farsight Consulting Ltd	London	A	0
 Farsight Global Ltd	London	A	0
 Farsound Aviation Limited	Brentwood	A	0
-Farthest Gate Ltd	London	A	0
 Fartown Dental Practice	Huddersfield	A	0
 Faruk Motors	Bolton	A	0
 FARUQUE LTD	Somerset	A	0
@@ -3139,7 +3143,6 @@ Fast Freight Forward Limited	Harlow	B	0
 Fast Fry (West Boldon) Ltd	West Boldon	A	0
 Fast Fwd Multimedia Ltd	Birmingham	A	0
 FAST GLOBAL LIMITED T/A FAST GLOBAL	London	A	0
-FAST GUJ CONSTRUCTION LIMITED	Barking	A	0
 FAST INSTALLATIONS LTD	London	A	0
 Fast K9 Security Limited	Rainham	A	0
 Fast Lane Car Limited	London	A	0
@@ -3148,6 +3151,7 @@ Fast Moverz Ltd	Leicester	A	0
 Fast Pace Riders Ltd	Romford	A	0
 FAST PACE TRANSFER LIMITED	London	A	0
 Fast PC & Mobile Tech LTD	Leeds	A	0
+Fast Pop Specs Ltd	Ellesmere Port	A	0
 FAST PROPERTY DEVELOPERS LTD	Brentford	A	0
 Fast Property Management Limited	London	A	0
 Fast Retailing UK Ltd	London	A	0,4
@@ -3195,7 +3199,6 @@ Fastway Construction Limited	London	A	0
 FASTWAY COURIERS LTD	Manchester	A	0
 Fat Badger Harrogate (UK) Ltd	Harrogate	A	0
 Fat Cafe Limited	Essex	A	0
-FAT CAT HOSPITALITY LIMITED	Coventry	A	0
 Fat Cat Leisure Hampton Ltd	Hampton	A	0
 Fat Fish Digital Ltd	Dunstable	A	0
 FAT LAZY FROG LTD	Chertsey	A	0
@@ -3223,6 +3226,7 @@ FATHER'S FARM FOODS LTD	Bradford	A	0
 FATHERSOLUTION LTD	Birmingham	A	0
 Fathom Financial Consulting Ltd	London	A	0
 Fatima & Sons Ltd T/A Fat Fox Pizza Den	Norfolk	A	0
+Fatima Cafe's Ltd	Newport	A	0
 FATIMA ENTERPRISE LIMITED T/A La Bella Napoli, La Cucina Italiana, Mare Pizza Tico Taco	London	A	0
 FATIMA FOODS (UK) LTD	Darlaston	A	0
 FATIMA TANDOORI LTD	Manchester	A	0
@@ -3507,6 +3511,7 @@ Ferndale Healthcare Limited	Crawley	A	0
 Fernfutures Ltd	St Albans	A	0
 Fernhill Grocers Limited	Glasgow	A	0
 Fernhill Systems (Scotland) Ltd	Edinburgh	A	0
+Fernite Of Sheffield	Sheffield	A	0
 Fernlea Surgery	London	A	0
 Fernlea Veterinary Clinics	Bristol	A	0
 Fernley Medical Centre	Birmingham	A	0
@@ -3575,6 +3580,7 @@ FG Palmer & Sons Ltd	Buckfastleigh	A	0
 FG Pryor & Son Ltd	Truro	A	0
 FG4 UK Limited	Moreton-in-Marsh	A	0
 fgh inns ltd	Chiddingfold	A	0
+FGHOMECARE Limited	Carnforth	A	0
 FGL Marine Services Ltd	Kingston	A	0
 FGLT Ltd	Gloucester	A	0
 FGOSIO Design Limited	London	A	0
@@ -3777,7 +3783,7 @@ Finance and Business Academy Limited	Birmingham	A	0
 Finance Car Shop Ltd	Leicester	A	0
 Finance For Enterprise Limited	Doncaster	A	0
 FINANCE HUB LTD	Ilford	A	0
-FINANCE SOLUTIONS & ADVISORS LTD	Rainham	A	0
+FINANCE SOLUTIONS & ADVISORS LTD	Tunbridge Wells	A	0
 FINANCIAL ACCOUNTING (UK) LIMITED	Bolton	A	0
 Financial Advisory Services Limited	London	A	0
 Financial Conduct Authority	London	A	0
@@ -3797,7 +3803,6 @@ FinanSys Solutions Limited	London	A	0
 Finantia UK Limited	London	A	0
 FINASDDEE Payment Services Ltd	Manchester	A	0
 Finastra International Limited	London	A	0,4
-Finbiz Funding Limited T/A Bizcap UK	London	A	0
 Finbond Limited T/A Whitchurch Lodge	Edgware	A	0
 Finboot Limited	Cardiff	A	0
 Finbora Group	Glasgow	A	0
@@ -3889,6 +3894,7 @@ FINEST CLEAN LTD	Milton Keynes	A	0
 FINEST CURRY LTD	Folkestone	A	0
 FINEST FRUIT & VEG LTD	Leicestershire	A	0
 Finest Letting Limited	Coventry	A	0
+Finest Smile LTD	Bournemouth	A	0
 Fineway Cash & carry Ltd	London	A	0
 Finexos Group Holdings Limited	Halesowen,	A	0
 Finextra Research Ltd	London	A	0
@@ -3911,7 +3917,6 @@ Finlayson Media Communications Ltd	Shenley	A	0
 Finman Group UK Ltd	Birmingham	A	0
 Finmechanics UK Limited	London	A	0,4
 Finmile AI Limited	London	A	0
-Finmo Limited	London	A	0
 FiNN Home Care Ltd	Wantage	A	0
 Finn Lough	Enniskillen	A	0
 FINN Partners Limited	London	A	0
@@ -3936,6 +3941,7 @@ FINSSO FINANCIAL LTD	Manchester	A	0
 Finstack Limited	Milton Keynes,	A	0
 Finstech Ltd	London	A	0
 Finster AI, UK	London	A	0,4
+Fintags Ltd	London	A	0
 Fintark Limited	London	A	0
 FinTech Collective UK Ltd	London	A	0
 Fintech Digital Solutions Ltd	London	A	0
@@ -4046,7 +4052,6 @@ Firm of Robert Neill	Perth	A	0
 Firmament Capital Advisors UK LLP	London	A	0
 Firmdale Hotels PLC	London	A	0
 Firmenich UK Ltd	Southall	A	0,4,7
-Firmer Terrain Ltd.	Milton Keynes	A	0
 Firmex International Limited	London	A	0,4
 Firmly Medical Ltd	Dagenham	A	0
 Firn Overseas Packaging Limited	Newbury	A	0
@@ -4234,7 +4239,6 @@ Firwood Bootle Cricket Club	Bootle	A	11
 FIS Capital Markets UK Limited	London	A	0,4
 FIS SUPPLIERS LIMITED	Birmingham	A	0
 Fiscal Knights Accountants Ltd	Birmingham	A	0
-FISCAL WISE SOLUTIONS LIMITED	Ilford	A	0
 Fiscalculate Ltd T/A BCM Accountants	Manchester	A	0
 Fischer Farms Ltd	Barton under Needwood	A	0
 fischer fixings UK Ltd	Wallingford	A	0
@@ -4273,7 +4277,7 @@ Fishpool News Limited	Bury	A	0
 Fishpools Ltd	Waltham Cross	A	0
 Fishveg Ltd	Taplow	A	0
 Fisk Fire Protection Ltd	Chelmsford	A	0
-Fiskars UK Limited	Stoke on Trent	A	0,4
+Fiskars UK (Vita) Limited	Stoke on Trent	A	0,4
 Fiskens	London	A	0
 Fission Care Ltd	London	A	0
 Fit Out (UK)	London	A	0
@@ -4291,6 +4295,7 @@ Fitness Regime Ltd T/A Sparta Warrior	Oldham	A	0
 FitnessGenes Ltd	Bicester	A	0
 FITnFIX Ltd	Beckenham	A	0
 Fitou Limited	London	A	0
+FitPharm Limited t/a Chobham Pharmacy	Woking	A	0
 FITPRO-X LIMITED	Newcastle Upon Tyne	A	0
 FITRADE PARTNERS LTD (GB) (12493307)	London	A	0
 Fitted Home Alarms Ltd	High Wycombe	A	0
@@ -4463,7 +4468,6 @@ Flash Flooring & Construction Ltd	Edgware	A	0
 Flash Global Ltd	London	A	0
 Flash Pack Travel Ltd	London	A	0
 FLASH RETAIL LIMITED	London	A	0
-FLASH TECH IT SOLUTIONS LTD	Coventry	A	0
 FLASH WASTE REMOVAL LTD T/A FLASH WASTE REMOVAL	Ilford	A	0
 Flash9 Ltd	London	A	0
 Flashbay Ltd	London	A	0
@@ -4716,6 +4720,7 @@ FLOW CONTROLS UK LIMITED	Bolton	A	0
 Flow Healthcare Services Ltd	Derby	A	0
 FLOW HEALTHCARE. LTD	Epsom	A	0
 Flow Hospitality Training Limited	Edinburgh	A	0
+FLOW MODEL MANAGEMENT LTD	London	A	3
 Flow Neuroscience Ltd	London	A	0
 Flow Traders UK Services Ltd	London	A	0
 Flow&Ebb Limited	London	A	0
@@ -4788,6 +4793,7 @@ FLY TO STUDY ABROAD OVERSEAS LIMITED	London	A	0
 Fly Victor Limited	London	A	0
 Flybird ltd	High wycombe	A	0
 FLYDRY CLEANING SERVICES LIMITED	London	A	0
+Flyer AI Ltd	Ansty, Salisbury	A	0
 Flyford Store	Redditch	A	0
 FlyForm Ltd	Cardiff	A	0
 FLYINBIRD TRAVELS LTD	London	A	0
@@ -4924,7 +4930,6 @@ FOLLIS HEALTHCARE LIMITED	Gloucester	A	0
 Follow Your Fire LTD	Cambridge	A	0
 FollowApp Care Limited	London	A	0
 Folly Bridge Brasserie Ltd	Oxford	A	0
-Follylak Limited	South Ockendon	A	0
 FOMO Models & Creative Ltd	London	A	3
 Fomtech Ltd (Floww)	London	A	0,6
 Fona Godema Ltd	Basildon	A	0
@@ -5033,6 +5038,7 @@ Food Republic Services Limited	London	A	0
 Food Savour Ltd	Preston	A	0
 Food Shop Rainham Ltd	Rainham	A	0
 Food Standards Agency	York	A	0
+Food Strategy Associates Europe LLP	London	A	0
 FOOD TAB LIMITED T/A PFC EXPRESS	London	A	0
 Food Team International Ltd	Tunbridge Wells	A	0
 FOOD TO DOOR LTD TA SWEET PANDA	Sheffield	A	0
@@ -5232,14 +5238,12 @@ FOREVER KIN HEALTHCARE LTD	Swansea	A	0
 FOREVER LIMITED	London	A	0
 Forever Living Products UK Ltd	Solihull	A	0
 Forever Manchester	Manchester	A	0
-FOREVER WARM HOMES LIMITED	Newtownhamilton	A	0
 Forevermore Care Group Ltd	Congleton	A	0
 Forfar Athletic Football Club Limited	Forfar	A	11
 Forfar Chelsea Ltd	London	A	0
 Forfar Education Ltd	London	A	0
 Forfar Hardware Ltd (Trading as David Irons - DIY Homeware & Department Store)	Forfar	A	0
 Forfar Hot Food Limited	Essex	A	0
-Forfar Supermarkets Ltd	Forfar	A	0
 Forfar Visionplus Limited	Forfar	A	0
 ForFarmers UK Limited	Rougham	A	0,4
 Forfarshire Cricket Club	Dundee	A	11
@@ -5275,6 +5279,7 @@ Form3 Technology Limited	London	A	0
 Forma 5 UK Ltd	London	A	0
 Forma Advisory Services UK Limited	London	A	0
 FORMA Brands UK Limited	London	A	0,4
+FORMA FUTURE LIMITED	Bristol	A	0
 Formac Electronics Ltd	Bath	A	0
 FORMAGRID UK LIMITED	London	A	0,4
 FORMAL TECHNOLOGY LIMITED	Bradwell	A	0
@@ -5370,6 +5375,7 @@ FORTIS MONDIAL UK LTD	London	A	0,2
 FORTIS SECURITY SERVICES LTD	Luton	A	0
 FORTISAT LTD	London	A	0
 FORTITUDE (LONDON) LIMITED	London	A	0
+Fortitude Equip Gym Installations and Servicing Ltd	Worsley	A	0
 Fortius London Limited	London	A	0
 Fortna UK Limited	Milton Keynes	A	0,4
 Fortnight Limited	Lancashire	A	0
@@ -5390,7 +5396,6 @@ Fortude PTE Limited	London	A	0,4
 Fortum O&M (UK) Ltd	Grangemouth	A	0,4
 Fortuna AC Ltd.	London	A	0
 Fortuna Enterprises Ltd T/A Brunswick Moviebowl	Londonderry	A	0
-Fortunate Masiye Consulting	Oxford	A	0
 FORTUNE BD LIMITED T/A SOYFUL'S KITCHEN	Radstock	A	0
 Fortune Bee Limited	London	A	0,4
 FORTUNE BUSINESS SERVICES LIMITED	Cheshunt	A	0
@@ -5470,6 +5475,7 @@ Fotex Limited	Batley	A	0
 Fothergill Engineered Fabrics Ltd	Littleborough	A	0
 Foto Collective Limited	Harrow	A	0
 FotoFinder Systems Ltd	London	A	0
+Fotografiska UK Ltd	London	A	0
 Fotostation Limited	Croydon	A	0
 Found Entertainment Limited	London	A	3
 Found Group Limited	London	A	0
@@ -5564,7 +5570,6 @@ Fourth Limited	London	A	0,4
 Fourth Monkey Education Limited	London	A	0
 FOURTH OF MARCH LIMITED/Trading Name RACIL	London	A	0
 Fourth Wall Entertainment Limited	Liverpool	A	0
-Fourtold Limited	London	A	0
 Fourtold Ltd	London	A	0
 Fourtrees Group Limited	London	A	0
 FOURVENUES UK LTD	London	A	0
@@ -5591,6 +5596,7 @@ Fox Feeds Ltd	Little Hadham	A	0
 Fox Head Britain	Quedgeley	A	0,4
 Fox Lodge Cricket Club	Strabane	A	11
 Fox Marble Limited	London	A	4
+Fox Morris Group Ltd	Preston	A	0
 Fox Prime Couriers Limited	Leicester	A	0
 Fox Studios Limited	Plymouth	A	0
 Fox Williams LLP	London	A	0
@@ -5607,7 +5613,7 @@ Foxes Moon Residential Home	Ringwood	A	0
 FOXESS UK LTD	Coventry	A	0
 Foxglove Energy Supply Ltd	Leicester	A	0
 Foxglove Legal Community Interest Company	London	A	0
-Foxglove Supported Living Limited	Hull	A	0
+Foxglove Supported Living Limited	Hull	B	0
 Foxhill Store	Carlton	A	0
 Foxholes Nursing Home Limited	Hertfordshire	A	0
 Foxian Ltd	Leicester	A	0
@@ -5791,7 +5797,6 @@ Free Methodist Church in the UK	Kingswood, Bristol	A	1,10
 Free Off Licence	London	A	0
 Free Presbyterian Church of Scotland	Glasgow	A	1,9,10
 FREE SPIRIT HOSPITALITY LIMITED	London	A	0
-Free Trade Agency	London	A	3
 Free Trade Beers and Minerals Limited	Romford	A	0
 Free Trade Organisation	London	A	3
 FREE WORLD ENTERPRISES LTD	Saffron Walden	A	3
@@ -5849,6 +5854,7 @@ Freetrade Limited	London	A	0
 FREEWAY BUSINESS SOLUTIONS LIMITED	Bristol	A	0
 Freight Bulk Ltd	London	A	0
 FREIGHT INVESTOR SERVICES LIMITED	London	A	0
+Freight Investor Services LTD.	London	A	0
 Freight Line Services Ltd	Southall	A	0
 FREIGHT LINES (UK) LTD	London	A	0
 Freight Meter Ltd	Hunslow	A	0
@@ -5948,6 +5954,7 @@ FRESHCO LOCAL	Hereford	A	0
 Freshco Stores	Grays	A	0
 Freshcuts FC Coventry Ltd	Coventry	A	0
 Freshdale Supplies Ltd	Southall	A	0
+Freshdental London Limited	London	A	0
 FRESHERS DELIVERY LTD	Bournemouth	A	0
 FRESHERY UK LIMITED	Degenham	A	0
 Freshfields Service Company	London	A	0,4
@@ -5981,7 +5988,6 @@ Freudenberg Performance Materials LP	Littleborough	A	0
 Freudenberg Sealing Technologies Ltd	North Shields	A	0,4
 FREXPRESS LIMITED (Trading Name:Chickasso)	Nottingham	A	0
 FREYA BIOTECHNOLOGY INTERNATIONAL LIMITED	London	A	0
-Freyda Limited	Bristol	A	0
 FREYR LIFE SCIENCES LTD	Berkshire	A	0,4
 Freyssinet Limited	Telford	A	0,4
 FRGN LTD	Nuneaton	A	0
@@ -6213,7 +6219,6 @@ FTT (UK) Limited	Derby	A	0,4
 FTTX and Energy Warehouse Limited	Rochdale	A	0
 FTV Management International, Ltd	London	A	0,4
 FTV Proclad International Ltd	Glenrothes	A	0
-FTZ FOODS LIMITED	Harlow	A	0
 Fu Hong Restaurant	Liverpool	A	0
 Fu3e Limited	Three Bridges	A	0
 FUANN LTD	London	A	0
@@ -6227,7 +6232,7 @@ Fuel Cell Systems Limited	Hungerford	A	0
 FUEL CONVENIENCE RETAIL LTD T/A Shell Durham Carville	Durham	A	0
 FUEL EFFICIENT LTD	Ipswich	A	0
 FUEL ENERGY UK LTD	Newmarket	A	0
-Fuel Fixer ltd	East Grinstead	A	0
+Fuel Fixer ltd	Ashurst Wood	A	0
 Fuel Learning Limited	Swadlincote	A	0
 Fuel Power Ltd	Sheffield	A	0
 Fuel Service Ltd	Orrell	A	0
@@ -6297,7 +6302,6 @@ Full Steam Espresso Ltd T/A Volcano Coffee Works	London	A	0
 FULL VOLUME PR LIMITED	Manchester	A	0
 Fullbrook School	New Haw	A	0
 FULLER BRILLIANT IDEAS LTD	London	A	0
-Fuller Smith & Turner PLC	Chiswick	A	0
 Fuller Thomson Heritable Ltd	Dundee	A	0
 FULLERLONG LIMITED	Farnham	A	0
 Fullhouse Group Ltd	London	A	0
@@ -6318,13 +6322,13 @@ Fulwood Estates Investment Limited	Preston	A	0
 Fumb Games Limited	Esher	A	0
 Fun Fiesta Limited	London	A	0
 Funcell Games UK Ltd	London	A	0,4
+Functional Movement Physiotherapy Limited	Liverpool	A	0
 Fund for Global Human Rights UK	London	A	0
 Fundamental Media Limited	London	A	0
 Fundamental Textiles Ltd	Manchester	A	0
 FundApps Ltd	London	A	0,4
 Funders Together	London	A	0
 FUNDING CIRCLE LTD	London	A	0,4,7
-FUNDINGXCHANGE LIMITED	London	A	0
 FundOnion Limited	London	A	0
 FUNDRE LIMITED	London	A	0
 Funds-Axis Limited	Belfast	A	0
@@ -6507,7 +6511,6 @@ Future Technology Group Ltd	Chatteris	A	0
 FUTURE TIDE EDUCATION LIMITED	London	A	0
 Future Time Pictures Ltd	London	A	0
 Future Transport Systems	Newcastle Upon Tyne	A	0
-FUTURE VISION (BD) LIMITED	London	A	0
 Future Vision 1 Limited	Peterborough	A	0
 Future Vision Business ltd	Manchester	A	0
 Future Work Force Limited	Weybridge	A	0
@@ -6616,7 +6619,6 @@ GADGET REPAIR CENTRE LTD T/A FONE FIXERS	Bridgwater	A	0
 Gagan Food Limited T/A Gagan Chulo	Aldershot	A	0
 Gaia Fertility Limited	London	A	0
 Gaia Furniture Ltd	London	A	0
-Galaxy Foods (PVT) Ltd	Bournemouth	A	0
 GALAXY FOODS 1 LIMITED	Oxford	A	0
 Galaxy Foods Limited	Milton Keynes	A	0
 Gama Mediterranean Foods Ltd	Edmonton,London	A	0
@@ -6684,7 +6686,6 @@ GINGER INDIAN STREET FOOD LTD	South Shields	A	0
 Giraffe Flowers Limited	Salford	A	0
 Giro Food Limited	Birmingham	A	0
 GIZ FINANCIAL LTD	London	A	0
-GJ FOOD & WINE	Leeds	A	0
 GJ'S FOOD AND WINE LTD	London	A	0
 GK Foodservice Ltd	Lasswade	A	0
 GK TRADERS LIMITED T/A KINGS FURNITURE	Manchester	A	0
@@ -6723,7 +6724,6 @@ GLOBAL FOOD KINGDOM LIMITED	Milton Keynes	A	0
 Global Food Mart Limited	Bristol	A	0
 GLOBAL FOODLAND LTD	London	A	0
 Global Foods International LTD	Walsall	A	0
-GLOBAL FOODS SOT LIMITED	Stoke-On-Trent	A	0
 Global Foods Trading Ltd	Southall	A	0
 Global Freight Solutions ltd	Crawley	A	0
 Global Fresh Food London Ltd	London	A	0
@@ -6758,6 +6758,7 @@ GNT FURNITURE LIMITED	Chelmsford	A	0
 Go Far Together Limited d/b/a Black Women in Asset Management	London	A	0
 GO FIIT NUTRITION LIMITED	Stevenage	A	0
 GO FIT LIFE SCIENCE AND TECHNOLOGY UK LIMITED	London	A	0
+Go Flourish	Munlochy	A	9
 Go For It! (Respite & Social Care) Ltd	Oxford	A	0
 Go Fresh International Ltd	Surbiton	A	0
 GO GO FRESH UK LTD	London	A	0
@@ -6871,7 +6872,6 @@ GREEN FUN ALLIANCE LTD	Salisbury	A	0
 GREEN LANE FOOD & WINE LIMITED	Dagenham	A	0
 GREEN LEAF FOODS LTD	Chislehurst	A	0
 GREEN PLUS FRESH	London	A	0
-Greenbea Food Ltd	London	A	0
 Greencore Foods Limited	Worksop	A	0
 Greencroft Farms Ltd	Taynton	A	11
 GREENER FACILITY MANAGEMENT LTD	London	A	0
@@ -7167,6 +7167,7 @@ HLHP Oriental Food Limited T/A Happy Lamb Hot Pot Restaurant	London	A	0,4
 HMS Foods and Catering Ltd	Coventry	A	0
 HN Foods Limited	Birmingham	A	0
 HNS Forecourts Ltd	Kettering	A	0
+Hobson's Fish and Chips Ltd	London	A	0
 HOBSONS FISH & CHIPS CHARING CROSS LTD	London	A	0
 Hockley Farm Medical Practice	Leicester	A	0
 HODDESDON FOOD & WINE LIMITED	Hertfordshire	A	0
@@ -7210,6 +7211,7 @@ Hope for the Poor and Needy (H-PAN)	Manchester	A	0,1,9
 Hope Fostering Services Ltd	Nottingham	A	0
 Horizon Foods Distributors Limited	Coventry	A	0
 Horizon Fostering Service	Kingsbury	A	0
+HORIZON FREIGHT LTD	Slough	A	0
 Horse & Fish Ltd	Ilford	A	0
 Horton and Horton Fire Limited	London	A	0
 Hosford Farms	Dorchester	A	0
@@ -7259,6 +7261,7 @@ HYDELINE FURNITURE LTD	Milton Keynes	A	0
 HYDERABAD BIRYANI HOUSE LTD T/A FLAVOURS OF HYDERABAD	Preston	A	0
 HYDERABAD FOODS	Edinburgh	A	0
 Hyderabad Kitchens T/A Hyderabad Flavours Limited	Hatfield	A	0
+Hyfire Wireless Fire Solutions Limited	Kenilworth	A	0
 Hyundai Marine & Fire Insurance	London	A	4
 I & A Fashions Limited	London	A	0
 I & A MOTORS LTD T/A Car Fixers	Dagenham	A	0
@@ -7277,7 +7280,6 @@ I&E Food & Wine Ltd	London	A	0
 I've Been Found Ltd.	London	A	0
 I.F.P. Forest and Paper Products (UK) Limited	Newbury	A	4
 IAM Finance Limited	Watford	A	0
-Ian Forbes Architect Limited	South Queensferry	A	0
 IAN FRASER SPV LIMITED	Ossett	A	0
 IBBI FOODS LTD t/a Pepe's Piri Piri	Cardiff	A	0
 Ibijoke Children Foundation UK	Liverpool	A	0,9
@@ -7340,6 +7342,7 @@ Indian Street Foods (Edinburgh) Ltd	Edinburgh	A	0
 Indian Street Foods Edinburgh Ltd t/a Mother India's Cafe	Edinburgh	A	0
 INDIGO FOOD SERVICE LTD	Wembley	A	0
 INDIGO FOOTWEAR UK LIMITED	Birmingham	A	0
+INDIYA FOOD LIMITED	Orpington	A	0
 Indiya Food Limited T/A Indiya Bar & Restaurant	Orpington	A	0
 Indo Asian Foods Ltd	Chelmsford	A	0
 Indo European Foods Ltd	Felixstowe	A	0
@@ -7401,7 +7404,6 @@ Intelligent Facility Solutions Limited	Sheffield	A	0
 Intelligent Food Central Limited T/A Subway	Leamington Spa	A	0
 Intelligent Foods Limited T/A Subway	Wolverhampton	A	0
 Intensiv Filter Himenviro (UK) Ltd.	Walsall	A	0
-Intercontinental Foods (Scotland) Ltd Trading as Tuk Tuk Restaurant	Edinburgh	A	0
 INTERIOR FURNITURE LTD	Surbiton	A	0
 INTERKEN FREIGHTERS (UK) LTD	Feltham	A	0
 Intermission Film Limited	London	A	0
@@ -7481,6 +7483,7 @@ ISLAY FRIGATE HOTEL LIMITED	Tarbert	A	0
 Isle of Flowers (Stations) Ltd	LONDON Paddington	A	0
 Isleworth & Syon School For Boys	Isleworth	A	0
 ISRK LIMITED t/as MARIA'S FISH & KEBABS	London	A	0
+ISTANBUL CATERING (FROZEN FOOD) LIMITED	Leeds	A	0
 ISTANBUL FILMMAKERS LTD	London	A	0
 ISX Financial UK Ltd	London	A	0
 IT TRANSMUTER CLOUD FORCE LIMITED	Bexleyheath	A	0
@@ -7649,7 +7652,6 @@ JOHNS SUPREME FRIED CHICKEN LIMITED	Bristol	A	0
 Johnsons Financial Management Limited	Ealing	A	0
 Johnstone Food Ltd	Johnstone	A	0
 JOINT COUNCIL FOR THE WELFARE OF IMMIGRANTS	London	A	0
-Jolene Farmer Studio Ltd	London	A	0
 Jolly Good Food and Wine	London	A	0
 JOMICH FIT CREATIVE LIMITED	London	A	0
 JOMSOM FOOD LTD	Liverpool	A	0
@@ -7679,6 +7681,7 @@ JSR FINANCIAL SERVICES LTD.	Harrow	A	0
 JSY F&B LTD	Brighton	A	0
 JT Fire and Electrical Solutions Limited	Harrow	A	0
 JTPD Limited T/A Forest Dental	Blackwood	A	0
+Jumbley Ltd t/a Energie Fitness	London	A	0
 Juni Financial Limited	London	A	0,4
 Juniper Catering Limited trading as The Flour Pot Bakery	Brighton	A	0
 Junk Hunters Franchising Ltd	Wilsden	A	0
@@ -7903,10 +7906,8 @@ KRT Food Limited	Ipswich	A	0
 Krypton FM Group Limited	London	A	0
 KRYSTALS EXPRESS LTD T/A SOUTHFIELDS FOOD & WINE	London	A	0
 KRYSTALS FULHAM LIMITED	London	A	0
-KS Fast Foods Ltd	Aberdeen	A	0
 KS2 FOOD LTD	Cardiff	A	0
 KSH Farmers Ltd	Kelso	A	0
-KSI FOOD LTD	London	A	0
 KSK FOOD & WINE GREEN GROCERS LTD	Luton	A	0
 KSK FOOD AND WINE LTD	Luton	A	0
 KSS HEALTHY FOODS LTD	Dagenham	A	0
@@ -8002,6 +8003,7 @@ LAYLA ZEE FOODS LTD	Oldbury	A	0
 Lazerbeam Fire and Security	Surbiton	A	0
 LDBS Frays Academy Trust	Uxbridge	A	0
 LDL Food and Wine Limited	Gillingham,Kent	A	0
+LDN Financial Limited	London	A	0
 Le petit francais ltd	Edinburgh	A	0
 Le Pont Ltd T/A The Fox & Hounds	Egham	A	0
 Le Raaj Fine Indian Ltd	Sedgefield	A	0
@@ -8041,6 +8043,7 @@ LETS FRY LIMITED	Birmingham	A	0
 LETS FURNISH LONDON LIMITED	Hounslow	A	0
 Level 1 Raised Flooring Limited	London	A	0
 Level Financial Technology Limited	Ashford	A	0
+LEVENT BOREK FITZROVIA	London	A	0
 Levl Finance Limited	London	A	0
 Lewes 2000 FC Limited	Lewes	A	0,11
 Lewisham Food Market (Meat)	London	A	0
@@ -8163,6 +8166,7 @@ LONDON FREIGHT & LOGISTICS LTD	Barking	A	0
 LONDON FULL GOSPEL CENTRAL CHURCH	London	A	1,9,10
 London International Festival of Theatre	London	A	0,3
 London International Mime Festival Limited	London	A	3
+London Jewish Forum	London	A	0
 LONDON LIN FOODS HOUSE LTD	London	A	0
 London Pizza Ltd TA QC Flavas	London	A	0
 LONDON RD FOODS LIMITED	Leicester	A	0
@@ -8290,7 +8294,7 @@ MA FINANCIAL CONSULTANCY LIMITED	Watford	A	0
 MA FRIED CHICKEN LIMITED T/A SPICY GRILL N FRY	London	A	0
 MAA FOOD BAZAR (DEVONS) LTD	London	A	0
 MAA FOODS UK LIMITED	Solihull	A	0
-Maahi Fast Food Limited T/A Vrindavan Vatika	Wembley	A	0
+Maahi Fast Food Limited T/A Vrindavan Vatika	Croydon	A	0
 MAAN FOR PROJECTS MANAGEMENT UK LIMITED	Manchester	A	0
 Maankulu Food &Wine (UK) Ltd	Abingdon	A	0
 Mac and Phone Fix Ltd	Slough	A	0
@@ -8571,7 +8575,6 @@ Michael A Fox Associates Ltd	Lutterworth	A	0
 Michael Fahami Ltd	14 Lyon Road	A	0
 Michael Franklin (Chemists) limited	Amersham	A	0
 MICHEAL FISH BAR LIMITED	Twickenham	A	0
-Micronics Filtration Ltd	Stoke on Trent	A	0
 Mid and South Essex NHS Foundation Trust	Southend On Sea	A	0
 Mid Cheshire Hospitals NHS Foundation Trust	Crewe	A	0
 Middle Feast Limited	York	A	0
@@ -8737,6 +8740,7 @@ Mountever Foods Limited T/A The Burger Club	Banstead	A	0
 Mourneside Family Practice	Strabane	A	0
 Mowgli Street Food Limited	London	A	0
 MOYSES STEVENS FLOWERS LTD	London	A	0
+MP Corporate Finance Ltd	London	A	0,4
 MP Isshani Limited T/A MP Food and Wine	Liverpool	A	0
 MPS FACILITIES LTD	Enfield	A	0
 MPS FOODS LTD T/A DIWALI	Farnborough	A	0
@@ -8831,7 +8835,6 @@ MWA Financial Limited	Fareham	A	0
 MX FOOD PRODUCTS LTD	Brierley Hill	A	0
 MY BUSINESS FLIGHT LTD	Ilford	A	0
 My Deli Fresh Ltd	Bradford	A	0
-MY FABULOSA LTD	Cheshire	A	0
 My Father's House Assemblies Of God Church	Telford	A	1,9,10
 My Finance Club Limited	Sheffield	A	0
 My Fishmongers Limited	London	A	0
@@ -9107,7 +9110,6 @@ NOVIA FURNITURE LTD	London	A	0
 Now & Future Limited	London	A	0
 Now Financial Planning Ltd	Cheshire	A	0
 Now First Ltd	London	A	0
-Now Fix Ltd	Milton Keynes	A	0
 Nowell Forecourts Ltd	Leeds	A	0
 NPR & V3 RETAIL LTD t/A Family shopper	Colsterworth	A	0
 NR Carpet & Flooring Limited	London	A	0
@@ -9115,7 +9117,7 @@ NR FOODS LTD	Rainham	A	0
 NS FRESH VEG LIMITED T/A NS FRESH VEG	South Rainham	A	0
 NS Fuel & Shop LTD	Bridgend	A	0
 NSM Foods Limited	Winchester	A	0
-NTS Motor Fuel Ltd	Worcester Park	A	0
+NTS Motor Fuel Ltd	Hereford	A	0
 NTT Finance UK Limited	London	A	0,4
 Nucleus Financial Group Limited	London	A	0
 Nuffield Foundation	London	A	0
@@ -9180,6 +9182,7 @@ Oldford Farms Ltd	Stafford	A	0
 Oldham Athletic (2004) Association Football Club Limited	Oldham	A	0,11
 Oldham Family Practice	Oldham	A	0
 Oldham Food Store Limited	Oldham	A	0
+Oldham Rugby League Football Club 1876 Limited	Lees	A	11
 Oldham Rugby League Football Club 1876 Limited	Oldham	A	11
 Olive Farmer Ltd T/A Skewers	London	A	0
 Olive's Cypriot Street Food Ltd	Crewe	A	0
@@ -9235,7 +9238,6 @@ OPTION FASHION UK LTD	London	P	2
 OPTIONS FOR SUPPORTED LIVING	Liverpool	A	0
 Opus Corporate Finance LLP	London	A	0
 Oracle Financial Services Software B.V.	London	A	0,4
-ORACLE FOOD BELFAST LTD	Belfast	A	0
 Orbit Fab Ltd	Didcot	A	0,4
 Orbit Financial Technology Limited	London	A	0
 ORBIT FOOD AND BEVERAGE LTD	Croydon	A	0
@@ -9529,7 +9531,6 @@ PMJ HOSPITALITY LTD T/A FIFE ARM HOTEL	Aberdeenshire	A	0
 PNC Financial Services UK Ltd	Haywards Heath	A	0,4
 PO FAI INTERNATIONAL LTD	Walsall	A	0
 Pocket Friendly Limited	Middleton	A	0
-POINT BLANK FRUIT LIMITED	Lamberhurst	A	0
 Point Four Epos Solutions Ltd	Nottingham	A	0
 POISE HAIR AND BEAUTY FULHAM LTD	London	A	0
 Pol Food City Limited T/A Budgens	Greenford	A	0
@@ -9577,7 +9578,6 @@ PRECEPT FINANCE LTD	London	A	0
 Precise Financial Advice Ltd	Willenhall	A	0
 Precise Financial Management Services UK Ltd	London	A	0
 Precision Fabrications Andover Ltd	Andover	A	0
-Precision Ortho Labs Ltd (T/AS -Precision Full Service Dental / @pfsdental	Cardiff	A	0
 Preclizz Limited t/as Tasty African Food	London	A	0
 Premier Farnell Ltd	Leeds	A	0,4
 PREMIER FINANCIAL MANAGEMENT (STRATFORD) LTD T/A PREMIER PROPERTIES	London	A	0
@@ -9666,7 +9666,6 @@ PSP Fuel Services Ltd	Brighton	A	0
 PT Food and Wine	Merseyside	A	0
 Puccino's AKM Finsbury Ltd	London	A	0
 PULMUONE FOODS UK LTD	London	A	2
-Pulse Films Ltd	London	A	0,3,4
 Punjab Exotic Foods Limited	London	A	0
 PUNJABI JUNCTION FOODS LIMITED	Southall	A	0
 Purdy & Figg Ltd	Hemel Hempstead	A	0
@@ -9679,6 +9678,7 @@ Purple Flower Care LTD	Birmingham	A	0
 Purple Foodie Ltd	London	A	0
 Purpose Driven Foods Ltd	London	A	0
 PURPOSE SECURITY AND FACILITIES SUPPORT LTD	Coventry	A	0
+Purus Wind Fleet Management Ltd	Swansea	A	0
 Putney Local Ltd T/A Putney Food & Wine	London	A	0
 Puzey Family Practice	Rochford	A	0
 PV Fit ltd t/a Genfit	Chester	A	0
@@ -9694,8 +9694,7 @@ QB financials Ltd	Bristol	A	0
 QED Foundation Limited	Bradford	A	0
 QS Foodservice Ltd	Bradford	A	0
 QSM Fashion Ltd	London	A	0,3
-QSR FUEL LTD T/a FRESHLY BAKED LTD	East Sussex	A	0
-Quadrature Climate Foundation	London	A	0
+Quadrature Charitable Foundation	London	A	0
 Quadrum Facades	Bishops Stortford	A	0
 Quakers in Britain also known as the Religious Society of Friends	London	A	0
 QUALIS FLOW LIMITED	London	A	0
@@ -9709,6 +9708,7 @@ QUALITY FLORENCE LIMITED	London	A	0
 QUALITY FOOD AND SERVICE LIMITED	London	A	0
 Quality Food and Wine	Greenwich	A	0
 Quality Food Center Ltd	London	A	0
+QUALITY FOOD INGREDIENTS COMPANY LIMITED	Middlesex	A	0
 Quality Food Products (Aberdeen) Ltd	Aberdeen	A	0
 Quality Foods	Ilford	A	0
 Quality Fried Chicken T/A QFC	London	A	0
@@ -9818,7 +9818,7 @@ Ranmore Fund Management Limited	Woking	A	0
 Ranveer Foods & Drinks Ltd	Milton Keynes	A	0
 Ranya Food Centre Ltd	London	A	0
 Rapid Freight Forwarding Ltd	Corby	A	0
-RAPS FOODS LTD T/A Sushi Maguro	London	A	0
+Rapport Home Furnishings Limited	Luton	A	0
 Rasoi Foods Ltd	Leicester	A	0
 Raspberry Pi Foundation	Cambridge	A	0
 Rathagel Furnishings Ltd	Dungannon	A	0
@@ -9912,7 +9912,7 @@ Resource Finder Recruitment Ltd	Hull	A	0
 Resource Futures Ltd	Bristol	A	0
 Responsible Leadership Foundation Limited t/a Forward Institute	London	A	0
 Restaurant Andrew Fairlie	Auchterarder	A	0
-Restoration Revival Fellowship Luton	Luton	A	10
+Restoration Revival Fellowship Luton	Luton	A	1,10
 Restorative Justice For All International Institute CIC	London	A	0
 RESUL'S FOOD & WINE LIMITED	Woodford Green	A	0
 Results for Development Ltd	London	A	0
@@ -10115,6 +10115,7 @@ Saams Function Hall Limited T/A Saams Function Hall	Morden	A	0
 Saanvi Foods Ltd t/a Delhi Hut	Northampton	A	0
 Saaras Foods Limited	Bristol	A	0
 Saavi Finance Limited T/a Skircoat Green Post Office and General Store	Halifax	A	0
+SAB Professional FM Ltd	Ilford	A	0
 SABAR FOODS LTD	Slough	A	0
 Sabre Retail Fashion Limited	High Wycombe	A	0
 SACHI'S FOOD PRIVATE LIMITED	London	A	0
@@ -10269,7 +10270,6 @@ SD FOOD AND WINE	Lewisham	A	0
 SDD FAST FOOD LTD	Pontypridd	A	0
 SDM Fuel Solutions Limited	Romsey	A	0
 SEA AIR AND LAND FORWARDING LTD	Greenford	A	0
-SEA BIRDS WOMBWELL LIMITED T/A SEA BIRDS FISH AND CHIPS	Barnsley	A	0
 Sea Fish Ltd	Surrey	A	0
 Sea Freight Limited	London	A	0
 Sea Fresh Ltd t/s Monsoon Indian Restaurant	Seaton	A	0
@@ -10312,7 +10312,6 @@ Seven 2 Eleven Food & Wine Limited	London	A	0
 Seven Eleven Foods Limited	London	A	0
 Seven Seas Fish Bar and Restaurant	Whitstable	A	0
 Seven Spikes Relief Foundation	South Woodford	A	0,9
-Seventy Four Healthcare Limited	Hull	A	0
 Severin Finance Ltd	London	A	0
 Severn Fields Medical Practice	Shrewsbury	A	0
 Sexy Buns Food ltd	London	A	0
@@ -10520,6 +10519,7 @@ SM Food BD Ltd	London	A	0
 SM Foods Ltd	Barking	A	0
 SMACKS HAMBURGERS FRANCHISE LTD	Croydon	A	0
 SMART CARPET & FLOORING LTD	Birmingham	A	0
+Smart Citizen Charitable Foundation	Birmingham	A	0,9
 Smart Financial Systems LTD	London	A	0
 SMART FONE CASE LIMITED	Haverfordwest	A	0
 Smart Fones 4 U Ltd	Newport	A	0
@@ -10662,6 +10662,7 @@ SPITAFIELD FOODS LTD	London	A	0
 SPKA LIMITED T/A RUGBY FISH BAR	Rugby	A	0
 Sport Changes Life Foundation	Belfast	A	11
 Sportfact Ltd t/a Guildford Flames	Guildford	A	11
+Sports Fan Outreach International	Birmingham	A	1
 Sports For Champions UK CIC	Wirral	A	0
 Spotted Cow Farnham Ltd	Farnham	A	0
 Spring Financial Group Ltd	Guildford	A	0
@@ -10717,6 +10718,7 @@ ST FOOD AND WINE LTD	West Glamorgan	A	0
 ST FOOD AND WINE VINCENT LTD	London	A	0
 St Francis and St Clare Catholic MAC	Wolverhampton	A	0
 St Francis Care Home	Glasgow	A	0
+St Francis Of Assisi Catholic Academy Trust	Hertfordshire	A	0
 St Francis Xavier Foreign Mission Society	Coatbridge	A	1,9,10
 St Helens Foods Ltd T/A THE DELISH	Hazel Grove	A	0
 St John Fisher Catholic Comprehensive School	Rochester	A	0
@@ -10724,6 +10726,7 @@ St Johnstone Football Club	Perth	A	11
 St Joseph's Society for Foreign Missions	Maidenhead	A	1,10
 St Martins in the Fields High School For Girls	Lambeth	A	0
 ST MARY'S FINANCIAL CONSULTANTS LIMITED	London	A	0
+St Michaels Falmouth	Falmouth	A	0
 St Nicholas Food & Wine	Abbeywood	A	0
 St Olave's and St Saviour's Schools Foundation CIO	Orpington	A	0
 St Peter's Foundation	Salcombe	A	10
@@ -10911,7 +10914,6 @@ Swoop Finance Limited	Milton Keynes	A	0
 SWORD FACILITIES SERVICES LTD	Barking	A	0
 Sydney Food Limited	London	A	0
 SYLDON FOODS LTD	London	A	0
-Sylhety Foods Ltd T/A Raj Bari	Bristol	A	0
 Synergy Fire Engineering ltd	Matlock	A	0
 SYNERGY FLAVOURS LTD	High Wycombe	A	0,4
 Synergy Fresh Ltd	Dudley	A	0
@@ -11069,6 +11071,7 @@ Thatchers (2017) Ltd t/a Fletchers & Dosani Accountants	Sutton	A	0
 The 10,000 Interns Foundation	London	A	0
 The Abrahamic Foundation	Smethwick	A	1
 The Access to Justice Foundation	London	A	0
+The Acorn EBS Free School Ltd	Lincoln	A	0
 The Agora Gynaecology and Fertility Centre Ltd	Brighton	A	0
 The Akshaya Patra Foundation UK	Watford	A	0,4,9
 The Aldenham Foundation	Elstree	A	0
@@ -11161,7 +11164,7 @@ The Fairy Falls Hotel	Trefriw	A	0
 The Faith & Belief Forum	London	A	0
 The Faith Health Project	Lford	A	9
 The Faith Mission	Edinburgh	A	0
-THE FALKIRK MUSLIM EDUCATIONAL AND CULTURAL COMMUNITY CENTRE	Falkirk	A	1
+THE FALKIRK MUSLIM EDUCATIONAL AND CULTURAL COMMUNITY CENTRE	Falkirk	A	1,10
 The Family Dental Practice	Hounslow	A	0
 The Family Psychologist Ltd.	Kidderminster	A	0
 The Family Surgery	Southport	A	0
@@ -11176,7 +11179,7 @@ The Farmhouse Coventry LTD	Coventry	A	0
 The Farnborough (War Memorial) Housing Society Limited T/A Knellwood Residential Care Home	Farnborough	A	0
 THE FAT CRAB OF CLAPHAM LIMITED	Northolt	A	0
 THE FAT RAJ LTD	Folkestone	A	0
-THE FATHER'S HOUSE CHURCH	Chessington	A	0,9
+THE FATHER'S HOUSE CHURCH	Chessington	A	0,9,10
 The Feathers Hotel	Woodstock	A	0
 The Federation of European Biochemical Societies	Cambridge	A	0
 THE FEDERATION OF JEWISH SERVICES	Prestwich	A	0
@@ -11186,7 +11189,6 @@ The Fenton Leeds limited	Leeds	A	0
 THE FER VIEW RESIDENTIAL CARE HOME	London	A	0
 The Ferns Care Home Limited	Shropshire	A	0
 The Ferns Residential Home	Shrewsbury	A	0
-The Ferntree Support Ltd	Milton Keynes	A	0
 THE FERRY	Thames Ditton	A	0
 The Ferryhill and Chilton Medical Practice	Co Durham	A	0
 The Fertility Academy Limited	London	A	0
@@ -11226,6 +11228,7 @@ The Five Points Brewing Company Ltd	London	A	0
 The Fixer (UK) Ltd	London	A	0
 THE FLIGHTS GURU LTD	London	A	0
 The Floow Limited	Sheffield	A	0
+THE FLORENCE NIGHTINGALE FOUNDATION	London	A	0
 The Flower Factory Ltd	London	A	0
 THE FLOWER POT PUB LTD T/a FLOWER POT BAR & GRILL	West Bromwich	A	0
 The Flower Yard Uk Ltd	London	A	0
@@ -11289,7 +11292,6 @@ THE FRIDAY AGENCY LIMITED	London	A	0
 The Friedkin Group International Ltd	London	A	0,4
 The Friends of the Penlee Cluster	Penzance	A	9
 The Frontline Organisation	London	A	0
-The Fruit Tree Day Nursery	Camberwell	A	0
 THE FRYER'S CHARGRILLED LTD	Birmingham	A	0
 The Frying Dutchman Cafe	Callander	A	0
 THE FRYING FISH (ALRESFORD) LIMITED	Southampton	A	0
@@ -11337,6 +11339,7 @@ The Hotel Folk Limited	Thorpeness	A	0
 The Housing Finance Corporation Operations Limited	London	A	0
 The Howard League for Penal Reform	London	A	0,9
 The Howegate Fish & Chip Shop	Hawick	A	0
+THE HUDDLE FC LTD	London	A	0
 The IFRS Foundation	London	A	0,4,5
 The Impact Facility	Tetbury	A	0
 The Incorporated Council of Law Reporting for England and Wales	London	A	0
@@ -11475,6 +11478,7 @@ The Spanish Nursery and Children's Centre for Culture and Language	London	A	0
 The Spartans Football Club	Edinburgh	A	11
 The Spice Factory	Blackburn	A	0
 THE SPICE OF FRIENDS LTD T/a Blue Ginder Indian Restaurant	Bridgnorth	A	0
+The Sports Council for Wales - trading as Sport Wales	Cardiff	A	0
 The St Gabriel Schools Foundation	Newbury	A	0
 The St Mirren Football Club Limited	Paisley	A	11
 The Stable Family Home Trust	Ringwood	A	0
@@ -11635,6 +11639,7 @@ Town Field Care LTD	London	A	0
 Town Head Farm Products Limited	Skipton	A	0
 Toyota Financial Services (UK) PLC	Epsom	A	0,4
 TPT Fire Maintenance Ltd	Basingstoke	A	0
+Tquila Fund of Founders Limited	London	A	0
 TR FORENSIC ACCOUNTANTS LTD	Manchester	A	0
 TR NUTRITION AND FOOD SERVICES LTD	London	A	0
 Trace First Limited	County Down	A	0,4
@@ -11691,8 +11696,6 @@ Trumid Financial UK Limited	London	A	0,4
 Trunk Flooring Ltd	Enniskillen	A	0
 Trustin Foods UK Limited	Witney	A	0
 Tryg Forsikring A/S	London	A	0,4
-TS Feast Limited	Dartmouth	A	0
-TS FIVE STARS GROUP LTD	London	A	0
 TS Food & Wine Limited T/A TS Food & Wine	London	A	0
 TS Food and Wine	Leeds	A	0
 TS3 FOOD AND WINE	London	A	0
@@ -11710,6 +11713,7 @@ Turag Foods Limited T/A Kolapata Retaurant	London	A	0
 TURKISH FLAMES LIMITED	Manchester	A	0
 Turpin Fitness CF Limited T/A CrossFit Henleaze	Bristol	A	0
 Turrell Family Properties LTD	Swansea	A	0
+Tutman Fund Solutions Limited	Glasgow	A	0
 TVS TRADING LTD T/A HENLEY NEWS FOOD & WINE	Coventry	A	0
 TW Fabrications Structures Limited	Preston	A	0
 TW FOOD COURT LTD - TRADING AS MENARA LOUNGE	Hounslow	A	0
@@ -11884,7 +11888,7 @@ Valhalla Fishing Company Limited	Lerwick	A	0
 Valley Farm Equestrian Centre Limited	Banbury	A	0
 VALLEY FARM STORE LIMITED T/A COSTCUTTER	Nottingham	A	0
 Valley Fashions Limited	Barking	A	0
-VALLI FORECOURTS LTD	Dewsbury	A	0
+VALLI FORECOURTS LTD	Wakefield	A	0
 Value Food & Wine Ltd	Gwent	A	0
 VANGUARD FOUNDRY LIMITED	Stourbridge	A	0
 Vaniyan Foods 4 U	New Malden	A	0
@@ -12321,3 +12325,4 @@ ZOKRIT FOOD LTD T/a Eastern Pavilion Restaurant	Edinburgh	A	0
 Zoya Afro Caribbean Food LTD	Coventry	A	0
 ZOYA FOODS PRIVATE LTD	Worthing	A	0
 ZSS Facility Ltd	Leeds	A	0
+Zumo Financial Services Limited	Edinburgh	A	0

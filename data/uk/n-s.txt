@@ -75,6 +75,7 @@
 29 Stoney Street LLP	Nottingham	A	0
 2E Apostille Services Ltd	London	A	0
 2e Systems Ltd	Frimley	A	0
+2K Polymer Systems Ltd	Alfreton	A	0
 2RSQ Services Ltd	London	A	0
 2wayz services ltd	London	A	0
 3 ANGELS COMPLEX CARE SERVICES LTD	Wolverhampton	A	0
@@ -125,7 +126,6 @@
 41 Commercial Street Ltd T/A Xi'an BiangBiang Noodles	London	A	0
 42Gears Mobility Systems (UK) Ltd	Manchester	A	0,4
 42nd Street	Manchester	A	0
-45 Gleneagles Close , South Oxhey	Watford	A	0
 4DS NURSERIES AND PRE SCHOOL LTD	Canterbury	A	0
 4HANDS SERVICES LIMITED	Cardiff	A	0
 4iApps Solutions Ltd	London	A	0,4
@@ -384,7 +384,6 @@ A1 Letting Services Ltd	Birmingham	A	0
 A1 Permier Services Limited	Solihull	A	0
 A1 POUND STORE LTD	Manchester	A	0
 A1 STEPHENS TAXIS LTD	Tidworth	A	0
-A1 Sushi Limited trading as Miso Hungry	Slough	A	0
 A1 Taxi Service	Barnstaple	A	0
 A1 Taxis Sheffield Ltd	Sheffield	A	0
 A1 Telecommunication Services Ltd	Reading	A	0
@@ -491,7 +490,6 @@ Abbey Convenience Store	Glanstonbury	A	0
 Abbey Meads Surgery	Swindon	A	0
 Abbey Road Surgery	Barrow-in-Furness	A	0
 Abbey School Limited	Chester	A	0
-Abbey Services limited	Chelmsford	A	0
 Abbey Stables	Fareham	A	0
 ABBEY SUPERMARKET LIMITED	Barking	A	0
 Abbey Support & Services LTD	Leicester	A	0
@@ -520,6 +518,7 @@ Abdus Samad Arshad (Sole Trader)	London	A	0
 Abellio ScotRail Limited	Glasgow	A	0
 Abelon Systems Limited	Edinburgh	A	0
 Abels Moving Services Limited	Potters Bar	A	0
+Aber Soft Limited	London	A	0
 ABERCLEAN PLANT AND SWEEPER HIRE LTD	Aberdeenshire	A	0
 Aberdare Service Station	Aberdare	A	0
 Aberdeen Association of Social Service	Aberdeen	A	0
@@ -650,7 +649,7 @@ ACER ACCOUNTANCY SERVICES LIMITED trading as Acumen+	Rushden	A	0
 Achievers Care Solutions Limited	Dartford	A	0
 Achievers Solutions UK Ltd	London	A	0,4
 Ackworth School	Pontefract	A	0,9
-Ackworth Services Station Ltd	Dewsbury	A	0
+Ackworth Services Station Ltd	Wakefield	A	0
 ACME Shipping & Logistics	Southampton	A	0
 ACOLYTE MANAGEMENT SERVICES LIMITED	Blackburn	A	0
 Acorn Chemical Services	Neath	A	0
@@ -694,7 +693,7 @@ Actual Care Services Ltd	Birmingham	A	0
 ACTUARIAL ADVISORY SERVICES LIMITED	Hornchurch	A	0
 Acuity Professional Services Ltd	London	A	0
 Acuity Solutions Ltd	London	A	0
-Acuma Solutions Limited	Harrow	A	0,4
+Acuma Solutions Limited	Stockport	A	0,4
 Acumen Software Ltd	Northampton	A	0
 Acumen Waste Services Limited	Knottingley	A	0
 ACUSERV SOLUTIONS LIMITED	London	A	0
@@ -781,6 +780,7 @@ Adult Transition Services ltd	Brackley	A	0
 Aduna Ltd / TA Aduna Superfoods	London	A	0
 Advance Automated Systems Limited	Newton Aycliffe	A	0
 ADVANCE BAR SECURITY LTD	Harlow	A	0
+ADVANCE FLOORING SOLUTIONS LTD	Bellshill	A	0
 Advance Grid Solutions Limited	Bellshill	A	0
 Advance Shipping Limited	London	A	0
 Advance Social Care Ltd	Burnley	A	0
@@ -833,7 +833,6 @@ AEC SYSTEMS LTD	London	A	0
 AECOM ENGINEERING TECHNOLOGY SERVICES LTD	London	A	0
 Aegean Airlines SA	Hounslow	A	0,4
 AEGEAN SEA PARTNERS LIMITED	London	A	0
-Aegis Care Solutions Ltd	Leeds	A	0
 Aegis Group of Companies t/a Aegis Support Services	Luton	A	0
 Aegon Asset Management UK Corporate Services Limited	Edinburgh	A	0,4
 Aegys Smart Care Ltd	London	A	0
@@ -1015,7 +1014,6 @@ Ajmeer Spice Tandoori	Liverpool	A	0
 AJS ATWAL SUPERMARKET LIMITED	London	A	0
 AJS SUPERSTORE (NPT) LTD	Newport	A	0
 AJV PROPERTY SERVICES (UK) LTD	Slough	A	0
-Ajwa Sweets Ltd	Ilford	A	0
 AK & CO Properties Ltd. T/As Park Store	Tonypandy	A	0
 AK Camden Gift Shop Ltd	London	A	0
 AK CHAUFFEUR SERVICE LTD	Hayes	A	0
@@ -1134,6 +1132,7 @@ Albson Services Ltd	Sidcup	A	0
 Albyn School	Aberdeen	A	0
 ALBYTECH IT SERVICES LTD	Orpington	A	0
 Alcatel Submarine Networks UK Ltd	London	A	0,4,7
+Alcemi Services Limited	London	A	0
 Alcester Grammar School	Alcester	A	0
 ALCHEMY FINANCIAL SOLUTIONS LIMITED	Surrey	A	0
 Alchemy Software Ltd	Bexleyheath	A	0
@@ -1142,8 +1141,7 @@ Alchemy Technology Services Limited	Derry/Londonderry	A	0
 Alcoa Services UK Limited	Bristol	A	0,4
 Alcohol Monitoring Systems Limited	London	A	0,4
 Alconbury & Brampton Surgeries	Huntingdon	A	0
-Aldanat care services Aldanat Community Hub	Essex	A	0
-ALDANAT CARE SERVICES, Aldanat Community HubThe Street	Essex	A	0
+ALDANAT CARE SERVICES LIMITED	Essex	A	0
 Aldbrough Convenience Store	Aldbrough Hull	A	0
 Alder Rose Mortgage Services LTD	Runcorn	A	0
 Aldermoor Surgery	Southampton	A	0
@@ -1271,7 +1269,6 @@ Allerton C&S SE Limited	Watford	A	0
 Allerton C&S SW Limited	Watford	A	0
 Allerton Specsavers Hearcare Limited	Liverpool	A	0
 Alleyn's School Ltd	London	A	0
-Allfor Care Services Ltd	Hounslow	A	0
 Alliance & Cooper Solicitors Limited	Manchester,	A	0
 ALLIANCE FOR WATER STEWARDSHIP SCIO	North Berwick	A	0
 Alliance Healthcare Management Services Limited	Chessington	A	0,4
@@ -1370,6 +1367,7 @@ Altus Science Limited	Runcorn	A	0
 ALUMAN SYSTEMS UK LIMITED	London	A	0
 Aluminium Service Company Warwick Ltd	Warwick	A	0
 ALV SERVICES LIMITED	Sunbury-On-Thames	A	0
+Alvar Financial Services Limited	London	A	0
 Alvi Health And Safety Consultancy Company Limited	Hounslow	A	0
 ALVIZ STUDIOS LTD	Edgbaston, Birmingham	A	0
 Alwis Solutions Limited	Milton Keynes	A	0
@@ -1484,7 +1482,7 @@ AMMI SYSTEMS LIMITED	Belfast	A	0
 AMMO SERVICES LTD	Birmingham	A	0
 Ammonite Studios Limited	London	A	0
 Ammys Store Limited	Brentwood	A	0
-AMN Business Solutions Limited T/a TaxAssist Accountants	Hounslow	A	0
+AMN Business Solutions Limited T/a TaxAssist Accountants	Uxbridge	A	0
 Amnesty International, International Secretariat	London	A	0,4,9
 Amnet Smartshoring Services Limited	London	A	0
 AMNOMICS SERVICES LIMITED	Uxbridge	A	0
@@ -1654,6 +1652,7 @@ Antac Support Services Ltd	High Wycombe	A	0
 Anthem Schools Trust	London	A	0
 Anthony Collins Solicitors LLP	Birmingham	A	0
 ANTHONY GOLD SOLICITORS LLP	London	A	0
+Antolini Stone Gallery Limited	London	A	0
 ANTONY AMALATHAS SOOSAIPILLAI T/A TOP SHOP	Mexborough	A	0
 Antony Benedict & Joseph Anton Leo-Prince T/A Mediterranean Supermarket	Welling	A	0
 Antrim Hills Spring Water Co Ltd	Ballyclare	A	0
@@ -1694,6 +1693,7 @@ Apex Radio Systems Ltd	Gateshead	A	0
 APEX SECURE LIMITED	Leicester	A	0
 Apex Security & K9 Ltd	Essex	A	0
 Apex Systems Global Limited	Cannock	A	0
+APEX WELLNESS SOLUTIONS LTD	London	A	0
 APEXCO LIMITED t/a Furthergate Service Station - Shell	Blackburn	A	0
 APEXIGHT ACCOUNTING SERVICE LIMITED	Dartford	A	0
 APEXIMIZE SERVICES LTD	London	A	0
@@ -1826,6 +1826,7 @@ Archie's Sons Ltd T/A Tribe	Oxford	A	0
 Archies Stores Ltd / Archies News Food and Wine	Washington	A	0
 ARCHIT CONSULTANCY SERVICES LTD	Bath	A	0
 Architectural Association School of Architecture	London	A	0
+Architectural Coating Solutions Ltd	Manchester	A	0
 Architectural Survey Consultants Ltd.	Basingstoke	A	0
 ARCHIZONE SITE SERVICES LTD	Epping	A	0
 Archton Consulting Services Limited	Milton Keynes	A	0,3
@@ -1836,6 +1837,7 @@ Arctic Seal (MCR) Limited	Manchester	A	0
 Arctiq Services LLP	London	A	0
 Arcus Infrastructure Services LLP	London	A	0
 ARD PAVING STONES LIMITED	Surrey	A	0
+Ardens Solicitors Ltd	London	A	0
 Ardent Care Connect Services	Reigte	A	0
 Ardent Credit Services (UK) Ltd	Liverpool	A	0
 Ardent Hire Solutions Ltd	Wyboston	A	0
@@ -1847,6 +1849,7 @@ Ardonagh Specialty Holdings Ltd.	London	A	0
 Ardra and Athira Streets Limited	Bristol	A	0
 Area Sq. Limited	Egham	A	0
 Arena Event Services Group Ltd	St Ives	A	0
+ARENA PROJECTS SPORT AND ENTERTAINMENT MANAGEMENT LTD	Cardiff	A	0
 ARENA SECURITY LTD	Hitchin	A	0
 Areteans Technology Solutions UK Limited	London	A	0,4
 Argenta Syndicate Management Limited	London	A	0,4
@@ -1856,7 +1859,6 @@ Argti Software & IT Solutions UK Ltd	Preston	A	0
 Argus Software (UK) Ltd	London	A	0,4
 Argyle Satellite LTD	Birkenhead	A	0
 Argyll Energy Services Limited	Hertfordshire	A	0
-ARHZ IT Services Ltd	Brentford	A	0
 Aria Intelligent Solutions Limited	Oldham	A	0,4
 Aria International Services Ltd	Suffolk	A	0
 Aria Systems UK Limited	London	A	0,4
@@ -2097,7 +2099,7 @@ Ask Recruitment Education Services Ltd	Erith	A	0
 Ask Silver Ltd	London	A	0
 ASK Solutions London Limited	Brentford	A	0
 ASKERN STORES LTD	Askern, Doncaster	A	0
-ASKSENTI LTD T/A Sentisum	London	A	0
+ASKSENTI LTD T/A Sentisum	Rayleigh	A	0
 ASL SERVICES AND MANAGEMENT LTD	Hounslow	A	0
 ASL SOUTHAMPTON LTD	Southampton	A	0
 ASLAM GHUMMAN AND SONS	Armagh	A	0
@@ -2218,6 +2220,8 @@ ATLANTIS TECHNOLOGY SOLUTIONS LIMITED	London	A	0
 ATLAS AUTOMATION SYSTEMS LTD	Cheltenham	A	0
 Atlas Care Services Limited t/a Atlas Care	Peterborough	A	0
 Atlas Copco Bolting Solutions (Tentec Ltd)	Wolverhampton	A	0,4
+ATLAS IMPORTS SOLUTIONS LTD	Sheffield	A	0
+Atlas Security Solutions Limited	Aldershot	A	0
 Atlas Services Group Energy Ltd	Bristol	A	0,4
 Atlas Support Limited	Chatham	A	0
 ATLAS SURVEYS LLP	Newport	A	0
@@ -2231,7 +2235,6 @@ Atos IT Services UK Ltd	London	A	0,4,7
 ATOZ SERVICED APARTMENTS LTD t/a home.ly	London	A	0
 Atoz Services UK Ltd	London	A	0
 ATP Automotive Transmission Remanufacturing Specialists Ltd	Cannock	A	0
-Atrium Workforce Solutions UK Ltd	London	A	0
 ATS All Trade Solutions Limited	Newry	A	0
 ATS Applied Tech Systems Ltd	Nuneaton	A	0
 ATS Atlas Travel Solutions Scotland and Ireland Limited	Edinburgh	A	0
@@ -2408,7 +2411,6 @@ Axis Spine Technologies Ltd	Leeds	A	0
 Axon Public Safety UK Limited	Daventry	A	0,4
 AY Accounting Services Ltd	Slough	A	0
 AYAAN SERVICES LIMITED	Coleraine	A	0
-AYAM SECURITY LIMITED	Sheffield	A	0
 AYAN AUTO SERVICES LTD	London	A	0
 Ayapa Services Limited	South Ruislip	A	0
 Aybola Software and Technology Ltd	London	A	0
@@ -2624,7 +2626,7 @@ Bank Street Dental Ltd	Galashiels	A	0
 Bankend Store	Barnsley	A	0
 Banks O Dee physiotherapy T/A SPEAR physiotherapy	Aberdeen	A	0
 BANKSIDE FINANCIAL SOLUTIONS CONSULTING LIMITED ta Bankside FSC	London	A	0
-BANKTECH SOFTWARE SERVICES LIMITED	Cambridge	A	0
+BANKTECH SOFTWARE SERVICES LIMITED	London	A	0
 BANKYâ??S KITCHEN LIMITED	Sheffield	A	0
 BANOFUL SWEET HOUSE LIMITED	Manchester	A	0
 Bansi Global Solutions Ltd	London	A	0
@@ -2656,6 +2658,7 @@ Bargain Soft Drink and Beers Ltd	Liverpool	A	0
 Bargain Stonegate Local Limited	Leeds	A	0
 Bargain World Discount Store Clone Ltd	Clone	A	0
 Bargoed Service Station Limited T/A Bargoed Service Station	Bargoed	A	0
+Barhale Design Services Limited	Manchester	A	0
 BARHAM STORES LIMITED	Weymouth	A	0
 BARINDA STOCKPORT LTD T/a BARINDA	Stockport	A	0
 BARK SOCIAL LTD	Richmond	A	0
@@ -2816,7 +2819,7 @@ Beau Sejour Care Services Limited	St Albans	A	0
 Beauchamp Skincare Ltd.	London	A	0
 Beauclerc Advisory Services Limited	London	A	0
 Beaumonts Accountancy Services	Middlesbrough	A	0
-Beautology Laser & IPL Services Ltd	St. Neots	A	0
+Beautology Laser & IPL Services Ltd	Bedford	A	0
 Beauty Brow Spot Limited t/a Beauty Brow Spot	London	A	0
 Beauty By Khushi Ltd T/A Beauty Studio By K	St Neots	A	0
 Beauty City Ltd T/as Dream Beauty Studio	Aberdeen	A	0
@@ -2888,7 +2891,6 @@ Belgrave Auto Spares Ltd	Oldham	A	0
 Belgrave School Ltd	Bristol	A	0
 BELHATI CONSULTING SERVICES LIMITED	Milton Keynes	A	0
 Belhaven Hill School Trust	Dunbar	A	9
-BELIEVE & SONS LTD	Wolverhampton	A	0
 BELIEVE AND ACHIEVE SUPPORT LTD	Crumpstall	A	0
 Bell Plumbing Supplies Ltd.	Birmingham	A	0
 BELL SOFT LTD	Maidenhead	A	0
@@ -2942,7 +2944,6 @@ Benny`s Ltd	Huddersfield	A	0
 Benson Elliot Services Limited	London	A	0
 Bent Oak Systems Ltd	London	A	0
 Bentley Systems (UK) Ltd	London	A	0,4
-BENTLEY'S SEAFOOD RESTAURANTS LIMITED	London	A	0
 BEP Surface Technologies	Bury	A	0
 BEP Systems Limited	Manchester	A	0
 BEQUANT SERVICING LTD	Woodford Green	A	0
@@ -3040,6 +3041,7 @@ BEXHILL SPICE LIMITED t/a Mowgli Indian Bistro & Bar	Bexhill-On-Sea	A	0
 Bexipharma Ltd T/A Smiths Pharmacy	Gillingham	A	0
 Bexley Grammar School	Welling	A	0
 Bexley Independent Living Services Ltd	Bexley	A	0
+Bexley Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 BEXLEY MANOR NURSERY SCHOOL LIMITED	Bexley	A	0
 BEXTEC ELECTRICAL SERVICES LIMITED	Sidcup	A	0
 Bextor Services Limited	Wallington	A	0
@@ -3082,6 +3084,7 @@ Bibby Financial Services Limited	Adderbury	A	0,4,7
 Bibby Maritime Crewing Services Limited	Liverpool	A	0
 Bibis Golden Sq Limited	London	A	0
 Bicester Motion Management Services Limited	Bicester	A	0
+Bicester Motion Management Services Newco Limited	Bicester	A	0
 Bicester Specsavers Hearcare Limited	Bicester	A	0
 Bidder Street Motors	London	A	0
 Bideford Visionplus Limited T/A Specsavers Opticians	Bideford	A	0
@@ -3185,7 +3188,6 @@ BITS SPECTRUM GLOBAL LTD	London	A	0
 Bitterne Care Homes Ltd T/A St Katherine Care Home	Southampton	A	0
 Bitterne Park School	Southampton	A	0
 Bitterne Specsavers Limited T/A Specsavers Opticians	Southampton	A	0
-Bixely Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 Biz Accounting Solutions Ltd	Wokingham	A	0
 Bizsoft Solutions Limited	Colchester	A	0
 BJMCA Ltd trading as Bluebird Care (South Lanarkshire)	Hamilton	A	0
@@ -3213,7 +3215,6 @@ BLACK SEA CONTRACTING LIMITED	Hayes	A	0
 BLACK SMITH SECURITY LIMITED	London	A	0
 Black Stone Construction, Trading & Consultancy Ltd	Croydon	A	0
 Black Sun Limited	London	A	0
-Black Sun Ltd	London	A	0
 Black Swan Capital	London	A	0
 Black Swan Data Limited	London	A	0
 Black Swan Group Ltd	East Grinstead	A	0
@@ -3332,7 +3333,7 @@ Blue Thunder Sound Ltd	Ivybridge	A	0
 Blue Water Shipping UK LTD	Manchester	A	0,4
 Blue Whale Spa Ltd	Nottingham	A	0
 BLUE WHALE SUPERMARKET LIMITED	Manchester	A	0
-Blue Yonder Technology Solutions (UK) Limited	Bracknell	A	0,4
+Blue Yonder Technology Solutions (UK) Limited	London	A	0,4
 Blue Yonder Technology Solutions UK Limited	Bracknell	A	0,4
 Bluebell Support Services Limited	King's Lynn	A	0
 Blueberry Systems Limited	Gloucester	A	0
@@ -3343,7 +3344,6 @@ BLUEBIRD CARE STEVENAGE & NORTH HERTS	Letchworth	A	0
 Bluebird Care, Wandsworth, Clapham & Streatham	London	A	0
 Bluebird IT Solutions Limited	High Wycombe	A	0,4
 BLUEBIRD SOLUTIONS LTD	London	A	0
-BLUEBOARD CARE SERVICES LTD	Dagenham	A	0
 BlueBridge One Business Solutions Limited	Addlestone	A	0,4
 Bluecrest Holdings ltd t/a SCJ Bibimbap and Chimaek	New Malden	A	0
 Bluecube Cyber Security Solutions Limited	Milton Keynes	A	0
@@ -3382,7 +3382,6 @@ BOARDMAN ENGINEERING AND MANAGEMENT SERVICES LTD	Nottingham	A	0
 BOARSHEAD PETROL STATION LTD	Wigan	A	0
 Boba & Shakes Ltd	London	A	0
 Bobs Stores	Acton	A	0
-Bodmin Specsavers Hearcare Limited	Bodmin	A	0
 Bodmin Specsavers Limited	Bodmin	A	0
 Bodmin Specsavers Ltd T/A Specsavers Opticians	Bodmin	A	0
 Body & Soul	London	A	0
@@ -3396,7 +3395,6 @@ Boies Schiller Flexner (UK) LLP	London	A	0,4
 BOILER SPARES CENTRE (LEIC) LTD	Leicester	A	0
 Boku Network Services UK Ltd	London	A	0
 BOLD SECURITY GROUP (UK) LTD	Grays	A	0
-BOLD SECURITY SOLUTIONS LTD	Glasgow	A	0
 BOLDON CONVENIENCE STORE	East Boldon	A	0
 Bolff Healthcare Services Ltd	Oxford	A	0
 BOLLU SUBS LTD	Walton	A	0
@@ -3414,7 +3412,6 @@ Bombay Stores Ltd	London	A	0
 BOMBAY STORY GROUP LTD	Wokingham	A	0
 BOMBAY STORY LTD	Maidenhead	A	0
 Bombay Street Food Limited	London	A	0
-BOMBAYWALLA LTD T/A BOMBAYWALLA INDIAN STREET KITCHEN	Glasgow	A	0
 Bompas & Parr Studio Ltd	London	A	0
 BON STOKE LTD	Stoke-On-Trent	A	0
 Bond Property Solutions Ltd	Liverpool	A	0
@@ -3917,6 +3914,7 @@ Business Insurance Solutions Limited	Guildford	A	0,6
 Business Integration Partners SPA	London	A	0
 Business Intelligence and Strategy Limited	Loughborough	A	0
 BUSINESS MAIL SOLUTIONS LIMITED	London	A	0
+Business Savings Team Ltd t/a RVA Surveyors	Denton	A	0
 Business School England Limited	London	A	0
 Business Science Corporation Ltd	Staines	A	0
 Business Services International (UK) Limited	London	A	0
@@ -4039,7 +4037,6 @@ Cafe Happy Sapid Ltd	Middlesbrough	A	0
 Cafe light spice ltd T/A Maida The Feast	Devon	A	0
 Cafe Spice (Oxford) Ltd	Oxford	A	0
 CAFE SPICE NEW LTD	Heaton, Newcastle	A	0
-CAFE SWEET LTD T/D as CAFE SWEET	London	A	0
 Cahill Welding Services Limited	Henstridge	A	0
 Caia Park Surgery	Wrexham	A	0
 Caiman Software Development Limited	Banchory	A	0
@@ -4143,7 +4140,6 @@ Candour Care Services Hillcrest Ltd	Welwyn	A	0
 CANDY STORE EXPRESS LTD	Orpington	A	0
 Canford School	Wimborne	A	0
 Cannock Chase and South Staffordshire Care 28 Limited	Cannock	A	0
-Cannon Children Services Ltd	Canterbury	A	0
 Canonesses of St Augustine	Allithwaite, GRANGE-OVER-SANDS	A	1
 Canons High School	Edgware	A	0
 Canopius Services Limited	London	A	0,4
@@ -4152,7 +4148,6 @@ CANTELL School	Southampton	A	0
 Canterbury Visionplus Limited t/a Specsavers	Canterbury	A	0
 CANTILUPE SURGERY	Hereford	A	0
 Cantor Set Ltd	London	A	0
-Capaan Day Services	London	A	0
 Capability Scotland	Edinburgh	A	0
 Cape Medical Services Limited	Worcester	A	0
 CAPE POINT SERVICES LTD	Smethwick	A	0
@@ -4170,7 +4165,6 @@ Capital Service Solutions Group Limited	Livingston	A	0
 CAPITAL SHOPFITTERS LTD	St Albans	A	0
 Capital State	Birmingham	A	0
 Capital T Shirts Limited	London	A	0
-CAPITAL UK GROUP SERVICES LTD	Brighton	A	0
 Capitanio Sisters	London	A	1,10
 Caplin Systems Limited	London	A	0
 CAPRA SERVICES LIMITED	London	A	0
@@ -4293,7 +4287,6 @@ Caringplus Healthcare Services LTD	Abingdon	A	0
 CARIS CARE SOLUTIONS LTD	Milton Keynes,	A	0
 carisbrooke shipping ltd	Cowes	A	0
 Caritas Diocese of Salford	Salford	A	0
-Caritas Support Ltd	Trowbridge	A	0
 Carl Stuart Ltd.	Ossett	A	0
 CARLISLE DESIGN STUDIO LIMITED	London	A	0
 Carlisle Security Services	Luton	A	0
@@ -4772,10 +4765,12 @@ CIO Management Services Ltd	London	A	0
 CIP PLATFORM SOLUTIONS UK LTD.	Rotherham	A	0,4
 Circle Square Agency Ltd	London	A	0
 Circular Economy Services Ltd	London	A	0
+Cirque du Soleil UK Limited	London	A	3
 Cirrus Logic International Semiconductor Limited	Edinburgh	A	0,4
 CIRS SERVICE MANAGEMENT LTD	London	A	0
 CIS Security Ltd	London	A	0
 CiTECH Energy Recovery Solutions UK Ltd.	Hessle	A	0
+CITIC Securities (UK)	London	A	0,4
 CITIGAURD SECUREDRIVE LTD	Allerton	A	0
 Citiguard Services Ltd	Edgware	A	0
 City & County Care Services Ltd T/A Aspire UK	Leicester,	A	0
@@ -4834,6 +4829,7 @@ Clapham Solicitors Ltd T/A Angira Solicitors	London	A	0
 Clapham Visionplus Ltd TA Specsavers Clapham Ltd	London	A	0
 CLARA BARTONS CARE SERVICES LTD	Birmingham	A	0
 CLARE FOOD SUPERSTORE LIMITED	Cardiff	A	0
+Claremont Dental Studio	Basingstoke	A	0
 Claremont High School	Harrow	A	0
 Clarendon Care Services Limited	Stourbridge	A	0
 CLARENDON STUDIO LTD	Birmingham	A	0,3
@@ -5120,7 +5116,6 @@ COMPLETE CARE GROUP LIMITED trading as St Anne's Residential Care Home	Eastbourn
 Complete Care Services Limited	Luton	A	0
 Complete Co-packing Services Limited	Rct	A	0
 Complete Commodity Solutions	Beverley	A	0
-COMPLETE GARDENING & FENCING SERVICES LTD	Southampton	A	0
 Complete Moling Services (Southeast) Limited	Rochester	A	0
 COMPLETE PACKAGING SOLUTIONS LIMITED	Leicester	A	0
 Complete People Solutions Ltd	Northampton	A	0
@@ -5145,6 +5140,7 @@ Computershare Investor Services PLC	Bristol	A	0,4
 Comtech IT Services Limited	Northampton	A	0
 COMTEK NETWORK SYSTEMS (UK)LTD	Deeside	A	0
 Concentric Solutions Limited	Keele	A	0
+Concentric Solutions Limited	London	A	0
 Concept Accountancy & payroll Services Ltd	Leicester	A	0
 Concept Building Services (Southern) Ltd	Chichester	A	0
 Concept Care Solutions Limited	Watford	A	0
@@ -5215,7 +5211,6 @@ Consul Chartered Surveyors	London	A	0
 consulate general of the state of libya	Salford	A	5
 Consulate of the state of libya	London	A	5
 Consult Inc. solutions Ltd	London	A	0
-Consult Search & Selection	Leeds	A	0
 Consult Search & Selection Limited	Leeds	A	0
 CONSULTANTS AS A SERVICE LTD	Welwyn	A	0
 Consulting & Accountancy Services Ltd trading as Elena Meskhi & Co	London	A	0
@@ -5336,7 +5331,6 @@ Correct Contract Services Ltd	Andover	A	0
 Corserv Solutions Limited	Bodmin	A	0
 CORSICA STUDIOS	London	A	0,3
 Cortex Engineering Solutions Ltd	Dungannon	A	0
-COS Subs Limited T/A Subway	Wolverhampton	A	0
 COS Subs Ltd T/A Subway	Wolverhampton	A	0
 Cosco Shipping (UK) Co Ltd	Barking	A	0,4
 Cosham Specsavers Limited T/A Specsavers Opticians	Cosham	A	0
@@ -5456,7 +5450,6 @@ CREO SYNDICATE UK LIMITED	London	A	0
 CRESCENT BUSINESS LTD t/a Subway	Glasgow	A	0
 Crescent Education Services Ltd	Birmingham	A	0
 Crescent Food Services Ltd	Birmingham	A	0
-Crescent Start Builders Ltd	Luton	A	0
 CRESCENT STONE LTD	Hounslow	A	0
 CRESTA SOLUTIONS LIMITED	London	A	0
 Crestview Strategy Ltd	London	A	0
@@ -5685,7 +5678,6 @@ Dado Supplies UK Ltd	Greenford	A	0
 Dadoos Food Store Ltd	London	A	0
 Dadsha Service Stations limited	Hemel Hempstead	A	0
 DADYAL HAIR STYLIST LIMITED	London	A	0
-DAE Aircraft Leasing Services (UK) Limited	London	A	0
 Daemon Solutions Limited	Paddington	A	0
 DAFFODIL PREPARATORY SCHOOL LTD	London	A	0
 DAFFODILS CARE AND SUPPORT SERVICES	South Croydon	A	0
@@ -5728,6 +5720,7 @@ Damira Dental Studios Ltd	Pinner	A	0
 DAMYANG LTD T/A THE TREE STONE	New Malden	A	0
 DAN MOT & SERVICES LTD	Norwich	A	0
 Dan Pearson Studio	London	A	0
+Dan Skelton Racing Ltd	Alcester	A	0
 Dan Tobin Smith Studio Limited	London	A	0
 DanceTalk Studios LTD	London	A	0
 Dandara UK Services Ltd T/A Dandara	Milton Keynes	A	0
@@ -5857,7 +5850,7 @@ DC Kaye Solicitors Limited	Great Missenden	A	0
 DC Legal Services Ltd	London	A	0
 DC Voltage Gradient Technology and Supply Ltd	Hindley Green	A	0
 DCL-PRO SERVICES LTD	London	A	0
-DCR Systems Limited	Waterlooville	A	0
+DCR Systems Limited	Fareham	A	0
 DCS TRAINING SERVICES LTD	Maidstone	A	0
 DD's Convenient Store Ltd	Nuneaton	A	0
 DDC Outsourcing Solutions Limited	Worksop	A	0
@@ -5927,7 +5920,7 @@ Delphix Software Limited	Bracknell	A	0
 Delt Shared Services	PLymouth	A	0
 Delta 4 Services Limited	London	A	0
 Delta 5 Security Limited T/A Delta 5 Security	Eastham	A	0
-Delta Energy Systems (UK) Ltd	East Klibride	A	0
+Delta Energy Systems (UK) Ltd	Rutherglen	A	0
 Delta Executive Search Ltd	London	A	0
 Delta Marine t/a JIFMAR Scotland	Lerwick	A	0
 DELTA SERVICE STATION LTD	Mansfield	A	0
@@ -6008,7 +6001,6 @@ DESIGNTECH CONSULTING SERVICES LIMITED	Slough	A	0
 Designway Studio Limited T/A Designway	London	A	0
 Desire Star Limited	London	A	0
 Dessert Etc Ltd. T/As Little Dessert Shop	Epsom	A	0
-DESSERT SHOP HOLDINGS LTD	Wolverhampton	A	0
 DESSERT TIME SHEFFIELD LTD	Sheffield	A	0
 Desserts Studio	Barking	A	0
 Destin Solutions Ltd	Preston	A	0
@@ -6118,7 +6110,7 @@ Digital Quotient Solutions Limited	Cheltenham	A	0
 Digital Reality Corp Ltd (trading as Pupil and/or Stak)	London	A	0
 Digital Science & Research Solutions Limited	London	A	0,4
 Digital Select Ltd	Lowestoft	A	0
-DIGITAL SERVICES HUB LIMITED	London	A	0
+DIGITAL SERVICES HUB LIMITED	London	B	0
 Digital Sign UK Ltd T/A Digital Signage UK	London	A	0
 Digital Space Group Limited	Newark	A	0
 Digital Spring Limited	London	A	0
@@ -6198,7 +6190,6 @@ DivaMo Stars Childcare Ltd	Liverpool	A	0
 DIVAN SAHAB LTD	London	A	0
 Divendra & Sonal Patel Partnership Studfall Avenue	Corby	A	0
 Diverse Care Services Ltd	Birmingham	A	0
-Diverse Services Limited	London	A	0
 Diverse Services Ltd	London	A	0
 DIVERSE SOLUTION LTD	London	A	0
 Divine Care Homes (Scotland) Ltd	East Kilbride	A	0
@@ -6355,6 +6346,7 @@ DPSS Cabling Services Limited	London	A	0
 Dr A C Milner Anlaby Surgery	Hull	A	0
 Dr A H Ghauri & Dr S Ghauri T/A Ghauri Dental Centres	Hounslow	A	0
 Dr A Sinha & Partners	Stourbridge	A	0
+Dr Aisha Ahmed trading as Sale Dental Care (trading as Sale Dental Spa)	Sale	A	0
 Dr B Sanghera t/a Green Tree Dental	Peterborough	A	0
 Dr C.J. Shimmins & Partners	Dartford	A	0
 Dr Challoner's Grammar School	Amersham	A	0
@@ -6399,7 +6391,7 @@ Dr. Lorinda Pietersen T/A Bishops Stortford Orthodontics	Bishop's Stortford	A	0
 Dr. Sauer & Partners Limited	Surbiton	A	0
 Draeger Safety UK Ltd	Blyth	A	0
 Dragados SA UK Branch	London	A	0,4,7
-Dragon Information Systems Limited	Strixton	A	0
+Dragon Information Systems Limited	Buckinghamshire	A	0
 DRAGON PEARL SHANKLIN LTD	Shanklin	A	0
 Dragon Roofing and Scaffolding Limited	Llanfairfechan	A	0
 Dragon School Trust Ltd	Oxford	A	0,9
@@ -6508,6 +6500,7 @@ Dunster and Porlock Surgeries	Minehead	A	0
 DUNSTON SERVICES LTD	Newcastle Upon Tyne,	A	0
 DUO SAFETY LIMITED	Liverpool	A	0
 Duradiamond Software Ltd	Dunfermline	A	0
+Durban Super Transport Limited	Whotton	A	0
 Durell Software Ltd	Taunton	A	0
 DURGA AND SONS LTD T/A Jay Shree Krishna Jewellers UK	South Harrow	A	0
 Durham Asset Management Ltd T/a The White Swan Hotel	Halifax	A	0
@@ -6585,6 +6578,7 @@ E17 SUPERMARKET LTD	London	A	0
 E2E CYBER SOLUTIONS LTD	Birmingham	A	0
 E8 Smiles Limited	London	A	0
 EA Spaces Limited	Stoke On Trent	A	0
+EAA RETAIL SERVICES LTD T/AS GREGGS	Plymouth	A	0
 EAC Global Services Ltd	Worcester	A	0
 EAC SOLOUTIONS LIMITED	London	A	0
 EACH Counselling and Support	West Ealing	A	0
@@ -6726,7 +6720,6 @@ ECO GREEN SURVEY LTD	Slough	A	0
 ECO RETROFIT SOLUTIONS LTD	Birmingham	A	0
 ECO Simplified Limited	Richmond	A	0
 Eco Sourcing Hub LTD	Sale	A	0
-Eco Sports Limited	London	A	0
 ECO SUBS LIMITED	Luton	A	0
 Eco Systems Group Ltd	Kent	A	0
 ECO-AQUA SERVICES LTD	Corby	A	0
@@ -6896,7 +6889,6 @@ Electric Systems Limited	Manchester	A	0
 ELECTRIC4U ELECTRICAL SERVICES LTD	Surbiton	A	0
 Electrical & Mechanical Services (UK) Ltd	Thamesmead	A	0
 Electrical & Pump Services Ltd. (EPS Water)	Alton	A	0
-Electrification Solutions Limited	Manchester	A	0
 ELECTRO-SERVICE R.B. S.R.L UK BRANCH	Birmingham	A	0,4
 Elegance Care and Support Ltd	Houghton Le Spring	A	0
 Elegant Bathrooms (Scot) Ltd	Glasgow	A	0
@@ -6953,7 +6945,7 @@ EliteLets Property Services Limited	Nottingham	A	0
 ELITSHINE SERVICES LIMITED	Aberdeen	A	0
 eLIVEate Care & Support	Ivybridge	A	0
 Elixir South Ltd T/A Chickaros	Bournemouth	A	0
-Elizabeth Scarlett Ltd	Potters Bar	A	0
+Elizabeth Scarlett Ltd	Brookmans Park, Hatfield	A	0
 ELIZABETH SCHOOL OF LONDON LIMITED	London	A	0
 Ella Convenience Store Ltd	Glenfield	A	0
 Ellen Fay Solicitors	Preston	A	0
@@ -7029,7 +7021,6 @@ Emma Sleep UK Limited	Borwick	A	0,4
 Emmaculate Care Services Ltd	Selby	A	0
 Emmanuel House Support Centre	Nottingham	A	0
 EMMETT SHIRTSLTD	London	A	0
-Emmy Shop Ltd	Sheffield	A	0
 Emoi Supply Limited	London	A	0
 EMP Facility Management Service LTD	Chelmsford	A	0
 Empanda Care & Support Ltd CIC	Norwich	A	0
@@ -7045,7 +7036,6 @@ Empiric Solutions Limited	London	A	0
 Empiric Solutions Ltd	London	A	0
 Empiric Student Property Plc.	London	A	0
 Emplas Window Systems Limited	Wellingborough	A	0
-EMPOWER SECURITY SERVICES LTD	Birmingham	A	0
 Empower-U Services Limited	Hazlemere Buckinghamshire	A	0
 Empowering Deaf Society	Essex	A	0,9
 Empress Social Care Ltd	Hitchin	A	0
@@ -7111,7 +7101,6 @@ Engelhart CTP Services (UK) Limited	London	A	0,4
 ENGI PRO (ENGINEERING PROFESSIONAL SERVICES) LIMITED	Rayleigh	A	0
 Engineered Fabrication Solutions Limited	Highbridge	A	0
 ENGINEERED REINFORCING STEEL INDUSTRIES UK LIMITED	Loughborough	A	0,4
-Engineered Solutions (Projects) Ltd	Newcastle Upon Tyne	A	0
 Engineered Vibration Solutions Ltd	Bristol	A	0
 Engineering and Development Solutions Limited	Truro	A	0
 ENGINEERING CONSULTANCY SERVICES LIMITED	Derby	A	0
@@ -7135,7 +7124,7 @@ EniProgetti SpA	Basingstoke	A	0,4
 Enique IT Solutions Limited	Livingston	A	0
 Enkahnz Smart Repair Limited	Bradford	A	0
 Enki Solutions Limited	Leeds	A	0
-ENLIGHTEN SMILES LTD	London	A	0
+ENLIGHTEN SMILES LTD	Acton, London	A	0
 Enlighten Software Limited	London	A	0,4
 Ennovi Advanced Mobility Solutions UK Ltd	Arbroath	A	0,4
 Enoteca Scotland Ltd	Hamilton	A	0
@@ -7285,7 +7274,7 @@ Esso Service Station Ardwick	Manchester	A	0
 ESTE MEDICAL GROUP (COSMETIC SURGERY) LTD	Birmingham	A	0
 Estrada Building Services Ltd.	Bexleyheath	A	0
 Estrid Studios UK Ltd	London	A	0,4
-esure Services Limited	Reigate	A	0
+esure Services Limited	Eastleigh	A	0
 ESWAR ACCOUNTANCY SERVICES LTD	Hayes	A	0
 ETA Sports LLP	Lancashire	A	0
 ETERNA SOLUTIONS LIMITED	Southall	A	0
@@ -7583,7 +7572,7 @@ Falck Fire Services UK Ltd	London	A	0
 FALCON (EM) LIMITED T/A FALCON SUPERMARKET	Nottingham	A	0
 FALCON FLYING SERVICES LTD	Westerham	A	0
 Falcon Group Administrative Services (UK) Limited	London	A	0,4
-FALCON PURCHASING SERVICES LIMITED	London	A	0
+FALCON PURCHASING SERVICES LIMITED	London	A	0,4
 FALCON RESOURCE AND RECRUITMENT SERVICES LTD	London	A	0
 Falcon Solicitors Ltd	Slough	A	0
 FALCON SOLUTIONS LTD	Manchester	A	0
@@ -7597,7 +7586,6 @@ Falmouth Visionplus Limited t/a Specsavers	Falmouth	A	0
 FAMA ENERGY SERVICES LIMITED	Glasgow	A	0
 Family Assurance Friendly Society Ltd	Brighton	A	0
 FAMILY BARGAINS STORE LTD	Blackburn	A	0
-Family Circles Services Ltd	Herefordshire	A	0
 Family Property Solutions Ltd	Romford	A	0
 Family shopper	Alveston	A	0
 Family Shopper	Leicester	A	0
@@ -7629,6 +7617,7 @@ FAST ENCASH MONEY TRANSFER SERVICES LTD	London	A	0
 Fast Enterprise Services LTD	Slough	A	0
 Fast Food Systems Ltd	Reading	A	0
 Fast K9 Security Limited	Rainham	A	0
+Fast Pop Specs Ltd	Ellesmere Port	A	0
 FAST SUPPORT SERVICES LTD	Warrington	A	0
 Fast Track Express and Cargo Services	Slough	A	0
 FAST TRACK SERVICES LTD	London	A	0
@@ -7677,6 +7666,7 @@ FERNANDO & SONS PROPERTY LIMITED T/A AGS PARK LANE CONVENIENCE STORE	Sunderland	
 FERNANDO BROS LIMITED T/A SHELL	West Sussex	A	0
 Fernbank Surgery	Lytham	A	0
 Fernhill Systems (Scotland) Ltd	Edinburgh	A	0
+Fernite Of Sheffield	Sheffield	A	0
 Fernlea Surgery	London	A	0
 Ferns Surfacing Ltd	Maidstone	A	0
 Festa System UK LTD	Huddersfield	A	0
@@ -7714,7 +7704,7 @@ Fime Services UK Limited	Guildford	A	0
 Finaghy South Ltd	Belfast	A	0
 Finalto Financial Services Ltd	London	A	0
 Finance Car Shop Ltd	Leicester	A	0
-FINANCE SOLUTIONS & ADVISORS LTD	Rainham	A	0
+FINANCE SOLUTIONS & ADVISORS LTD	Tunbridge Wells	A	0
 Financial Advisory Services Limited	London	A	0
 Financial Ombudsman Service	London	A	0
 Financial Services Capital Partners LLP	Fitzrovia	A	0
@@ -7736,6 +7726,7 @@ FINE SCENTS LTD	London	A	0
 FINE STAR UK LTD	Kirknewton	A	0
 FINE STITCH ABAYAS	Blackburn	A	0
 Finesse Control Systems Ltd	Arbroath	A	0
+Finest Smile LTD	Bournemouth	A	0
 FinIQ Solutions Limited, UK	London	A	0,4
 Finnish Institute in the UK and Ireland sr	London	A	0
 Finquest Services Limited	London	A	0,4
@@ -7813,7 +7804,6 @@ FIRSTLINE SECURITY SERVICES LIMITED	Reading	A	0
 Firstsource Solutions UK Limited	London	A	0,4
 Firth Firth and Smith Limited	Warrington	A	0
 FIS SUPPLIERS LIMITED	Birmingham	A	0
-FISCAL WISE SOLUTIONS LIMITED	Ilford	A	0
 FISHBURN CONVENIENCE STORE LTD	Ferryhill	A	0
 Fisher & Donaldson (St Andrews) Ltd	Cupar	A	0
 Fishergate Primary School	York	A	0
@@ -7859,7 +7849,6 @@ Flair Flooring Supplies Limited	Hadfield	A	0
 Flame & Stone Pizza Limited	Princes Risborough	A	0
 FLAMING LEEK (ST) LIMITED	Leek	A	0
 FLASH CARGO SERVICES LTD	Greenford	A	0
-FLASH TECH IT SOLUTIONS LTD	Coventry	A	0
 Flatirons Solutions Ltd	Derby	A	0,4
 Flatworld Solutions UK Ltd	Leeds	A	0
 FLAWLESS CARE SERVICES LTD	Barnsley	A	0
@@ -7949,6 +7938,7 @@ Food Republic Services Limited	London	A	0
 Food Savour Ltd	Preston	A	0
 Food Shop Rainham Ltd	Rainham	A	0
 Food Standards Agency	York	A	0
+Food Strategy Associates Europe LLP	London	A	0
 FOOD TO DOOR LTD TA SWEET PANDA	Sheffield	A	0
 FOODS & SIPS LTD	Bristol	A	0
 Foodway (Supermarket) Ltd	London	A	0
@@ -7979,7 +7969,6 @@ Forest School, Essex	London	A	0
 FOREST SHIPPING (UK) LTD	Sutton Coldfield	A	0
 Forestry and Land Scotland	Inverness	A	0
 Forfar Hardware Ltd (Trading as David Irons - DIY Homeware & Department Store)	Forfar	A	0
-Forfar Supermarkets Ltd	Forfar	A	0
 Forge House Services Ltd	Cullompton	A	0
 Forge Software Inc Limited	London	A	0
 Fork & Knife Foods Limited t/a Steakout Coventry	Coventry	A	0
@@ -8002,6 +7991,7 @@ FORTEX GROCERS LTD T/A Key store	Glasgow	A	0
 Forth Store Ltd	Edinburgh	A	0
 Fortilux Ltd Trading as Signal UK	London	A	0
 FORTIS SECURITY SERVICES LTD	Luton	A	0
+Fortitude Equip Gym Installations and Servicing Ltd	Worsley	A	0
 Fortray Global Services Ltd.	London	A	0
 Fortress Fire and Security Limited	London	A	0
 FORTUNE BD LIMITED T/A SOYFUL'S KITCHEN	Radstock	A	0
@@ -8047,7 +8037,7 @@ Fox Design and Manufacturing Services Ltd	Flint	A	0
 Fox Studios Limited	Plymouth	A	0
 FOXBRIDGE HEALTHCARE SOLUTIONS	Surbiton	A	0
 Foxglove Energy Supply Ltd	Leicester	A	0
-Foxglove Supported Living Limited	Hull	A	0
+Foxglove Supported Living Limited	Hull	B	0
 Foxhill Store	Carlton	A	0
 FPE Seals Ltd	Darlington	A	0
 FPT Software United Kingdom Ltd.	London	A	0,4
@@ -8086,6 +8076,7 @@ FREESIGHT MANAGEMENT SYSTEM LTD	Liverpool	A	0
 Freetime Care Services Limited	Halesowen	A	0
 FREEWAY BUSINESS SOLUTIONS LIMITED	Bristol	A	0
 FREIGHT INVESTOR SERVICES LIMITED	London	A	0
+Freight Investor Services LTD.	London	A	0
 Freight Line Services Ltd	Southall	A	0
 Freight Services Ltd	Oldbury	A	0
 Freight Systems Express (Wales) Ltd	Cardiff	A	0
@@ -8189,7 +8180,6 @@ Full Hygiene Services Limited	London	A	0
 Full Scale Dynamics Limited	Sheffield	A	0
 Full Steam Espresso Ltd T/A Volcano Coffee Works	London	A	0
 Fullbrook School	New Haw	A	0
-Fuller Smith & Turner PLC	Chiswick	A	0
 Fully Distributed Systems Ltd	Loughborough	A	0
 Fulmar Shipping Ltd	Woking	A	0
 Fulona's Hair & Beauty Salon Ltd.	London	A	0
@@ -8346,6 +8336,7 @@ GARAGE SERVICES 4U LIMITED	Luton	A	0
 Garden House School Limited	London	A	0
 GARDEN SPICE LIMITED T/A NEEM TREE RESTAURANT	Hertfordshire	A	0
 Garden Street Dental	Barnsley	A	0
+Garden Studios Operations Limited	London	A	0
 Gardener Schools Group Limited	London	A	0
 Gardening Squad Ltd	Hungerford	A	0
 Gardiners Solicitors	London	A	0
@@ -8623,7 +8614,6 @@ Global Equipment Spares	Londonderry	A	0
 Global Experience Specialists (GES) Limited	Birmingham	A	0,4
 Global Family Care Network (SCIO)	Falkirk	A	0,9
 Global Fashion Group UK Services Limited	London	A	0,4,7
-GLOBAL FOODS SOT LIMITED	Stoke-On-Trent	A	0
 Global Freight Solutions ltd	Crawley	A	0
 Global goods supplies	Leeds	A	0
 Global Granite Stones Limited	Swanley,	A	0
@@ -8794,6 +8784,7 @@ Goldman Sachs International	London	A	0,4,7
 GOLDMARK LEGAL SERVICES LTD	Bradford	A	0
 GOLDMARK LEGAL SERVICES LTD	Bradford,	A	0
 Goldsmiths Students' Union	London	A	0
+Goldstar Care Services Limited	Ilford	A	0
 Goldtech Care Services Ltd	Tannery Lane	A	0
 Goldtime Systems Ltd	Slouugh	A	0
 Golf World Stansted Ltd	Bishop's Stortford	A	0
@@ -9000,7 +8991,6 @@ Green Steps Society	London	A	3
 GREEN STORE AIRDRIE LTD	Airdrie	A	0
 Green Store Scotland Ltd	Airdrie, Scotland	A	0
 Green Street Advisors (UK) Limited	London	A	0,4
-GREEN SURMA LIMITED, T/A Bangla Spice	Leicester	A	0
 Green White Health and Care Services	Ipswich	A	0
 Greenacres Dental Practice T/A Smileshines Aylesford Ltd	Aylesford	A	0
 Greenbank Surgery	Warrington	A	0
@@ -9064,7 +9054,6 @@ Grosvenor House Suites	London	A	0
 Grosvenor Search Capital Limited	London	A	0
 GROSVENOR WORKSPACE SOLUTIONS LIMITED	London	A	0
 Ground Control Studios	London	A	0,3
-GROUP ENTERTAINER LTD T/A SUMMER HOUSE BAR & GRILL	Birmingham	A	0
 Groupe SEB UK Ltd	Slough	A	0,4,7
 Grove Convenience Store	Oxford	A	0
 Grove Dental Surgery	London	A	0
@@ -9124,6 +9113,7 @@ Guardianship Services Ltd	Harrow	A	0
 GUARDIANSHIP SERVICES LTD	London	A	0
 Guarding UK Security Services Limited	Oxford	A	0
 GUARDON SECURITY LIMITED	Stoke-On-Trent	A	0
+Guden Solicitors	London	A	0
 Gudge Heath Lane Surgery	Fareham	A	0
 GUERIN ENERGY SERVICES LTD	Altrincham	A	0
 Guggenheim Securities International Ltd	London	A	0,4
@@ -9463,7 +9453,6 @@ Harley Street Dental Studio	London	A	0
 Harley Street ENT Clinic Ltd	London	A	0
 Harley Street Fertility Clinic	London	A	0
 Harley Street Gynaecology Ltd	London	A	0
-Harley Street Healthcare Limited	Sheffield	A	0
 Harley Street Hearing	London	A	0
 HARLEY STREET HOSPITAL LTD	London	A	0
 Harley Street Injectables Limited	London	A	0
@@ -9497,6 +9486,7 @@ Harrison Spice	Leicester	A	0
 Harrison Street Real Estate Capital Ltd.	London	A	0,4
 Harrogate Skills 4 Living	Harrogate	A	0
 HARROW HIGH SCHOOL	Harrow	A	0
+Harrow Hospitality Ltd -T/A- Spice Village	Harrow	A	0
 Harrow Lane Dental Surgery	East Sussex	A	0
 Harrow Multiple Sclerosis Therapy Centre	Harrow	A	0
 Harrow School	Harrow on the Hill	A	0
@@ -9545,7 +9535,6 @@ Hassan Shafiq Menswear Limited	Bradford	A	0
 Hastings Insurance Services Limited	Bexhill-on-Sea	A	0
 Hastings Specsavers Hearcare Ltd	Hastings	A	0
 Hastings Visionplus Limited TA Hastings Specsavers Ltd	Hastings	A	0
-HATCH & ROCKET LTD T/A TRIBEZ STEAK & GRILL	Rochdale	A	0
 Hatch End High School	Harrow	A	0
 HATFIELD STORES LTD	Fleetwood	A	0
 Hatigen Consulting Services Limited	Rainham	A	0
@@ -9858,7 +9847,6 @@ Highlands and Islands Students' Association	Inverness	A	0
 Highlands Care Solutions Limited	Sevenoaks	A	0
 Highlands school	London	A	0
 Highlands Surgery	Leigh-on-Sea	A	0
-HIGHTEKERS SERVICES LTD	London	A	0
 Hightown St. Mary's Cricket Club	Liverpool	A	11
 Highwoods Surgery	Colchester	A	0
 Hilbert Investment Solutions Ltd	London	A	0
@@ -10012,7 +10000,6 @@ HOLY FAMILY SISTERS OF SAINT EMILIE	London	A	1,10
 Holy Shot Limited	London	A	0
 HOLY TRINITY C OF E SCHOOL	Richmond	A	0
 Holy Trinity Catholic School	Birmingham	A	0
-Holywell Children's Services Limited	Lancaster	A	0
 HOLYWELL CONVENINCE STORE LTD	Amersham	A	0
 Homary service (UK) Ltd	Minworth	A	0
 HOME & KITCHEN SOLUTIONS LTD	Thornton Heath	A	0
@@ -10113,14 +10100,13 @@ Hotel Sensuelle Ltd	London	A	0
 Hotel Shepherds Bush Ltd	London	A	0
 HOTEL SYSTEMS & SOLUTIONS LIMITED	Cardiff	A	0
 Hothfield Service Station	Ashford	A	0
-Hotic Shoes Limited	Hertfordshire	A	2
+Hotic Shoes Limited	Watford	A	2
 HOTKA SERVICES LTD	Gravesend	A	0
 Hotpot Spot	Cardiff	A	0
 HOTWELL SERVICES LTD	Bristol	A	0
 Hounsdown School	Southampton	A	0
 Hounslow Visionplus Limited t/a Specsavers	Hounslow	A	0
 Hourly Solutions Ltd	Sutton	A	0
-Housden & Sjoholm Ltd - trading as Outpost	London	A	0
 HOUSE OF PAAN AND SHAKE LTD	Leicester	A	0
 House of Secrets Limited	Canterbury	A	0
 HOUSE OF SHOPPING LTD	England	A	0
@@ -10253,6 +10239,7 @@ Hydro Building Systems UK Limited	Tewkesbury	A	0
 Hydrogen Scotland Limited	West Lothian	A	0
 HydroSurv Unmanned Survey Uk Ltd	Exeter	A	0
 HYDROTECH PIPING SYSTEMS LTD	London	A	0
+Hyfire Wireless Fire Solutions Limited	Kenilworth	A	0
 Hygge Children's Social Care Limited	Northamptonshire	A	0
 Hylands Group Ltd t/a Hylands Service Station (Esso/Spar/Subway)	Leatherhead	A	0
 Hylands School	Chelmsford	A	0
@@ -10292,7 +10279,7 @@ I&T SERVICES LIMITED	London	A	0
 I&Y STYLE LIMITED	Hull	A	0
 I'm So Good Ltd	Nottingham	A	0
 i-Bitz Solutions Limited	London	A	0
-I-Link Solutions UK Limited	Bolton	A	0
+I-Link Solutions UK Limited	Bury	A	0
 I-Net Software Solutions	Hounslow	A	0,6
 I-Pulse Services UK Limited	London	A	0
 i-Wonder Aggregator Services Ltd	Winchester	A	0
@@ -10391,7 +10378,7 @@ Idox Software Ltd.	Woking	A	0
 IDR Solutions Limited	Tonbridge	A	0
 IDRE ESIA FOOD STORE LTD	Glasgow	A	0
 IDS SOLICITORS LTD	Ilford	A	0
-IE SERVICES LTD	Norbury	A	0
+IE SERVICES LTD	Morden	A	0
 Iesis Special Structures Ltd	London	A	0
 IEXPAND CONSULTANCY SERVICES LIMITED	Twickenham	A	0
 IFCO SYSTEMS UK LTD	Princes Risborough	A	4
@@ -10423,7 +10410,7 @@ Iliad Solutions LTD	Leeds	A	0
 Ilkley Lawn Tennis & Squash Club	Ilkley	A	0
 ILLAM RESTAURANT LTD T/A ILLAM SOUTH INDIAN KITCHEN	Harrogate	A	0
 Illuminance Fostering Services Ltd	Milton Keynes	A	0
-Illuminet Solutions Limited	Poole	A	0
+Illuminet Solutions Limited	London	A	0
 Illustrious Hair Studio	Middlesex	A	0
 ILPRA SYSTEMS UK LTD	Swindon	A	0
 IM Automation Systems Limited	Basildon	A	0
@@ -10561,6 +10548,7 @@ Indorama Services UK Ltd	London	A	0
 Indra Sistemas S.A.	Whiteley	A	0,4
 INDRA TRAVEL SERVICES LIMITED	London	A	0
 INDUS CAR SALES LTD	Stoke-on-Trent	A	0
+Indus Services Limited	Hounslow	A	0
 Indus Valley Business & Financial Services Ltd	Ilford	A	0
 Indus Valley Partners Tech Solutions UK Ltd	London	A	0
 Industrial & Financial Systems, IFS UK Ltd	Staines-upon-Thames	A	0,4
@@ -10689,6 +10677,7 @@ Inspec Solutions	Sheffield	A	0
 Inspire Building Supplies Ltd	Derby	A	0
 Inspire Community Services	St Helens	A	0
 Inspire Dental Southall Ltd	Southall	A	0
+Inspire Lives Care Services Ltd	Leicester	A	0
 INSPIRE SUPPORT WORKERS LTD	London	A	0
 Inspire Supported Living Ltd	Bedford	A	0
 Inspired Day Care Services Limited t/a Inspired Day Care	Doncaster	A	0
@@ -10703,7 +10692,6 @@ INSTANT CARE SOLUTIONS LIMITED	Hounslow	A	0
 INSTANT KARMA STORE LIMITED	London	A	0
 Instant Security Limited	Luton	A	0
 INSTANT SOLUTION LTD	Hounslow	A	0
-Instinct Studios Limited	London	A	0
 Instinet Global Services Limited	London	A	0,4
 Institute for Employment Studies	Hove	A	0
 Institute for Fiscal Studies	London	A	0,12
@@ -10744,6 +10732,7 @@ Integral Solutions MEP Limited	Sevenoaks	A	0
 Integrated De-Icing Services UK Limited	Luton	A	0
 Integrated Digital Solutions Limited	Buckinghamshire	A	0
 Integrated Doorset Solutions Limited	Mansfield	A	0
+Integrated Ecological Solutions Ltd	Bristol	A	0
 Integrated Environmental Solutions Limited	Glasgow	A	0
 Integrated Family Support Limited	Enfield	A	0
 INTEGRATED FAMILY SUPPORT LIMITED	Forest Hill	A	0
@@ -10796,7 +10785,6 @@ Interactive Systems Ktd	Manchester	A	0
 Interactive Transaction Solutions Limited	Whiteley	A	0
 Intercare Community Support Ltd	Coventry	A	0
 Intercom Software UK Limited	London	A	0
-Intercontinental Foods (Scotland) Ltd Trading as Tuk Tuk Restaurant	Edinburgh	A	0
 Intergence Systems Ltd	Cambridge	A	0
 INTERIM ENTERPRISES MANAGEMENT & CONSULTANCY SERVICES LIMITED	Nottingham	A	0
 Interlink Software Services Limited	Wilmslow	A	0
@@ -10826,7 +10814,7 @@ International Organisation for Peace Building and Social Justice (PSJ) UK LTD	Ho
 INTERNATIONAL PAINT SUPPLIERS	Leicester	A	0
 International Pheromone Systems (IPS) Ltd	Neston	A	0
 INTERNATIONAL REAL ESTATE INVESTMENT SOLUTIONS LTD	London	A	0
-INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED	London	A	0
+INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED	Cardiff	A	0
 International School of Creative Arts	Ascot	A	0
 International School of London	London	A	0
 International School of Veterinary Postgraduate Studies Limited	Swindon	A	0
@@ -11201,7 +11189,7 @@ James Stores	London	A	0
 James Walker Sealing Products & Services	Woking	A	0
 Jamia Hanfia Ghosia Mosque And Princess Street Resource Centre	Burton on Trent	A	1
 JAMIA ISLAMIA (ISLAMIC STUDIES CENTRE) TRUST	Nuneaton	A	9
-Jamieson Management (Scotland) Ltd	Invergordon	A	0,8
+Jamieson Management (Scotland) Ltd	Alness	A	0,8
 Jamuna Stores LTD	Consett	A	0
 Jan & Sach hotels Ltd trading as Villare Leicester City Centre Hotel	Leicester	A	0
 Jan Towers Solicitors Ltd	London	A	0
@@ -11215,7 +11203,7 @@ JANO S & Q FRESH FISH LIMITED	Hatfield	A	0
 Janousek and Stampfli Boats Ltd T/A Janousek and Stampfli Racing Boats	West Byfleet	A	0
 Jans Services Limited	Rainham	A	0
 Jap Service Parts Limited	Slough	A	0
-Japan Auto Sales Ltd	Tipton	A	0
+Japan Auto Sales Ltd	Birmingham	A	0
 JAPAN SALES & LETTINGS AGENCY LTD	London	A	0
 JAPAN SERVICES RENT LIMITED	London	A	0
 Japan Society for the Promotion of Science London Office	London	A	5
@@ -11239,6 +11227,7 @@ Jasmine Dental Studios	London	A	0
 Jasnav Street Food Limited	New Mills	A	0
 Jason Bruges Studio Ltd	London	A	0
 Jason Shop Fittings	Ormskirk	A	0
+Jasper Education & Support Services Limited t/a Jess Care	Ardleigh	A	0
 Jasper Education and Support Services Limited t/a Jess Care	Colchester	A	0
 Jasper Ridge Services UK Limited	London	A	0,4
 Jasper Vincent Solicitors	Southampton	A	0
@@ -11312,6 +11301,7 @@ Jessika Kitchen Ltd. T/As 29 States the Indian Kitchen	York	A	0
 JESTIN ANABELLE SERVICES LIMITED	Milton Keynes	A	0
 JESUS CARES CRUSADERS MINISTRIES INTERNATIONAL (SOLUTION CENTRE)	London	A	1
 Jet Set Events By Jenny Limited	Craigavon	A	3
+JET SHIPPING LTD	Northampton	A	0
 Jet Support Services Inc Ltd	Farnborough	A	0
 Jetchem Systems Ltd	Bury	A	0
 JETDORE SERVICES LIMITED	Portsmouth	A	0
@@ -11454,7 +11444,6 @@ JOHNSTONE HOLDINGS LTD T/A SHIMLA PINKS	Johnstone	A	0
 Johnstown Convenient Store Limited	Wrexham	A	0
 Joint and Spine Ltd	London	A	0
 JOJO STAT LTD	Southampton	A	0
-Jolene Farmer Studio Ltd	London	A	0
 JOLIE NAILS & SPA LIMITED	London	A	0
 JOLIE SKIN CO. UK LTD	London	A	2
 Jolliary Building Services Limited	Stanmore	A	0
@@ -11782,7 +11771,6 @@ KC local store	Dunfermline	A	0
 KC STRATEGY CONSULTING LIMITED	Cheshire	A	0
 KC Sushi Limited	London	A	0
 KCB SUPERMARKET LTD	London	A	0
-KChicken Ltd T/A Slim Chickens	Norwich	A	0
 KCS CLEANING SOLUTIONS LIMITED	Hampshire	A	0
 KCSNOW Solutions Ltd (Trading Address)	Manchester	A	0
 KD Care Services	Newcastle	A	0
@@ -11845,7 +11833,7 @@ KENT MOBILE TYRES SERVICES LIMITED	Maidstone	A	0
 Kent Residential Services Limited	Ashford	A	0
 KENT SECURITY SERVICES LTD	Southend-On-Sea	A	0
 Kent Senior Care Ltd t/a Home Instead Folkestone,Hythe and Ashford	Folkestone	A	0
-KENT SRI LANKAN BUDDHIST CULTURAL CENTRE	Sevenoaks	A	1,9,10
+KENT SRI LANKAN BUDDHIST CULTURAL CENTRE	Sidcup	A	1,9,10
 KENT ST WINES UK LTD	Hayes	A	0
 Kent Ultrasound Studio Ltd T/A Window to the Womb Maidstone Ltd	Maidstone	A	0
 Kenth Shop Trading Ltd	Glasgow	A	0
@@ -11978,7 +11966,6 @@ King Steet Surgery	Bedford	A	0
 King Street (Europe) LLP	London	A	0,4
 King Street Dental Surgery	Blackpool	A	0
 King Street Medical Centre	Chesire	A	0
-King William St Limited	London	A	4
 King's College School	Wimbledon	A	0,9
 King's School Bruton	Bruton	A	0,9
 King's School, Rochester	Rochester	A	0,9
@@ -12020,6 +12007,7 @@ Kingston-Upon-Thames Visionplus t/a Specsavers	Kingston upon Thames	A	0
 Kingsway Stores	Hertfordshire	A	0
 Kingsway Stores	West Wickham	A	0
 KINGSWAY SUPER STORE (LUTON) LIMITED	Luton	A	0
+Kingsway Surgery	Leicester	A	0
 Kingswood School	Bath	A	0,9
 KINGSWOOD VILLAGE CONVENIENCE STORE LTD	Kingswood	A	0
 KINGWOOD SERVICES LTD	Harlow	A	0
@@ -12038,7 +12026,6 @@ Kirat Sohal Transport Ltd	Willenhall, West Midlands	A	0
 Kirby Spice Ltd T/A Mossla Tandoori	Frinton - On - Sea	A	0
 Kirkbie Kendal School	Kendal	A	0
 Kirkcaldy House Spice Limited t/a Amritsar Tandoori Restaurant	Kirkcaldy	A	0
-Kirkcaldy House Spice ltd	Kirkcaldy	A	0
 Kirkcaldy Specsavers Limited	Kirkcaldy	A	0
 Kirkdale Studios Ltd	London	A	0
 Kirkham Grammar School	Preston	A	0
@@ -12075,6 +12062,7 @@ Kleijnen Systematic Reviews Ltd	York	A	0
 KLH Sustainability Ltd	London	A	0
 Klient Software Solutions Limited	Crook	A	0
 Klinera Data Services Limited	London	A	0
+KLO Scouting Ltd	London	A	0
 KLR SOLICITORS LTD	Kent	A	0
 KLV Software Solutions Ltd	Staines	A	0
 Klyn Stone Limited	London	A	0
@@ -12176,7 +12164,6 @@ KP SOFTWARE SOLUTIONS LTD	Slough	A	0
 KP Son Ltd	Worthing	A	0
 KP Stores	Rock Ferry	A	0
 KPH DE-CONSTRUCTION SERVICES LTD	Caterham	A	0
-KPH Paradise Ltd T/A One Stop	Birmingham	A	0
 KPH Supermarkets Ltd	Birmingham	A	0
 KPK SECURITY LTD	Oldbury, Birmingham	A	0
 KPMD IT Solutions Ltd	Sheffield	A	0
@@ -12546,7 +12533,6 @@ Leighview Social Support Ltd	Cheltanham	A	0
 Leison Care Services	Capel Llanilltern	A	0
 Leiston Surgery	Leiston	A	0
 Leisure Business Services Ltd	Durham	A	0
-Leisure Employment Services	Hemel Hempstead	A	0,3
 Leith Mount Surgery	Edinburgh	A	0
 Leith Surgery	Edinburgh	A	0
 LEITH WALK SHOP	Edinburgh	A	0
@@ -12560,10 +12546,10 @@ Lemuria Soft Limited	Sutton	A	0
 Len Wright Salads Ltd	Tarleton	A	0
 Lennox Auto Services Ltd	Moneymore	A	0
 Lenore Specialist Care Ltd Trading as Siena Court	North Shields	A	0
+Leo Design Systems Limited	Barking Essex	A	0
 Leo Lynch Engineering Services (UK) Limited	London	A	0
 Leo Visa Service Ltd	London	A	0
 Leo1214 t/a Bluebird Care Swale	Sittingbourne	A	0
-LEOMINSTER SPICE LIMITED, T/A TASTE OF INDIA	Herefordshire	A	0
 LEONARDO BELGIUM SA	Elstree	A	0,4
 LEONI Wiring Systems UK Limited	Newcastle	A	0,4
 Leonteq Securities (Europe) GmbH	London	A	0,4
@@ -12801,6 +12787,7 @@ LK SHIPPING UK LTD	Cheshire	A	0
 LKL Relief Services Ltd	Marlborough	A	0
 LKW SOLICITORS LTD	Glasgow	A	0
 LLANBERIS ASIAN CURRY LIMITED T/a Spice of Llanbaris	Llanberis	A	0
+LLANDEILO SERVICE STATION LTD	Dyfed	A	0
 Llandudno Smiles |Ltd	Llandudno	A	0
 LLANELLI SCARLETS LIMITED	Llanelli	A	0,11
 LLANHARAN SERVICE STATION LIMITED	Ilford	A	0
@@ -13138,7 +13125,6 @@ Lupset Store Limited	Lupset	A	0
 LUSH CONVENIENCE STORES LIMITED	Stoke-On-Trent	A	0
 Lush Salon Supplies Telford Ltd	Telford	A	0
 LUSHLA SUPERMARKETS LTD T/A Dixons Newsagents	Ilford	A	0
-Luson Surgery	Wellington	A	0
 Lutchmy Care Services Limited	Southsea	A	0
 Luther College Study Centre	Nottingham	A	4
 Luther Systems Limited	London	A	0,4
@@ -13158,7 +13144,6 @@ LUXURY DESIGN SOLUTIONS LTD	Romford	A	0
 LUXURY SENT LTD T/A LUXURY SCENT	Newcastle Upon Tyne	A	0
 LUXURY SOUTHBANK PROPERTIES LIMITED	London	A	0
 Luxury Style Hairdresser LTD	London	A	0
-Luxurycare Seabourne House Limited	Bournemouth	A	0
 Luzern eCommerce Solutions Limited	London	A	0,6
 LV Shipping Ltd	Middlesbrough	A	0,4
 LV STORE LTD	Port Talbot	A	0
@@ -13254,6 +13239,7 @@ M S H Motors Ltd	Dudley	A	0
 M S I Lawcraft Ltd	London	A	0
 M S Mazher & A M Siddiqui	Johnstone	A	0
 M S NOOR -UL-HUDHA LIMITED	London	A	0
+M S Solicitors and Notaries Public	Glasgow	A	0
 M S Spiices Limited	Birmingham	A	0
 M S Z CORPORATE SERVICES PROVIDER UK LTD 14856521	England	P	2
 M SAAD'S LIMITED	Sheffield	A	0
@@ -13315,7 +13301,6 @@ M2H Hospitality Ltd T/A Station 31	Wembley	A	0
 M3 Strategic Marketing Ltd	Northampton	A	0
 M3J SOLUTIONS LTD	Wembley	A	0
 M4 SECURITY GROUP LTD	London	A	0
-M4S Secure Limited T/A M4S Secure	Ilford	A	0
 M77 Corporation Support Limited	Milton Keynes	A	0
 M88 SERVICES LIMITED	Ilford	A	0
 M95 DORCHESTER LIMITED T/A THE SUNDORBON	Dorchester	A	0
@@ -13583,7 +13568,7 @@ March Stud Limited	Northampton	A	0
 Marcho Partners Services (UK) Limited	London	A	0
 MARCOM DIGITAL SOLUTIONS LTD	Coventry	A	0
 Marcus Barnett Studio	London	A	0
-Marelli Automotive Systems Europe plc	Llanelli	A	0,4
+Marelli Automotive Systems Europe Ltd	Llanelli	A	0,4
 Marelli Automotive Systems UK Ltd	Llanelli	A	0
 Marex Marine Services Limited	Aberdeen	A	0
 MARFA STANCE LTD	London	A	0
@@ -13592,6 +13577,7 @@ MARGARET ROAD STORES LTD	Hamilton,	A	0
 Margarets Homecare Services Ltd	Bournemouth	A	0
 Margate Food Investments Ltd TA Subway	Margate	A	0
 Margate Specsavers Limited T/A Specsavers Opticians	Broad Stairs	A	0
+Margery Hall Stud	Tadworth	A	0
 MARGIN SOLUTIONS LTD	Glasgow	A	0
 MARHABA SWEETS LTD	Blackburn	A	0
 MARHABA TELECOMMUNICATION SYSTEMS LTD	Birmingham	A	0
@@ -13634,6 +13620,7 @@ Market Street Medical Practice	Droylsden	A	0
 Marketglen Limited T/A Lake Vyrnwy Hotel and Spa	Oswestry	A	0
 Marketing Distribution Services Ltd	London	A	0
 Marketing Mavens (Scotland) Ltd	Glasgow	A	0
+Marketing Singals Ltd	Halifax	A	0
 MARKFIELD CONVENIENCE STORE LTD	Leicester	A	0
 Marks and Spencer Group Plc	London	A	0,4
 Marks Baughan Securities UK, LLP	London	A	0
@@ -13890,7 +13877,6 @@ MedDX Solutions Ltd	Hereford	A	0
 Meddygfa Glan Cynon Surgery	Mountain Ash	A	0
 MEDDYGFA PADARN SURGERY	Aberystwyth	A	0
 Medecins Sans Frontieres (MSF) UK	London	A	0,4
-MEDHEALTH CARE AND SUPPORT LTD	Newcastle-Under-Lyme	A	0
 Medi Spec Ltd	Dunstable	A	0
 Media and Entertainment Solutions Ltd.	London	A	0
 Media Broadcast Satellite UK Ltd	Bordon	A	0
@@ -13968,6 +13954,7 @@ Memonz Trading Ltd t/a Pack & Send	Birmingham	A	0
 Memory Lane (North Shields) Ltd	London	A	0
 Memory Solutions Ltd T/A Sign and Print Creation	Dalkeith	A	0
 Memory Tree Retail Solutions Limited	Cardiff	A	0
+Memsspice Limited t/a Spice of India	Twickenham	A	0
 MEMSSPICE LTD T/A SPICE OF INDIA WHITTON	Twickenham	A	0
 Menaha Sinthujan T/A Mercia News	Leamington Spa	A	0
 Menfor Construction Services Limited	Willenhall	A	0
@@ -14296,7 +14283,6 @@ MJ Signs Limited	Walton on Thames	A	0
 MJ SOFT DRINKS LTD	Southall	A	0
 MJB MOTOR SERVICES LIMITED	Hinckley	A	0
 MJH food services ltd	London	A	0
-MJM Energy & Safety Services	Stockport	A	0
 MJS (KENT) Limited T/A Sopranos	Sevenoaks	A	0
 MJS BUSINESS MANAGEMENT SERVICES LTD	Coventry	A	0
 MJS Project Services Ltd	Richmond	A	0
@@ -14887,7 +14873,7 @@ Multi Logistic Solutions UK Limited	London	A	0
 Multi Packaging Solutions UK Limited	Nottingham	A	0,4
 Multi-Care Community Services Burton On Trent Ltd	Burton-On-Trent	A	0
 Multi-Care Community Services Ltd	Cambridgeshire	A	0
-Multi-Care Community Services Ltd	Huntingdon	A	0
+Multi-Care Community Services Ltd	St Ives	A	0
 MULTI-CARE COMMUNITY SERVICES SUFFOLK LTD	Bury St Edmunds	A	0
 Multi-Color Clydebank Scotland Limited	Glasgow	A	0
 Multi-Health Systems UK Ltd	Belfast	A	0
@@ -14922,7 +14908,7 @@ Murphy and Son Limited	Nottingham	A	0
 Murus Sanctus Polo Team	Liphook	A	11
 Murzuq Oil Services Limited	London	A	0,4
 MUSA HALAL SUPERMARKET LTD	Luton	A	0
-MUSARUBRA UK SUBSIDIARY 3 LTD	Slough	A	0,4
+MUSARUBRA UK SUBSIDIARY 3 LTD	London	A	0,4
 Muse Soton Limited t/a Muse Coffee Co (London Road)	Southampton	A	0
 MUSELAB SOCIAL LTD	Coventry	A	0
 MUSHTAQ AND SONS HEALTHCARE LIMITED T/A Beeston Manor Pharmacy	Dudley	A	0
@@ -14938,7 +14924,6 @@ Mustard Seed Gardens Limited	Liverpool	A	0
 Mustard Seeds Educational Ltd	Merton District	A	0
 Mustard Systems Limited	London	A	0
 Mutalib & Sons Limited TA Shell Tottenham Service Station	London	A	0
-MUTEURO LIMITED T/A MORIAH HEALTHCARE SERVICES	Norwich	A	0
 Muthu Clumber Park Hotel & Spa	Worksop	A	0,4
 MUX SERVICES LIMITED T/A DUNSTABLE PHONE REPAIRS	Dunstable	A	0
 Muzaana Care Services	Feltham	A	0
@@ -15218,7 +15203,6 @@ Neotech Solutions Limited	Harrow	A	0
 Neovation Consultancy Services Limited	Gerrards Cross	A	0
 Neovia Logistics Services (U.K.) Limited	Desford	A	0,4
 Neovrrix Solutions LTD	Leeds	A	0
-Nepalese Kitchen Southend Limited	Southend-on-Sea	A	0
 Nepalese Kitchen Southend Limited T/A Yak and Yeti	Leigh on Sea	A	0
 NEPBRIDGE SERVICES LIMITED	Aldershot	A	0
 Nepenthes and Sons Ltd	London	A	0
@@ -15326,7 +15310,6 @@ NEW SEASONS PRAYER AND PROPHETIC DECLARATIONS LIMITED	Birmingham	A	0,3
 NEW SELECTO LTD	Dunfermline	A	0
 NEW SHADY'S LTD	Kilsyth	A	0
 NEW SHAHI LIMITED	Slough	A	0
-New Shapla Watford Ltd	Watford	A	0
 New Simply Indian ltd	Rhymney	A	0
 New Smart Choices Limited	Wigan	A	0
 New Spice Kitchen Limited	Cardiff	A	0
@@ -15463,7 +15446,6 @@ Niddrie Community Shop	Edinburgh	A	0
 NIGHT STAR DERRY PIZZA LTD	Londonderry	A	0
 Nightcap employee service LTD	London	A	0
 Nightingale Care Support	Stourbridge	A	0
-Nightingale Home Care (Scotland) Ltd	Falkirk	A	0
 Nightingale Home Care Scotland Ltd	Falkirk	A	0
 Nightingale Services	Newport Pagnell	A	0
 Nihon Shipyard UK Ltd	London	A	4
@@ -15615,7 +15597,6 @@ NORTH LANE SEA FOOD LIMITED	Aldershot	A	0
 North London Collegiate School	Edgware	A	0
 North London Grammar School	London	A	0
 North London Homecare and Support Limited	Enfield	A	0
-North London Spice Ltd T/A Bombay Rickshaw	London	A	0
 North london stores	London	A	0
 North London Structures & Groundworks Limited	Bishops Stortford	A	0
 North of England Zoological Society (NEZS)	Chester	A	0
@@ -15668,6 +15649,7 @@ Northern Schools Trust	Liverpool	A	0
 NORTHERN SHORE (BIRMINGHAM) LIMITED	Birmingham	A	0
 Northern Star Academies Trust	Skipton	A	0
 northern star fishing ltd	Stornoway	A	0
+Northern Star Trading Ltd	Glasgow	A	0
 Northern Star Trading Ltd t/a COSMO ST Enoch	Glasgow	A	0
 Northern Starlight Limited	Gravesend	A	0
 Northern Trust Management Services Limited	London	A	0,4
@@ -15719,7 +15701,6 @@ Nova Systems (International )Ltd	Bournemouth	A	0,4,7
 NOVET PROPERTY SERVICES LIMITED	London	A	0
 Novigo Solutions Ltd.	Warwick	A	0,4
 Novo Tech Solutions Ltd	Frimley, Camberley	A	0
-Novotek Solutions UK & Ireland Ltd	Rugeley	A	0
 Novum Structures UK Limited	Diss	A	0
 Novum Studio Ltd	London	A	0
 Novus Care Limited (Destia UK) - Surrey	Cranleigh	A	0
@@ -15863,7 +15844,7 @@ Oat Services Ltd	Southampton	A	0
 Oban Specsavers Limited	Oban	A	0
 Obatos Care Services Limited	Birmingham	A	0
 Obcon Solutions Ltd	Crewe	A	0
-Obelisk Legal Support Solutions Limited	Aylesbury	A	0
+Obelisk Legal Support Solutions Limited	London	A	0
 Oblige Care Services Ltd	Feltham	A	0
 OBSERVATORY NEWS SLOUGH LIMITED	Slough	A	0
 OC&C Strategy Consultants	London	A	0,4
@@ -15888,6 +15869,7 @@ Oceans Care Services Ltd	Birmingham	A	0
 Oceanus Swim Limited	London	A	0
 Oceonix Services Limited	London	A	0
 OCF SOLUTIONS LTD	Omagh	A	0
+OCG Software Ltd	Lincoln	A	0
 Ochil Tower School	Auchterarder	A	0,9
 OCHILTREE STORES LTD	Scotland	A	0
 OCHRE RIVINGTON LIMITED T/A OCHRE RIVINGTON SERVICES	London	A	0
@@ -15944,6 +15926,7 @@ Old School Barbers	London	A	0
 OLD SCHOOL HOUSE	Longwick	A	0
 Old School House Surgery	Great Bedwyn	A	0
 Old Silhillians Hockey Club, The Old Silhillians Associaton Limited	Solihull	A	0
+Old Spike Roastery CIC	London	A	0
 Old Square Dental Practice Partnership (Ravi Panesar)	Warwick	A	0
 Old Stone Ltd T/A Old Stone Vets	Alston	A	0
 Old Swan Health Centre Group Practice	Liverpool	A	0
@@ -15968,7 +15951,6 @@ Oliver & Co Solicitors Limited	Chester	A	0
 Oliver Charles Solicitor	Leicester	A	0
 Oliver Connell & Son Ltd	Perivale	A	0
 Oliver Law Security Ltd	Doncaster	A	0
-OLIVER SERVICES LTD	Willenhall	A	0
 Oliver Sweeney UK Limited	London	A	0
 Olives Healthcare Services Ltd	Welling	A	0
 Ollier Smurthwaite Architects Limited	Manchester	A	0
@@ -16051,9 +16033,10 @@ One Managed Services Ltd	Leicester	A	0
 One Minute Silence Ltd t/a Flume	Solihull	A	0
 One Mission Society	Belfast	A	1,10
 One Nine Seven Early Years Nursery	Kingston-Upon-Thames	A	0
+One Pool And Spa Wellness Manufacturing Trade Ltd	Beverley	A	0
 One School Group Limited	London	A	0
 One Scientific Ltd	Bristol	A	0
-One Search Ltd	Mayfair	A	0
+One Search Ltd	London	A	0
 One Sightsolutions LTD	Eastleigh	A	0
 One Sixty Fundraising Limited	Leeds	A	0
 ONE SOURCE ACCOUNTANCY SERVICES LTD	Glasgow	A	0
@@ -16156,7 +16139,6 @@ Optera Solutions Limited	Manchester	A	0
 Optical Metrology Services LTD	Stansted	A	0
 Optical Support Ltd	London	A	0
 OPTICAL WORLD SOUTHALL LTD	Southall	A	0
-OPTIM SYSTEM LTD	Baldock	A	0
 Optima Energy Systems Limited	Manchester	A	0,4
 Optima Health and Social Care Ltd	Denton	A	0
 Optima Law Solicitors Ltd	Slough	A	0
@@ -16342,6 +16324,7 @@ Oxford Semantic Technologies Limited	Oxford	A	0
 Oxford Sigma Limited	Oxford	A	0
 Oxford Space Systems Ltd	Harwell Oxford	A	0
 Oxford Specsavers Limited	Oxford	A	0
+Oxford Technical Solutions Limited	Bicester	A	0
 OXON SERVICES MANAGEMENT LTD	Slough	A	0
 Oxshott Village Store	Leatherhead	A	0
 Oyak Global Risk Services Limited	London	A	0
@@ -16574,7 +16557,6 @@ Passion Care Staffing Ltd	Northampton	A	0
 Passion for Support Ltd	Halifax	A	0
 PASSION SECURITY LTD	Slough	A	0
 PASSION SOLUTIONS LTD	Uxbridge	A	0
-Passion Tree Care Service Ltd	Chelmsford	A	0
 PASSION TREE CARE SERVICES LTD	Chelmsford,	A	0
 Pasta Pit Stop LTD (T/A Emilia's Crafted Pasta)	London	A	0
 Paston Surgery	North Walsham	A	0
@@ -16587,6 +16569,7 @@ Patel & Son Construction Limited	London	A	0
 Patel Sisters Beauty Ltd	London	A	0
 Patel Sons Ltd	Wolverhampton	A	0
 PATEL STANELY LOCAL	Wakefield	A	0
+Patel's General Store Ltd T/as Grange Store	Gillingham	A	0
 PATELS GROUP LTD T/A THE SWAN HOTEL	Hythe	A	0
 PATH2 STRATEGY & CO. CONSULTANCY LTD	London	A	0
 PATHFINDER CARE SERVICES LTD	Dagenham	A	0
@@ -16842,7 +16825,6 @@ Phone Surgery Leeds	Leeds	A	0
 Phone Surgery Uxbridge Ltd	London	A	0
 Phone.com (Sole Trader)	Birmingham	A	0
 PHONES STATION LIMITED	Porth	A	0
-Phos Services Ltd	Bromley	A	0
 PHOTO STORIES LTD	Wirral	A	3
 PHOTON SYSTEMS LIMITED	West Molesey	A	0
 PHP FOODS LTD T/A FAMILY SHOPPER	Wath-Upon-Dearne	A	0
@@ -16985,7 +16967,6 @@ Platform Smart	Basingstoke	A	0
 Platform Store Limited	London	A	0
 Platform Support Services Limited	London	A	0
 Platinum Accounting Services Ltd	Bognor Regis	A	0
-Platinum Care Homes (Stanwell) Ltd	Stanwell	A	0
 Platinum Care Solutions Ltd	Portchester	A	0
 PLATINUM HEALTHCARE SERVICESLTD	Bidford-On-Avon	A	0
 PLATINUM HEALTHCARE STAFFING LIMITED	Slough	A	0
@@ -17176,6 +17157,7 @@ PRANU STORES LIMITED T/A Gunnislake Stores	Cornwall	A	0
 Prasam IT Services Ltd	Tipton	A	0
 PRASATH SAMY KANNAN T/A SK SERVICE STATION - BP	Cardiff	A	0
 PRATHAM SOFTWARE LTD	Harrogate	A	0,4
+Pravas Sustainable Technologies LTD	Worcester	A	0
 Pravas Systems Limited	Reading	A	0
 PRAVEENA MAHENDRARAJAH T/A MARLBOROUGH PREMIER STORE	Isle Of Wight	A	0
 Praxis IT Services Limited T/A Praxis Digital	Welling	A	0
@@ -17186,7 +17168,6 @@ PRECIOUS CATERING AND EVENT SERVICES LIMITED	Leicester	A	0,3
 Precious Support Services Ltd	Leamington Spa	A	0
 Precise Financial Management Services UK Ltd	London	A	0
 Precisely Software Limited	Reading	A	0,4
-Precision Ortho Labs Ltd (T/AS -Precision Full Service Dental / @pfsdental	Cardiff	A	0
 Precision Processing Services Limited	Maydown	A	0
 Precision Switchgear & Controls Limited	Dungannon	A	0
 Preetraj Stores Limited TA Bargain Booze	Bristol	A	0
@@ -17297,7 +17278,6 @@ PrimaTrade Services Limited	Guildford	A	0
 PRIMCE LOGISTICS &SUPPLIES LTD	Harrow	A	0
 Prime Accountancy Services Ltd	Enfield	A	0
 prime automotive shoeburyness ltd	Southend On Sea	A	0
-Prime Care Services Limited	Cardiff	A	0
 Prime Care Services Ltd	Cardiff	A	0
 PRIME CARE SUPPORTED LTD	Staines-upon-Thames	A	0
 Prime Certification Services UK Limited	Cardiff	A	0
@@ -17546,7 +17526,6 @@ PUNJABI CUISINE TIFFAN SERVICE LTD	Wolverhampton	A	0
 Punjabi Thali & Sweets	Smethwick	A	0
 Purdome Limited (Sutton Pharmacy)	Sutton	A	0
 PURE CARE SERVICES LIMITED	West Bromwich	A	0
-Pure Care Support Limited	Wolverhampton	A	0
 Pure Catering and Services Ltd	Middlesex	A	0
 Pure Catering and Services Ltd t/a AN&	Southall	A	0
 Pure Catering Supplies Limited	Manchester	A	0
@@ -17656,7 +17635,6 @@ QUALITY CONVENIENCE STORES LTD TA 10 O.CLOCK SHOP	Glasgow	A	0
 Quality Dental : Shoreham-by-Sea ( Shoreham Oral Care Ltd )	Shoreham-by-Sea	A	0
 QUALITY FOOD AND SERVICE LIMITED	London	A	0
 Quality Health &Homecare Services Ltd	Evesham	A	0
-QUALITY HOUSING & SOCIAL CARE LIMITED	London	A	0
 QUALITY INSPECTION SERVICES INC JAP	Waltham Abbey	A	0
 Quality Life Matters Care Services Ltd	Milton Keynes	A	0
 Quality Life UK (Care Services) Ltd	Derbyshire	A	0
@@ -17729,7 +17707,6 @@ Quick Shopping	Lewisham	A	0
 QUICK SIMPLE MARKETING LTD	London	A	0
 Quick Solz Limited	Romford	A	0
 QUICK SPEED COURIER SERVICES LIMITED	Wednesbury	A	0
-QUICK STOP AUTOS LTD	Romford	A	0
 QUICK STOP NEWS AND BOOZE	Preston	A	0
 QUICK STUDY LTD	Birmingham	A	0
 Quicklink Video Distribution Services Limited	Swansea	A	0
@@ -17839,6 +17816,7 @@ R.T.A. RECOVERY AND STORAGE LTD	Glasgow	A	0
 R2 Global Recruitment Services LTD	Gateshead	A	0,4
 R2P UK SYSTEMS LTD	Crawley	A	0
 R4R Home Care Service Ltd	Watford	A	0
+RA Care Services Limited	London	B	0
 RA Retail Ltd T/A Darfield Convenience Store	Hatfield	A	0
 RA Secure Limited	Ilford	A	0
 RA UK Store Ltd	London	A	0
@@ -18012,7 +17990,6 @@ Rapid Sussex Care Company Ltd.	Hove	A	0
 Rapidsafe Solutions Ltd	Ilford	A	0
 Rapiscan Systems Ltd	Salfords	A	0,4
 Rapita systems Limited	York	A	0
-RAPS FOODS LTD T/A Sushi Maguro	London	A	0
 Rare-Breed Men Tribe (SCIO)	Armadale	A	0
 Rasa Sayang (London) Ltd	London	A	0
 RASALINGAM KAJENDIRAN T/AS RT MULTI SHOP	Blackburn	A	0
@@ -18056,7 +18033,6 @@ Raza Islamic Educational Cultural Centre Markaz-E-Ahle Sunnat	Birmingham	A	0
 RB Shops Retail Limited t/a Handy Stores	Chester le Street	A	0
 RB STORES LIMITED	Sutton-In-Ashfield	A	0
 RB TECH SOLUTIONS LTD	Tamworth	A	0
-RBA PAYROLL SERVICES LTD	Romford	A	0
 RBJ CONSTRUCTION SERVICES LTD	Southall	A	0
 RBK SOLUTION LTD	Surrey	A	0
 RBP & SONS ENTERPRISES LIMITED	London	A	0
@@ -18065,7 +18041,6 @@ RC Supply Management Limited	London	A	0
 RCCG Life Start Connections	Kent	A	0
 RCCG Living Faith, South Shields	Tyne and Wear	A	1,9,10
 RCCG OPEN HEAVENS SANCTUARY	Dagenham	A	1
-RCCG Praise Embassy, Slough.	Slough	A	1
 RCCG Saints in Light Assembly	Sunderland	A	1
 RCCG SOLID ROCK PARISH DERBY	Derby	A	1,9,10
 RCCG Stillwaters	Colchester	A	1
@@ -18111,9 +18086,11 @@ Real Software Systems, LLC	London	A	4
 REAL SOUL FOOD LIMITED TRADING AS DABBAWAL	Tyne And Wear	A	0
 Realeyes Data Services Limited	London	A	0,4
 Realisable Software Ltd	London	A	0
+Realistic Resolutions Ltd T/A Support Solutions	York	A	0
 REALITY CHECK SYSTEMS EMEA LTD	Amersham	A	0
 Really Secure Company Limited	Redditch	A	0
 Realm Fire & Security Ltd	Aberdeen	A	0
+Realm Shift Limited	London	A	0
 Realway Saver	Bootle	A	0
 Reane Ltd t/a Savages Pharmacy	Burnham on Crouch	A	0
 REBOUND DIAGNOSTIC AND THERAPEUTIC SERVICES LIMITED	Walton-On-Thames	A	0
@@ -18161,7 +18138,6 @@ Red Technology Solutions Limited	Witney	A	0
 Red UK Ribbons Limited T/A Toro's Steakhouse	Walsall	A	0
 Red Watch Security	Clevedon	A	0
 Redbeck Service Station Ltd	Dewsbury	A	0
-Redboon Consultancy Services Ltd	Milton Keynes	A	0
 Redborne Upper School and Community College	Ampthill	A	0
 Redbridge Carers Support Service	Ilford	A	0
 Redbridge Community School	Southamton	A	0
@@ -18538,6 +18514,7 @@ RJ WOODLAND SERVICES LTD	Omagh	A	0
 RJK & SONS LTD	Manchester	A	0
 RJK Security Systems Ltd	Enfield	A	0
 RK Courier Services Ltd	London	A	0
+RK Dunblane Ltd t/a Mr Singhs India Gate	Dunblane	A	0
 RK IT Services Ltd	Newcastle Upon Tyne	A	0
 RK Lake Convenience Store Ltd	Littleborough	A	0
 RK SAFETY CONSULTANTS LTD	Luton	A	0
@@ -18549,7 +18526,6 @@ RKB SECURITY LTD	Birmingham	A	0
 RKL Ventures Ltd. t/a Subway	Derbyshire	A	0
 RKM STORES LIMITED	Swindon	A	0
 RKS STORE LTD T/A BRETT & SONS - PREMIER	Swindon	A	0
-RKSOFT SOLUTIONS LTD	Slough	A	0
 RKY Foods Ltd T/A Family Shopper	Sheffield	A	0
 RL Retail Services Limited	Watford	A	0,4
 RLS Search	Ivybridge	A	0
@@ -18653,7 +18629,6 @@ Root Store Ltd T/A Root Millers Superstore	Leicester	A	0
 Rooted Health and Social Care Ltd	Bromley	A	0
 Roots Staffing Solutions Ltd	Norwich	A	0
 Roots Systems Limited	Stonehouse	A	0
-Roots Systems Ltd	Stonehouse	A	0,4
 Rootshell Security Limited	Esher	A	0
 Rope & Marine Services Ltd	London	A	0
 Rope Access Trade Solutions Ltd	South Shields	A	0
@@ -18898,11 +18873,9 @@ S & Q FRESH FISH & SEAFOOD LIMITED	London	A	0
 S & R Heating and Plumbing Limited	Leicester	A	0
 S & R Razzaq Property	Blantyre	A	0
 S & S BLISS LTD	London	A	0
-S & S CARE (UK) LTD	Flintshire,	A	0
 S & S COMMERCIAL TRADING LTD	Huddersfield	A	0
 S & S Globetrotter Limited	Royal Wootton Bassett	A	0
 S & S Green Grocers Limited T/A Holloway Meat and Grocery	Oxford	A	0
-S & S Group Ltd TA Pepes Piri Piri	Reading	A	0
 S & S HALAL BUTCHER MEAT LIMITED	London	A	0
 S & S Healthcare Limited	Sheffield	A	0
 S & S INNOVATIVE LTD T/A Payslip Accountants	Swindon	A	0
@@ -19215,6 +19188,7 @@ S20 The Boundary Limited	Sheffield	A	0
 S2K IT Solutions	Wokingham	A	0
 S2L TRADING LIMITED	Chessington	A	0
 S2P Services Limited	Reading	A	0
+S2S SECURITY LTD	Manchester	A	0
 S3 Alliance UK LTD	Derry	A	0
 S3 Dental Haywards Heath Limited	Haywards Heath, West Sussex	A	0
 S3 ENTERTAINMENTS LTD	Keighley	A	0
@@ -19222,6 +19196,7 @@ S3 Global Consultants Ltd	Harrow	A	0
 S3 ID Limited	Rotherham	A	0
 S3A GROUP LTD	Hayes	A	0
 S3M TECHNOLOGY PVT LIMITED	Dartford	A	0
+S4 Capital Services Limited	London	A	0
 S4 Care Ltd	Leicester	A	0
 S4 Labour Limited	Banbury	A	0
 S4RV LIMITED	Southampton	A	0
@@ -19308,6 +19283,7 @@ Saatchi Gallery London Limited	London	A	0
 SAATCHI YATES PARTNERS	London	A	0
 Saavi Finance Limited T/a Skircoat Green Post Office and General Store	Halifax	A	0
 SAB PRIVATE LIMITED	London	A	0
+SAB Professional FM Ltd	Ilford	A	0
 SAB Professional Security Ltd	Ilford	A	0
 SAB RANG TEXTILES LTD	London	A	0
 SAB Services (UK) Ltd	Hayes,	A	0
@@ -19451,7 +19427,7 @@ SAFARI BODYWORKS LTD	England	A	0
 SAFARI GENERAL TRADING LIMITED	London	A	0
 Safari International Trade & Consultancy Ltd	Wembley	A	0
 Safari Sunrise Limited	Basingstoke	A	0
-Safari UK Bidco Limited	Salford	A	0,4
+Safari UK Bidco Limited	London	A	0,4
 Safariland UK Limited	Liverpool	A	0
 SAFCOM LTD	Stoke on trent	A	0
 Safdar & Sons Transport Ltd	Manchester	A	0
@@ -19461,6 +19437,7 @@ Safe and Sound Homecare Limited	Ipswich	A	0
 Safe and Sound Wiltshire LLP	Bradford on Avon	A	0
 Safe At Home Care & Support	Grangemouth	A	0
 safe building Ltd	Highwycombe	A	0
+Safe Care Services Ltd	Enfield	A	0
 Safe Child Thailand	London	A	0
 Safe Cold Ltd	Harlow	A	0
 Safe construction (Midlands) ltd	Wednesbury	A	0
@@ -19534,7 +19511,6 @@ Safety Is Priority Ltd	London	A	0
 Safety Security Services London Ltd	London	A	0
 Safety Security Services Ltd	London	A	0
 SAFETY, TECHNOLOGY & LEGISLATION LIMITED	Swindon	A	0
-SafetyCulture (UK) Ltd	Manchester	A	0,4
 Safetykleen Group Services Limited	Brentford	A	0
 SAFETYNET CARE LIMITED	Oxford	A	0
 Safeway Construction (West Midlands Limited	Birmingham	A	0
@@ -19547,7 +19523,6 @@ SAFFRON (CANNINGTON) LTD	Bridgewater	A	0
 Saffron (Garforth) LTD	Leeds	A	0
 SAFFRON (SCISSETT) LTD	Huddersfield	A	0
 Saffron Apothecaries Ltd	Countesthorpe	A	0
-SAFFRON BLUES CAFE LIMITED T/A SAFFRON BLUES CAFE	Salisbury	A	0
 Saffron Brand Consultants Ltd	London	A	0
 SAFFRON BRISTOL LIMITED T/A SAFFRON	Bristol	A	0
 Saffron Health	Leicster	A	0
@@ -19624,7 +19599,6 @@ Sagardi UK Ltd	London	A	0
 SAGARSONS (UK) LIMITED	Bedford	A	0
 SAGCO HALAL MEAT LTD	Grays	A	0
 Sage Automotive Interiors Limited	Burnley	A	4
-SAGE CARE HOMES (HAZELDENE) LIMITED	Blackburn	A	0
 SAGE CARE HOMES (JANSONDEAN) LIMITED	Beckenham	A	0
 SAGE CARE HOMES (WILLOWBANK) LIMITED	Burnley	A	0
 Sage Care Ltd	Boscombe	A	0
@@ -19663,7 +19637,6 @@ Sahaj Software Solutions UK Limited	London	A	0,4
 Sahajanand Catering Limited	London	A	0
 SAHAN PRESCHOOL DAY NURSERY LIMITED	London	A	0
 Sahana Foods Limited	Romford	A	0
-Sahar Consulting PVT Ltd	Stoke-on-Trent	A	0
 Sahar Fried & Grill Chicken Ashton Ltd	Ashton Under Lyne	A	0
 SAHARA ACCOUNTANCY LTD	Birmingham	A	0
 Sahara Care Limited	Loughton	A	0
@@ -19701,7 +19674,7 @@ Sai (Wimbledon) Limited	London	A	0
 SAI 247 LIMITED	Leicester	A	0
 Sai Aayan Limited	London	A	0
 Sai Academy limited	London	A	0
-Sai Accounting and Business Consultants Limited/ T/A PTOTAX PLUS ACCOUNTANTS	Ashford	A	0
+Sai Accounting and Business Consultants Limited	Ashford	A	0
 SAI Aerospace Training Limited	Prestwick	A	0
 Sai AK Construction Limited	London	A	0
 SAI ALUPACK LTD	Milton Keynes	A	0
@@ -19920,7 +19893,6 @@ Sakurado London Patisserie Limited	London	A	0
 SAKURAI GRAPHIC SYSTEMS CORPORATIONS	London	A	4
 SAKURAYA LTD	Edinburgh	A	0
 Sakushi Limited	Chesterfield	A	0
-Sakushi Restaurant Ltd	Sheffield	A	0
 Sal Cafe Limited	London	A	0
 Sal Corp Limited	London	A	0
 SAL HOTELS LIMITED T/A Mercure London Heathrow Hotel	Hayes	A	0
@@ -20055,6 +20027,7 @@ SALTS SMOKE HOUSE LIMITED	London	A	0
 Salty Polo Ltd	Woodstock	A	11
 SALTYCO LTD	Bristol	A	0
 Saluda Medical	Harrogate	A	0
+Salunda Limited	Bicester	A	0
 Salus Care Ltd	London	A	0
 Salus Care Wales ltd	Swansea	A	0
 Salus Hotel Limited	London	A	0
@@ -20289,7 +20262,7 @@ San Hamilhill Store Limited	Snodland	A	0
 San Infosystems Ltd	Reading	A	0
 San IT Consultancy Ltd	Cambridge	A	0
 SAN JOHN LTD	Hove	A	0
-SAN JOSE CONSTRUCTION UK LTD.,	London	A	0
+SAN JOSE CONSTRUCTION UK LTD.,	Chester	A	0
 San Marco Limited	Preston	A	0
 San Pietro Restaurants Ltd	Scunthorpe	A	0
 SAN SYS LONDON LTD	Wokingham	A	0
@@ -20330,7 +20303,6 @@ SANCTUARY OF PRAISE MINISTRIES	London	A	1
 Sanctuary Personnel Ltd	Ipswich	A	0
 Sanctus London Ltd	London	A	0
 SAND Geophysics Limited	Southampton	A	0
-Sand In Your Eye LTD	Hebden Bridge	A	3
 Sand Monitoring Services Limited	Aberdeen	A	0
 Sand River Holdings Limited	London	A	0
 Sand Tech AI (UK) Ltd	London	A	0,4
@@ -20414,7 +20386,6 @@ Sandringham Estate	Norfolk	A	0
 Sandringham Real Estate Limited	Reigate	A	0
 Sandroyd School	Salisbury	A	0,9
 Sands Capital Advisors - UK LTD	London	A	0,4
-Sands Caravan & Camping Ltd	Gairloch	A	0
 Sands Care Morecambe Ltd	Morecambe	A	0
 Sands City Limited T/A KOKUM	London	A	0
 SANDS CIVIL ENGINEERING CONSULTANCY LIMITED	London	A	0
@@ -20437,6 +20408,7 @@ Sandwich and Snacks LTD	Bradford	A	0
 Sandwich Service Ltd	Southall	A	0
 Sandwich Technology School	Sandwich	A	0
 Sandwich Town Cricket Club	Sandwich	A	11
+SANDY ARTHUR COACH HIRE LIMITED	Limavady	A	0
 Sandy Baird Ltd	Kinross	A	0
 Sandy Brown Ltd	London	A	0
 Sandy Cod Fry Limited	Sunderland	A	0
@@ -20453,7 +20425,6 @@ Sandymount Construction Ltd	Royal Wootton Bassett	A	0
 Sandymount House Ltd	Rhosneigr	A	0
 SANDYS PERFECT BROWS & LASHES LTD	Doncaster	A	0
 SANE Capital Limited	London	A	0
-SANG THAI (DORKING)	Dorking	A	0
 Sang-ngak-cho-dzong	Lllandysul	A	1,10
 Sanga Retail LTD	Norwich	A	0
 SANGAM DIDSBURY LTD	Manchester	A	0
@@ -20507,7 +20478,6 @@ Sannas Limited	Carlisle	A	0
 Sanne Labs Limited	Halifax	A	0
 Sanne Trustee Company UK Limited	London	A	0,4
 SANNICO SERVICE STATION LTD	Nottinghamshire	A	0
-Sano Genetics Limited	London	A	6
 Sano Physiotherapy Ltd	Pudsey	A	0
 Sano Supplies Ltd	Watford	A	0
 SANOTIO LTD	Nottingham	A	0
@@ -20539,7 +20509,6 @@ Sant Baba UK ltd	Reading	A	0
 SANT CASTINGS LIMITED	Tipton	A	0
 Sant Couriers Limited	Poyle	A	0
 Sant Ishar Singh Charitable Trust	Wolverhampton	A	1,9,10
-SANT RESTAURANT'S LTD	Ashton Under Lyne	A	0
 Sant Sai Ltd T/A Vicarage Wines	Birmingham	A	0
 SANT TRADING UK LTD	Manchester	A	0
 Santa Care	Northwood	A	0
@@ -20650,6 +20619,7 @@ SAR MOTORS LTD	Swindon	A	0
 SAR Overseas Limited	London	A	0,4
 SAR UK Limited	Plymouth	A	0,4
 SAR UK Trading Limited	Manchester	A	0
+SAR VEN LIMITED	London	A	0
 SAR5 LTD	Harrow	A	0
 Sara Consultants Limited	Epsom	A	0
 Sara Cusine Ltd t/a Sidhu's	Perth	A	0
@@ -20664,7 +20634,6 @@ SARA'S GROUP LTD	Darwen	A	0
 Sara's Kebab House	Birmingham	A	0
 Sarab Enterprises Private Limited T/A Prince of Wales	Southall	A	0
 Sarabjeet Brother UK Ltd	London	A	0
-Saracen Care Services Ltd	Cheltenham	A	0
 Saracens Cafe Ltd	Nottingham	A	0
 SARACENS LIMITED	London	A	0,11
 Saracens Multi-Academy Trust	London	A	0
@@ -20814,7 +20783,6 @@ Satavia Ltd.	Cambridge	A	0
 SATAY HOUSE LIMITED	London	A	0
 SATCAP SURVEYS LTD	Redhill	A	0
 Satcom Direct International Limited	Farnborough	A	0,4
-Satcom Direct International Limited	Hampshire	A	0,4
 Sateba UK Limited	Ilkeston	A	0,4
 Satellite Applications Catapult	Harwell	A	0
 Satellite Mediaport Services Ltd	Rugby	A	0
@@ -20846,7 +20814,7 @@ Satin Design Ltd t/a FCI London	London	A	0
 Satis Asset Management Ltd	London	A	0
 SATKAAR LTD	Pinner	A	0
 Satkar Ltd	Peterborough	A	0
-Satkohis Empire Ltd	Morden	A	0
+Satkohis Empire Ltd	Sutton	A	0
 Satnam (UK) Ltd T/A Veer Dhara One	St Albans	A	0
 Satnam Convenience UK Limited	Ongar	A	0
 Satore Studio	London	A	0
@@ -20856,6 +20824,7 @@ Satraka Ltd	Didcot	A	0
 SATS GROUP LTD	Iver	A	0
 Satsa Ltd	Wallington	A	0
 SatSense Limited	Leeds	A	0
+Satt Caterers Limited	Ilford	A	0
 Sattar Builders Limited	Halifax	A	0
 Satti logistics Ltd	Swindon	A	0
 SATURN BUSINESS SOLUTION LTD	Slough	A	0
@@ -21225,6 +21194,7 @@ Scheidt & Bachmann UK Ltd	Chessington	A	0
 SchemeServe Limited	Chelmsford	A	0
 Schengen Visa Agents Ltd	Harrow Wealdstone	A	0
 Schenk UK Ltd	Widnes	A	0
+Schiedel Chimney Systems Limited	Washington	A	0
 Schillings International LLP	London	A	0
 SCHINDLER LIMITED	Addlestone	A	0,4
 Schindlers Uk Limited	London	A	0
@@ -21317,7 +21287,7 @@ Scientific Drilling Controls Limited	Dyce	A	0,4
 Scientific Education Support (SES) Ltd	London	A	0
 SCIENTIFIC INFRA & PRIVATE ASSETS	London	A	0
 Scientific Infra & Private Assets (Europe) Ltd	London	A	0
-Scientifica Ltd	Uckfield	A	0
+Scientifica Ltd	Maidenhead	A	0
 Sciforma UK Ltd	Leeds	A	0,4
 Scimitar Care Hotels PLC	Potters Bar	A	0
 Scindo Ltd	London	A	0
@@ -21337,7 +21307,7 @@ SCL Advisory Limited	London	A	0
 SCL Education & Training Limited	Sandhurst	A	0
 SCL FI-SERVICES LTD	Newcastle under Lyme	A	0
 SCM Group (UK) Limited	Bulwell	A	0,4
-SCN Trading Ltd	Ilford	A	0
+SCN Trading Ltd	Basildon	A	0
 Scntrum Services Limited	Stanmore,	A	0
 Scobic Ltd	London	A	0
 Scobie Llarn LTD T/A Boxer	Leeds	A	0
@@ -21484,6 +21454,7 @@ Scruffy Dog Productions	Birmingham	A	0
 Scrum Inc UK Limited	London	A	0,4
 Scrumconnect	Staines	A	0
 SCRUMLY LIMITED	London	A	0
+Scrums.com Inc.Limited	London	A	0
 SCRUTOBYTE UK LIMITED	Brentford	A	0
 SCS BUILDING AUTOMATION LTD	London	A	0,2
 SCS CARE LIMITED	Birmingham	A	0
@@ -21493,6 +21464,7 @@ Scuderia Car Parts Ltd	Egham	A	0
 SCUDERIA PRESTIGE AUTOMOBILE LTD	Surrey	A	0
 scuff wheels	Hertfordshire	A	0
 SCUFFS (UK) LIMITED	Bristol	A	0
+Scullion Bruce and Company	Aberdeen	A	0
 Sculpt and Sweat Studio LTD	Royal Victoria	A	0
 Sculpted by Aimee (UK) Ltd	London	A	0
 Sculptform LTD	Clerkenwell	A	0
@@ -21575,7 +21547,6 @@ SE18 London Ltd	London	A	0
 SE20 Dry Cleaners Ltd	Croydon	A	0
 SE25 DIY LTD	London	A	0
 SEA AIR AND LAND FORWARDING LTD	Greenford	A	0
-SEA BIRDS WOMBWELL LIMITED T/A SEA BIRDS FISH AND CHIPS	Barnsley	A	0
 Sea Containers Hotel Limited	London	A	0,4
 SEA Design Limited	London	A	0
 Sea Dragon Energy (UK) Ltd	London	A	0,4
@@ -21604,7 +21575,7 @@ Seabrook Global Logistics Limited	West Thurrock	A	0
 Seabrook House Limited	Exeter	A	0
 SEABROOK SERVICES LTD	Oxford	A	0
 Seabrooke Manor Ltd	Poole	A	0
-Seabury Securities (UK) Limited	London	A	0,4
+Seabury Securities (UK) Limited	London	A	0
 SEACHANGE FINANCIAL SERVICES LIMITED	London	A	0
 Seachill UK Limited trading as Hilton Seafood UK	Grimsby	A	0
 Seacliff Care Home	Bournemouth	A	0
@@ -21706,7 +21677,7 @@ SEATING MASTER LIMITED	London	A	0
 Seattle Software t/a Orbus Software	London	A	0
 Seaview Dental Practice	Poole	A	0
 Seaview House Care Limited	Clacton on sea	A	0
-SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	A	0
+SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	B	0
 SEAVIEW RESIDENTIAL HOME LIMITED	Sothsea	A	0
 Seaview Restaurant Ltd	Tenby	A	0
 SEB	London	A	0,4
@@ -21718,7 +21689,6 @@ SEBOTT SOLUTIONS LIMITED	London	A	0
 SEBPHARM LIMITED	Wakefield	A	0
 SEC Recruitment Limited	London	A	0
 Secaplus Limited	Basildon	A	0
-SeCareServe LTD	Shrivenham	A	0
 Secarma Ltd	Manchester	A	0
 Secaudi Limited	Birmingham	A	0
 Secchi Smith Limited	London	A	0
@@ -21769,6 +21739,7 @@ Secure FM Ltd	Bolton	A	0
 Secure Future Consultants Ltd	Uxbridge	A	0
 SECURE GUARD LONDON LTD	Waltham Abbey	A	0
 secure healthcare Limited	Wolverhampton	A	0
+SECURE HOMES MANAGEMENT LIMITED	Birmingham	A	0
 Secure Innovation Ltd	Saltash	A	0
 Secure Line Electrical Limited	Dudley	A	0
 Secure Living Limited t/a USB2U	Northampton	A	0
@@ -21789,6 +21760,7 @@ SECURE TECHNOLOGIES LTD	St Neots	A	0
 Secure Technology Solutions Limited	Gravesend	A	0
 Secure Town Limited	Birmingham	A	0
 SECURE TRADE LIMITED	Wembley	A	0
+Secure Trust Bank Public Limited Company	Solihull	A	0
 Secure-Ops Events Ltd	Stanstead Abbots	A	0
 SECURE-P K9 LTD	Dagenham	A	0
 SecureCare (UK) Limited	London	A	0
@@ -21811,7 +21783,7 @@ Securitas	Bucks	A	0
 Securitas Technology Limited	Milton Keynes	A	0
 Security 212 Limited	Coventry	A	0
 SECURITY 247 LTD	Cradley Heath	A	0
-Security Alliance Limited	Exeter	A	0
+SECURITY ALLIANCE LIMITED	Exeter	A	0
 Security and Homeworks LIMITED	Birmingham	A	0
 Security Earpiece Ltd	Ilford	A	0
 Security Exchange Ltd	Reading	A	0
@@ -22196,7 +22168,7 @@ Sequence HQ Ltd	Canterbury	A	0
 Sequence International Limited	London	A	0
 Sequent (U.K.) Limited	London	A	0
 SEQUENTIAL SERVICES LTD TA AMANS NEWTON	Newton-le-Willows	A	0
-Sequential Skin Ltd	Kings Lynn	A	0
+Sequential Skin Ltd	Cambridgeshire	A	0
 Sequentis Health LTD	London	A	0
 Sequoia Capital LLP	London	A	0
 Sequoia CH Group LTD	Barnsley	A	0
@@ -22255,7 +22227,6 @@ Serenity Care Group Ltd	London	A	0
 SERENITY CONSULTANCY (UK) LTD	Birmingham	A	0
 Serenity Dental Surgery	Burnham-on-Crouch	A	0
 SERENITY DINING LIMITED T/a Pho District	London	A	0
-Serenity Education Group	Eltham	A	0
 Serenity Homes Ltd	Newport	A	0
 Serenity In Mind Limited	Leicester	A	0
 Serenity One Ltd	Wembley	A	0
@@ -22390,7 +22361,6 @@ Sevacare (UK) Limited	Wolverhampton	A	0
 Seval Zelal Ltd	Cardiff	A	0
 Sevaline Carehomes Limited t/a Heaton House Care Home	Bolton	A	0
 SEVAmor Associates Ltd	Newark	A	0
-SEVCAN HEALTH TOURISM CONSULTANCY LTD	Liverpool	A	0
 SEVDOGG LTD	London	A	0
 Seven (Derby) Limited	Derby	A	0
 Seven (Derby) Ltd	Derby	A	0
@@ -22452,7 +22422,6 @@ Sevenoaks Visionplus Limited	Sevenoaks	A	0
 Sevenshoots Ltd t/a Muse Productions	London	A	0
 Seventeen Group Limited	Glasgow	A	0
 Seventh-day Adventist Church	Nottingham	A	1,10
-Seventy Four Healthcare Limited	Hull	A	0
 seventy7 Group	London	A	0
 seventynine lighting ltd	Cheltenham	A	0
 Severfield Commercial & Industrial (NI) Ltd	Ballinamallard	A	0
@@ -22575,6 +22544,7 @@ SGS Builders Ltd	West Drayton	A	0
 SGS Food Ltd	Barkingside	A	0
 SGS Hotels (Reading) Limited	Calcot	A	0
 SGS Hotels (UK) Limited t/a Ramada Solihull	Solihull	A	0,4
+SGS LOGISTICS LTD	Leicester	A	0
 SGS MOTORS LTD	Leeds	A	0
 SGS United Kingdom Limited	Ellesmere Port	A	0,4
 SGTB INVESTMENT LTD	Southall	A	0
@@ -22666,6 +22636,7 @@ Shagoon Jewellery	Southall	A	0
 Shagor Pata Ltd	Kent	A	0
 SHAGUN BOUTIQUE LIMITED	Birmingham	A	0
 SHAGUN BY SHAZAYN LIMITED	Birmingham	A	0
+Shagun Holdings Ltd	Tunbridge Wells	A	0
 Shah & Co (Accountants) Ltd	Coventry	A	0
 SHAH & CO TAILORS LIMITED	Birmingham	A	0
 SHAH 113 (N.I.) LIMITED T/a Bangla Indian Restaurant	Bangor	A	0
@@ -22735,12 +22706,14 @@ Shahran Group Ltd	West Drayton	A	0
 Shahriar Solicitors Limited	Southend on Sea	A	0
 SHAHS DALSTON LIMITED	London	A	0
 SHAHS HALAL FOOD LTD T/A SHAHS HALAL FOOD	London	A	0
+Shahs Logistics Ltd	Bolton	A	0
 Shahs Treats Ltd	Nottingham	A	0
 SHAHSUB LIMITED	Portsmouth	A	0
 Shahz and K Limited T/A Pepe's Piri Piri	London	A	0
 Shahz Cars Ltd	Leighton Buzzard	A	0
 SHAHZAD ASAN LTD T/A SUBWAY	London	A	0
 SHAHZAD HALAL BUTCHER LTD	Ilford	A	0
+Shahzad Halal Butchers	Wembley	A	0
 Shahzad Halal Meat	Essex	A	0
 Shahzad Munawar T/A Peterborough Car Ride	Peterborough	A	0
 Shahzadi Services Limited	London	A	0
@@ -22794,6 +22767,7 @@ SHALLY'S (NOTTINGHAM) LIMITED	Nottingham	A	0
 Shalom Community Support Services Ltd	Essex	A	0
 SHALOM HEALTH RECRUITMENT LTD	Dagenham East	A	0
 Shalom Homecare Ltd	Leicester	A	0
+Shalom Homes Ltd	London	A	0
 SHALOM HOT BAGELS LIMITED	Ilford	A	0
 Shalom Media UK Ltd	Sheffield	A	9
 Shalom Tapers Ltd	Wolverhamton	A	0
@@ -22863,7 +22837,7 @@ Shanghai Ye Limited	Birmingham	A	0
 SHANGRI LA CHINESE RESTAURANT LTD	Nottinghamshire	A	0
 Shangri-La Care Services Limited	Hampshire	A	0
 Shangri-La Hotels Pte Limited	London	A	0,4
-Shanishah Limited	Bury	A	0
+SHANISHAH LIMITED	Bury	A	0
 Shanjroesh Limited	London	A	0
 Shankar Tech Ltd	Aberdeen	A	0
 SHANKH LTD	London	A	0
@@ -23028,7 +23002,6 @@ SHAWKIN OMNICORP LTD	London	A	0
 Shawn Packaging Limited	Aylesbury	A	0
 Shawpoint Limited	London	A	0
 SHAWS ( HUDDERSFIELD ) LTD	Huddersfield	A	0
-Shaws Cars Ltd	Shefford	A	0
 SHAWS SINCE1897 LIMITED	Blackburn	A	0,4
 Shawsholm Farming Partners Limited	Dumfries	A	0
 Shawston International	Denton	A	0
@@ -23729,7 +23702,6 @@ Shreeji Associates Limited T/A Best One	Greenford	A	0
 SHREEJI BEAUTY LTD	London	A	0
 Shreeji Bolton Ltd	Coventry	A	0
 SHREEJI CLEANING AND COOKING SERVICES LIMITED	Harrow	A	0
-Shreeji Consultancy Ltd	Stockport	A	0
 Shreeji Convenience Store	N13 4Sb	A	0
 Shreeji Enterprises (UK) Limited	Burnham on Sea	A	0
 SHREEJI FAST FOOD LIMITED	London	A	0
@@ -24000,6 +23972,7 @@ Siemens Mobility Limited	London	A	0,4
 Siennico ventures	Stone	A	0
 SIENT MAYA DRYLINING LTD	Nuneaton	A	0
 SIERA CONSULTANCY LIMITED	Ilford	A	0
+Sierra CP Engineering Ltd	Worcester	A	0
 Sierra Highlands Limited	Edinburgh	A	0
 SIERRA LEONE HIGH COMMISSION	London	A	5
 Sierra Nevada Corporation Mission Systems UK Ltd	St Athan	A	0,4
@@ -24302,11 +24275,12 @@ Sim Caterers Ltd T/A RARA Dining	Ruislip	A	0
 SIM DISTRIBUTORS LTD	Hounslow	A	0
 Sim Estate Ltd	Kent	A	0
 SIM INTERNATIONAL (UK)	Histon	A	1
-Sim Trava (North West) Limited	Altrincham	A	0
+Sim Trava (North West) Limited	Hale	A	0
 Simarco International Limited	Witham	A	0
 Simarjitltd Ltd	Edinburgh	A	0
 Simba Courier Logistics Ltd	Livingston	A	0
 Simba Group Limited	Manchester	A	0
+Simba Management Ltd	Glasgow	A	0
 Simba Sash Ltd	Coventry	A	0
 Simba Sleep Limited	Bristol	A	0
 SIMBAZ GROUP UK LTD	London	A	0
@@ -24401,7 +24375,6 @@ Simplified Staffing Limited	Mitcham	A	0
 Simplify Synergy Limited	London	A	0
 Simplisys Limited	Portishead	A	0
 Simplor Ltd	Nottingham	A	0
-Simply Asia Romford Ltd	London	A	0
 Simply Asset Finance Operations Limited	London	A	0
 SIMPLY AUTHENTIC LTD THE MOGHUL	Sidcup	A	0
 SIMPLY BARGAINS LTD t/a Bargain World	Cheadle Hulme	A	0
@@ -24454,6 +24427,7 @@ SIMPSON AND WEBB LIMITED	East Yorkshire	A	0
 Simpson Associates Information Services Limited	York	A	0
 Simpson Carpenter Ltd	Wimbledon	A	0
 Simpson Coulson Ltd	Billingham	A	0
+SIMPSON DEVELOPMENTS LTD	Coleraine	A	0
 Simpson Farms Limited	Newton Stewart	A	0
 Simpson Judge Ltd	Preston	A	0
 Simpson Oils Ltd	Wick	A	0
@@ -24683,7 +24657,7 @@ Sisecam UK PLC	London	A	0
 SISHIRE EDUCATION CONSULTANCY LTD	London	A	0
 SISHU LIMITED	London	A	0,3
 SISI (UK) LTD	Isleworth	A	0
-SISL INFOTECH UK LTD	Watford	A	0,4,7
+SISL INFOTECH UK LTD	Uxbridge	A	0,4,7
 Sisley UK Limited	London	A	0
 Sismek ltd	Manchester	A	0
 Sismep Ltd	Greenford	A	0
@@ -24782,7 +24756,6 @@ Six & Flow Ltd	Manchester	A	6
 Six Cheers Ltd trading as The Bedford	London	A	0
 SIX COMMERCIAL CLEANING LIMITED	Middlesbrough	A	0
 Six Continents Limited	Windsor	A	0
-SIX DEGREES HOLDINGS LIMITED	London	A	0,4
 Six Degrees Labs	Farnham	A	0
 Six Degrees Technology Group Limited	London	A	0
 SIX Financial Information UK Ltd	London	A	0,4,7
@@ -24882,7 +24855,7 @@ SK GENERAL SERVICES LTD	Liverpool	A	0
 SK Gill Construction Ltd	Slough	A	0
 SK GROUP COURIERS LTD	Reading	A	0
 SK HALAL FOOD LIMITED	High Wycombe	A	0
-SK HYNIX UK LIMITED	Weybridge	A	4
+SK HYNIX UK LIMITED	Staines-Upon-Thames	A	4
 SK INFOSYSTEMS LTD	Romford	A	0
 SK IT SOLUTIONS LTD	London	A	0
 SK Joinery Contracts Ltd	Swatragh	A	0
@@ -24922,7 +24895,6 @@ Skanda Kutty Ltd TA Glebe Food And Wine	Uxbridge	A	0
 Skanda News Limited	Leicester	A	0
 Skanda Viva Limited	Northwich	A	0
 Skandavel Webtech Private Limited	London	A	0
-SkandiHus Ltd	London	A	0
 Skandl Co. Limited T/A Skandl	London	A	0
 Skanska UK Plc	Watford	A	0,4
 Skara Holdings Limited	Aberdeen	A	0
@@ -25073,7 +25045,6 @@ SKV CONSULTANTS LTD	Cambridge	A	0
 SKWD Asia Limited	London	A	0
 Skwiot Auto Services Ltd.	Kendal	A	0
 Sky Blue Medical Group	Coventry	A	0
-Sky British Enterprises Ltd	London	A	0
 SKY CARE NORTH WALES LTD T/A Bron Haul Care Home	Rhyl	A	0
 Sky Cluster Limited	Ruislip	A	0
 SKY DIRECT TRAVEL LIMITED	Bolton	A	0
@@ -25248,6 +25219,7 @@ SLEAPCROSS HOUSE LTD	St Albans	A	0
 SLED HEALTHCARE LTD	Chelmsford	A	0
 SLEEC Ltd	Hockley Hill,	A	0
 SLEEK ACCOUNTING LIMITED	Leeds	A	0
+SLEEK AUTOMOTIVE LTD	Walkden	A	0
 Sleek Car Sales Ltd	Bolton	A	0
 Sleek Events Ltd	Wimbledon	A	0
 Sleek Immigration Services Ltd	London	A	0
@@ -25299,6 +25271,7 @@ SLK MANCHESTER LIMITED	Salford	A	0
 SLM AGENCY LTD	Lytham St Annes	A	0
 SLM2020 LTD	London	A	0
 Sloan Medical Centre	Sheffield	A	0
+SLOAN SQUARED LTD	Tonbridge	A	0
 Sloan Water Technology Limited	Southampton	A	0
 Sloane (Services) Ltd	London	A	0
 Sloane and Cadogan Land Management Limited	London	A	0
@@ -25436,6 +25409,7 @@ Smart Cherry Mobiles Ltd	Nuneaton	A	0
 Smart Choice Autos Limited	Luton	A	0
 Smart Choice Healthcare Services Ltd	Leighton Buzzard	A	0
 Smart Choices	Huyton	A	0
+Smart Citizen Charitable Foundation	Birmingham	A	0,9
 Smart City Consultancy Ltd	Newport Pagnell	A	0
 SMART CITY MK CIC	Woburn Sands	A	0
 SMART CLEANING GROUP LIMITED	York	A	0
@@ -25452,6 +25426,7 @@ Smart Education Wales	Bridgend	A	0
 SMART EDUCATORS LTD	London	A	0
 Smart Electronics LTD	Wantage	A	0
 Smart Energie Ltd	Greenford	A	0
+Smart Energy Services Ltd	Warwick	A	0
 Smart ENG LTD	London	A	0
 SMART ETECH LTD	Bolton	A	0
 SMART EVENT MANAGEMENT1 LTD T/A SMART EVENT MANAGEMENT	Southall	A	0,3
@@ -25472,7 +25447,7 @@ SMART HAIR INTL LIMITED	Chadwelll St Mary,	A	0
 SMART HEALTHCARE & DIAGNOSTICS LTD	Keighley	A	0
 Smart Heating Maintenance Limited	London	A	0
 Smart Home Design and Construction Ltd	London	A	0
-Smart Home Visits Ltd	Rotherham	A	0
+Smart Home Visits Ltd	Harrogate	A	0
 SMART HOST GROUP LTD	London	A	0
 Smart Information Technologies Ltd	Kirkham	A	0
 Smart Insider Limited	London	A	0
@@ -25560,6 +25535,7 @@ Smart Witness EMEA Limited	Newtownabbey	A	0
 Smart Women CIC	Birmingham	A	0,9
 Smart Wooden Stairs Ltd	Hayes	A	0
 Smart Working Solutions Limited	London	A	0
+SMART WORKS PRIVATE LIMITED	London	A	0
 Smart-Cover Direct Limited	Watford, Croxley	A	0
 smart-medic ltd	Taplow	A	0
 Smart-Sure Ltd	Market Harborough	A	0
@@ -25730,7 +25706,7 @@ Smile Hub	London	A	0
 Smile Identity UK, Limited	London	A	0,4
 Smile Implant Centre Ltd	London	A	0
 SMILE IN TURKEY LTD	Twickenham	A	0
-Smile IT Solutions Limited	London	A	0
+Smile IT Solutions Limited	Borehamwood	A	0
 Smile Link Dental Limited	Ellesmere Port	A	0
 smile manchester ltd	Manchester	A	0
 Smile Matters	London	A	0
@@ -26148,6 +26124,7 @@ SOFT TARGET LIMITED	London	A	3
 Soft Touch Care Services Ltd	Birmingham	A	0
 SoftBank Group Capital Limited	London	A	0,4
 Softbank Robotics UK Limited	London	A	0
+Softcat plc	Marlow	A	0
 Softech Rail Limited	Albourne	A	0,4
 SOFTFIX LIMITED	Manchester	A	0
 Softgenie Ltd	Carshalton	A	0
@@ -26221,6 +26198,7 @@ Sojitz Global Finance plc	London	A	0,4,7
 Sojo Services Ltd	London	A	0
 SOJU KITCHEN LTD	Wembley	A	0
 SOK Group Ltd	Milton Keynes	A	0
+SOK UK Limited	Okehampton	A	0
 SOK: Shetland's Organisation for Knitters	Scousburgh	A	0
 SOKA LONDON LIMITED	London	A	0
 Sokhi & Associates	Ilford	A	0
@@ -26256,7 +26234,7 @@ SOLAR WARRIOR LTD	Berkshire	A	0
 SOLAR WATER PLC	London	A	0
 SOLAR4GOOD UK LTD	Middlesex	A	0
 SolarEdge Technologies (UK) Ltd	Eaton Socon	A	0
-Solarig UK Limited	London	A	0,4
+Solarig Development UK Ltd	London	A	0,4
 Solaris Biolabs Ltd	Norwich	A	0
 SOLARIS SYSTEMS SOLUTIONS LTD	London	A	0
 Solarise Technology Ltd	Ilford	A	0
@@ -26347,6 +26325,7 @@ Solmaz Limited	London	A	0
 Solmedia Limited	Shrewsbury	A	0
 Solmek Ltd	Stockton	A	0
 Solo Agency Ltd	London	A	0,3
+Solo Home Energy ltd	Birmingham	A	0
 Solo Retailing Limited	Cookstown	A	0
 SOLO SHOT IT LTD	Salford	A	0
 Solo Sprayers Ltd	Shoeburyness	A	0,4
@@ -26399,6 +26378,7 @@ Solve Housing Limited	Smethwick	A	0
 Solve Intelligence Limited	London	A	0
 Solve Money Ltd	Bath	A	0
 Solve System Solutions Limited	Colchester	A	0
+SOLVEAI UK LTD	London	A	0
 SOLVEIDEA LTD	London	A	0
 Solvency2Actuarial Ltd	Cardiff	A	0
 SOLVENT GLOBAL LTD	London	A	0
@@ -26478,7 +26458,6 @@ Sonatype UK Limited	London	A	0,4
 Sonaura Limited	London	A	0
 Sonder & Clay Legal Limited	Harrogate	A	0
 Sonder UK Operations Ltd	London	A	0
-Sonderwell Bidco Limited	Wokingham	A	0
 Sondhi Investments Ltd	Birmingham	A	0
 Sonero Tynemouth Limited T/A GULSHAN	Tyne and Wear	A	0
 Sonesta Nursing Home	London	A	0
@@ -26509,7 +26488,6 @@ Sonic Platinum Limited	Uttoxeter	A	0
 Sonic Silver Limited	Burton On Trent	A	0
 Sonic Speed Ltd	Cardiff	A	0
 Sonic UK Transport LTD	Birmingham	A	0
-Sonichem Ltd	Leicester	A	0
 SonicWall (UK) Limited	Basingstoke	A	0
 Sonik Pocket LTD	Glasgow	A	0
 Soniku Limited t/a Shumailas London	Ilford	A	0
@@ -26586,7 +26564,7 @@ Sophie's Soho Limited	London	A	0
 Sophisa Ltd T/A Wallace White Accountants	Glasgow	A	0
 Sophoi Limited	Haywards Heath	A	0
 SOPHOS LIMITED	Abingdon	A	0,4
-Sophrena Limited	{Potters Bar	A	0
+Sophrena Limited	London	A	0
 Sopra Steria Limited	Newcastle Upon Tyne	A	0,4
 SOPRANOS PIZZA NE LTD T/A Sopranos Pizza	Middlesbrough	A	0
 Sopro Group Limited	Poole	A	0
@@ -26617,7 +26595,6 @@ Sort Legal Limited	Derby	A	0
 Sort Project Management Limited	London	A	0
 Sort Solution Ltd	Luton	A	0
 Sorted Healthcare Ltd.	Fleet	A	0
-Sortera Bio Limited	Cambridge	A	0
 Sortida Limited	Manchester,	A	0
 SORTIE LIMITED	London	A	0
 SORTLIST LTD	Oxford	A	0
@@ -26647,13 +26624,14 @@ SOULECARE AND HELP LTD	Essex	A	0
 Soulfood Spices Limited t/a The Ampleforth Arms	Oxford	A	0
 Soulfresh UK LIMITED	London	A	0
 SOUMI & SOBI LTD t/as Holmsdale Mini Market (Company No. 10613490)	Cardiff	A	0
-Sound and Music	Huddersfield	A	3
+Sound and Music	London	A	3
 SOUND CITY (LIVERPOOL) LIMITED	Liverpool	A	0
 Sound Credit TV Limited	Dartford	A	0
 Sound Diplomacy Limited	London	A	0
 Sound Point Capital Management UK LLP	London	A	0,4
 Sound Roots	Littleborough	A	0,3,9
 Sound UK Arts	Bristol	A	3
+Sound Wave Imaging & Diagnostic Imaging	South Littleton	A	0
 Soundhush Limited	High Wycombe	A	0
 SOUNDLY ELECTRICS (UK) CO. LTD	Wolverhampton	A	0,2
 Soundmouse Ltd	London	A	0
@@ -26668,7 +26646,7 @@ Source Bioscience (Storage) Limited (Trading as Astoriom)	Rochdale	A	0
 Source Code Control Limited	Reading	A	0
 Source Corporation Ltd	London	A	0
 Source EV UK Limited	London	A	0
-Source Group International Limited	Addlestone	A	0,4
+Source Group International Limited	London	A	0,4
 Source Information Services Limited	London	A	0
 SourceBio International Limited	Nottingham	A	0
 Sourcechange Limited	London	A	0
@@ -26725,6 +26703,7 @@ South East Focus Care ltd	Southampton	A	0
 SOUTH EAST FOODS LTD	Bordon	A	0
 South East London Catholic Academy Trust	Croydon	A	0
 South East London Mind	Orpington	A	0
+SOUTH EAST PHARMA LIMITED	Orpington	A	0
 South East Surrey Schools Education Trust	Dorking	A	0
 South East Water Limited	Snodland	A	0
 South Eastern Health and Social Care Trust	Lisburn	A	0
@@ -26790,6 +26769,7 @@ South Tyneside and Sunderland NHS Foundation Trust	Sunderland	A	0
 South Tyneside Council	South Shields	A	0
 SOUTH UK FOODS LTD	Bournemouth	A	0
 South Wales Education Centre Limited	Cardiff	A	0
+South Wales Electrical Training Ltd	Port Talbot	A	0
 South Wales Industrial Equipment Limited	Port Talbot	A	0
 South Wales Industrial Valves Services Limited	Swansea	A	0
 South Warwickshire General Hospitals NHS Trust	Warwick	A	0
@@ -26979,7 +26959,6 @@ Sovereign Fire & Security Ltd	Bristol	A	0
 Sovereign Health Partnership	Fareham	A	0
 Sovereign Life Group Limited	Leeds	A	0
 Sovereign Links Limited	London	A	0
-Sovereign Pension Services (UK) Ltd	Wirral	A	0,4
 Sovereign Safe Deposit Centres (Harrow) Ltd	Harrow	A	0
 Sovereign Secure Ltd	Accrington	A	0
 Sovereign Strategy Ltd	London	A	0
@@ -26988,7 +26967,6 @@ Sovos Compliance Limited	Farnborough, Hants	A	0,4
 Sovran Global Ltd	Isleworth	A	0
 SOVRIN PLASTICS LIMITED	Slough	A	0
 Sovrn UK Limited	London	A	0,4
-SovTech UK Ltd	London	A	0
 Sow Kitchen Ltd	West Bromwich	A	0
 SOWMYAA LTD	Ayrshire	A	0
 Sowvital Ltd	London	A	0
@@ -27199,6 +27177,7 @@ Special Care Services Ltd	Derby	A	0
 Special London Limited	London	A	0
 Special Melted Products Limited	Sheffield	A	0,4
 Special Needs Care Limited	Chester	A	0
+Special People Partnership Limited	London	A	0
 Special People Partnership Ltd	London	A	0
 Special Project Resources Limited	Stockport	A	0
 Special Projects and Services Limited	Hereford	A	0
@@ -27221,6 +27200,7 @@ Specialist Ceramics Limited	London	A	0
 SPECIALIST CORNER LTD	Leeds	A	0
 SPECIALIST DENTAL SERVICES LIMITED	London	A	0
 Specialist Engineering Services Ltd	Doncaster	A	0
+Specialist Guarding Services Ltd	Glasgow	A	0
 Specialist Health Solutions Limited	Peterborough	A	0
 SPECIALIST INSIGHT LIMITED	Surrey	A	0
 Specialist Joinery Fittings	Maghera	A	0
@@ -27338,7 +27318,7 @@ SPEEDY BOT LIMITED	Leicester	A	0
 SPEEDY CARE EXPRESS LTD	Birmingham	A	0
 SPEEDY DESIGN & BUILD LIMITED	Ilford	A	0
 Speedy Freight t/a Puro ventures Ltd	Knutsford	A	0
-SPEEDY HAULAGE LTD	Hayes	A	0
+SPEEDY HAULAGE LTD	Southal	A	0
 Speedy Hire PLC	Newton Le Willows	A	0
 Speedy Iron Limited	High Wycombe	A	0
 SPEEDY JOBS LTD	England	A	0
@@ -27429,7 +27409,6 @@ Spice Business Ltd T/A Radhuni Indian Takeaway	Kent	A	0
 Spice Canvas Ltd	Bristol	A	0
 SPICE CATERING (DARWEN) LTD TA Akash Indian Brasserie	Darwen	A	0
 Spice City Ltd	London	A	0
-Spice Colliery Ltd	Boldon Colliery	A	0
 Spice Cottage	Bathgate	A	0
 Spice Cube Restaurant Limited	Loughborough	A	0
 Spice Culture Ltd	Harrogate	A	0
@@ -27500,7 +27479,6 @@ Spice Society	Buckinghamshire, Old Town	A	0
 SPICE SPOON LTD	Hayes	A	0
 Spice Sunderland Ltd	Sunderland	A	0
 Spice Supermarket Limited	Edinburgh	A	0
-Spice Tavern	Dorking	A	0
 Spice Up Grill Ltd T/A Spice Up Grill	Newcastle upon Tyne	A	0
 Spice Valley Bar & Restaurant Ltd	Horwich	A	0
 SPICE XPRESS LTD	Spalding	A	0
@@ -27667,7 +27645,7 @@ Sponsorworks Ltd	London	A	0
 Spoon Cereals UK Ltd	Barnsley	A	0
 Spooner Industries Limited	Ilkley	A	0
 Spooner Vicars Bakery Systems	Golborne	A	0
-Spoormaker and Partners UK Ltd	Maidenhead	A	0
+Spoormaker and Partners UK Ltd	London	A	0
 Spoortech Ltd	Purfleet	A	0
 SPOORTHI TECHNO SOLUTIONS LTD	Nottingham	A	0
 SPORADIC GROUP LIMITED	London	A	0
@@ -27704,6 +27682,7 @@ Sports Cars (England) Acquisitions Limited	Malvern	A	0
 Sports Dispute Resolution Panel Ltd (t/a Sport Resolutions (UK))	London	A	0
 SPORTS EDUCATION ACADEMY LTD	London	A	0
 Sports Entertainment Group (UK) Limited	London	A	0,4
+Sports Fan Outreach International	Birmingham	A	1
 Sports For Champions UK CIC	Wirral	A	0
 Sports Heroes Limited t/a Education 1st	Bristol	A	0
 Sports Information Services	Salford	A	0
@@ -27792,6 +27771,7 @@ Springcroft Homes Ltd	Manchester	A	0
 Springdene Nursing & Care Homes Ltd	Enfield	A	0
 Springer Nature Limited	London	A	0,4
 Springer Verlag London Limited	London	A	0,4
+SPRINGFALL UK LTD	Leeds	A	0
 SPRINGFIELD CAR SPARES LTD	Birmingham	A	0
 Springfield Care Centre	Ilford	A	0
 Springfield Care Home	Chorley	A	0
@@ -27804,6 +27784,7 @@ Springfield Home Care Services Limited	Leeds	A	0
 Springfield Manor UK Limited T/A Springfield Manor Nursing Home	Guildford	A	0
 Springfield Medical Practice	Glasgow	A	0
 Springfield Properties (Scotland) LTD	Edinburgh	A	0
+Springfield Properties Plc	Elgin	A	0
 Springfield Supplies & Projects Ltd	Bristol	A	0
 Springfield Surbiton Limited t/a Ritechem Pharmacy	Surbiton	A	0
 Springfield Surgery	Birmingham	A	0
@@ -27982,7 +27963,7 @@ SRC TAKEAWAY LTD T/A COAL KITCHEN	Fort William	A	0
 SRC TRADING LIMITED t/a Costcutter	Brentford	A	0
 SRD Engineering Ltd	Bicester	A	0
 SRDS Tax Limited	London	A	0
-SRE Consultancy Ltd	Slough	A	0
+SRE Consultancy Ltd	Harrow	A	0
 SRE London Limited	London	A	0
 SRE Ltd	Guildford	A	0
 SRE M NEWS AND WINE	Liverpool	A	0
@@ -28170,7 +28151,6 @@ SS Beverly Ltd (T/A Sonali Spice)	Beverly	A	0
 SS BUILDING CONSTRUCTION LTD	Grays	A	0
 SS BUSINESS GROUP LTD	Bedford	A	0
 SS Camden Ltd	London	A	0
-SS Care Limited	Cannock	A	0
 SS Care Ltd T/A Kingsley Cottage	Hednesford	A	0
 SS Catering Group Ltd	Luton	A	0
 SS CATFORD LIMITED	London	A	0
@@ -28344,7 +28324,6 @@ St Anns Healthcare Ltd	Milnthorpe	A	0
 ST ANTONYS LTD	Mitcham	A	0
 St Augustine's Abbey	Guildford	A	10
 St Augustine's Priory School	Ealing	A	0
-ST AUSTELL BREWERY COMPANY LIMITED	St.Austell	A	0
 St Austell Cricket Club	St Austell	A	11
 St Austell Healthcare Group	St Austell	A	0
 St Barnabas Church	Cambridge	A	1
@@ -28428,6 +28407,7 @@ ST FOOD AND WINE LTD	West Glamorgan	A	0
 ST FOOD AND WINE VINCENT LTD	London	A	0
 St Francis and St Clare Catholic MAC	Wolverhampton	A	0
 St Francis Care Home	Glasgow	A	0
+St Francis Of Assisi Catholic Academy Trust	Hertfordshire	A	0
 St Francis Xavier Foreign Mission Society	Coatbridge	A	1,9,10
 St Gabriel the Archangel CMAT	Dudley	A	0
 ST GEORGE CAPITAL MANAGEMENT LIMITED	London	A	0
@@ -28463,7 +28443,7 @@ St Ignatius College	Enfield	A	0
 St Ives Lodge Care LTD	Chingford	A	0
 St Ives Specsavers Limited	St. Ives	A	0
 St James and Emmanuel	Manchester	A	9
-St James Church Clerkenwell	London	A	1
+St James Church Clerkenwell	London	A	1,10
 St James Court Hotel Ltd	London	A	0,4
 St James Dental	Gloucester	A	0
 St James Exchange Hub Ltd	Nechells	A	0
@@ -28588,6 +28568,7 @@ ST MICHAEL'S ABBEY CHARITABLE TRUST	Farnborough	A	1,10
 St Michael's Manor Hotel	St Albans	A	0
 St Michaels Care Homes	Eastbourne	A	0
 St Michaels Church	London	A	0
+St Michaels Falmouth	Falmouth	A	0
 St Michaels Homes Ltd	Brentwood	A	0
 St Michaels News	Halton	A	0
 ST MICHAELS SERVICE STATION LTD	London	A	0
@@ -28606,7 +28587,6 @@ St Olave's and St Saviour's Schools Foundation CIO	Orpington	A	0
 St Olave's Prep School	London	A	0
 ST OLAVES LIMITED	London	A	0
 St Oswald's Hospice	Newcastle upon Tyne	A	0
-St Oswalds Care Home	Warrington	A	0
 St Pancras Clinical Research Ltd	London	A	0
 St Pancras Hotel Grp Ltd	London	A	0
 St Pancras Hotel Services Ltd	London	A	0
@@ -28664,7 +28644,6 @@ St Vincent de Paul Society (England & Wales)	London	A	0
 ST VINCENT'S CARE LTD T/A ST VINCENT'S CARE HOME	East Sussex	A	0
 St Vincent's Catholic Primary School	London	A	0
 St Vincent's Hospice	Renfrewshire	A	0
-St Werburgh's Derby Ltd	Derby	A	0,10
 St Werburghs Food & Wine	Bristol	A	0
 St Wilfrid's Hospice	Eastbourne	A	0
 St Wulfstan Surgery	Southam	A	0
@@ -28762,7 +28741,7 @@ StableLogic Ltd	London	A	0
 Stablepharma Limited	Bath	A	0
 Stace LLP	Epping	A	0
 Stack 'M High Limited	Weyhill	A	0
-STACK Infrastructure EMEA Limited	London	A	0,4
+STACK Infrastructure Management EMEA Limited	London	A	0,4
 Stack Overflow Ltd	London	A	0,4
 STACK SPORTS UK LIMITED	Manchester	A	4
 StackAdapt UK Limited	London	A	0,4
@@ -28895,7 +28874,6 @@ Stanhope Gate Architecture Ltd	London	A	0
 STANHOPE SUPERMARKET LTD	Bishop Auckland	A	0
 Stanhope-Seta Limited	Chertsey	A	0
 Stanley and Stella UK Branch	Cheltenham	A	0
-Stanley Capital Partners LLP	London	A	0
 Stanley Consultants, Inc	Suton	A	0,4
 Stanley David and Associates Limited	Milton Keynes	A	0
 Stanley Dock Hotel Limited	Liverpool	A	0
@@ -28931,6 +28909,7 @@ Stanton Williams Limited	London	A	0
 Stantonbury School	Milton Keynes	A	0
 Stanway Green Lodge LLP	Colchester	A	0
 Stanwell Road Surgery	Ashford	A	0
+STAPE ONLINE LTD	Richmond	A	0
 STAPLE BAR LTD TA Ble???? Steakhouse	Staplehurst	A	0
 Stapleford View Limited	Nottingham	A	0
 Staplehurst Pharma Ltd	Staplehurst	A	0
@@ -29111,6 +29090,7 @@ Starrag UK Limited	Birmingham	A	0,4
 StarRez Ltd	London	A	0
 Starry Asian Market (UK) Ltd	Colchester	A	0
 Starry Care UK Limited	Milton Keynes	A	0
+STARRY HOSPITALITY LIMITED	London	A	0
 Stars Accountants Limited	Romford	A	0
 Stars Day Nurseries Ltd	Peterborough	A	0
 STARS EDUCATION & TRAINING LTD	Bilston	A	0
@@ -29170,7 +29150,6 @@ STATICUS UAB	London	A	0,4
 Station Cars Oxted Limited	Oxted	A	0
 STATION CONVENIENCE STORE LIMITED	Southend On Sea	A	0
 Station Drive Surgery	Ludlow	A	0
-station hotel newcastle ltd	Newcastle upon tyne	A	0
 Station House Surgery	Kendal	A	0
 STATION KIOSK (SK) LTD	Ilford	A	0
 Station News	Chester	A	0
@@ -29180,6 +29159,7 @@ STATION PHARMACY LTD	Maghull	A	0
 Station Plumbing and Hardware Ltd	Birmingham	A	0
 STATION ROAD CONVENIENCE SUPERMARKET LIMITED	Redcar	A	0
 STATION ROAD MINI MARKET	Doncaster	A	0
+Station Road Pharmacy Limited	Crayford	A	0
 Station Road Surgery	West Wickham	A	0
 Station Self Storage Ltd	London	A	0
 Station Store	Southgate	A	0
@@ -29294,6 +29274,7 @@ Stella Enterprises Limited	London	A	0
 Stella House Care Home	Pontefract	A	0
 Stella McCartney Limited	London	A	0,4
 Stella's Voice	Peterhead	A	9,10
+Stellanor Datacenters UK Limited	London	A	0
 Stellantis &You UK Limited	Coventry	A	0
 Stellantis Financial Services UK Limited	Redhill	A	0
 Stellantis UK Limited	Coventry	A	0,4
@@ -29328,6 +29309,7 @@ Stemcell Technologies UK Limited	Cambridge	A	0,4
 Stemcor Limited	London	A	0,4
 Stemette Futures	London	A	0,9
 STEMLIFE INTERNATIONAL LTD	Coventry	A	0
+Stemnovate Limited	Cambridge	A	0
 STEMRAN LIMITED	Paisley	A	0
 Stena Drilling LTD	Aberdeen	A	0,4
 Stena Line Limited	London	A	0
@@ -29423,7 +29405,6 @@ Sterling Currency Exchange Limited	Hemel Hempstead	A	0
 STERLING DIGITECH LTD	Harlow	A	0
 Sterling Driving School Ltd	London	A	0
 STERLING ENTERPRISES LIMITED	London	A	0
-STERLING ESSENCE CARE LTD	Benfleet	A	0
 Sterling Estates Management Limited	Stanmore	A	0
 Sterling IP Ltd	Welwyn Garden City	A	0
 STERLING KITCHEN AND BEDROOM LTD	Hounslow	A	0
@@ -29581,7 +29562,6 @@ Stockport County Football Club	Stockport	A	0,11
 Stockport Implant Centre	Stockport	A	0
 Stockport Medical Group	Stockport	A	0
 Stockport NHS Foundation Trust	Stockport	A	0,12
-Stockport Ventures Pizza Ltd t/a Papa John's Pizza	Manchester Denton	A	0
 STOCKS HALL CARE HOMES LIMITED	Skelmersdale	A	0
 Stocks Sewing Machines Limited	Leeds	A	0
 Stockton Bakery Limited	Stockton-on-Tees	A	0
@@ -29633,7 +29613,6 @@ STONE BATHWEAR UK LIMITED	London	A	0
 Stone Boat Restaurant	Newcastle	A	0
 Stone Choice Properties Ltd	Ilford	A	0
 Stone Cross Surgery	Pevensey	A	0
-Stone Harbor Services (UK) Ltd	London	A	0,4
 Stone House Care and Medical Limited	Kidderminster	A	0
 Stone House Home Limited	Aylesbury	A	0
 Stone House Hotel Blackpool Ltd	Blackpool	A	0
@@ -29658,6 +29637,7 @@ Stonebridge Nursing Home	Redditch	A	0
 STONECOLD CONSTRUCTION LIMITED	London	A	0
 Stonecot Surgery	London	A	0
 Stonecross Care Home (Kendal) Ltd	Kendal	A	0
+Stoneferry Post Office And Jackpot	Hull	A	0
 Stonefield Street Surgery	Rochdale	A	0
 Stonegate Farmers Ltd	Lacock	A	0
 Stonegate Pub Company Ltd	Luton	A	0
@@ -29676,8 +29656,8 @@ STONEHILL MEDICAL CENTRE	Bolton	A	0
 Stonehill Sports Ltd	Bolton	A	0
 STONEHOUSE CONVENIENCE LTD	Stonehouse	A	0
 Stonehouse Property Care Ltd	Henley-on-Thames	A	0
+STONELAB(UK) LTD	London	A	0
 STONELEIGH CARE HOME LIMITED	Dudley	A	0
-Stoneleigh Residential Care Home	Weston super Mare	A	0
 Stoneleigh Store	Epsom	A	0
 Stonepeak Partners (UK) LLP	London	A	0,4
 Stones Constructions Ltd	Thornton Heath	A	0
@@ -29726,7 +29706,7 @@ StopGAP Dance Company	Farnham	A	0,3
 Stora Enso UK Ltd	Birmingham	A	0,4
 Storage and Fulfilment Services Limited	Burntwood	A	0
 STORAGE CENTRE (WALES) LTD	Merthyr Tydfil	A	0
-Storage Systems Installation Ltd	Hinckley	A	0,4
+Storage Systems Installation Ltd	Hinckley	A	0,4,7
 Storal Learning Ltd.	London	A	0
 Storck UK Limited	Basingstoke	A	0,4,7
 Store Box Midco Limited	Bolton	A	0
@@ -30081,6 +30061,7 @@ STTS IMPROVEMENTS LTD	Rochester	A	0
 Stuart Barton Physiotherapy	Anstruther	A	0
 Stuart Beer and Co Ltd	Woodbridge	A	0
 Stuart C Williams Racehorse Training and Management Limited	Newmarket	A	0
+Stuart Canvas Ltd	Warrington	A	0
 Stuart Delivery Limited	London	A	0,4
 STUART FORBES ASSOCIATES LTD	London	A	0
 Stuart McBain Ltd	Liverpool	A	0
@@ -30300,6 +30281,7 @@ Submasters Limited	London	A	0
 Subo & Sons LTD	Newport	A	0
 SUBOTHINI RAJEEV T/A LONDIS	Huddersfield	A	0
 SUBPIXEL LTD T/A SALT.agency	Leeds	A	0
+Subprime Selections Ltd	Brentford	A	0
 Subra Foods Ltd	Weston-Super-Mare	A	0
 Subramaniam Thushyanthan	Canterbury	A	0
 Subramaniyam Sritharan t/a Village News	London	A	0
@@ -30308,6 +30290,7 @@ Subscription Consulting Ltd.	London	A	0
 Subsea 7 (UK Service Company) Limited	Aberdeenshire	A	0,4,7
 SubSea Craft Limited	Portsmouth	A	0
 Subsea Energy Solutions Limited	Catterick Garrison	A	0
+Subsea Insight Ltd	Wigan	A	0
 Subsea Pressure Controls Ltd	Aberdeen	A	0
 Substance 2005 Limited	Manchester	A	0
 Substance Over Form Limited	London	A	0
@@ -30491,6 +30474,7 @@ Suma News Limited	Ilford	A	0
 Suma Software Solutions Limited	Leeds	A	0
 Suman Bros (Wholesale) Limited	Middlesex	A	0
 Suman Education International Limited	Manchester	A	0,4
+Sumary Limited	London	A	0,4
 Sumaya Polo Team	Petworth	A	0,11
 Sumaya Solutions Limited	Harrow	A	0
 Sumayya Hair & Cosmetics Ltd	Leeds	A	0
@@ -30831,7 +30815,6 @@ SupaJam Education In Music and Media	Swanley	A	0
 SUPALITE TILED ROOF SYSTEMS LTD	Preston	A	0
 Supaman Ltd	London	A	0
 SUPASAVE CONVENIENCE STORE	Doncaster	A	0
-Supasweep Ltd	Apsley Guise	A	0
 Super 8 Restaurants Limited	Farnham	A	0
 Super Benji Limited	Oxford	A	0
 SUPER BLESSINGS ONE LTD t/a CHURCH LANGLEY PHARMACY	Romford	A	0
@@ -30983,7 +30966,7 @@ Support care recruitment	Belfast	A	0
 SUPPORT DIRECT LIMITED	London	A	0
 Support Haven Ltd Trading as Xen Care Services	Ipswich	A	0
 Support Health and Wellbeing limited	Sunderland	A	0
-SUPPORT HEALTH CARE LTD	Manchester	A	0
+SUPPORT HEALTH CARE LTD	Bolton	A	0
 Support Horizons Community Interest Company	Wokingham	A	0
 Support management services ltd	London	A	0
 Support Network Ltd	Spalding	A	0
@@ -31077,7 +31060,6 @@ SureCare North Leeds Ltd	Leeds	A	0
 SureCare Oxfordshire	Abingdon	A	0
 Surecare Rugby & North Warwickshire Ltd	Rugby	A	0
 SureCloud Limited	Reading	A	0,4
-Surefoot Communications Ltd	Burnham	A	0
 SUREFREIGHT (SW) LIMITED	Cardiff Bay	A	0
 Suregro Technology Ltd T/A Conqr AI	London	A	0
 Surejogi GMS Limited t/a Courthouse Hotel	London	A	0
@@ -31192,7 +31174,6 @@ Sushi Daily (Stratford Sushi Ltd)	London	A	0
 Sushi Eye LTD	Chessington	A	0
 Sushi Group Ltd	Greater London	A	0
 Sushi Handroll Limited	London	A	0
-Sushi Haven Chikchak Noodles	Borehamwood	A	0
 SUSHI KATANA LIMITED	London,	A	0
 Sushi Moka Ltd	London	A	0
 Sushi Nara Ltd	Guildford	A	0
@@ -31205,7 +31186,6 @@ SUSHI STATION LTD	Romford	A	0
 Sushi Time Ltd T/A Iro Sushi Bromley	London	A	0
 SUSHI WYCOMBE LIMITED	High Wycombe	A	0
 SUSHIL (RISCA) LTD	Newport	A	0
-Sushila Sushi Limited	Dorset	A	0
 SUSHISHOP LONDON LTD	London	A	0
 Sushvin Consultancy Services Limited	Luton	A	0
 Susie Atkinson Design	London	A	0
@@ -31330,7 +31310,6 @@ SV Southall Ltd, T/A- Spice Village	Southall	A	0
 SV SPICE WORLD LTD	Twickenham	A	0
 SV WINE LTD T/A TAVISTOCK WINE SHOP	Bedford	A	0
 SVA CAR LAMPS & BODY PANELS	Wembley	A	0
-SVA MADRAS KITCHEN GB LIMITED	London	A	0
 SVA UK RETAIL LTD	Great Yarmouth	A	0
 SVAT Ltd	Clydebank	A	4
 SVC Labs Limited	Crawley	A	0
@@ -31502,7 +31481,6 @@ Sweeney Miller Law	Sunderland	A	0
 SWEENEY TOM LTD	Cheltenham	A	0
 Sweep London Limited	London	A	0,7
 Sweepix Limited	Staffordshire	A	0
-Sweepr Technologies UK Branch	Aberdeen	A	0
 SWEET & SPICE LTD	Stoke-On-Trent	A	0
 SWEET AFFAIRS SOUTHALL LTD T/A SHINWARI Restaurant	Middlesex	A	0
 Sweet Analytics Ltd	Hemel Hempstead	A	0
@@ -31609,7 +31587,6 @@ Swiftsure Interior Solutions Ltd	Kent	A	0
 SWIFTTECH IT SOLUTIONS LTD	Manchester	A	0
 SWIFTWAVE SOLUTIONS LTD	Bradford	A	0
 Swiis UK Limited	Bristol	A	0
-Swillbrook Limited	Preston	A	0
 Swim Ulster Limited	Bangor	A	11
 SWIM.AI Ltd	Cheltenham	A	0,4
 SWIMLANE UK LTD	Cheltenham	A	0,4
@@ -31735,7 +31712,6 @@ SYEDAALAM LTD	Yeovil	A	0
 SYEDS BOUTIQUE LTD	Caernarfon	A	0
 Syensqo Solutions UK Limited	Oldbury	A	0,4
 Syft Online Limited t/a Syft	London	A	0,4
-Sygal Limited	London	A	0
 Sygna (EMEA) Limited	London	A	0
 Sygnature Discovery Limited	Nottingham	A	0
 Sygnia Asset Management UK Limited	London	A	0
@@ -31748,13 +31724,13 @@ SYL Link Ltd T/A Cookies and Cream	London	A	0
 SYLATECH LIMITED	York	A	0
 SYLDON FOODS LTD	London	A	0
 SYLHET BAZAR LIMITED	London	A	0
+SYLHET CINNAMON SPICE LTD	Sheffield	A	0
 SYLHET HOSPITALITY LIMITED	Anglesey	A	0
 Sylhet Mass Bazar Ltd	Birmingham	A	0
 SYLHET SUPERMARKET LTD	Birmingham	A	0
 SYLHET SWEET STORE LTD	London	A	0
 SYLHET TRAVEL SERVICES LTD	Manchester	A	0
 Sylheti Bazar Limited, T/A, Sylheti Bazar	Oldham	A	0
-Sylhety Foods Ltd T/A Raj Bari	Bristol	A	0
 Sylphid Analytics UK Ltd	Reading	A	0
 SYLTECH AUTOS LTD	Enfield,	A	0
 Syltex Limited	Miltonkeynes	A	0
@@ -31763,6 +31739,7 @@ Sylvera Ltd	London	A	0
 Sylversys Group Ltd	Kenley	A	0
 Sylvester Amiel Lewin & Horne LLP	London	A	0
 SYLVIA GREY DRY CLEANERS LIMITED	London	A	0
+Sylviaardo Ltd	Cranleigh	A	0
 SYLVIANETTE CLEANING SERVICES LTD	Mildenhall	A	0
 Sylwia Care Limited	London	A	0
 Sym AI LTD	London	A	0
@@ -32090,7 +32067,6 @@ TAM Gofal Ltd t/a Caremark Swansea	Swansea	A	0
 Tam International North Sea Limited	Aberdeen	A	0
 Tam Stores Limited	Trafford	A	0
 Tamang Tree Services Ltd	Widermere	A	0
-Tamar Care Services Southwest Ltd	Plymouth	A	0
 Tamar Support Services Limited	Sittingbourne	A	0
 TAMARIND SPICE LTD	Cambridge	A	0
 TAMIL CAFE LIMITED T/A TIFFANI COFFEE SHOP	Kingston Upon Thames	A	0
@@ -32291,7 +32267,6 @@ Tenaris Global Services UK Limited	Aberdeen	A	0,4
 TENBY PROPERTY SERVICES LTD	Birmingham	A	0
 TENDER HEARTS SUPPORT SERVICES LIMITED	London	A	0
 Tender Sleep Beds Ltd	Birmingham	A	0
-Tender Touch Hair Studio Limited	Milton Keynes	A	0
 Tendercare Services Ltd	Bournemouth	A	0
 Teneo Strategy Limited	London	A	0,4
 Tenet Search LTD	London	A	0
@@ -32347,7 +32322,6 @@ TG Group Management Services UK Ltd	London	A	0,4
 TG PRIME PROPERTY SOLUTIONS LTD	London	A	0
 TG4 SCAFFOLDING LTD	Romford	A	0
 TGA Building Services Consulting Engineers Limited	London	A	0
-TGI Life Sciences Limited	Crawley	A	0
 TGI SPORT MARKETING (UK) LIMITED	London	A	0
 TGS RETAIL LIMITED T/A SHELL	Reading	A	0
 TGS STORES LIMITED	Havant	A	0
@@ -32400,6 +32374,7 @@ The Abbeyfield Lancashire Extra Care Society	Clitheroe	A	0
 The Abbeyfield Society	Solihull	A	0
 The Academy, Selsey	Selsey	A	0
 The Acorn and Gaunmont House Surgery	London	A	0
+The Acorn EBS Free School Ltd	Lincoln	A	0
 The Activity Superstore Ltd	Saffron Walden	A	0
 The Advocacy Project (Scotland)	Glasgow	A	0
 THE ALI BUSINESS LTD t/a Subway	Glasgow	A	0
@@ -32528,7 +32503,6 @@ The Croft Surgery	Wigton	A	0
 The Crouch Hall Road Surgery	London	A	0
 The Cumberland Building Society	Carlisle	A	0
 The Curiosity Society	Wells	A	0
-The Currency Cloud Services Limited	London	A	0,4
 The Curve Consulting Services Limited	Sheffield	A	0
 The Daughters of Charity of St Vincent de Paul CIO	London	A	1
 The Dean Close Kingham Hill School	Chipping Norton	A	0,1,9
@@ -32577,7 +32551,6 @@ The Farm Soho Limited	London	A	0
 The Farnborough (War Memorial) Housing Society Limited T/A Knellwood Residential Care Home	Farnborough	A	0
 The Federation of European Biochemical Societies	Cambridge	A	0
 THE FEDERATION OF JEWISH SERVICES	Prestwich	A	0
-The Ferntree Support Ltd	Milton Keynes	A	0
 THE FESTIVITY SPOT LIMITED T/A CAKE BOX	Barnet	A	0
 The Finchley Progressive Synagogue	London	A	0
 The Fire Surgery Limited	London	A	0
@@ -32705,7 +32678,6 @@ THE LEAF INDIA LTD T/A THE LEAF SOUTH INDIAN RESTAURANT	Newark On Trent	A	0
 The Levels School Ltd	Bridgwater	A	0
 The Leys Primary School	Dagenham	A	0
 The Liberal Jewish Synagogue	London	A	0,1,9,10
-The Life Goddess Store Street Limited	London	A	0
 The Line Animation Studio LTD	London	A	0
 THE LINK DENTAL SURGERY	Yateley	A	0
 The Link Education Trust- Springwood Primary School	Salford	A	0
@@ -32730,7 +32702,6 @@ The Manor House St. Hilary Ltd.	Cowbridge	A	0
 THE MANOR PARK CABIN LTD T/A REAL SPICE	London	A	0
 The Manor Surgery	Oxford	A	0
 The Manufacturing Technology Centre Services Ltd	Warwickshire	A	0
-THE MAPLE STREET RESTAURANT LIMITED	London	A	0
 The Marist Schools	Ascot	A	0
 The Market Bosworth School	Nuneaton	A	0
 The Marketing Store Worldwide (Europe) Limited	London	A	0,4
@@ -32746,7 +32717,6 @@ THE MID SUSSEX ISLAMIC CENTRE	Haywards Heath	A	1
 THE MILL STORE LIMITED	Airdrie	A	0
 The Mission Mexican Grill Ltd T/A Mission Burrito and Silcox Coffee	Bath	A	0
 The Missionary Sisters for Polish Migrants	London	A	1,10
-The Missionary Sisters of St Columban	London	A	1,9,10
 The Montessori School	Balham	A	0
 The Montessori School Edinburgh Ltd	Edinburgh	A	0
 The Mosaic Scio	Glasgow	A	1
@@ -33008,6 +32978,7 @@ The SK Hub Ltd	Uxbridge	A	0
 The Skill Academy Limited	Essex	A	0
 The Skin Collective Limited T/A EverySkin	London	A	0
 The Skin Diary	St Albans	A	0
+The Skincare Sanctuary Ltd	Windsor	A	0
 THE SKY FARM SHOP LTD	Manchester	A	0
 The Slade Evangelical Church	London	A	1
 The Sleep People	Ossett	A	0
@@ -33076,6 +33047,7 @@ The Spitalfields Practice	London	A	0
 The Splash Lab Limited	Stockport	A	0
 The Sporting Chance	Carmarthenshire	A	0
 The Sports Consultancy Ltd	London	A	0
+The Sports Council for Wales - trading as Sport Wales	Cardiff	A	0
 The Sports Edit Limited	London	A	0
 The Sports Marketing Group International Limited	London	A	0
 The Springs Medical Partnership	Chesterfield	A	0
@@ -33116,8 +33088,8 @@ The Storage Club Ltd	London	A	0
 The Store Oxford Limited	London	A	0
 The Store X Limited	London	A	0
 The Stores And Filling Station	Spalding	A	0
-The Story Collective	London	A	0
 The Story Department	Richmond	A	0
+The Story Mob Ltd	Northampton	A	0
 The Story Works (South)	Lymington	A	9
 THE STRAND MINI MART LTD	Rochdale	A	0
 THE STRATEGIC CENTRE LTD	London	A	0
@@ -33143,6 +33115,7 @@ The Supply Chain Consulting Group Limited	Leamington Spa	A	0
 The Support Group (UK) Limited	Lichfield	A	0
 The Surgery	Comber	A	0
 The Surgery	Horndon -On- The- Hill	A	0
+The Surgery (Dr S R Dey)	Hornchurch	A	0
 the surgery@wheatbridge	Chesterfield	A	0
 The Surgical Consortium Ltd	Chelmsford	A	0
 The Sushi Co (Colchester) Ltd	Brentwood	A	0
@@ -33279,7 +33252,7 @@ Thompson Aero Seating	Portadown	A	0,4
 THOMPSONS NEWS STORES LIMITED	Great Yarmouth	A	0
 Thoms Statistical Consultants Ltd "Clifton Insight"	Bristol	A	0
 Thomson House School	London	A	0
-Thorn Security Limited	Sunbury On Thames	A	0,4,7
+Thorn Security Limited	Feltham	A	0,4,7
 Thorneloe Lodge Surgery	Worcester	A	0
 Thornhill Shann Construction Limited	London	A	0
 Thorrington Store Limited T/A Thorrington Post Office	Thorrington	A	0
@@ -33303,6 +33276,7 @@ THREE STARS TRADING LTD	Swindon	A	0
 Three Strawberry Group Ltd	Hounslow	A	0
 Three60 Operations Services Limited	London	A	0,4
 ThreeBridges Convenience Store	Crawley	A	0
+Threeways Petrol Station Limited	Sutton	A	0
 Threeways Petrol Station Ltd	Sutton	A	0
 Threeways Surgery	Stoke Poges	A	0
 Threshold Services	Belfast	A	0
@@ -33576,6 +33550,7 @@ TRANS ASIA ENERGY SERVICES (UK) LTD	Westhill	A	0
 Transact Technology Solutions Ltd	St Albans	A	0
 Transaction Network Service UK Limited	Sheffield	A	0,4
 Transcend Street Solutions UK Limited	London	A	0,4
+Transcover Systems Limited	Kent	A	0
 TransferToMobile Financial Services Ltd	London	A	0
 Transform Housing & Support	Leatherhead	A	0
 Transform Supported Accommodation LTD	London	A	0
@@ -33636,7 +33611,6 @@ Tri Scotland Ltd	Longniddry, East Lothian	A	0
 TRI-ELITE SUPPORT AND CARE LIMITED	Birmingham	A	0
 TRIANGLE LEGAL SERVICES LIMITED	Wembley	A	0
 TRIBALLY STUDIOS LTD	London	A	0
-Tribez Ltd t/a Tribez Steak and Grill	Blackburn	A	0
 Tribu Hair Studio Ltd	London	A	0
 TRICORDER CARE SERVICES LIMITED	Thame	A	0
 Tricore Technical Services Ltd	Stockton-On-Tees	A	0
@@ -33665,6 +33639,7 @@ Trinity Respite Services Limited	Sutton Coldfield	A	0
 Trinity Sakthi Private Ltd	Newcastle upon Tyne	A	0
 TRINITY SECURITY GUARDS LTD	London	A	0
 Trinity Solutions (East Anglia) Ltd	Norwich	A	0
+Trinity Support & Care Services Limited	Armagh	A	0
 Trinity Surgery	Wisbech	A	0
 TrinityPlus Healthcare Services Ltd	Middlesbrough	A	0
 TRINITYSOFT SOLUTIONS LIMITED	Southend-On-Sea	A	0
@@ -33729,7 +33704,6 @@ Trustmarque Solutions Limited	York	A	0
 TrustPortal Solutions Limited	Richmond	A	0
 TS Bath Sushi Ltd	Bath	A	0
 TS EATS LTD - T/A - Spice Village	London	A	0
-TS FIVE STARS GROUP LTD	London	A	0
 TS International Solutions Limited	Watford	A	0
 TS TILES AND STONES LTD	Hounslow	A	0
 TSA RETAIL LIMITED T/A Lucky Star News	Birmingham	A	0
@@ -33781,6 +33755,7 @@ Turner Schools	Folkestone	A	0
 Turney Primary & Secondary Special School	London	A	0
 Turnstar Systems GB Ltd	Radcliffe	A	0
 Turtl Surf & Immerse Limited	London	A	0
+Tutman Fund Solutions Limited	Glasgow	A	0
 TUV Rheinland Solutions Limited	Warrington	A	0
 TUV SUD Limited	Fareham	A	0,4
 TVR Services Ltd	Bristol	A	0
@@ -33788,6 +33763,7 @@ TVS SCS IFM LIMITED	Chorley	A	0,4
 TVS Supply Chain Solutions	Chorley	A	0,4
 TW Fabrications Structures Limited	Preston	A	0
 TW Scott & Sons (fuels) Limited	Omagh	A	0
+TW TEA SOUTHAMPTON LIMITED	Southampton	A	0
 Twaraa Technology and Services Limited	Stanmore	A	0
 Tweenhills Farm and Stud Limited	Glouceser	A	0
 Twelve Oaks Software Ltd	York	A	0
@@ -33921,7 +33897,7 @@ UK Smart Solutions Limited	London	A	0
 UK Space Agency	Swindon	A	12
 UK Speeder Consulting Ltd	Manchester	A	0
 UK SPICE SERVICES LTD	South Cave	A	0
-UK Sports Institute	Manchester	A	0,11
+UK Sports Institute	Marlow	A	0,11
 UK Spray Insulation Limited	Hayes	A	0
 UK STAR CARE LTD	Hounslow	A	0
 UK STEP 1 LTD	London	A	0
@@ -33941,6 +33917,7 @@ UKZ SERVICES LTD	Birmingham	A	0
 ULA Solicitors Limited	London	A	0
 ULLSWATER CONVENIENCE STORE	Leeds	A	0
 Ulster Orchestra Society Ltd	Belfast	A	0,3
+Ultasound-Care Scanning Services Ltd	Birmingham	A	0
 Ultimate Accounting & Tax Solutions Ltd	Barking	A	0
 ULTIMATE CARE LIMITED T/A SOWERBY HOUSE CARE HOME	Thirsk	A	0
 Ultimate Easy Solution Ltd	Luton	A	0
@@ -34299,7 +34276,7 @@ VCARE STAFFING LIMITED	Manchester	A	0
 VCG Technology Services Limited	Stockport	A	0
 VCUK Financial Services Limited	London	A	0
 VD Brothers Ltd t/a Speedy Bites	Newtownabbey	A	0
-VD Shops Ltd TAs Barneys	Inverness	A	0
+VD Shops Ltd TAs Barneys	Invergordon	A	0
 VDIT SOLUTIONS LTD	London	A	0
 VDL SOUTHERN LTD	Waterlooville	A	0
 VDL SteelWeld	Warwick	A	8
@@ -34321,7 +34298,6 @@ Veer Food & Wine Eltham Limited T/A Eltham Local Supermarket	Greenwich	A	0
 Veeva Systems UK Ltd	London	A	0,4
 VEEZED RESIDENTIAL SALES & LETTINGS LIMITED	Northwood	A	0
 Veg Chennai Srilaitha Restaurant	London	A	0
-VEG CHENNAI SRILALITHA RESTAURANT	London	A	0
 Veg Station Limited	London	A	0
 Vegan Solo Consulting Ltd	Peterlee	A	0
 Vegas Accounting Services Ltd	Romford	A	0
@@ -34375,6 +34351,7 @@ VeriPark Software UK Limited	London	A	0
 Verisure Services UK Ltd	London	A	0,4
 Veritas Solicitors LLP	Manchester	A	0
 Verity Shores LTD	Winchester	A	0
+Verner Trading Ltd c/o Kingdom of Sweets	Bury	A	0
 Verner Vinicius Oliveira da Silva	Birmingham	A	0
 VERONA HOME CARE SERVICE LIMITED	Rotherham	A	0
 Versilia Solutions Ltd	Northampton	A	0
@@ -34416,6 +34393,7 @@ VIBEESHANAN KANESHALINGAM T/AS THOROUGOODS CONVENIENCE STORE	Sheffield	A	0
 VIBRANT BUSINESS SERVICES LTD	Luton	A	0
 VIBZ SERVICES LTD	Wembley	A	0
 VICARAGE CAR SALES LIMITED	Peterborough,	A	0
+VICE Studios Limited	London	A	0,3,4
 Victex services Ltd	Peckham	A	0
 Victim Support NI	Belfast	A	9
 Victor Buyck Steel Construction UK Ltd	Margam	A	0,4
@@ -34456,6 +34434,7 @@ VIJAYABASKAR SATHIYARAJA T/A COST CUTTER	Coventry	A	0
 VIJIMAHINTHAN VIGNESWARAN T/A MOORSIDE BOTTLE SHOP	Manchester,	A	0
 Vijithar Sachithanantham T/A The Hive	London	A	0
 VIKAS SHARMA AND CO LTD	Aberdeen	A	0
+Viking SupplyNet Ltd.	Epworth	A	0
 Vilas Limited T/A Radha Sarees	London	A	0
 Vilee Media Services Ltd	London	A	3
 Vilja Solutions Ltd	Leeds	A	2
@@ -34520,8 +34499,9 @@ Vishnuvy Services Ltd	London	A	0
 Visiativ Solutions UK Limited	Histon	A	0
 Vision Care Services (UK) Limited	Bradford	B	0
 Vision Consultancy Services Ltd	Cheam	A	0
-VISION CORE SOLUTIONS LTD	London	A	0
+VISION CORE SOLUTIONS LTD	Slough	A	0
 VISION MODULAR SYSTEMS UK LIMITED	Bedford	A	0
+Vision One Safety Solutions Ltd	Crewe	A	0
 Vision Pro Software Limited	Nottingham	A	0
 Vision SS Limited	Milton Keynes	A	0
 Vision Survey Ltd	Manchester	A	0
@@ -34630,6 +34610,7 @@ VPN Global Testing Services Ltd	Altrincham	A	0
 VR Advisory Services (UK) LLP	London	A	0,4
 VR Supermarket	Luton	A	0
 VRD Store Ltd	Newport	A	0
+VRDDHI RESTAURANTS Limited T/a The Souvlaki	Margate	A	0
 Vridh Snacks & Foods Private Limited	Southall	A	0
 VRK Tech Solutions Ltd	Swindon	A	0
 VRS Services Limited	Edgware	A	0
@@ -34734,7 +34715,6 @@ Warners Solicitors LLP	Edinburgh	A	0
 Warrener Stewart Limited	London	A	0
 Warrior Sports Rehabilitation Ltd	London	A	0
 Wartsila Defence Solutions Ltd	Havant	A	0,4
-Wartsila Energy Storage UK Ltd	Fareham	A	0,4
 Wartsila Water Systems Limited	Poole	A	0
 Warwick Care Services For You Ltd	Rugby	A	0
 Warwick Heating & Bathroom Supplies	Acocks Green	A	0
@@ -34772,6 +34752,7 @@ Watford Visionplus Ltd T/A Specsavers	Watford	A	0
 Watling Street Dental Care	Gillingham	A	0
 Watling Street Practice	Stony stratford	A	0
 Watling View School	St. Albans	A	0
+WATNEY SUPERMARKET LIMITED t/a Priyo Bazzar	London	A	0
 Watney Supermarket Ltd T/A Priyo Bazzar	London	A	0
 Watson & Sole Associates Ltd	Surrey	A	0
 Watt Energy Saver Ltd	New Ollerton	A	0
@@ -35000,7 +34981,6 @@ White Lodge & St Helens	Bournemouth	A	0
 White Logistics and Storage Limited	Pershore	A	0
 White Rose Dental Studio	London	A	0
 White Rose Pharmacy Services Ltd	Dewsbury	A	0
-White Skye Limited	Portadown	A	0
 WHITE SNOW ADS LTD.	London	A	0
 White Spider Media Ltd	London	A	0
 White Star Capital United Kingdom Limited	London	A	0,4
@@ -35054,6 +35034,7 @@ WILKINTON LTD T/A 3 SIXTY	Cardiff	A	0
 WILKS STREET MOT CENTRE LIMITED	Stoke On Trent	A	0
 will jones agri services	Carmarthen	A	0
 Willan House (Stainfield) Limited	Lincoln	A	0
+Willan House (Stainfield) Limited	Market Rasen	A	0
 WILLAND SERVICES LIMITED	Exeter	A	0
 William Grant & Sons Ltd	Dufftown	A	0,3,4
 William Hicks t/a SOUL SATISFACTION	St Annes-on-the-Sea	A	3
@@ -35088,6 +35069,7 @@ Wincent Services (UK) Limited	London	A	0,4
 Winch Lane GP Surgery	Haverfordwest	A	0
 Winchester House School Trust Ltd	Brackley	A	9
 Winchester Steaks Ltd	Winchester,	A	0
+Winchmore Care Services Ltd	London	A	0
 Winchmore School	London	A	0
 Winckworth Sherwood LLP	London	A	0
 WINDER TAYLOR SMITH	Bolton	A	0
@@ -35146,6 +35128,7 @@ WM Shipping Ltd (trading as Santova Logistics)	Tamworth	A	0,4
 WM TYRES MOBILE SERVICES LTD	Birmingham	A	0
 WMG SERVICES LIMITED	London	A	0
 WMH Systems Engineering Limited	Hayes	A	0
+WMT ENERGY SOLUTIONS LIMITED	Dudley	A	0
 WNR Construction Services Ltd	Manchester	A	0
 WNS Global Services (UK)	London	A	0,4
 Woden Road Surgery	Wolverhampton	A	0
@@ -35275,6 +35258,7 @@ Wycliffe Surgery	Plymouth	A	0
 Wycombe High School	High Wycombe	A	0,11
 Wye Surgery	Ashford	A	0
 Wyke Sixth Form College	Hull	A	0
+Wymondham Medical Services Ltd	Wymondham	A	0
 Wynden Stark Limited	London	A	0,4
 Wyre Solutions Limited	Stourport On Severn	A	0
 Wyvil Primary School	London	A	0
@@ -35352,6 +35336,7 @@ Yasir Aftab Chaudhry T/A Whitechurch Convenience Store	Cardiff	A	0
 YASMIN SEWELL LTD	London	A	0
 YASMIN SPICE LTD T/A SHIMLA	Eastbourne	A	0
 Yate Visionplus Limited t/a Specsavers	Yate	A	0
+YATTON MASTOR & CO LTD/Imperial Spice	Avon	A	0
 YAY!STARTER MARKETING LTD	London	A	0
 YAZH IT SOLUTIONS LTD	Reading	A	0
 YC SPORTS LTD.	Cardiff	A	0
@@ -35532,6 +35517,7 @@ Zenithcare Resources Management Services Ltd T/A Zenithcare Recruitment	Dagenham
 Zenobia Sarl UK Ltd	Manchester	A	0
 Zental Surgeries Limited	London	A	0
 Zenzero Solutions Ltd	Coventry	A	0
+ZEPHYR SOLUTIONS AND SERVICES LTD t/A ZEPHYR SOLUTIONS	England	A	0
 Zeppelin Systems UK Ltd	Annesley	A	0
 Zeren Search Ltd	London	A	0
 ZERO DEGREES SYSTEMS LTD	Birmingham	A	0
@@ -35577,5 +35563,7 @@ ZS DELIVERY SERVICES LTD	Luton	A	0
 ZUBER ADAM PATEL T/A WELFORD CHIPPY (SOLE TRADER)	Leicester	A	0
 ZUCI SYSTEMS UK LIMITED	London	A	0
 Zuish Medical Services Ltd	Chigwell	A	0
+ZUMIN LIMITED t/a THE STRAND HOTEL	Eastbourne	A	0
+Zumo Financial Services Limited	Edinburgh	A	0
 Zure Solutions UK Limited	York	A	0
 ZZN STUDIO LTD	Hampton	A	0

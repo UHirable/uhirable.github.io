@@ -81,7 +81,6 @@ Ace Beauty Group Limited T/A Ace Beauty	Epping	A	0
 ACE LABORATORIES LTD	Edgware	A	0
 Achelous Energy Ltd	Edenbridge	A	0
 Acorn Health Care Limited	East Grinstead	A	0
-Acoup Ltd	Edinburgh	A	0
 ACT Blade Ltd	Edinburgh	A	0
 Active Plant Hire Ltd	Essex	A	0
 Ada Turkish Restaurant Limited	Elgin	A	0
@@ -140,12 +139,12 @@ Albaco Limited	East Kilbride	A	0
 Albany Park Nursing Home	Enfield	A	0
 Albelandy Ltd	Edinburgh	A	0
 Albion Healthcare Limited	Edinburgh	A	0
-Aldanat care services Aldanat Community Hub	Essex	A	0
-ALDANAT CARE SERVICES, Aldanat Community HubThe Street	Essex	A	0
+ALDANAT CARE SERVICES LIMITED	Essex	A	0
 Alex KYK Limited t/a Happy Hot Pot	Edinburgh	A	0
 ALEXANDERS DENTAL PRACTICE	Essex	A	0
 Alexandretta Ltd	East Sussex	A	0
 ALFA DENTAL LIMITED T/A SEAHAVEN DENTAL PRACTIC	East Sussex	A	0
+Algaenic Ltd	Essex	A	0
 ALI & SONS HOLDING LIMITED	Elgin	A	0
 ALI'S BANGLA KITCHEN LTD	Essex	A	0
 ALI-CE EXP LTD	Elgin	A	0
@@ -168,6 +167,7 @@ ALSAHIL FOODSTUFF LIMITED 15158459	England	A	0,2
 ALTechnologies LTD	Epsom	A	0
 Altered States Tailoring Specialists Ltd	Essex	A	0
 Altido Scotland Ltd	Edinburgh	A	0
+Aluminium Marine Consultants	East Cowes	A	0
 ALVIZ STUDIOS LTD	Edgbaston, Birmingham	A	0
 Alyson House	Essex	A	0
 AM Pizza UK Ltd. T/A Domino's Pizza	Essex	A	0
@@ -302,6 +302,7 @@ AUTO TRADE VALLEY LTD	Essex	A	0
 Autonative Ltd	Exeter	A	0
 AUTOPART CENTRE LTD	Enniskillen	A	0
 AutoProtect (MBI) Limited	Essex	A	0,4
+AutoScale HQ	Edinburgh	A	0
 Avante Pharm LTD	Edinburgh	A	0
 Aveni Ltd	Edinburgh	A	0
 Aventus Network Services Limited	East Grinstead	A	0
@@ -414,6 +415,7 @@ Bio Products Laboratory Limited	Elstree	A	0,4
 Bioliberty Ltd	Edinburgh	A	0
 Birlinn Limited	Edinburgh	A	0
 BIRYANI BOX SCOTLAND LTD	Edinburgh	A	0
+BISTRO EXE LIMITED T/A ANTALYA BY KASAIE	Exeter	A	0
 BIZ Engineering Limited	Ensfield	A	0
 BIZGROW HOLDINGS LTD	Essex	A	0
 Black Swan Group Ltd	East Grinstead	A	0
@@ -818,7 +820,6 @@ Degould Limited	Exeter	A	0
 Delhi Xpress Limited	Essex	A	0
 Delicasil Limited	Enfiled	A	0
 Delta 5 Security Limited T/A Delta 5 Security	Eastham	A	0
-Delta Energy Systems (UK) Ltd	East Klibride	A	0
 Deluxe Dry Cleaners Ltd	Essex	A	0
 DEMIRA JEWELS PVT. LTD	Edinburgh	A	0
 Demonstration of Holy Ghost and Power Ministry	Edinburgh	A	1,10
@@ -974,7 +975,6 @@ EDI Coffee Ltd TAs Black Sheep Coffee	Edinburgh	A	0
 Edinbane Lodge Limited	Edinbane	A	0
 Edinburgh Airport Limited	Edinburgh	A	0
 Edinburgh Alternative Finance Limited	Edinburgh	A	0
-Edinburgh Care Limited	Edinburgh	A	0
 Edinburgh Chinese Christian Church	Edinburgh	A	1,9
 Edinburgh City Mission SCIO	Edinburgh	A	1
 Edinburgh Community Food	Edinburgh	A	9
@@ -1037,6 +1037,7 @@ Elenjical Solutions International Limited	Enfield	A	0,4
 Elgin Household & Gifts Limited	Elgin	A	0
 Elgin Specsavers Limited T/A Specsavers Opticians	Elgin	A	0
 Elgin truck and Van Centre Ltd	Elgin	A	0
+Eliko Food Distributors Limited Ltd T/A Eliko Food Distributors	Enfield	A	0
 Eliranda Hope Housing Community Interest Company	Enfield	A	0
 Elisys Engineering Ltd	Edinburgh	A	0
 Elite Car Parking Management	Essex	A	0
@@ -1112,6 +1113,7 @@ Essar Oil (UK) Ltd t/a EET Fuels	Ellesmere Port	A	0,4,7
 ESSEX HEATING & VENTILATION LTD	Epping	A	0
 ESSEX RETAILER LTD T/A BOCKINGS ELM POST OFFICE	Essex	A	0
 essington manor care home ltd	Essington	A	0
+esure Services Limited	Eastleigh	A	0
 Etex UK Remagin Limited	Evesham	A	0
 ETHICA SERVICES LIMITED	Essex	A	0
 Ethical Power Ltd	Exeter	A	0
@@ -1123,6 +1125,7 @@ EUROPA FOOD STORE LTD	Evesham	A	0
 European Data Analytics Limited	Edinburgh	A	0
 EUROSTOP lIMITED	Ealing	A	0
 Eurythmy UK Ltd	East Grinstead	A	9
+EVA AIRWAYS CORPORATION - UK BRANCH	Euston	A	4
 EVA'S DREAM LTD T/A ESSO	East Sussex	A	0
 EVAAN ROOFING AND STRUCTURE LTD	Essex	A	0
 Eveready Pharma Ltd T/A Lewis Pharmacy	Ealing	A	0
@@ -1161,6 +1164,7 @@ Facial Enhancement Suite Ltd	Eccles	A	0
 Faculty Services Limited	Edinburgh	A	0
 Faerch UK Ltd	Ely	A	0
 Fahey Roofing Limited	Epsom	A	0
+Faircross Care Home London Limited	Essex	A	0
 FAIROLIVE LIMITED	Egham	A	0
 FAIRVIEW CARE LIMITED	Edinburgh	A	0
 Fairview Estates (Housing) Limited	Enfield	A	0
@@ -1176,6 +1180,7 @@ Fara Healthcare Ltd	Ely	A	0
 Fareni Lifecare Ltd	Essex	A	0
 Farleigh Hospice	Essex	A	0,9
 FAST ACCOUNTANCY SOLUTIONS LTD	East Ham	A	0
+Fast Pop Specs Ltd	Ellesmere Port	A	0
 FASTINO LIMITED	East Riding Of Yorkshire	A	0,4
 Fat Cafe Limited	Essex	A	0
 Fateh 2020 Ltd t/a Fire Donner	Edinburgh	A	0
@@ -1271,7 +1276,6 @@ FRONTLINE GUARDING UK LTD	Enderby	A	0
 Fruit Connection	Edinburgh	A	0
 FTLLOG UK LTD	Erith	A	0
 FTSH Leicester Ltd T/A Fattoush Urban Lebanese Kitchen	Enderby	A	0
-Fuel Fixer ltd	East Grinstead	A	0
 Fulbeck-House Limited	Edinburgh	A	0
 Full Care Solutions Limited	Evesham	A	0
 Full Circle Wind Services UK Ltd	Edinburgh	A	0
@@ -1300,7 +1304,6 @@ Gama Mediterranean Foods Ltd	Edmonton,London	A	0
 Gamma Energy Limited	Exeter	A	0
 GAMMA SERVICES LIMITED	Essex	A	0
 GAMStuartLtd T/A Edinburgh Pharmacy	Edinburgh	A	0
-Gandhi Indian Cuisine	Exeter	A	0
 Gants Hill Travel Ltd	Essex	A	0
 GARDNER PUZELLI MEDIA LTD.	Edinburgh	A	0
 Garland Hoff Limited	Exeter	A	0
@@ -1343,6 +1346,7 @@ Gissons Limited T/A Gissons Hotel	Exeter	A	0
 Gjeta Hightech Electric Ltd	Egham	A	0
 GL Attractions Limited	Edinburgh	A	0
 GLASGOW LIFE LTD	East Kilbride	A	0
+Glencare Homes Limited	Exeter	A	0
 Glenholme Healthcare group	Eton	A	0
 Glentzes Tech Limited	Edinburgh	A	0
 Global Commerce & Industry Ltd	Edinburgh	A	0
@@ -1369,6 +1373,7 @@ Good Food Asian Supermarket Ltd	Edinburgh	A	0
 Good News Nwk Ltd	Edmunds	A	0
 Good-Loop Ltd	Edinburgh	A	0
 Gooding & Co Ltd t/a Data Privacy Advisory Service	Exeter	A	0
+Goodson Associates	Edinburgh	A	0
 GORGUIE FISH LTD t/a Chippy Junction	Edinburgh	A	0
 Gormley Kitchens Ltd	Enniskillen	A	0
 Gospodinov Health Ltd	Essex	A	0
@@ -1480,7 +1485,6 @@ Highlands Borders Care Home Ltd	Exeter	A	0
 Hikapee Ltd.	Epsom	A	0,3
 Hillview Healthcare ltd	Edinburgh	A	0
 HILTON LODGE CARE LIMITED	Edinburgh	A	0
-HIMALAYAN G4 LIMITED t/a The Everest	Edinburgh	A	0
 HIMIBRA LTD	Edwalton	A	0
 Hinchley Wood Learning Partnership	Esher	A	0
 Hindles Limited	Edinburgh	A	0
@@ -1555,6 +1559,7 @@ Iformis Limited	Edinburgh	A	0
 IHybrid Ltd	Edinburgh	A	0
 IIEE Global Engineers Ltd	Essex	A	0
 IIISIX3 Food and wine	Essex	A	0
+iKAD Architects Limited	Edinburgh	A	0
 Imaged Reality Limited	Esher	A	0
 Imagedata (trading division of ITW Limited)	Essex	A	4
 Imaginate	Edinburgh	A	0,3
@@ -1599,7 +1604,6 @@ Integrated Family Support Limited	Enfield	A	0
 INTEGRATED FOSTERING SERVICES LTD	Enfield	A	0
 Inteldis ltd	Edinburgh	A	0
 Intelligent Growth Solutions Ltd	Edinburgh	A	0
-Intercontinental Foods (Scotland) Ltd Trading as Tuk Tuk Restaurant	Edinburgh	A	0
 InterFlex Group	Edinburgh	A	0
 InterGen (UK) Ltd	Edinburgh	A	0
 International Sustainable Forestry Coalition	Edinburgh	A	0
@@ -1663,7 +1667,6 @@ Jaspa (UK) Limited	Essex	A	0
 Javed Quality Halal Meat Ltd	Essex	A	0
 JAY GANESH & RIYA LIMITED	Edinburgh	A	0
 Jay Hanuman CS Ltd	Edgware	A	0
-Jays Homecare Ltd	Enfield	A	0
 Jays Pharmacy	Egham	A	0
 JAZDA SUPERMARKET LTD T/A PREMIER	Edinburgh	A	0
 JB Agency	Edinburgh	A	0
@@ -2155,7 +2158,6 @@ Mr Sandiliyan Yoganathan T/A Selva Barbers	Essex	A	0
 Mr Sebastian Sebastianpillai TA Horton Park Express	Epsom	A	0
 Mr Suseetharan Somasuntharam T/As News Rack	Eastbourne	A	0
 MR T BALARAJAH T/A RISE PARK FOOD & WINE	Essex	A	0
-MR WANG EDINBURGH LTD T/A CASSEROLE WANG	Edinburgh	A	0
 MRN GENERAL TRADING LIMITED	Essex	A	0
 Mrs Sriyani Mallika Jayakody	Essex	A	0
 Mrs Tejashriben A Patel T/As Jacksons Convenience Store and Newsagents	Essex	A	0
@@ -2179,6 +2181,7 @@ My cave Ltd	Eltham	A	0
 MY PESP	Eastbourne	A	0
 MY RIDE TAXI APP LTD	Evesham	A	0
 MYOMASTER LIMITED	East Molesey	A	0
+Mys Property Management Limited	Edinburgh	A	0
 MYTEI LIMITED	Erith	A	0
 N&B FOODS EXETER LIMITED	Exeter, Devon	A	0
 N&P LASER & WELLNESS PARTNERS LIMITED	Eastbourne	A	0
@@ -2316,7 +2319,6 @@ Oberlanders Architects LLP	Edinburgh	A	0
 Oberlanders Group LLP	Edinburgh	A	0
 OBJECTIVE LOGISTICS LTD	Essex	A	0
 OBRRO LIMITED	Essex	A	0
-Observe Care Limited	Eastleigh	A	0
 OccamSec Ltd	Edinburgh	A	0
 Occupancy Marketing Limited trading as 80 Days	Edinburgh	A	0
 Ocean Ledger Ltd	Eastbourne	A	0
@@ -2389,6 +2391,7 @@ Parkside Dental Practice	Edinburgh	A	0
 PARKSIDE RESIDENTIAL HOME	Enfield	A	0
 Parvati Ltd t/a Bell Bottom	Edinburgh	A	0
 Passion 4 Care Ltd	Erdington	A	0
+Paterson Dental Care Limited	Eastbourne	A	0
 Pathway	Enfield	A	9
 Patos Construction Ltd	Enfield	A	0
 Patria Private Equity (Europe) Limited	Edinburgh	A	0,4
@@ -2412,8 +2415,8 @@ Perivale Hardware LTD	Ealing	A	0
 PermaCare Limited T/A Mundy House Care Home	Essex	A	0
 Perses Ltd	Edinburgh	A	0
 Person Centred Care Homes	Enfield	A	0
-PERSONALISED COMMUNITY CARE LTD	Enfield	A	0,6
 PETER EAST ASSOCIATES LIMITED	Elstree	A	0
+Peter House Care Ltd	Essex	A	0
 Petra Projects Limited	Edgware	A	0
 PETROFAST METAL & ALLOYS UK LTD (16556856)	England	A	2
 PEVENSEY BAY LIMITED T/A RAIPUR	Eastbourne	A	0
@@ -2524,7 +2527,6 @@ QiO Technologies Ltd	Egham	A	0
 QMADS LTD	Epsom	A	0
 QMPF LLP	Edinburgh	A	0
 QSC UK & Ireland Ltd	Egham	A	0
-QSR FUEL LTD T/a FRESHLY BAKED LTD	East Sussex	A	0
 Quality + Care Solutions Ltd	Easington Colliery	A	0
 Quality Building Envelope Solutions Ltd	East Kilbride	A	0
 QUALITY CARE (SC) LIMITED	Edinburgh	A	0
@@ -2645,6 +2647,7 @@ RISHABHDEV CARE SERVICES LTD	Enfield	A	0
 Rishil Patel T/A Darbys Newsagents	Epsom	A	0
 Rite Track Scotland Limited	Edinburgh	A	0,4
 Rivendale Care Limited	Eastbourne	A	0
+Rivendale Lodge EMI Care Home	East Sussex	A	0
 RIVER EXE HEALTH CARE LTD	Exmouth	A	0
 Rivermede Court Care Home	Egham	A	0
 Riverside Christian Centre	Exeter	A	1,10
@@ -2732,6 +2735,7 @@ Sabret Ltd	Edinburgh	A	0
 Sacro	Edinburgh	A	9
 SAENGSU KOREAN CHURCH	Epsom	A	1
 SAFARI BODYWORKS LTD	England	A	0
+Safe Care Services Ltd	Enfield	A	0
 Safe Packaging Ltd	Epping	A	0
 Safe Truck ltd	Edinburgh	A	0
 Saga D&B Trading and Contracting UK Ltd	England	A	0,2
@@ -2814,7 +2818,7 @@ Seb Steel Ltd	Essex	A	0
 Secomak Ltd	Elstree	A	0
 SECT.RIVER LTD T/A Coogate Convenience Store	Edinburgh	A	0
 SECURE CARE LONDON LTD	Essex	A	0
-Security Alliance Limited	Exeter	A	0
+SECURITY ALLIANCE LIMITED	Exeter	A	0
 SED.Group Ltd. (Serenity Education Group Ltd.)	Eltham	A	0
 SeeByte Ltd	Edinburgh	A	0
 Seeracha Restaurant	Eastbourne	A	0
@@ -2828,7 +2832,6 @@ SENA CARE SERVICES	Egham	A	0
 Senisca Limited	Exeter	A	0
 SENSATIONAL KIDS LTD	Epsom	A	0
 Sentinel Health Care Limited	Elstead	A	0
-Serenity Education Group	Eltham	A	0
 Seres Information Technologie Ltd	Epping	A	0
 Serimax ltd	Evanton	A	0,4,7
 Serveo Industria UK Ltd	Ellesmere Port	A	0,4
@@ -2995,6 +2998,7 @@ SportsPro Limited	Edinburgh	A	0
 Springdene Nursing & Care Homes Ltd	Enfield	A	0
 Springfield Health Services Limited	Emsworth	A	0
 Springfield Properties (Scotland) LTD	Edinburgh	A	0
+Springfield Properties Plc	Elgin	A	0
 Springhill Farms (Pershore) Ltd	Evesham	A	0
 SQUARE COOL LTD	Essex	A	0
 SREE EATERY LTD	Edinghburgh	A	0
@@ -3155,6 +3159,7 @@ Technology-Check LTD	England	A	0
 TECHNOLOGY-TREND LIMITED	Eastleigh	A	0
 TECHSPACE 360 LIMITED	Edinburgh	A	0
 Tecnica Building Services Ltd	Egham	A	0
+Tecozam United Kingdom Limited	Edinburgh	A	0,4
 TED Farriery Services LTD	Eastbourne	A	0
 Ted Wragg Multi Academy Trust	Exeter	A	0
 TEEMORE ENGINEERING LIMITED	Enniskillen	A	0
@@ -3341,7 +3346,6 @@ TIERNEY HOMES LTD	Enniskillen	A	0
 Tierney IT Solutions Ltd	Edgware	A	0
 Tigerbay Palace Limited	Enfield	A	0
 TIKTECH21 LTD	Essex	A	0
-Tilbury Education & Cultural Association	Essex	A	0,1,9,10
 TILDA LIMITED	Essex,	A	0
 Tim Wright Fine Violins	Edinburgh	A	0
 Timber Mate Carpentry Limited	England	A	0
@@ -3493,6 +3497,7 @@ Vida1 Ltd /t/a Piggs Spanish Wine Bar & Cafe	Edinburgh	A	0
 VIEWPARK CARE HOME	Edinburgh	A	0
 Viewpoint Housing Association Limited	Edinburgh	A	0
 Vighnaharta Technology Solutions Ltd	Edinburgh	A	0
+Viking SupplyNet Ltd.	Epworth	A	0
 Vikram Foods Edinburgh Limited t/a Rishis Indian Aroma	Edinburgh	A	0
 Village food and wine	Egham	A	0
 Vineyard (UK) Services Limited. T/A Complete Care Solution	Enfield	A	0
@@ -3518,7 +3523,6 @@ VPI POWER LIMITED	Edinburgh	A	0
 VRS Services Limited	Edgware	A	0
 VWS Westgarth Ltd	East Kilbride	A	0,4,7
 W J & R LIMITED	Essex	A	0
-Waa Construction Ltd	Enfiled	A	0
 WADA EXPRESS LTD	Edgware	A	0
 Waffelato Limited	Eccles	A	0
 Wali Ul Asr Trust	Edinburgh	A	0
@@ -3647,6 +3651,7 @@ ZEETEK ACCOUNTS & CONSULTANCY LTD	Essex	A	0
 Zemits UK Ltd	Epsom	A	0
 ZEN CONSULTANTS (SCOTLAND) LTD	Edinburgh	A	0
 Zen Lifestyle	Edinburgh	A	0
+ZEPHYR SOLUTIONS AND SERVICES LTD t/A ZEPHYR SOLUTIONS	England	A	0
 Zetica Ltd	Eynsham	A	0
 Zionhome Film Production Limited	Edinburgh	A	0,3
 ZOKRIT FOOD LTD T/a Eastern Pavilion Restaurant	Edinburgh	A	0
@@ -3657,4 +3662,6 @@ Zouba Travel Limited	Edinburgh	A	0
 ZSK LONDON LIMITED	Essex	A	0
 Zudu Ltd	Edinburgh	A	0
 Zulfiquar Ali Murtaza t/a Capital Wholesalers	Edinburgh	A	0
+ZUMIN LIMITED t/a THE STRAND HOTEL	Eastbourne	A	0
+Zumo Financial Services Limited	Edinburgh	A	0
 Zunoma Ltd	Eastbourne	A	0

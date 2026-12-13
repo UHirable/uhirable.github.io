@@ -10,7 +10,6 @@
 360 Trading Networks UK Limited	London	A	0,4
 3C HOLDINGS (NW) LTD	Burnley	A	0
 4 Net Technologies LTD (t/a FourNet)	Manchester	A	0
-4-Site Power & Fibre Networks Ltd	Gosport	A	0
 41 Commercial Street Ltd T/A Xi'an BiangBiang Noodles	London	A	0
 43 Harbour News Ltd t/a Harbour News	Whitstable	A	0
 4DS NURSERIES AND PRE SCHOOL LTD	Canterbury	A	0
@@ -234,7 +233,6 @@ Anantharajah Nirosan T/A NIRO EXPRESS	Sidcup	A	0
 Anaya NF Ltd	Surbiton	A	0
 Anchor Nursing and Social Care Limited	Dunfermline	A	0
 Andrew Nurnberg Associates Limited	London	A	0
-ANGEL CARE NORTH LIMITED	Whickham	A	0
 ANGEL HOUSE NURSERY	Stratford	A	0
 ANGEL TRADERS NE LTD	Gateshead	A	0
 Angels Unlimited Nurseries LTD	Thornton Heath	A	0
@@ -259,6 +257,7 @@ Apple-tree (Obelele) Nursery Ltd	London	A	0
 Applecross Nursinghome Ltd	Glasgow	A	0
 Apples and Honey Nightingale CIC	London	A	0
 APPLETREE DAY NURSERIES (WALES) LIMITED	Caldicot	A	0
+Applewood Healthcare (Peterborough) LLP t/a Cherry Grove Nursing Home	Peterborough	A	0
 Applied Network Solutions Limited	Basingstoke	A	0
 Applied Nuclear Physics LTD	Cockermouth	A	0
 AR TELEVISION NETWORK LTD	Dagenham	A	0
@@ -328,7 +327,6 @@ Audley Late Night Pharmacy Limited	Blackburn	A	0
 Australia & New Zealand Banking Group Ltd	London	A	0,4
 Austrian National Tourist Office	London	A	0
 AUTHENTIC SPICE NORTH WEST LIMITED	Porthmadog	A	0
-Auto Easy Network Limited	Rugby	A	0
 AUTO GARAGE NETWORK LTD	Melton Mowbray	A	0
 Auto Network (GB) Limited	Liverpool	A	0
 AUTORAMA (PETERBOROUGH) LIMITED Company number 11241668	Peterborough	A	0
@@ -353,6 +351,7 @@ Axiom Neuromonitoring Ltd	London	A	0
 Ayda Deniz Ltd - T/A Nisa Local	Essex	A	0
 Ayesha Holyhead Ltd T/A Nuha Tandoori	Gwynedd	A	0
 Ayurvedic Nature Care Ltd	Ashton-under-Lyne	A	0
+Azets NI Limited	Belfast	A	0
 AZo Network UK Limited	Manchester	A	0
 B & H NEWS LIMITED	Bolton	A	0
 B & N Building Ltd	London	A	0
@@ -462,6 +461,7 @@ BHANDAL BEERS LTD T/A THE NEW DUNCOW BAR & GRILL	Telford	A	0
 Bhatti Brothers (NW) Ltd	Accrington	A	0
 Bhavinias News	London	A	0
 Bhutta Newsagents	Glasgow	A	0
+Bicester Motion Management Services Newco Limited	Bicester	A	0
 Bidvest Noonan	London	A	0
 Big Gains No Pains Ltd	Borehamwood	A	0
 Bilingual Day Nursery & Pre-School	Ashby de la Zouch	A	0
@@ -514,12 +514,12 @@ BNM NEWCASTLE LIMITED	Tyne And Wear	A	0
 Bobbys News Agents Limited	Bristol	A	0
 Boku Network Services UK Ltd	London	A	0
 Boldyn Networks Group Limited	London	A	0,4
+Bolt & Nut Manufacturing Limited	Birmingham	A	0,4
 Bolt & Nut Manufacturing Ltd	Coseley	A	0
 Bolters Corner Nursing Home	Banstead	A	0
 Bolton Breakers North West Limited	Farnworth	A	0
 BOLTON NEWS LIMITED	Bolton	A	0
 Bolton NHS Foundation Trust	Bolton	A	0
-Bombay Palace Restaurants (Northants) Ltd	Northampton	A	0
 Bonitots LTD T/A Bonitots Bilingual Nursery and Preschool	Greenwich London	A	0
 Bono Properties Number Two Limited	London	A	0
 BONZAI SUSHI & NOODLE LTD	Nottingham	A	0
@@ -540,7 +540,6 @@ Bradford District Care Trust NHS	Bradford	A	0
 Bradford Teaching Hospitals NHS Foundation Trust	Bradford	A	0
 Bradwell Hall Nursing Home Limited	Newcastle Under Lyme	A	0
 BREAD ND BUTTER LTD	Leicester	A	0
-Break Barriers (Nottingham) Ltd	Nottingham	A	0
 BRENTWOOD HOMES LTD T/A SEVEN ARCHES NURSING HOME	Brentwood	A	0
 Brett Nova UK Limited	Sheerness	A	0
 BRIC Management NW Limited	Portsmouth	A	0
@@ -643,7 +642,6 @@ Cannock Coventry Hotel No.1 LLP	Coventry	A	0
 CAPEL NEWS	Ipswich	A	0
 CAPITAL ASSETS (NORTH) LIMITED	Oldham	A	0
 CAPITAL NEWS ENTERPRISE LTD	St Albans	A	0
-CAPITAL TRAINING AND DEVELOPMENT NETWORK	London	A	9
 CAPSTONE CONSTRUCTION (NW) LTD	Manchester	A	0
 CAR SEAT COVERS NOTTINGHAM LTD	Nottingham	A	0
 CARBON NEUTRAL GRANTS LTD	Bradford	A	0
@@ -770,11 +768,11 @@ Circus Day Nursery	Cheltenham	A	0
 Cirrus Nexus Ltd	London	A	0,4
 Cistercian Monastery Nunraw	Haddington	A	1
 Citizens Advice in North & Kent	Tonbridge	A	0
-CITY CONSTRUCTION NETWORK LTD	Ilford	A	0
 City Nails U.K LTD	Birmingham	A	0
 Cityplus Network Ltd	London	A	0
 Civil Service North of Ireland Cricket Club	Belfast	A	11
 CJ Noah Ltd	Ely	A	0
+Clandon Park Nursery Ltd	West Clandon	A	0
 Clapps News Limited	Hayling Island	A	0
 CLASSIC CUISINE OF NORTHAMPTON LIMITED	Northampton	A	0
 Classic Foods NCL Ltd T/A Cha Cha Chai	Newcastle upon Tyne	A	0
@@ -1023,7 +1021,7 @@ Dr S N Gupta and Partners T/A Salisbury Avenue GP Surgery	Barking	A	0
 Dr Shahrzad Yeganeh t/a Newport Road Dental Clinic	Cardiff	A	0
 Draycott Nursing & Care	London	A	0
 Drayton Norwich Ltd T/A Drayton Dental Care	Norwich	A	0
-Dream Care Norwich Ltd TA Fuchsia Homecare Norwich	Taverham	A	0
+Dream Care Norwich Ltd	Taverham	A	0
 DREAM NAILS TVN LTD	Banbury	A	0
 Drombane Nursing Home	Dromore	A	0
 Drs Reddy & Nunn	Bridlington	A	0
@@ -1601,6 +1599,7 @@ Hiyacar Newco Ltd	London	A	0
 HLS News & Booze Limited	Northampton	A	0
 HN WEST HAMPSTEAD LTD trading as Honu Nail Studio	London	A	0
 HNP & SONS LTD T/A GATEWAYS NEWSAGENTS	Leeds	A	0
+Holiday Inn London Luton North	Luton	A	0
 Holland Park Day Nursery	London	A	0
 Hollyfood Ltd - T/A - Nisa Local	Stoke-on-Trent	A	0
 Hollytree Day Nursery	Dewesbury	A	0
@@ -1662,7 +1661,6 @@ Ideal Networks	Brighton	A	0
 IGLESIA NI CRISTO (Church of Christ)	Sunbury on Thames	A	1,10
 Iglu Network Ltd	London	A	0
 Iglu Network Ltd.	London	A	0,4
-Ignite Nursing	Stoke on Trent	A	0
 ILYNOR NEWCASTLE LTD T/A CREAMS CAFE	Gillingham	A	0
 Imagination Preschool & Nursery Ltd	London	A	0
 Impact Women Network CIC	Bradford	A	0
@@ -1702,6 +1700,7 @@ Inspired Homes Network Ltd	Conwy	A	0
 Inspired Pet Nutrition Ltd	Topcliffe	A	0
 Integra NeuroSciences Ltd	Staines	A	0
 Integrated Clinical Oncology Network UK Ltd	Wimbledon	A	0,4
+Integrated Nursing Home Ltd	Leighton Buzzard	A	0
 Integrity NDT Limited	Chester	A	4
 Intensive Care National Audit & Research Centre	London	A	0
 Interior Night Limited	London	A	0
@@ -1875,6 +1874,7 @@ KENNETH NG SURGERY LTD T/A Gooseberry Dental Practice.	Ipswich	A	0
 Kensal House Nursery Limited	London	A	0
 Kent & Medway Mental Health NHS Trust	Maidstone	A	0
 Kent Community Health NHS Foundation Trust	Ashford	A	0
+Kent Neuro Therapy Centre	Canterbury	A	0
 Keoghs Nicholls Lindsell & Harris LLP	Altrincham	A	0
 Keren's Nursery	London	A	0
 KERRYHILL ENGINEERS LTD T/A NEWSAGENT AND GIFT OF LONDON	London	A	0
@@ -1948,7 +1948,6 @@ Kumarasamy Ratha T/A Gibbon Newsmarket	Newhaven	A	0
 KVS TRADERS LTD T/A STAR NEWS FOODSTORE	Coventry	A	0
 Kyodo News	London	A	4
 L&H Nails Ltd	Sheffield	A	0
-L&K CANNINGTOWN NO.1 LTD	London	A	0
 L4 Norfolk Ltd	Norwich	A	0
 La Casita Nursery	Hove	A	0
 LA NAILS 35 LTD	Eastbourne	A	0
@@ -2053,6 +2052,7 @@ Little Raccoons Day Nursery (Coulsdon) Limited	Coulsdon	A	0
 Little Raccoons Day Nursery (Elstree) Limited	Elstree	A	0
 Little Raccoons Day Nursery (Finchley) Limited	Finchley	A	0
 Little Raccoons Day Nursery (Fitzrovia) Limited	London	A	0
+Little Raccoons Day Nursery (Pinner) Limited	Pinner	A	0
 Little Raccoons Day Nursery (Weybridge) Limited	Weybridge	A	0
 Little Shoes Nursery LTD	Brighton	A	0
 LITTLE STAR NANNIES LTD	London	A	0
@@ -2130,6 +2130,7 @@ M N S Care PLC	Harrow	A	0
 M N S Late Shop and K&K News	Merseyside	A	0
 M PATEL NEWS	Shenfield	A	0
 M S NOOR -UL-HUDHA LIMITED	London	A	0
+M S Solicitors and Notaries Public	Glasgow	A	0
 M THAMILMARAN T/A M N S LATE SHOP	Flintshire	A	0
 M&A Motors Northants Ltd	Northampton	A	0
 M. Najib & Sons Limited	Foston	A	0
@@ -2172,6 +2173,7 @@ Mandarin Ducklings Putney Bridge Nursery	London	A	0
 Manford News	Chigwell	A	0
 Manor Homes Poulton Ltd. T/A Cleveleys Nursing Home	Thornton Cleveleys	A	0
 Mansfield Nottingham Specsavers Limited	Mansfield	A	0
+MANTILLA NETWORK LTD	Manchester	A	0
 Marc Newson Limited	London	A	0
 MARCUS NEIMAN LIMITED	Romford	A	0
 Mare Nostrum Group	Harrogate	A	0
@@ -2316,6 +2318,7 @@ Mohananeethan Muruganantharajah T/A Booze and News	Swansea	A	0
 Molescroft Nursing Home Holdiings	Beverley	A	0
 Momentum Support (NI) Limited	Belfast	A	0
 MONARCH KM LTD T/A DOWNSVALE NURSING HOME	Dorking	A	0
+Monkey Puzzle Day Nursery Altrincham	Altrincham	A	0
 Monkey Puzzle Day Nursery, Surbiton	Surbiton	A	0
 Monkey Puzzle Stoke Newington Day Nursery	London	A	0
 Monkfield Nutrition Ltd	Cambs	A	0
@@ -2936,7 +2939,6 @@ Nashi Limited	London	A	0
 NASHKARUKA PROPERTIES LTD	Batley	A	0
 NASHLEY SOLUTIONS LTD	London	A	0
 NASHRA FASHION LIMITED	London	A	0
-NASHTAWALA LIMITED	Leicester	A	0
 NashTech Limited	London	A	0,4
 Nasi Isda Woodford Ltd	London	A	0
 Nasim & Co. Solicitors Limited	London	A	0
@@ -2953,7 +2955,6 @@ NASRULLAH LIMITED	Preston	A	0
 NASSH HEALTHCARE LTD	Derby	A	0
 NASUNI UK LITD	Oxfordshire	A	0,4
 NASUWT	Birmingham	A	0
-NASYA HEALTH LIMITED	High Wycombe	A	0
 Nat Tech Holdings UK Ltd	London	A	0
 Nat's Tutorial Limited	London	A	0
 Natalia Miyar Limited	London	A	0
@@ -3247,7 +3248,7 @@ NAWAAZ INDIAN RESTAURANT LTD	Leicester	A	0
 Nawab Gillingham Ltd	Gilingham	A	0
 NAWAB TASTE LTD	Birmingham	A	0
 Nawabi Indian Take Away	Oxford	A	0
-NAWABS KITCHEN LONDON LTD	Romford	A	0
+NAWABS KITCHEN LONDON LTD	Ilford	A	0
 Nawafeth Majestic International Aluminium & Glass Work UK Ltd	Slough	A	0
 NAWAIE MOTORING LTD	Northolt	A	0
 Nawwab Saab Nuthall Limited	Nottingham	A	0
@@ -3338,6 +3339,7 @@ NCH MARKETING SERVICES LIMITED TRADING AS SAVI	Corby	A	0
 nCino Global Limited	London	A	0,4
 NCIS Ltd	Stockton-on-tees	A	0
 NCIUL Ltd	London	A	0
+NCL TRADERS LTD	London	A	0
 NCL Trading Ltd T/A Phone Hub	Newcastle upon Tyne	A	0
 NCM Financial UK Ltd	Ilford	A	0
 NCM FINANCIAL UK LTD	London	A	0
@@ -3369,7 +3371,7 @@ NDK Europe Limited	Kingston-upon-Thames	A	0,4
 NDL Software Ltd	Wetherby	A	0
 NDP Studio	Sevenoaks	A	0
 NDPL MANAGEMENT LIMITED	Keighley	A	0
-nDreams Limited	Farnborough	A	0
+nDreams Limited	London	A	0
 NDT Consultants Limited	Coventry	A	0
 NDT Global Services Limited	Stockton on Tees	A	0
 NDT TRADER LTD	Greater Manchester	A	0
@@ -3391,7 +3393,7 @@ Nearcut Limited	London	A	0
 NearForm UK Limited	London	A	0,4
 NearSt Limited	London	A	0
 Nearwater Capital UK Limited	London	A	0
-NEARWAY LIMITED	London	A	0
+NEARWAY LIMITED	Wembley	A	0
 Neasden Computers Limited	London	A	0
 NEASDEN MAIL LIMITED	London	A	0
 Neasham Road Dental Practice	Darlington	A	0
@@ -3427,6 +3429,7 @@ Nedschroef Fasteners Ltd	Oxford	A	0
 NEEDaFIXER Limited	London	A	4
 Needham Market Dental Practice	Needham Market	A	0
 Needham Market Dental practice	Needham Market Ipswich	A	0
+NEEDHAM MARKET DENTAL PRACTICE LIMITED	Ipswich	A	0
 Needham Poulier Solicitors Ltd	London	A	0
 NEEDHAM3 RETAIL LTD	Ipswich	A	0
 Needle n Thread Limited	Bilston	A	0
@@ -3581,7 +3584,6 @@ Nepalese Gurkha	Paignton	A	0
 Nepalese Gurkha Restaurant	St Austell	A	0
 NEPALESE KITCHEN (LONDON) LIMITED	West Ealing,London	A	0
 Nepalese Kitchen Limited	Edinburgh	A	0
-Nepalese Kitchen Southend Limited	Southend-on-Sea	A	0
 Nepalese Kitchen Southend Limited T/A Yak and Yeti	Leigh on Sea	A	0
 NEPALESE MART LTD	Oxford	A	0
 Nepali Kitchen Ltd	Esher	A	0
@@ -3610,7 +3612,7 @@ Nequinox Studios Ltd	Hyde	A	0
 Nera Solutions Ltd	Bromley	A	0
 NERA UK LIMITED	London	A	0,4
 Nerams Ltd	Chilton	A	0
-Nerdio UK Limited	London	A	0
+Nerdio UK Limited	Reading	A	0
 Nerds With Words Ltd	Gateshead	A	0
 NerdWallet Ltd.	Norwich	A	0,4
 Nerlana Ltd T/A Smiley Stars Nursery	Glasgow	A	0
@@ -4034,7 +4036,7 @@ New Kadampa Tradition - International Kadampa Buddhist Union	Ulverston	A	1,10
 NEW KAKORI LTD	London	A	0
 New Karens Unicorn	Edinburgh	A	0
 NEW KASHMIR HALAL MEAT	Birmingham	A	0
-NEW KENYA HALAL BUTCHERS LIMITED	Leytonstone	A	0
+NEW KENYA HALAL BUTCHERS LIMITED	Romford	A	0
 NEW KERALAM LTD	Southend-On-Sea	A	0
 NEW KEY MECHANICAL LTD	London	A	0
 NEW LAHORE LTD	Newport	A	0
@@ -4156,7 +4158,6 @@ NEW SEASONS PRAYER AND PROPHETIC DECLARATIONS LIMITED	Birmingham	A	0,3
 NEW SELECTO LTD	Dunfermline	A	0
 NEW SHADY'S LTD	Kilsyth	A	0
 NEW SHAHI LIMITED	Slough	A	0
-New Shapla Watford Ltd	Watford	A	0
 New Simply Indian ltd	Rhymney	A	0
 New Smart Choices Limited	Wigan	A	0
 New Spice Kitchen Limited	Cardiff	A	0
@@ -4201,7 +4202,7 @@ NEW VISION COFFEE LIMITED	Suffolk	A	0
 New Vision Real Estate Ltd	London	A	0
 NEW VISION TRUST	London	A	0
 New Vison Coffee Europe Limited	Milton Keynes	A	0
-New Vogue International Ltd	Staines-Upon-Thames	A	0
+New Vogue International Ltd	Staines-Upon-Thames	A	0,3
 NEW WAKEFIELD SUSHI LIMITED	Doncaster	A	0
 New Wave Capital Ltd t/a Capital on Tap	London	A	0
 New Wave Restaurants Limited T/A New Wave Ramen	Manchester	A	0
@@ -4389,6 +4390,7 @@ Newmarket Strategy Limited	London	A	0
 Newmedica Worcester Limited	Worcester	A	0
 Newnham College	Cambridge	A	0,12
 NewOrbit Space Ltd	Reading	A	0
+Newpark Childcare (Chiswick) Limited	London	A	0
 Newpark Childcare (Clerkenwell) Limited	London	A	0
 Newpark Childcare (Islington) Limited	London	A	0
 Newpark Childcare (Wandsworth) Ltd	London	A	0
@@ -4434,7 +4436,7 @@ News Market	Swadlincote	A	0
 News Point Premier Express	Mountain Ash	A	0
 News Stop Edinburgh Limited	Edinburgh	A	0
 News4U Limited t/a News4U	Greenock	A	0
-Newsco	Kent	A	0
+Newsco Ltd	Kent	A	0
 Newsco Software Limited	Dumfries	A	0
 Newsells Park Stud	Royston	A	0
 Newsflare Limited	London	A	0
@@ -4528,7 +4530,6 @@ Next Gate Tech Limited	London	A	0,4
 Next Gear International Limited	Doncaster	A	0
 NEXT GEN DIAGNOSTICS UK LTD	Cambridge	A	0,4
 NEXT GEN MEDIA LIMITED	Farnborough	A	0
-Next Generation Construction Ltd	Slough	B	0
 Next Generation ICT LTD (TA Fractional Teams)	London	A	0
 Next Geosolutions UKCS Limited	Norwich	A	0
 Next Jump Limited	London	A	0,4
@@ -4582,11 +4583,11 @@ NEXTSTAGE EVENTS LIMITED	London	A	0,3
 NextStep Training Ltd	London	A	0
 NEXTSTREAM SERVERS LTD	Blackburn	A	0
 NextUp Comedy	London	A	0
-Nextview Consulting UK Limited	Manchester	A	0
 NextWave Consulting Ltd	London	A	0
 NEXTWIX LTD	Harrow	A	0
 NEXUCLOUD AI LIMITED	Stockport	A	0
 Nexudus Limited	London	A	0
+NEXUM Partners Limited	Gatwick	A	0
 NEXURA NEXTGEN LTD	Ilford	A	0
 Nexus (Tyne and Wear Passenger Transport Executive)	Newcastle	A	0
 Nexus 21 I Ltd T/As Dabeli hut Indian Street Food Deli	Harrow	A	0
@@ -4665,6 +4666,7 @@ NGCP LIMITED	London	A	0
 NGE Music ltd	Devizes	A	3
 NGF EUROPE Limited	St Helens	A	0,4
 NGG & More Limited	Southampton	A	0
+NGHTINGALE CARE LIMITED T/A WOODLANDS RIDGE NURSING HOME	Southampton	A	0
 NGK Spark Plugs (UK) Limited	Hemel Hempstead	A	4
 NGM (MIDDX) LTD	Wembley	A	0
 NGM Advertising LTD	London	A	0
@@ -4785,6 +4787,7 @@ Nicholas Hall & Company	Southend-on-Sea	A	0
 Nicholas Jacob Architects LLP	Ipswich	A	0
 Nicholas James Care Homes Ltd	Orpington	A	0
 NICHOLAS KAREL LIMITED	Pinner	A	0
+Nicholas Mee & Company Ltd	Hertfordshire	A	0
 Nicholas Webb Architects PLC	Hertfordshire	A	0
 Nicholas Wylde Goldsmith ltd	Bath	A	0
 Nicholl Plaster Mouldings	Belfast	A	0
@@ -4855,7 +4858,6 @@ Nightingale Cottage Limited	Sandhurst	A	0
 Nightingale Court Care Limited	Waterlooville	A	0
 Nightingale Hammerson	London	A	0,9
 Nightingale Health UK Limited	London	A	4
-Nightingale Home Care (Scotland) Ltd	Falkirk	A	0
 Nightingale Home Care Scotland Ltd	Falkirk	A	0
 Nightingale House Hospice	Wrexham	A	0
 Nightingale Medical Centre	Peterborough	A	0
@@ -4927,7 +4929,7 @@ Nile UK Service Company Ltd	London	A	0
 Nile Wilson Gymnastics	Melksham	A	0
 NILKANTH EXPRESS SUPERSTORE LTD	London	A	0
 NILKANTH LIMITED	Rainham	A	0
-NILKANTH RETAIL ENTERPRISE LTD	Rochdale	A	0
+Nilkanth Retail Enterprise Ltd	Rochdale	A	0
 Nilkanthraj Limited	Eastbourne	A	0
 NILL LIMITED	Croydon	A	0
 NILLKANTH UK LTD	Harrow	A	0
@@ -5192,7 +5194,7 @@ NKC Conveyors (UK) Ltd	Milton Keynes	A	0,4
 NKD MEDICAL LIMITED	London	A	0
 NKD Rathnam Trading Ltd (T/A Chorley Old Road Convenience Store)	Bolton	A	0
 NKLA Healthcare Limited	Emsworth	A	0
-NKM ASSOCIATES LTD	Hayes	A	0
+NKM ASSOCIATES LTD	Hounslow	A	0
 NKM Bristol Ltd	Bristol	A	0
 NKM ENTERPRISE LIMITED	Southampton	A	0
 NKN Retails Ltd	Sittingbourne	A	0
@@ -5549,6 +5551,7 @@ Norm It Ltd	London	A	0
 Norma Care Limited	Aylesbury	A	0
 Norma UK Ltd	Newbury	A	0
 Normah Cafe Ltd	London	A	0
+Normal Computing UK Ltd	London	A	0,4
 Norman Broadbent Executive Search Limited	London	A	0
 NORMAN FORSYTH & SON	Newton Stewart	A	0
 Norman Foster, Margaret Foster, Barbara Foster T/A Greenvale House	Castlewellan	A	0
@@ -5561,7 +5564,7 @@ Normanby Dental	Middlesbrough	A	0
 Normanby Hall Cricket Club	Middlesbrough	A	0,11
 Normanhurst	Bexhill On Sea	A	0
 Normanton Lodge Care Ltd t/as Normanton Lodge Care Home	Bognor Regis	B	0
-Normanton Lodge Limited	South Normanton	A	0
+Normanton Lodge Limited	South Normanton	B	0
 NORMANTON PARK HOTEL LIMITED	Oakham	A	0
 Normanton Retirement Home	Shrewsbury	A	0
 Normative Limited	London	A	0,4
@@ -5623,6 +5626,7 @@ North End Baptist Church	Portsmouth	A	0
 North End Off Licence	King's Lynn	A	0
 North Ferriby Nursing Home	North Ferriby	A	0
 North Finchley Specsavers Hearcare Limited	London	A	0
+North Hants Golf Club Limited	Fleet	A	0
 North Haven Infrastructure III Holdings Limited	London	A	0
 North Heath Care Home Ltd t/a Heathfield Court Care Home	Erith	A	0
 North Highland (UK) Limited	London	A	0,4
@@ -5648,7 +5652,6 @@ North London NHS Foundation Trust (NLFT)	London	A	0
 North London Pizza Limited T/A Dominos Pizza	London	A	0
 North London Pizza Ltd T/A Dominos Pizza	London	A	0
 North London Revival Bookshop	Harrow	A	10
-North London Spice Ltd T/A Bombay Rickshaw	London	A	0
 North london stores	London	A	0
 North London Structures & Groundworks Limited	Bishops Stortford	A	0
 North London Ultrasound Limited T/A Hey Baby 4D Enfield	London	A	0
@@ -5660,7 +5663,7 @@ North Music Trust	Gateshead	A	0,3
 North Mymms Cricket Club	Welham Green	A	11
 NORTH MYMMS PARK LTD	North Mymms	A	0
 North Norfolk Physiotherapy	Aylsham	A	0
-North Northamptonshire Care Ltd	Nottingham	A	0
+North Northamptonshire Care Ltd	Nottingham	B	0
 North of England Zoological Society (NEZS)	Chester	A	0
 North PB Limited	St Asaph	A	0
 North Perrott Cricket Club	Crewkerne	A	11
@@ -5816,12 +5819,13 @@ Northern Schools Trust	Liverpool	A	0
 NORTHERN SHORE (BIRMINGHAM) LIMITED	Birmingham	A	0
 Northern Star Academies Trust	Skipton	A	0
 northern star fishing ltd	Stornoway	A	0
+Northern Star Trading Ltd	Glasgow	A	0
 Northern Star Trading Ltd t/a COSMO ST Enoch	Glasgow	A	0
 Northern Starlight Limited	Gravesend	A	0
 Northern Touch Ltd T/A Hazlewood Castle Hotel	Tadcaster	A	0
 Northern Trust Management Services Limited	London	A	0,4
 Northern Valve & Fitting Company Limited	Blackpool	A	0
-Northern Wolf Trading Company Limited	Liverpool	A	0
+Northern Wolf Trading Company Limited	Birkenhead	A	0
 Northey Tech ltd	Poole	A	0
 Northfield Care Limited	Stroud	A	0
 Northfield Stores Limited	Leicester	A	0
@@ -6053,6 +6057,7 @@ NOVA FOOD TRADERS LIMITED	Derby	A	0
 NOVA GLOBAL PARTNERS LTD	London	A	0
 NOVA HEALTHCARE SERVICES LIMITED	Uxbridge	A	0
 Nova Innovation Ltd	Edinburgh	A	0
+NOVA MARINE CARRIERS UK LIMITED	London	A	0
 Nova Maven Ltd	Livingston	A	0
 NOVA NEST OVERSIGHT LTD	Ferryhill	A	0
 NOVA OF LONDON LTD	London	A	0
@@ -6136,7 +6141,6 @@ Novorise Limited	Pinner	A	0
 Novos Dental Clinic	Birmingham	A	0
 Novotech Clinical Research UK Ltd	London	A	0
 NOVOTECH DIGITAL LTD	London	A	0
-Novotek Solutions UK & Ireland Ltd	Rugeley	A	0
 Novoville Limited	Edinburgh	A	0
 Novum Health Partnership	Catford	A	0
 Novum MedTech Limited	Leigh	A	0
@@ -6168,7 +6172,6 @@ Now & Future Limited	London	A	0
 Now Advertising Limited	London	A	0
 Now Financial Planning Ltd	Cheshire	A	0
 Now First Ltd	London	A	0
-Now Fix Ltd	Milton Keynes	A	0
 Now Medical Studios Ltd	Glasgow	A	0
 Now Peri Peri Ltd	Hornchurch	A	0
 Now-Casting Economics Ltd	London	A	0
@@ -6296,6 +6299,7 @@ NSTT GLOBAL 1 LIMITED	London	A	0
 NSV GROUP LTD	Sunbury on Thames	A	0
 NSX Ltd.	Stowmarket	A	0
 NT GLAZING LTD	Uxbridge	A	0
+NT HOTELS LTD	Mitcham	A	0
 NT INTERNATIONAL PLC	Birmingham	A	0
 NT Island Operations Ltd	Bristol	A	0,4
 NT TRADERS LTD	Ilford	A	0
@@ -6314,8 +6318,8 @@ Ntropy Network, Inc	London	A	0
 NTRS LTD	London	A	0
 NTS Cambridge Holding Ltd	Cambridge	A	4
 NTS LIVE LTD	London	A	0
-NTS Motor Fuel Ltd	Worcester Park	A	0
-NTS Retail Limited	New Malden	A	0
+NTS Motor Fuel Ltd	Hereford	A	0
+NTS Retail Limited	Worcester Park	A	0
 NTT Cloud Communications UK Ltd	London	A	0,4
 NTT Data Business Solutions Limited	London	A	0,4
 NTT DATA Services UK Limited	London	A	0,4
@@ -6404,6 +6408,7 @@ Numberdar Properties Ltd	Leeds	A	0
 NumberEight Technologies Ltd	Norfolk	A	0
 NUMBERLY LTD	London	A	0
 NUMBERS2GO LTD	College way	A	0
+Numberscraft Ltd	Leeds	A	0
 NUMERATOR UK LIMITED	London	A	0,4
 Numerica Risk Management and Consulting Ltd	Leicester	A	0
 Numeritas Limited	London	A	0
@@ -6741,6 +6746,7 @@ PHILIPPINE NATIONAL BANK (EUROPE) PLC	London	A	0,4
 PHJ Stores Ltd T/A Cards 'n' Play	Newport	A	0
 Pho n go RW Ltd	Birmingham	A	0
 Phoenix Chinese News and Entertainment Ltd	Richmond	A	0,4
+Phoenix Global Media Network Limited	Harrow	A	0
 Phoenix Natural Products Ltd	Southall	A	0
 Phone Hub NorthEast Limited	Bishop aukland	A	0
 PHONE N COMPUTER ZONE LTD	Oldham	A	0
@@ -7158,7 +7164,7 @@ Sean Nugent Engineering Ltd	Dungannon	A	0
 Search Newcastle	Newcastle Upon Tyne	A	0
 SEASHELL BEAUTY LTD T/a Seashell Nails & Beauty Supply	London	A	0
 Season Harvest NI Ltd	Claudy	A	0
-SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	A	0
+SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	B	0
 Second Nature Healthy Habits Ltd	London	A	0
 SECOND NATURE LIMITED	London	A	0
 Second To None Care	Durham	A	0
@@ -7244,7 +7250,7 @@ Sierra Nevada Corporation Mission Systems UK Ltd	St Athan	A	0,4
 Sikraft Infotech ( Nuclear Energy ) Limited	Harrow	A	0,4
 SILENT NIGHT MANAGEMENT LTD t/a The Gresham Hotel	London	A	0
 Silsden News Ltd	Silsden	A	0
-Sim Trava (North West) Limited	Altrincham	A	0
+Sim Trava (North West) Limited	Hale	A	0
 Simply Carehome Limited T/A Becket House Nursing Home	Milton Keynes	A	0
 Simply Nature Ltd.	Stonegate	A	0
 Simpsons of North Shields Limited	Whitley Bay	A	0
@@ -7415,7 +7421,6 @@ Stars N Jars (Haverhill) Ltd	Haverhill	A	0
 Start Bright Nursery Limited	Edinburgh	A	0
 START Network	London	A	0
 Statement Group Limited, trading as Novos	London	A	0
-station hotel newcastle ltd	Newcastle upon tyne	A	0
 Station News	Chester	A	0
 Station news	Rhyl	A	0
 Station Newsagents Limited	Hayes	A	0
@@ -7507,7 +7512,6 @@ Surf n Turf Limited	Leicester	A	0
 Surrey & Borders Partnership NHS Foundation Trust	Leatherhead	A	0
 Surrey 100 Limited T/A The Normandy Hotel	Renfrew	A	0
 Surrey and Sussex NHS Trust	Redhill	A	0
-Sushi Haven Chikchak Noodles	Borehamwood	A	0
 Sushi Nara Ltd	Guildford	A	0
 Sussex Community NHS FoundationTrust	Brighton	A	0
 Sussex Nightstop Plus Limited	East Sussex	A	0
@@ -7651,7 +7655,7 @@ The Eveline Day Nursery Schools Ltd	Wandsworth	A	0
 The Family Tree Day Nursery Limited	Sidcup	A	0
 THE FIELDS NURSING HOME LTD	Newport	A	0
 The Fish n Chip Shop LTD	Norwich	A	0
-The Fruit Tree Day Nursery	Camberwell	A	0
+THE FLORENCE NIGHTINGALE FOUNDATION	London	A	0
 The Garden Nursery	Acton	A	0
 The Glen Nursing Home ltd	Shipley	A	0
 The Global Strategy Network Ltd	London	A	0
@@ -7711,7 +7715,6 @@ The National Energy Foundation	Milton Keynes	A	0
 The National Energy Hub	Birmingham	A	0
 The National Exhibition Centre Limited	Birmingham	A	0,3
 The National Gallery	London	A	0,3
-The National Hotel Inn Ltd	Dingwall	A	0
 The National Mathematics & Science College	Coventry	A	0
 The National Youth Orchestra of Great Britain	London	A	0,3
 The Native Hotel Company Limited	Gloucester	A	0
@@ -8078,7 +8081,7 @@ VJ Assets Ltd T/A Best Western Northfields Ealing Hotel	Slough	A	0
 VLONDON NAILS DESIGN LTD	Harlow	A	0
 VMT Trading Ltd t/a Nearby	Belfast	A	0
 Vorg Ltd T/A Southwoods Nursing Home	Northallerton	B	0
-VRD Networkers Limited	Rickmansworth	A	0
+VRD Networkers Limited	Amersham	A	0
 Vristhi News	Thames Ditton	A	0
 VRM News agent	South Croydon	A	0
 VS2 Networks Limited	Slough	A	0

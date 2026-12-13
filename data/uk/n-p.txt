@@ -27,6 +27,7 @@
 247 PEST CONTROL LTD	Ilford	A	0
 25 St.Johns Practice Ltd	Oxford	A	0
 2A PRODUCTIONS LIMITED	London	A	0
+2K Polymer Systems Ltd	Alfreton	A	0
 3 KILNS Pub	Leicester	A	0
 3 Peaks Health Limited	London	A	0
 3 Primos Ltd	Bradford	A	0
@@ -35,6 +36,7 @@
 360 Property Development Limited	Penge	A	0
 365 IT PRO LIMITED	London	A	0
 365 Placement Solutions limited	Grawley	A	0
+38 Pottery Ltd	London	A	0
 3A PRESTIGE UK LTD	Slough	A	0
 3A'S Petroleum Ltd	Wigan	A	0
 3D Healthcare Ltd T/A Proheal Pharma	Taunton	A	0
@@ -42,7 +44,6 @@
 3PLS Platform Limited	Amersham	A	0
 4 Healthy Pets Ltd	Northampton	A	0
 4 Stars Private Limited	Westcliff-on-Sea	A	0
-4-Site Power & Fibre Networks Ltd	Gosport	A	0
 415 PALAETTE LTD	London	A	0
 432 Presents CIC	Glasgow	A	3
 4DS NURSERIES AND PRE SCHOOL LTD	Canterbury	A	0
@@ -250,7 +251,6 @@ Abington Park View Care Home	Northampton	A	0
 AbleCare (PHILIPHAUGH) LTD	London	A	0
 ABM Precast Solutions Ltd	Tuxford	A	0
 Abney Dental Practice	London	A	0
-ABP Penston	Glasgow	A	0
 ABQ Hospitality & Property Management UK Ltd	Bournemouth	A	0
 ABR PIZZERIA LIMITED t/a CASTLE BISTRO	Wrexham	A	0
 ABRAHAM NATURAL PRODUCE LTD	Keston	A	0
@@ -445,7 +445,6 @@ AK BUILDERS HEATING & PLUMBING LIMITED	Birmingham	A	0
 AK DEVELOPMENT PROJECTS LTD	High Wycombe	A	0
 AK HOT PIZZA 4 U LTD	London	A	0
 AK PARCEL SERVICES LTD	Ilford	A	0
-AK Pharma Ltd	Willand	A	0
 AK PHONES & ACCESSORIES LTD	Southall	A	0
 AK Premuim Events	Luton	A	0
 AK PROMISE LTD	Norfolk	A	0
@@ -582,6 +581,7 @@ Alpha Pumping Solutions Ltd	West Hanningfield	A	0
 ALPHA UK PROPERTIES LIMITED	South Croydon	A	0
 Alpha Venue & Event People Ltd	London	A	0
 Alpha-Imperial Private Ltd	Leicester	A	0
+Alphabet Print Limited	London	A	0
 Alpine Grove Partners (UK) Ltd	London	A	0,4
 Alpine Property Surveys Ltd	East Morden	A	0
 alsager dental practice	Stoke	A	0
@@ -735,14 +735,13 @@ Another Place Lakes Limited TA Another Place The Lake	Ullswater	A	0
 Another Place the Machrie Limited T/A The Machrie	Isle Of Islay	A	0
 ANP Pharma (London) Limited	London	A	0
 ANRC Physiotherapy Clinic	Horsham	A	0
-ANS Properties Constructions Limited	Watford	A	0
 ANSELL ELECTRICAL PRODUCTS LIMITED	Warrington	A	0,4
 Anston Physiotherapy Ltd	Sheffield	A	0
 ANTHOLOGY THEATRE PRODUCTIONS LIMITED	London	A	3
 ANTICA PULTENEY BRIDGE LTD	Bath	A	0
 Antin Infrastructure Partners UK Limited	London	A	0,4
 Antipodes Partners (UK) Limited	London	A	0
-Anton Paar (UK) Ltd.	St Albans	A	0
+Anton Paar (UK) Ltd.	Luton	A	0
 Antonias Pizza Limited	Rowley Regis	A	0
 Antrim House Dental Practice	Wolverhampton	A	0
 Anukampa Bhikkhuni Project	Oxford	A	1,10
@@ -785,6 +784,7 @@ Apple Print Limited	Newbury	A	0
 Appleby Care Pvt Ltd	High Wycombe	A	0
 APPLEBY PROPERTIES LTD	London	A	0
 Appletree Dental Practice	Scarborough	A	0
+Applewood Healthcare (Peterborough) LLP t/a Cherry Grove Nursing Home	Peterborough	A	0
 Applied Data Science Partners Ltd	London	A	0
 Applied Nuclear Physics LTD	Cockermouth	A	0
 Applied Photophysics Ltd	Leatherhead	A	0
@@ -843,6 +843,7 @@ Arden Photonics Limited	Solihull	A	0
 Ardersier Port (Scotland) Ltd	Inverness	A	0
 ARDIT PAINTERS & DECORATORS LTD	Gravesend	A	0
 Ardmac Performance Contracting Limited	Manchester	A	0,4,7
+ARENA PROJECTS SPORT AND ENTERTAINMENT MANAGEMENT LTD	Cardiff	A	0
 Arete Capital Partners LLP	Liverpool	A	0
 Argenta Projects Limited	London	A	0
 Argentil Capital Partners (UK) Limited	London	A	0
@@ -901,6 +902,7 @@ Artistry Production LTD	London	A	0,3
 Artusi (Peckham) Limited	Chertsey	A	0
 Arulanantham Ramasamy And Swarna Arulanantham Trading As Fambrough Post Office And Convenience Store	Kent	A	0
 Arundel Park Lodge	Brighton	A	0
+Arya Projects Limited	Stanmore	A	0
 ARYAN FOODS LICHFIELD LTD T/A Pepes	Lichfield	A	0
 ARZANA LIMITED - T/A Pepe's	London	A	0
 AS (WALES) LTD T/A PREMIER	Llanharry	A	0
@@ -1196,6 +1198,7 @@ Baljogi Pvt Ltd	Norfolk	A	0
 Ball Beverage Packaging Europe Limited	Luton	A	0,4
 Ballad Estate Limited T/A Pahli Hill Bandra Bhai	London	A	0
 BALLINER POLO LTD	Stroud,	A	0
+Balloch Premier Limited	Glasgow	A	0
 Ballyholme Dental Practice	Bangor	A	0
 Balmoral Pharmacy	Northampton	A	0
 Balmore Park Surgery	Reading	A	0
@@ -1395,6 +1398,7 @@ BESTONE LEIGH PARK LIMITED	Havant	A	0
 Bestway Panacea Healthcare Limited	Manchester	A	0
 Beta Best Produce Ltd	Eastleigh	A	0
 Beta Pharmaceuticals Limited	Witham	A	0
+Better Aim Limited T/A City Pharmacy	London	A	0
 Better Pick Ltd	Worksop	A	0
 Better Pizza Co. Ltd	Westerham	A	0
 Better Planet UK Ltd	Potters Bar	A	0
@@ -1424,6 +1428,7 @@ Bibs Polishers Jewellery Workshop LLP	London	A	0
 Bica Italian Ltd T/A Cresci Pizzeria	York	A	0
 Bicester Pizza Limited	Bicester	A	0
 BICKLEY PARK CRICKET CLUB LIMITED	Bromley	A	11
+Biddick Breaking and Pre Training Ltd	Yeovil	A	0
 Bierley Superstore and post office	Bradford	A	0
 Big Bear Plastic Products Limited	Droitwich	A	0
 Big Bowl Pho Ltd	East Sussex	A	0
@@ -1597,7 +1602,6 @@ Bolton Halal Meat & Poultry Limited	Bolton	A	0
 BOLTON PAINTING DECORATING & DESIGNING LTD	Bolton	A	0
 Bolttech Device Protection (UK) Limited	London	A	0
 Bombay Palace Coventry Limited	Coventry	A	0
-Bombay Palace Restaurants (Northants) Ltd	Northampton	A	0
 BOMBAY PANAORAMA LTD T/A TEXAS STEAKHOUSE	Alresford	A	0
 Bombora Wave Power Europe Ltd.	Pembroke Dock	A	4
 Bompas & Parr Studio Ltd	London	A	0
@@ -1706,7 +1710,6 @@ Bridge Petroleum Limited	London	A	0
 Bridge Road 1 Ltd t/a Bridge Road Pharmacy	Farnborough	A	0
 Bridge Street Pharmacy	Loughborough	A	0
 BRIDGE SUPER STORE LIMITED T/A Bridge Street Premier	Maidenhead	A	0
-Bridgedale PCN	Preston	A	0
 Bridgehouse Pub Company Ltd	Bingley	A	0
 Bridgelea Primary School	Manchester	A	0
 Bridges Family Practice	Belfast	A	0
@@ -1743,7 +1746,6 @@ Bristol Pizza Master Limited	Bristol	A	0
 BRISTOL SECURITY AND PROPERTY MANAGEMENT LTD	St Werburghs	A	0
 Bristol-Myers Squibb Pharmaceuticals Limited	Denham	A	0,4,7
 Bristol786 Limited, T/a Papa John's	Bristol	A	0
-BRITANNIA DESIGN AND PRINTING LIMITED	Birmingham	A	0
 Britannia Pharmaceuticals Ltd	Reading	A	0
 Britannia Row Productions Limited	Weybridge	A	0,3
 British Association for Performing Arts Medicine	London	A	0
@@ -1770,7 +1772,6 @@ Bromford Precision Solutions Limited	Leicester	A	0
 Bromley by Bow Health Partnership	Bromley By Bow	A	0
 Bromley Capital Partners (UK) LTD	London	A	0
 Brompton Medical Centre Partnership	Earls Court	A	0
-Bronx Properties- Gloucester	Gloucester	A	0
 Brook Medical Partnership Limited	Northampton	A	0
 Brook Street Planning Ltd	London	A	0
 BROOKFIELD FINANCIAL PLANNING LTD	Altrincham	A	0
@@ -1820,6 +1821,7 @@ BTS Property Solutions Ltd	Pinner	A	0
 Bubbal Beauty Parlour Ltd	Witney	A	0
 Bubble and Pho Limited	Portsmouth	A	0
 Buckhurst Plant Hire Limited	Waterfoot	A	0
+Buckingham Parish Church	Buckingham	A	0
 Buckland Post Office & Stores	Dover	A	0
 Bucks Pharmacies Limited T/A Cowley Pharmacy	High Wycombe	A	0
 Bucks Polythene Ltd	Leicester	A	0
@@ -1853,7 +1855,6 @@ Burton Pizza Limited	Burton upon Trent	A	0
 Burwell Village College Primary School	Cambridge	A	0
 Bury GP Practices Ltd	Bury	A	0
 Bury House Dental Practice	Stowmarket	A	0
-Bush House Pembroke Holding Limited t/a Glanenig Carehome	Talgarth	A	0
 Bush House Pembroke Limited	Pembrokeshire	A	0
 Bush Pharmacy	London	A	0
 Business Concern Plus Limited T/A Business Concern Plus LTD	Ashton-Under-Lyne	A	0
@@ -2009,7 +2010,6 @@ Care Partners Health Care LTD	Dunfermline	A	0
 Care Perfect Ltd	Stoke on Trent	B	0
 CARE PERSPECTIVES LIMITED	Leicester	A	0
 CARE PESPECTIVE LTD	London,	A	0
-Care Pharma (Romford) Ltd T/A Clockhouse Pharmacy	Romford	A	0
 CARE PHARMACEUTICAL LTD	Birmingham	A	0
 Care Pharmacies LTD	Glasgow	A	0
 Care Plus Devon Ltd	Torquay	A	0
@@ -2023,9 +2023,7 @@ Care Pro (South East) Limited	Bexhill on Sea	A	0
 Care Promise Limited	Stafford	A	0
 Care Properties Limited	Leeds	A	0
 CARE PROPERTY MANAGEMENT LTD	London	A	0
-Care Provision Healthcare Limited t/as Philia Lodge Rest Home	Peterborough	A	0
 Care with Pride Ltd	Luton	A	0
-Care+ Medicines Limited T/ A Wilmslow Road Pharmacy - Chemists & Health Clinic	Manchester	A	0
 Care1 Professional Services LTD	Hamilton	A	0
 Carebase (Guildford) Limited t/a Queen Elizabeth Park	Guildford	A	0
 CAREBUILD CONSTRUCTION & ENGINEERING PVT. LTD	Walsall	A	0
@@ -2214,6 +2212,7 @@ Chelmsford Learning Partnership	Chelmsford	A	0
 CHELMSFORD PRESBYTERIAN CHURCH	Chelmsford	A	1,10
 Chelmsford Srinivasa Perumal Temple	Chelmsford	A	1,10
 Chelsea Painters And Decorators Ltd	Wembley	A	0
+CHELSEA PHOTOS LIMITED	London	A	0
 Chelsea Pre-Prep Limited	London	A	0
 Chelsea Private Equity Group	London	A	0
 CHELSFIELD PHARM LTD	Orpington	A	0
@@ -2243,10 +2242,8 @@ Chet Valley Medical Practice	Loddon	A	0
 CHG UK PVT LIMITED	Edinburgh	A	0
 CHIBISM LTD T/A PREMIER	London	A	0
 Chichester Park Hotel Limited	Chichester	A	0
-Chichester Physio Ltd	Chichester	A	0
 Chichester Smiles Dental Practice Ltd	West Sussex	A	0
 CHICKEN & PIZZA EXPRESS (LEIC) LTD	Leicester	A	0
-Chicken Express Pizza Ltd	Ilford	A	0
 Chicken Palace Royale (Birchills) Ltd	Walsall	A	0
 CHICKEN PELACE LTD	Grantham	A	0
 CHICKEN VALLEY PERI PERI LONDON LTD	London	A	0
@@ -2375,6 +2372,7 @@ CJAY PROPERTY MANAGEMENT LTD	London	A	0
 CJR Propulsion Ltd	Southampton	A	0
 CJV Dining Ltd t/a Mr Wang Hot Pot	Cambridge	A	0
 CK PROPERTIES AND FAMILY OFFICE LIMITED	London	A	0
+Clandon Park Nursery Ltd	West Clandon	A	0
 Clare Healthcare Ltd t/a Tamworth Pharmacy	Tamworth	A	0
 Claremont dental Practice	Seaford	A	0
 Claremont Park Limited	Edinburgh	A	0
@@ -2572,6 +2570,7 @@ Cootehill Poultry Products Ltd	Derby	A	0
 Copenhagen Offshore Partners A/S, UK Branch	Edinburgh	A	0,4,7
 Copenhilll Ltd T/A Pendruccombe House	Launceston	A	0
 Copland Property Limited	Glasgow	A	0
+Copley Point Capital Limited	London	A	0
 Copper Pine Studio LLP T/A Palmer & Co.	Storrington	A	0
 Copper Platter Limited T/A Hitchki	Stockport	A	0
 Copthorne Care Homes Ltd T/as Penlee Residential Care Home	Cornwall	A	0
@@ -2633,7 +2632,6 @@ Court Drive Dental Practice	Hillingdon	A	0
 Courtyard Dental Practice	Shrewsbury	A	0
 Covalense Global UK Private Limited	London	A	0
 Cove Park	Helensburgh	A	0
-Covenant Players (UK) Trust	Cwmbran	A	1,10
 Coventry and Warwickshire Partnership Trust	Coventry	A	0
 COVENTRY GRILL LTD (PIZZA CLUB)	Telford	A	0
 Coventry Property Certification Limited	Coventry	A	0
@@ -2709,6 +2707,7 @@ Crossroads Pantomimes Ltd.	London	A	3
 Crossroads Properties Ltd	Portadown	A	0
 Crouch End Physiotherapy & Associates Ltd T/A Wellbeing Centres	London	A	0
 Crown Clinic London Ltd t/a Putney Dentists	London	A	0
+CROWN CREST PARTNERS LTD	Ilford	A	0
 Crown Gas & Power Limited	Bury	A	0
 Crown Line Property Developments Ltd	Leicester	A	0
 Crown Office and Procurator Fiscal Service	Edinburgh	A	0
@@ -2787,7 +2786,6 @@ D&A RETAILS LTD T/A PREMIER LONGRIDGE	Preston	A	0
 D&D Patel Limited	Romford	A	0
 D&D Porter Limited T/A Caremark (Guildford & Woking)	Woking	A	0
 D&G PRIVATE LTD	Gateshead	A	0
-D&G Property and Investment Ltd	Slough	A	0
 D&M SERVICE PROVIDER LTD	Rotherham	A	0
 D&N Convenience Store Limited T/A Premier Willow Road Store	Castleford	A	0
 D. Price & Associates Ltd.	Solihull	A	0
@@ -2887,6 +2885,7 @@ De Vere Care Partnership LTD	London	A	0
 DE WINTON FIELD PRACTICE	Tonypandy	A	0
 DEAL A PROPERTY LTD	Bolton	A	0
 Dean & Cauvin Young People's Trust	Edinburgh	A	0
+DEAN (PH) LIMITED	Gateshead	A	0
 Dearne Valley Group Practice	Rotherham	A	0
 Dearnlea Park Residential Care Home	Rotherham	A	0
 Dears Pharmacy & Travel Clinic	Lochgelly	A	0
@@ -3139,6 +3138,7 @@ Dr Delair Khider T/A The Warren Practice	Middlesex	A	0
 Dr Eline Pedersen Ltd t/a Aberdeen Chiropractic Clinic	Aberdeen	A	0
 Dr Finlay's Private Practice	Birmingham	A	0
 DR GILKAR AND PARTNER	Bradford	A	0
+Dr Haider & Partners	Coventry	A	0
 Dr Harris & Partners	Glasgow	A	0
 Dr Holden and Partners	Matlock	A	0
 Dr Holloway & Partners T/as Macklin Street Surgery	Derby	A	0
@@ -3491,6 +3491,7 @@ Elite Care Professionals Limited	Liverpool	A	0
 ELITE CARE PVT LIMITED	Portsmouth	A	0
 Elite Detailing and Protection	London	A	0
 ELITE GADGETS REPAIR LTD T/A PHONES DOCTOR	Bradford	A	0
+ELITE HIMALAYAN ADVENTURES PRIVATE LIMITED	Basingstoke	A	0
 Elite Partners LTD	Exeter	A	0
 Elite Peri Peri London Limited T/A Elite Peri Peri	London	A	0
 Elite Physical Medicine	Aylesbury	A	0
@@ -3574,7 +3575,6 @@ Engage Technology Partners Limited	Ipswich	A	0
 ENGI PRO (ENGINEERING PROFESSIONAL SERVICES) LIMITED	Rayleigh	A	0
 ENGINE CARE PARTS LIMITED	Brentford	A	0
 Engineered Performance Coatings Ltd	Cardiff	A	0
-Engineered Solutions (Projects) Ltd	Newcastle Upon Tyne	A	0
 ENGINEERING PLASTICS LIMITED	Cookstown	A	0
 Engineering Projects Protechnology Ltd	London	A	0
 English PEN	London	A	3,9
@@ -3702,7 +3702,6 @@ Eveready Pharma Ltd T/A Lewis Pharmacy	Ealing	A	0
 Everest Pharmacy Chorlton	Manchester	A	0
 Everest Pharmacy Darwen	Lancashire	A	0
 Everest Pharmacy Ltd	Manchester	A	0
-Everest Production LTD	Smethwick	A	0,3
 Everglen Capital Partners LLP	London	A	0
 Evergreen Power UK Ltd	South Croydon	A	0
 EVERLASTING ARMS3327 CARE PVT LTD	Dartford	A	0
@@ -3798,7 +3797,7 @@ Fairvue Partners Ltd	London	A	0
 Faisal Pervez T/A	Walsall	A	0
 Faith Pharmacy (Hulme) Ltd	Manchester	A	0
 Falco Private Office Limited	London	A	0
-FALCON PURCHASING SERVICES LIMITED	London	A	0
+FALCON PURCHASING SERVICES LIMITED	London	A	0,4
 Falconer Print & Packaging Ltd	Elland	A	0
 Falguni Patel t/a Shiv News	Essex	A	0
 Family Dental Practice	Brighton	A	0
@@ -3813,6 +3812,7 @@ Fane Productions Limited	London	A	0
 Fans (UK) Limited T/A Dominos Pizza	West Malling	A	0
 Fantasia Productions Ltd	Gateshead	A	0,3
 Faraday Partners LLP	London	A	0
+FARADAY PREDICTIVE LIMITED	Tunbridge Wells	A	0
 Farago Projects LTD	London	A	0
 Fareye Technologies Pvt Ltd	Milton Keynes	A	0
 Faringdon Pizza Limited	Faringdon	A	0
@@ -3833,6 +3833,7 @@ FAST FOOD PACKAGING LTD	Wednesbury	A	0
 Fast Pace Riders Ltd	Romford	A	0
 FAST PACE TRANSFER LIMITED	London	A	0
 Fast PC & Mobile Tech LTD	Leeds	A	0
+Fast Pop Specs Ltd	Ellesmere Port	A	0
 FAST PROPERTY DEVELOPERS LTD	Brentford	A	0
 Fast Property Management Limited	London	A	0
 FAST TRACK PIZZA LIMITED TA Chop Wok	Birmingham	A	0
@@ -3951,6 +3952,7 @@ Fisher and Paykel Healthcare Limited	Maidenhead	A	0
 Fishergate Primary School	York	A	0
 Fisk Fire Protection Ltd	Chelmsford	A	0
 Fitness Business Profits	Worthing	A	0
+FitPharm Limited t/a Chobham Pharmacy	Woking	A	0
 FITRADE PARTNERS LTD (GB) (12493307)	London	A	0
 Fitton Hill Post Office	Oldham	A	0
 Fitz Partners Limited	London	A	0
@@ -4121,6 +4123,7 @@ Fulham Palace Trust	London	A	0
 FULHAM PHARMACY LTD	London	A	0
 FULHAM PO LTD	London	A	0
 FULL VOLUME PR LIMITED	Manchester	A	0
+Functional Movement Physiotherapy Limited	Liverpool	A	0
 Funicular Productions Ltd	Dudley	A	0
 FUNTAZIA SOFT PLAY LTD	Blackburn	A	0
 Fuocos Pizza Franchising Limited	Cuffley	A	0
@@ -4172,7 +4175,6 @@ GABS Heating and Plumbing Solutions Limited	Northampton	A	0
 Gadcet Properties Limited	London	A	0
 Gafoor Pure Halal Limited	Preston	A	0
 Gafoor Pure Halal Retail Ltd	London	A	0
-Galaxy Foods (PVT) Ltd	Bournemouth	A	0
 GALAXY GREEN POWER ENERGY LTD	Ilford	A	0
 GALLERIES MEDICAL PRACTICE	Washington	A	0
 Gallery Dental Practice Ltd	Haywards Heath	A	0
@@ -4264,7 +4266,6 @@ GH Pizzas Ltd t/a Pizza Hut Delivery	Brentford, Middlesex.	A	0
 GH Punjab Ltd	Leicester	A	0
 GHC & PARTNERS LTD	London	A	0
 GHO Capital Partners Advisory Ltd	London	A	0,4
-GHO Capital Partners LLP	London	A	0,4
 Ghulam Mustafa T/A Flakes Dessert Parlour	Prestwick	A	0
 GHURKAS PARKSIDE NEPALESE LTD	Paignton	A	0
 GI Partners UK Holdings Ltd	London	A	0,4
@@ -4299,6 +4300,7 @@ Glebe Medical Practice	Lesmahagow	A	0
 Glebe Park Surgery	Lincoln	A	0
 Glebe Primary School	Uxbridge	A	0
 Glebedale Medical Practice	Stoke-On-Trent	A	0
+Glebelands Practice	London	A	0
 Gleet Productions Ltd	London	A	0
 Glencairn Dental Practice	Bebington	A	0
 Glencoe Properties Limited	Burton on Trent	A	0
@@ -4445,7 +4447,6 @@ GRAND PLAZA KENSINGTON LIMITED	London	A	0,4
 Grand Plaza Serviced Apartments	London	A	0
 GRAND SLICE PIZZA LTD	Sale	A	0
 Grand Tours Travel Ltd T/A Grand Prix Grand Tours	London	A	0
-GRAND UNION PUB CO LTD	Towcester	A	0
 GRANDADS TASTEE PATTIES (UK) LTD	Birmingham	A	0
 Grande Prosperity Development Consultancy Ltd	London	A	0
 Grange Park Junior School	London	A	0
@@ -4680,6 +4681,7 @@ Hamish Powell Studio Ltd	London	A	0
 HAMMER PROPERTY MAINTENANCE LTD	Stockport	A	0
 Hammersmith and Fulham Central PCN Limited	London	A	0
 Hammersmith and Fulham Partnership	London	A	0
+Hammersmith Preschool Willows Limited	London	A	0
 Hammond Partners LLP	London	A	0
 Hampden Gurney CE Primary School	London	A	0
 Hampshire Pharmaceuticals Limited	Hampshire	A	0
@@ -4692,7 +4694,6 @@ Hancroft Developers Private Limited	London	A	0,4
 Hand Picked Hotels Limited	Sevenoaks	A	0
 Handmade Speciality Products Ltd	Exhall	A	0
 Handsworth Medical Practice	Sheffield	A	0
-HANGLETON DENTAL PRACTICE LIMITED	Hove	A	0
 Hanh Hoang T/a Nail Plaza	Twickenham	A	0
 Hanmere Polythene Limited	Hertfordshire	A	0
 HANNAH RETAIL LTD T/AS PREMIER EXPRESS	Margate	A	0
@@ -4831,6 +4832,7 @@ Heckfield Management Limited t/a Heckfield Place	Hook	A	0
 Hednesford Medical Practice	Cannock	A	0
 Heirs and Graces Private Day Nursery	St. Helens	A	0
 Helabhoomi Products Limited	Grays	A	0
+Helabhoomi Products Ltd	Grays	A	0
 Heler Foods Packing	Penrhyndaedraeth	A	0
 HELI & POWER LIMITED	London	A	0,4
 Helios Investment Partners LLP	London	A	0
@@ -4846,6 +4848,7 @@ HENGE PROJECT MANAGEMENT LTD	Oxon	A	0
 Hengeler Mueller Partnerschaft von Rechtsanwaelten mbB	London	A	0,4,7
 Hengoed Park (Swansea) Limited	Swansea	A	0
 Henley & Partners UK Ltd	London	A	0
+Henley Road Pharm Ltd	Coventry	A	0
 Henlly Robert-Atputhanathan t /a Jet Petrol Station	Woking	A	0
 Henry Costa Partners Limited	London	A	0
 Herald Packaging Limited	Corby	A	0
@@ -5039,7 +5042,8 @@ Hoyland Medical Practice	Barnsley	A	0
 Hozah Parking Limited	Guildford	A	0
 HP8 PROPERTY LTD	London	A	0
 HPS Investment Partners (UK) LLP	London	A	0,4
-HR Path UK Ltd	Rickmansworth	A	0
+HR PATH LEGACY LIMITED	Rickmansworth	A	0
+HR PATH UK LTD	London	A	0
 HR Pharma Limited	Bolton	A	0
 HR Prittlewell Limited t/a Hunt Roche	Thorpe Bay	A	0
 HR SECURITY AND PROTECTION SERVICES LTD	Oldham	A	0
@@ -5064,7 +5068,6 @@ Hull Pound Plus LTD	Hull	A	0
 Human Rights Project Management Ltd	London	A	0
 Humble Pie Productions Limited t/a Studio Ramsay	London	A	3
 Hummingbird UK Partners Limited	Birmingham	A	0
-Hummingbird UK Partners Limited	London	A	0,4
 Hummingle Technology And Media Private Limited	Stoke-on-trent	A	0
 Humphries and Parks Ltd	West Malling	A	0
 HUNAR PROPERTY LTD	Peterborough	A	0
@@ -5144,6 +5147,7 @@ IDI PLUMBING LTD	Enfield	A	0
 IDM Practical Solutions LTD	Wembley	A	0
 IEA Environmental Projects Ltd	Cheltenham	A	0
 IEMS PROPERTIES LIMITED	London	B	0
+IFG Pensions Ltd	Liverpool	A	0,4
 IFS GLOBAL MARKETING LIMITED T/A PROPERTY SOLUTIONS	Birmingham	A	0
 IG Private Ltd	Sheffield	A	0
 iGene Entertainment Services Private Limited	London	A	0
@@ -5574,7 +5578,6 @@ JK PROPERTY LTD	Hereford	A	0
 JKR PHARMA LTD	London	A	0
 JKS Pubs Ltd	London	A	0
 JLR PARK LTD	Swindon	A	0
-Jmazra Ltd T/A Johnnos Pizza	Reading	A	0
 JMC PACKAGING LTD	Craigavon	A	0
 Jmc Physiocures	Glasgow	A	0
 JMD BRISTOL PROPERTIES LIMITED	Bristol	A	0
@@ -5667,7 +5670,6 @@ JUDDS PHARMA LTD trading as Judds Chemist	London	A	0
 Judge & Priestley LLP	Bromley	A	0
 JULCOM PROPERTY MANAGEMENT LTD	London	A	0
 Julian Chiropractic Limited t/a Greenwich Chiropractic & Physiotherapy	London	A	0
-Julius Oshafi T/A IL Pellegrino	Watrord	A	0
 Juniper Catering Limited trading as The Flour Pot Bakery	Brighton	A	0
 Juniper Partners Limited	Edinburgh	A	0
 Juno Planning and Environmental Ltd	Belfast	A	0
@@ -5706,7 +5708,6 @@ K& S Partners limited T/ as Price Crushers	Glasgow	A	0
 K&M PARTNERS LTD	London	A	0
 K-TEK PLUMBING LTD	London	A	0
 K. B. PROTEC LTD	Sheffield	A	0
-K.H. Potatoes Ltd	Walsall	A	0
 K.S.R RETAIL LIMITED T/A Moss Bridge Post Office	Darwen	A	0
 K2 Partnering Solutions Holding Co Ltd	London	A	0,4
 K2K Limited (Allesley Post OFfice and Convenience Store)	Coventry	A	0
@@ -5989,7 +5990,6 @@ KP Pankhania Ltd	Wembley	A	0
 KP Pay Limited	London	A	0
 KP Premier Care Ltd	Northallerton	A	0
 KPA PRIVATE LIMITED	Eltham	A	0
-KPH Paradise Ltd T/A One Stop	Birmingham	A	0
 KPI Partners UK Private Limited	London	A	0
 KPY PHILLIPS YOUNG LLP	Surrey	A	0
 KQ PARTNERS LTD	Sheffield	A	0
@@ -6032,6 +6032,7 @@ Kuvari Partners (UK) Services Limited	London	A	0
 Kuwait Petroleum Corporation	London	A	0,4
 Kuwait Petroleum International Ltd	Woking	A	0,4
 KV & SONS LTD T/as Premier Wragby Store	Lincolnshire	A	0
+KVP Medicare Limited T/A Birch Pharmacy	Letchworth Garden City	A	0
 KVS Property Management Limited	Morden	A	0
 KX Power Limited	London	A	0
 KYA PIZZA LTD T/A KYA PIZZA	Houghton Le Spring	A	0
@@ -6176,7 +6177,6 @@ LDR Eduventures Pvt Ltd	London	A	2
 Le Page Architects Ltd	Plymouth	A	0
 Le petit francais ltd	Edinburgh	A	0
 LE PETIT SAINT LIMITED	London	A	0,4
-Le Poer Polo Limited	Binfield	A	11
 Le Pont Ltd T/A The Fox & Hounds	Egham	A	0
 Le Pritchitt & Company Limited	Newtownards	A	0
 LE PURPLE LTD	Stanford-Le-Hope	A	0
@@ -6217,7 +6217,6 @@ Leicestershire Partnership NHS Trust	Leicester	A	0
 Leigh Pharmacy Limited	London	A	0
 Leigh Road post office	Leigh on Sea	A	0
 Leigh View Medical Practice	Wakefield	A	0
-Leith Hill Plant Ltd	Ockley	A	0
 Leith Planning Limited	London	A	0
 Lemon Crispy Chicken and Pizza	Luton	A	0
 Lemon Head Prints Limited	London	A	0
@@ -6322,6 +6321,7 @@ Little People Nurseries Limited	London	A	0
 Little Petra Limited	Cambridge	A	0
 Little Petra Ltd	Papworth Everard	A	0
 Little Pomona Ltd	Bromyard	A	0
+Little Raccoons Day Nursery (Pinner) Limited	Pinner	A	0
 Little Sisters of the Poor	London	B	0,1,10
 Little Stoke Post Office	Bristol	A	0
 Little Stoke Primary School	Little Stoke	A	0
@@ -6572,6 +6572,7 @@ M PATWARY LIMITED	London	A	0
 M Polo Limited	London	A	11
 M R BROTHERS LIMITED T/A Brothers Peri Peri Hot And Sweet	Southend On Sea	A	0
 M RIVERSIDE PUBLIC HOUSE LTD	Ashford	A	0
+M S Solicitors and Notaries Public	Glasgow	A	0
 M S Z CORPORATE SERVICES PROVIDER UK LTD 14856521	England	P	2
 M U Plant Hire Limited	Stoke On Trent	A	0
 M Z Media Production Ltd	Stockpory	A	0
@@ -6584,7 +6585,7 @@ M&N KHOHAR LTD T/A RAJAS PIZZA BAR	Glasgow	A	0
 M&P Care Pvt Ltd	Peterborough	A	0
 M&S Kingston Limited t/a Roosters Piri Piri	Kingston-Upon-Thames	A	0
 M&V Patel Ltd T/A MKS Store	Shrewsbury	A	0
-M-Tec Engineering Projects Ltd	Coventry	A	0
+M-Tec Engineering Projects Ltd	Birmingham	A	0
 M. M. YOUNES PROPERTIES LTD	Newcastle Upon Tyne	A	0
 M. O'Brien (Plant Hire) Ltd	St Albans	A	0
 M. POULTRY SERVICES (NI) LIMITED	Armagh	A	0
@@ -6612,6 +6613,7 @@ Machinery Plant Services Ltd	Northampton	A	0
 Mackays Hotel Partnership	Wick	A	0
 Mackenzie's Pharmacies Limited	Hull	A	0
 Macleod Pipework Engineering Limited	Sheffield	A	0
+MACLEODS PHARMA UK LIMITED	Billingham	A	0
 Macmillan Publishers International Limited	Basingstoke	A	0,4
 Macquarie Group Services Australia Pty Ltd (UK Branch)	London	A	0,4
 Macro Advisory Partners LLP	London	A	0
@@ -7048,6 +7050,7 @@ MILZ PILLZ LTD T/A THE VILLAGE PHARMACY	Cambridge	A	0
 Mim Pharmacy Limited	London	A	0
 MIMA BROTHERS LTD T/A Pizza Nova	Billingham	A	0
 MINDFULL PRESENCE LTD	Blackburn	A	0
+Minerva Photographics Limited	Bolton	A	0
 Minet Green Health Practice	London	A	0
 Mini Professionals Dance Academy Ltd	Kidlington	A	0
 Ministerio Palavra Genuina - Christ Apostolic Church London Ltd	London	A	1
@@ -7066,6 +7069,7 @@ Miss Patina Ltd	London	A	0
 MISS PHO LTD	Liverpool	A	0
 Mission Ghana Prayer Outreach Ministry Ltd	London	A	0,1
 Mission Grove Primary School	London	A	0
+Mission Mars People Limited	Manchester	A	0
 Mission Produce UK	Dartford	A	0
 Missionary Society of St Paul	Brixton	A	1,10
 Mississippi Chicken and Pizza	Dagenham	A	0
@@ -7161,6 +7165,7 @@ Mongoose Publishing Limited	Swindon	A	0
 MONIKA PALKA HOSPITALITY LTD T/A CREATIVE INDIAN KITCHEN	Sandbach	A	0
 MONIKA SPRUTH & PHILOMENE MAGERS LIMITED	London	A	0
 Monisha & Sabina Ltd trading as Pipasha	Cambridge	A	0
+Monkey Puzzle Day Nursery Altrincham	Altrincham	A	0
 Monkey Puzzle Day Nursery, Surbiton	Surbiton	A	0
 Monkey Puzzle Stoke Newington Day Nursery	London	A	0
 Monkmoor Dental Practice Limited	Shrewsbury	A	0
@@ -7188,7 +7193,6 @@ Moonlight Childcare Limited T/A Moonlight Nursery & Preschool	London	A	0
 MOONLIGHT PVT LIMITED T/A GREAT HIMALAYAS NEPALESE RESTARUANT AND BAR	Southport	A	0
 Moor Park Capital Partners LLP	London	A	0
 Moor Park Charitable Trust Ltd	Ludlow	A	9
-MOOR PARK HOUSE LIMITED	Preston	A	0
 Moorclose Pharmacy	Workington	A	0
 Moore Pharma Ltd	Southampton	B	0
 Moorside Precision Ltd	Poole, Dorset	A	0
@@ -7449,6 +7453,7 @@ MyPath Ltd trading as The Progress Project	Worthing	A	0
 MYPOS PAYMENTS LTD	London	A	0
 Myricx Pharma Limited	London	A	0
 Myrtle Care Providers Limited	Cheshunt	A	0
+Mys Property Management Limited	Edinburgh	A	0
 MYWORLD Creative Projects	London	A	9
 N & M PIZZAS AND INDIAN TAKE AWAY LTD	Colchester	A	0
 N N P FOODS LTD	Milton Keynes,	A	0
@@ -7528,6 +7533,7 @@ Neath Port Talbot County Borough Council	Neath	A	0
 NEDAL FOOD PRODUCTS LTD	Walsall	A	0
 Needham Market Dental Practice	Needham Market	A	0
 Needham Market Dental practice	Needham Market Ipswich	A	0
+NEEDHAM MARKET DENTAL PRACTICE LIMITED	Ipswich	A	0
 Needham Poulier Solicitors Ltd	London	A	0
 Needle Point Education Limited	London	A	0
 NEELA NIL PRIVATE COMPANY NI LTD T/A THE INDIAN TERRACE	Ballynahinch	A	0
@@ -7644,6 +7650,7 @@ NEXGEN PHONE LTD	Birmingham	A	0
 NEXT WAVE PARTNERS LLP	London	A	0
 NextGen Planners Limited	Manchester	A	0
 NextLevel Pro Ltd t/a Guard dog Digital	Ipswich	A	0
+NEXUM Partners Limited	Gatwick	A	0
 Nexus (Tyne and Wear Passenger Transport Executive)	Newcastle	A	0
 Nexus En Ltd T/A ProTax Plus Accountants	Manchester	A	0
 Nexus Packaging Ltd	Glasgow	A	0
@@ -7948,6 +7955,7 @@ One Peak Partners LLP	London	A	0
 One Plus Restaurant Limited	Manchester	A	0
 One Point Consulting Ltd	London	A	0
 One Polo Limited	Maidstone	A	0
+One Pool And Spa Wellness Manufacturing Trade Ltd	Beverley	A	0
 One Stop Phone Solution Ltd T/AS Sunny Phones and Computers	Sheffield	A	0
 One Stop Service Point Ltd	London	A	0
 Onebrother Private Limited	Manchester	A	0
@@ -8033,7 +8041,6 @@ Osmans Dental Practices	Coventry	A	0
 Osterley Park Group Ltd	Isleworth	A	0,3
 Other People's Sculpture Limited	London	A	0
 Otsuka Pharmaceutical Europe Ltd	Windsor	A	0,4
-Otto Parade Limited	Chislehurst	A	0
 OUI CHEF FRUIT AND PRODUCE LIMITED	London	A	0
 Our Health Partnership	Birmingham	A	0
 Our Lady of Dolours RC Primary School	London	A	0
@@ -8256,6 +8263,7 @@ Pacific Asset Management	London	A	0
 Pacific Basin Shipping (UK) Limited	London	A	0,4
 Pacific Biosciences UK Limited	West Wickham	A	0,4
 Pacific Brands Limited	Preston	A	0
+Pacific Care Limited	Glasgow	A	0
 Pacific Care Services Ltd	Sheffield	A	0
 Pacific Care Solutions Limited	Ilford	A	0
 PACIFIC CONSTRUCTION LIMITED	London	A	0
@@ -8266,6 +8274,7 @@ Pacific International Recruitment Limited	Norwich	A	0,4
 Pacific Investments Management Limited	London	A	0,4
 Pacific Life Re Services Limited	London	A	0,4
 Pacific Prime Consultants Limited	London	A	0,4
+Pacific Produce Limited	Thame	A	0
 Pacific Rim Security Consultancy UK Ltd	London	A	0
 Pacific Seafood Ltd	Slough	A	0
 Pacific Security Systems Ltd	London	A	0
@@ -8289,7 +8298,6 @@ PAD THAI EXPRESS LIMITED t/a Pad Thai Express / Home-Dish	London	A	0
 Pad Thai House Group Ltd	London	A	0
 Padda Care Homes Ltd	Swansea	A	0
 Padda Care Ltd	Swansea	A	0
-Padda Group Ltd	Llanelli	A	0
 Padda Retail Ltd	Mansfield	A	0
 Padda Specialist Care Limited	Swansea	A	0
 Paddenburg & Co Limited	East Sussex	A	0
@@ -8327,6 +8335,7 @@ PAG Advisers LLP	London	A	0
 PAG SHEET METAL LIMITED	London	A	0
 PAGE ALLIANCE HEALTHCARE LIMITED	Leeds	A	0
 PAGE Creative Limited	Leigh-On-Sea	A	0
+Page Digital Agency Limited	Leigh-On-Sea	A	0
 Page Up People Ltd	Derby	A	0,4
 Page\Park Limited	Glasgow	A	0
 Pagelove Ltd	Swanage	A	0
@@ -8602,7 +8611,6 @@ Panicker and Fraser Ltd	Haverfordwest	A	0
 Panificio Italiano Limited	Iver	A	0
 PANJ TARA MOTION PICTURES LTD	Wolverhampton	A	3
 PANJAB CORPORATE LTD	Ilford	A	0
-Panjab Logistics Limited	Oxford	A	0
 Panjab Radio Ltd	Hayes	B	0,3
 PANJABI GUARDIAN & MULTI-LINGUAL PUBLISHERS LTD	Handsworth, Birmingham	A	0
 Panjeeri Ltd	Hayes	A	0
@@ -8846,7 +8854,6 @@ Pari Retail Limited	Bristol	A	0
 PARI-CHEM LTD	Cambridge	A	0
 Pariche Limited	London	A	0
 Parihar Construction Limited	Hounslow	A	0
-PARIKAR LIMITED T/A HIMALAYAN CURRY	Lincoln	A	0
 Paris Baguette UK Co. Ltd	London	A	0
 Paris Georgia ltd	London	A	0
 Paris Luxury Collection Ltd	Barking	A	0
@@ -8906,6 +8913,7 @@ Park Medical Practice	Shepton Mallet	A	0
 PARK N FLY BIRMINGHAM LTD	Oldham,	A	0
 Park News	Macclesfield	A	0
 PARK NEWS LTD	Southampton	A	0
+Park Pictures London Limited	London	A	3
 Park Place Dental Practice	Cardiff	A	0
 Park Place Technologies Limited	London	A	0
 Park Plaza Hospitality Services (UK) Limited	London	A	0
@@ -9139,6 +9147,7 @@ Passenger Transport Software Limited	London	A	0
 PassEntry Limited	Cobham	A	0
 Passer LARS UK Limited	Gateshead	A	0
 Passiflora Ltd	Golders Green	A	0
+PASSINC LTD	London	A	0
 Passion 4 Care Ltd	Erdington	A	0
 Passion Bakery Limited	Beckenham	A	0
 Passion Blend Limited	Leicester	A	0
@@ -9156,7 +9165,6 @@ PASSION SECURITY LTD	Slough	A	0
 PASSION SOLUTIONS LTD	Uxbridge	A	0
 PASSION TECHNOLOGIES LTD	Chigwell	A	0
 Passion Transport Limited	Colchester	A	0
-Passion Tree Care Service Ltd	Chelmsford	A	0
 PASSION TREE CARE SERVICES LTD	Chelmsford,	A	0
 Passion4Fusion	Armadale	A	0
 Passionate About Care Ltd	Petersfield	A	0
@@ -9214,10 +9222,11 @@ PATEL STANELY LOCAL	Wakefield	A	0
 Patel Taylor Architects Ltd	London	A	0
 Patel's Chemist Ltd t/a Click2Pharmacy	Oldham	A	0
 Patel's Food and Chaat Limited T/As Patel's Food and Chaat	Leicester	A	0
+Patel's General Store Ltd T/as Grange Store	Gillingham	A	0
 PATELS GROUP LTD T/A THE SWAN HOTEL	Hythe	A	0
 Patera Engineering Ltd	Stoke on Trent	A	0
 Paterson & Cooke (UK) Ltd.	Cornwall	A	0,4
-Paterson Dental Care Limited	Falmouth	A	0
+Paterson Dental Care Limited	Eastbourne	A	0
 Paterson Wood Limited	London	A	0
 Patersons Quarries Limited	Coatbridge	A	0
 Patersonsimons & Co (Africa) Ltd	Brighton	A	0
@@ -9771,6 +9780,7 @@ Pembroke College	Cambridge	A	0,12
 Pembroke Communications Ltd (trading as Pembroke and Rye)	London	A	0
 Pembroke Dock Community School	Pembroke Dock	A	9
 Pembroke Dock Specsavers Limited	Pembroke	A	0
+Pembroke Haven (Residential Homes) Ltd	Pembroke Dock	A	0
 Pembroke Investment Managers LLP	London	A	0
 Pembroke Media Group Limited	London	A	3
 Pembroke Medical Group	Paignton	A	0
@@ -9779,6 +9789,7 @@ Pembroke Privacy UK Ltd	Eastbourne	A	0
 Pembroke Real Estate LLC	London	A	0,4
 Pembrokeshire County Council	Haverfordwest	A	0
 Pembrokeshire Property Management Ltd	Saundersfoot	A	0
+PEMROS DENTAL PRACTICE LTD	Plymouth	A	0
 Pemsa UK Limited	Leeds	A	0,4
 Pen Y Garth Care Homes Ltd	Wrexham	A	0
 Pen-coed Residential Care Home	Saundersfoot	A	0
@@ -9788,6 +9799,7 @@ Penarth Post Office	Penarth	A	0
 Penash Ltd	Croxdale	A	0
 Penates Properties	Weybridge	A	0
 Penceat Medical Ltd	London	A	0
+Pencil and Brick Architects Ltd	London	A	0
 Pencombe Hall Limited	Bromyard	A	0
 Pendennis Care Home	Paignton	A	0
 Pendennis Shipyard Limited	Falmouth	A	0,4
@@ -9859,6 +9871,7 @@ Pennine Distribution Centre Limited	Rochdale	A	0
 Pennine GP Alliance Limited	Halifax	A	0
 Pennine House Limited	Whitchurch	A	0
 PENNINE KENNEDY LIMITED	Manchester	A	0
+PENNINE MANUFACTURING LIMITED	Bolton	A	0
 PENNINE PNEUMATIC SERVICES LTD	Brighouse	A	0
 PENNINE SOCIAL CARE	Oldham	A	0
 Pennine Weavers Ltd	Keighley	A	0
@@ -10021,6 +10034,7 @@ Perez Literary & Entertainment Ltd	London	A	0
 Perez-Llorca UK LLP	London	A	0,4
 PERFECT (LONDON) LTD	London	A	0
 Perfect Associates Group Limited	Hazel Grove	A	0
+Perfect Balance Clinic Ltd	Hatfield	A	0
 Perfect Beauty Reading LTD	Reading	A	0
 PERFECT CALL HEALTHCARE LTD	Portsmouth	A	0
 Perfect Care Group Limited	Cambridge	A	0
@@ -10069,12 +10083,14 @@ Perfectly Aligned Chiropractic Clinics Ltd t/a Stoke Chiro Spinal Health Centre	
 PerfectTaste AV Ltd	London	A	0
 Perfectus Biomed Ltd	Warrington	A	0
 Perfetti Van Melle - PVM UK	Berkshire	A	0,4
+Perfetti Van Melle - PVM UK Limited	Berkshire	A	0,4
 Perficient UK Limited	Oxford	A	0,4
 PERFICIO TRADING LTD T/A FODAL ORIENTAL SUPERMARKET	London	A	0
 Perforce Software UK Ltd	Bracknell	A	0,4
 Perform Content Services Limited	London	A	0,4
 PERFORM ENGINEERING SERVICES LTD	Watford	A	0
 Perform Workshops Ltd.	London	A	0
+PERFORMANCE CONSULTANTS (INTERNATIONAL) LTD	London	A	0
 Performance H0 Ltd	London	A	0
 Performance Horizon Group Limited T/A Partnerize	Newcastle Upon Tyne	A	0
 Performance Improvement Ltd	Newtown	A	0
@@ -10188,7 +10204,7 @@ Personal Homecare Pharmacy	Leicester	A	0
 Personal licence courses LTD	West Drayton	A	0
 Personal Security Service Limited t/a PSS Secure Transport	Rochester	A	0
 Personal Touch Care Services Ltd	Crawley	A	0
-PERSONALISED COMMUNITY CARE LTD	Enfield	A	0,6
+PERSONALISED COMMUNITY CARE LTD	London	A	0,6
 PERSONALISED FAVOURS LIMITED	Bradford	A	0
 Personalized Care Ltd	Hinckley	A	0
 Personalized Care Plus Ltd	Derby	A	0
@@ -10261,6 +10277,7 @@ Peter Copsey Engineering Ltd	Witham	A	0
 PETER EAST ASSOCIATES LIMITED	Elstree	A	0
 Peter Eastwood Plants LTD.	Hassocks	A	0
 Peter Hambro Limited	Newbury	A	0
+Peter House Care Ltd	Essex	A	0
 Peter Lang	Oxford	A	0
 Peter Madsen Marine Contractors UK ltd.	Wakefield	A	0,4
 Peter Marsh Consulting Ltd	Winchester	A	0
@@ -10347,6 +10364,7 @@ PetSafe Limited	Halesowen	A	0
 PetsApp Ltd	London	A	0
 Pettifor Group Limited	Nottingham	A	0
 Petts Wood Mandarin-English Preschool	Bromley	A	0
+PETTY, WOOD & CO. LIMITED	Andover	A	0
 Petunia Holdco Ltd	Radlett	A	0
 PETWORTH NEWS LIMITED	Petworth	A	0
 PEU (TRE) LIMITED	London	A	0
@@ -10366,6 +10384,7 @@ PEXLTA SFX LIMITED	Burnley	A	0
 Pexton Bradbury and Co Ltd	London	A	0
 Pezu Limited T/A Rice Guys	London	A	0
 PF TRADING LIMITED	Milton Keynes	A	0
+Pfaudler Ltd	Bolton	A	0
 PFC Elite finish ltd	Ludlow	A	0
 PFD Publications Ltd	London	A	0
 Pfeifer Drako Limited	Crewe	A	0,4
@@ -10620,6 +10639,7 @@ Phoenix Education Centre	Belfast	A	9
 Phoenix Equity Partners Limited	London	A	0
 Phoenix Filling Station Ltd T/A Phoenix Filling Station (BP/Costcutter)	West Yorkshire	A	0
 PHOENIX FX LIMITED	London	A	0
+Phoenix Global Media Network Limited	Harrow	A	0
 PHOENIX GLOBALTRANS SOLUTIONS LIMITED	Rickmansworth	A	0
 PHOENIX GOLD HOME CARE & SUPPORT LIMITED	Nuneaton, Warwickshire	A	0
 Phoenix Group Management Services Limited	Birmingham	A	0,4
@@ -10739,12 +10759,12 @@ PHONES XPERT LIMITED	London	A	0
 PHONESUPPLIES LIMITED	Luton	A	0
 PHONETASTIC UK LTD	South Croydon	A	0
 PHONEX381 LTD	London	A	0
+Phonexa, Ltd	Bournemouth	A	0
 Phonez 4 You LTD	Darlington	A	0
 PHONEZXPERT LIMITED t/a Phone Expert.	Ipswich	A	0
 Phonnix Ltd	London	A	0
 PHOS CYCLE LIMITED	Birmingham	A	0
 Phos Ltd	Hatfield	A	0
-Phos Services Ltd	Bromley	A	0
 Phosphonics Limited	Wantage	A	0
 Photo London Ltd	London	A	0
 Photo Paper Direct Limited	Watford	A	0
@@ -10954,6 +10974,7 @@ Pillar Nursing Placements Ltd	Sheffield	A	0
 PILLAR OF ZION	London	A	1,10
 Pillar Project Worldwide Limited	London	A	0
 PillarFour Securities LLP	London	A	4
+Pillarhouse International Limited	Chelmsford	A	0
 PILLARS OF TRUTH MINISTRIES	London	A	9,10
 PillBox Chemists Ltd	Slough	A	0
 Pillcare Pharma Limited	Sheffield	A	0
@@ -11039,7 +11060,6 @@ PingPong Payment (UK) Limited	London	A	0
 PINGYOU LIMITED	London	A	0
 Pinion Services Limited	Wakefield	A	0
 PINK BERRY CARS LIMITED	Chadwell Heath	A	0
-PINK CASTLE LIMITED	Bridgnorth	A	0
 Pink Eatery Limited	Luton	A	0
 Pink Elephant EMEA Limited	Reading	A	0
 Pink Fort Limited	Luton	A	0
@@ -11081,7 +11101,6 @@ PINNACLE STRATEGIES LIMITED	London	A	0
 Pinnacle Trade UK Ltd	Watford	A	0
 PINNACLE UK SERVICES LTD	London	A	0
 Pinnacle Vehicle Management Ltd	Bolton	A	0
-PINNACLE VISION UK LTD	Hounslow	A	0
 Pinnacle Wealth Management LLP	Canary Wharf	A	0
 Pinnacle Works Ltd	Chichester	A	0
 PINNACLEARC LTD	Ashford	A	0
@@ -11478,7 +11497,7 @@ Plantacorp UK Ltd	Newark	A	0
 Plantation Farm Ltd	Tadley	A	0
 PLANTATION VILLA UK PVT LTD	Hereford	A	0
 Plantex Group Ltd	Canterbury	A	0
-Plants Paradise Ltd	Hounslow	A	0
+Plants Paradise Ltd	Woking	A	0
 PlantSea Ltd	St Asaph	A	0
 PlantWorks Ltd	Sittingbourne	A	0
 Plantworx Limited	Bristol	A	0
@@ -11539,7 +11558,6 @@ Platinum Asset Protection Ltd	Leeds	A	0
 PLATINUM CAPITAL MANAGEMENT LIMITED	London	A	0
 Platinum Care (Devon) Ltd t/a Hyne Town House	Dartmouth	A	0
 PLATINUM CARE 4 U	Nelson	A	0
-Platinum Care Homes (Stanwell) Ltd	Stanwell	A	0
 PLATINUM CARE LIMITED	Hertford	A	0
 Platinum Care Solutions Ltd	Portchester	A	0
 PLATINUM COACH HIRE LIMITED	High Wycombe	A	0
@@ -11637,6 +11655,7 @@ Plex Properties Ltd	Surbiton	A	0
 Plexaa Limited	London	A	0
 Plexicate Ltd	London	A	0
 Plexus Corp (UK) Ltd	Kelso	A	0,4
+PLG Consultants LTD	Devon	A	0
 PLGA LTD	London	A	0
 PLI Cleaning Services Ltd	Manchester	A	0
 PLI CLEARANCE LIMITED	Smethwick	A	0
@@ -11842,8 +11861,8 @@ POE Pastry LTD	Rugeley	A	0
 Poeticgem Limited	Watford	A	0,4
 POFI Limited UK	Stirling	A	0
 Poilane Limited	London	A	0
+Poindexter Labs Ltd	Ascot	A	0
 Poineer Ltd	Brentford	A	0
-POINT BLANK FRUIT LIMITED	Lamberhurst	A	0
 Point Blank Limited	London	A	0
 POINT CONSULTANT LIMITED	London	A	0
 Point Four Epos Solutions Ltd	Nottingham	A	0
@@ -11949,7 +11968,6 @@ Polydor Seafood Limited	London	A	0
 Polyfoam XPS	Hartlepool	A	0
 Polygon Productions Ltd	Witney	A	0
 POLYGON PROPERTY LTD	London	A	0
-Polygon Public House Limited	London	A	0
 Polyhealth Ltd	Harrow	A	0
 PolyJohn International Limited	Wetherby	A	0
 POLYMAT	Thamesmead	A	0
@@ -12018,7 +12036,6 @@ POOJA SWEETS & SAVOURIES LTD	London	A	0
 Pooja Sweets (Leicester) LTD	Leicester	A	0
 POOJA SWEETS KINGSBURY LTD.	London	A	0
 POOJA'S CAKE FACTORY LIMITED	London	A	0
-Pookie Richmond Ltd	Richmond	A	0
 Pool Cottages (Kenilworth) Limited T/A Holiday Inn	Aberdeen	A	0
 Poole High School	Poole	A	0
 Poole Home Care	Poole	A	0
@@ -12137,7 +12154,6 @@ Portelet Care Limited	Bournemouth	A	0
 Portelet Cottage Limited	Bournemouth	A	0
 Portelet Manor Limited	Bournemouth	A	0
 Portequip Ltd	Newton Stewart	A	0
-Porter & Lambert UK Ltd	Manchester	A	0
 Porter Bathroom Ltd	Kesh	A	0,6
 Porterbrook Leasing Co Ltd	Derby	A	0
 Porterhouse Medical Limited	Reading	A	0
@@ -12524,7 +12540,7 @@ Pramukh Kids Montessori	Wembley	A	0
 PRAMUKH LTD T/A HEADLEY RAD PREMIER	Liphook	A	0
 Pramukh Private LTD T/A Preston Food & Wine	Wembley,	A	0
 Pramukh Retail Ltd T/A JPK Birmingham	Birmingham	A	0
-Pramukh Trading Limited	St. Georges	A	0
+Pramukh Trading Limited	St. Georges	B	0
 PRANA SOLUTIONS LTD	Romford	A	0
 PRANA.11 UK LTD	Leicester	A	0
 Pranava Kerala Ayurveda Clinic Limited	Harrow	A	0
@@ -12545,7 +12561,7 @@ Pratham UK	London	A	0,9
 Pratheep Tharmaretnam	Rhyl	A	0
 Pratt & Whitney (Canada) UK Ltd	Leighton Buzzard	A	4
 Pratt & Whitney Military United Kingdom Limited	Luton	A	0,4
-Pravas Construction LTD	London	A	0
+Pravas Sustainable Technologies LTD	Worcester	A	0
 Pravas Systems Limited	Reading	A	0
 PRAVEENA MAHENDRARAJAH T/A MARLBOROUGH PREMIER STORE	Isle Of Wight	A	0
 PRAVIN A PATTNI LIMITED T/A MINAR JEWELLERS	London	A	0
@@ -12611,7 +12627,7 @@ Precision Fabrications Andover Ltd	Andover	A	0
 PRECISION HYDRATION LTD	Hinton	A	0
 Precision Medical Clinic Ltd	Macclesfield	A	0
 Precision Microdrives Ltd.	London	A	0
-Precision Ortho Labs Ltd (T/AS -Precision Full Service Dental / @pfsdental	Cardiff	A	0
+Precision Ortho Labs Ltd (T/AS -PFSDental)	Cardiff	A	0
 Precision Pharma Ltd	Slough	A	0
 Precision Polymer Engineering Ltd	Blackburn	A	0,4
 Precision Processing Services Limited	Maydown	A	0
@@ -12800,6 +12816,7 @@ Premiere Care (NE) Ltd	Leyburn	A	0
 Premiere Care (Southern) Limited	London	A	0
 Premiere Care Internatonal Ltd	Leyburn	A	0
 Premiere Real Estate Developments Ltd.	Staines	A	0
+PremierFoodswholesale Ltd	London	A	0
 PREMIERS INN LIMITED	Romford	A	0
 Premise Data UK Limited	London	A	0
 PREMIUM 4S LTD	Haslemere	A	0
@@ -12822,7 +12839,6 @@ Premium Houseware Ltd	Livingston	A	0
 Premium Information Services Ltd	Brentford	A	0
 PREMIUM LABORIS LIMITED	Newry	A	0
 PREMIUM LINE HEALTHCARE SOLUTIONS LIMITED	Leatherhead	A	0
-Premium Property Investment and Management Limited	London	A	0
 Premium Quality Foods Ltd	Ilford	A	0
 Premium Quality Meats Ltd	Bristol	A	0
 Premium Solicitors Limited	Wimbledon	A	0
@@ -12865,6 +12881,7 @@ Presentient Technologies Ltd	London	A	0
 Preservation Capital Partners Limited	London	A	0
 Presho Solutions LTD	Wakefield	A	0
 Presidency London College Limited	London	A	0
+PRESIDENTIAL CARE LIMITED	Milton Keynes	A	0
 Presidents Summit Limited	London	A	0
 Presidio Solutions UK Limited	London	A	0
 Pressbeau Ltd	Gerrards Cross	A	0
@@ -12959,7 +12976,6 @@ Pretium UK Partners Limited	London	A	0,4
 Pretoria Energy Company (Services) Ltd	Cambridge	A	0
 PRETORIA ENTERPRISE LTD	London	A	0
 Pretty 1098 Limited T/A Stewton House Nursing Home	Louth	A	0
-Pretty 1098 Ltd	Louth	A	0
 Pretty 333 Ltd	Market Harborough	A	0
 PRETTY ATTITUDE LTD	Salford	A	0
 PRETTY FRUITERS	Wembley	A	0
@@ -13086,7 +13102,6 @@ Prime Calibre Care Group Ltd	Romford	A	0
 Prime Care (GB) Ltd	Southport	A	0
 Prime Care (UK) Ltd	Southend On Sea	A	0
 Prime Care Domiciliary Ltd	Colchester	A	0
-Prime Care Services Limited	Cardiff	A	0
 Prime Care Services Ltd	Cardiff	A	0
 PRIME CARE SUPPORTED LTD	Staines-upon-Thames	A	0
 Prime Certification Services UK Limited	Cardiff	A	0
@@ -13180,6 +13195,7 @@ PRIMECARE MANGEMENT SERVICES LTD	London	A	0
 Primecare Support Limited	Bedfordshire	A	0
 Primech Building Services	Gillingham	A	0
 Primechoice Property Management Ltd	Manchester	A	0
+PRIMECURE PHARMA LIMITED	London	A	0
 Primed Talent Limited	London	A	0
 Primedeck (U.K) Limited	London	A	0
 PRIMEE STORE LTD	Sheffield	A	0
@@ -13302,7 +13318,6 @@ PRIORATO LIMITED T/A SANTIAGO'S	Bristol	A	0
 PriorcareHomes Limited / Fernlea Residential Home	Stoke-On-Trent	A	0
 PRIORITY ACCOUNTANCY LTD	London	A	0
 PRIORITY CARE HOME LIMITED	Bradford	A	0
-Priority Choice Health Care Limited	Rotherham	A	0
 PRIORITY CONSULTANCY LTD	London	A	0
 Priority Drilling UK Ltd	Edinburgh	A	0
 Priority Engineering Limited	Haywards Heath	A	0
@@ -13391,6 +13406,7 @@ Private White VC Limited	Salford	A	0
 PRIVE INTERNATIONAL LTD	London	A	0
 PRIVEV LTD	London	A	0
 Privia Security Ltd	London	A	2
+PRIVIGLAZE LTD	Slough	A	0
 Priviledge Gateway Ltd	London	A	0
 PRIVILEGE DEVELOPMENTS LTD	London	A	0
 Privilege Solicitors Ltd	Ilford	A	0
@@ -13511,6 +13527,7 @@ Procare Property Management Limited	Bristol	A	0
 PROCARE TEAM LTD	London	A	0
 Procare UK Limited	Bristol	A	0
 Procare Wales Limited	Rhyl	A	0
+Procast Resources Ltd	Hamilton	A	0
 PROCAT INTERNATIONAL LTD	London	A	0
 Proceed Data Management Limited	London	A	0
 Procentia Limited	Bristol	A	0
@@ -13594,6 +13611,7 @@ Professional Beauty Systems Ltd	Renfrew	A	0
 Professional Care Ltd	Leeds	A	0
 Professional Care Support Services Ltd.	Mitcham	A	0
 Professional Carers Wirral Ltd	Wallasey	A	0
+Professional Carers Wirral Ltd	Wirral	A	0
 PROFESSIONAL CLIP AND TRIM	Birmingham	A	0
 Professional Construction Design Services Limited	Chesham,	A	0
 Professional Development Group	London	A	0
@@ -13644,7 +13662,6 @@ Profix Builders Ltd	London	A	0
 PROFONE LTD	Nottingham	A	0
 Proforce Security Services Limited	Sheffield	A	0
 PROFORCE TECHNICAL LTD	Hull	A	0
-ProForecast Ltd	Sunderland	A	0
 ProForest Ltd	Oxford	A	0
 PROFOUND CONSULTANTS LIMITED	Rochdale	A	0
 Profound Housing and Support Ltd	Gloucester	A	0
@@ -13771,6 +13788,7 @@ PROMISING HEALTHCARE LIMITED	Essex	A	0
 Promittere Recruitment LTD	London	A	0
 Promni Health Limited	Lincoln	A	0
 PROMO FINANCE LTD	Hassocks	A	0
+PROMO QC LIMITED	Luton	A	0
 PROMORTEK LTD	Essex	A	0
 PROMORTEK RETAILS LTD	Ipswich	A	0
 Promos World Limited	London	A	0
@@ -13941,6 +13959,7 @@ Protagoras Group	London	A	0
 PROTAX CONSULTANTS LTD	London	A	0
 PROTAX WM LTD	Burton-On-Trent	A	0
 Protea Associates Ltd	Swindon	A	0
+Protea Care Homes (Kent) Ltd	Watford	A	0
 Protea Wal Limited	Shepperton	A	0
 Protean Electric Limited	Farnham	A	0
 Protec Fire Detection plc	Nelson	A	0
@@ -14132,12 +14151,13 @@ PSIKOLOG LONDRA LTD	London	A	0
 PsiQuantum Ltd	Burnham	A	0,4
 PSJ ALEXANDER &CO	London	A	0
 PSJ Construction Limited	Oldham	A	0
+PSJ PHYSIOTHERAPY LTD	Leicester	A	0
 PSK Cheltenham Ltd	Cheltenham	A	0
 PSK Design Ltd	Sale	A	0
 PSK Management Ltd t/a Morrisons Daily	Cranfield	A	0
 PSK Metonym Systems Ltd	Rainham	A	0
 PSK Retail Ltd T/A Budgens	Milton Keynes	A	0
-PSL Capital Limited	London	A	0,4
+PSL Capital Limited	London	A	4
 PSL People Solutions Ltd	London	A	0
 PSL Tuning Limited	Essex	A	0
 PSL Vape Ltd T/As Vape Home	Melton Mowbray	A	0
@@ -14256,7 +14276,6 @@ Pulse Business Software Limited	Malmesbury	A	0
 PULSE CARS LIMITED	Birmingham	A	0
 Pulse Clean Energy Limited	Salford	A	0
 Pulse Comms Ltd	London	A	0
-Pulse Films Ltd	London	A	0,3,4
 Pulse Health Group Limited	Leeds	A	0
 Pulse Healthcare Limited	Turnford, Broxbourne	A	0
 Pulse Insurance Limited	Brackley	A	0
@@ -14332,7 +14351,6 @@ Purdy & Figg Ltd	Hemel Hempstead	A	0
 Pure Body Limited T/A William Thomas Gaughan	London	A	0
 Pure Business Law Limited	Bedford	A	0
 PURE CARE SERVICES LIMITED	West Bromwich	A	0
-Pure Care Support Limited	Wolverhampton	A	0
 Pure Catering and Services Ltd	Middlesex	A	0
 Pure Catering and Services Ltd t/a AN&	Southall	A	0
 Pure Catering Supplies Limited	Manchester	A	0
@@ -14439,6 +14457,7 @@ Purple Bees LTD	Southall	A	0
 PURPLE CURRY LTD T/A PURPLE OLIVE	Liverpool	A	0
 Purple Delights Limited	Birkenhead	A	0
 Purple DMC Ltd	Hertfordshire	A	0
+Purple Dots Technologies Limited	London	A	0
 Purple Dragon Play Limited	London	A	0
 PURPLE ESTATE AGENTS LTD	Birmingham	A	0
 Purple Eye Limited T/A Paysii	London	A	0
@@ -14468,7 +14487,6 @@ PURPLE STAR GX LTD	Gerrards Cross	A	0
 Purple Style Labs UK Limited	London	A	0
 Purple Surgical UK Ltd	Shenley	A	0,4
 Purple Transform Ltd	Kingston Bagpuize	A	0
-Purple Willows Ltd	Welling	A	0
 PURPLE-BUD CARE LTD	Gloucester	A	0
 PURPLE-I LIMITED	London	A	0
 Purplebistros Ltd	West Hendred	A	0
@@ -14480,8 +14498,10 @@ PURPOSE SECURITY AND FACILITIES SUPPORT LTD	Coventry	A	0
 Purpose Social Homes Limited	Poole	A	0
 Purposeful Ventures	London	A	0
 PURRRFECT CATTITUDE LTD	Sheffield	A	0
+PURSER INDUSTRIES LIMITED	Camberley	A	0
 Purton Cricket Club	Swindon	A	11
 Purus Marine Services Ltd	London	A	0
+Purus Wind Fleet Management Ltd	Swansea	A	0
 Purvi Limited T/A The Cafe	Canning Town	A	0
 PURVIEW CONSULTANCY SERVICES LTD	Edinburgh	A	0
 PURVISNEWS LTD	Hornchurch	A	0
@@ -14560,6 +14580,7 @@ PYC INTERNATIONAL COMPANY LIMITED	London	A	0
 Pyco Renew Ltd	Rochdale	A	0
 PYD PACKAGING LIMITED	Birmingham	A	0
 Pyesta Ltd	Cheltenham	A	0
+Pylon Labs Ltd	Salford	A	0
 Pylon Technologies UK Ltd	London	A	0,4
 PYMATEK AUTOMATION LIMITED	Hednesford	A	0
 Pynea Technology Limited	London	A	0
@@ -14643,7 +14664,7 @@ Queensway Dental Practice	Milton Keynes	A	0
 Queensway Pharmacy	Milton Keynes	A	0
 QUEST PERSONAL CARE GLOBAL LTD	Manchester	A	0
 Questmoor Limited T/A Questmoor Pharmacy	Potters Bar	A	0
-Quianto Polo Limited	Oxfordshire	A	11
+Quianto Polo Limited	Taplow	A	11
 QUICK FIX AUTO PARTS AND CAR SERVICES LTD	Croydon	A	0
 QUICK FIX MOBILE LIMITED T/A PHONE PLAZA	Chichester	A	0
 Quick Pest Control Limited	Ilford	A	0
@@ -14729,6 +14750,7 @@ RAINBOW FAST FOOD LIMITED TA Perfect Choice	Loughton	A	0
 Rainbow Fish Bar Pizza & Kebab House Ltd	Darlaston,Wednesbury	A	0
 RAINBOW HOME PROPERTY LTD	London	A	0
 RAINBOW PERSONNEL LIMITED	Manchester	A	0
+Rainbow Plants Ltd	Devon	A	0
 RAINBOW POLYCARBONATE INDUSTRY TRADE LTD	London	P	2
 Rainbow Professional Ltd	Hull	A	0
 Raindance Global Partnership LLP	London	A	0
@@ -14801,7 +14823,6 @@ Rayson Pharma Co. Ltd	Brentwood	A	0
 RB London Group Limited T/A Le Petit Beefbar	London	A	0
 RB Project Management Limited	London	A	0
 RB Property Limited	Glasgow	A	0
-RBA PAYROLL SERVICES LTD	Romford	A	0
 RBC Property Management Ltd	Fort William	A	0
 RBMPH Limited T/A Bushmead Pharmacy	Luton	A	0
 RBN Limited T/a Premier	Leeds	A	0
@@ -14812,7 +14833,6 @@ RCCG Jesus People Dagenham	South Ockendon	A	1,10
 Rccg Place Of Victory For All Nations, Belfast	Belfast	A	10
 RCCG Power House	Bristol	A	1,10
 RCCG POWER OF JEHOVAH	London	A	1,10
-RCCG Praise Embassy, Slough.	Slough	A	1
 RCCG SOLID ROCK PARISH DERBY	Derby	A	1,9,10
 RCK Partners Limited	London	A	0
 RE Projects Development	RIchmond	A	0
@@ -15121,7 +15141,6 @@ Rodman Pearce Solicitors Limited	Luton	A	0
 Rodney Melville & Partners Ltd	Leamington Spa	A	0
 Roe Park Holdings Limited T/A Roe Park Resort	Limavady	A	0
 Rohail Razzaq T/A Fair Price Foods	London	A	0
-Rohan's Pub Company Ltd T/As The Blue Ball	Oakham	A	0
 Roja Parfums Holdings Limited	London	A	0
 Rolfe Judd Planning	London	A	0
 Rolle Medical Partnership	Exmouth	A	0
@@ -15258,7 +15277,6 @@ S & P S Fashions Ltd	Londonderry	A	0
 S & P STORES Ltd T/A MINI MARKEET - PREMIER EXPRESS	Northampton	A	0
 S & R Heating and Plumbing Limited	Leicester	A	0
 S & R Razzaq Property	Blantyre	A	0
-S & S Group Ltd TA Pepes Piri Piri	Reading	A	0
 S & S INNOVATIVE LTD T/A Payslip Accountants	Swindon	A	0
 S & S Partnership	Kent	A	0
 S AND K PVT LTD	Loughton	A	0
@@ -15316,6 +15334,7 @@ SAAB Professional Ltd	Northampton	A	0
 SAATCHI YATES PARTNERS	London	A	0
 Saavi Finance Limited T/a Skircoat Green Post Office and General Store	Halifax	A	0
 SAB PRIVATE LIMITED	London	A	0
+SAB Professional FM Ltd	Ilford	A	0
 SAB Professional Security Ltd	Ilford	A	0
 Sabco Packaging Limited	Nuneaton	A	0
 Saber Partners Limited	Iver	A	0
@@ -15340,9 +15359,7 @@ Safran Electrical & Power UK Ltd	Pitstone Green	A	0,4
 Sage Publications Ltd	London	A	0,4
 Sagman Ltd T/A PC and Fonetech UK	Sunderland	A	0
 SAHAN PRESCHOOL DAY NURSERY LIMITED	London	A	0
-Sahar Consulting PVT Ltd	Stoke-on-Trent	A	0
 Sahil Project	Coventry	A	0,9
-Sai Accounting and Business Consultants Limited/ T/A PTOTAX PLUS ACCOUNTANTS	Ashford	A	0
 Sai Aryan Properties Limited	Milton Keynes	A	0
 SAI CONVENIENCE UK LTD t/a PREMIER	Bishop Auckland	A	0
 SAI JASP FOODS lTD T/A PEPES PIRI PIRI	Perth	A	0
@@ -15512,7 +15529,7 @@ SEASHORE ENTERPRISES (PORTHCAWL) LTD	Porthcawl	A	0,3
 Seaside Dental Practice Limited	Eastbourne	A	0
 Seastar Production Limited	London	A	0
 Seaview Dental Practice	Poole	A	0
-SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	A	0
+SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	B	0
 SECOND CITY HOUSING PROPERTIES LTD	Birmingham	A	0
 SECOND HALF PRODUCTIONS	London	A	3
 Second Skin Pty Ltd	London	A	0
@@ -15520,6 +15537,7 @@ Second State Pizza Company Ltd	Camberley	A	0
 Secret Potions Limited	Stoke On Trent	A	0
 Secretariat Partners UK LLP	London	A	0
 Secure Parking Solutions Limited	Birmingham	A	0
+Secure Trust Bank Public Limited Company	Solihull	A	0
 SECUREX PREMIUM SERVICES LTD	London	A	0
 Seda Pharma Development Services Ltd	Cheadle	A	0
 SEEPAUL UK (Ltd)T/A tanner street pharmacy	Thetford	A	0
@@ -15841,6 +15859,7 @@ Smart Projex Ltd	Crmlington	A	0
 SMART PROPERTY SERVICE LTD	London	A	0
 SMART STORES PVT LTD.	Dorset	A	0
 Smart Vet Ltd T/A Pet People Vets	London	A	0
+SMART WORKS PRIVATE LIMITED	London	A	0
 Smartchoice Hospitality Ltd/as Park Central Hotel and Restaurant	Bournemouth	A	0
 SMARTECH PLUMBING AND HEATING LTD	Southall	A	0
 SMARTEDGE PROPERTIES LTD	Liverpool	A	0
@@ -15949,6 +15968,7 @@ Sourcing Playground	Wimborne	A	0
 SOUSOU PARTNERS LLP	London	A	0
 South & East Leeds General Practice Group Ltd	Leeds	A	0
 South Axholme Practice	Doncaster	A	0
+SOUTH EAST PHARMA LIMITED	Orpington	A	0
 South Grange Medical Group Practice	Middlesbrough	A	0
 South Lynch Estate Poultry	Winchester	A	0
 South Pole Group UK Ltd.	London	A	0,4
@@ -15976,7 +15996,6 @@ Southwest Pizza & Burger ltd T/A Fat Pizza	Weston-super-Mare,	A	0
 SOUTHWOLD DENTAL PRACTICE	Reydon	A	0
 SOUTHWOLD PIER LIMITED	Southwold	A	0
 Sovereign Health Partnership	Fareham	A	0
-Sovereign Pension Services (UK) Ltd	Wirral	A	0,4
 SOVRIN PLASTICS LIMITED	Slough	A	0
 SP FOODS BEDS LTD t/a Shisha Planet Luton	Luton	A	0
 SP PIZZA LIMITED	Leicester	A	0
@@ -15997,6 +16016,7 @@ Spartacist Publications	London	A	0
 SPARTAN PROPERTY SERVICES LIMITED	Ilford	A	0
 Sparx Communications Ltd T/A Aspectus PR	London	A	0
 Special Melted Products Limited	Sheffield	A	0,4
+Special People Partnership Limited	London	A	0
 Special People Partnership Ltd	London	A	0
 Special Project Resources Limited	Stockport	A	0
 Special Projects and Services Limited	Hereford	A	0
@@ -16032,7 +16052,7 @@ Spixworth Dental Practice	Spixworth	A	0
 Splice Post Limited	London	A	0
 SPM Plastics Limited t/a UPG International	Mid Glamorgan	A	0
 SPM PRIVATE LIMITED	Cullompton	A	0
-Spoormaker and Partners UK Ltd	Maidenhead	A	0
+Spoormaker and Partners UK Ltd	London	A	0
 Sports and Spinal Physio LTD	Brentwood	A	0
 Sports Dispute Resolution Panel Ltd (t/a Sport Resolutions (UK))	London	A	0
 Spot promotions LTD	Bury	A	0
@@ -16046,6 +16066,7 @@ Spring Pharmacy Ltd	London	A	0
 Spring Production Limited	Manchester	A	0
 Springfield Medical Practice	Glasgow	A	0
 Springfield Properties (Scotland) LTD	Edinburgh	A	0
+Springfield Properties Plc	Elgin	A	0
 Springfield Supplies & Projects Ltd	Bristol	A	0
 Springfield Surbiton Limited t/a Ritechem Pharmacy	Surbiton	A	0
 Springhill Farms (Pershore) Ltd	Evesham	A	0
@@ -16192,7 +16213,6 @@ Stamford House Dental Practice	Axminster	A	0
 Stamp Out Poverty	London	A	0
 Standard Patent Glazing Ltd	Dewsbury	A	0
 Standish Medical Practice	Wigan	A	0
-Stanley Capital Partners LLP	London	A	0
 Stanley Park Evangelical Free Church	Carshalton	A	1,9,10
 Stanley Park Londis	Carshalton	A	0
 STANLEY WINES PLATT BRIDGE LTD T/A STANLEY WINES	St Helens	A	0
@@ -16219,6 +16239,7 @@ Stassen Properties Limited	Wolverhampton	A	0
 State of Emergency Productions	Honiton	A	3
 STATION PHARMACY LTD	Maghull	A	0
 Station Plumbing and Hardware Ltd	Birmingham	A	0
+Station Road Pharmacy Limited	Crayford	A	0
 Stay Plus Serviced Accommodation Ltd	Southampton	A	0
 STAYWARM INSULATING & HEATING ENGINEERS LTD T/A CHESHIRE SPAS & POOLS	Neston	A	0
 STB PIZZA LTD	St. Leonards-On-Sea	A	0
@@ -16254,7 +16275,6 @@ STJ PVT LTD	Erdington	A	0
 Stoats Porridge Bars Ltd	Loanhead	A	0
 Stobart Premium Pet Food Ltd	Bradford	A	0
 Stockbridge Pet Supplies Limited	Edinburgh	A	0
-Stockport Ventures Pizza Ltd t/a Papa John's Pizza	Manchester Denton	A	0
 Stockwood Pharm Ltd	Bristol	A	0
 Stoke Park Limited	Stoke Poges	A	0,4
 Stoke Poges Food & Wine Ltd	Slough	A	0
@@ -16263,6 +16283,7 @@ Stokoe Partnership Solicitors	London	A	0
 Stomp Productions Ltd	Hove	A	3
 Stone Choice Properties Ltd	Ilford	A	0
 Stone Paving Direct Limited	Milton Keynes	A	0
+Stoneferry Post Office And Jackpot	Hull	A	0
 Stonegate Pub Company Ltd	Luton	A	0
 Stoneguard Projects Ltd	London	A	0
 Stonehouse Property Care Ltd	Henley-on-Thames	A	0
@@ -16663,7 +16684,6 @@ TERRY'S PATISSERIE LIMITED	Bargoed	A	0
 Tesco Personal Finance plc	Edinburgh	A	0,4
 Tescon Business & Process Consultancy Limited	London	A	0
 TESLA PRIVATE HIRE CUMNOCK LTD	Cumnock,	A	0
-Tetbury Dental Practice	Tetbury	A	0
 Tetra Pak Ltd	Paddington	A	0,4
 Tetra Pak Processing UK Ltd	Paddington	A	0,4
 Tetraflow Plastics Ltd	Anglesey	A	0
@@ -16702,6 +16722,7 @@ The Alney Practice	Gloucester	A	0
 The Alternative Parcels Company Ltd	Cannock	A	0
 The Anchorage Practice Limited	Southsea	A	0
 The Annex Project Ltd	Berkshire	A	0
+The Ark Care Principles Ltd	Stockton-On-Tees	A	0
 The Associated Press	London	A	0,4
 The Association of Independent Professionals and the Self Employed Limited	London	A	0
 The Association of Islamic Charitable Projects	Birmingham	A	9,10
@@ -16765,6 +16786,7 @@ The Conde Nast Publications Limited	London	A	0,4
 The Congregation of the Passion of Jesus Christ	Herne Bay	A	1,10
 The Connaught Square NHS General Practice	London	A	0
 The Conservative and Unionist Party	London	A	0
+The Coral Pub Company Acquisition Limited	Attleborough	A	0
 The Corner Shop Productions Limited	London	A	3
 The Corporate Practice Limited trading as Arora & Co	Hayes	A	0
 THE CRAWFORD PARTNERSHIP LIMITED	London	A	0
@@ -16792,6 +16814,7 @@ THE EAST BARNET VETERINARY PRACTICE LIMITED	London	A	0
 The East Garston Pub Company Limited	Hungerford	A	0
 The East India Devonshire Sports & Public Schools Club Limited	London	A	0
 The EB Partnership	London	A	0
+The Economic Competitiveness Project Limited	Axbridge	A	0
 The Edge Picture Co Ltd	London	A	0
 The Eggfree Cake Box (Plumstead) Limited	Plumstead	A	0
 The Elephant Pubs & Restaurants Ltd	Sidcup	A	0
@@ -16882,6 +16905,7 @@ The IP Asset Partnership Limited	Oxford	A	0
 The Japan Ship Owners' Mutual Protection and Indemnity Association	London	A	0,4
 The Jessop Medical Practice	Alfreton	A	0
 THE JIJI PRESS LIMITED	London	A	0,4
+The Johnson Partnership	Nottingham	A	0
 The Jones Family Practice	Hockley	A	0
 The Jordans Ryvita Company a division of ABF Grain Products Ltd	Biggleswade	A	0,4
 The Jubilee street Practice Ltd	London	A	0
@@ -16989,13 +17013,12 @@ The Orignal Pizza Palace Ltd T/A Papa Johns Norwich	Norwich	A	0
 The OT Practice	Hook	A	0
 The Oval Partnership Architecture Ltd	London	A	0,4
 The Oxford Evangelical Pastorate	Oxford	A	1,10
-THE P&B RETAILERS LTD	Worle	A	0
+THE P&B RETAILERS LTD	Bristol	A	0
 The Pace Centre Limited	Aylesbury	A	0
 The Paddocks Care Home LTD	Norfolk	A	0
 The Paddocks Hotel	Ross-on-Wye	A	0
 The Pais Project	Burnley	A	0,1,9,10
 THE PALACE HOTEL PAIGNTON LIMITED	Bath	A	0
-THE PALACE TAKEWAY LTD	Llanstffraid	A	0
 The Palace Theatre Watford Limited	Watford	A	3
 The Palm Builders & Developers Limited	London	A	0
 The Palm Group Winchester Ltd	WInchester	A	0
@@ -17016,6 +17039,7 @@ The Park Medical Practice	Preston	A	0
 The Park Practice Ltd	Glasgow	A	0
 The Park Road Pharmacy Ltd	Glasgow	A	0
 The Park Surgery	Herne Bay	A	0
+The Park Tower Knightsbridge	London	A	0
 The Parks Medical Centre	Leicester	A	0
 The Parks Medical Practice	Northampton	A	0
 The Parlour Cafe and Restaurant	Bridport	A	0
@@ -17184,6 +17208,7 @@ THE PRIUS CENTRE LONDON LTD	London	A	0
 The Private Clinic of Harley Street	London	A	0
 The Private Infrastructure Development Group Ltd	London	A	0,4
 The Process Play Ltd	Birmingham	A	0
+The Procurement Partnership Limited	Oakington	A	0
 The Production Boutique	Taunton	A	3
 The Production Gurus UK Ltd	Harrow	A	0
 The Production Headquarters Ltd	London	A	0,3
@@ -17243,6 +17268,7 @@ The Redeemed Christian Church of God His Glory Pavilion	London	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD LATTER RAIN PARISH	Lancaster	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE CITY	London	A	1
 The Redeemed Christian Church of God Praise Embassy Basingstoke	Basingstoke	A	0
+THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE EMBASSY ETON WICK	Windsor	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE PALACE	Northampton	A	1
 The Redeemed Christian Church of God The Pathfinder Parish	Manchester	A	1,10
 THE REDEEMED CHRISTIAN CHURCH OF GOD, GLORY OF GOD PARISH EXETER	Exeter	A	1
@@ -17288,6 +17314,7 @@ The Spitalfields Practice	London	A	0
 The Springs Medical Partnership	Chesterfield	A	0
 The Stephen James Partnership Ltd	London	A	0
 The Street Lane Practice	Leeds	A	0
+The Tanera Project	Achiltibuie, Ullapool	A	0
 The Tasty Plaice 2 LTD	Newbury	A	0
 The Thinking Pod Innovations Ltd	Nottingham	A	0
 The Thornton Practice	Thornton-Cleveleys	A	0
@@ -17382,8 +17409,8 @@ Three Parks Development Limited	New Malen	A	0
 THREE PARTNERS DESTINY LTD	Oldbury	A	0
 THREE PILLARS VENTURE LTD	London	A	0
 THREE PIONEERS LIMITED	London	A	0
-Three Plus Consulting Ltd	London	A	0
 Threeoaks Properties Limited	Reading	A	0
+Threeways Petrol Station Limited	Sutton	A	0
 Threeways Petrol Station Ltd	Sutton	A	0
 THRIVE PROMOTIONS LIMITED	London	A	0
 THRIVEHURST LIMITED T/A LOS POLLOS	London	A	0
@@ -17622,7 +17649,6 @@ TUDOR PARK EDUCATION TRUST	Feltham	A	0
 TuffX Processed Glass Limited	Prescot	A	0
 TUKTUK PANASIA LTD	Grays	A	0
 Tula Precision Ltd	Northleach	A	0
-Tunstall Primary Care	Stoke on Trent	A	0
 TUPSLEY POS LIMITED T/A Tupsley Post Office & Store	Hereford	A	0
 TURANYA PVT LTD	Doncaster	A	0
 Turbo Power Systems Limited	Gateshead	A	0,4
@@ -17716,7 +17742,6 @@ Ultimate Products UK Ltd	Chadderton	A	0,4
 Ultimate Propco Limited	London	A	0
 Ultra Building Products Ltd	Newtownstewart	A	0
 Ultra Care Health Professionals	Newport	A	0
-Ultra PCS Limited	Cheltenham	A	0
 ULTRA STORES PREMIER LTD T/A PREMIER	Isle Of Wight	A	0
 ULTRATECH PRODUCTS LTD	Lincolnshire	A	0
 Umadevi Pvt Limited	Edinburgh	A	0
@@ -17746,7 +17771,6 @@ United Apostolic Church of Christ Citadel of Praise	Manchester	A	1
 United Exports (Pty) Limited	London	A	0
 United Gas and Power	Leeds	A	0
 UNITED GLOBAL PARTNERS LTD	London	A	0
-United International Piping UK Limited	Coventry	A	0
 UNITED MANAGEMENT (PDA) LIMITED	London	A	0
 United Pentecostal Church of Great Britain & Ireland	London	A	1,10
 United People Church	London	A	1
@@ -17853,7 +17877,6 @@ Vape Penz LTD	Hounslow	A	0
 Vape Tech Plus Ltd. T/A Vape Tech Plus	Bolton	A	0
 Varde Partners Europe Limited	London	A	0,4
 Variant Perception	London	A	0
-Variant Perception Limited	London	A	0
 Variety Plus PR & Consulting Limited	London	A	0
 Varioline Health LTD T/A Click Pharmacy	London	A	0
 Various Services Limited T/A Golborne Pharmacy	London	A	0
@@ -18050,6 +18073,7 @@ Watershed Packaging Ltd	Leeds	A	0
 Watkin Property Ventures Developments Limited	Bangor	A	0
 Watkins Payne Limited	Sunbury on Thames	A	0
 Watling Street Practice	Stony stratford	A	0
+WATNEY SUPERMARKET LIMITED t/a Priyo Bazzar	London	A	0
 Watney Supermarket Ltd T/A Priyo Bazzar	London	A	0
 Watts Farms Packers Ltd	Dartford	A	0
 WAVE PHARMA LIMITED	Edgware	A	0
@@ -18223,8 +18247,10 @@ WILMSLOW PHONES LTD	Wilmslow	A	0
 Wilsden Medical Practice	Bradford	A	0
 Wilson House Dental Practice	Milton Keynes	A	0
 WILSON POWER SOLUTIONS LIMITED	Leeds	A	0
+Wilstead Pharmacy	Wilstead	A	0
 Wimbledon Dental Practice	London	A	0
 Wimbledon Park Montessori School	London	A	0
+Wimbledon Preschool Willows Limited	London	A	0
 Wimblington Convenience Store Ltd T/A Premier & Post Office	March	A	0
 Wimshurst Pelleriti Limited	London	A	0
 Winchester House Dental Practice	Narberth	A	0
@@ -18283,7 +18309,7 @@ Woodcock Notary Public Limited	London	A	0
 Woodhouse Convenience Ltd T/A Woodhouse Convenience Store & Premier	Leeds	A	0
 Woodhouse Grove School part of Methodist Independent Schools Trust	Bradford	A	0
 Woodhouse Healthcare Limited T/A Woodhouse Pharmacy	London	A	0
-WOODLAND PROPERTIES MANAGEMENT LTD	London	A	0
+WOODLAND PROPERTIES MANAGEMENT LTD	Leyton	A	0
 Woodland Surgery (Blackheath PMS)	London	A	0
 Woodlands medical practice	East Finchley	A	0
 Woodlands Primary Care	Sidcup	A	0
@@ -18379,7 +18405,7 @@ Yachting Pages Ltd	Bristol	A	0
 YADE PHARMA LTD	Chatham	A	0
 YAKUB IBRAHIM DADABHAI & ZUBEDA HUSEIN TA WEST PARK LAUNDRETTE	Leeds	A	0
 Yale University Press London	London	A	0,4
-Yamada & Partners Europe Limited	London	P	2
+Yamada & Partners Europe Limited	London	A	2
 Yamunaji Limited T/A SV Store and Premier	Essex	A	0
 Yanis Support and Care Provisions	Norwich	A	0
 Yap Plant Maniax LTD	London	A	0

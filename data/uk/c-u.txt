@@ -9,7 +9,6 @@ AA7 Burgers Ltd	Uddingston	A	0
 Aarti Consulting Services Limited	United Kingdom	A	0
 AB 1729 Ltd	Ulverston	A	0
 Abbotsholme School	Uttoxeter	A	0
-ABLE HANDS HEALTHCARE LTD	Units 64 A, B & C	A	0
 ACCESSIA TECHNOLOGY LIMITED	Uxbridge	A	0
 ACCOUNTS HOUSE LTD	Upminster	A	0
 Accurite Industries Ltd	Ulverston	A	0
@@ -30,6 +29,7 @@ ALPHA SOLAR LTD	Uxbridge	A	0
 Ambient Green Limited	Uxbridge	A	0
 Amira's Kitchen Limited	Uckfield	A	0
 AMMOZ LTD	Uxbridge	A	0
+AMN Business Solutions Limited T/a TaxAssist Accountants	Uxbridge	A	0
 AMNOMICS SERVICES LIMITED	Uxbridge	A	0
 Anandam (London)	Upminster	A	10
 Another Place Lakes Limited TA Another Place The Lake	Ullswater	A	0
@@ -273,7 +273,7 @@ Lakeland Care & Support Services Ltd	Ulverston	A	0
 Lamaa and Company III Limited	Uxbridge	A	0
 Lamaa and Company Limited	Uxbridge	A	0
 LAMPCO CONSTRUCTION LIMITED	Uxbridge	A	0
-Lavazza Coffee (UK) Limited	Uxbridge	A	0
+Lavazza Coffee (UK) Limited	Uxbridge	A	0,4
 LDBS Frays Academy Trust	Uxbridge	A	0
 LENDALY LTD	Uckfield	A	0
 Life Care Plus Limited	Uxbridge	A	0
@@ -422,7 +422,6 @@ SAINISONS PD LTD	Uxbridge	A	0
 Samsonite Limited	Uxbridge	A	0
 Sandcare LTD	Uxbridge	A	0
 SAVELOW LIMITED Trading as Uplands News and Uplands Newsagents	Uplands, Swansea	A	0
-Scientifica Ltd	Uckfield	A	0
 Season Fruit And Veg Ltd	Uxbridge	A	0
 Secure Future Consultants Ltd	Uxbridge	A	0
 Sekhon Building Services Ltd	Uxbridge	A	0
@@ -430,6 +429,7 @@ Sharp Electronics (Europe) Limited	Uxbridge	A	0,4
 Shelter Tech UK Ltd	Uxbridge	A	0
 Shree Ganesha Private Limited	Uxbridge	A	0
 SIGMA DESIGN & BUILD LTD	Uxbridge,	A	0
+SISL INFOTECH UK LTD	Uxbridge	A	0,4,7
 Skanda Kutty Ltd TA Glebe Food And Wine	Uxbridge	A	0
 Smart Brick Block Ltd	Uxbridge	A	0
 Smart Wheel Motors Ltd	Uxbridge	A	0

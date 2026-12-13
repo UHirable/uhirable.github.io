@@ -82,7 +82,6 @@ Abbys Grill Peri Peri (Norbury Branch) Limited	Norbury	A	0
 Abernethy Trust	Nethy Bridge	A	9
 ABETTER HEALTH LTD	Newport	A	0
 ABI SUPERMARKET LIMITED T/A Flints Stores	Nottingham	A	0
-ABIKE'S KITCHEN LIMITED	Nottingham	A	0
 Abington Park Surgery	Northampton	A	0
 Abington Park View Care Home	Northampton	A	0
 Abington Supermarket	Northampton	A	0
@@ -210,6 +209,7 @@ Albaik One Gosforth Ltd	Newcastle Upon Tyne	A	0
 Albany Surgery	Newton Abbot	A	0
 Albemarle Court (Nottingham) Ltd	Nottingham	A	0
 Albemarle Hall Limited	Nottingham	A	0
+ALCHEMY BRANDS LTD T/A BARNIES FOODS	Norfolk	A	0
 Alcumus Holdings Ltd	Nantgarw	A	0
 Aldonai Logisitics Ltd	Nottingham	A	0
 Alec Reed Academy	Northolt	A	0
@@ -238,6 +238,7 @@ ALMNS Limited	Nottingham	A	0
 ALMOND CARE LTD	Nuneaton	A	0
 ALMOND TREE CARE LTD	Norwich	A	0
 Alora Forecourt Limited	Northolt	A	0
+Alora Innovations UK Ltd.	Norwich	A	0
 Alpha Plus Windows & Conservatories Limited	Nairn	A	0
 ALPHA STUDY TUTORING CENTRE LTD	New Malden	A	0
 ALPHALAKE TECHNOLOGIES LTD	Northampton	A	0
@@ -308,7 +309,6 @@ Arch News NCL Limited T/A Arch News	Newcastle upon Tyne	A	0
 Architecture North Ltd	Nottingham	A	0
 Archway Learning Trust	Nottingham	A	0
 Arctic Wolf Networks UK Limited	Newcastle Upon Tyne	A	0,4
-Arcus Capital Ltd	Norwich	A	0
 Arcus Consulting LLP	Newcastle Upon Tyne	A	0
 Ardent Care Ltd	Nottingham	A	0
 Ards Business Centre Limited	Newtownards	A	0
@@ -599,7 +599,6 @@ Boditrax Technologies Ltd	Nottingham	A	0
 BOHGAN CIMLA STORES LTD	Neath	A	0
 BOINA LTD	Newcastle	A	0
 Bombay Indian Takeaway	Nottinghamshire	A	0
-Bombay Palace Restaurants (Northants) Ltd	Northampton	A	0
 BONO56	Newcastle upon Tyne	A	0
 BONZAI SUSHI & NOODLE LTD	Nottingham	A	0
 Boots Management Services	Nottingham	A	0,4
@@ -622,7 +621,6 @@ Braingaze Ltd	New Malden	A	0
 Brand Evangelists For Beauty Ltd	Nottingham	A	0,4
 Brandon Care Limited	Newton Poppleford	A	0
 Bread Source	Norwich	A	0
-Break Barriers (Nottingham) Ltd	Nottingham	A	0
 Breakwell Sumner Partnership Limited	Nottingham	A	0
 Breeze Connect Ltd.	Nottingham	A	0,3
 Brett Martin Limited	Newtownabbey	A	0
@@ -636,6 +634,7 @@ Bright Horizons Family Solutions	Northampton	A	0,4
 Bright Smiles Dental Practice	Nottingham	A	0
 Brightening Lives Ltd	North Yorkshire	A	0
 Brightr Ltd	Northampton	A	0
+Brightside 21 Limited T/A Unico	Newmarket	A	0
 Brightside Care Solutions Ltd	Nottingham	A	0
 Brightsky Youth Services Limited	Nuneaton	A	0
 Brightwell Dosing Limited	Newhaven	A	0
@@ -648,7 +647,6 @@ British Canoeing	Nottingham	A	11
 British Horological Institute Ltd	Newark	A	0
 BRITWIS LIMITED	Nottingham	A	0
 Broad Organisation Limited	Newcastle Upon Tyne	A	0
-Broadlands Hall Ltd	Nr Haverhill	A	0
 Broadlands Residential Care Home Ltd t/a Broadlands Care Home	Nottingham	A	0
 Broadmead Resthome Ltd	Newbury	A	0
 Broadmead Surgery	Northolt	A	0
@@ -857,7 +855,6 @@ CK RETAIL JACKSON LTD	Newcastle Upon Tyne	A	0
 Ckay Solution Limited	Newcastle Upon Tyne	A	0
 Claregrange Trading Limited	Nottingham	A	0
 Clarehaven Ltd	Newmarket	A	0
-Clarence Food and Wine	Newport	A	0
 Clarion Corvus Trust	Norwich	A	0
 Clarke Mairs Law Limited	Newcastle-upon-Tyne	A	0
 CLASSIC CUISINE OF NORTHAMPTON LIMITED	Northampton	A	0
@@ -1028,6 +1025,7 @@ Daisy Holdings Limited	Nelson	A	0
 DAJO Solutions	Northampton	A	0
 DALE SIGNS LTD	Nottingham	A	0
 Dambuster Studios Ltd	Nottingham	A	0
+Dame Vera Lynn Childrens Charity	North Chailey	A	0
 DAMYANG LTD T/A THE TREE STONE	New Malden	A	0
 DAN MOT & SERVICES LTD	Norwich	A	0
 Dance4	Nottingham	A	3
@@ -1039,10 +1037,8 @@ Danmak Care Ltd	Newhaven	A	0
 Darwen Pizza & Grill Ltd	Nelson	A	0
 Dasan United Limited	Newcastle upon Tyne	A	0
 DASS CLUSTER LTD	Northolt	A	0
-DATAPAO LIMITED	Nottingham	A	0,4
 Datatank Ltd	Nottingham	A	0
 DAVENTRY PHARMA LIMITED	Nuneaton	A	0
-DAVID & HANNAH DOWNEY T/A THE BANK	Newry	A	0
 David Simcock Racing Ltd	Newmarket	A	0
 David Smith Associates	Northampton	A	0
 Davidsen Retail Ltd	Northolt	A	0
@@ -1061,6 +1057,7 @@ Dechra Pharmaceuticals Holdings Limited	Northwich	A	0,4
 Dechra Pharmaceuticals Limited	Northwich	A	0
 DEEN TRUST INTERNATIONAL LIMITED	Nottingham	A	0,9
 Deenz Design Uk Limited	Newcastle-upon-tyne	A	0
+Deep Green Technologies LTD	North Shields	A	0
 Delapre Dental Care	Northampton	A	0
 DELI LITES Ireland Ltd.	Newry	A	0
 DELISYS TECHNOLOGIES LTD	Nottingham	A	0
@@ -1295,7 +1292,6 @@ Enerflex (UK) Limited	Northfleet	A	0
 ENERGY SUITE LTD	Nelson	A	0
 EnerSys	Newport	A	0
 Engine Creative Agency Ltd	Northampton	A	0
-Engineered Solutions (Projects) Ltd	Newcastle Upon Tyne	A	0
 ENGINEERING AND CONSULTANCY GROUP LTD	Newcastle upon Tyne	A	0
 EngUC	Newcastle upon Tyne	A	0
 ENIXCARE LIMITED	Northampton	A	0
@@ -1398,6 +1394,7 @@ FAST LOGISTICS CARGO TRANSPORT LIMITED	Northampton	A	0
 FASTLINK HAULAGE LTD	Normanton,	A	0
 FATEH AUTO SERVICES LTD	Nottingham	A	0
 Fatima & Sons Ltd T/A Fat Fox Pizza Den	Norfolk	A	0
+Fatima Cafe's Ltd	Newport	A	0
 FaulknerBrowns LLP	Newcastle upon Tyne	A	0
 Favell Plus Surgery	Northampton, Northamptonshire	A	0
 FAYMS RETAILS LIMITED	Newcastle upon Tyne	A	0
@@ -1466,7 +1463,6 @@ Forest Lodge Rest Home	Nottingham	A	0
 Forest Manor Care Home	Nottingham	A	0
 Forest Master Ltd	Newcastle Upon Tyne	A	0
 FOREST TOWN CHIPPY	Nottinghamshire	A	0
-FOREVER WARM HOMES LIMITED	Newtownhamilton	A	0
 Forge Genetics Ltd	Nottingham	A	0
 FORMAN SUSHI LIMITED	Nottingham	A	0
 Formica Limited	North Shields	A	0,4
@@ -1727,6 +1723,7 @@ HANATOUR EUROPE LTD	New Malden,	A	0,4
 HANSUNG FOOD LTD	New Malden	A	0
 Hanya Homecare Ltd	Nottingham	A	0
 HAPPY CINNAMON ARTISAN BAKERY LTD	Nailsworth	A	0
+Harbor Lights Entertainment (UK) Limited	Nottingham	A	0
 Harbour Lifestyle	Newmarket	A	0
 Hard Landscaping Supplies Limited	Northampton	A	0
 Harea Construction	Northampton	A	0
@@ -1901,7 +1898,6 @@ Idenna Ltd	Newquay	A	0
 Identified Health Care Ltd	Newport	A	0
 IDENTITY CARE HOUSING LTD	Nelson	A	0
 IDIADA Automotive Technology UK Ltd	Nuneaton	A	0,4
-IE SERVICES LTD	Norbury	A	0
 IET Limited	Nottingham	A	0
 IG Design Group PLC	Newport Pagnell	A	0,4
 IG Metal Recycling Limited	Newark	A	0,4
@@ -1941,7 +1937,6 @@ Incode Technology UK Limited	Nottingham	A	0
 Independence Products Ltd	Nottingham	A	0
 INDIAN OCEAN NANTWICH LTD	Nantwich Cheshire	A	0
 Indian Ocean NI	Newtownabbey	A	0
-INDIANSPOON WROXHAM LIMITED	Norwich	A	0
 Indicatrix Crystallography Ltd	Newcastle	A	0
 Indigo Platform Limited	Newport	A	0
 Inex Microtechnology Limited	Newcastle upon Tyne	A	0
@@ -2080,6 +2075,7 @@ Jes Care Services Ltd	Nottingham	A	0
 JESMOND DENE HOUSE	Newcastle	A	0
 Jesmond Health Partnership	Newcastle Upon Tyne	A	0
 Jesmond Parish Church	Newcastle upon Tyne	A	10
+JET SHIPPING LTD	Northampton	A	0
 JETANI BROTHERS UK LTD	Norwich	A	0
 Jeyarajah Jeyaruban t/a Carlton Road News	Nottinghamshire	A	0
 JG Cardiff Ltd t/a Kebab King	Newport	A	0
@@ -2168,7 +2164,6 @@ Kayanx Group Ltd t/a Blue Water & Co	Nottingham	A	0
 KB FOOD SERVICES LIMITED	Northolt,	A	0
 KB Transport Solutions Limited	Nuneaton	A	0
 Kbeverage LTD	Norwich	A	0
-KChicken Ltd T/A Slim Chickens	Norwich	A	0
 KCL CARE LIMITED	Nottingham	A	0
 KCL Partners Ltd T/A Kings Court Law	Northampton	A	0
 KD Care Services	Newcastle	A	0
@@ -2537,7 +2532,6 @@ MD Homes	Northwood	A	0
 MDNA Life Sciences (UK) Ltd	Newcastle Upon Tyne	A	4
 Meadowblue Ltd T/A Marine Court Residential Home	Norfolk	A	0
 Meal Maker Limited	Nottingham	A	0
-MEDHEALTH CARE AND SUPPORT LTD	Newcastle-Under-Lyme	A	0
 MEDIAN WELLNESS LTD	Northampton	A	0
 Medical Doorway Limited	Newcastle Under Lyme	A	0
 MEDICAP SERVICES LTD	Norwich	A	0
@@ -2718,7 +2712,6 @@ Murphy and Son Limited	Nottingham	A	0
 Muslim Hands	Nottingham	A	0,4,9,10
 Must Investment UK	New Malden	A	4
 Musters Medical Practice	Nottingham	A	0
-MUTEURO LIMITED T/A MORIAH HEALTHCARE SERVICES	Norwich	A	0
 Mutimer Partnership Ltd	Norwich	A	0
 Mutta constructions limited	Nuneaton	A	0
 MWA AUTOS LTD	Nottingham	A	0
@@ -2949,7 +2942,7 @@ North East Mayoral Combined Authority	Newcastle upon Tyne	A	0
 North Elmham Stores	North Elmham	A	0
 North Ferriby Nursing Home	North Ferriby	A	0
 NORTH MYMMS PARK LTD	North Mymms	A	0
-North Northamptonshire Care Ltd	Nottingham	A	0
+North Northamptonshire Care Ltd	Nottingham	B	0
 North Somerset People First	North Somerset	A	0
 North South Homes Limited	Northampton	A	0
 North Tyneside Council	North Shields	A	0
@@ -3052,7 +3045,6 @@ Novira Technologies Limited	Newport	A	0
 NR Cardamom Limited	New Romney	A	0
 NS11 LTD	Nelson	A	0
 NSRM Limited	Newcastle Upon Tyne	A	0
-NTS Retail Limited	New Malden	A	0
 Numac Fabrications	Newry	A	0
 Number One Thai Massage Newcastle LTD.	Newcastle upon Tyne	A	0
 NumberEight Technologies Ltd	Norfolk	A	0
@@ -3578,6 +3570,7 @@ RMJ PVT Ltd	Nottinghamshire	A	0
 RMM Bloodstock	Newmarket	A	0
 RMM Premier Ltd T/A Premier Express	Norwich	A	0
 RMS NEWARK LTD	Newark	A	0
+RNA AgriBio Ltd	Norwich	A	0
 Roade Pharmacy	Northampton	A	0
 Roade Village Shop (Sole Traders)	Northampton	A	0
 Roam West Ltd	Nr Fort William	A	0
@@ -3640,6 +3633,7 @@ RWBCA Limited	Nottingham	A	0
 Ryder Architecture Limited	Newcastle upon Tyne	A	0
 Ryecroft Glenton	Newcastle upon Tyne	A	0
 Rylands Care Limited	Newport	A	0
+Rynly Limited	Northampton	A	0
 S & P STORES Ltd T/A MINI MARKEET - PREMIER EXPRESS	Northampton	A	0
 S & V BARTON LTD	Northamton	A	0
 S Cars Northampton Ltd	Northampton	A	0
@@ -4007,7 +4001,6 @@ Starboard Systems Limited	Norwich	A	0
 Starcourt construction Ltd	New Malden	A	0
 Starwarz Limited	North Walsham	A	0
 Stashbee Ltd	North Shields	A	0
-station hotel newcastle ltd	Newcastle upon tyne	A	0
 STATSports Group LTD	Newry	A	0
 STAYWARM INSULATING & HEATING ENGINEERS LTD T/A CHESHIRE SPAS & POOLS	Neston	A	0
 STC Power UK Limited	Nottingham	A	0
@@ -4182,7 +4175,6 @@ THAA Architects	Newcastle upon Tyne	A	0
 Thaara UK Limited	Netherfield	A	0
 Thai Massage Academy LTD	Norwich	A	0
 Thakur Consultancy Services	Northampton	A	0
-Thali Tray	Newcastle	A	0
 Thaman Khadka t/a The Bank Restaurant	Norfolk	A	0
 Thames Valley Construction & Civil Engineering Ltd	Newport	A	0
 THARSA RETAIL LIMITED	Northolt	A	0
@@ -4238,6 +4230,7 @@ The Holy Cross School	New Malden	A	0
 The Humbleyard Practice	Norwich	A	0
 The Islamic Diversity Centre	Newcastle upon Tyne	A	0,9
 The John Innes Centre	Norwich	A	0,12
+The Johnson Partnership	Nottingham	A	0
 The King's Castle Church	Newcastle upon Tyne	A	1,10
 The Kings Head Country Hotel	Norfolk	A	0
 The Labour Party	Newcastle upon Tyne	A	0
@@ -4301,6 +4294,7 @@ The South Asian Decorative Arts and Crafts Collection Trust CIO	Norwich	A	0
 THE SPIRIT LIFE CHERUBIM AND SERAPHIM CHURCH (UK) LTD	Nottingham	A	9
 The St Gabriel Schools Foundation	Newbury	A	0
 THE STONE OVEN LTD	North Cheam	A	0
+The Story Mob Ltd	Northampton	A	0
 The Tasty Plaice 2 LTD	Newbury	A	0
 THE THAMES ACADEMY LTD	New Malden	A	0
 The Thinking Pod Innovations Ltd	Nottingham	A	0
@@ -4311,6 +4305,7 @@ The University of Nottingham Health Service	Nottingham	A	0
 THE VALLEY JUNCTION 397 LIMITED	Newcastle upon Tyne	A	0
 The Village Surgery	Newcastle under Lyme	A	0
 The Watch Juice Limited	Nottingham	A	0
+THE WATLING INN LIMITED	Nuneaton	A	0
 THE WHISTLEDOWN INN LTD	Newry	A	0
 The White Furniture Company Limited	Northampton	A	0
 The White House Nursing Home Limited	New Malden	A	0
@@ -4528,7 +4523,6 @@ Versilia Solutions Ltd	Northampton	A	0
 Vestas Technology UK Limited	Newport	A	0,4,7
 VET VISION AI LIMITED	Nottingham	A	0
 VF UK SERVICES LTD	Nottingham	A	0,4
-VGGN Limited	Nutley	A	0
 VIANI STORES LTD	Newcastle Upon Tyne	A	0
 VIAVIX MEDIA LIMITED	Norwich	A	0
 Victoria and Mapperley Practice	Nottingham	A	0

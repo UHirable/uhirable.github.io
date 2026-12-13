@@ -71,6 +71,7 @@ E QUEUE 7 LIMITED	Bristol	A	0
 East Quay Medical Centre	Bridgwater	A	0
 Embassy of the State of Qatar	London	A	0,5
 EMJ QUALITY HOMECARE (DORSET) LTD	Bournemouth	A	0
+Empress Quilts & Textiles Ltd	Rochdale	A	0
 EPOS WORLDWIDE LTD T/A QUICK TILLS	High Wycombe	A	0
 EUPHORIA GROUP LONDON LTD T/A LAL QUILLA	Lymington	A	0
 F & Q CATERING BRISTOL LIMITED	Bristol	A	0
@@ -174,6 +175,7 @@ Premium Quality Foods Ltd	Ilford	A	0
 Premium Quality Meats Ltd	Bristol	A	0
 PRESTIGE QUALITY CARE LTD	Nottingham	A	0
 Professional Quality Management Services Limited	Bedworth	A	0
+PROMO QC LIMITED	Luton	A	0
 PURPLE QUILL LIMITED	London	A	0
 Q & Y International Ltd	High Wycombe	A	0
 Q Accountants Ltd	London	A	0
@@ -335,7 +337,7 @@ Qima Coffee Ltd.	London	A	0
 QIN NOODLE LTD	Oxford	A	0
 Qin's Health Wellness Ltd	London	A	0,4
 QinetiQ Group Plc	Farnborough	A	0,4,7
-Qing Liang Buddhist Association	London	A	10
+Qing Liang Buddhist Association	London	A	9,10
 Qinwan Dates London Limited	Watford	A	0
 QiO Technologies Ltd	Egham	A	0
 Qioptiq Photonics Limited	Southampton	A	0,4
@@ -356,6 +358,7 @@ QM CATERING LTD	Nelson	A	0
 QM LONDON TRADING LTD	London	A	0
 QM Recycled Energy Ltd	Rochester	A	0
 QMADS LTD	Epsom	A	0
+QMATTER LTD	London	A	0
 Qmed Pharmaceuticals ltd	London	A	0
 QMetric Group Limited	London	A	0
 QMK Management Ltd	London	A	0
@@ -400,7 +403,6 @@ QSID Limited	Bedfordshire	A	0
 QSM Fashion Ltd	London	A	0,3
 QSM TECH LIMITED	London	A	0
 QSR 1 Limited	London	A	0
-QSR FUEL LTD T/a FRESHLY BAKED LTD	East Sussex	A	0
 QSR Trading Limited	Meriden	A	0
 QTS Group	Strathaven	A	0
 Qu Junktions LLP	Bristol	A	3
@@ -424,7 +426,7 @@ Quadrant Strategies Ltd	London	A	0
 Quadranz Ltd	Luton	A	0
 Quadrata Limited	Stevenage	A	0
 Quadrature Capital Limited	London	A	0
-Quadrature Climate Foundation	London	A	0
+Quadrature Charitable Foundation	London	A	0
 QuadReal Residential Properties UK Limited	London	A	0
 Quadreal UK Services Limited	London	A	0,4
 Quadrise International Limited	London	A	0
@@ -500,6 +502,7 @@ QUALITY FLORENCE LIMITED	London	A	0
 QUALITY FOOD AND SERVICE LIMITED	London	A	0
 Quality Food and Wine	Greenwich	A	0
 Quality Food Center Ltd	London	A	0
+QUALITY FOOD INGREDIENTS COMPANY LIMITED	Middlesex	A	0
 Quality Food Products (Aberdeen) Ltd	Aberdeen	A	0
 Quality Foods	Ilford	A	0
 Quality Fried Chicken T/A QFC	London	A	0
@@ -511,7 +514,6 @@ Quality Health &Homecare Services Ltd	Evesham	A	0
 Quality Healthcare Agency Limited	East Sussex	A	0
 Quality Healthcare Professionals LTD	Bournemouth	A	0
 Quality Houseware Ltd	London	A	0
-QUALITY HOUSING & SOCIAL CARE LIMITED	London	A	0
 QUALITY INDIAN FOODS LTD T/A KOH-I-NOOR	Sheerness	A	0
 QUALITY INSPECTION SERVICES INC JAP	Waltham Abbey	A	0
 Quality Life Matters Care Services Ltd	Milton Keynes	A	0
@@ -578,7 +580,6 @@ Quantive Technologies UK Limited	London	A	0
 Quantock vale surgery	Taunton	A	0
 QuantrolOx Ltd	Oxford	A	0
 QuantSpark Limited	London	A	0
-QuantSpark Ltd	London	A	0
 Quantum 21 Ltd T/A PlayMeTech	London	A	0
 Quantum 4 Ltd	Market Harborough	A	0
 Quantum Actuarial LLP	Cardiff	A	0
@@ -630,7 +631,6 @@ Quarmby Ltd	London	A	0
 Quarriers	Glasgow	B	0
 Quarry Bank Medical Centre	Brierley Hill	A	0
 Quarry House Vets	Torquay	A	0
-Quarry Mount Care Limited	Swindon	A	0
 Quarry Mount Care Ltd	Swindon	A	0
 Quarry Plant and Industry Limited	Ellistown	A	0
 Quarryside Practice	Johnstone	A	0
@@ -771,7 +771,7 @@ Quex Consultancy Limited	London	A	0
 Quex road dental Surgery ltd	London	A	0
 Qufora LTD	Macmerry	A	0
 Quianto Capital Limited	London	A	11
-Quianto Polo Limited	Oxfordshire	A	11
+Quianto Polo Limited	Taplow	A	11
 Quick & Easy Developments Ltd	Slough	A	0
 Quick Accountancy Solutions Limited	Ilford	A	0
 QUICK ACCOUNTAX LIMITED	Keighley	A	0
@@ -810,7 +810,6 @@ Quick Shopping	Lewisham	A	0
 QUICK SIMPLE MARKETING LTD	London	A	0
 Quick Solz Limited	Romford	A	0
 QUICK SPEED COURIER SERVICES LIMITED	Wednesbury	A	0
-QUICK STOP AUTOS LTD	Romford	A	0
 QUICK STOP NEWS AND BOOZE	Preston	A	0
 QUICK STUDY LTD	Birmingham	A	0
 Quick To Act Ltd	London	A	0

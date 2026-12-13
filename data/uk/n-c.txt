@@ -109,7 +109,6 @@
 41 Commercial Street Ltd T/A Xi'an BiangBiang Noodles	London	A	0
 411 Communications Ltd	London	A	0
 432 Presents CIC	Glasgow	A	3
-45 Gleneagles Close , South Oxhey	Watford	A	0
 47 KITCHEN & CATERING LTD	Bury	A	0
 4BASE CONSTRUCTION LTD	Southall	A	0
 4CAST Limited T/A Continuum Economics	London	A	0
@@ -165,7 +164,7 @@ A & Z Consultancy Services Ltd	Ilford	A	0
 A & Z Dry Cleaners	Luton	A	0
 A 2 Z MOT Centre Ltd	Slough	A	0
 A A HOMES AND HOUSING (EXCHANGE COURT) LIMITED	London	A	0
-A and C Fuels Limited	Loughborough	A	0
+A and C Fuels Limited	Birstall	A	0
 a and k home care services ltd	Daventry	A	0
 A and S Car Wash Ltd	Haslemere,	A	0
 A and U Capital Ltd	Luton	A	0
@@ -316,6 +315,7 @@ AAH Canterbury Limited	Canterbury	A	0
 AAJ CONSTRUCTION (PROPERTY) LTD	Ilford	A	0
 AAJ Convenience store Ltd	Durham	A	0
 AAJJ CONSULTANTS LIMITED	London	A	0
+AALIA HEALTH CARE LIMITED	Bridlington	A	0
 Aalto Capital LLP	London	A	0
 AAM PHARMA LTD T/A AR CHEMIST	London	A	0
 AAMCHA CATERING LTD	Radlett	A	0
@@ -332,7 +332,6 @@ AARYAN MOBILE AND COMPUTER SERVICES LIMITED	London,	A	0
 Aashna Courier Ltd	West Drayton	A	0
 Aasra Care Limited	Sidcup	A	0
 AAT Tree Services & Consultancy	Hereford	A	0
-AAYAN CONSTRUCTIONS UK LIMITED	London	A	0
 AB Creations Limited	Kent	A	0
 AB Global Consultant LTD	Northampton	A	0
 AB Solar Consulting Ltd	London	A	0
@@ -425,7 +424,6 @@ Abi Convenience Store	Essex	A	0
 Abi Convenience Store	Leek	A	0
 Abi Convenience Store	Sutton	A	0
 Abide Consulting Ltd TA Driver Hire Romford	Romford	A	0
-Abide Home Care Limited	Brixham	A	0
 ABIHA FOODS LIMITED T/A EXOTICA ASIAN CUISINE	Rugby	A	0
 ABIJAN LTD T/A Selekt Chicken	Bedfont	A	0
 Ability Healthcare Cannock Ltd	Walsall	A	0
@@ -639,7 +637,6 @@ Adi Car Sales Ltd	Birmingham	A	0
 Adil's Convenience Store	Dundee	A	0
 Adina Home Care Service Ltd.	Pinner	A	0
 Adkins Consultants Limited	Maidstone	A	0
-ADL CARE	Leeds	A	0
 ADLINGTON CONVENIENCE STORE LTD	Chorley	A	0
 Adlington Cricket Club	Chorley	A	11
 ADM Care Homes Limited T/A The Beeches	Rushden	A	0
@@ -703,7 +700,6 @@ AEC Consultant Limited	London	A	0
 AEDS Consultants Limited	Warwick	A	0
 AEG Construction Limited	Derby	A	0
 AEG Technologies Limited T/A Connect	London	A	0
-Aegis Care Solutions Ltd	Leeds	A	0
 Aegis Group of Companies t/a Aegis Support Services	Luton	A	0
 Aegis Residential Care Homes Limited	London	A	0
 Aegis UK - Recruiting and Consulting Ltd	London	A	0,4
@@ -726,11 +722,12 @@ Aesthetica Dental Clinique	Warlingham	A	0
 Aesthetics Clinique Ltd	London	A	0
 Aetha Consulting Limited	Cambridge	A	0
 Aevitus Care Services Limited	Warminster	A	0
+AF Corse UK Ltd	London	A	11
 AFC Asian Food Centre Limited	Hounslow	A	0
 Afdhal Hussain Sanitary Contracting UK LTD	Wembley	A	0
 Afendis Capital Management (UK) Limited	London	A	0
 Affectionate Care Home Limited T/A Ersham House Nursing Home	Hailsham	A	0
-Affinity Associates (Flemmings) Limited T/A Flemmings Chartered Accountants	Croydon	A	0
+Affinity Associates (Flemmings) Limited T/A Flemmings Chartered Accountants	Wembley	A	0
 Affinity Care	Shipley	A	0
 Affinity Care and Support Services Ltd	Rainhill	A	0
 AFFINITY CARE CONSORTIUM LTD	Nottingham	A	0
@@ -1019,8 +1016,7 @@ Alchemy Care Greensleeves LTD	Crawley	A	0
 ALCO CONTRACTS LIMITED	Wickford	A	0
 ALCOHOL CAFE LTD	Halesowen	A	0
 Alcon Eye Care (UK) Ltd	Camberley	A	0,4
-Aldanat care services Aldanat Community Hub	Essex	A	0
-ALDANAT CARE SERVICES, Aldanat Community HubThe Street	Essex	A	0
+ALDANAT CARE SERVICES LIMITED	Essex	A	0
 Aldbrough Convenience Store	Aldbrough Hull	A	0
 Alde Care Ltd	Farnham	A	0
 Alder Hey Childrens NHS Foundation Trust	Liverpool	A	0
@@ -1143,7 +1139,6 @@ Allerton C&S SW Limited	Watford	A	0
 Allerton Medical Centre	Leeds	A	0
 Allesley Childrens Care Ltd	Coventry	A	0
 Allesley Park Medical Centre	Coventry	A	0
-Allfor Care Services Ltd	Hounslow	A	0
 Alliance & Cooper Solicitors Limited	Manchester,	A	0
 ALLIANCE ADVISORY & CONSULTANCY LTD	London	A	0
 Alliance Chemicals Global UK Ltd	London	A	0
@@ -1184,6 +1179,7 @@ ALMOND TREE CARE LTD	Norwich	A	0
 ALMUNIR SPECIALIST CATERING LTD	Peterborough	A	0
 Alnmouth and Lesbury Cricket Club	Alnwick	A	11
 Alnoor Cultural & Educational Trust	Barking	A	1,10
+ALOFT BY MARRIOTT MANCHESTER CITY CENTRE	Manchester	A	0
 ALPA CARE LTD	London	A	0
 Alpacaly Ever After CIC	Keswick	A	0
 Alpasha Limited T/A Chicken Cottage	Hounslow	A	0
@@ -1256,6 +1252,7 @@ ALTUM PARTNERS CONSULTING LIMITED	London	A	0
 Altus Construction Ltd	London	A	0
 Alum Care Ltd T/A Kings Lodge Nursing Home	Redhill	A	0
 Alum Rock Medical Centre	Birmingham	A	0
+Aluminium Marine Consultants	East Cowes	A	0
 Alumrock Cake Box Limited	Birmingham	A	0
 Alva Capital LLP	Fitzrovia	A	0
 Alva Coachwork Ltd	London	A	0
@@ -1271,7 +1268,6 @@ AM CAR PARTS LIMITED	Barking	A	0
 AM Civil Engineering Services Ltd	Belfast	A	0
 AM Coffee Retail Limited	Wembley	A	0
 AM Coffee Retail Limited T/A Starbucks	Pinner	A	0
-AM Low Carbon Consulting Limited	Brockenhurst	A	0
 AM Pakistan Catering Ltd	Birmingham	A	0
 AM2PM Quality Care Limited	Banstead	B	0
 AMAAN CONSTRUCTION LTD	Halifax	A	0
@@ -1463,7 +1459,6 @@ ANDY WALKER CONSTRUCTION CO. LIMITED	Manchester	A	0
 Ange Trusted Care Limited	Fareham	A	0
 Angel and Star Care Services	Nuneaton	A	0
 Angel Care Homes Limited	Wolverhampton	A	0
-ANGEL CARE NORTH LIMITED	Whickham	A	0
 Angel Care PLC	Harrow	A	0
 Angel Care Recruitment Ltd	Leyland	A	0
 Angel Care Services UK	Manchester	A	0
@@ -1525,7 +1520,6 @@ Anivet Ltd T/A Cobie VetCare	Eastbourne	A	0
 ANJ COOWAR LTD (BRACKEN LODGE)	Caterham	A	0
 Anjie's Cake Company Limited	Harrow Wealdstone	A	0
 Ankerside Physiotherapy clinic	Nuneaton	A	0
-ANKH Concepts Hospitality Management Limited	London	A	0
 Ankura Consulting (Europe) Limited	London	A	0,4
 ANKâ??S Beauty Clinic Limited T/A Elite Cosmetology	London	A	0
 Anmut Consulting LTD	London	A	0
@@ -1543,11 +1537,11 @@ Annwyl Ltd t/a Bluebird Care	Cardiff	A	0
 Anonymous Content Limited	London	A	3
 Another Community Ltd	London	A	0
 Another Word Communications Ltd	Hertford	A	0
+ANP Construction Ltd	London	A	0
 ANRC Physiotherapy Clinic	Horsham	A	0
 ANRI CONVENIENCE STORE	Amersham	A	0
 Anros Design & Construction Ltd	Feltham	A	0
 ANS CARE SOLUTIONS LIMITED	London	A	0
-ANS Properties Constructions Limited	Watford	A	0
 Ansa Care Limited	Crawley	A	0
 Ansatz Capital UK Ltd	London	A	0
 ANSETT MANAGEMENT CORPS LTD	London	A	0
@@ -1569,6 +1563,7 @@ Anup Consulting Ltd	Luton	A	0
 ANVIET CUISINE LTD	Eastbourne	A	0
 Anwen Care Ltd	Brigend	A	0
 Anya Consultancy Services Limited	High Wycombe	A	0
+Anytime Care Leicester 2020	Leicester	A	0
 Anytime Care Solutions	Westcliff on Sea	A	0
 Anytime Home Care Ltd	Dudley	A	0
 AOK Care Ltd	London	A	0
@@ -1629,6 +1624,7 @@ Appleby Care Pvt Ltd	High Wycombe	A	0
 Appleby Frodingham Cricket Club	Scunthorpe	A	11
 Applegarth Care Home Limited	Maidenhead	A	0
 Apples and Honey Nightingale CIC	London	A	0
+Applewood Healthcare (Peterborough) LLP t/a Cherry Grove Nursing Home	Peterborough	A	0
 Applied Computing Technologies Ltd.	London	A	0
 Appna Cash & Carry (Manchester) Limited	Manchester	A	0
 Appoline Dental Care	Grantham	A	0
@@ -1693,13 +1689,13 @@ Archer Hotel Capital B.V.	London	A	0,4
 Archers Health care Ltd	Kings Lynn	B	0
 Archi Capital Limited	London	A	0
 ARCHIT CONSULTANCY SERVICES LTD	Bath	A	0
+Architectural Coating Solutions Ltd	Manchester	A	0
 Architectural Survey Consultants Ltd.	Basingstoke	A	0
 Archton Consulting Services Limited	Milton Keynes	A	0,3
 Archway Medical Centre	London	A	0
 Archway Peterborough Table Tennis Club	Peterborough	A	11
 Arctic Cloud Solutions Ltd	Glasgow	A	0
 Arcturus Capital Advisors Ltd	Brighton	A	0
-Arcus Capital Ltd	Norwich	A	0
 Arcus Consulting LLP	Newcastle Upon Tyne	A	0
 Ardach Health Centre	Buckie	A	0
 Ardboe Coldstore Ltd	Dungannon	A	0
@@ -1886,7 +1882,6 @@ ASHBY CARS LTD	Scunthorpe	A	0
 Ashby Hastings Cricket Club	Ashby De La Zouch	A	11
 Ashby Turn Primary Care Centre	Scunthorpe	A	0
 ASHCOMBE PARK CRICKET CLUB	Leek	A	11
-Ashcroft Hollow Care Home	Cannock	A	0
 Ashdale Care Limited	Pembroke	A	0
 Ashdown Care Homes Limited	Ponteland	A	0
 Ashdown House Care Home	Daventry	A	0
@@ -1955,6 +1950,7 @@ ASKAM CIVIL ENGINEERING LTD	Lancaster	A	0
 Askerton Castle Organic Estate	Brampton	A	0
 Askham Village Community Limited	Nr March	A	0
 ASM Rail & Civils Ltd.	Uxbridge	A	0
+Asma Community Group	London	A	9
 ASN Assertive outreach and consultancy Limited	Colchester	A	0
 ASNA C&C LIMITED	Bishop Auckland	A	0
 ASPA KST Architectural Urban Environmental Design Consulting And Management Ltd	London	A	0
@@ -2062,6 +2058,7 @@ ATEN COMMUNICATIONS UK LTD	London	A	0
 ATESCO CONSULTANCY LTD	London	A	0
 Athena Care (Ormskirk) Limited	Boston	A	0
 Athena Care (Ormskirk) Limited	Lancashire	A	0
+Athena Care Homes (Gaywood) Limited	Laindon	A	0
 Athena Care Homes (Monmouth) Limited	Laindon,	A	0
 Atherton Cricket Club	Atherton	A	11
 Athina Chope Ltd	Gloucestershire	A	0
@@ -2070,7 +2067,6 @@ Athlone Care Ltd	Dartford	A	0
 Athorpe Health Care Limited	Dinnington	A	0
 ATHULA DASSANA MULTI-CULTURAL BUDDHIST COMMUNITY CENTRE	Feltham	A	1,9,10
 ATI2UDE CARE LIMITED T/A TY PENTWYN CARE HOMES	Treorchy	A	0
-ATIF CONSULT LTD	London	A	0
 Atkins Care Services Ltd	Walton on Thames	A	0
 Atkinson Health Centre Practice	Barrow-in-Furness	A	0
 ATL RESOURCE CO. LTD	London	A	0
@@ -2079,6 +2075,7 @@ Atlantic Springs Consulting Ltd	Birmingham	A	0
 Atlantic Star Battersea Limited T/A Tashas Cafe	London	A	0
 Atlantis Commodities Trading (UK) Ltd	Cheshire	A	0
 Atlantis Corporation (Imports) LTD	Rochdale	A	0
+Atlas Building Consultants Limited	London	A	0
 Atlas Care Homes Ltd	Newcastle Upon tyne	A	0
 Atlas Care Services Limited t/a Atlas Care	Peterborough	A	0
 Atlas Cars Limited	London	A	0
@@ -2091,6 +2088,7 @@ ATLAS MARINE CONSULTANCY LTD	London	A	0
 Atlas Merchant Capital Holdings UK Limited	London	A	0,4
 Atman Care Ltd	Dartford	A	0
 ATOM CONSULTING SERVICES LIMITED	London	A	0
+ATONIA CARE LIMITED	Chelmsford	A	0
 Atp Consultancy Ltd	West Sussex	A	0
 Atq Casuals Limited	London	A	0
 ATRIUM CLOTHING LTD.	London	A	0
@@ -2167,6 +2165,7 @@ Aux Merveilleux City Ltd	London	A	0
 Auxilio Care Limited	Birmingham	A	0
 AV CORPORATION LTD	Leicester	A	0
 AV OLD COMPTON STREET LTD T/A All'Antico Vinaio	London	A	0,4
+AVA CARE GROUP LTD T/A Highfield Residential Home	Dudley	A	0
 AVA CARE SERVICES LTD	Northampton	A	0
 AVA CONSTRUCTIONS & DECORS LTD	Hayes	A	0
 Aval Consulting Group Ltd	London	A	0
@@ -2182,6 +2181,7 @@ AVASK Global Compliance Ltd.	Richmond	A	0
 Avatar Recruitment Consultancy Limited	Bracknell	A	0
 Avb Enterprises Ltd T/As Hamylton Childrens Homes	Leicester	A	0
 Avdv Ltd t/a Clyx App	London	A	0
+Ave Maria Care Limited	Birmingham	A	0
 Avebury Cricket Club	Avebury	A	11
 Aveley Convenience Wine Store	South Okendon	A	0
 Avellinia Capital Ltd	London	A	0
@@ -2534,7 +2534,6 @@ BASILDON CHEMICAL CO. LIMITED	Abingdon	A	0,4
 Basingstoke & Deane Borough Council	Basingstoke	A	0
 Basingstoke College of Technology	Basingstoke	A	0
 BASIR COLLECTION LTD	London	A	0
-BASIS CAPITAL MARKETS UK LIMITED	London	A	0
 Basis Cloud Solutions Ltd	Leicester	A	0
 BASLAW CONSULTING SERVICES LTD	Sutton Coldfield	A	0
 Basra Cakes Ltd t/a Cakebox	Amersham	A	0
@@ -2706,6 +2705,7 @@ Beeston Chiropractic Clinic Ltd	Nottingham	A	0
 Begbies Chartered Accountants	London	A	0
 BEGHAL LIMITED T/A C&S home store	Birmingham	A	0
 BEGUM CATERERS LIMITED	Gloucester	A	0
+Behaviour Consulting Limited	Oxfordshire	A	0
 Behind The Counter limited	Manchester	A	0
 Beigi & Chiu Clinical Psychology Ltd	London	A	0
 Being Commons Ltd	London	A	0
@@ -2815,7 +2815,6 @@ Bespoke Careers Management Limited	London	A	0,4
 Bespoke Connections Ltd	London	A	0
 Bespoke Health and Social Care	Nottingham	A	0
 Bespoke Hotels (Cotswolds) Ltd	Newport	A	0
-BESPOKE LOG CABIN COMPANY LTD	Witnesham	A	0
 Bespoke Specialist Care	Coppull,	A	0
 Best At Home Adult Care Private Limited	Altrincham	A	0
 Best at home adult care private limited	Broadheath,Altrincham	A	0
@@ -2841,7 +2840,6 @@ Best Curry Limited T/A Shimla Restaurant	Glasgow	A	0
 Best Eves Ltd T/A Crystals of London	Park Royal, London	A	0
 BEST GROUP OF COMPANIES LTD	Barking	A	0
 Best in Care Ltd T/A Clarity Homecare Bradford	Leeds	A	0
-BEST IN CITY LTD	London	A	0
 Best Luxury Cars Limited	London	A	0
 Best One Earlsway Convenience Store	Macclesfield	A	0
 BEST ONE T/A Hannah Convenience Store	Porth	A	0
@@ -2867,6 +2865,7 @@ BETHEL MINISTRIES TELUGU CHURCH	Chelmsford	A	1
 Bethel United Church of Jesus Christ (Apostolic) UK	West Bromwich	A	0
 Bethesda Medical Centre	Margate	A	0
 Bethlehem Evangelical Church	Port Talbot	A	1
+Better Aim Limited T/A City Pharmacy	London	A	0
 Better Care Services Ltd	Cannock	A	0
 Better Collective UK Services Ltd	London	A	0
 Better Home Care Ltd	Hardwick	A	0
@@ -2881,6 +2880,7 @@ BEWAL ROSE LTD T/A DARBAR (DESI CAFE) RESTAURANT	Glasgow	A	0
 Bewick Crescent Surgery	Durham	A	0
 Bexhill College	Bexhill	A	0
 Bexley Cricket Club	Bexley	A	11
+Bexley Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 Bexleyheath Chiropractic Clinic Limited	Bexleyheath	A	0
 BEXLEYHEATH COFFEE LTD	Bexleyheath	A	0
 Bexleyheath Curry House Ltd T/A Radhuny Express	Bexleyheath	A	0
@@ -2976,6 +2976,7 @@ Birchester Care Limited	Peterbrough	A	0
 Birchfield Residential Care Home Limited	Blackburn	A	0
 Birchills Health Centre	Walsall	A	0
 Birchtree care Limited	London	A	0
+Birchwood & Co Case Management Ltd	Sheffield	A	0
 BIRCHWOOD CHILDRENS SERVICES LIMITED	Warrington	A	0
 Birchwood Medical Centre	Warrington	A	0
 Birdie Care Services Limited	London	A	0
@@ -3003,9 +3004,10 @@ Birmingham City Women Football Club Limited	Birmingham	A	0,11
 Birmingham Clinic Group T/A Central Clinic	Oldbury	A	0
 Birmingham Community Healthcare NHS Foundation Trust	Birmingham	A	0
 BIRMINGHAM HOUSING C.I.C	Birmingham	A	0
-Birmingham Jami Masjid & Islamic Centre	Birmingham	A	1
+Birmingham Jami Masjid & Islamic Centre	Birmingham	A	0,1,10
 Birmingham Jewish Community Care	Birmingham	A	0
 BIRMINGHAM KOREAN CHURCH	Birmingham	A	1
+Birmingham Open Media Community Interest Company	Birmingham	A	0
 Birmingham Periodontal & Implant Centre	Birmingham	A	0
 BIRMINGHAM PRESBYTERIAN CHURCH	Bournville	A	1
 Birmingham Roman Catholic Diocese	Birmingham	A	0,1,10
@@ -3040,7 +3042,6 @@ BITES CAFE LIMITED	West Sussex	A	0
 BITESIZE CONSULTING (CG) LTD	London	A	0
 BITTACY CS LTD	London	A	0
 Bitterne Care Homes Ltd T/A St Katherine Care Home	Southampton	A	0
-Bixely Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 BIZ CLEANERS LIMITED	Stanmore	A	0
 Biz Crunch Ltd	London	A	0
 BizNav Chartered Accountants	Bromley	A	0
@@ -3232,7 +3233,6 @@ Bluebird Care Peterborough	Stamford	A	0
 Bluebird Care Shropshire	Shrewsbury	A	0
 BLUEBIRD CARE STEVENAGE & NORTH HERTS	Letchworth	A	0
 Bluebird Care, Wandsworth, Clapham & Streatham	London	A	0
-BLUEBOARD CARE SERVICES LTD	Dagenham	A	0
 Bluebox Collective Limited	London	A	0
 BlueCrest Capital Management (UK) LLP	London	A	0
 BlueCrest Capital Management LLP	London	A	0,4
@@ -3366,6 +3366,7 @@ Botswana High Commission	London	A	0,5
 BOUCHON CONSULTING LIMITED	London	A	0
 Boulder Consultants Ltd	Henley-on-Thames	A	0
 Boulder Creek International plc	London	A	0
+Boulevard Construction Limited	Woodford Green	A	0
 BOUNTIFUL CARE & SUPPORT SERVICES LIMITED	Southampton	A	0
 Bountiful Cow Ltd	London	A	0
 Bournemouth Baby Centre LLP	Ringwood	A	0
@@ -3390,7 +3391,6 @@ Bowling Green Dental Care	Leicester	A	0
 Bowmark Capital LLP	London	A	0
 Bowse Consultancy Limited	Maidstone	A	0
 Box Twenty Consulting Engineers Ltd	Bristol	A	0
-Boxberg Capital Limited	London	A	0
 Boyal Convenience Store	Llanhilleth	A	0
 Boyce Care Ltd	Ashford	A	0
 Boyndie Dental Care Limited	Banff	A	0
@@ -3453,6 +3453,7 @@ Brandon Care Limited	Newton Poppleford	A	0
 BRANDON CENTRE FOR COUNSELLING AND PSYCHOTHERAPY FOR YOUNG PEOPLE	London	A	9
 Brandon Trust (Region C)	Bristol	A	0
 BRANDS BY JANAN (CHEETHAM HILL) LIMITED	Manchester	A	0
+BRANDS BY JANAN (CHEETHAM HILL) LIMITED T/A JANAN	Manchester	A	0
 Brands International T/A Copper Fox Grill	Birmingham	A	0
 Brandscapes Worldwide Consultancy Services Ltd	London	A	4
 Branksome Care Ltd	Eastleigh	A	0
@@ -3503,6 +3504,7 @@ BRIARLEA CARE & SUPPORTED LIVING LIMITED	Evesham	A	0
 Briarwood medical centre	Preston	A	0
 Brick Lane Chai Ltd	Leicester	A	0
 Brickendon Consulting Limited	London	A	0
+Bricket Wood Care Limited	Bricketwood	A	0
 BRICKET WOOD CARE LTD	Hertfordshire	A	0
 Bricks Capital UK ltd	London	A	0
 BRICKS TOWER CONSTRUCTION LTD	Ilford	A	0
@@ -3560,6 +3562,7 @@ Bright Oak Care Ltd	London	A	0
 BRIGHT SITES CONSULTING LIMITED	London	A	0
 Brighter Day Care at Home Ltd	Salisbury	A	0
 Brighter Days Care at Home Ltd	Durrington	A	0
+Brighter Horizons Residential Care LTD	Luton	A	0
 Brighter Living Care Limited	Earley	A	0
 Brighton & Hove Albion Football Club	Brighton	A	0,11
 Brighton & Hove Albion Women's Football Club	Brighton	A	11
@@ -3579,7 +3582,6 @@ Brightwater Care and Support Ltd	Wellingborough	A	0
 Brightway Contact Service	Dagenham	A	0
 Brij Care Limited	Hampshire	A	0
 BRILLIANCE OF CHESTER LIMITED	Chester	A	0
-Brilliant Contracts Birmingham Ltd	Wolverhampton	A	0
 Brilliant Culinary Group Ltd	Southall	A	0
 BRINCE CLEANING SERVICES LIMITED	London	A	0
 Brindley Capital Group Limited	Birmingham	A	0
@@ -3625,6 +3627,7 @@ British Curling	Stirling	A	11
 British Cycling	Manchester	A	0,11
 British Fashion Council	London	A	0
 British Garden Centres (Woodthorpe Hall Garden Centres)	Alford	A	0
+British Mountaineering Council	Manchester	A	0
 British Red Cross	London	A	0,9
 British Retail Consortium	London	A	0
 British Union Conference of Seventh-Day Adventists	Watford	A	0,1,9,10
@@ -3680,7 +3683,6 @@ Brookes Capital Limited	Waterlooville	A	0
 Brookes Home Care Services Limited	London	A	0
 Brookfield House Care Home Ltd	Nantwich	A	0
 BROOKHAVEN CARE LIMITED	Caterham	A	0
-Brookhouse Contracts Limited	South Ruislip	A	0
 BROOKLAND CONSULTANCY LTD	Croydon	A	0
 Brooklands Care Home Ltd	Leigh-On-Sea	A	0
 Brooklands College	Weybridge	A	0
@@ -3769,6 +3771,7 @@ Buckden Dental Clinic	Saint Neots	A	0
 Buckhurst Hill Cricket Club	Buckhurst Hill	A	11
 Buckingham Dry Cleaners Ltd	London	A	0
 BUCKINGHAM HOME CARE LTD T/A BUCKINGHAM HOME CARE	Buckingham	A	0
+Buckingham Parish Church	Buckingham	A	0
 Buckingham Town Cricket Club	Buckingham	A	11
 Buckinghamshire County Council Schools	Aylesbury	A	0
 Buckinghamshire County Council Services	Aylesbury	A	0
@@ -3847,7 +3850,6 @@ BURY CONSTRUCTION GROUP LTD	Bury	A	0
 Bury Council	Bury	A	0
 Bury St Edmunds Cricket Club	Bury St Edmunds	A	11
 Busby House Dental Centre Limited	Harrow	A	0
-Bush House Pembroke Holding Limited t/a Glanenig Carehome	Talgarth	A	0
 BUSHBY CARE LIMITED	Worthing	A	0
 Bushey Heath Dental Centre	Herts	A	0
 Business & Human Rights Resource Centre	London	A	0,4,9
@@ -3892,6 +3894,7 @@ BYS Care & Training Services Limited	London	A	0
 Byte Code Software Solutions Limited	Rainham	A	0
 Byway House Care Home	Bognor Regis	A	0
 BZ FOR CARE LTD	London	A	0
+C & A Coates	Burton-on-Trent	A	0
 C & C ALPHA GROUP LIMITED	London	A	0
 C & C LAUNDRY SERVICES LIMITED	Wembley	A	0
 C & C Reservoirs Limited	Reading	A	0,4
@@ -4095,7 +4098,6 @@ CACEIS Bank UK Branch	London	A	0,4
 Cache Net IT Limited	Redhill	A	0
 CACI Limited	London	A	0,4
 CACTUS COMMUNICATIONS LIMITED	London	A	0,4
-Cactus Crew Ltd	Luton	A	0
 Cactus Energy Solutions Ltd	Cheadle Hulme	A	0
 Cactus Food Limited	London	A	0
 Cad Architecture (Midlands) Ltd	Birmingham	A	0
@@ -4212,7 +4214,6 @@ Cafe Route Ltd t/a Route Catering	Tottenham	A	0
 Cafe Royal Management Limited	London	A	0,4
 Cafe Spice (Oxford) Ltd	Oxford	A	0
 CAFE SPICE NEW LTD	Heaton, Newcastle	A	0
-CAFE SWEET LTD T/D as CAFE SWEET	London	A	0
 CAFE TAJ WIGTON DELI LIMITED	Maryport	A	0
 CAFE YARO LIMITED	Glasgow	A	0
 CAFE' D'ORO LTD	London	A	0
@@ -4314,6 +4315,7 @@ Cakes & Dreams Limited	Haydock	A	0
 CAKES & FLAKES LTD	Wembley	A	0
 Cakes & Shakes Ltd	Stockton on Tees	A	0
 Cakes & Sweets Ltd T/A Cake Talk	London	A	0
+CAKES AND BAKES GOODMAYES LIMITED	Ilford	A	0
 CAKES AND BAKES LUTON LIMITED	Luton	A	0
 Cakes Incorporated Ltd TA Cake Box	Hull	A	0
 Cakes N Shakes Desserts Ltd	Glasgow	A	0
@@ -4428,6 +4430,7 @@ Cally Munchy Lounge	London	A	0
 Calm Futures LTD	Little Braxted	A	0
 Calm Futures Norfolk Ltd	Norwich	A	0
 Calm.com (GB) Limited	London	A	0,4
+CALMH UK	Stoke on Trent	A	0
 Calnex Solutions plc	Belfast	A	0
 Calo Catering Services LTD	London	A	0,4
 CALOR GAS LIMITED	Warwick	A	0,4
@@ -4642,7 +4645,6 @@ Cameron Barney LLP	London	A	0
 Cameron Flow Control Technology (UK) Limited	Crawley	A	0,4
 Cameron Landscapes and Garden Centre	Belfast	A	0
 Cameron Mackintosh Ltd	London	A	0,3
-Camertown Timber Merchants Limited	Hillingdon	A	0
 Camfaud Concrete Pumps Ltd	Epping	A	0
 Camfil Ltd	Haslingden	A	0
 Camforyou Limited T/A Dawat Bar & Kitchen	London	A	0
@@ -4797,7 +4799,6 @@ Cannock Chase District Council	Cannock	A	0
 Cannock Coventry Hotel No.1 LLP	Coventry	A	0
 Cannock Cricket Club	Hednesford	A	11
 CANNOCK GATES LIMITED	Cannock	A	0
-Cannon Children Services Ltd	Canterbury	A	0
 Cannon Corporate Limited	London	A	0
 Cannon Mini Market Ltd	Middlesex	A	0
 CANNON TANDOORI	Middleses	A	0
@@ -4860,7 +4861,6 @@ CAP CITY LIMITED, T/A Cap City Dental	London	A	0
 Cap Clean Ltd	Woodford Green	A	0
 Cap Coder Limited	Chalgrove	A	0
 CAP Worldwide Limited	Richmond	A	0
-Capaan Day Services	London	A	0
 Capability Scotland	Edinburgh	A	0
 Capacitas Limited	London	A	0
 Capacitas Ltd	London	A	0
@@ -4940,7 +4940,6 @@ Capital International Limited	London	A	0,4,7
 Capital Kudos	Coventry	A	0
 Capital Legal Solicitors	Uxbridge	A	0
 Capital Marine Services (UK) Limited	Ryde	A	0
-Capital Markets Elite Group (UK) Limited	London	A	0,4
 Capital Markets Trading UK LLP	London	A	0,4
 CAPITAL MEAT AND GROCERY LTD	Edinburgh	A	0
 CAPITAL MEATS LIMITED	London	A	0
@@ -4961,8 +4960,6 @@ Capital Talks LLP	Loughton	A	0
 Capital Tax Accountants	Borehamwood	A	0
 Capital Tech Limited	Fleet	A	0
 Capital Theatres	Edinburgh	A	3
-CAPITAL TRAINING AND DEVELOPMENT NETWORK	London	A	9
-CAPITAL UK GROUP SERVICES LTD	Brighton	A	0
 Capital Union Holding Limited	London	A	0
 CAPITAL VEHICLE MAINTENANCE LIMITED	Isleworth	A	0
 Capital Ventures Europe Limited	Ilford	A	0
@@ -5264,7 +5261,6 @@ Care Direct and Support Solutions Ltd	Walsall	A	0
 Care Direct Recruitment Ltd	St. Leonards-On-Sea	A	0
 Care Direct Salford Ltd	Manchester	A	0
 Care Dorset	Dorchester	A	0
-CARE DYNAMICS LTD	Bournemouth	A	0
 Care Dynamics Yorkshire Ltd	Keighley	A	0
 Care Education Ltd T/A Staffing Connect	Hounslow	A	0
 CARE EMBASSY CONSULTANCY AND TRAINING LTD	Hatfield	A	0
@@ -5327,7 +5323,6 @@ Care Partners Health Care LTD	Dunfermline	A	0
 Care Perfect Ltd	Stoke on Trent	B	0
 CARE PERSPECTIVES LIMITED	Leicester	A	0
 CARE PESPECTIVE LTD	London,	A	0
-Care Pharma (Romford) Ltd T/A Clockhouse Pharmacy	Romford	A	0
 CARE PHARMACEUTICAL LTD	Birmingham	A	0
 Care Pharmacies LTD	Glasgow	A	0
 Care Plus Devon Ltd	Torquay	A	0
@@ -5341,7 +5336,6 @@ Care Pro (South East) Limited	Bexhill on Sea	A	0
 Care Promise Limited	Stafford	A	0
 Care Properties Limited	Leeds	A	0
 CARE PROPERTY MANAGEMENT LTD	London	A	0
-Care Provision Healthcare Limited t/as Philia Lodge Rest Home	Peterborough	A	0
 Care Qters Ltd	Barking	A	0
 Care Quality Commission	Newcastle Upon Tyne	A	0
 CARE REHAB LTD	Manchester	A	0
@@ -5385,14 +5379,13 @@ CARE WITHIN LTD	Halifax,	A	0
 CARE WORLD AGENCY LTD	Croydon	A	0
 Care World Wide Limited	London	A	0
 Care XY Limited	Walsall	A	0
-Care+ Medicines Limited T/ A Wilmslow Road Pharmacy - Chemists & Health Clinic	Manchester	A	0
 Care-a-lot Limited	Stoke-on-Trent	A	0
 CARE-AWAY LIMITED trading as CARE SUPPORT	London	A	0
 CARE-IN-WALES LTD	Barry	A	0
 Care1 Professional Services LTD	Hamilton	A	0
 CARE2 TRAINING LIMITED	London	A	0
 Care24 Recruitment LTD	Southampton	A	0
-CARE2CARE (YORKSHIRE) LTD	Clayton	A	0
+CARE2CARE (YORKSHIRE) LTD	Bingley	A	0
 Care2care Agency Ltd	Manchester	A	0
 CARE2HOME LTD	Hall Green, Birmingham	A	0
 Care2Victory Services Ltd	Sittingbourne	A	0
@@ -5470,6 +5463,7 @@ Caren Ltd	High Wycombe	A	0,3
 Carenova Ltd	Exeter	A	0
 Careoline Carers Services	London	A	0
 Careplex Limited (t/a Tudor Rose Rest Home)	Birmingham	A	0
+Careplus Health Limited	Manchester	A	0
 CarePlus Healthcare Services Ltd	London	A	0
 CarePlusPharmacy UK Ltd t/a Careplus Pharmacy	Hertfordshire	A	0
 Carepoint Services Limited	Beckenham	A	0
@@ -5529,6 +5523,7 @@ CARGO MOVERS LIMITED	Samlesbury	A	0
 Cargo Northeast Ltd	Newcastle upon Tyne	A	0
 Cargo Overseas Limited	Manchester	A	0
 Cargocorp UK Ltd	London	A	0
+CARGONEST TRANSPORT LTD	Sunderland	A	0
 Cargostore Worldwide Trading Ltd	London	A	0
 CarGurus UK Limited	Wokingham	A	0,4
 Carholme Dental Group Limited	Bishops Stortford	A	0
@@ -5551,7 +5546,6 @@ Caring Care Limited	Walsall	A	0
 Caring Comes 1st Ltd	Bristol	A	0
 CARING CONNECTIONS LIMITED	Kirkby, Knowsley	A	0
 Caring Consultancy Ltd	Southall	A	0
-Caring Crew Limited	Peterborough	A	0
 CARING FEATHERS LTD	London	A	0
 Caring Focus Limited	Newcastle	A	0
 CARING FOR CARE LIMITED	Stoke On Trent	A	0
@@ -5588,7 +5582,6 @@ carisbrooke shipping ltd	Cowes	A	0
 CARISS LOGISTICS LIMITED	Bristol	A	0
 Caristo Diagnostics Ltd	Oxford	A	0
 Caritas Diocese of Salford	Salford	A	0
-Caritas Support Ltd	Trowbridge	A	0
 Carl Bignell Ltd	London	A	0
 Carl Court Residential Home	Torquay	A	0
 Carl Kostyal Limited	London	A	0
@@ -5596,7 +5589,6 @@ Carl Stuart Ltd.	Ossett	A	0
 Carl Turner Architect's TA/ Turner Works	London	A	0
 Carl Turner Architects Limited	London	A	0
 Carl Zeiss Limited	Cambourne	A	0,4
-CARLA CLEANING LIMITED	London	A	0
 Carlcare Limited t/as Caremark (Kingston)	Surrey	A	0
 Carleton Court Residential Home Ltd	N Yorkshire	A	0
 Carleton Dental Practice	Portadown	A	0
@@ -5738,7 +5730,7 @@ Carter Jonas Service Company	Peterborough	A	0
 Carter Manufacturing Limited	Abingdon	A	0
 CARTER TECH LTD	Newquay	A	0
 Carter Thermal Industries	Birmingham	A	0
-Carter-Ruck	London	A	0
+Carter-Ruck LLP	London	A	0
 Cartercom Ltd	Middlesbrough	A	0
 Carterhatch Homes LTD	London	A	0
 Carters Green Clinic & Business Centre Ltd	West Bromwich	A	0
@@ -5821,6 +5813,7 @@ Cascade (Stiles House) Limited	Withernsea	A	0
 Cascade Aerospace Engineering Ltd	Camberley	A	0
 Cascade Communications Limited	London	A	0
 Cascade Parent Limited	London	A	0,4
+Cascader Ltd	London	A	0
 Casco Food & Wine Ltd	Slough	A	0
 Cascoda Limited	Southampton	A	0
 CASE COLLECTION LTD	Hounslow	A	0
@@ -5894,7 +5887,7 @@ Casterton Leisure Ltd	Ambleside	A	0
 Castle Air Limited	Liskeard	A	0
 Castle Care Scotland Ltd	Inverness	A	0
 Castle Cars Dudley Ltd	Dudley	A	0
-castle central limited	Wes Bromwich	A	0
+castle central limited	Solihull	A	0
 Castle Consulting Group Limited	Bromley	A	0
 Castle Convenience	Northwich	A	0
 Castle convenience ltd	Bournemouth	A	0
@@ -5915,7 +5908,6 @@ CASTLE FOODS STORE LTD	Edinburgh	A	0
 Castle Gates Store	Shrewsbury	A	0
 Castle Grove Nursing Home	Tiverton	A	0
 Castle Grove Retirement Home Partnership	Tiverton	A	0
-Castle Harbour Investments Limited	London	A	0
 Castle Hayes Pursey LLP	London	A	0
 Castle Healthcare Practice	Nottingham	A	0
 Castle Hill House Ltd	Bodmin	A	0
@@ -6020,7 +6012,6 @@ Caterham Mini Market Limited	Surrey	A	0
 Caterham School Ltd	Caterham	A	0,1
 Caterham Surgical Supplies Limited	Milton Keynes	A	0
 CATERING & CLEANING SOLUTIONS LTD	London	A	0
-Catering 786 Ltd	Slough	A	0
 Catering Energy Ltd.	Sale	A	0
 Catering UK Ltd	London	A	0
 CATERLAND HOSPITALITY LTD TRADING AS CHOURANGI	London	A	0
@@ -6171,7 +6162,6 @@ CBS GLOBAL SOLUTION UK LIMITED	Oxford	A	0
 CBS GROUP LIMITED	London	A	0
 CBS HEATING & ELECTRICALS LTD	Stanmore	A	0
 CC 36 Limited	Bury	A	0
-CC BANBURY LIMITED	Banbury	A	0
 CC BANSTEAD LTD	Banstead	A	0
 CC Construction	London	A	0
 CC Fortune Limited	Blackpool	A	0
@@ -6218,6 +6208,7 @@ CCR Energy Ltd	Aberthaw	A	0
 CCR Equestrian Ltd t/a CCR Equestrian	Gloucester	A	0
 CCR Fastfoods Ltd	Rochdale	A	0
 CCR Motor Co. Ltd.	Pontypridd	A	0,4
+CCS Care Ltd	Lincoln	A	0
 CCS Consulting Limited	Manchester	A	0
 CCS Facades Ltd	High Wycombe	A	0
 CCS Homecare Services	Slough	A	0
@@ -6453,7 +6444,6 @@ Cenkos Global Investment Limited	Wolverhampton	A	0
 Cenna Care Limited	Hatfield	A	0
 Cennox Group Limited	Camberley	A	0
 Cenobiologics Ltd	Milton Keynes	A	0
-CENOVO LTD	Birmingham	A	0
 Censo Biotechnologies Ltd trading as Axol Bioscience Ltd	Midlothian	A	0
 CENSURA LTD	North Harrow	A	0
 CENTA-CO LTD	Chatham	A	0
@@ -6554,7 +6544,6 @@ Central Surrey Health Limited	Woking	A	0
 Central Technology Ltd	Chesterfield	A	0
 Central Trust	South Woodford	A	0
 Central Trust Limited	Watford	A	0
-CENTRAL UK GROUP LIMITED	Wales	A	0
 Central Veterinary Services	Bury St Edmunds	A	0
 Central West Primary Care Network Ltd	Blackpool	A	0
 CENTRALIZED AMBULANCE TRANSPORT SERVICES LTD	Peterborough	A	0
@@ -6789,6 +6778,7 @@ CGM UK Advisors Limited	London	A	0
 CGMS LONDON LTD	London	A	0
 CGMT LTD	Carmarthen	A	0
 CGN Global Uranium Ltd.	Cambridge	A	0,4
+CGP MEP Ltd	Leeds	A	0
 CGR LONDON LTD	London	A	0
 CGUNIT1 LIMITED t/a Buns & Buns	London	A	0
 CH Carolina Herrera	London	A	0,4
@@ -6848,6 +6838,7 @@ Chain IQ UK Limited	London	A	0,4
 Chain Logistics Services Limited	London	A	0
 Chain of Hope	London	A	0,9
 Chainalysis UK Limited	London	A	0,4
+Chainguard Ltd	London	A	0
 Chainlink Labs Ltd	London	A	0
 Chaiwalla	London	A	0
 Chaiyo Restaurants Limited	London	A	0
@@ -6860,6 +6851,7 @@ Chaks	Newcastle upon Tyne	A	0
 Chakwala Limited TA Akbar's Newcastle	Newcastle Upon Tyne	A	0
 CHALCRAFT HALL LTD t/as Chalcraft Hall Care Home	Bognor Regis	A	0
 Chalegrove Properties Limited	London	A	0
+Chalemere Limited t/a Ashfield Court Care Home	Harrogate	A	0
 Chalfen of London	London	A	0
 Chalfont Construction Limited	Gerrards Cross	A	0
 CHALFONT TAXIS LIMITED	Amersham	A	0
@@ -6983,6 +6975,7 @@ Channoil Consulting Ltd	London	A	0
 Chantastic Ltd	Liverpool	A	0
 Chantecaille (UK)Ltd	London	A	0
 Chantry Retirement Homes Ltd	Drybrook	A	0
+Chantry Tax & Advisory Ltd	London	A	0
 CHANTUQUE (UK) LIMITED (Registered Address)	London	A	0
 Chaotic Works Limited	Plymouth	A	0
 CHAOXIAO LTD	London	A	0
@@ -7179,7 +7172,7 @@ Chartered Institute of Internal Auditors	London	A	0
 Chartered Institute of Personnel and Development	Wimbledon	A	0
 Chartered Institute of Public Finance and Accountancy (CIPFA)	London	A	0
 Chartered Institution of Highways and Transportation	London	A	0
-Chartered Management Institute	Corby	A	0
+Chartered Management Institute	London	A	0
 Charterfields (Huddersfield) Limited	Huddersfield	A	0
 Chartergate Legal Services Limited	Milton Keynes	A	0
 Charterhouse	Godalming	A	0,9
@@ -7216,7 +7209,6 @@ Chasemore Farm LLP	Cobham	A	0
 CHASFAB OPTIONS LIMITED	London	A	0
 CHASHAUK LTD	West Drayton	A	0
 Chashtiah Educational Trust	Rochdale	A	1,10
-CHASKA IN GRILL LTD	Leicester	A	0
 Chaska Maska Limited T/A Chaska Maska	London	A	0
 Chaska Maskaa Ltd T/A Chaska Maska	London	A	0
 CHASNI TELFORD LIMITED	Telford	A	0
@@ -7318,7 +7310,6 @@ CHEDDAR FUEL STATION LTD	Somerset	A	0
 CHEDGOLD LIMITED	Oldham	A	0
 Chedstow Limited, T/A Worq Group	Glasgow	A	0
 Cheeez ltd	London	A	0
-Cheek by Jowl Theatre Company Limited	London	A	3
 CHEEKY MONKEY LONDON LTD	Watford	A	0
 CHEEKY SCONE LIMITED	Pinner	A	0
 CHEEKY TEEKY LTD	Glasgow	A	0
@@ -7403,6 +7394,7 @@ Chelsea Homecare Limited	Burnham	A	0
 Chelsea Hospital Limited T/A Memorial Houston Medical	London	A	0,4
 CHELSEA LONDON LIMITED	London	A	0
 Chelsea Painters And Decorators Ltd	Wembley	A	0
+CHELSEA PHOTOS LIMITED	London	A	0
 Chelsea Pre-Prep Limited	London	A	0
 Chelsea Private Equity Group	London	A	0
 Chelsea Spirit Limited	London	A	0
@@ -7499,6 +7491,7 @@ Cherry Lane Primary School	West Drayton	A	0
 Cherry Lane Therapeutic Homes	Eastbourne	A	0
 Cherry Orchards Care Ltd	Bristol	A	0
 Cherry Private Ltd T/a New Trawlers Catch	Sheffield	A	0
+Cherry Tree Cricket Club	Blackburn	A	11
 Cherry Tree Lodge Private Residential Care Home	Rossendale	A	0
 Cherry Tree Vets	Harleston	A	0
 Cherry Two Ltd T/A Bistrot Pierre	London	A	0
@@ -7629,7 +7622,6 @@ Chichester District Council	Chichester	A	0
 Chichester Festival Theatre	Chichester	A	3
 Chichester Food Club Limited	Chichester	A	0
 Chichester Park Hotel Limited	Chichester	A	0
-Chichester Physio Ltd	Chichester	A	0
 Chichester Smiles Dental Practice Ltd	West Sussex	A	0
 Chichester Specsavers Hearcare Limited	Chichester	A	0
 Chichester Staff Services Limited	Chichester	A	0
@@ -7655,7 +7647,6 @@ Chicken Cottage	Greenford	A	0
 Chicken Cottage Express Ltd	Mitcham	A	0
 Chicken Cottage Limited	Croydon	A	0
 Chicken Cottage Rayners Lane	Harrow	A	0
-Chicken Express Pizza Ltd	Ilford	A	0
 Chicken Feast Limited	Edinburgh	A	0
 CHICKEN GEORGE (HITCHIN) LIMITED T/A CHICKEN GEORGE	Hitchin	A	0
 CHICKEN HUB (CITY ROAD) LTD	London	A	0
@@ -7704,6 +7695,7 @@ Childcare & Learning (Holdings) Ltd	Horley	A	0
 Childerstone Project Management	Leeds	A	0
 Children & Adolescents Placement Provisions	Northampton	A	0
 Children Ahead Ltd.	London	A	0
+Children and Families Across Borders (CFAB)	London	A	0
 Children Assisted in a Real Environment Ltd	London	A	0
 Children Change Colombia Ltd	London	A	0
 Children in Crossfire	Derry	A	0
@@ -8185,7 +8177,6 @@ CHRYSHANANTHY VIGNESWARAN T/A PREMIER ARKWRIGHTS CONVENIENCE STORE	Cornwall	A	0
 Chrysler Garage Ltd	Kettering	A	0
 Chrysowood Trading Ltd	Liverpool	A	0
 Chrystal Capital Partners LLP	London	A	0
-CHS UK ManCo Limited	London	A	0
 CHT UK BRIDGWATER LTD	Somerset	A	0,4
 Chua Express Ltd	Manchester	A	0
 CHUAN	Manchester	A	0
@@ -8315,7 +8306,6 @@ CIEE Study Abroad London Ltd	London	A	0
 Ciel Hotels Limited	Penrith	A	0
 Cielo Talent Ltd	London	A	0,4
 CIELO WINDOWS & DOORS LTD	London	A	0
-CIELO WINDOWS AND DOORS LTD	London	A	0
 Ciena Limited	London	A	0,4
 Cierco Ltd	London	A	0
 Ciesco Ltd	London	A	0
@@ -8360,7 +8350,6 @@ CINDERFORD GRILL & PERI PERI LTD	Cinderford	A	0
 Cinderford Phones Ltd	Gloucestershire	A	0
 CINDERFORD STORE	Cinderford,Gloucestershire	A	0
 Cinderhill Pharmacy Limited	Nottingham	A	0
-CINDY & C LTD	Cambridge	A	0
 Cindy Care Limited	Bedford	A	0
 CineArk Limited	Wooburn Green	A	0
 CINEDREAMFILMS LTD	London	A	0
@@ -8453,6 +8442,7 @@ Cirdan Imaging Limited	Lisburn	A	0
 Cirencester Health Group	Cirencester	A	0
 Cirera Capital Limited	London	A	0
 Cirka UK	London	A	0
+Cirque du Soleil UK Limited	London	A	3
 Cirrico Ltd	London	A	0
 Cirrus Logic International Semiconductor Limited	Edinburgh	A	0,4
 Cirrus Ltd	Portadown	A	0
@@ -8485,6 +8475,7 @@ CITI KITCHEN LONDON LIMITED	Ilford	A	0
 Citi Venture Group Ltd	London	A	0
 CITIAN LTD	London	A	0
 CITIBOND TRAVEL (LONDON) LTD	Stanmore	A	0
+CITIC Securities (UK)	London	A	0,4
 CITIGAURD SECUREDRIVE LTD	Allerton	A	0
 Citiguard Services Ltd	Edgware	A	0
 CITILAND ESTATES LTD	London	A	0
@@ -8550,14 +8541,12 @@ City College Peterborough	Peterborough	A	0
 City College Plymouth	Plymouth	A	0
 CITY COLLEGE STRATFORD COMMUNITY INTEREST COMPANY	London	A	0
 City Construction Build Ltd	London	A	0
-CITY CONSTRUCTION NETWORK LTD	Ilford	A	0
 City Cricket Academy Ltd	Leicester	A	0
 City Crossfit	London	A	0
 City Cruises Limited	London	A	0
 City Dens Ltd	Birmingham	A	0
 City Dental	Leicester	A	0
 City Design & Build Ltd	Barking	A	0
-City Design Limited	Slough	A	0
 City Educators Limited	London	A	0
 City Electrical Factors Limited	Kenilworth	A	0
 CITY ELITE CARS LTD	Leeds	A	0
@@ -8770,6 +8759,7 @@ Clan Gordon Ltd	Edinburgh	A	0
 Clan Ice Hockey Club	Glasgow	A	11
 Clancy Consulting Limited	Manchester	A	0
 CLANDON CARE LIMITED	Ilford	A	0
+Clandon Park Nursery Ltd	West Clandon	A	0
 Clanfield Stores Limited	Waterlooville	A	0
 Clanmark Ltd	London	A	0
 Clanmil Housing Association Ltd	Belfast	A	0
@@ -8798,12 +8788,12 @@ Claremont Care Home	Manchester	A	0
 Claremont Communications Ltd	London	A	0
 Claremont Court Care Home	Pontypridd	A	0
 Claremont dental Practice	Seaford	A	0
+Claremont Dental Studio	Basingstoke	A	0
 Claremont High School	Harrow	A	0
 CLAREMONT LIVING LIMITED	Birmingham	A	0
 Claremont Park Limited	Edinburgh	A	0
 CLARENAI UK LIMITED	London, England	A	0
 Clarence Court Care Home	Glasgow	A	0
-Clarence Food and Wine	Newport	A	0
 Clarence Medical Centre	Rhyl	A	0
 Clarence Road Dental Care Partnership	Chesterfield	A	0
 CLARENDON AUTOMOTIVE PERFORMANCE LTD	Birmingham	A	0
@@ -8847,6 +8837,7 @@ Clarity Bristol Limited	Melksham	A	0
 Clarity Capital Partners Limited	London	A	0
 CLARITY CARE PROVIDERS LTD	St Neots	A	0
 Clarity Consulting Associates Ltd	London	A	0
+Clarity Environmental	Brighton	A	0
 Clarity Homecare (Direct) Ltd	Ashford	A	0
 Clarity Homecare [Bury] LTD	Radcliffe, Bury	A	0
 CLARITY HOUSING LIMITED	Stratford	A	0
@@ -9003,6 +8994,7 @@ Clear Books Limited	London	A	0
 Clear Corporation Training Limited	London	A	0
 Clear House Accountants	Stannmore	A	0
 Clear Ideas Consultancy LLP	London	A	0,4
+Clear Insurance Management Limited	London	A	0
 Clear Junction Limited	London	A	6
 CLEAR LINE MAINTENANCE LTD	Sheffield	A	0
 CLEAR MIND BUSINESS SOLUTIONS LIMITED	Manchester	A	0
@@ -9049,7 +9041,7 @@ Clearsense Ventures Limited	London	A	0,4
 CLEARSKIN SKIN CARE LIMITED	Luton	A	0
 ClearSpace Today Ltd	London	A	0,4
 CLEARSPRING LIMITED	London	A	0
-Clearstream London Limited	London	A	0
+Clearstream London Limited	London	A	0,4
 Clearsulting Ltd	London	A	0,4
 Cleartax Solutions Ltd.	Birmingham	A	0
 Cleartwo Limited	Cheshire	A	0
@@ -9068,6 +9060,7 @@ Clearwater Fine Foods (Europe) Limited	Windsor	A	0
 Clearwater Sensors Ltd	Southampton	A	0
 Clearwater Services	Teignmouth	A	0
 Clearwater Wealth Management	London	A	0
+Clearway Disposals Limited	Portadown	A	0
 Clearwell Capital Limited	London	A	0
 Clearwell Energy Holdings Limited	Aberdeen	A	0
 Clearwood International Ltd	Cambridge	A	0
@@ -9094,6 +9087,7 @@ Clement Clarke International	Harlow	A	0
 Clement Mind Limited	London	A	0
 Clementine Communications	Parsons Green	A	0
 Clemessy UK Ltd	Bristol	A	0,4,7
+Clenergy International (UK) Ltd	Birmingham	A	0
 Cleo AI Ltd	London	A	0
 CLEO Systems 24 Ltd	Ashford	A	0
 Cleobury Dental Practice	Cleobury Mortimer	A	0
@@ -9153,6 +9147,7 @@ Click To Go Limited T/A Ledsa Mart	Notttingham	A	0
 CLICK&DELIVER UK LTD	Northampton	A	0
 Clickable Solutions Ltd	Bradford	A	0
 CLICKNSEND LIMITED	Aberdeen	A	0
+Clicks Technology Ltd	London	A	0
 ClickView Limited	London	A	0,4
 Clictic Consulting Ltd	Watford	A	0
 Client Bridge Group Limited	Warrington	A	0
@@ -9423,7 +9418,6 @@ CLS Holdings PLC	London	A	0
 CLS Money Limited	Rayleigh	A	0
 CLS UK Intermediate Holdings Ltd	London	A	0,4
 CLS Wind (UK) Ltd	Edinburgh	A	4
-CLSA (UK)	London	A	0,4
 Clstr Ltd	London	A	0
 Cluaran HCS Limited	Stirling	A	0
 Club 91 LTD t/a Dear Darling	London	A	0
@@ -9438,7 +9432,6 @@ CLUB SPORTS GROUP MASTER FRANCHISE LTD	London	A	0
 Club Travel Limited	Wakefield	A	0
 ClubCom International Limited	London	A	0
 Clubspark Group Limited	London	A	0
-Clubsuperior Limited t/a Cicchetti	Radyr	A	0
 CLUBSZONE CZ LIMITED	Leicester	A	0
 Cluckandsmash Limited	London	A	0
 CLUCKERS LTD T/A CLUCKERS	Ilford	A	0
@@ -9617,6 +9610,7 @@ COATS LIMITED	London	A	0,4
 Coatsink Software Ltd	Gateshead	A	0
 Coatue Europe Limited	London	A	0,4
 COBA Holdings Limited	Fleckney	A	0
+COBA International Ltd	Fleckey	A	0
 Coba Resourcing Ltd	Northampton	A	0
 COBALT ALUMINIUM LIMITED	Croydon	A	0
 Cobalt Consulting (UK) Ltd	London	A	0,4
@@ -10359,7 +10353,6 @@ Complete Dental Practice	Birmingham	A	0
 Complete Electrical UK Ltd	Wigan	A	0
 Complete Fertility Ltd	Eastleigh	A	0,4
 COMPLETE FIX LTD	Dagenham	A	0
-COMPLETE GARDENING & FENCING SERVICES LTD	Southampton	A	0
 Complete Healthcare Cambridge Limited	Huntingdon	A	0
 Complete Homecare 24 LTD	Lurgan	A	0
 Complete Moling Services (Southeast) Limited	Rochester	A	0
@@ -10454,6 +10447,7 @@ Concentric Capital Limited	Oxford	A	0
 Concentric Health Ltd	Cardiff	A	0
 Concentric Pumps Limited	Redditch	A	0
 Concentric Solutions Limited	Keele	A	0
+Concentric Solutions Limited	London	A	0
 Concentric Team LLP	London	A	0
 Concentrix Catalyst Ltd	London	A	0,4
 Concentrix Europe Limited	Belfast	A	0,4
@@ -10617,6 +10611,7 @@ CONNECT44 NEWCO LTD	Bracknell	A	0
 Connect: North Korea	New Malden	A	0
 Connectbike UK Ltd	London	A	0
 CONNECTCOM SOLUTIONS LTD	London	A	0
+Connectec Limited	Wrexham	A	0
 CONNECTED CARE LTD	Birmingham	A	0
 Connected Data Company Ltd	London	A	0
 Connected Health Limited	Belfast	A	0
@@ -10733,6 +10728,7 @@ Constellation Cold Logistics Holdings Limited	London	A	0
 Constellation Education Services	Bristol	A	0
 CONSTELLATION GENERATION LIMITED	London	A	0,4
 Constellation Global Limited	London	A	0
+Constellation Management Ltd	London	A	0
 CONSTELLATION TECHNOLOGY SERVICES LTD	Milton Keynes	A	0
 Constellia	Nottingham	A	0
 Constellium UK Limited	Uxbridge	A	0,4
@@ -10763,7 +10759,6 @@ Construction Specialties ( U.K.) Limited	Aylesbury	A	0,4
 Construction Surge Ltd	London	A	0
 ConstructionCrew Ltd	Wigan	A	0
 Constructionize Construction Company Ltd	Walsall	A	0
-CONSTRUCTIONS 4 ALL LTD	Bradford	A	0
 CONSTRUCTIONS R US LTD	Northwood	A	0
 Constructions Techniques Limited	Chorley	A	0
 Constructive Biology Limited	London	A	0
@@ -10781,7 +10776,6 @@ Consult Inc. solutions Ltd	London	A	0
 Consult Physio Limited	Peterborough	A	0
 Consult Plex Limited	London	A	0
 Consult Red Ltd	Bradford	A	0
-Consult Search & Selection	Leeds	A	0
 Consult Search & Selection Limited	Leeds	A	0
 Consulta Limited	London	A	0,4
 CONSULTAANT LIMITED	Surrey	A	0
@@ -10945,6 +10939,7 @@ Conversion Factory Ltd	London	A	0
 CONVERT & MEASURE LIMITED	Milton Keynes	A	0
 Convert2Cash (Leeds) Limited	Leeds	A	0
 Convertr Media Limited	London	A	0
+ConvertSense	Leeds	A	0
 Convery Engineering Ltd	Kilrea	A	0
 Convex Energy Limited	London	A	0
 Convex Labs Ltd	London	A	0
@@ -11006,6 +11001,7 @@ Coombeshead Farm	Launceston	A	0
 Coop Restaurant Limited	Edinburgh	A	0
 Cooper and Co. (Sutton) Limited	Sutton	A	0
 Cooper and Gracie Limited	Chorley	A	0
+Cooper Energy Engineering Limited	Peterborough	A	0
 Cooper Noble Care Ltd	Toxteth	A	0
 Cooper Parry	Derby	A	0
 Cooper Poile Associates	London	A	0
@@ -11047,6 +11043,7 @@ Copious Limited	Rochdale	A	0
 Copius NI Ltd	Newtownabbey	A	0
 Copland Property Limited	Glasgow	A	0
 Copley Dental Centre	Halifax	A	0
+Copley Point Capital Limited	London	A	0
 Copner Mini Market	Portsmouth	A	0
 Coppa Collective PLC	London	A	0
 CoppaFeel!	London	A	0
@@ -11358,7 +11355,6 @@ Cory	London	A	0,5,8
 Cory Brothers Ltd	Ipswich	A	0
 Cos Freight Ltd	Luton	A	0
 Cos Lane Medical Practice	Glenrothes	A	0
-COS Subs Limited T/A Subway	Wolverhampton	A	0
 COS Subs Ltd T/A Subway	Wolverhampton	A	0
 Cosa Vostra UK Limited	London	A	0
 Cosart Limited	Cardiff	A	0
@@ -11519,15 +11515,17 @@ Countfire Limited	Wimbledon	A	0
 Counting Seconds UK Limited	Birmingham	A	2
 Counting Solutions Limited	Redditch	A	0
 COUNTRY CITY CATERING LIMITED	Mitcham	A	0
+Country Court Care Homes 10 Limited	Peterborough	A	0
 Country Court Care Homes 10 Limited	Werrington	A	0
 Country Court Care Homes 11 OpCo Limited	Peterborough	A	0
 Country Court Care Homes 13 OpCo Limited	Peterborough	A	0
-COUNTRY COURT CARE HOMES 14 LIMITED	Peterborough	A	0
+Country Court Care Homes 14 Limited	Peterborough	A	0
 Country Court Care Homes 15 OpCo Limited	Peterborough	A	0
 Country Court Care Homes 2 Ltd	Werrington	A	0
 Country Court Care Homes 3 OpCo Limited	Werrington	A	0
 Country Court Care Homes 5 Limited	Peterborough	A	0
 COUNTRY COURT CARE HOMES 6 LIMITED	Werrington	A	0
+Country Court Care Homes 6Limited	Peterborough	A	0
 Country Court Care Homes 7 Opco Limited	Werrington	A	0
 Country Court Care Homes Limited	Werrington	A	0
 Country Homes For Children Limited	Stone	A	0
@@ -11550,6 +11548,7 @@ COUNTY BUSINESS SERVICES LIMITED	London	A	0
 County Cabs Limited	Woking	A	0
 County Care Berkshire Ltd	Windsor	A	0
 County Care Homes Limited T/A Norwood House	Ilford	A	0
+County Carers Ltd	Crowthorne	A	0
 County Cars (2003) Limited	Tipton	A	0
 County Durham and Darlington NHS Foundation Trust	Darlington	A	0
 COUNTY FOOD INGREDIENTS LTD	Wilmslow	A	0
@@ -11617,7 +11616,6 @@ Covenant Care Support LLP	Wellington	A	0
 Covenant Healthcare Ltd	Coventry	A	0
 Covenant Mission Care Ltd T/A Spencer House	Birchington	A	0
 Covenant of Mercy Ltd	Canary Wharf, London	A	1,10
-Covenant Players (UK) Trust	Cwmbran	A	1,10
 COVENANT RESTORATION CHAPEL INTERNATIONAL	Reading	A	1,3,9,10
 Covent Garden Dragon Hall Trust	London	A	9
 Covent Garden FX LTD	London	A	0
@@ -12015,7 +12013,6 @@ Creator Cloud Ltd	Northampton	A	0
 Creator Scaffold Designs & Temporary Works Consultants Ltd	Rotherham	A	0
 CreatorIQ International Limited	London	A	0,4
 Creators Inc Limited	London	A	0,3
-CREATUM CONSULTING LTD	Heathrow	A	0
 Creature Comforts Pets Limited	London	A	0
 CREAVIT (UK) LIMITED	London	A	0
 Crecent LTD	Nottingham	A	0
@@ -12081,7 +12078,6 @@ Crescent Partners Limited T/A Roosters PIRI PIRI	Nottingham	A	0
 Crescent Pharma Ltd	Basingstoke	A	0
 Crescent Pharmacy	Romford	A	0
 Crescent Print Ltd	Edinburgh	A	0
-Crescent Start Builders Ltd	Luton	A	0
 CRESCENT STONE LTD	Hounslow	A	0
 Cresconova Academy	London	A	0
 Cressall Resistors Limited	Leicester	A	0
@@ -12174,7 +12170,6 @@ Crisplen Healthcare Ltd	Portsmouth	A	0
 CRISPY BITES LIMITED	Manchester	A	0
 CRISPY DOSA HOUNSLOW LIMITED	Hounslow	A	0
 CRISPY DOSA KITCHEN LIMITED	Reading	A	0
-Crispy Dosa Rea Limited	Reading	A	0
 Crispy Town Limited	London	A	0
 CRISPYDOSAWOODGREEN LTD	London	A	0
 CRISS CARE SOLUTION LTD	Bolton	A	0
@@ -12199,6 +12194,7 @@ Croatia National Tourist Board	London	A	0,4
 Crockard ASC Limited	Lisburn	A	0
 Crockett and Jones Ltd	Northampton	A	0
 Crockford Bridge Farm	Addlestone	A	0
+Crockford Management Group LLP	London	A	0
 Crockway Farms Limited	Dorchester	A	0
 Crocus Co UK Limited	Windlesham	A	0
 Crocus Construction Ltd	London	A	0
@@ -12375,7 +12371,9 @@ CROWN CONCRETE GROUP LTD	Gravesend	A	0
 CROWN CONVENIENCE	Northampton	A	0
 Crown Convenience Ltd	Prestwood	A	0
 Crown Couriers Limited	Tamworth	A	0
+CROWN CREST PARTNERS LTD	Ilford	A	0
 Crown Dental Care Limited	Rhosllanerchrugog	A	0
+Crown Foods (Bradford) LTD	Bradford	A	0
 CROWN FOODS (HAYES) LTD	Hayes	A	0
 CROWN FRESH LIMITED T/A Bondor Bazar Cash and Carry	London	A	0
 Crown Gas & Power Limited	Bury	A	0
@@ -12458,7 +12456,6 @@ Crumbs and Doilies Limited	London	A	0
 Crumbs Cupcakery	York	A	0
 CRUNCH 'N' MUNCH LTD t/a SUBWAY	Dover	A	0
 Crunch Communications Limited	Wimbledon	A	0
-Crunch Communications Ltd	Wimbledon	A	0
 Crunch DMC Limited	South Wales	A	0
 CRUNCH MANCHESTER LTD	Manchester	A	0
 Crunchyroll Limited	London	A	0
@@ -12497,7 +12494,6 @@ Crystal Business Consultants Ltd	Bradford	A	0
 Crystal Business Solutions Ltd	Brackley	A	0
 Crystal Care Homes (2) Limited	Leeds	A	0
 Crystal Caring Limited	Swindon	A	0
-CRYSTAL CASH AND CARRY LIMITED	Swansea	A	0
 CRYSTAL CLEANERS IVER LTD	Iver	A	0
 Crystal Clover Ltd	Mitcham	A	0
 Crystal Commercial & Industrial Services Ltd	Reading	A	0
@@ -12700,7 +12696,6 @@ CULLOMPTON CRICKET & RECREATIONAL CLUB LIMITED	Cullompton	A	11
 Cullompton Cricket Club	Cullompton	A	11
 Culpitt Ltd	Ashington	A	0,4
 Culquha Farm Ltd	Castle Douglas	A	0
-Cult Mia Ltd	London	A	0
 Cult Wines Limited	London	A	0
 Cultech Ltd	Port Talbot	A	0
 Culted Media Limited	London	A	0
@@ -12717,7 +12712,7 @@ CULTURE HAUS LTD	London	A	0
 CULTURE RESTAURANT AND BAR LTD	Newcastle Upon Tyne	A	0
 Culture15 Limited	London	A	0
 CULTURETRIPART LIMITED	Swanscombe	A	0
-Culuru Consulting Limited	Borehamwood	A	0
+Culuru Consulting Limited	London	A	0
 Culverhay Surgery	Wotton under Edge	A	0
 Culwood House Residential Care Home	Chesham	A	0
 Culworth Grounds Farm Partnership	Thorpe Mandeville	A	0
@@ -12919,6 +12914,7 @@ Cutlass Security Group Ltd	Ilford	A	0
 Cutler and Gross Limited	London	A	0
 CUTMASTER BARBER SHOP	London	A	0
 CUTPRICE STORE LIMITED	London	A	0
+Cutrale Group Holdings Limited	London	A	0
 CUTRIGHT LTD	Colchester	A	0
 CUTSOLUTIONS LTD	Newcastle Upon Tyne	A	0
 Cutthorpe Cricket Club	Chesterfield	A	11
@@ -13184,6 +13180,7 @@ Dalton-in-Furness Cricket Club	Dalton-in-Furness	A	11
 Dalziel & Pow Design Consultants Limited	Clerkenwell	A	0
 DAMA Engineering Consultants Limited	London	A	0
 Daman Star Convenience Store	Leicester	A	0
+Dame Vera Lynn Childrens Charity	North Chailey	A	0
 DAN CONSTRUCTION MANAGEMENT LIMITED	London	A	0
 Dan Klores Communications Limited	London	A	2
 Danaz Healthcare Ltd (trading as Pax Hill Care Home)	Farnham	A	0
@@ -13266,13 +13263,13 @@ Daughters of Mary Help of Christians	Liverpool	A	1,9,10
 Dave & Adam's Card World Ltd	Bletchley	A	0
 Dave Cut & Edge Ltd	Southall	A	0
 Davenham Convenience Store	Devenham	A	0
-Daventry Dental Care	Daventry	A	0
 Davey's Chemist	Huyton	A	0
 David Cargill House SCIO	Glasgow	A	0
 David Catt Spitalfields Limited	London	A	0
 David Charles Embroidery and Screenprinting Limited	Maidenhead	A	0
 David Chipperfield Architects Ltd	London	A	0
 David Collins Studio	London	A	0
+DAVID FORBES-NIXON FAMILY CHARITABLE FOUNDATION	London	A	0
 David Game College Ltd	London	A	0
 david haward associates, chartered architects	St David'S	A	0
 Davies Global (CDL) Limited	London	A	0,4
@@ -13451,6 +13448,7 @@ Dependable Home Care Services	Worcester	A	0
 Dept Personalised Content Limited	London	A	0
 DEPTFORD FOOD CENTRE UK LIMITED	London	A	0
 Dera Care Limited	Rainham	A	0
+Derby and Burton Hospitals Charity	Derby	A	0
 Derby Care Home Ltd t/a Westside Nursing Home	Derby	A	0
 Derby City Dental Care	Derby	A	0
 Derby College	Derby	A	0
@@ -13497,7 +13495,6 @@ Designability Charity Limited	Bath	A	0
 Designcore Derby CIC	Derby	A	0
 DESIGNER FOOD CREATIONS LTD	Oxford	A	0
 DESIGNERS COLLECTION LTD	Greenford	A	0
-Designhouse Consultants Ltd	London	A	0
 DESIGNTECH CONSULTING SERVICES LIMITED	Slough	A	0
 DESIMONE CONSULTING ENGINEERING UK, LIMITED	London	A	0,4
 Desired Care 4 U limited	Birmingham	A	0
@@ -13515,6 +13512,7 @@ Detailed Care Ltd	Leeds	A	0
 Details Corp Ltd	London	A	0
 Deu Dental Care	Headingley	A	0
 Deutsche Post Global Mail (UK) Ltd, t/a DHL Cross-Border Solutions UK	Staines-upon-Thames	A	0,4,7
+dev logic consulting limited	London	A	0
 DEV SKY LTD T/A DEV CONVENIENCE STORE	Bristol	A	0
 DEV VYAS LTD, T/A KITCHEN CHEF	Basingstoke	A	0
 Deva Care Limited T/A Right at Home Grantham, Newark & Melton Mowbray	Grantham	A	0
@@ -13629,7 +13627,7 @@ DIGITALDATA CONSULTING LIMITED	Teddington	A	0
 Digitech Solutions and Consulting Limited	Coventry	A	0
 Dignify Care Limited	Salisbury	A	0
 Dignity and Choice in Dying	London	A	0
-Dignity Complex Care Ltd	Salford	B	0
+Dignity Complex Care Ltd	Salford	A	0
 DIGNITY EXPRESS HEALTH CARE LTD	Coventry	A	0
 Dil Indian Cuisine Limited	Monmouthshire	A	0
 DILIGENCIA CONSULTING	Oxford, United Kingdom	A	0
@@ -13667,6 +13665,7 @@ Direct Retail Limited trading as Costcutter	Kelty	A	0
 Direct Today Couriers Ltd	Bolton	A	0
 Direct2U Care Limited	Enfield	A	0
 Director at Bluebird Care (Leicester, Hinckley, Bosworth and Blaby)	Leicester	A	0
+Dirks Consumer Logistics Limited	Coventry	A	4
 DIRTY CATS MOTORCYCLES LTD	London	A	0
 Dirty Ice Cream Limited	London	A	0
 Disability Resource Centre	Birmingham	A	0
@@ -13721,6 +13720,7 @@ Diya Trading LTD TA Kleenest Dry Cleaners	Crawley	A	0
 DJB Care Services Limited	Belper	A	0
 DJH Mitten Clarke Walsall Limited	Walsall	A	0
 DJTC CAKES 3 LTD T/A CAKE BOX	Slough	A	0
+DK CLINICS LIMITED	London	A	0
 DK LEGAL CONSULTANCY SOLUTIONS LTD	London	A	0
 DKR IT Consulting UK Limited	Basingstoke	A	0
 DKR Services & Consultancy Ltd	Telford	A	0
@@ -13845,6 +13845,7 @@ Doyle Clayton Solicitors Limited	London	A	0
 Doyuk & Co Legal Consultancy Ltd	London	A	0
 DP Capital Ltd	London	A	0
 DP Care Group Ltd	High Wycombe	A	0
+DP Cleantech UK Limited	Wolverhampton	A	0
 dpa lighting consultants	Deddington	A	0
 DPK CONTRACTORS LIMITED	Middlesex	A	0
 DPSS Cabling Services Limited	London	A	0
@@ -13854,6 +13855,7 @@ Dr A H Ghauri & Dr S Ghauri T/A Ghauri Dental Centres	Hounslow	A	0
 Dr A Mykoniatis T/A HORLEY & GATWICK DENTAL CENTRE	Horley	A	0
 Dr Abbot Health Care LTD.	Dudley	A	0
 Dr Abid Hussain - Pearl Medical Centre	Birmingham	A	0
+Dr Aisha Ahmed trading as Sale Dental Care (trading as Sale Dental Spa)	Sale	A	0
 Dr AMBEDKAR MEMORIAL COMMITTEE OF GREAT BRITIAN	Wolverhampton	A	1,10
 Dr Andre Buthe Equine Clinic Ltd	Marlborough	A	0
 Dr C Deaney t/a Marsh Medical Practice	Louth	A	0
@@ -13896,7 +13898,7 @@ Draycott Nursing & Care	London	A	0
 Drayton Foods Ltd T/As Codfather Fish & Chips	West Drayton	A	0
 Drayton Norwich Ltd T/A Drayton Dental Care	Norwich	A	0
 Dream Build Construction Ltd	Stoke on Trent	A	0
-Dream Care Norwich Ltd TA Fuchsia Homecare Norwich	Taverham	A	0
+Dream Care Norwich Ltd	Taverham	A	0
 DREAM CLEANING LTD	Dewsbury	A	0
 DREAM CONVERSIONZ LTD.	Derby	A	0
 Dream Home Care Ltd.	Wembley	A	0
@@ -13915,7 +13917,6 @@ Drew and Co Electrical Contractors Ltd	Plymouth	A	0
 DRGRILLY LTD T/A Chaska Grill Da	London	A	0
 Driffield Town Recreation and Cricket Club	Driffield	A	11
 Drinks Cash & Carry Ltd	Southall	A	0
-DRISHTI INTERNATIONAL LTD T/A CHOKHAT	Slough	A	0
 DRIVE CONFIDENT	Portsmouth	A	0
 Drivers Choice Limited	Birmingham	A	0
 Drop Shot Cars Ltd	Aylesbury	A	0
@@ -14281,7 +14282,6 @@ Edgware Abbey Charitable Trust	Edgware	A	0
 Edgworth cricket club	Bolton	A	11
 EDI Coffee Ltd TAs Black Sheep Coffee	Edinburgh	A	0
 Edina Health Care Limited	Chertsey	A	0
-Edinburgh Care Limited	Edinburgh	A	0
 Edinburgh Chinese Christian Church	Edinburgh	A	1,9
 Edinburgh City Mission SCIO	Edinburgh	A	1
 Edinburgh Community Food	Edinburgh	A	9
@@ -14362,7 +14362,7 @@ Ehsaas Care Ltd	Bathgate	A	0
 Eico Ltd t/a Macey Chemist	London	A	0
 Eidna Ltd trading as Chameli Tandoori	Spalding	A	0
 Eidyn Care Limited	Edinburgh	A	0
-Eiffage Genie Civil UK	Milton Keynes	A	0,4,7
+Eiffage Genie Civil UK	London	A	0,4,7
 Eight Continents Hotels and Resorts Limited	Taynuilt	A	0
 EIGHT MEMBERS CLUB LTD	London	A	0
 Eikon Peters Technology Consulting Ltd	Preston	A	0
@@ -14476,6 +14476,7 @@ Elite Fusion (trading as Chaiiwala)	Leeds	A	0
 Elite Home Care Services Ltd	Hartlepool	A	0
 Elite Kids Childcare	London	A	0
 Elite Live In Care Limited	Eastleigh	A	0
+ELITE MANAGEMENT CONSULTANCIES LTD	London	A	0
 Elite Privilege Care Limited	Dewsbury	A	0
 Elite Specialist Care LTD	North Harrow	A	0
 Elite Technical Consulting Ltd T/A CyberForte	Reading	A	0
@@ -14540,6 +14541,7 @@ Embrace Community Care Service Ltd.	Reading	A	0
 EMBRACE UK COMMUNITY SUPPORT CENTRE	London	A	0
 EMBS Community College Ltd	Oxford	A	0
 EMC-Energy Market Consultants (UK) Ltd	London	A	0
+EMERALD CARE HOME LTD	Bournemouth	A	0
 Emerald Care Ltd	Coventry	A	0
 EMERALD CARE PROVIDERS LTD	Lymington	A	0
 EMERALD CARE SOLUTIONS LTD	Solihull	A	0
@@ -14662,7 +14664,7 @@ ENRICH CONSTRUCTION LTD	Middlesex	A	0
 Enrisk Consulting Ltd	London	A	0
 ENS Care and Support Limited	Westcliff on Sea	A	0
 ENS Innovation Centre Limited	Wrexham	A	0
-ENSOAURA LTD T/A FUSION CLAN	Warwick	A	0
+ENSOAURA LTD T/A FUSION CLAN	Warwick	B	0
 Ensure Care Ltd	Leamington Spa	A	0
 Ent Corporations Limited (trading as Tanvan)	London	A	0
 ENTECH CATERING ENGINEERS (LONDON) LTD	Tenterden	A	0
@@ -14853,7 +14855,7 @@ EV Cargo UK Limited	Burton upon Trent	A	0
 EV Charger Centre Ltd	Solihull	A	0
 EV Chargers limited	Crawley	A	0
 Ev Restaurant. Cafe. Bar	London	A	0
-EVA AIRWAYS CORPORATION - UK BRANCH	London	A	4
+EVA AIRWAYS CORPORATION - UK BRANCH	Euston	A	4
 Evalucom Consulting Ltd	London	A	0
 Evangel Pentecostal Church	Croydon	A	1,10
 EVANGELICAL CHURCH WINNING ALL	London	A	1
@@ -15051,6 +15053,7 @@ FAIR PRICE HOME DECOR CROYDON LTD	Croydon	A	0
 Fair Ways Community Benefit Society	Portsmouth	A	0
 Fairbanks Traditional Fish & Chips Ltd	Bristol	A	0
 Fairburn Cricket Club	Fairburn	A	11
+Faircross Care Home London Limited	Essex	A	0
 FAIRDENE LODGE CARE HOME LIMITED	Hove	A	0
 FAIRFIELD CAPITAL LIMITED	London	A	0
 Fairfield Care (West Dorset) Ltd.	Weymouth	A	0
@@ -15113,7 +15116,6 @@ Family Choice Fuel (Wales) LTD	Wales	A	0
 Family Choice Golden Limited	Swansea	A	0
 Family Choice R&V LTD	Cardiff	A	0
 FAMILY CIRCLE HOMES LTD	Bexleyheath	A	0
-Family Circles Services Ltd	Herefordshire	A	0
 Family Confident Limited	Edinburgh	A	0
 Family Connect Limited	Bingley	A	0
 Family Dental Care	Chessington	A	0
@@ -15164,7 +15166,6 @@ Fast Charger Ltd	London	A	0
 Fast Computers & Mobile Services Ltd	London	A	0
 FAST FOOD CUMBERNAULD TRADING LTD	Cumbernauld	A	0
 FAST FOOD OPERATIONS LIMITED T/A MIAMI CRISPY	Manchester	A	0
-FAST GUJ CONSTRUCTION LIMITED	Barking	A	0
 Fast Lane Car Limited	London	A	0
 FAST LOGISTICS CARGO TRANSPORT LIMITED	Northampton	A	0
 FAST TRACK CONSULTANCY LIMITED	London	A	0
@@ -15177,11 +15178,11 @@ FASTRACK CLAIMS (COV) LIMITED	West Midlands	A	0
 Fastway Construction Limited	London	A	0
 FASTWAY COURIERS LTD	Manchester	A	0
 Fat Cafe Limited	Essex	A	0
-FAT CAT HOSPITALITY LIMITED	Coventry	A	0
 Fat Cat Leisure Hampton Ltd	Hampton	A	0
 FATEH CHAND ELECTRONICS TRADING UK LTD	Dudley	A	0
 Fateh Construction London Ltd.	Belvedere	A	0
 Fathom Financial Consulting Ltd	London	A	0
+Fatima Cafe's Ltd	Newport	A	0
 FATIMA ENTERPRISE LIMITED T/A La Bella Napoli, La Cucina Italiana, Mare Pizza Tico Taco	London	A	0
 Fatrok Care services Ltd	Kent	A	0
 Favorite Chicken & Ribs	Buckinghamshire	A	0
@@ -15420,6 +15421,7 @@ Fisherton Dental Care	Salisbury	A	0
 Fishgate Consulting Limited	Kent	A	0
 Fission Care Ltd	London	A	0
 FITMINDS STRATEGY CONSULTING LTD	London	A	2
+FitPharm Limited t/a Chobham Pharmacy	Woking	A	0
 FITTING NAILS LIMITED Trading as Creative Nails Cambridge	Cambridge	A	0
 Fitzalan Medical Centre	Littlehampton	A	0
 Fitzpatrick Construction UK Limited	London	A	0
@@ -15618,7 +15620,6 @@ Forth Valley College	Falkirk	A	0
 Forthspring Inter Community Group	Belfast	A	9
 FORTIS CARE LIMITED	Stevenage	A	0
 Fortress Care Limited	Manchester	A	0
-Fortunate Masiye Consulting	Oxford	A	0
 FORTUNE CLOTHING LIMITED	Edgware	A	0
 FORTUNE COMMERCIAL FINANCE LTD	Romford	A	0
 FORTUNE CONSULTANCY LTD	Hounslow	A	0
@@ -15924,7 +15925,6 @@ GAMAGE CONSTRUCTION SOLUTIONS LIMITED	Birmingham	A	0
 Game and Wildlife Conservation Trust	Fordingbridge	A	0,9
 Game Changer Performance Centre Ltd	Derby	A	0
 GANAPATHY KASINATHAN T/A SPICE CASH AND CARRY (Sole Trader)	Croydon	A	0
-Gandhi Indian Cuisine	Exeter	A	0
 Ganesh Convenience Store	Streatham	A	0
 Ganeshamoorthy Chandrika & Vijayaluxmy Kugathas T/A Londis	Rochford	A	0
 GANITA CORP LIMITED	Newcastle Upon Tyne	A	0
@@ -16093,7 +16093,6 @@ Ghausia Chistia Islamic Trust Academy	Bradford	A	1
 Ghazi Contractors Ltd	Manchester	A	0
 GHD CONTRACTING LTD	Twickenham	A	0
 GHO Capital Partners Advisory Ltd	London	A	0,4
-GHO Capital Partners LLP	London	A	0,4
 Ghousia Islamic Community Centre	Gloucester	A	1
 Ghumte Ltd/The Royal Castle	West Bromwich	A	0
 GHW Consulting Engineers Ltd	Sutton Coldfield	A	0
@@ -16165,6 +16164,7 @@ Glanbia Cheese Limited	Northwhich	A	0,4
 Glance-Global Audience & Content Evolution Ltd	London	A	0
 Glancestyle Care Homes Limited	Cockpole Green	A	0
 Glandy Cross filling station and Post Office	Clynderwen	A	0
+Glanenig Ltd t/a Glanenig Carehome	Talgarth	A	0
 Glasgow Academical Sports Club	Glasgow	A	11
 Glasgow Caledonian University	Glasgow	A	0,12
 Glasgow Chamber of Commerce & Manufactures	Glasgow	A	0
@@ -16293,7 +16293,6 @@ Glory Corner Shop Ltd	Worthing	A	0
 GLORY HOUSE CARE SERVICES LTD	Leeds	A	0
 Glory International Christian Centre	Rainham	A	1,10
 GLORY LIFE CHURCH	Dagenham	A	1
-GLORYLILLY Care Limited	Truro	A	0
 Glossop Cafeteria	Manchester	A	0
 Glossop Cricket & Bowling Club	Glossop	A	11
 Gloucester Charities Trust	Gloucester	A	0
@@ -16403,6 +16402,7 @@ GOLDSMITH CAN LTD	London	A	0
 GOLDSMITH LEISURE LIMITED T/A THE RATS CASTLE	Surrey	A	0
 Goldstar Brand Limited T/A Caravan	London	A	0
 GOLDSTAR CABS LIMITED	Peterborough	A	0
+Goldstar Care Services Limited	Ilford	A	0
 GOLDSTAR DRY CLEANERS (UK) LIMITED	London	A	0
 Goldstone Commercial Ltd	London	A	0
 Goldtech Care Services Ltd	Tannery Lane	A	0
@@ -16532,7 +16532,6 @@ Grand Constructions Ltd	Nottingham	A	0
 GRAND CORPORATION LTD	London	A	0
 Grand Crescent Ltd	Luton	A	0
 Grand Cru Consulting Limited	Layham	A	0
-Grand Cru Consulting Ltd	Layhall	A	0
 Grand Fish & Chips	Cardiff	A	0
 Grand Food Central Limited	Bournemouth	A	0
 Grand Spice Club Ltd	Ballater	A	0
@@ -16623,10 +16622,9 @@ GREEN COLLAR RESOURCES LTD	Birmingham	A	0
 Green Colo Ltd	Portchester, Fareham	A	0
 GREEN COMPARED LTD	Romford	A	0
 Green Corridor	London	A	0
-Green County Ltd	Ilford	A	0
 Green Cross Ltd	Shepherds Bush	A	0
 Green Custard Ltd	Cambridge	A	0
-Green Delta Consulting Ltd	Birmingham	A	0
+Green Delta Consulting Ltd	Burton-On-Trent	A	0
 GREEN DREAM MARRIAGE AND CONSULTANCY LTD	London	A	0
 GREEN FARM CORPORATION LTD	London	A	0
 Green Frog Connect	Weston-super-Mare	A	0
@@ -17336,6 +17334,7 @@ Hemisphere Cap Ltd	London	A	0
 Hempstead Therapy Centre Limited	Kent	A	0
 Hemswell Antique Centres Ltd	Gainsborough	A	0
 Hen & Chicken Service Station	Alton, Hampshire	A	0
+Hen and Chickens Derby Limited t/a Hen & Chickens	Derby	A	0
 Henas Curry Ltd (T/A Elachi Indian)	Driffield	A	0
 Henderson Park Capital Partners UK LLP	London	A	0
 Hendon Adath Yisroel Congregation	London	A	1
@@ -17370,6 +17369,7 @@ Heritage Care Homes	Luton	A	0
 Heritage Charity London	London	A	0
 HERITAGE CHILDRENS HOMES LIMITED	Swindon	A	0
 Heritage Holdings Corp UK Limited	London	A	0
+HERITAGE HOMES ROOFING & BUILDING CONTRACTORS LTD	Basildon	A	0
 Heritage Plastering and Conversions Ltd	Maidstone	A	0
 Hermanos Colombian Coffee Roasters Ltd	Worthing	A	0
 Hermes Care Ltd t/a Swinton Grange Care Home	Rotherham	A	0
@@ -17588,6 +17588,7 @@ HMS Foods and Catering Ltd	Coventry	A	0
 HMT ACCESSORIES LTD T/A AIR CONNECT	London	A	0
 HMW CARE Limited T/A Bluebird Care	Gateshead	A	0
 HOBSON CONVENIENCE LTD	England	A	0
+Hobson's Fish and Chips Ltd	London	A	0
 HOBSONS FISH & CHIPS CHARING CROSS LTD	London	A	0
 Hochtief (UK) Construction Limited	Swindon	A	0,4
 HOCKERILL ANGLO-EUROPEAN COLLEGE LTD.	Bishop's Stortford	A	0
@@ -17678,7 +17679,6 @@ Holyrood Dental Care Ltd	Edinburgh	A	0
 Holyrood Evangelical Church	Edinburgh	A	1
 Holyspirit Home Care	Worksop	A	0
 HOLYWELL CARE LIMITED	Brent Knoll	A	0
-Holywell Children's Services Limited	Lancaster	A	0
 HOLYWELL CONVENINCE STORE LTD	Amersham	A	0
 Holywood Cricket Club	Holywood	A	11
 Holyword City Church Glasgow	Glasgow	A	1,10
@@ -17717,7 +17717,7 @@ Homecare We Care LTD	Manchester	A	0
 Homeease Care Solutions Ltd	Oxford	A	0
 HOMEGRACE CO. LTD	Rochdale	A	0
 HOMELEAD CARE LTD	Wolverhampton	A	0
-Homeleigh Residential Care Home	London	A	0
+Homeleigh Residential Care Home	London	B	0
 Homelove Care Ltd	Ashford	A	0
 HOMELY CARE LIMITED T/A ST THERESA'S REST HOME	London	A	0
 Homemade Curries Ltd	Whitton	A	0
@@ -17820,6 +17820,7 @@ Hotspot Cars Limited	London	A	0
 HOUNSLOW AROMATIC CUISINE LTD	Hounslow	A	0
 Hounslow Arts Centre Ltd.	Hounslow	A	0
 Hounslow Enforcement Ltd trading as Parking Control	London	A	0
+Hounslow Medical Centre	Hounslow	A	0
 Hounslow Prime Childcare Limited	Hounslow	A	0
 Hour of Grace Family Chapel International	Leeds	A	1,9,10
 Hourglass Cosmetics UK Limited	London	A	0
@@ -17829,6 +17830,7 @@ House of Caring Ltd	Slough	A	0
 House of Computers Ltd	London	A	0
 HOUSE OF CREATIONS LIMITED	Bolton	A	0
 House of Favour International Church {Restoration Centre)	Wolverhampton	A	1
+House of Kelly Consulting Ltd	Lutterworth	A	0
 House of Love Care	Swindon	A	0
 House On The Rock Christian Ministry	Welwyn Garden City	A	0,1
 HOUSE ON THE ROCK INTERNATIONAL CHURCH	London	A	1,10
@@ -17990,7 +17992,7 @@ IA Global Capital Limited	London	A	0
 IAM Capital Group LTD	London	A	0
 Ian Tappin t/a Lovat House Residential Care Home	Wokingham	A	0
 iAspire Care Services	Harrow	A	0
-IB BARBER COULSDON LTD	Mitcham,	A	0
+IB BARBER COULSDON LTD	Coulsdon	A	0
 IB PROPERTY COMMERCIAL INVESTMENT UK LTD	Hertfordshire	A	0
 IBCOS COMPUTERS LTD	Poole	A	0
 Ibeens Cafe Limited	London	A	0
@@ -18009,6 +18011,7 @@ IC Impact Consulting Ltd	London	A	0
 IC Shields Limited T/A Indian Chef	Motherwell	A	0
 IC Training Centre Limited	Ilford	A	0
 ICare Coventry Limited	Coventry	A	0
+ICDS Constructors (UK) Limited	Harrow	A	0,4
 Ice Box 85 Limited t/a Maple Cryotherapy	Hamilton	A	0
 ICE CREAM VANS DESSERTS LTD	London	A	0
 ICF Consulting Services Limited	London	A	0,4
@@ -18132,6 +18135,7 @@ Imperf Consulting limited	Chatham	A	0
 Imperial Capital (International) LLP	London	A	0,4
 IMPERIAL CARE CONSORTIUM LTD	Nottingham	A	0
 IMPERIAL CARE HCS LTD	Cumbernauld	A	0
+Imperial Care UK Ltd	London	A	0
 Imperial Cash and Carry	London	A	0
 Imperial Centre Limited	Harrogate	A	0
 Imperial Chambers Management Limited	London	A	0
@@ -18176,7 +18180,6 @@ INDECS Consulting Limited	London	A	0
 Independant community support ltd	Romford	A	0
 Independent Cafe Ventures Ltd	Edwalton	A	0
 Independent Control Systems Limited t/a Iconsys	Telford	A	0
-Independent European Certification Limited	Spalding	A	0
 INDEPENDENT FLEET CARE LTD	Barking	A	0
 INDEPENDENT SUPPORT & CARE LTD	Barking	A	0
 Index Care Ltd	London	A	0
@@ -18306,6 +18309,7 @@ INSPIRE CONNECT COLLEGE & RECRUITMENT LTD	Hounslow	A	0
 Inspire Dental Care	Rickmansworth	A	0
 Inspire Dental Croydon Ltd T/A Croydon Dental Care	Surrey	A	0
 Inspire Dental Ilford Limited T/A Whitestar Dental Care	Essex	A	0
+Inspire Lives Care Services Ltd	Leicester	A	0
 Inspire London Church	London	A	1,9,10
 Inspire London College Limited	London	A	0
 Inspire Middlesex College Ltd	Hounslow	A	0
@@ -18512,6 +18516,7 @@ Isopol Consulting Limited	St Albans. Herts	A	0
 ISRA LIMITED T/A WOODSTOCK ROAD CHEMIST	Oxford	A	0
 ISS Consultancy Ltd	Birmingham	A	0
 ISSA MEDICAL CENTRE	Preston	A	0
+ISTANBUL CATERING (FROZEN FOOD) LIMITED	Leeds	A	0
 Istead Convenience Store Ltd	Gravesend	A	0
 ISTENI CONSTRUCTIONS & CONSULTANTS LTD	Bristol	A	0
 ISUPERIOR CONSULTING LTD T/A Mooboo Bubble Tea	Bristol	A	0
@@ -18590,6 +18595,7 @@ J CONSTRUCTION SOLUTIONS LTD	Birmingham	A	0
 J D Cake Box Limited T/A Eggfree Cake Box	Nuneaton	A	0
 J D CONSTRUCTION SERVICES (LONDON) LTD	London	A	0
 J F Stone Investment Limited T/A The American Dry Cleaning Company	London	A	0
+J G Clifford Dispensing Chemist	Huntingdon	A	0
 J M HARJI CONSTRUCTION LIMITED	Borehamwood	A	0
 J McGregor Chemist Ltd	Belfast	A	0
 J MIKHAIL CONSTRUCTION LTD	Tilehurst	A	0
@@ -18611,6 +18617,7 @@ J&D Pierce Contracts Limited	Glengarnock	A	0
 J&G Meakin Cricket Club	Stoke-on-Trent	A	11
 J&I Cleaning Services Ltd	Eastcote	A	0
 J&K Coaches Ltd	Magherafelt	A	0
+J&M Care Ltd	Orton Southgate	A	0
 J&N Family Choice Ltd	Bedford	A	0
 J&P Civil Engineering Ltd	Bury	A	0
 J&S Food Services Limited T/A Chicago Pizza	Worcester	A	0
@@ -18711,7 +18718,6 @@ Jap Roofing Contractors Limited	Feltham	A	0
 Japan Airlines Co. Ltd	London	A	0,4
 Japan Bank for International Cooperation	London	A	0,4,7
 Japan Cars UK Ltd	Middlesex	A	0
-Japan Centre Group Ltd	Park Royal	A	0
 Japan Centre Retail Ltd	Wembley	A	0
 JAPAN CRAFT LTD	London	A	0
 JAPAN GREEN MEDICAL CENTRE LTD	London	A	0
@@ -18725,6 +18731,7 @@ Jashmia Convenience Ltd T/As Canterbury Wine Market	Canterbury	A	0
 JASMINE CARE (SOUTH EAST) LIMITED	Cranbrook	A	0
 Jason Hylton Court Nursing Home	Swadlincote	A	0
 Jasotharan Panchalingam T/A Bedfont Chicken and Pizza	Feltham	A	0
+Jasper Education & Support Services Limited t/a Jess Care	Ardleigh	A	0
 Jasper Education and Support Services Limited t/a Jess Care	Colchester	A	0
 JASS CATERINGH	Wolverhampton	A	0,3
 JATTAN FOOD LTD T/A GURU INDIAN CUISINE	Newry	A	0
@@ -19237,7 +19244,6 @@ KBR SCOT LTD T/A CHASKAA INDIAN RESTAURANT	Edinburgh	A	0
 KBS CONSTRUCTION TEAM LTD	Ashford	A	0
 KC CAMBUSLANG LTD T/A Kids Complex	Glasgow	A	0
 KC STRATEGY CONSULTING LIMITED	Cheshire	A	0
-KChicken Ltd T/A Slim Chickens	Norwich	A	0
 KCL CARE LIMITED	Nottingham	A	0
 KCL Partners Ltd T/A Kings Court Law	Northampton	A	0
 KCS Cash & Carry Ltd	Hayes	A	0
@@ -19324,8 +19330,9 @@ Kent County Council Schools	Maidstone	A	0
 Kent County Cricket Club	Canterbury	A	0,11
 Kent Home Care	Canterbury	A	0
 Kent Invicta Chamber of Commerce, Industry & Enterprise Ltd	Ashford	A	0
+Kent Neuro Therapy Centre	Canterbury	A	0
 Kent Senior Care Ltd t/a Home Instead Folkestone,Hythe and Ashford	Folkestone	A	0
-KENT SRI LANKAN BUDDHIST CULTURAL CENTRE	Sevenoaks	A	1,9,10
+KENT SRI LANKAN BUDDHIST CULTURAL CENTRE	Sidcup	A	1,9,10
 Kentro Capital Limited	London	A	0
 Kentucky Fried Chicken (Great Britain) Limited	Woking	A	0,4
 Kenya High Commission	London	A	5
@@ -19536,7 +19543,6 @@ Kislingbury Temperance Cricket Club	Northampton	A	11
 KITCHEN AND CATERING SERVICES LTD	Buckingham	A	0
 Kitchen Coos & Ewes LTD	New Luce	A	0
 Kitchen Corner Ltd	Hayes	A	0
-KITE COURIER LIMITED	West Bromwich	A	0
 Kite Lake Capital Management (UK) LLP	London	A	0
 Kiveton convenience Store	Sheffield	A	0
 Kiwi Commerce Ltd	Manchester	A	0
@@ -19749,7 +19755,6 @@ L&C CONSULTANT LIMITED	London	A	0
 L&C Consulting International Limited	London	A	0,4
 L&E Catering Ltd	Birmingham	A	0
 L&F Care Services Limited	Bedford	A	0
-L&K CANNINGTOWN NO.1 LTD	London	A	0
 L&K Care Limited T/A Right At Home Brentwood, Billericay & Havering	London	A	0
 L&V Catering Ltd	Manchester	A	0
 L'artisan du Chocolat Limited	Ashford	A	0
@@ -19903,7 +19908,7 @@ Laurel Tree Care Ltd.	Banbury	A	0
 Laurem Care Group	Glasgow	A	0
 Laurium Capital UK Ltd	London	A	0
 Lavare Lux Cleaning Specalist	Burton-upon-Trent	A	0
-Lavazza Coffee (UK) Limited	Uxbridge	A	0
+Lavazza Coffee (UK) Limited	Uxbridge	A	0,4
 LAVELLE CLINIC LTD	Bolton,	A	0
 LAVENDER HOUSE CARE HOME LLP	Peterborough	A	0
 Lavera Consult Ltd	Birmingham	A	0
@@ -19927,7 +19932,6 @@ Laz Lezzet Ltd t/a Laz Cafe	Esher	A	0
 Lazard & Co., Services Limited	London	A	0,4
 LB Croydon	Croydon	A	0
 LC CARPENTRY GROUP LTD	Salford	A	0
-LCC Community Trust	Lisburn	A	1,9,10
 LCD Consulting ltd	Brighton	A	0
 LCM Commodities UK LLP	London	A	0
 LCM Corporate Services UK Ltd	London	A	0,4
@@ -19938,7 +19942,6 @@ LCUK Brent Cross LTD	London	A	0
 LCUK CROYDON LTD	Croydon	A	0
 LD Care Limited	London	A	0
 LDA Design Consulting Ltd	Peterborough	A	0
-LDB Construction UK Limited	London	A	0
 LDC Care Company Ltd	Dover	A	0
 LDD CONSTRUCTION LIMITED	London	A	0
 LDN CONTRACTORS LIMITED	London	A	0
@@ -20217,7 +20220,7 @@ Lisnaskea GP Practice C.I.C.	Enniskillen	A	0
 Litchdon Medical Centre	Barnstaple	A	0
 Literacy Counts Ltd	Near Tarporly	A	0
 Little & Perfect Convenience Store Ltd T/As Cost Cutter	Tewkesbury	A	0
-Little Acre Care Home	Wigton	A	0
+Little Acre Care Home	Wigton	B	0
 Little Angels Fun Club and Nursery Ltd	Cramlington	A	0
 Little Cave Ltd	Luton	A	0
 LITTLE CEO TRADING LTD	Glasgow	A	0
@@ -20281,7 +20284,7 @@ Living Faith Foursquare Gospel Church	Bedford	A	1,10
 Living Hope Social Care Ltd	Wrexham	A	0
 Living Light Christian Church	Taunton	A	1,9,10
 Living Plus Care	Hatfield	A	0
-LIVING WATER ARABIC CHURCH	London	A	0
+LIVING WATER ARABIC CHURCH	London	A	0,1
 LIVINGCARE SOUTH WEST LTD t/as Caremark (Plymouth)	Plympton, Plymouth	A	0
 LivingOn Care Limited	York	A	0
 LIVINGSPRING CHAPEL TRUST	Kent	A	1
@@ -20642,7 +20645,7 @@ LUMINA BUSINESS CONSULTANCY LTD	London	A	0
 LUMINOUS CARE GROUP LIMITED	Norwich	A	0
 LUMINOUS DOMICILIARY CARE LTD	Norwich	A	0
 LUMIPEARL CONSULTANCY LTD	London	A	0
-LUMMUS CONSULTANTS INTERNATIONAL LT	Milton Keynes	A	0
+LUMMUS CONSULTANTS INTERNATIONAL LT	Maidenhead	A	0
 Luna Care Services Ltd.	Potters Bar	A	0
 LUNA PHARMA CONSULTING LTD	London	A	0
 Luna's vegan Corner Ltd T/A Luna's Vegan Corner	Cardiff	A	0
@@ -20812,13 +20815,12 @@ Mablethorpe Care Limited	Mablethorpe	A	0
 Mac Dental Centre Limited	Cheshire	A	0
 MAC roofing and contracting ltd	Bromborough	A	0
 Macc Care (Marsh Hill) limited	Birmingham	A	0
-Macc Care Limited	Birmingham	A	0
+Macc Care Limited	Birmingham	B	0
 Mace Consult Limited	London	A	0
 Machynys Golf And Country Club Ltd	Llanelli	A	0
 MacIntyre Care	Milton Keynes	A	0
 Macintyre Chocolate Systems Ltd	Arbroath	A	0
 Mackin Consultancy (UK) Ltd	London	A	0
-MacLean Carmichael Limited	Southend-on-Sea	A	0
 Macmillan Cancer Support	London	A	0,9
 MACRO FOOD CENTRE LTD	London	A	0
 Macrobert Arts Centre Limited	Stirling	A	3
@@ -20916,6 +20918,7 @@ MAK GLOBAL CONSULTANTS LTD	Ashton-Under-Lyne	A	0
 MAK UK CA Services Ltd	Birmingham	A	0
 MAKBAL CONSULTANT LTD	Brighton	A	0
 MAKE MORE SPACE CONSTRUCTION LTD	Luton	A	0
+MAKK LOW CARBON INSTALLATIONS LTD	High Wycombe	A	0
 Maksanus Care Services Ltd	London	A	0
 MAKSONS CONVENIENCE RETAIL LTD	Aylesbury	A	0
 MAL CONTRACTORS (CIVIL ENGINEERING) LTD	London	A	0
@@ -20959,10 +20962,12 @@ MANAKAMANA CAFE AND BAR LTD T/A KATHMANDU MASALA	London	A	0
 MANAN BUILDERS & CONSTRUCTION LTD	London	A	0
 Manasserh christian Centre	Oldham	A	9
 Manav Corporation Limited	Billingshurst	A	0
+MANAV CORPORATION LTD	West Sussex	A	0
 Manav Seva Community Centre Community Interest Company	Leicester	A	0
 MANCHESTER ASTHETICS LIMITED T/A DIAMOND ASTHETIC CLINIC	Stockport	A	0
 Manchester Best Choice Ltd	Salford	A	0
 Manchester Carpet and Flooring Ltd	Manchester	A	0
+Manchester Cathedral	Manchester	A	0
 MANCHESTER CD LTD T/A CHENNAI DOSA	Manchester	A	0
 MANCHESTER CENTRAL CONVENTION COMPLEX LTD	Manchester	A	0
 Manchester Chinese Academy of Dance Ltd	Manchester	A	0
@@ -21107,6 +21112,7 @@ Market Lane Dental Care	Selby	A	0
 Market of Choice LTD	Dewsbury	A	0
 MARKET STREET CLINIC LTD	Launceston	A	0
 Market Street Dental Care	Nottingham	A	0
+Marketing the Change	Liverpool	A	0
 MARKFIELD CONVENIENCE STORE LTD	Leicester	A	0
 Markhor Club Ltd	Middleton	A	0
 Marks and Clerk LLP	London	A	0,4
@@ -21257,6 +21263,7 @@ MAYFAIR CHAMBERS LTD	London	A	0
 Mayfield Convenience Store	London	A	0
 Mayfield Cricket Club	Mayfield	A	11
 Mayfield House Residential Care Home Ltd	Crewe	A	0
+Mayfield Rose and Crown Ltd	Mayfield	A	0
 Mayfield Salisbury Church	Edinburgh	A	1
 Mayflower Medical Centre	Harwich	A	0
 Maynard Capital Ltd	London	A	0
@@ -21275,7 +21282,6 @@ Maze Consultancy Ltd	London	A	0
 Maze Fire Consulting Limited	Manchester	A	0
 MAZIN CARS LTD	Birmingham	A	0
 Mazo Catering Ltd	Oxfordshire	A	0
-MAZZA CURRY & GRILL LIMITED	Crawley	A	0
 Mazzis Cafe	Wallington	A	0
 MB Caregroup ltd	Edgware	A	0
 MB CARS SWINDON LIMITED T/A MB CARS	Swindon	A	0
@@ -21294,6 +21300,7 @@ McAleer & Rushe Contracts UK Ltd	London	A	0
 MCC LAW Ltd T/A Denning Chambers	London	A	0
 MCCARTHY CARS (UK) LTD	Croydon	A	0
 McCoy Family Ltd t/a Bluebird Care	Flitwick	A	0
+MCD CARE LIMITED	Romsey	A	0
 MCD Consultancy Ltd	London	A	0
 McDermid Controls Ltd	Glasgow	A	0
 McDermott Marine Construction Limited	London	A	0,4
@@ -21343,7 +21350,6 @@ Meddyg Care (Porthmadog) Ltd	Porthmadog	A	0
 Meddyg Care (Rhyl) Ltd	Rhyl	A	0
 Meddyg Care Group Holdings Ltd	Porthmadog	A	0
 Meddygfa Glan Cynon Surgery	Mountain Ash	A	0
-MEDHEALTH CARE AND SUPPORT LTD	Newcastle-Under-Lyme	A	0
 MEDIA CITY SERVICE CENTRE LIMITED	Manchester	A	0
 Media Concierge Services Limited	London	A	0
 Media Finance Capital Limited	London	A	0
@@ -21384,6 +21390,7 @@ MEGA CUTS LIMITED	Preston	A	0
 Mega International Commercial Bank	London	A	0,4
 Megaa Bargain Ltd / MEGABARGAIN CASH & CARRY	Hayes, London	A	0
 MEGABUILD CONSTRUCTION LTD	Greenford	A	0
+Megastone Technology Consulting Limited	Birmingham	A	0
 MEHAK CATERERS LTD t/a Chaaske	Leyton	A	0
 Mehar Construction Ltd	Wednesbury	A	0
 MEHER CATERING LTD T/A Indian Rasoi	Cheltenham	A	0
@@ -21546,7 +21553,7 @@ Middlesbrough College	Middlesbrough	A	0
 Middlesbrough Cricket Club	Middlesbrough	A	11
 Middlesbrough Football Club	Darlington	A	0,11
 Middlesex County Cricket Club	London	A	0,11
-Middlesex Readymix Concrete Ltd	Iver	A	0
+Middlesex Readymix Concrete Ltd	Denham	A	0
 Middleton Cricket Club	Manchester	A	11
 Middleton Sheet Metal Co. Limited	Manchester	A	0
 Middleton Sports Club	Bognor Regis	A	11
@@ -21629,7 +21636,6 @@ Millgrove construction	Winchester	A	0
 Millies Care and Support Agency Limited	Bath	A	0
 MILLIONS GROUP OF COMPANIES LTD	Chadwell Heath	A	0
 Millom Cricket Club	Millom	A	11
-MILLREED LODGE CARE LIMITED	Todmorden	A	0
 Mills Chody LLP	London	A	0
 Mills CNC Limited	Leamington Spa	A	0
 MILLSTED CARE LTD	Surrey	A	0
@@ -21847,6 +21853,7 @@ Monarch Consultants Limited	Smethwick	A	0
 Monarch Healthcare (HB) LimitedT/A Heeley Bank Care Home	Sheffield	A	0
 Monarchy Care Services LTD	Knaresborough	A	0
 Monastery of Our Lady & Saint Joseph - Poor Clare Colettines	Ellesmere	A	1,10
+MONDEUM CAPITAL (UK) LIMITED	London	A	0,4
 Mondonovo Care Limited	Hackney London	A	0
 Monet Beauty Clinic Limited	London	A	0
 MONEY BOX PROPERTY CONSULTANTS LTD	Stoke-On-Trent	A	0
@@ -21941,14 +21948,12 @@ Morrison Property Consultants Limited	Chesterton	A	0
 Morrisons Core Services Limited	Redhill	A	0
 Morrow Choice Ltd	Newcastle upon Tyne	A	0
 Morrow Contracts Ltd	Belfast	A	0
-Mortimer West End Chapel CIO	Reading	A	1
 Morton Colliery Cricket Club	Alfreton	A	11
 Mosaic Church	Coventry	A	1,10
 Mosaique Creative and marketing	Tewkesbury	A	0
 MOSAJE LTD T/A CUCKOO POINT SUPERSTORE - PREMIER	Colchester,	A	0
 Mosanny Home Care Limited TA SureCare Ayrshire	Kilmarnock	A	0
 Mosdorfer CCL Systems Limited	Rutland	A	0
-Moseley Ashfield Cricket Club	Birmingham	A	11
 MOSEY CAFE LTD	London	A	0
 Moss & Clucks Limited	Harrogate	A	0
 Moss Side Medical Centre	Leyland	A	0
@@ -21969,6 +21974,7 @@ Motifz Clothing Ltd	Bradford	A	0
 Motiur Rahman T/A Bay Leaf Fine Indian Cuisine	Huntingdon	A	0
 MOTO CLINIC LTD	London	A	0
 Motor Depot Ltd (trading as CarSupermarket.com	Hull	A	0
+Motorhome Repair Centre Limited	Glasgow	A	0
 Motorhomes & Caravans Ltd	Hull	A	0
 MOTORRAD CENTRAL (SCOTLAND) LTD	Dalkeith, Edinburgh	A	0
 Mottram Cricket Club	Hyde	A	11
@@ -21997,6 +22003,7 @@ MOVO CROYDON LIMITED	Chislehurst	A	0
 MOVO CROYDON LIMITED	Kent	A	0
 Mower's Ark CIC	Great Houghton	A	0
 Mozzar Catering Ltd	London	A	0
+MP Corporate Finance Ltd	London	A	0,4
 MP MOTORSPORTZ LTD CAR SALES	Aylesbury	A	0
 MPA Creative Limited	Weybridge	A	0
 MPL Communications Limited	London	A	0,3
@@ -22068,7 +22075,6 @@ MR SUTHARSHAN JEGANATHAN T/AS JST CONVENIENCE STORE	Nottingham	A	0
 MR T SINGARASA T/AKB CONVENIENCE STORE	Birmigham	A	0
 Mr Thiyagarajah Rameskumar TA Clifton Superstore	Margate	A	0
 Mr Thusitharan Shanmugarajah TA Charlton Hayes Local	Bristol	A	0
-MR WANG EDINBURGH LTD T/A CASSEROLE WANG	Edinburgh	A	0
 Mr Y Abhee and Mrs D Abhee T/A Foxley Lodge Residential Care Home	Purley	A	0
 Mr Yathukularasa Kalirasa t/as Garston Convenience Store	Liverpool	A	0
 Mr. Abdul Sattar T/A Bigg Market Chippy	Newcastle upon Tyne	A	0
@@ -22171,7 +22177,7 @@ Multex Chemicals Ltd	Hull	A	0
 MULTI COOL REFRIGERATION COMPANY LTD	Greenford	A	0
 Multi-Care Community Services Burton On Trent Ltd	Burton-On-Trent	A	0
 Multi-Care Community Services Ltd	Cambridgeshire	A	0
-Multi-Care Community Services Ltd	Huntingdon	A	0
+Multi-Care Community Services Ltd	St Ives	A	0
 MULTI-CARE COMMUNITY SERVICES SUFFOLK LTD	Bury St Edmunds	A	0
 Multi-Color Clydebank Scotland Limited	Glasgow	A	0
 Multi-Color Cwmbran UK Limited	Cwmbran	A	0,4
@@ -22218,6 +22224,7 @@ MUZE CONSTRUCTION & CONSULTANCY LTD	Milton Keynes	A	0
 Muzinich & Co. Limited	London	A	0,4
 MV RETAIL LEICESTER LTD T/A VAMA COLLECTIONS	Leicester	A	0
 MVEER CONSTRUCTION LTD	Slough	B	0
+MVF Creations Ltd	London	A	0
 MVF Creations Ltd T/A Sugaholics	London	A	0
 MVPQ Capital Limited	London	A	0
 MW CARE UK LTD	Uxbridge	A	0
@@ -22228,7 +22235,6 @@ MY BASSINGHAM LIMITED trading as Bassingham Care Centre	Lincoln	A	0
 My Beautiful City Limited	London	A	0
 My Beauty and Care Ltd	Watford	A	0
 MY CAB LTD	Crewe	A	0
-My Care (Grampian) Limited	Aberdeen	A	0
 My Care My Home Limited	Pontypool	A	0
 My cave Ltd	Eltham	A	0
 My Choice Courier Services Ltd	Coventry	A	0
@@ -22662,6 +22668,7 @@ Newmarket Cricket Club	Newmarket	A	11
 Newmarket Dine Ltd T/A Montaz Contemporary Indian Dining	Newmarket	A	0
 Newmarket Equine Clinic Limited	Newmarket	A	0
 Newnham College	Cambridge	A	0,12
+Newpark Childcare (Chiswick) Limited	London	A	0
 Newpark Childcare (Clerkenwell) Limited	London	A	0
 Newpark Childcare (Islington) Limited	London	A	0
 Newpark Childcare (Wandsworth) Ltd	London	A	0
@@ -22700,13 +22707,11 @@ Nexdorf Electrical Control Engineering Ltd	Llantrisant	A	0
 NEXGEN COMMUNICATION LTD	London	A	0
 Next Care Ltd	Leicester	A	0
 NEXT CHAPTER CARE GROUP LIMITED	Great Cambridge Road	A	0
-Next Generation Construction Ltd	Slough	B	0
 NEXT STEP CC LIMITED	London	A	0
 Next Steps Community Care Ltd	Peterborough	A	0
 NextEnergy Capital Limited	London	A	0
 Nextgen Chip Design Limited	Salisbury	A	0
 NextUp Comedy	London	A	0
-Nextview Consulting UK Limited	Manchester	A	0
 NextWave Consulting Ltd	London	A	0
 Nexus Communications Group Ltd	London	A	0
 Nexus Cyber security	London	A	0
@@ -22718,6 +22723,7 @@ nfsb cardiff limited	Cardiff	A	0
 NG CELLAR LTD	Sheffield	A	0
 NG Network Consultancy Ltd.	London	A	0
 NG1 Construction Ltd	Nottingham	A	0
+NGHTINGALE CARE LIMITED T/A WOODLANDS RIDGE NURSING HOME	Southampton	A	0
 NHA CAREHOMES LTD	Torquay	A	0
 NHES Care Limited	Egham	A	0
 NHP Companies Limited	Nelson	A	0
@@ -22760,7 +22766,6 @@ Nightingale Care Centre	Bucknall	A	0
 Nightingale Care Support	Stourbridge	A	0
 Nightingale Cottage Limited	Sandhurst	A	0
 Nightingale Court Care Limited	Waterlooville	A	0
-Nightingale Home Care (Scotland) Ltd	Falkirk	A	0
 Nightingale Home Care Scotland Ltd	Falkirk	A	0
 Nightingale Medical Centre	Peterborough	A	0
 Nightingale Residential Care Home Ltd	Romford	A	0
@@ -22864,6 +22869,7 @@ Norilsk Nickel ( Cyprus) Ltd	London	A	0,4
 Norley Hall Cricket Club	Wigan	A	11
 Norma Care Limited	Aylesbury	A	0
 Normah Cafe Ltd	London	A	0
+Normal Computing UK Ltd	London	A	0,4
 Norman Galloway Homes CIC	Nottingham	A	0
 Normanby Hall Cricket Club	Middlesbrough	A	0,11
 Normanton Lodge Care Ltd t/as Normanton Lodge Care Home	Bognor Regis	B	0
@@ -22894,6 +22900,7 @@ North East Lincolnshire Council	Grimsby	A	0
 North East Mayoral Combined Authority	Newcastle upon Tyne	A	0
 North East Scotland College	Aberdeen	A	0
 North End Baptist Church	Portsmouth	A	0
+North Hants Golf Club Limited	Fleet	A	0
 North Heath Care Home Ltd t/a Heathfield Court Care Home	Erith	A	0
 North Kensington Medical Centre	London	A	0
 North Lanarkshire Council	Motherwell	A	0
@@ -22903,7 +22910,7 @@ North London Community Care Agency Ltd	London	A	0
 North London Cricket Club	London	A	0
 NORTH MANCHESTER MOT CENTRE LTD	Manchester	A	0
 North Mymms Cricket Club	Welham Green	A	11
-North Northamptonshire Care Ltd	Nottingham	A	0
+North Northamptonshire Care Ltd	Nottingham	B	0
 North Perrott Cricket Club	Crewkerne	A	11
 North Petherton Cricket Club	Bridgwater	A	11
 North Road Cars Ltd	Stoke on Trent	A	0
@@ -23020,6 +23027,7 @@ Nouveau Care Ltd	Norwich	A	0
 NOVA CARE GROUP LTD	Peterborough	A	0
 Nova Care Solutions Ltd	Walsall	A	0
 Nova Centric Limited	Nottingham	A	0
+NOVA MARINE CARRIERS UK LIMITED	London	A	0
 NovaCore Capital LLP	London	A	0
 Novada Cement UK Limited	Liverpool	A	0
 Noval Care Limited	Taunton	A	0
@@ -23198,7 +23206,7 @@ Objective Corporation UK Ltd	Reading	A	0,4
 Oblige Care Services Ltd	Feltham	A	0
 OBM ONELAB CIC	London	A	0
 OBR Construction Limited	High Wycombe	A	0
-Observe Care Limited	Eastleigh	A	0
+Observe Care Limited	Southampton	A	0
 OC&C Strategy Consultants	London	A	0,4
 Ocado Central Services Limited	Hatfield	A	0
 OCaml Labs Consultancy Limited	Cambridge	A	0,4
@@ -23275,6 +23283,7 @@ Old Owens Cricket Club	Potters Bar	A	11
 OLD RECTORY CARE LTD	Pinner	A	0
 Old Rutlishians Cricket Club	London	A	11
 Old Silhillians Hockey Club, The Old Silhillians Associaton Limited	Solihull	A	0
+Old Spike Roastery CIC	London	A	0
 Old Swan Health Centre Group Practice	Liverpool	A	0
 Old Thorns Golf Hotel & Country Estate Ltd	Griggs Green	A	0
 OLD TOWN CONVENIENCE LTD T/A One Stop	Kingston Upon Hull	A	0
@@ -23291,6 +23300,7 @@ Oldham Athletic (2004) Association Football Club Limited	Oldham	A	0,11
 Oldham Bethel Church	Oldham	A	1,9,10
 Oldham Business & Construction Management Ltd	Oldham	A	0
 Oldham Council	Oldham	A	0
+Oldham Rugby League Football Club 1876 Limited	Lees	A	11
 Oldham Rugby League Football Club 1876 Limited	Oldham	A	11
 Oldham service centre	Oldham	A	0
 Olea Care Ltd	Stockport	A	0
@@ -23327,6 +23337,7 @@ Omena Creative LTD	Stoke-on-Trent	A	0
 OMG CONSULTING LTD	London	A	0
 OMG How Cheap Limited	Witham	A	0
 Omnav Limited T/A Chris's Motel	High Wycombe	A	0
+Omne Capital Limited	London	A	0
 Omni Commerce Limited	Chilworth	A	0
 Omni Concept Ltd	London	A	0
 OMNI CORPORATE SOLUTIONS LIMITED	London Ec3A 7Ag	A	0
@@ -23343,6 +23354,7 @@ ON HOLD COMMUNICATIONS LIMITED	London	A	0
 On Purpose Careers Limited	London	A	0
 ON THE DOT COURIERS LTD	Littleborough	A	0
 On time care	Basingstoke	A	0
+ON TIME CARE LTD	Basingstoke	A	0
 ONA CO., LTD	London	A	0
 ONBOARD CORRUGATED LTD	Wolverhampton	A	0,4
 ONCALL CARE SERVICE LTD	Glasgow	A	0
@@ -23357,10 +23369,8 @@ ONE CAR PLANET LTD	Ilford	A	0
 ONE CARDS & STATIONERY LTD	Ilford	A	0
 ONE CHECHI LTD	London	A	0
 One Church Brighton	Brighton	A	0,10
-One Church Leicester	Leicester	A	9
 One Circle Events Ltd	London	A	0
 One City Global Ltd	London	A	0
-One Click Crazy Deals Limited	Leicester	A	0
 One Clinic Ltd T/A MCR Implant Centre	Manchester	A	0
 One Community Hampshire And Dorset ltd	Southampton	A	0
 One Community Link	Stockton on tees	A	0,9
@@ -23667,6 +23677,7 @@ PAC Contracts	Oldham	A	0
 PACCAR Scout Camp	Chalfont St Peter	A	9
 Pace Construction Ltd	London	A	0
 Pace Convenience Store	Alexandria	A	0
+Pacific Care Limited	Glasgow	A	0
 Pacific Care Services Ltd	Sheffield	A	0
 Pacific Care Solutions Limited	Ilford	A	0
 PACIFIC CONSTRUCTION LIMITED	London	A	0
@@ -23757,7 +23768,6 @@ Parent and Child Fostering Assessments (PACFA)	Surrey	A	0
 Parfitt Cresswell Limited	Uckfield	A	0
 Parfums Christian Dior (UK) Ltd	Surrey	A	0,4
 Parihar Construction Limited	Hounslow	A	0
-PARIKAR LIMITED T/A HIMALAYAN CURRY	Lincoln	A	0
 Paris Baguette UK Co. Ltd	London	A	0
 Paris Luxury Collection Ltd	Barking	A	0
 Parish of Canning Town,Saint Matthias	London	A	1,10
@@ -23823,7 +23833,6 @@ Passenger Clothing Ltd	New Milton	A	0
 Passion 4 Care Ltd	Erdington	A	0
 Passion Care Staffing Ltd	Northampton	A	0
 Passion Home Care Ltd	Atherton	B	0
-Passion Tree Care Service Ltd	Chelmsford	A	0
 PASSION TREE CARE SERVICES LTD	Chelmsford,	A	0
 Passionate About Care Ltd	Petersfield	A	0
 Passport Photo Code UK	Ilford	A	0
@@ -23837,7 +23846,7 @@ PATEL CORNER FOODS LTD T/A JALDHARA FOOD	Leicester	A	0
 Patel's Chemist Ltd t/a Click2Pharmacy	Oldham	A	0
 Patel's Food and Chaat Limited T/As Patel's Food and Chaat	Leicester	A	0
 Paterson & Cooke (UK) Ltd.	Cornwall	A	0,4
-Paterson Dental Care Limited	Falmouth	A	0
+Paterson Dental Care Limited	Eastbourne	A	0
 PATH2 STRATEGY & CO. CONSULTANCY LTD	London	A	0
 PATHAAN'S COLLECTION LTD	Birmingham	A	0
 PATHFINDER CARE SERVICES LTD	Dagenham	A	0
@@ -24002,6 +24011,7 @@ PERCIPERE CONSULTING LTD	London	A	0
 PerCurra Chelmsford West and Brentwood	Chelmsford	A	0
 Percy Restaurants Ltd T/A Chettinad Restaurant	London	A	0
 PEREGRINE CORPORATE AND BUSINESS COMMUNICATIONS LIMITED	London	A	0
+Perfect Balance Clinic Ltd	Hatfield	A	0
 PERFECT CALL HEALTHCARE LTD	Portsmouth	A	0
 Perfect Care Group Limited	Cambridge	A	0
 Perfect Care Limited	London	A	0
@@ -24020,6 +24030,7 @@ Perfect Fried Chicken Nice Ltd	London	A	0
 PERFECT SMILE CLINIC (UK) LTD	Leeds	A	0
 Perfectly Aligned Chiropractic Clinics Ltd t/a Stoke Chiro Spinal Health Centre	Stoke-on-Trent	A	0
 Perform Content Services Limited	London	A	0,4
+PERFORMANCE CONSULTANTS (INTERNATIONAL) LTD	London	A	0
 PERI CLASSIC LIMITED T/A MK Peri	Leicester	A	0
 PERI PERI CHESHAM LTD T/A Peri Peri Original	Buckinghamshire	A	0
 Perk Shole Aroma Ltd T/A Chennai Dosa	Derby	A	0
@@ -24038,7 +24049,7 @@ Personal Care Support LTD	Rainham	A	0
 Personal Computer Music Ltd	London	A	0,3
 Personal licence courses LTD	West Drayton	A	0
 Personal Touch Care Services Ltd	Crawley	A	0
-PERSONALISED COMMUNITY CARE LTD	Enfield	A	0,6
+PERSONALISED COMMUNITY CARE LTD	London	A	0,6
 Personalized Care Ltd	Hinckley	A	0
 Personalized Care Plus Ltd	Derby	A	0
 Personalized Care Services	Keighley	A	0
@@ -24057,6 +24068,7 @@ Pet Healthcare Centers Ltd	Wigan	A	0
 Peter Colby Commercials	Norwich	A	0
 Peter Concrete Services Ltd	Longfield	A	0
 Peter Copsey Engineering Ltd	Witham	A	0
+Peter House Care Ltd	Essex	A	0
 Peter Madsen Marine Contractors UK ltd.	Wakefield	A	0,4
 Peter Marsh Consulting Ltd	Winchester	A	0
 Peter Symonds College	Winchester	A	0
@@ -24074,6 +24086,7 @@ Petroflow Integrated Consultants LTD	Aberdeen	A	0
 Petroman Consultancy Limited	London	A	0
 PETROV CONSTRUCTION LIMITED	Waterlooville	A	0
 Pets Choice	Blackburn	A	0
+PETTY, WOOD & CO. LIMITED	Andover	A	0
 Peugeot Citroen Automobiles UK Limited	Coventry	A	0,4
 Peverel Court Limited	Aylesbury	A	0
 PFI Cole Ltd	Wantage	A	0
@@ -24167,7 +24180,6 @@ PING CULTURE LTD	Maidenhead	A	0
 Ping Online Communications Ltd	Stirling	A	0
 PINGLEY COURT CARE LIMITED	Grimsby, N E Lincs	A	0
 PINK BERRY CARS LIMITED	Chadwell Heath	A	0
-PINK CASTLE LIMITED	Bridgnorth	A	0
 PINNACLE BUILDERS & CONTRACTORS LTD	London	A	0
 PINNACLE CARE AND SUPPORT SERV	Chelmsford	A	0
 PINNACLE CARE HOMES LIMITED T/A MARYFIELD CARE HOME	Hook	A	0
@@ -24245,7 +24257,6 @@ Platinum Accommodation Limited T/A Urban Chic	London	A	0
 PLATINUM CAPITAL MANAGEMENT LIMITED	London	A	0
 Platinum Care (Devon) Ltd t/a Hyne Town House	Dartmouth	A	0
 PLATINUM CARE 4 U	Nelson	A	0
-Platinum Care Homes (Stanwell) Ltd	Stanwell	A	0
 PLATINUM CARE LIMITED	Hertford	A	0
 Platinum Care Solutions Ltd	Portchester	A	0
 PLATINUM COACH HIRE LIMITED	High Wycombe	A	0
@@ -24266,6 +24277,7 @@ PLEASANT HEALTH CARE SERVICES	Chester	A	0
 Plenitude Church SCIO	Edinburgh	A	1
 Plenitude Consulting Limited	London	A	0
 Plexus Corp (UK) Ltd	Kelso	A	0,4
+PLG Consultants LTD	Devon	A	0
 PLI Cleaning Services Ltd	Manchester	A	0
 PLI CLEARANCE LIMITED	Smethwick	A	0
 Plowman Craven Limited	Harpenden	A	0,4
@@ -24434,7 +24446,6 @@ PRAMUKH CONVENIENCE LTD	Chelmsford	A	0
 Pranava Kerala Ayurveda Clinic Limited	Harrow	A	0
 Prashant A Hadani T/A Hadleighs Chartered Accountants	Bushey	A	0
 Pratt & Whitney (Canada) UK Ltd	Leighton Buzzard	A	4
-Pravas Construction LTD	London	A	0
 Praxis Care	Belfast	A	0
 PRAYOSHA & CO LIMITED T/A SHENLEY NEWS AND CONVENIENCE	Borehamwood	A	0
 PRECIOUS CARE HOMES LIMITED	Walsall	A	0
@@ -24507,6 +24518,7 @@ Presbyterian Church of Ghana, Anointed Congregation - UK	Thornton Heath	A	1
 Presbyterian Church of Wales	Cardiff	A	1,10
 Preservation Capital Partners Limited	London	A	0
 Presidency London College Limited	London	A	0
+PRESIDENTIAL CARE LIMITED	Milton Keynes	A	0
 Prestatyn Cricket Club	Prestatyn	A	11
 PRESTIGE AUTO SEAT COVERS LIMITED	London	A	0
 PRESTIGE CAR HIRE MANAGEMENT LTD	Barking	A	0
@@ -24569,7 +24581,6 @@ Prime Calibre Care Group Ltd	Romford	A	0
 Prime Care (GB) Ltd	Southport	A	0
 Prime Care (UK) Ltd	Southend On Sea	A	0
 Prime Care Domiciliary Ltd	Colchester	A	0
-Prime Care Services Limited	Cardiff	A	0
 Prime Care Services Ltd	Cardiff	A	0
 PRIME CARE SUPPORTED LTD	Staines-upon-Thames	A	0
 Prime Certification Services UK Limited	Cardiff	A	0
@@ -24610,7 +24621,6 @@ PRINGLE'S CARE SERVICES LIMITED	London	A	0
 Pringuer-James Consulting Engineers Limited	London	A	0
 Printech Circuit Laboratories Limited	Chelmsford	A	0
 PRIORITY CARE HOME LIMITED	Bradford	A	0
-Priority Choice Health Care Limited	Rotherham	A	0
 PRIORITY CONSULTANCY LTD	London	A	0
 PRIORITY HOME CARE DORSET LTD	Wimborne	A	0
 Priority Plus Care Ltd	Stevenage	A	0
@@ -24667,6 +24677,7 @@ Product Compliance Specialists Limit	Aylesbury	A	0
 Professional Care Ltd	Leeds	A	0
 Professional Care Support Services Ltd.	Mitcham	A	0
 Professional Carers Wirral Ltd	Wallasey	A	0
+Professional Carers Wirral Ltd	Wirral	A	0
 PROFESSIONAL CLIP AND TRIM	Birmingham	A	0
 Professional Construction Design Services Limited	Chesham,	A	0
 PROFESSIONAL HEALTH AND CARE SERVICES LTD	Leeds	A	0
@@ -24719,6 +24730,7 @@ Prostate Cancer Research	London	A	0
 Prostate Cancer UK	London	A	0
 Prostate Care Ltd	Abingdon	A	0
 PROTAX CONSULTANTS LTD	London	A	0
+Protea Care Homes (Kent) Ltd	Watford	A	0
 ProtectHand Care LTD	Harold Wood, Romford	A	0
 Protective Care Group Limited	Elkstone	A	0
 Protein Carbs N Fats Ltd T/A Pepe's Piri Piri Greenock	Greenock	A	0
@@ -24754,7 +24766,7 @@ pSemi Corporation	Theale	A	0,4
 PSI CRO UK Ltd	Kidlington	A	0,4
 PSJ Construction Limited	Oldham	A	0
 PSK Cheltenham Ltd	Cheltenham	A	0
-PSL Capital Limited	London	A	0,4
+PSL Capital Limited	London	A	4
 PSP Dental Co. Ltd.	Belvedere	A	0
 PSS Care Group Ltd	Rochester	A	0
 PSS Consulting Solutions UK Limited	Tarporley	A	0
@@ -24786,7 +24798,6 @@ Punjabi Chula	Hayes	A	0
 PUNJABI CUISINE TIFFAN SERVICE LTD	Wolverhampton	A	0
 PURBECK HEALTH CENTRE	Milton Keynes	A	0
 PURE CARE SERVICES LIMITED	West Bromwich	A	0
-Pure Care Support Limited	Wolverhampton	A	0
 Pure Catering and Services Ltd	Middlesex	A	0
 Pure Catering and Services Ltd t/a AN&	Southall	A	0
 Pure Catering Supplies Limited	Manchester	A	0
@@ -24877,7 +24888,7 @@ QSC Concrete LTD	Birmingham	A	0
 Quadrant Care Services LTD	Luton	A	0
 QUADRANT HARMON CONSULTING LIMITED	London	A	0
 Quadrature Capital Limited	London	A	0
-Quadrature Climate Foundation	London	A	0
+Quadrature Charitable Foundation	London	A	0
 QUADWAVE CONSULTING UK LIMITED	London	A	0
 Quaero Capital LLP	London	A	0
 Qualitas Mortgage Capital Ltd	London	A	0,4
@@ -24915,7 +24926,6 @@ Quality dry cleaners	Surrey	A	0
 QUALITY FIRST AND FOREMOST CARE LIMITED	Bristol	A	0
 Quality Food Center Ltd	London	A	0
 Quality Fried Chicken T/A QFC	London	A	0
-QUALITY HOUSING & SOCIAL CARE LIMITED	London	A	0
 Quality Life Matters Care Services Ltd	Milton Keynes	A	0
 Quality Life UK (Care Services) Ltd	Derbyshire	A	0
 Quality of Life Services Ltd. t/a Leading Care Lancashire	Preston	A	0
@@ -24934,7 +24944,6 @@ QUANTUM PERFORMANCE CONSULTANTS LTD	Oldham	A	0
 QUANTUM PERSONAL HEALTH CARE LTD	Leatherhead	A	0
 Quantum Six Consulting Limited	Buckinghamshire	A	0
 Quarry Bank Medical Centre	Brierley Hill	A	0
-Quarry Mount Care Limited	Swindon	A	0
 Quarry Mount Care Ltd	Swindon	A	0
 Quartz Care	Liverpool	A	0
 Quasar Civils Ltd	London	A	0
@@ -25044,6 +25053,7 @@ R.S.S. Construction Limited	Grays	A	0
 R4R Home Care Service Ltd	Watford	A	0
 R5 Capital Limited	London	A	0
 RA (CHALFONT) LTD	Gerrards Cross	A	0
+RA Care Services Limited	London	B	0
 RA CUISINE LTD	Oswestry	A	0
 RA LEGAL CONSLTS LIMITED	London	A	0
 RA PROPERTY CONSTRUCTION LTD	Slough	A	0
@@ -25335,7 +25345,6 @@ Red Rose Of Chessington	Chessington	A	0
 Red Sea (Coventry) Limited TA Le Raj Balti	Coventry	A	0
 Red8 Commercial Limited	Leeds	A	0
 RedBird Capital Partners (UK) Limited	London	A	0
-Redboon Consultancy Services Ltd	Milton Keynes	A	0
 Redborne Upper School and Community College	Ampthill	A	0
 Redbridge Buddhist Cultural Centre	Ilford	A	10
 Redbridge Carers Support Service	Ilford	A	0
@@ -25356,6 +25365,7 @@ Redeemed Christian Church of God - RCCG My Fathers House Salford	Salford	A	1,10
 REDEEMED CHRISTIAN CHURCH OF GOD CITY OF DAVID STEVENAGE	Stevenage	A	1,9,10
 Redeemed Christian Church of God Emmanuel Christian Centre	Belfast	A	1,10
 REDEEMED CHRISTIAN CHURCH OF GOD SALVATION THEATRE	Birmingham	A	1
+Redeemed Christian Church of God( RCCG) Grace Assembly	Sheffield	A	1,10
 REDEEMED CHRISTIAN CHURCH OF GOD, TRUE VINE CENTRE	Thornton Heath	A	1,10
 Redeemed Christian Church of God, Victory Assembly	Sheffield	A	0,1,10
 REDEEMED CHRISTIAN CHURCH OF GOD,COVENANT RESTORATION ASSEMBLY	Nottingham	A	1
@@ -25592,6 +25602,7 @@ RHIM DOMINION CHRISTIAN CENTRE	Falkirk	A	1
 Rhino Construction Bolton Ltd	Bolton	A	0
 Rhiwlas Care LTD	Flint	A	0
 Rhodes Consulting Ltd	Manchester	A	0
+Rhombus Care Group Ltd	Manchester	B	0
 Rhondda Cynon Taf County Borough Council	Pontypridd	A	0
 Rhoslan Care Home	Rhos on sea	A	0
 Rhosneigr Evangelical Church	Rhosneigr	A	1
@@ -25699,6 +25710,7 @@ Rittman Mead Consulting Limited	Brighton	A	0
 RITZ CORPORATION LTD	Ilford	A	0
 Ritzi Care Homes Ltd	New Malden	A	0
 Rivendale Care Limited	Eastbourne	A	0
+Rivendale Lodge EMI Care Home	East Sussex	A	0
 Rivendell Care	London	A	0
 Rivendell Care Services Ltd	Birnam	A	0
 River Church (St Neots) Limited	Huntingdon	A	1
@@ -26112,7 +26124,6 @@ S & L Contracts	Carnlough	A	0
 S & M CONVENIENCE LIMITED	Redditch	A	0
 S & N Capital Ltd	Luton	A	0
 S & N Care Ltd	West Malling	A	0
-S & S CARE (UK) LTD	Flintshire,	A	0
 S & S COMMERCIAL TRADING LTD	Huddersfield	A	0
 S A BUILDING CONTRACTORS UK LIMITED	Bolton	A	0
 S A Construction & Building Ltd	Birmingham	A	0
@@ -26179,6 +26190,7 @@ S2 Care Ltd.	Leicester	A	0
 S2 CW Limited T/A Chaiiwala	Nottingham	A	0
 S20 CARE SERVICES LTD	London	A	0
 S3 Global Consultants Ltd	Harrow	A	0
+S4 Capital Services Limited	London	A	0
 S4 Care Ltd	Leicester	A	0
 S6 Care Ltd	Leicester	A	0
 SA & JO Care Limited	Colchester	A	0
@@ -26230,6 +26242,7 @@ SAFA ERP CONSULTING LTD	Milton Keynes	A	0
 Safari International Trade & Consultancy Ltd	Wembley	A	0
 Safe and Sound Care Ltd	London	A	0
 Safe At Home Care & Support	Grangemouth	A	0
+Safe Care Services Ltd	Enfield	A	0
 Safe Child Thailand	London	A	0
 Safe Cold Ltd	Harlow	A	0
 Safe construction (Midlands) ltd	Wednesbury	A	0
@@ -26243,7 +26256,6 @@ SAFETYNET CARE LIMITED	Oxford	A	0
 Safeway Construction (West Midlands Limited	Birmingham	A	0
 Safeway Contracting UK Limited	Wolverhampton	A	0
 SAFFRON (CANNINGTON) LTD	Bridgewater	A	0
-SAFFRON BLUES CAFE LIMITED T/A SAFFRON BLUES CAFE	Salisbury	A	0
 Saffron Brand Consultants Ltd	London	A	0
 Saffron Kashmiri Cuisine Ltd	Brighouse	A	0
 Saffron Walden Cricket Club	Saffron Walden	A	11
@@ -26255,7 +26267,6 @@ Saga D&B Trading and Contracting UK Ltd	England	A	0,2
 Saga Japanese Restaurant Ltd T/A Chisou	London	A	0
 Sagar Consultants (UK) Limited	Harrow	A	0
 Sagar Sweet Centre LTD	West Bromwich	A	0
-SAGE CARE HOMES (HAZELDENE) LIMITED	Blackburn	A	0
 SAGE CARE HOMES (JANSONDEAN) LIMITED	Beckenham	A	0
 SAGE CARE HOMES (WILLOWBANK) LIMITED	Burnley	A	0
 Sage Care Ltd	Boscombe	A	0
@@ -26264,7 +26275,6 @@ Sagehut Consulting Limited	Doncaster	A	0
 Sagwal Construction Ltd	Romford	A	0
 Saha Retail Ltd T/A Chinley Stores	High Peak	A	0
 Sahajanand Catering Limited	London	A	0
-Sahar Consulting PVT Ltd	Stoke-on-Trent	A	0
 Sahar Fried & Grill Chicken Ashton Ltd	Ashton Under Lyne	A	0
 Sahara Care Limited	Loughton	A	0
 SAHARA CLEANING SERVICES(MIDLANDS)LTD	Wolverhampton	A	0
@@ -26276,7 +26286,7 @@ Sahil Construction Ltd	Luton	A	0
 Sahil Food Consultancy Limited T/A Great Indian Kitchen	Altrincham	A	0
 SAHNI CARE HOMES LIMITED T/A OAKLANDS CARE HOME	Kingswinford	A	0
 Sahoo Consulting Ltd	Feltham	A	0
-Sai Accounting and Business Consultants Limited/ T/A PTOTAX PLUS ACCOUNTANTS	Ashford	A	0
+Sai Accounting and Business Consultants Limited	Ashford	A	0
 Sai AK Construction Limited	London	A	0
 Sai Baba Cars Ltd	St Ives	A	0
 SAI BABA'S CAR SEAT COVERS LIMITED	Stockport	A	0
@@ -26406,7 +26416,7 @@ SAN BUILDERS AND CONTRACTORS LTD	England	A	0
 San Damiano Corporation (London) Ltd	London	A	0
 SAN DAMIANO CORPORATION LTD T/A SD Care Agency	Guildford	A	0
 San IT Consultancy Ltd	Cambridge	A	0
-SAN JOSE CONSTRUCTION UK LTD.,	London	A	0
+SAN JOSE CONSTRUCTION UK LTD.,	Chester	A	0
 Sana Care Services Limited	Knaphill Woking	A	0
 SANA TRADERS LTD T/A Sana's Convenience Store & Mobiles	Greenock	A	0
 Sanatan Dharma Mandal and Hindu Community Centre	Cardiff	A	1,10
@@ -26434,7 +26444,6 @@ Sandhuz Construction Limited	Earley	A	0
 Sandon Road Baptist Church	Stafford	A	1
 Sandown Dental & Implant Clinic	Belfast	A	0
 Sands Capital Advisors - UK LTD	London	A	0,4
-Sands Caravan & Camping Ltd	Gairloch	A	0
 Sands Care Morecambe Ltd	Morecambe	A	0
 Sands City Limited T/A KOKUM	London	A	0
 SANDS CIVIL ENGINEERING CONSULTANCY LIMITED	London	A	0
@@ -26443,6 +26452,7 @@ Sandstone Care North West Limited	Warrington	A	0
 Sandton Capital Partners (Europe) Limited	London	A	0
 Sandwell Care Services Limited	Oldbury	A	0
 Sandwich Town Cricket Club	Sandwich	A	11
+SANDY ARTHUR COACH HIRE LIMITED	Limavady	A	0
 Sandy Cod Fry Limited	Sunderland	A	0
 SANDY DEE LITTLE STARS CHILDMINDING	Thamesmead	A	0
 Sandyford Cricket Club	Stoke-on-Trent	A	11
@@ -26487,7 +26497,6 @@ SAPRME Consultancy LTD	Reading	A	0
 SAQIB COURIER FORCE LTD	Slough	A	0
 Sara Consultants Limited	Epsom	A	0
 Sara Cusine Ltd t/a Sidhu's	Perth	A	0
-Saracen Care Services Ltd	Cheltenham	A	0
 Saracens Cafe Ltd	Nottingham	A	0
 Sarah Chapman Limited	London	A	0
 Sarajia Islamic Studies and Community Centre T/A Bathgate Mosque	Bathgate	A	1
@@ -26520,6 +26529,7 @@ SATHU LIMITED T/A CORNER SHOP	Bournemouth	A	0
 Sathyam management private Limited T/A The Cochin	Hemel Hempstead	A	0
 Satnam Convenience UK Limited	Ongar	A	0
 Satori Consulting International Ltd	London	A	0,4
+Satt Caterers Limited	Ilford	A	0
 Sauce Communications	London	A	0
 Saucer & Cup	London	A	0
 Saul Parker Consulting Limited t/a The Good Side	London	A	0
@@ -26576,6 +26586,7 @@ Scarborough Cricket Club	Scarborough	A	11
 Scartho Medical Centre	Grimsby	A	0
 SCB Creative Design Limited	Hersham	A	0
 Scene Cuisine ltd	Blaenau Ffestiniog	A	0
+Schiedel Chimney Systems Limited	Washington	A	0
 Schlumberger Cambridge Research Limited	Cambridge	A	0,4
 Schmitz Cargobull (U.K.) Limited	Manchester	A	0,4
 Schoen Clinic London Ltd	London	A	0
@@ -26639,7 +26650,6 @@ SDM CARE HOMES LTD	Leigh-On-Sea	A	0
 SDMC CONSULTANTS LIMITED	Milton Keynes	A	0
 SDR Care Services	Brighton	A	0
 SE20 Dry Cleaners Ltd	Croydon	A	0
-SEA BIRDS WOMBWELL LIMITED T/A SEA BIRDS FISH AND CHIPS	Barnsley	A	0
 Sea Containers Hotel Limited	London	A	0,4
 Sea Smile Care Ltd	Seaford	A	0
 SEA&SKY CATERING LTD	London	A	0
@@ -26756,7 +26766,6 @@ SETTLE CRICKET CLUB	Settle	A	11
 Seva Care (Respite and Residential Services) Limited	London	A	0
 Seva Education, Health & Care Ltd	London	A	0
 Sevaline Carehomes Limited t/a Heaton House Care Home	Bolton	A	0
-SEVCAN HEALTH TOURISM CONSULTANCY LTD	Liverpool	A	0
 Seven Capital Plc	London	A	0
 Seven Care Services Ltd	Nuneaton	A	0
 Seven Contractors Limited	Southampton	A	0
@@ -26887,7 +26896,6 @@ SHAS Consultancy & Translation Services	Manchester	A	0
 Shaw Cricket Club	Oldham	A	11
 Shawbirch Medical Centre	Telford	A	0
 Shawcross Care Ltd	Wigan	A	0
-Shaws Cars Ltd	Shefford	A	0
 SHC Construction Ltd	Hayes	A	0
 SHE Compliancy Limited	Romford	A	0
 Shearer Convenience Store	Portsmouth	A	0
@@ -27009,7 +27017,6 @@ SHREE SAI CONVENIENCE UK LTD T/A PREMIER	Tipton	A	0
 Shree Shree Radha Krishna Cultural Centre	Coventry	A	1,10
 Shree Sorathia Prajapati Community (Birmingham)	Birmingham	A	1,10
 SHREEJI CLEANING AND COOKING SERVICES LIMITED	Harrow	A	0
-Shreeji Consultancy Ltd	Stockport	A	0
 Shreeji Convenience Store	N13 4Sb	A	0
 SHREES FOOD LIMITED t/a Elaichi Indian Cuisine	Camberley	A	0
 Shrewsbury Roman Catholic Diocesan Trustees Registered	Prenton	A	1,10
@@ -27045,6 +27052,7 @@ Sielo Consulting Ltd	Cobham	A	0
 Siem Capital UK Limited	Sutton	A	0
 Siemens eMobility Charging Ltd	Hampshire	A	0,4
 SIERA CONSULTANCY LIMITED	Ilford	A	0
+Sierra CP Engineering Ltd	Worcester	A	0
 SIERRA LEONE HIGH COMMISSION	London	A	5
 Sierra Nevada Corporation Mission Systems UK Ltd	St Athan	A	0,4
 SIG Combibloc Ltd	Gateshead	A	0,4
@@ -27314,6 +27322,7 @@ Smart Cherry Mobiles Ltd	Nuneaton	A	0
 Smart Choice Autos Limited	Luton	A	0
 Smart Choice Healthcare Services Ltd	Leighton Buzzard	A	0
 Smart Choices	Huyton	A	0
+Smart Citizen Charitable Foundation	Birmingham	A	0,9
 Smart City Consultancy Ltd	Newport Pagnell	A	0
 SMART CITY MK CIC	Woburn Sands	A	0
 SMART CLEANING GROUP LIMITED	York	A	0
@@ -27700,7 +27709,6 @@ SPICE AND STONE CUISINE LTD T/A SPICE AND STONE	Devon	A	0
 Spice Canvas Ltd	Bristol	A	0
 SPICE CATERING (DARWEN) LTD TA Akash Indian Brasserie	Darwen	A	0
 Spice City Ltd	London	A	0
-Spice Colliery Ltd	Boldon Colliery	A	0
 Spice Cottage	Bathgate	A	0
 Spice Cube Restaurant Limited	Loughborough	A	0
 Spice Culture Ltd	Harrogate	A	0
@@ -27799,7 +27807,7 @@ Sran Whitfield Consulting Ltd.	Hampton Hill	A	0
 SRC CATERING LTD T/A Cafe 115	Fort William	A	0
 SRC TAKEAWAY LTD T/A COAL KITCHEN	Fort William	A	0
 SRC TRADING LIMITED t/a Costcutter	Brentford	A	0
-SRE Consultancy Ltd	Slough	A	0
+SRE Consultancy Ltd	Harrow	A	0
 Sree Matreya Limited T/a Eggfree Cake Box	Basingstoke	A	0
 Sreeranga IT Consultancy Ltd	Bristol	A	0
 Sri Ceylon Ltd	Sunderland	A	0
@@ -27832,7 +27840,6 @@ SS & KS CONSULTING LTD	Aylesbury	A	0
 SS and C Financial Services Limited	London	A	0,4
 SS BUILDING CONSTRUCTION LTD	Grays	A	0
 SS Camden Ltd	London	A	0
-SS Care Limited	Cannock	A	0
 SS Care Ltd T/A Kingsley Cottage	Hednesford	A	0
 SS Catering Group Ltd	Luton	A	0
 SS CATFORD LIMITED	London	A	0
@@ -27934,6 +27941,7 @@ St Erme Cricket Club	Truro	A	11
 St Ethelburga's Centre for Reconciliation and Peace	London	A	0
 St Francis and St Clare Catholic MAC	Wolverhampton	A	0
 St Francis Care Home	Glasgow	A	0
+St Francis Of Assisi Catholic Academy Trust	Hertfordshire	A	0
 St Gabriel the Archangel CMAT	Dudley	A	0
 ST GEORGE CAPITAL MANAGEMENT LIMITED	London	A	0
 St George's Crescent Surgery	Wrexham	A	0
@@ -27949,7 +27957,7 @@ St Helens Rugby Club Ltd	St Helens	A	11
 St Hugh's Church	Luton	A	1
 St Ignatius College	Enfield	A	0
 St Ives Lodge Care LTD	Chingford	A	0
-St James Church Clerkenwell	London	A	1
+St James Church Clerkenwell	London	A	1,10
 St James Court Hotel Ltd	London	A	0,4
 St James House Residential Care	Darwen	A	0
 St James Mar Thoma Church	New Eltham	A	1
@@ -28004,7 +28012,6 @@ St Michaels Church	London	A	0
 St Mungo Community Housing Association	London	A	0
 St Nicholas Hospice Care	Bury St Edmunds	A	0
 St Olave's and St Saviour's Schools Foundation CIO	Orpington	A	0
-St Oswalds Care Home	Warrington	A	0
 St Pancras Clinical Research Ltd	London	A	0
 St Patrick's Roman Catholic Church	London	A	0,1,9,10
 St Paul's C of E Primary School, Kingston Hill	Kingston Upon Thames	A	0
@@ -28089,7 +28096,6 @@ Standard Nursing Agency and Care Services Ltd.	London	A	0
 Standard Sweet Centre	Coventry	A	0
 STANFORD EDUCATION & CULTURAL ASSOCIATION	Stanford-Le-Hope	A	1
 STANFORD INDUSTRIAL CONCRETE FLOORING LIMITED	West Bromwich	A	0
-Stanley Capital Partners LLP	London	A	0
 Stanley Consultants, Inc	Suton	A	0,4
 Stanley Medical Centre	Liverpool	A	0
 Stanley Medical Centre	Perth	A	0
@@ -28191,7 +28197,6 @@ STERLING CATERING LIMITED	Kent	A	0
 Sterling Chance Solicitors	Hayes	A	0
 Sterling Corporate Finance Ltd	Newbury	A	0
 Sterling Currency Exchange Limited	Hemel Hempstead	A	0
-STERLING ESSENCE CARE LTD	Benfleet	A	0
 Sternlight Capital Partners LLP	London	A	0
 Steve Bulter Dental Ceramics Ltd	Peterborough	A	0
 Steve Elphick Associates Limited t/a SEA Consulting	Teddington	A	0
@@ -28253,7 +28258,6 @@ STONEHILL MEDICAL CENTRE	Bolton	A	0
 STONEHOUSE CONVENIENCE LTD	Stonehouse	A	0
 Stonehouse Property Care Ltd	Henley-on-Thames	A	0
 STONELEIGH CARE HOME LIMITED	Dudley	A	0
-Stoneleigh Residential Care Home	Weston super Mare	A	0
 Stones Constructions Ltd	Thornton Heath	A	0
 Stones Corporation Ltd	London	A	0
 Stoneway Church	Reading	A	0,1
@@ -28333,6 +28337,7 @@ Structural & Civil Consultants Ltd	Northallerton	A	0
 Structural and Civil Design	South croydon	A	0
 Sts Stylianos and Catherine Parish	Reading	A	10
 Stuart C Williams Racehorse Training and Management Limited	Newmarket	A	0
+Stuart Canvas Ltd	Warrington	A	0
 Stuarts Framework Construction Limited	Birmingham	A	0
 Stubby Lane Wines Limited T/A My Booze Corner	Wolverhampton	A	0
 STUBBY LEAS CARE HOME LTD	Lichfield	A	0
@@ -28506,7 +28511,7 @@ Support And Sustain Care Ltd	Wolverhampton	A	0
 SUPPORT CARE LTD	Uxbridge	A	0
 Support care recruitment	Belfast	A	0
 Support Haven Ltd Trading as Xen Care Services	Ipswich	A	0
-SUPPORT HEALTH CARE LTD	Manchester	A	0
+SUPPORT HEALTH CARE LTD	Bolton	A	0
 Support Horizons Community Interest Company	Wokingham	A	0
 SUPPORT WHEN IT MATTERS ENTERPRISE CIC	London	A	0
 Supported Steps CIC	Farnworth	A	0
@@ -28527,7 +28532,6 @@ Surbiton Hockey Club Enterprises	Long Ditton	A	11
 Surbiton New Life Baptist Church	Surbiton	A	0
 Sure Care (UK) Limited	Birmingham	A	0
 SureCare Central Cheshire	Nantwich	A	0
-Surefoot Communications Ltd	Burnham	A	0
 Suregro Technology Ltd T/A Conqr AI	London	A	0
 Surejogi GMS Limited t/a Courthouse Hotel	London	A	0
 Sureshbhai L Patel & Rupabahen Patel t/a Cottingley News	Leeds	A	0
@@ -28549,7 +28553,6 @@ Surrey Quality Care Services Limited.	Horley	A	0
 Survival International Charitable Trust	London	A	0,9
 SURYA'S INDIAN LOUNGE LIMITED TA TANVIS INDIAN CUISINE	Wakefield	A	0
 SUSHI CIRCLE LTD	London	A	0
-Sushi Haven Chikchak Noodles	Borehamwood	A	0
 Sushvin Consultancy Services Limited	Luton	A	0
 Sussex Community Dermatology Service Ltd	Hove	A	0
 Sussex Community NHS FoundationTrust	Brighton	A	0
@@ -28668,6 +28671,7 @@ Sygnia Consulting UK Limited	London	A	0,4
 Sykes Capital Ltd	Reading	A	0
 SYL CHELTENHAM LTD	Cheltenham	A	0
 SYL Link Ltd T/A Cookies and Cream	London	A	0
+SYLHET CINNAMON SPICE LTD	Sheffield	A	0
 SYLVIA GREY DRY CLEANERS LIMITED	London	A	0
 SYLVIANETTE CLEANING SERVICES LTD	Mildenhall	A	0
 Sylwia Care Limited	London	A	0
@@ -28722,7 +28726,6 @@ T&M Commerce Ltd	London	A	0
 T&N Star Ltd T/A T&N Convenience Store	Gateshead	A	0
 T&T Retailers Ltd T/A Roberts Convenience Store	Sidcup	A	0
 T&Y Fair Trade Coffee Ltd T/A Esquires Coffee	Walton-on-Thames	A	0
-T, C & J2 Ltd	Lisburn	A	0
 T-Art Culture Ltd	London	A	0
 T. A. COLBOURNE PROJECTS LIMITED	Poole	A	0
 T.H.G. & C.C. LIMITED	Broxbourne,	A	0
@@ -28789,7 +28792,6 @@ Tamak Cafe Ltd	Orpington	A	0
 Tamaki Control Ltd	Belfast	A	0
 Tamar Capital Management UK Limited	London	A	0
 Tamar Care (London) Limited	Harrow	A	0
-Tamar Care Services Southwest Ltd	Plymouth	A	0
 TAMARIND CARE LIMITED	Surrey	A	0
 TAMASHA CATERING LIMITED	Crawley	A	0
 Tame cleaning & Maintenance Limited	Birmingham	A	0
@@ -28866,6 +28868,7 @@ TaxOne Consulting Ltd	Edinburgh	A	0
 TAXVISE MANAGEMENT CONSULTANTS LTD	Huddersfield	A	0
 Tayem Care Services Ltd	Kirkcaldy	A	0
 Tayese Academy of Arts & Culture London CIC	Bromley	A	3
+Taylor and Taylor Care Ltd.	Banbury	A	0
 Taylor Care Norfolk Ltd	Fakenham	A	0
 Taylor Grace Ltd T/A Caremark (Worthing & Adur)	Worthing	A	0
 Taymount Clinic Ltd	Hitchin	A	0
@@ -28983,7 +28986,7 @@ Ternary Chinese Restaurant Ltd	Belfast	A	0
 Terra Computer Limited	Warwick	A	0
 Terra Cotta Warriors Elephant & Castle Ltd	London	A	0
 Terra Firma Capital Partners	London	A	0,4
-TERRAVERDE TRADING CO. LTD	Bedford	A	0
+TERRAVERDE TRADING CO. LTD	London	A	0
 TES ICES LTD t/a Aroma Ice Cream	West Bromwich	A	0
 Tescon Business & Process Consultancy Limited	London	A	0
 TESHO CONSTRUCTION LTD	Sutton	A	0
@@ -29064,9 +29067,9 @@ The Angel Church	London	A	1
 The Angel Church (CIO)	London	A	10
 The Angelou Centre	Newcastle upon Tyne	A	0
 The Anglo-American Charity Limited	London	A	0,9
-THE APOSTOLIC CHURCH (LAWNA) MANCHESTER	Manchester	A	1
 The Appliance Centre Ltd T/A Repair Force	Barking	A	0
 The Arabic Church in Manchester	Manchester	A	1
+The Ark Care Principles Ltd	Stockton-On-Tees	A	0
 The Arth Catering LTD T/a Indiawaale by the arth	Hatch End	A	0
 The Artist Collective Limited	Cheltenham	A	0,3
 THE ARTIST CREATION LTD	Birmingham	A	0,3
@@ -29155,7 +29158,7 @@ The Cake Dream Limited	Enfield	A	0
 THE CAKE RITUAL LTD	Newcastle Upon Tyne	A	0
 THE CAKEBOX NORTHAMPTON LIMITED	Northampton	A	0
 The Calcutta Club Limited TA Calcutta Club	Nottingham	A	0
-The CAM Academy Trust	Cambourne	A	0
+The CAM Academy Trust	Comberton	A	0
 The Cambridge Access Validating Agency	Cambridge	A	0
 The Cambridge Practice	Aldershot	A	0
 The Cambridge Satchel Company Limited	Cambridge	A	0,4
@@ -29169,6 +29172,7 @@ The Capital City Partnership Ltd	Edinburgh	A	0
 The Capital Markets Company (UK) Limited	London	A	0,4
 The Capital Partnership UK Ltd	London	A	0
 THE CAPTAIN TABLE BELFAST LTD./ THE CAPTAIN	Newtownabbey	A	0
+THE CAR DOCTOR (WOLVERHAMPTON) LTD	Willenhall	A	0
 The Car Sales Company Bury Ltd	Bury	A	0
 The Caramel Tart Company Ltd	London	A	0
 The Caravan Club Limited	East Grinstead	A	0
@@ -29241,7 +29245,7 @@ The Charing Medical Partnership	Charing	A	0
 The Charitable Emporium	Bournemouth	A	3
 The Charities Aid Foundation	West Malling	A	0
 The Charity Bank Limited	Tonbridge	A	0
-The charity of the congregation of the Ursulines of Jesus	Swansea	A	0,1,10
+The charity of the congregation of the Ursulines of Jesus	Swansea	B	0,1,10
 The Charity of the Sisters of Christ CIO	London	A	1,10
 The Charles Group Limited	London	A	0
 The Charlton Road Christian Church Trust	Birminham	A	1,9
@@ -29342,6 +29346,7 @@ The Coaches' Voice (UK) Ltd	Camden	A	0
 The Coalition for a Digital Economy (Coadec) Ltd t/a The Startup Coalition	London	A	0
 The Coastal Partnership	Wymondham	A	0
 The Cobden Centre	London	A	9
+The Cock Inn Mugginton Limited T/A The Cock Inn Mugginton	Ashbourne	A	0
 The Coconut Bunch Ltd T/A The Coconut Bunch	Ayr	A	0
 THE COCONUT COMPANY (UK) LTD	London	A	0
 The Coconut Tree Limited	Cheltenham	A	0
@@ -29416,6 +29421,7 @@ The Coombe House	Reading	A	0
 The Coopers Company and Coborn School	Upminster	A	0
 The Copper Mark Ltd	Cheltenham	A	0
 The Coppid Beech Hotel	Bracknell	A	0
+The Coral Pub Company Acquisition Limited	Attleborough	A	0
 THE CORIANDER (BASILDON) LIMITED	Essex	A	0
 THE CORNBREAD HOUSE LTD T/A AREPA & CO	Bournemouth	A	0
 The Corner Shop - Kingsthorpe Ltd	Kingsthorpe	A	0
@@ -29481,7 +29487,7 @@ The Crossways	Shepton Mallet	A	0
 The Crouch Hall Road Surgery	London	A	0
 The Crowd Models Ltd	London	A	3
 The Crown Estate	London	A	0
-The Crown Hotel (Wetheral) Limited	Carlisle	A	0
+The Crown Hotel (Wetheral) Limited	Carlisle	B	0
 The Crown Hotel Bawtry Ltd	Doncaster	A	0
 The Crown Venture Limited T/A Hasina Tandoori Restaurant	Essex	A	0
 The Cuan	Strangford	A	0
@@ -29492,7 +29498,6 @@ The Cumin Restaurant	Nottingham	A	0
 The Cure Parkinson's Trust	London	A	0
 The Curiosity Society	Wells	A	0
 The Curl Bar London	London	A	0
-The Currency Cloud Services Limited	London	A	0,4
 The Curry Kitchen	Aberdeen	A	0
 The Curry Lover	Bradford	A	0
 The Curve Consulting Services Limited	Sheffield	A	0
@@ -29516,7 +29521,7 @@ The Dental Wellness Centre	Leicester	A	0
 THE DESI CO. GROUP LTD T/As 9x9 DIGITAL	London	A	0
 The Design Collective Communications Ltd	London	A	0
 The Design Concept Ltd	Glasgow	A	0
-The Digital Accessibility Centre limited	Swansea	A	0
+The Digital Accessibility Centre limited	Llandarcy	A	0
 The Distinct Contract Company Ltd.	Harrow, Weald	A	0
 The Do Good Charity	Darlington	A	0
 THE DOMINION HOUSE CHURCH	Nottingham	A	1
@@ -29534,6 +29539,7 @@ The Dynamics Power Consultancy Ltd	Kent	A	0
 THE EAST INDIA COMPANY COLLECTIONS LIMITED	London	A	0
 The East India Devonshire Sports & Public Schools Club Limited	London	A	0
 The Ecology Co-operation Ltd	Lodsworth	A	0
+The Economic Competitiveness Project Limited	Axbridge	A	0
 The Egg Free Cake Box (Derby) Limited	Derby	A	0
 The Egg Free Cake Box (Nottingham) Limited	Nottingham	A	0
 The Egg Free Cake Box (Slough) Ltd	Slough	A	0
@@ -29559,13 +29565,13 @@ The European Marine Energy Centre Ltd	Stromness	A	0
 The Evangelical Church of Yahweh	London	A	1
 The Events Company.co.uk Ltd	Redditch	A	0
 THE FABRIKA CONSTRUCTION LTD	Chessington	A	0
-THE FALKIRK MUSLIM EDUCATIONAL AND CULTURAL COMMUNITY CENTRE	Falkirk	A	1
+THE FALKIRK MUSLIM EDUCATIONAL AND CULTURAL COMMUNITY CENTRE	Falkirk	A	1,10
 The Faraday Centre Limited	Redcar	A	0
 The Farjam Collection Limited	Knutsford	P	2
 The Farmhouse Coventry LTD	Coventry	A	0
 The Farnborough (War Memorial) Housing Society Limited T/A Knellwood Residential Care Home	Farnborough	A	0
 THE FAT CRAB OF CLAPHAM LIMITED	Northolt	A	0
-THE FATHER'S HOUSE CHURCH	Chessington	A	0,9
+THE FATHER'S HOUSE CHURCH	Chessington	A	0,9,10
 THE FER VIEW RESIDENTIAL CARE HOME	London	A	0
 The Ferns Care Home Limited	Shropshire	A	0
 The Ferryhill and Chilton Medical Practice	Co Durham	A	0
@@ -29640,7 +29646,7 @@ The Grove Medical Centre	London	A	0
 The Grove Medical Centre	Sherborne	A	0
 The Grove Medical Centre	Uplands	A	0
 The Gulf Research Centre Cambridge Limited	Cambridge	A	0
-THE HAIR DR - HAIR TRANSPLANT CLINICS LTD	Leeds	A	0
+The Gurkha Centre	Hayes	A	0
 The Hamptons Care Centre	Lytham St Annes	A	0
 THE HANBEET KOREAN PRESBYTERIAN CHURCH	Kingston Upon Thames	A	1
 The Handmaids of the Blessed Sacrament and of Charity	London	A	1,10
@@ -29664,7 +29670,6 @@ The Hills Children's Home Limited	Northampton	A	0
 THE HILLS CHURCH	Londonderry	A	1,9,10
 THE HO HO CHINESE RESTAURANT LTD	Ashton-Under-Lyne	A	0
 The Hole In The Wall Cambridge Limited	Cambridge	A	0
-THE HOLLANDS CARE HOMES LIMITED	Bolton	A	0
 The Holmes Care Group Scotland Limited	Upminster	A	0
 The Holy Cross School	New Malden	A	0
 The Holy Family Catholic School	Keighley	A	0
@@ -29703,7 +29708,7 @@ The Island Quarter Careers Limited	London	A	0
 The Islington Chinese Association	London	A	9
 The Italian Club Limited	Liverpool,	A	0
 The Javan Coker Foundation	London	A	9
-The Jerk Chicken Man Ltd	Hertford	A	0
+The Jerk chicken Man LTD	Hertford	A	0
 The Jewel In The Crown	Gwynedd	A	0
 The Jo Richardson Community School	Dagenham	A	0
 The John Innes Centre	Norwich	A	0,12
@@ -29826,14 +29831,12 @@ THE MID SUSSEX ISLAMIC CENTRE	Haywards Heath	A	1
 The Midnight Club Limited	London	A	0
 The Mill House Care Home	Worcester	A	0
 The Mission Mexican Grill Ltd T/A Mission Burrito and Silcox Coffee	Bath	A	0
-The Missionary Sisters of St Columban	London	A	1,9,10
 The Moreton Centre	St Leonards On Sea	A	0
 The Mosque & Islamic Centre of Brent	London	A	0,1,9,10
 The Mosque of the Custodian of the two Holy Mosques and Islamic Centre of Edinburgh Trust Ltd	Edinburgh	A	0
 The Mote Cricket Club	Maidstone	A	11
 The Mount Assemblies of God Church	Leeds	A	1
 The Mount Camphill Community Ltd.	Wadhurst	A	0,9
-The Mount Hotel Country Manor	Wolverhampton	A	0
 The Mounts Medical Center	Northampton	A	0
 The Movement for Non-Mobile Children (Whizz-Kidz)	London	A	0
 The MSK Clinic Physiotherapy	London	A	0
@@ -30039,6 +30042,7 @@ THE REDEEMED CHRISTIAN CHURCH OF GOD MANIFEST CHURCH	Salford	A	1,10
 The Redeemed Christian Church of God Open Heavens Fife	Kirkcaldy	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE CITY	London	A	1
 The Redeemed Christian Church of God Praise Embassy Basingstoke	Basingstoke	A	0
+THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE EMBASSY ETON WICK	Windsor	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE PALACE	Northampton	A	1
 The Redeemed Christian church of God REHOBOTH Christian centre Chorley	Chorley	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD RIVERS OF LOVE	London	A	1,10
@@ -30067,13 +30071,13 @@ The Redeemed Christian Church of God-Victory House	London	A	1
 The Redwoods Caring Foundation	Edinburgh	A	0,9
 The Religious Of Christian Instruction	Sherborne	A	1,10
 The Renaissance Club at Archerfield LLP	North Berwick	A	0,4
-The Representative Body of the Church in Wales	Cardiff	A	1,10
 The Representative Office of Shanghai Clearing House in London	London	A	0,4
 THE RESTORATION ROYAL MEGA CHURCH - HOUSE OF PRAYER LIVINGSTON	Bathgate	A	1
 THE RESTORATION ROYAL MEGA CHURCH - KING'S PALACE EDINBURGH	Edinburgh	A	1
 The Revel Collective PLC	Ashton Under Lyne	A	0
 The Rhallt Care LTD	Welshpool	A	0
 THE RIVER CAFE LIMITED	London	A	0
+The River Club Limited	Surrey	A	0
 THE ROCK - FINANCIAL MANAGEMENT CONSULTANTS LIMITED	London	A	0
 The Roman Catholic Diocese of Lancaster	Lancaster	A	1,10
 The Royal Baths Chinese Restaurant LTD	Harrogate	A	0
@@ -30132,6 +30136,7 @@ THE SPICE (COVENTRY) LTD	Coventry	A	0
 THE SPIRIT LIFE CHERUBIM AND SERAPHIM CHURCH (UK) LTD	Nottingham	A	9
 The Sporting Chance	Carmarthenshire	A	0
 The Sports Consultancy Ltd	London	A	0
+The Sports Council for Wales - trading as Sport Wales	Cardiff	A	0
 The Square Mile Coffee Roasters Ltd	London	A	0
 The St James's Club Limited	London	A	0
 The St Marylebone Church of England Bridge School	London	A	0
@@ -30143,7 +30148,6 @@ The Steel Construction Institute	Bracknell	A	0
 The Steppes Care Limited	Stroud	A	0
 THE STILL WATERS CHURCH	Wakefield	A	10
 The Storage Club Ltd	London	A	0
-The Story Collective	London	A	0
 THE STRATEGIC CENTRE LTD	London	A	0
 the Street Cafe (St Abans) Ltd	St Albans	A	0
 The Street Food Chef Limited	Sheffield	A	0
@@ -30161,6 +30165,7 @@ The Testing Consultancy Europe Limited	London	A	0,4
 The Thomas Coram Foundation for Children	London	A	0
 The Thornbury Clinic Ltd	Bristol	A	0
 The Townscape Consultancy	London	A	0
+The Traditional Congregation of the Most Holy Redeemer	Orkney	A	1
 The Travel Chapter Limited	Bideford	A	0
 The Travellers Club	London	A	0
 The Twilight Care Group Ltd	Leicester	A	0
@@ -30291,7 +30296,6 @@ Thotherapy Christian Fellowship Trust	London	A	1,10
 Thought Collective Ltd	Belfast	A	0
 Thought Consultancy Ltd	Newcastle upon Tyne	A	0
 Thoughtful Consultancy Limited	Hove	A	0
-Thoughtful Consultancy limited t/a Roundhay Digital	Hove	A	0
 Three Bridges Cricket Club	Crawley	A	11
 Three Cliffs Geomechanical Analysis Limited	Swansea	A	0
 Three Clover care ltd	Welwyn Garden City	A	0
@@ -30299,7 +30303,6 @@ THREE COUNTIES CARE SERVICES LTD	Birmingham	A	0
 THREE CROWNS (SERVICES) LLP	London	A	0,4
 Three Horseshoes country inn & Spa	Leek	A	0
 Three Oaks Care Home Limited	Welwyn	A	0
-Three Plus Consulting Ltd	London	A	0
 Three Shires Care Limited T/A Home Instead Hereford	Hereford	A	0
 THREE SISTERS CARE LTD	London	A	0
 THREE VALLEY CARE LTD T/a Valley View Residential Care Home	Plymouth	A	0
@@ -30338,7 +30341,6 @@ Tigg Coll Architects Ltd	London	A	0
 Tigh A Chomainn Camphill Ltd	Aberdeen	A	0,9
 Tikehau Capital Europe Limited	London	A	0,4,7
 TILA London Limited T/A COCOCHINE	London	A	0
-Tilbury Education & Cultural Association	Essex	A	0,1,9,10
 Tilt Consulting Limited	London	A	0
 Tilton & Thomas Care Ltd	Chichester	A	0
 Tim Consultancy Services Limited	Coventry	A	0
@@ -30475,6 +30477,7 @@ TORMA CAPITAL LLP	London	A	0
 Toro Capital Advisors Ltd	London	A	0
 TORQ COMMODITIES (UK) LTD	London	A	0,4
 Torquay Cricket Club	Torquay	A	11
+Torr Civils & Building Ltd	Isle of Raasay	A	0
 TORRENT CLOSURES UK LIMITED	London	A	0
 TORRIDON CONVENIENCE STORE	London	A	0
 Torwood Care Limited	Boston	A	0
@@ -30488,6 +30491,7 @@ Total Cards LTD	Newton Aycliffe Business Park	A	0
 Total Care and Compliance Services Ltd	Welwyn Garden City	A	0
 Total Care and Support	Simonstone	A	0
 TOTAL CARE NORFOLK LIMITED	Norfolk	A	0
+TOTAL CARE RESOURCES LTD	Peterborough	A	0
 Total Commodities Ltd	Stanmore	A	0
 Total Computer Networks Ltd	Kettering	A	0
 Total Conflict Management Limited t/a The TCM Group	London	A	0
@@ -30530,7 +30534,6 @@ TOWN AND COUNTY VALUERS SURVEYORS LTD	London	A	0
 Town Centre Apartments Ltd	Watford	A	0
 TOWN CENTRE NEWS T/A PREMIER KVK MINI MARKET	Crawley	A	0
 Town Field Care LTD	London	A	0
-Town Tea Cafe Ltd	Hayes	A	0
 Town Thorns Care Limited	Shrewsbury	A	0
 Townsend Church of England School	St Albans	A	0
 Townsend Jackson Ltd T/A The Care Worker Agency	Southport	A	0
@@ -30552,11 +30555,11 @@ Trade Adge Ltd t/a Hatter House Cafe	Bristol	A	0
 TRADE CONSULTING LTD	Great Missenden	A	0
 Tradeflow Consulting Ltd	Greenford	A	0
 Tradeforce Air Conditioning Limited	London	A	0
-Trades Union Congress	London	A	0
 TRADEST LTD T/A CARLTON COURT HOTEL	Eastbourne	A	0
 Trading Central International Limited	London	A	0
 Trafalgar Capital Management Limited	London	A	0
 Trafalgar Care Limited	Weymouth	A	0
+Trafford Leisure CIC	Manchester	A	0
 Trailblazer Social Care Ltd	Brighouse	A	0
 Trambells Learning Club Ltd	Ilford	A	0
 Trampoline N.H. C.I.C	London	A	0
@@ -30568,7 +30571,7 @@ Transforming Choice CIC	Liverpool	A	0
 Transforming Support (Coulsdon) Limited	London	A	0
 Transition Care Services Ltd	Enfield	A	0
 Transitional Care Ltd	Wimbledon	A	0
-Transitions care (West Midlands) limited	Wolverhampton	A	0
+Transitions care (West Midlands) limited	Rowley Regis	A	0
 Transtherm Cooling Industries Limited	Coventry	A	0
 TraQs Consulting Limited	Ascot	A	0
 TRAVEL 24 LIMITED T/A 24-7 CARS BEDFORD	Bedford	A	0
@@ -30591,6 +30594,7 @@ Treetops Play and Party Cafe Limited	Warrington	A	0
 Treforest Veterinary Clinic Ltd	Pontypridd	A	0
 Tregenna Castle Hotel Ltd	St Ives	A	0
 Trek Bicycle Corporation	Milton Keynes	A	0,4
+TREK COURIER LTD	Birmingham	A	0
 Tremco CPG UK Limited	Wigan	A	0
 Trendy Carpets and Flooring Ltd	Wednesbury	A	0
 Trent College Limited	Long Eaton	A	0
@@ -30637,6 +30641,7 @@ TRINITY FILMED ENTERTAINMENT LIMITED T/A TRINITY CINEASIA	London	A	0
 Trinity Grace Church Ramsbottom	Ramsbottom	A	1
 Trinity Medical Centre	Wakefield	A	0
 Trinity Presbyterian Church of Ghana	Lee Green	A	1
+Trinity Support & Care Services Limited	Armagh	A	0
 Trinity Trading and Consulting Limited	Huddersfield	A	0
 TRINITYX CARE SERVICES LTD	Erith	A	0
 Trio Care Agency Limited	London	A	0
@@ -30676,7 +30681,6 @@ Trueman Court Luxury Serviced Apartments	Liverpool	A	0
 Truespeed Communications Limited	Bath	A	0
 Truestone Construction Ltd	Croydon	A	0
 Truestone Glenapp Castle	Ballantrae	A	0
-TRUETEA LTD T/A CUPP HARROW	London	A	0
 Truevale Care Ltd	Portsmouth	A	0
 Truly Care Services Ltd	Mansfield	A	0
 Trump International Golf Club Scotland Limited	Aberdeenshire	A	0
@@ -30728,7 +30732,6 @@ Tulsi Convenience Store Ltd	Southampton	A	0
 Tun Abdul Razak Research Centre	Hertford	A	0,4
 Tunbridge Wells Cricket Club	Tunbridge Wells	A	11
 Tunbridge Wells Eye Centre	Royal Tunbridge Wells	A	0
-Tunstall Primary Care	Stoke on Trent	A	0
 Turbine Simulated Cell Technologies Limited	Cambridge	A	0,4
 Turbo Precision Components Limited	Huddersfield	A	0
 Turkuaz Catering Limited	London	A	0
@@ -30792,7 +30795,7 @@ Tynefield Care Ltd T/A Tynefield Court	Derby	A	0
 Tynemouth Cricket Club	North Shields	A	11
 Tyneside Vineyard (also known as Life Vineyard Church)	Wallsend	A	1
 TYPING'S COOL LTD	Kingston Upon Thames	A	0
-Tyre Centre Direct Ltd	Sutton Coldfield	A	0
+Tyre Centre Direct Ltd	Coventry	A	0
 TYRE CENTRE PLUS LTD	Ruislip	A	0
 Tyre Safety Centre (Co.Tyrone) Limited	Cookstown	A	0
 Tyringham Care Ltd	Milton Keynes	A	0
@@ -30973,7 +30976,6 @@ UNIEO CONSULTANTS LIMITED	London	A	0
 Unifi Communications Ltd	Twickenham	A	0
 UNIFIED CARE LTD	London	A	0
 Unified Home Care Limited	Cambridge	A	0
-Unified Home Care Limited	Waterbeach	A	0
 Uniform Communications Limited	Liverpool	A	0
 UNIFORM CONNECTION LIMITED	Blackburn	A	0
 Union Carz Limited	Cambridgeshire	A	0
@@ -31107,7 +31109,7 @@ Uptown Heron Restaurant Ltd T/A Cosmo Eastbourne	Eastbourne	A	0
 Upwards Care Solutions Limited	Manchester	A	0
 Upwell Health Centre	Wisbech	A	0
 Ur Choice Care Limited	Norwich	A	0
-Ur Hands Care Ltd	Luton	A	0
+Ur Hands Care Ltd	Luton	B	0
 ur star choice ltd	Manchester	A	0
 URAV CATERING LIMITED	Woking	A	0
 URAY LTD t/a Joyces Convenience Store	Burnley	A	0
@@ -31138,6 +31140,7 @@ Utopia Crafts Ltd	Exeter	A	0
 UX Connections Ltd	London	A	0
 UXBRIDGE CRICKET CLUB	Uxbridge	A	11
 UZBEK CORNER LTD	London	A	0
+V & L CORPORATION LTD	Melton Mowbray	A	0
 V & M CLAPHAM LTD	London	A	0
 V ACCOUNTANTS LIMITED T/A V ASSOCIATES CHARTERED ACCOUNTANTS	South Norwood	A	0
 V C K P LIMITED	Hurst Green	A	0
@@ -31242,7 +31245,6 @@ Veda Convenience Store	Llanelli	A	0
 Vedette Consulting Limited	Maidenhead	A	0
 VEE & L CONVENIENCE LTD	Leigh	A	0
 Veg Chennai Srilaitha Restaurant	London	A	0
-VEG CHENNAI SRILALITHA RESTAURANT	London	A	0
 Vega Controls Ltd	Maresfield	A	0
 Vegan Concept Limited	Leamington Spa	A	0
 Vegan Point Chelsea Ltd	London	A	0
@@ -31253,6 +31255,7 @@ Veld Capital Advisory LLP	London	A	0
 Vemco Consulting Ltd	Cambridge	A	0
 VEMS CRUNCH LTD	Liverpool	A	0
 Venkatesh Ankam T/A Church Street Dental Practice	Wigan	A	0
+Venn Care Ltd	Devon	A	0
 Vennegaard Capital Ltd	Bristol	A	0
 Venns Lane Care Home	Hereford	A	0
 Ventnor Cricket Club Ltd	Ventnor	A	11
@@ -31275,6 +31278,7 @@ Verina Daly Care Ltd	Droxford	A	0
 Veritas Consultancy (UK) Limited	Essex	A	0
 Veritas International Consultancy Ltd	London	A	0
 VERMA CARE LTD	Norwich	A	0
+Verner Trading Ltd c/o Kingdom of Sweets	Bury	A	0
 Vernon Carus Cricket Club	Preston	A	11
 VERONA HOME CARE SERVICE LIMITED	Rotherham	A	0
 Versatil Limited T/A Kings Dry Cleaners	Croydon	A	0
@@ -31319,6 +31323,7 @@ VICTORIA CARE ELITE LIMITED T/A THE VICTORIA GRAND	Worthing	A	0
 VICTORIA COLLEGE OF ARTS AND DESIGN LIMITED	London	A	0
 Victoria Cross Surgery	Swindon	A	0
 Victoria Curry House Ltd	London	A	0
+VICTORIA HOUSE (WALLASEY) LTD T/A VICTORIA HOUSE RESIDENTIAL CARE HOME	Merseyside	A	0
 Victoria Lodge Care Home Ltd	Worthing	A	0
 Victoria Medical Centre	Barnsley	A	0
 Victoria Medical Centre	Eastbourne	A	0
@@ -31402,7 +31407,7 @@ Vision Care at Home Ltd	Glassgow	A	0
 Vision Care Services (UK) Limited	Bradford	B	0
 Vision Consultancy Services Ltd	Cheam	A	0
 Vision Consulting Accountants Limited	Ilford	A	0
-VISION CORE SOLUTIONS LTD	London	A	0
+VISION CORE SOLUTIONS LTD	Slough	A	0
 Vision For Care Limited	Rochdale	A	0
 Vision Tech COnsults Ltd	Leicester	A	0
 Vision Zero Connect Limited	Farnsfield	A	0
@@ -31515,7 +31520,6 @@ W9 Carpets Ltd	London	A	0
 Wa Cafe and Patisserie Limited T/A Wa Cafe	London	A	0
 WA Communications Ltd	London	A	0
 WA CORPORATE AND EVENTS LTD T/A WILDABOUT FLOWERS STUDIO	London	A	0
-Waa Construction Ltd	Enfiled	A	0
 Waash Group Chesterfield Ltd t/a Hazeldene House Residential Home	Chesterfield	A	0
 WAASH GROUP LTD T/A The Beeches Care home	Castleford	A	0
 Wacker Chemicals Ltd	Bracknell	A	0
@@ -31936,7 +31940,6 @@ Whitchurch Medical Centre	Cardiff	A	0
 White & Case LLP	London	A	0,4,7
 White & Lloyd Consulting Engineers Ltd	Thames Ditton	A	0
 White Bear Corporate Services Limited	London	A	0
-WHITE CHILLI LTD TA INDIAN VILLA	Motherwell	A	0
 White Cliffs Medical Centre	Dover	A	0
 White Cloud Capital Advisors Limited	London	A	0
 White Coat Productions Ltd	London	A	0
@@ -32064,6 +32067,7 @@ Wimblington Convenience Store Ltd T/A Premier & Post Office	March	A	0
 Wimpole Aesthetic Centre	London	A	0
 Win & Win Convenience Store	Manchester	A	0
 Winchester College	Winchester	A	0,9
+Winchmore Care Services Ltd	London	A	0
 WIND ENGINEERING & CONSULTANCY LTD	London	A	0
 Windermere Control Systems Limited	Ascot	A	0
 WINDERMERE HEALTH CENTRE PHARMACY LIMITED	Nelson	A	0
@@ -32125,7 +32129,6 @@ Wise Home Care Limited	Derby	A	0
 WISE LIFE COUNSELING LTD	London	A	0
 Wise Masterbuilders Childcare Limited	Manchester	A	0
 WISEENERGY CONSULTANCY LIMITED	Leicester	A	0
-Wish Max Commodities Ltd	Harrow	A	0
 Wish Oriental Cooperation Ltd	London	A	0
 Wishaw Chiropractic Associates Ltd t/a Maple Clinics	Wishaw	A	0
 Wisteria Care Agency	Sutton Coldfield	A	0
@@ -32215,7 +32218,7 @@ Woodvale Construction Company Limited	Omagh	A	0
 Woodvale Cricket Club	Belfast	A	11
 Woodview Care Home	Lincoln	A	0
 Woodview Medical Centre	Northampton	A	0
-Woodway House Residential Care Home	Leicester	B	0
+Woodway House Residential Care Home	Leicester	A	0
 Woodway Medical Centre	Coventry	A	0
 WOODWORKS CONSTRUCTION LTD	Irvine	A	0
 Woolf Comedy Productions Limited	London	A	3
@@ -32347,7 +32350,6 @@ Yakub Chemists Ltd	Leicester	A	0
 YANGFAN CONSULTING MANAGEMENT LIMITED	Guildford	A	0
 YANGO TECH CONSULTING LTD	London	A	0
 Yanis Support and Care Provisions	Norwich	A	0
-Yaojiang Construction Engineering Ltd	London	A	0
 Yaqub & Co Chartered Accountants	Bristol	A	0
 Yara Capital Limited	London	A	0
 Yaram Arts CIC	London	A	3
@@ -32357,7 +32359,7 @@ Yarm Sports and physiotherapy clinic ltd	Ingleby Barwick	A	0
 Yarrowside Ltd t/a Bluebird Care (Wiltshire South)	Salisbury	A	0
 YASAR KHAN T/A LOWER AUDLEY MOT CENTRE	Blackburn	A	0
 YASEEN CONSULTANCY LTD	Bristol	A	0
-Yash Chand Limited	London	A	0
+Yash Chand Limited	Welling	A	0
 Yasir Aftab Chaudhry T/A Whitechurch Convenience Store	Cardiff	A	0
 Yasmin Cuisine Ltd	Girvan	A	0
 Yatton Dental and implant centre	Yatton	A	0
@@ -32578,7 +32580,6 @@ ZIKRA CATERERS LTD TA THE GRILL PLUG	Cambridge	A	0
 ZIM Connections Ltd	London	A	0
 Zinc Consult Limited	Leeds	A	0
 ZINE CONSULTANCY AND EDITORIAL SERVICES LTD	London	A	0
-ZINNIA CARE LIMITED	Hemel Hempstead	A	0
 Zion Baptist Church	Cambridge	A	1
 Zion Capital Limited	London	A	0
 Zion Care Ltd	Gerrards Cross	A	0
@@ -32591,7 +32592,6 @@ Zmax CM Limited	Chelmsford	A	0
 ZNB CONSTRUCTION LTD	Manchester	A	0
 ZNC Care Ltd	Hainault	A	0
 Zoe Aflame Christian Church	Wallasey	A	9
-ZOE CHRISTIAN CENTRE	London	A	9
 Zoe Communications Limited	London	A	0
 Zoho Corporation Limited (UK)	Milton Keynes	A	0
 Zona Creative Ltd. T/A SALT.TV	London	A	0

@@ -1,5 +1,6 @@
 003 Ltd	Hounslow	A	0
 007 Taxi Limited	Oxford	A	0
+0086 LIMITED	London	A	0
 0086 Ltd	London	A	0
 00Nation Limited	London	A	0,4
 01 Accounting Services Ltd	London	A	0
@@ -270,7 +271,7 @@
 24/7 Helping Hands Service	Leicester	A	0
 24/7 Hire & Property Maintenance Services Limited	Liverpool	A	0
 24/7 Medicine Limited T/ A 24-7 Pharmacy	Liverpool	A	0
-24/7 MY MART LIMITED	Wolverhampton	A	0
+24/7 MY MART LIMITED	Brierly Hill	A	0
 24/7 RETAIL LTD	Manchester	A	0
 24/7 Support UK Limited	Peterborough	A	0
 247 ALLIANCE LTD	Birmingham	A	0
@@ -332,6 +333,7 @@
 2INNOVATIVE LTD	Bucks	A	0
 2JCP Limited	Ripley	A	0
 2K CONSTRUCTION LTD	London	A	0
+2K Polymer Systems Ltd	Alfreton	A	0
 2M Automation Ltd	Oldham	A	0
 2M Health & Home Care Ltd	Smethwick	A	0
 2MS CONSTRUCTION LTD	Newmarket	A	0
@@ -361,6 +363,7 @@
 3 HA Limited	Colchester	A	0
 3 Heads Agency	Bedford	A	0
 3 Henrietta Street Limited	London	A	0
+3 K's Engineering Company Limited	Llanelli	A	0
 3 KAURS LIMITED	Coventry	A	0
 3 KILNS Pub	Leicester	A	0
 3 MATES LIMITED	Hounslow	A	0
@@ -427,6 +430,7 @@
 38 Degrees	London	A	0
 38 Entertainment Group Ltd	London	A	0
 38 Investments Limited	London	A	0
+38 Pottery Ltd	London	A	0
 381 MS Ltd	Slough	A	0
 3812 Gallery (UK) Ltd	London	A	0
 387 Veterinary Centre Limited	Great Wyrley	A	0
@@ -576,7 +580,6 @@
 4 Wall Entertainment UK Limited	Harlow	A	0
 4 Ways Healthcare Limited	Hemel Hempstead	A	0
 4-RAIL Services Limited	London	A	0
-4-Site Power & Fibre Networks Ltd	Gosport	A	0
 404 ENTERTAINMENT LIMITED	Cardiff	A	0
 408 Media Group Ltd	Sandbach	A	0
 41 Commercial Street Ltd T/A Xi'an BiangBiang Noodles	London	A	0
@@ -596,7 +599,6 @@
 44 ENERGY LTD	London	A	0,4
 444 Rentals Ltd	Manor Park	A	0
 44Pixels Limited	London	A	0
-45 Gleneagles Close , South Oxhey	Watford	A	0
 47 KITCHEN & CATERING LTD	Bury	A	0
 474 Management Limited T/a Duke Of Design	Greenford	A	0
 4986 MILES LTD T/A GOAT	Upminster	A	0
@@ -662,7 +664,6 @@
 5 E Ltd	London	A	0
 5 Health Northwest Ltd T/ A iPharmacy Princess Road	Manchester	A	0
 5 Hertford Street	London	A	0
-5 INDUSTRIAL LIMITED	Redditch	A	0
 5 Lights Training	Bradford	A	0
 5 M'S SCOTS LTD	Glasgow	A	0
 5 Rivers Transport Ltd	Willenhall	A	0
@@ -719,7 +720,6 @@
 5S STORE LTD	Hinckley	A	0
 5STARS TOTAL SOLUTIONS LTD	Brighton	A	0
 5th Avenue Clothing Ltd	Leicester	A	0
-5th Floor	Hounslow	A	0
 5th Studio Ltd.	London	A	0
 5Y Technology Limited	Chelmsford	A	0
 6 Bit Education Ltd	Birmingham	A	0
@@ -945,6 +945,7 @@ ANGELS 2015 LTD	Swansea	A	0
 Animation 2000 Ltd	Beaconsfield	A	0
 Anthony Day Associates Limited T/A ADA|06	Lutterworth	A	0
 Anything 4 Home Ltd	Stoke-on-Trent	A	0
+Anytime Care Leicester 2020	Leicester	A	0
 APACHE PIZZA (LISBURN) 786 LTD	Lisburn	A	0
 APM 51 LIMITED T/A PAMBER HEATH STORE	Hampshire	A	0
 Applus 3C Test	Towcester	A	0
@@ -983,6 +984,7 @@ Bargains 4 Less Ltd	Oldham	A	0
 Barhil 2021 Limited T/A CERU	London	A	0
 Bars and Bistros at No 18 Ltd	South Queensferry	A	0
 BAS 1 Embroidery & Printing Limited	Rainham	A	0
+BAS 1 Group Ltd	Rainham	A	0
 Bas 21 Limited T/A Esher Pizza	Esher	A	0
 Battersea Project Phase 3A Hotel Operational Company Limited	London	A	0
 BEIRUTIMES UK LIMITED 14408915	England	A	2
@@ -991,7 +993,6 @@ Belle Vue Speedway 2017 Limited	Manchester	A	11
 Bengal 91 Ltd T/A Bayleaf Indian Takeaway	Newport	A	0
 BESIKTAS 23 LTD	Tenterden	A	0
 Bespoke 4 Business Marketing Ltd	Poole	A	0
-Bespoke Hotels (ISIS) 2 Limited	Warrington	A	0
 Bespoke Inns 2020 Limited	Derby	A	0
 BEST 4X4 LTD	Grays	A	0
 Best Care 4 U Ltd	Stanmore	A	0
@@ -1042,6 +1043,7 @@ Brasserie 21 Ltd T/A Cafe Vie The Bistro	Ossett	A	0
 Bravo 110 limited	Wimbledon	A	0
 Bridge Road 1 Ltd t/a Bridge Road Pharmacy	Farnborough	A	0
 Bright Care 4U Ltd	Camberley	A	0
+Brightside 21 Limited T/A Unico	Newmarket	A	0
 Bristol 1 Domiciliary Specsavers Limited	Quedgeley	A	0
 BROADWAY MARKET (1936) LIMITED	London	A	0
 Bromley FC (95) Limited	Bromley	A	11
@@ -1099,7 +1101,6 @@ CARS 4 U TRADERS LTD	Manchester	A	0
 CARTER CHEMIST (2005) LIMITED	Northwood	A	0
 Castle Enterprise 2017 Ltd	Belfast	A	0
 Catch 22 Charity Limited	London	A	0
-Catering 786 Ltd	Slough	A	0
 CB Opportunities 2 Ltd	Stadhampton	A	0
 CC 36 Limited	Bury	A	0
 Celestial Church of Christ, Manchester Parish 1	Rusholme	A	10
@@ -1154,7 +1155,6 @@ Connect 4 Energy Limited	London	A	0
 Connect 44 Ltd	Bracknell	A	0,4
 Connections 24hrs Ltd	Norwich,	A	0
 CONSTRUCTION 5 LTD.	Leicester	A	0
-CONSTRUCTIONS 4 ALL LTD	Bradford	A	0
 Contact 4 Support Services Limited	Harrow	A	0
 Control 2K Limited	Bridgend	A	0
 Convenience 365 Limited	Coatbridge	A	0
@@ -1162,15 +1162,17 @@ Conveyancing Quotes 4U Limited	Romford	A	0
 Corners 65 UK Limited	Merstham	A	0
 Cornerstone Care 212	Holywood	A	0
 Cottam & Brookes Engineering Co (1985) Limited	Caerphilly	A	0
+Country Court Care Homes 10 Limited	Peterborough	A	0
 Country Court Care Homes 10 Limited	Werrington	A	0
 Country Court Care Homes 11 OpCo Limited	Peterborough	A	0
 Country Court Care Homes 13 OpCo Limited	Peterborough	A	0
-COUNTRY COURT CARE HOMES 14 LIMITED	Peterborough	A	0
+Country Court Care Homes 14 Limited	Peterborough	A	0
 Country Court Care Homes 15 OpCo Limited	Peterborough	A	0
 Country Court Care Homes 2 Ltd	Werrington	A	0
 Country Court Care Homes 3 OpCo Limited	Werrington	A	0
 Country Court Care Homes 5 Limited	Peterborough	A	0
 COUNTRY COURT CARE HOMES 6 LIMITED	Werrington	A	0
+Country Court Care Homes 6Limited	Peterborough	A	0
 Country Court Care Homes 7 Opco Limited	Werrington	A	0
 County Cars (2003) Limited	Tipton	A	0
 Crossco (1467) Limited T/A Crowne Plaza Newcastle - Stephenson Quarter by IHG	Newcastle Upon Tyne	A	0
@@ -1448,6 +1450,7 @@ Intelligent Solutions 24 Limited	London	A	0
 ISHFAQ ARIF W. SHOPS TOOLS TR UK LTD 14678705	England	A	0,2
 ISKENDER EST. 1867 LIMITED	London	A	0,2
 Islam's Crawey 1 Ltd T/A Roosters Zone	Crawley	A	0
+ISOSCELES DM 123 LIMITED	London	A	0,4
 ISPSL 2031 LIMITED	London	A	0
 It's Not 1999Ltd T/A Locket	Harrow	A	0
 iThink 365 Ltd	Leeds	A	0
@@ -1642,7 +1645,7 @@ MSM 90 LIMITED	High Wycombe	A	0
 MUHAMMAD ASIF AUTO SPARE PARTS UK LTD (14476760)	England	P	2
 Mulato 8 Limited	London	A	0
 Mumbai 27 Ltd	Belfast	A	0
-MUSARUBRA UK SUBSIDIARY 3 LTD	Slough	A	0,4
+MUSARUBRA UK SUBSIDIARY 3 LTD	London	A	0,4
 Mustafa 247 Shop	West Midlands	A	0
 Mutley Barbers 1 Limited	Plymouth	A	0
 MY 3 CHICKENS LIMITED	Watford	A	0
@@ -1689,6 +1692,7 @@ Ocean Pearl 29 Ltd	Worksop	A	0
 OCEAN'S 11 LTD	Leigh	A	0
 Office 21 Ltd	West Wickham	A	0
 Oldham Athletic (2004) Association Football Club Limited	Oldham	A	0,11
+Oldham Rugby League Football Club 1876 Limited	Lees	A	11
 Oldham Rugby League Football Club 1876 Limited	Oldham	A	11
 OMAP & CO LTD T/A WALL 2 WALL	Kidderminster	A	0
 ONE 10 GRAPHICS LTD	Tipton	A	0
@@ -1758,7 +1762,6 @@ PREMIER 1066 LTD	Eastbourne	A	0
 PREMIUM 4S LTD	Haslemere	A	0
 Prestige Care 247 Ltd t/a Gleberry Support	Leicestershire	A	0
 Pretty 1098 Limited T/A Stewton House Nursing Home	Louth	A	0
-Pretty 1098 Ltd	Louth	A	0
 Pretty 333 Ltd	Market Harborough	A	0
 PRICE 4 LESS LTD	Barking	A	0
 Primary Care 24	Liverpool	A	0

@@ -79,7 +79,6 @@ A&B Building & Maintenance Ltd	London	A	0
 A&E BROTHERS LTD	Edinburgh	A	0
 A&H Best Ltd	St Helens	A	0
 A&H BRIGHTSMILE LTD	Warrington	A	0
-A&J Big Tops Ltd	Peterborough	A	0
 A&K BROTHERS AUTOMOTIVE LTD	Kent	A	0
 A&Q Birchills Halal Meat Ltd TA Birchills Halal Meat	Walsall	A	0
 A&R BUILDING SERVICES LTD	North Wembley	A	0
@@ -230,6 +229,7 @@ ADDISON BRADLEY & CO. LIMITED	London	A	0
 Adem's Hair & Beauty Ltd	Belgravia	A	0
 Adilias Station Road Bakery Ltd	Cambridge	A	0
 ADM Care Homes Limited T/A The Beeches	Rushden	A	0
+Admin By Request EMEA Ltd	Woking	A	0
 Adnan Barbers (Sole Trader)	West Midlands	A	0
 Adnan Raza T/A Danny's Barbershop	Maidenhead	A	0
 Adorn Beauty And Care Ltd T/A Adorn Beauty	Grays	A	0
@@ -387,6 +387,7 @@ Albert Bartlett & Sons (Airdrie) Limited	Airdrie	A	0
 Albion Cosmetics (UK Branch)	London	A	0
 ALBION FOOTBALL CLUB (BURTON-ON-TRENT) LIMITED (THE)	Burton On Trent	A	0,11
 Alby's Bakery Ltd	London	A	0
+ALCHEMY BRANDS LTD T/A BARNIES FOODS	Norfolk	A	0
 Alconbury & Brampton Surgeries	Huntingdon	A	0
 ALDGATE ELECTRICAL & BUILDING MAINTENANCE LTD	London	A	0
 Aldo's Dessert Bar	Shotts	A	0
@@ -448,6 +449,7 @@ Allurehairandbeauty Limited T/A Allure Hair and Beauty	Hounslow	A	0
 Allwaste (Berkshire) Ltd	Slough	A	0
 Ally's Balti House Limited	Coventry	A	0
 Alma Care Homes Broome Limited	Betchworth	A	0
+ALOFT BY MARRIOTT MANCHESTER CITY CENTRE	Manchester	A	0
 Alpha 2 Bravo Aircraft Delivery Limited	West Halton	A	0
 Alpha Bank London Ltd	London	A	0,4
 ALPHA BEAT SHOPFRONTS SHUTTERS LTD.	Birmingham	A	0
@@ -511,7 +513,7 @@ Amit Valla Trading As Ethical Bean Company	London	A	0
 AMK COOPERATE LIMITED(Trading as Tamil Squre Reastaurant &Bar)	Sutton,	A	0
 AMMAR & BROTHERS LTD	Slough	A	0
 AMMERAAL BELTECH LIMITED	Hertford	A	0
-AMN Business Solutions Limited T/a TaxAssist Accountants	Hounslow	A	0
+AMN Business Solutions Limited T/a TaxAssist Accountants	Uxbridge	A	0
 AMORA BLINDS LIMITED	Bradford	A	0
 Amoria Bond Limited	Manchester	A	0
 Amorist Bistro Bar Ltd	Dunfermline	A	0
@@ -755,6 +757,7 @@ Atlantic Star Battersea Limited T/A Tashas Cafe	London	A	0
 ATLANTIC UK INSURANCE AND REINSURANCE BROKERS LTD	London	A	0,4
 Atlantis Building Supplies Ltd	Reading	A	0
 Atlantis Medicare (Bridgeness) Limited	Bo'ness	A	0
+Atlas Building Consultants Limited	London	A	0
 Atlas Copco Bolting Solutions (Tentec Ltd)	Wolverhampton	A	0,4
 ATS BRISTOL LIMITED T/A GARAM MASALA	Bristol	A	0
 AU BULLIONâ??S LTD	Oldham	A	0
@@ -997,7 +1000,7 @@ B4 AIRCONDITION SERVICES LTD	Slough	A	0
 B7 CATERING LTD	Birmingham	A	0
 BA And Sons Limited	Bolton	A	0
 BA EDUCATIONAL CONSULTANCY LTD	London	A	0
-BA Express Limited	Stone	A	0
+BA Express Limited	Longfield	A	0
 BA KITCHEN COMPONENTS LTD	Cookstown	A	0
 BA MEDI PHARMA LTD	Edgware	A	0
 BA MOBILE FLEET SERVICES LTD	Solihull	A	0
@@ -1208,7 +1211,7 @@ Bahawal Sher INT. Trading Co Ltd	Glasgow	A	0
 Bahee Ltd	Bromley	A	0
 BAHIA 1 LTD	Slough	A	0
 BAHOB LTD	Manchester	A	0
-BAHOO LIMITED	Wigan	A	0
+BAHOO LIMITED	Sale	A	0
 Bahria Consulting LTD	Nottingham	A	0
 BAHUBALI RESTAURANTS LTD	London	A	0
 BAIFUMEI GROUP LTD	Stockport	A	0
@@ -1262,10 +1265,10 @@ BAKER & BELLFIELD LIMITED	Telford	A	0
 BAKER & HASSAN LIMITED	London	A	0
 Baker & McKenzie LLP	London	A	0,4
 Baker Botts (UK) LLP	London	A	0,4
-BAKER BOYS LIMITED	West Bromwich	A	0
 Baker Britt Ltd	Chislehurst	A	0
 Baker Consultants Ltd	Matlock	A	0
 Baker Crafts Ltd	London	A	0
+BAKER GOODCHILD DIRECT MARKETING LIMITED	Birmingham	A	0
 Baker Hicks Limited	Warwickshire	A	0,4
 Baker Hughes Energy Technology UK Limited	Bristol	A	0,4,7
 Baker McVeigh and Clements Ltd	Newmarket	A	0
@@ -1381,6 +1384,7 @@ Ballinamallard United Football Club	Ballinamallard	A	11
 Ballindean Retail Limited	Dundee	A	0
 BALLINER POLO LTD	Stroud,	A	0
 Ballinger & Co Ltd	London	A	0
+Balloch Premier Limited	Glasgow	A	0
 Ballochmyle Medical Group	Mauchline	A	0
 Ballodair Equestrian UK Ltd	Bishops Itchigton	A	0
 Balloo Inns Limited	Comber	A	0
@@ -1472,6 +1476,7 @@ Bamboo Natural Therapy Ltd	London	A	0
 Bamboo Rose Ltd	Belfast	A	0,4
 Bambooh Education Ltd	Charlbury	A	0
 bambooh Hook Norton Ltd	Hook Norton	A	0
+Bamburgh House Ltd	Colchester	A	0
 Bamford Bus Company Limited Trading as Wrightbus	Ballymena	A	0
 Bamford Care Homes Limited	Plymouth	A	0
 Bamford Collection Limited	Moreton-In-Marsh	A	0,4
@@ -1519,7 +1524,6 @@ Bandai Namco Holdings UK Limited	Surrey	A	0,4
 Bandai UK Limited	Richmond	A	4
 Bandana Takeaway & Catering Ltd T/A Bandana Takeaway & Catering	Welling	A	0
 Bandarband Limited	Hertford	A	0
-BANDBOX LAUNDRY LIMITED	Manchester	A	0
 BANDGI TECHNOLOGIES PVT LTD	Maidenhead	A	0
 Bandhan Technologies Limited	London	A	0,4
 Bandicoot Ltd	Burnley	A	0
@@ -1629,11 +1633,10 @@ Banks Hotel Limited	Ilford	A	0
 Banks O Dee physiotherapy T/A SPEAR physiotherapy	Aberdeen	A	0
 BANKSIDE FINANCIAL SOLUTIONS CONSULTING LIMITED ta Bankside FSC	London	A	0
 BANKSIDE NEWS LTD T/A Premier	Gainsborough	A	0
-BANKTECH SOFTWARE SERVICES LIMITED	Cambridge	A	0
+BANKTECH SOFTWARE SERVICES LIMITED	London	A	0
 BANKYâ??S KITCHEN LIMITED	Sheffield	A	0
 Banner & Associates Ltd	Harrow	A	0
 Bannerdale Osteopaths Ltd	Sheffield	A	0
-Banning Dental Group Ltd	London	A	0
 Banning Dental Group Ltd	Slough	A	0
 banns pharmacy ltd.	St Dennis	A	0
 BANO MERCHANDISING LTD	Middlesex	A	0
@@ -1756,6 +1759,7 @@ Barefoot OXford Ltd	Oxford	A	0
 BARENBRUG U.K. LIMITED	Bury St Edmunds	A	0
 Baresquare LTD	London	A	0
 BARFI HOUSE LTD	Coventry	A	0
+BARFIA ONLINE LTD	Wolverhampton	A	0
 Barfoot Farms Ltd	Bognor Regis	A	11
 BARGAIN AUTO SPARES LIMITED	Glasgow	A	0
 Bargain Beer	Blackpool	A	0
@@ -1786,6 +1790,7 @@ Bargain World Discount Store Clone Ltd	Clone	A	0
 Bargains 4 Less Ltd	Oldham	A	0
 Barge East	London	A	0
 Bargoed Service Station Limited T/A Bargoed Service Station	Bargoed	A	0
+Barhale Design Services Limited	Manchester	A	0
 Barhale Limited	Walsall	A	0
 Barham Global Limited	Watford	A	0
 BARHAM STORES LIMITED	Weymouth	A	0
@@ -1925,6 +1930,7 @@ BARRINGTON STORES LIMITED	Barrington	A	0
 BARRON FURNITURE LTD	Cleckheaton	A	0
 Barron Kirk Quality Care ltd	Hastings	A	0
 Barron McCann Limited	Derby	A	0
+Barrow Bluebirds Limited	Barrow-in-Furness	A	0
 barrow cricket club	Barrow In Furness	A	11
 Barrow Eats Limited	Barrow-in-Furness	A	0
 BARROW LOCAL LIMITED	Barrow-In-Furness	A	0
@@ -1984,6 +1990,7 @@ Barwell Motorsport Limited	Great Bookham	A	0
 Barworks Ltd	London	A	0
 BAS (School) Ltd	Battle	A	0,5
 BAS 1 Embroidery & Printing Limited	Rainham	A	0
+BAS 1 Group Ltd	Rainham	A	0
 Bas 21 Limited T/A Esher Pizza	Esher	A	0
 BASA Services	St. Helen's	A	0
 Basafa Limited	London	A	0
@@ -2011,6 +2018,7 @@ BaseKit Platform Ltd.	Bristol	A	0
 BASELINE AIRCONDITIONING UK LTD	Redhill	A	0
 BASELINE INTEGRATED SERVICES LIMITED	Gloucester	A	0
 Basemap Limited	Guildford	A	0
+Basement Force	Isleworth	A	0
 Baserri Ltd	Leamington Spa	A	0
 BASF Metals ltd	London	A	0,4
 BASF Plc	Stockport	A	0,4,7
@@ -2041,7 +2049,6 @@ Basingstoke College of Technology	Basingstoke	A	0
 BASINGSTOKE FOODS LTD t/a Honey And Ghee	Hampshire	A	0
 Basingstoke Visionplus Limited T/A Specsavers Opticians	Basingstoke	A	0
 BASIR COLLECTION LTD	London	A	0
-BASIS CAPITAL MARKETS UK LIMITED	London	A	0
 Basis Cloud Solutions Ltd	Leicester	A	0
 Basis Ltd	London	A	0
 Basis Research Limited	London	A	0
@@ -2534,6 +2541,7 @@ Beat Bazaar Projects	Manchester	A	3
 BEATA'S CAFE LTD	Cheltenham	A	0
 BEATCHAIN LIMITED	Wadhurst	A	0
 Beathamm Limited	London	A	0
+Beatport, LLC	London	A	0,4
 Beatrice Care Limited	Bolton	A	0
 Beatrice Tate School	London	A	0
 Beatrix Limited	Pembroke Dock	A	0
@@ -2568,7 +2576,7 @@ Beautiful Tracking Limited	London	A	0,4
 Beautiful Voice Limited	Oxford	A	0
 BEAUTIFUL WORLD TRAINING ACADEMY LTD	Hounslow	A	0
 BEAUTIZONE LTD	Wolverhampton	A	0
-Beautology Laser & IPL Services Ltd	St. Neots	A	0
+Beautology Laser & IPL Services Ltd	Bedford	A	0
 Beautology UK Ltd	Bristol	A	0
 Beauty and Focus(UK) Ltd	London	A	0
 Beauty and Nailbar	Portslade	A	0
@@ -2708,6 +2716,7 @@ Bedz Online Limited	Dewsbury	A	0
 BEE CC LTD	London	A	0
 BEE COMPARED LTD	London	A	0
 Bee Land Ltd	London	A	0
+BEE LIGHTING LTD	Redditch,	A	0
 BEE MANCHESTER LIMITED	Reddish, Stockport	A	0
 Bee Mindful Limited	London	A	0
 BEE QUALITY SERVICES UK LIMITED	Leicester	A	0
@@ -2810,6 +2819,7 @@ BEGUM CATERERS LIMITED	Gloucester	A	0
 BEGUM INDIAN TAKEAWAY LTD T/A Llanberis Tandoori	Llanberis	A	0
 Begum Jaan Ltd T/A Al Amin Exotic Food	Brighton	A	0
 BEGUMMI LIMITED	London	A	0
+Behaviour Consulting Limited	Oxfordshire	A	0
 Behaviour Interactive UK Limited	Middlesbrough	A	0,4
 BEHAVIOURAL INSIGHTS LTD	London	A	0
 Behavioural Referrals Ltd	Upton	A	0
@@ -2899,7 +2909,6 @@ Belgusto Limited	Southport	A	0
 BELHATI CONSULTING SERVICES LIMITED	Milton Keynes	A	0
 Belhaven Hill School Trust	Dunbar	A	9
 Belhus Cricket Club	Grays	A	11
-BELIEVE & SONS LTD	Wolverhampton	A	0
 BELIEVE AND ACHIEVE SUPPORT LTD	Crumpstall	A	0
 Believe Direct Limited	London	A	0,4
 BELIEVERS LOVEWORLD LIMITED	Rainham	A	0
@@ -3082,7 +3091,6 @@ Benda Bili Ltd T/A Sezane	London	A	0
 Bendigedig Farms Limited	Carlisle	A	0
 Bending Spoons Operations S.P.A.(UK Branch)	London	A	0,4
 Benedetti Architects Limited	London	A	0
-Benedetto Accounts & Tax LTD.	Southend on Sea	A	0
 Benedex LTD	Bristol	A	0
 Benedictine Monks	Rostrevor	A	1
 Benefit Cosmetics Limited	Chelmsford	A	0,4
@@ -3201,7 +3209,6 @@ Bentley Motors Limited	Crewe	A	0,4
 Bentley Road Veterinary Practice Ltd.	Doncaster	A	0
 Bentley Rowe Ltd	Daventry	A	0
 Bentley Systems (UK) Ltd	London	A	0,4
-BENTLEY'S SEAFOOD RESTAURANTS LIMITED	London	A	0
 Bentleys Restaurants Limited	Ipswich	A	0
 Bento Express UK Ltd	Edinburgh	A	0
 Bento House Limited	Bristol	A	0
@@ -3329,7 +3336,6 @@ Bertelsmann Global Business Services Limited	Colchester	A	0
 Bertha UK Ltd	London	A	0
 BERTON GROUP UK LIMITED	London	A	0
 Bertrandt UK Limited	Brentwood	A	0
-BERWICK ASSOCIATES LIMITED	London	A	0
 Berwick Care Homes Limited	Berwick Upon Tweed	A	0
 Berwick Food Ltd	Berwick-upon-Tweed	A	0
 Berwick House Ventures Ltd	Shrewsbury	A	0
@@ -3369,12 +3375,10 @@ Bespoke Healthcare Ltd	Preston	A	0
 BESPOKE HOME PRODUCTS LIMITED	South Ruislip	A	0
 Bespoke Home Services Limited	Isleworth	A	0
 Bespoke Hotels (Cotswolds) Ltd	Newport	A	0
-Bespoke Hotels (ISIS) 2 Limited	Warrington	A	0
 Bespoke Inns 2020 Limited	Derby	A	0
 Bespoke J Limited	Kingston Upon Thames	A	0
 BESPOKE JOINERY MANUFACTURES LTD	Bradford	A	0
 Bespoke Kitchens Solutions Limited	London	A	0
-BESPOKE LOG CABIN COMPANY LTD	Witnesham	A	0
 BESPOKE MARQUEE LDN LIMITED	London	A	0
 BESPOKE PROFESSIONALS LIMITED	London	A	0
 Bespoke Specialist Care	Coppull,	A	0
@@ -3439,7 +3443,6 @@ BEST GROUP OF COMPANIES LTD	Barking	A	0
 Best Halal Meat	London	A	0
 BEST HOMES BUILDER LTD	Birmingham	A	0
 Best in Care Ltd T/A Clarity Homecare Bradford	Leeds	A	0
-BEST IN CITY LTD	London	A	0
 BEST IN SCOTLAND LIMITED	Edinburgh	A	0
 BEST KINGSLAND BUTCHERS LTD	London	A	0
 BEST LEARNING SUPPORT LIMITED	Hayes	A	0
@@ -3492,7 +3495,6 @@ Best Twenty Ltd	Edinburgh	A	0
 Best UK Supplies Ltd T/A Go Local Extra	Manchester	A	0
 Best Value Home-Wear Limited	Brentwood	A	0
 Best Vapes 2020 Ltd	Salford	A	0
-Best View Windows Ltd	Manchester	A	0
 BEST WAY LONDON LTD	London	A	0
 Best Wines London Ltd	Walton-On-Thames	A	0
 Best4business Accountants & Company Limited	London	A	0
@@ -3585,6 +3587,7 @@ Betna Agencies LTD	Nottingham	A	0
 BeTo Solutions Ltd	Romford	A	0
 Beto`s UK Ltd	Bournemouth	A	0
 Betongpark Limited	London	A	0
+Better Aim Limited T/A City Pharmacy	London	A	0
 Better Bargain	Newcastle Upon Tyne	A	0
 Better Care Services Ltd	Cannock	A	0
 Better Collective UK Services Ltd	London	A	0
@@ -3656,6 +3659,7 @@ Bexley Cricket Club	Bexley	A	11
 Bexley Eyes Ltd t/a Boots	Bexleyheath	A	0
 Bexley Grammar School	Welling	A	0
 Bexley Independent Living Services Ltd	Bexley	A	0
+Bexley Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 BEXLEY MANOR NURSERY SCHOOL LIMITED	Bexley	A	0
 BEXLEY MEDICAL GROUP	Bexleyheath	A	0
 BEXLEY NEWS LTD	Kent	A	0
@@ -3726,6 +3730,7 @@ BG AIDA IMPORT EXPORT LIMITED	Hoddesdon	A	0
 BG Automotive Ltd	Swindon	A	0
 BG Betterspoons Ltd	Haverfordwest	A	0
 BG COMPANIES LTD T/A COCO KITCHENS	London	A	0
+BG Design and Build Limited	London	A	0
 BG Infotech Ltd	London	A	0
 BG KALIKA LTD	Ilkeston	A	0
 BG Leisure Ltd	Alnwick	A	0
@@ -3795,6 +3800,7 @@ BHANDARI BROTHERS LTD	Grantham	A	0
 BHANSA LTD T/A 8848 Restaurant	Aberdeen	A	0
 BHARADIA AUTOS (UK) LTD	Croydon	A	0
 BHARAKSMI LTD T/A ABS LOCAL	Southampton	A	0
+Bharat Digital Limited	London	A	0
 Bharat Hindu Samaj	Peterborough	A	1,10
 Bharat Mahal Limited	London	A	0
 Bharat Re Global Ltd	London	A	0
@@ -3828,6 +3834,7 @@ Bhavins Food Limited	Luton	A	0
 BHAVISH LTD T/A ONE STOP SHOP	Coseley	A	0
 Bhavnit Limited	Rainham	A	0
 BHC Ltd	Carnwath	A	0
+BHDP Ltd	London	A	0
 BHESANIA TRADING CO LIMITED	Birmingham	A	0
 Bhetuwal & Co Ltd T/A Everest Abercorn	Stanmore	A	0
 BHH Resorts Limited	Rutland	A	0
@@ -3899,6 +3906,7 @@ Bic UK Ltd	London	A	0,4
 Bica Italian Ltd T/A Cresci Pizzeria	York	A	0
 Bicester Health Centre	Bicester	A	0
 Bicester Motion Management Services Limited	Bicester	A	0
+Bicester Motion Management Services Newco Limited	Bicester	A	0
 Bicester Pizza Limited	Bicester	A	0
 Bicester Specsavers Hearcare Limited	Bicester	A	0
 Bicester Veterinary Centre Ltd	Bicester	A	0
@@ -3915,6 +3923,7 @@ Bidayatan Ltd T/A Manjaros	London	A	0
 Biddenden Vineyards Ltd	Ashford	A	0
 Bidder Street Motors	London	A	0
 Biddestone Cricket Club	Chippenham	A	11
+Biddick Breaking and Pre Training Ltd	Yeovil	A	0
 Bidding Limited	Wakefield	A	0
 Biddlestone Health Group	Newcastle upon Tyne	A	0
 Biddulph Doctors	Stoke-on-Trent	A	0
@@ -3965,7 +3974,6 @@ BIG FISH TAKEAWAY LTD	Swadlincote	A	0
 Big Gains No Pains Ltd	Borehamwood	A	0
 BIG GOLD JEWELLERY LIMITED	Hull	A	0
 BIG GREEN LIGHT LTD	London	A	0
-BIG HEALTHCARE LIMITED	Stoke-On-Trent	A	0
 Big Hearts Community Trust	Edinburgh	A	0
 Big Hearts Recruitment Ltd	Andover	A	0
 Big Huge Money Ltd	London	A	3
@@ -4045,7 +4053,6 @@ Bikur Cholim Ltd	London	A	0
 Bilal Foods London Ltd	London	A	0
 Bilal Hassan T/A Legalex Solicitors	Ilford	A	0
 Bilal Superstore Cheadle Ltd	Stockport	A	0
-BILASH RESTAURANT & TAKEAWAY LIMITED	Lichfield	A	0
 BILASH SPICE	Burton upon Trent	A	0
 BILBERRY TECHNOLOGIES LTD T/A ADCLEAR	London	A	0
 BILBOROUGH CONVENIENCE STORE LIMITED	Nottinghamshire	A	0
@@ -4100,7 +4107,6 @@ Billy Nelson Boxing Limited	Airdrie	A	11
 BILLY'S FISH BAR (P P) LTD	Leicester	A	0
 BILLY'S J LTD	Rotherham	A	0
 BILLYS GOLDEN FISH & CHIPS LTD	Jarrow	A	0
-BILSTON BALTI (WM) LTD (Trading as Bilston Balti)	Wolverhampton	A	0
 Bilston Drinks Stop	Wolverhampton	A	0
 Bilston Motors Ltd	Birmingham	A	0
 BILTON FOOD & WINE LTD T/A Londis	Perivale	A	0
@@ -4260,7 +4266,6 @@ Birchester Care Limited	Peterbrough	A	0
 Birchfield Dental Practice	Birmingham	A	0
 Birchfield Engineering Limited	Dudley	A	0
 BIRCHFIELD FAMILY BUTCHERS LIMITED	Birmingham	A	0
-BIRCHFIELD HOTEL LTD	Catford	A	0
 Birchfield Residential Care Home Limited	Blackburn	A	0
 Birchfield School	Wolverhampton	A	0
 Birchgrove Management Services Limited	Hook Heath	A	0
@@ -4270,6 +4275,7 @@ Birchlands (Haxby) Limited	Haxby	A	0
 BIRCHLEY SUPPLIES LTD	Coventry	A	0
 Birchtree care Limited	London	A	0
 Birchtree Sullivan Limited	London	A	0
+Birchwood & Co Case Management Ltd	Sheffield	A	0
 BIRCHWOOD CHILDRENS SERVICES LIMITED	Warrington	A	0
 Birchwood Dental Practice	Warrington	A	0
 Birchwood High School	Bishops Stortford	A	0
@@ -4343,7 +4349,7 @@ Birmingham High Performance Turbomachinery Limited	Birmingham	A	0
 Birmingham Hippodrome Theatre Trust	Birmingham	A	3
 BIRMINGHAM HOUSING C.I.C	Birmingham	A	0
 Birmingham Industrial Therapy Association Limited	Birmingham	A	0
-Birmingham Jami Masjid & Islamic Centre	Birmingham	A	1
+Birmingham Jami Masjid & Islamic Centre	Birmingham	A	0,1,10
 Birmingham Jewish Community Care	Birmingham	A	0
 Birmingham Joinery Ltd	Birmingham	A	0
 Birmingham Karma Ling	Birmingham	A	10
@@ -4352,6 +4358,7 @@ BIRMINGHAM MOSQUE TRUST LTD	Birmingham	A	1
 Birmingham Museums Trust	Birmingham	A	0
 BIRMINGHAM MUSLIM FOUNDATION LTD	Birmingham	A	0
 Birmingham Newman University	Birmingham	A	0
+Birmingham Open Media Community Interest Company	Birmingham	A	0
 Birmingham Opera Company	Birmingham	A	3
 Birmingham Panthers Ltd	Aldridge	A	11
 Birmingham Pentecostal Fellowship	Birmingham	A	1
@@ -4458,6 +4465,7 @@ Bissell and Partners Ltd	London	A	0
 Bistre Nursing Home,	Buckley	A	0
 Bistro 24 Ltd	London	A	0
 BISTRO ENTERPRISE LTD T/A Bombay Bistro	Baldock	A	0
+BISTRO EXE LIMITED T/A ANTALYA BY KASAIE	Exeter	A	0
 BISTRO PARIS LTD	Aberdeen	A	0
 BISTRO SACRE LTD	London	A	0
 Bistro1	London	A	0
@@ -4490,7 +4498,6 @@ Bitwise Ltd	Dunfermline	A	0
 BITZER UK LTD	Milton Keynes	A	0
 BiVictriX Limited	Alderley Edge	A	0
 BIVORA LTD	Manchester	A	0
-Bixely Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 BIXLEY PHARMA LIMITED	Ipswich	A	0
 BIXTECH LIMITED	Northampton	A	0
 BIYYA LTD	Manchester	A	0
@@ -4504,6 +4511,7 @@ BIZ Engineering Limited	Ensfield	A	0
 Biz-Effective UK Limited	London	A	0
 Biz2mobile Ltd	Reading	A	0
 Bizagi Limited	Chalfont St Peter	A	0,4
+Bizcap Limited	London	A	0
 BizClik Media Ltd	Norwich	A	0
 BIZDGE LIMITED	St. Albans	A	0
 BIZGROW HOLDINGS LTD	Essex	A	0
@@ -4637,7 +4645,6 @@ BLACK SEA CONTRACTING LIMITED	Hayes	A	0
 BLACK SMITH SECURITY LIMITED	London	A	0
 Black Stone Construction, Trading & Consultancy Ltd	Croydon	A	0
 Black Sun Limited	London	A	0
-Black Sun Ltd	London	A	0
 Black Swan Capital	London	A	0
 Black Swan Data Limited	London	A	0
 Black Swan Group Ltd	East Grinstead	A	0
@@ -4967,7 +4974,6 @@ BloomReach UK Ltd	London	A	0,4
 BLOOMS HEALTHCARE LIMITED	Manchester	A	0
 Blooms Nurseries Limited	Diss	A	0
 Bloomsbury Football Foundation	London	A	0
-Bloomsbury Glass Ltd	West Bromwich	A	0
 BLOOMSBURY INSTITUTE LIMITED	London	A	0
 Bloomsbury Publishing Plc	London	A	0
 BLOOMSBURY REALTY MANAGEMENT LTD	Wembley	A	0
@@ -4980,7 +4986,6 @@ Blossom Cap LLP	London	A	0
 Blossom Care Group Limited	Burton-On-Trent	A	0
 BLOSSOM CHILDREN'S HOMES LIMITED	London	A	0
 BLOSSOM CONSULTANCY LIMITED	Bromley	A	0
-Blossom Educare Ltd	Hull	A	0
 Blossom Educational Limited	Northwood	A	0
 BLOSSOM ENTERPRISES LTD T/A NISA LOCAL	Christchurch	A	0
 Blossom Forth Multi Concept Limited	Dartford	A	0
@@ -5080,7 +5085,6 @@ Blue Heart Clinics	Dunstable	A	0
 BLUE HERON CATERING LIMITED T/A BANGALORE EXPRESS	London	A	0
 Blue Heron Research Partners (UK) Limited	London	A	0,4
 BLUE HOMES CARE LIMITED	Ilford	A	0
-Blue Horizon Asset Management Limited	London	A	0
 BLUE HORSE CONSTRUCTION LTD	Slough	A	0
 Blue Horse Group Ltd	Peterborough	A	0
 BLUE HORSE RETAIL LIMITED	Inkberrow	A	0
@@ -5105,7 +5109,6 @@ BLUE LINE FOODS LTD	Plymouth	A	0
 Blue Lion Haulage Limited	Iver	A	0
 Blue Lotus Healthcare Ltd	Milton Keynes	A	0
 Blue Mar Limited	Tamworth	A	0
-Blue Marble Research Limited	Wells	A	0
 Blue Marine Foundation	London	A	0
 Blue Marine Travel Ltd	Bishop's Stortford	A	0
 Blue Marlin Brand Design Limited	Frome	A	0,4
@@ -5188,7 +5191,7 @@ Blue Whale Spa Ltd	Nottingham	A	0
 BLUE WHALE SUPERMARKET LIMITED	Manchester	A	0
 BLUE WIRE CAPITAL LTD	London	A	0
 Blue Wire Capital VC LLP	London	A	0
-Blue Yonder Technology Solutions (UK) Limited	Bracknell	A	0,4
+Blue Yonder Technology Solutions (UK) Limited	London	A	0,4
 Blue Yonder Technology Solutions UK Limited	Bracknell	A	0,4
 Blue Zoo Productions Ltd	London	A	0
 Blueangle UK Limited	London	A	0
@@ -5225,7 +5228,6 @@ Bluebird Care, Wandsworth, Clapham & Streatham	London	A	0
 Bluebird IT Solutions Limited	High Wycombe	A	0,4
 BLUEBIRD LONDON LIMITED	London	A	0
 BLUEBIRD SOLUTIONS LTD	London	A	0
-BLUEBOARD CARE SERVICES LTD	Dagenham	A	0
 Bluebolt Limited	London	A	0,3
 Bluebox Collective Limited	London	A	0
 BlueBox Worldwide Ltd.	Tunbridge Wells	A	0
@@ -5290,7 +5292,6 @@ BlueShift Online Limited	London	A	0
 BlueSkeye AI LTD	Nottingham	A	0
 Bluesky International Ltd	Ashby de la Zouch	A	0
 BlueSky Relocation Limited	Slough	A	0
-Bluesmart Ltd	Hertfordshire	A	0
 Bluesmith Information Systems Ltd	Leeds	A	0
 BLUESTAAR LIMITED TA Bargain Beers	Bristol	A	0
 Bluestar Group Limited	London	A	0
@@ -5343,6 +5344,7 @@ Blutech Uki Ltd	London	A	0
 BluTest Laboratories Ltd	Glasgow	A	0
 BluWin Limited	Huddersfield	A	0
 BLUX CONSULTANCY LIMITED	London	A	0
+Blynk Maintenance Limited	London	A	0
 Blyth Collinson Interiors Ltd	London	A	0
 Blyth Hall Management Services Limited	Atherstone	A	0
 Blyth Valley Disabled Forum Limited	Blyth	A	0
@@ -5369,7 +5371,7 @@ BMA FOODS LIMITED T/A BAKERS + BARISTAS	Castleford	A	0
 BMA GROCERY LIMITED	London	A	0
 BMA MARKETING LIMITED	London	A	0
 BMA Stores Limited	Townhill	A	0
-BMAS Accountants Ltd	Slough	A	0
+BMAS Accountants Ltd	London	A	0
 BMAT EDUCATION	Harlow	A	0
 BMB Clothing Ltd	Leeds	A	0
 BMB Drylining Ltd	London	A	0
@@ -5492,7 +5494,6 @@ Bobst UK & Ireland Ltd	Redditch	A	0
 BOC Aviation (UK) Limited	London	A	0,4
 BOC Limited	Woking	A	0,4,7
 Boca Bar Group Ltd T/A The Tipsy Cow	Poulton Le Fylde	A	0
-Boca Restaurants Ltd	Poulton Le Fylde	A	0
 BOCAN INTERNATIONAL LTD	London	A	0
 Boccard UK Limited	Sale	A	0,4
 BOCCONCINO RESTAURANT LTD	London	A	0
@@ -5509,7 +5510,6 @@ BODILIGHT BEAUTY CLINIC LTD	Milton Keynes	A	0
 Bodinger Capital Ltd	London	P	2
 Boditrax Technologies Ltd	Nottingham	A	0
 Bodmin Autos Ltd	Coventry	A	0
-Bodmin Specsavers Hearcare Limited	Bodmin	A	0
 Bodmin Specsavers Limited	Bodmin	A	0
 Bodmin Specsavers Ltd T/A Specsavers Opticians	Bodmin	A	0
 BODRIGGY PHARMACY LTD	Cornwall	A	0
@@ -5576,7 +5576,6 @@ Bold Investment Limited	London	A	0
 Bold Rose Accountants	Slough	A	0
 Bold Rose Limited	Slough	A	0
 BOLD SECURITY GROUP (UK) LTD	Grays	A	0
-BOLD SECURITY SOLUTIONS LTD	Glasgow	A	0
 Bolden Group Limited	Liverpool	A	0
 Bolder Academy Trust	Isleworth	A	0
 Bolder TV Limited t/a Bolder Creative	Littlehampton	A	0
@@ -5606,6 +5605,7 @@ BOLLU SUBS LTD	Walton	A	0
 Bollywood Junction Ltd	Milton Keynes	A	0
 BOLLYWOOD LIMITED	London	A	0,3
 Bolongaro & Trevor Co	London	A	0
+Bolt & Nut Manufacturing Limited	Birmingham	A	0,4
 Bolt & Nut Manufacturing Ltd	Coseley	A	0
 BOLT APPLIANCES	London	A	0
 Bolt Burdon Kemp LLP	London	A	0
@@ -5645,7 +5645,6 @@ Boltzbit Limited	London	A	0
 Boluda Towage UK Ltd	Liverpool	A	0,4
 BOLZE & MOOGY UK LIMITED	London	A	0,2
 Bombardier Services (UK) Limited	Biggin Hill Airport	A	0,4
-Bombay & Co Ltd	Cheltenham	A	0
 BOMBAY BICYCLE BATTERSEA LTD	London	A	0
 BOMBAY BISTRO RESTAURENT LTD	Leicestershire	A	0
 Bombay Brothers Ltd	Reading	A	0
@@ -5663,7 +5662,6 @@ Bombay Kilburn Ltd	London	A	0
 Bombay lounge Lydgate Ltd	Todmorden	A	0
 Bombay Mix Express Limited	Cardiff	A	0
 Bombay Palace Coventry Limited	Coventry	A	0
-Bombay Palace Restaurants (Northants) Ltd	Northampton	A	0
 BOMBAY PANAORAMA LTD T/A TEXAS STEAKHOUSE	Alresford	A	0
 BOMBAY SPICE BRORA LIMITED T/A Sid's Spice	Brora	A	0
 BOMBAY SPICE RESTAURANT LIMITED	Woodville	A	0
@@ -5676,7 +5674,6 @@ Bombay to London Limited	Manchester	A	0
 Bombay to Mumbai Limited T/A Bombay to Mumbai	Stockport	A	0
 Bombay Wala Ltd	Slough	A	0
 Bombaylicious Limited	Coulsdon	A	0
-BOMBAYWALLA LTD T/A BOMBAYWALLA INDIAN STREET KITCHEN	Glasgow	A	0
 Bombora Wave Power Europe Ltd.	Pembroke Dock	A	4
 Bomford Turner Ltd	Evesham	A	0
 Bompas & Parr Studio Ltd	London	A	0
@@ -5991,6 +5988,7 @@ BOULANGERIE PIERRE ALIX LTD	London	A	0
 Boulder Consultants Ltd	Henley-on-Thames	A	0
 Boulder Creek International plc	London	A	0
 Boulebar UK LTD	London	A	0
+Boulevard Construction Limited	Woodford Green	A	0
 Boult Audio Limited	London	A	0
 Boult Wade Tennant LLP	London	A	0,4
 Boultham Park Medical Practice	Lincoln	A	0
@@ -6103,7 +6101,6 @@ Box'd Shipping Ltd	Caterham	A	0
 Box.com (UK) Limited	London	A	0,4
 BOX2PACK LTD	Borehamwood	A	0
 BOXARR LIMITED	Bristol	A	0
-Boxberg Capital Limited	London	A	0
 Boxcat Studio	Maidstone	A	0
 Boxcentric Ltd	London	A	0
 Boxer Design and Manufacturing Limited	Wilsmlow	A	0
@@ -6401,6 +6398,7 @@ Brandpie Limited	London	A	0
 Brands at Work Ltd	London	A	0
 Brands bargain Ltd	Bradford	A	0
 BRANDS BY JANAN (CHEETHAM HILL) LIMITED	Manchester	A	0
+BRANDS BY JANAN (CHEETHAM HILL) LIMITED T/A JANAN	Manchester	A	0
 BRANDS BY JANAN (MANCHESTER) LIMITED	Manchester	A	0
 Brands DirectLimited	Colchester	A	4
 BRANDS EXPRESS UK LIMITED	London	A	0
@@ -6489,7 +6487,6 @@ BREAD SPREAD LIMITED	Southall	A	0
 Breadstall Pizza Ltd	London	A	0
 Breadwinners Foundation	London	A	0
 Bready Cricket Club	Londonderry	A	11
-Break Barriers (Nottingham) Ltd	Nottingham	A	0
 BREAK POINT LTD	London	A	0
 Breakaway And Restraint Specialists Limited	Cardiff	A	0
 BREAKFORTH EVANGELICAL CHURCH AND MINISTRY	Greater Manchester	A	1,9,10
@@ -6631,6 +6628,7 @@ BRICK QUICK LIMITED	Hayes	A	0
 Brick Square Ltd	Ilford	A	0
 Brickability Group plc	Bridgend	A	0
 Brickendon Consulting Limited	London	A	0
+Bricket Wood Care Limited	Bricketwood	A	0
 BRICKET WOOD CARE LTD	Hertfordshire	A	0
 BRICKFAST BUILDERS LIMITED	Manchester	A	0
 Brickfield Store Ltd	Stonehaven	A	0
@@ -6697,7 +6695,6 @@ Bridge Street Pharmacy	Loughborough	A	0
 Bridge Street Surgery	Downham Market	A	0
 BRIDGE SUPER STORE LIMITED T/A Bridge Street Premier	Maidenhead	A	0
 Bridge to Care Housing Limited	Sheffield	A	0
-Bridge UK, Limited	London	A	0,4
 Bridge Valley Limited t/a Bridge Coffee Roasters	Cardiff	A	0
 Bridge-it Housing UK Team LTD	Bradford	A	0
 Bridge-Logix UK Ltd (trading address)	Elstree	A	0
@@ -6706,7 +6703,6 @@ Bridgeall Ltd	Glasgow	A	0
 BRIDGEBIO UK LIMITED	London	A	0,4
 BRIDGECARE SOLUTIONS LTD	Stevenage	A	0
 Bridgedale House (Fulwood)	Sheffield	A	0
-Bridgedale PCN	Preston	A	0
 Bridgefellows Consultancy Limited	London	A	0
 Bridgehaven Services UK Ltd	London	A	0
 BridgeHead Software Limited	Leatherhead	A	0
@@ -6842,9 +6838,11 @@ Brighter Beginnings (HW) Ltd	London	A	0
 Brighter Day Care at Home Ltd	Salisbury	A	0
 Brighter Days Care at Home Ltd	Durrington	A	0
 Brighter Future Services Limited	Dagenham	A	0
+Brighter Futures Homes Limited / Monica House	Whetstone	A	0
 Brighter Green Engineering	High Wycombe	A	0,4
 Brighter Hope Fishing (Shetland) Ltd	Lerwick	A	0
 BRIGHTER HORIZON HOMES LIMITED	Coulsdon	A	0
+Brighter Horizons Residential Care LTD	Luton	A	0
 Brighter Living Care Limited	Earley	A	0
 Brighter Pathways NW LTD	Ellesmere Port	A	0
 Brighter Star Services Ltd	Southall, England,	A	3
@@ -6885,6 +6883,7 @@ Brighton Specsavers Hearcare Limited	Brighton	A	0
 Brighton Visionplus Limited TA Specsavers Brighton Limited	Brighton	A	0
 Brighton YMCA	Brighton	A	0,9
 Brightr Ltd	Northampton	A	0
+Brightside 21 Limited T/A Unico	Newmarket	A	0
 Brightside Care Solutions Ltd	Nottingham	A	0
 BRIGHTSIDE RETAIL LTD	Chellaston	A	0
 Brightside Travel Limited	East Calder,	A	0
@@ -6920,7 +6919,6 @@ BRILLAR LIMITED	Manchester	A	0
 BRILLIANCE OF CHESTER LIMITED	Chester	A	0
 Brilliance Real Estate UK LTD	Berwick Upon Tweed	A	0
 Brilliance Solicitor Ltd	Hatfield	A	0
-Brilliant Contracts Birmingham Ltd	Wolverhampton	A	0
 Brilliant Culinary Group Ltd	Southall	A	0
 Brilliant Food & Wine Ltd	Dunstable	A	0
 BRILLIANT IN EXCELLENCE (UK) LIMITED	Silverstone	A	0,4
@@ -6978,7 +6976,7 @@ Bristal Investments Limited	Maidenhead	A	0
 Bristol 1 Domiciliary Specsavers Limited	Quedgeley	A	0
 Bristol Airport Limited	Bristol	A	0
 Bristol Batteries Ltd	Bristol	A	0
-Bristol Bawarchi Limited t/a King of Biryani	Bristol	A	0
+Bristol Bawarchi Limited t/a King of Biryani	Cardiff	A	0
 Bristol Bay Capital	Staines	A	0
 Bristol Best Halal Butcher Ltd	Bristol	A	0
 Bristol Cafe Ltd	Bristol	A	0
@@ -7054,7 +7052,6 @@ BRITANNIA AUTO GROUP LTD	Slough	A	0
 Britannia Bud Company Limited	London	A	0
 Britannia Business Consulting Limited	London	A	0
 Britannia Cloud Ltd	London	A	0
-BRITANNIA DESIGN AND PRINTING LIMITED	Birmingham	A	0
 Britannia Education Trust	London	A	0
 Britannia Fast Food Liverpool	Liverpool	A	0
 Britannia Financial Group Limited	London	A	0,4
@@ -7141,6 +7138,7 @@ British Interactive Media Association	London	A	0
 British International Investment plc	London	A	0,4,7
 British Judo	Walsall	A	11
 British Library	London	A	0,9
+British Mountaineering Council	Manchester	A	0
 British Olympic Association	London	A	0
 British Olympic Foundation	London	A	9
 British Pipeline Agency Limited	Hemel Hempstead	A	0
@@ -7223,7 +7221,6 @@ BROADFIELD STORES LIMITED	Crawley	A	0
 Broadfields Primary School	Edgware	A	0
 Broadgate Chiropractic Clinic	Leeds	A	0
 Broadheath Day Nursery	Worcester	A	0
-Broadlands Hall Ltd	Nr Haverhill	A	0
 Broadlands Residential Care Home Ltd t/a Broadlands Care Home	Nottingham	A	0
 Broadleaf Partnership Trust	Birmingham	A	0
 Broadleys Veterinary Hospital	Stirling	A	0
@@ -7335,7 +7332,6 @@ Bronte Film and Television Limited	London	A	0
 BRONTE HEALTHCARE LIMITED T/A SURECARE SKIPTON & BINGLEY	Shipley	A	0
 BRONTE RESIDENTIAL CARE HOME	Exeter	A	0
 Brontide Consulting	Chelmsford, Essex	A	0
-Bronx Properties- Gloucester	Gloucester	A	0
 Bronze NI Limited	Keady	A	0
 BRONZE TOWER (DBI) LIMITED	Kingston upon Thames	A	0
 Bronzemarch Trading Limited T/A Hare and Tortoise	London	A	0
@@ -7374,7 +7370,6 @@ Brookfield Residential Home	Gosport	A	0
 BROOKFIELD UK EMPLOYEE CO LIMITED	London	A	0
 Brookfields PNH Ltd	Derby	A	0
 BROOKHAVEN CARE LIMITED	Caterham	A	0
-Brookhouse Contracts Limited	South Ruislip	A	0
 BROOKLAND CONSULTANCY LTD	Croydon	A	0
 BROOKLAND FINANCIAL LIMITED	London	A	0
 Brookland Operations Limited T/A Brooklands Hotel	Surrey	A	0
@@ -7640,6 +7635,7 @@ BSA PROPERTIES & INVESTMENT LIMITED	Hounslow	A	0
 BSA Tube Runner Ltd	Southampton	A	0
 BSB AUTOMOTIVE LIMITED	Dartford	A	0
 BSB Construction Ltd	London	A	0
+BSB HAULAGE LTD	Southall	A	0
 BSBI Consulting Limited	Rickmansworth	A	0
 BSBL UK Limited	London	A	0,4
 BSC Byres Road Ltd T/A Black Sheep Coffee	Glasgow	A	0
@@ -7766,6 +7762,7 @@ BUCKINGHAM HOME CARE LTD T/A BUCKINGHAM HOME CARE	Buckingham	A	0
 BUCKINGHAM HOTELS GROUP LIMITED	High Wycombe	A	0
 Buckingham Legal Associates	High Wycombe	A	0
 Buckingham News	Buckinghamshire	A	0
+Buckingham Parish Church	Buckingham	A	0
 BUCKINGHAM STORES	Buckingham	A	0
 Buckingham Town Cricket Club	Buckingham	A	11
 Buckinghamshire County Council Schools	Aylesbury	A	0
@@ -7810,6 +7807,7 @@ Buddhist Community Centre UK (BCCUK)	Aldershot	A	9
 BUDDHIST GUMBA READING UK	Wokingham	A	9
 Buddi Limited	Rickmansworth	A	0
 Budding Learners Ltd	London	A	0
+Buddy & Barney Ltd	Bath	A	0
 BUDDY BEAR TRUST CONDUCTIVE EDUCATION SCHOOL	Dungannon	A	0
 BUDENBERG GAUGE COMPANY LIMITED	Altrincham	A	0
 Budget Buddy Ltd	Wigan	A	0
@@ -8048,7 +8046,6 @@ BURLINGTON NURSING HOME LIMITED	West Sussex	A	0
 Burlington Primary Care	Ipswich	A	0
 Burlington School Limited	Balham	A	0
 BURLINGTON UNIFORMS LIMITED	London	A	0
-Burlingtown UK Limited	London	A	0
 BURNAGE BUTCHERS LTD T/A BURNAGE BUTCHERS	Manchester	A	0
 Burnbank Retail Ltd	Hamilton	A	0
 Burndennett Cricket Club	Strabane	A	11
@@ -8143,7 +8140,6 @@ Buschelli Ltd	Manchester	A	0
 BuschGVT	Crewe	A	0
 Buscon Limited	Watford	A	0
 BUSE GASES LTD	West Bromwich	A	0
-Bush House Pembroke Holding Limited t/a Glanenig Carehome	Talgarth	A	0
 Bush House Pembroke Limited	Pembrokeshire	A	0
 Bush House Veterinary Group	Llandeilo	A	0
 Bush Pharmacy	London	A	0
@@ -8191,6 +8187,7 @@ Business Moves Ltd	Reading	A	0
 Business Rates Hub Limited	Bury	A	0
 BUSINESS RATES RELIEF LIMITED	Essex	A	0
 BUSINESS RISKS INTERNATIONAL LIMITED,	Uxbridge	A	0
+Business Savings Team Ltd t/a RVA Surveyors	Denton	A	0
 Business School England Limited	London	A	0
 Business Science Corporation Ltd	Staines	A	0
 Business Services International (UK) Limited	London	A	0
@@ -8455,6 +8452,7 @@ Cakes & Bakes Ltd	Romford	A	0
 Cakes & Bakes Ruislip Manor Ltd. T/As Cakes & Bakes	Ruislip	A	0
 CAKES & BAKES SOUTH WOODFORD LTD	London	A	0
 Cakes & Bakes Sutton Ltd	Sutton	A	0
+CAKES AND BAKES GOODMAYES LIMITED	Ilford	A	0
 CAKES AND BAKES LUTON LIMITED	Luton	A	0
 Cakes Incorporated Ltd TA Cake Box	Hull	A	0
 Caldera Heat Batteries Limited	Hants	A	0
@@ -8557,7 +8555,6 @@ CAVUS BISTRO LTD T/A Lavish	Stevenage	A	0
 CBC (Europe) GmbH, UK Branch	London	A	0
 Cboe Clear Europe N.V. (London Branch)	London	A	0,4
 Cboe Europe B.V.	London	A	0,4
-CC BANBURY LIMITED	Banbury	A	0
 CC BANSTEAD LTD	Banstead	A	0
 CD International Building Services Engineers Limited	London	A	0
 CDPS Bishopbriggs Ltd	Glasgow	A	0
@@ -8622,7 +8619,6 @@ Chattha Brothers Ltd	Wallington	A	0
 Chattpatta Bazar Ltd	Southall	A	0
 CHAUDHARI BURGER LIMITED T/A UNCLE SAMS HAMBURGER EXPRESS	West Sussex	A	0
 CHAUHAN BUILDING SOLUTIONS LTD	Romford	A	0
-Cheek by Jowl Theatre Company Limited	London	A	3
 CHEEMA (Bristol)	Bristol	A	0
 Cheema Brothers Limited	Slough	A	0
 CHEEMA BUILDERS UK LTD	Ilford	A	0
@@ -8648,6 +8644,7 @@ Chicken & Blues	Poole	A	0
 CHICKEN LAND B66 LTD	Smethwick	A	0
 Chicken Palace Royale (Birchills) Ltd	Walsall	A	0
 Child Evangelism Fellowship of Britain	Poole	A	1,10
+Children and Families Across Borders (CFAB)	London	A	0
 CHILLI BALTI LTD, T/A KASHMIR BALTI	Haywards Heath	A	0
 Chilli Bar N Restaurant	St Albans	A	0
 CHILLI MASALA OF MENAI BRIDGE LTD T/A Taste of India	Menai Bridge	A	0
@@ -8911,7 +8908,6 @@ Credit Agricole S.A. London Branch	London	A	0,4
 Credit Benchmark Limited	London	A	0
 Crescendo Biologics Limited	Cambridge	A	0
 CRESCENT BUSINESS LTD t/a Subway	Glasgow	A	0
-Crescent Start Builders Ltd	Luton	A	0
 Cresset Biomolecular Discovery Limited	Litlington	A	0
 Cricklewood Timber & Building Supplies Ltd	London	A	0
 CRIGG FISH BAR UK LIMITED T/A KITCHEN KINGZ	Wakefield	A	0
@@ -8932,6 +8928,7 @@ Crouch End Cafe Ltd T/A BEAM	London	A	0
 Crown Agents Bank Ltd	London	A	0
 Crown Bioscience UK Limited	Loughborough	A	0
 Crown Builders UK Ltd	London	A	0
+Crown Foods (Bradford) LTD	Bradford	A	0
 CROWN FRESH LIMITED T/A Bondor Bazar Cash and Carry	London	A	0
 Crown Home Buying Limited	London	A	0
 Crown Hotel Blockley Limited	Brackley	A	0
@@ -9039,7 +9036,7 @@ Dassault Aviation Business Services UK Limited	Farnborough	A	0
 Dasway Limited T/A Holden Bridge Service Station	Stoke On Trent	A	0
 Datta & Brothers Limited	London	A	0
 DAVENPORT BARGAIN STORE LTD	Stockport	A	0
-DAVID & HANNAH DOWNEY T/A THE BANK	Newry	A	0
+David Barbanel Limited	London	A	0
 David Barrett Partners	London	A	0
 David Benson Solicitors Ltd	London	A	0
 DAVID BRENTMEAD LIMITED TRADING AS BRENTMEAD PHARMACY	London	A	0
@@ -9099,6 +9096,7 @@ Denver Bars Ltd	London	A	0
 Department for Business & Trade	London	A	0,4,12
 Department for Business, Energy & Industrial Strategy	London	A	0
 Dera Baba Gobind Dass	Wolverhampton	A	1,10
+Derby and Burton Hospitals Charity	Derby	A	0
 Derby Bar Ltd t/a Tynant Spring Water	Ceredigion	A	0
 DESAI BROTHERS CATERING PVT LTD	Leicester	A	0
 DESI BUILDING MATERIAL SUPPLIES LTD	London	A	0
@@ -9397,7 +9395,6 @@ Ehsaan Barbers	Birmingham	A	0
 Eight Group Service Partners Bidco Limited	London	A	0
 EIK Business Limited	London	A	0
 Ejaz Ahmad T/A Brixton Grocers	Brixton	A	0
-EJG BUILDERS LTD	Mansfield	A	0
 EL BEAUTY LOUNGE LTD	Hounslow	A	0
 EL BOCA DONCASTER LTD	Doncaster	A	0
 EL-HALAL BUCKS LTD	Aylesbury	A	0
@@ -9495,7 +9492,6 @@ ERCAS B.V.	London	A	0,4
 ERI BANKING SOFTWARE LIMITED	London	A	0
 Eri Barbers Ltd	Cardiff	A	0
 ES Builder (Derby) Limited	Derby	A	0
-ESA BUILD LTD	London	A	0
 Escape Bar and Grill Limited	Worthing	A	0
 Escape Beauty & Events Ltd	London	A	0
 ESCP Europe Business School	London	A	0
@@ -9536,7 +9532,7 @@ European Braking Systems Ltd	Manchester	A	0
 European Buddhist Hanmi Association	Chelmsford	A	1
 Eusu Logistics UK Branch	London	A	0,4
 Ev Restaurant. Cafe. Bar	London	A	0
-EVA AIRWAYS CORPORATION - UK BRANCH	London	A	4
+EVA AIRWAYS CORPORATION - UK BRANCH	Euston	A	4
 Evara E Bikes Ltd	London	A	0
 Events By Cecilia Ltd	Lincoln	A	0
 EVENTSWISE LTD TA Prince Banquting suite	Dudley	A	0
@@ -9671,7 +9667,6 @@ FIFE BUSINESS CONSULTANTS LTD	Dunermline	A	0
 Fig Tree Blossom LTD t/As Newbirth Care	Doncaster	A	0
 FIL TRADING LTD T/As BIKENEARME	London	A	0
 Finance and Business Academy Limited	Birmingham	A	0
-Finbiz Funding Limited T/A Bizcap UK	London	A	0
 Finch Bay Ltd	London	A	0
 Finchampstead Baptist Church	Wokingham	A	1
 Finchley Business Services Ltd	London	A	0
@@ -9825,7 +9820,6 @@ Fusco Browne Healthcare Ltd	Sheffield	A	0
 Fusion Business Solutions (UK) Ltd.	Sunbury-On-Thames	A	4
 Future Biogas Limited	Guildford	A	0
 Future Fit for business Limited	Fareham	A	0
-FUTURE VISION (BD) LIMITED	London	A	0
 Future Vision Business ltd	Manchester	A	0
 Futures is Bright ltd	London	A	0
 FVWL Football Limited t/a Bolton Wanderers Football & Athletic Company	Bolton	A	0,11
@@ -10091,10 +10085,9 @@ Green Box Resources Ltd	Glasgow	A	0
 green bridge community housing	Sheffield	A	0
 Green Earth Business Solution UK LTD	Bradford,	A	0
 GREEN GIGGLES SUSTAINABLE BUSINESS LIMITED	Manchester	A	0
-Green Hill Band Ltd	Kingsclere	A	0
+Green Hill Band Ltd	Heckfield	A	0
 GREEN LEAF BD LIMITED T/A GREEN LEAF	London	A	0
 GREEN OCEAN LIMITED T/A BEST ONE.	Manchester	A	0
-GREEN SURMA LIMITED, T/A Bangla Spice	Leicester	A	0
 Green's Bracknell Limited	Chertsey	A	0
 GREENGATES BIRMINGHAM LIMITED	Birmingham	A	0
 Greenswood Limited T/A Bogan Skips Hire	Birmingham	A	0
@@ -10116,7 +10109,6 @@ GRIND ST ALBANS T/A BAKERS + BARISTAS	St Albans	A	0
 GRIZZLERS BURGERS LIMITED T/A GRIZZLERS	Peterborough	A	0
 GRIZZLY'S BURGERS LTD	London	A	0
 GROCERY HUT & BAZZAR LTD	London	A	0
-GROUP ENTERTAINER LTD T/A SUMMER HOUSE BAR & GRILL	Birmingham	A	0
 Grove Green Healthcare Ltd T/A BowerChemist	London	A	0
 GROW MY BOOKS LIMITED	Leigh-on-Sea	A	0
 GROWA BUSINESS CONSULTANT LTD	Edinburgh	A	0
@@ -10359,13 +10351,13 @@ Helm Great Britain Ltd	London	A	0
 Helvetia Global Solutions UK Branch	London	A	0
 Hemaraji Santharupan T/A Baba Food City	Luton	A	0
 HEMAXI BEAUTY (MIDLANDS) LIMITED	Birmingham	A	0
-Hemel Butchers Ltd	Aylesbury	A	0
 Hemel Storm Basketball Club	Hemel Hempstead	A	11
 Henry and Teresa McGlone (Marys Bar) Ltd	Magherafelt	A	0
 Henry Bath & Son Ltd	Liverpool	A	0,4
 Henry Boot Plc	Sheffield	A	0
 Henry Brothers Ltd	Magherafelt	A	0
 HERE Europe BV United Kingdom Branch	London	A	0
+HERITAGE HOMES ROOFING & BUILDING CONTRACTORS LTD	Basildon	A	0
 HERMETICA BLACK LIMITED	London	A	0
 Herne Bay High School	Herne Bay	A	0
 Herne Bay Mini Market Ltd	Herne Bay	A	0
@@ -10517,7 +10509,6 @@ Hudson Bay Capital UK LLP	London	A	0
 Hudson Boat Works UK Lt.d	Reading	A	0
 Hugh Baird College	Liverpool	A	0
 HUGO BOSS UK Ltd	London	A	0,4
-Huhtamaki BCP Limited	Blackburn	A	0,4
 Hulme Hall Banqueting catering Limited	Wirral	A	0
 Hult International Business School	Bloomsbury	A	0,4
 Human Boundary Ventures Ltd	London	A	0
@@ -10568,7 +10559,7 @@ I-CHAI BISHOPBRIGGS LTD	London	A	0
 I-TECH BUSINESS GROUP UK LTD	London	A	0
 I.E. BARMANIA'S DENTAL SURGERY / PRACTICE	London	A	0
 IAN BARRETT ROOFING LTD	Fife	A	0
-IB BARBER COULSDON LTD	Mitcham,	A	0
+IB BARBER COULSDON LTD	Coulsdon	A	0
 IBBY BUILDERS LTD	Oldham	A	0
 IBIS Integrated Bindery Systems Ltd	High Wycombe	A	0
 Ibstock Brick Limited	Ibstock	A	0
@@ -11030,7 +11021,6 @@ KATHMANDU DESIGN AND BUILD LIMITED	Northolt	A	0
 Kavanaghs Belsize Ltd	London	A	0
 Kawi Foods Limited T/A Burger and Sauce	Birmingham	A	0
 Kay Street Baptist Church	Rossendale	A	1
-Kaya Builders Limited	Harrow	A	0
 Kayanx Group Ltd t/a Blue Water & Co	Nottingham	A	0
 KB Hair And Beauty LTD	Brentford	A	0
 KBC Bank NV	London	A	0,4
@@ -11058,7 +11048,7 @@ Kensington Insurance Brokers Limited	London	A	0
 KENT BEST BUY LTD	Maidstone, Kent	A	0
 Kent Business College Ltd	Maidstone	A	0
 KENT QUALITY BUTCHER LTD	Gravesend	A	0
-KENT SRI LANKAN BUDDHIST CULTURAL CENTRE	Sevenoaks	A	1,9,10
+KENT SRI LANKAN BUDDHIST CULTURAL CENTRE	Sidcup	A	1,9,10
 Kentucky Fried Chicken (Great Britain) Limited	Woking	A	0,4
 Kerala Beauty Salon UK Ltd T/A Royal Hair and Beauty Salon	London	A	0
 KEREN BARTOV ADVANCED SKIN CARE LONDON LTD	London	A	0,4
@@ -11118,7 +11108,6 @@ King James I Academy, Bishop Auckland	Bishop Auckland	A	0
 King's Arms Trust (Bedford)	Bedford	A	1,9,10
 King's College London Business Limited	Newquay	A	0
 King's School Bruton	Bruton	A	0,9
-KINGDOM BROKERAGE RE (UK) LTD	London	A	0
 Kingfisher Beer Europe Ltd	Aylesford	A	0
 KINGS BALTI	Durham	A	0
 Kingsbury Halal Butchers Limited	London	A	0
@@ -11216,6 +11205,7 @@ KUMAR BROS LTD	Slough	A	0
 Kurk Biosciences Ltd.	Hounslow	A	0
 KVG SERVICES LIMITED T/A BUCANEER SERVICE STATION -JET	Cleethorpes	A	0
 KVJ FOOD AND WINE LTD T/A BEST ONE	Bedford	A	0
+KVP Medicare Limited T/A Birch Pharmacy	Letchworth Garden City	A	0
 Kwackers West Quay Limited trading as Kwackers Kitchen and Sports Bar	Southampton	A	0
 Kwik Buy Limited	Leicester	A	0
 KZM BROTHERS LIMITED	Ilford	A	0
@@ -11274,7 +11264,6 @@ Lamela Bistro LTD	London	A	0
 Lana Bewry T/A Golden Anchor	London	A	0
 Lance Merlin Ltd trading as Budgens Gipsy Hill	London	A	0
 Landesbank Baden-Wurttemberg	London	A	0,4
-Landmark Builders Limited	Ickenham	A	0
 LANDOLT AND BROWN LIMITED	London, England	A	0
 Landy Coffee Limited TA Esquires Coffee Aylesbury Berryfields	Aylesbury	A	0
 LANG & HUGHES LIMITED t/a O'Briens Irish Sandwich Bar	Edinburgh	A	0
@@ -11355,6 +11344,7 @@ Lets Do Business Group ( South East) Group Ltd	Hastings	A	0
 LETS GO BACK LTD	Glasgow	A	0
 Leucid Bio Limited	London	A	0
 Levari Business Services Ltd	London	A	0
+LEVENT BOREK FITZROVIA	London	A	0
 Levitt Bernstein	London	A	0
 Lewisham Bed Centre ltd	Lewisham	A	0
 Lewisham Butchers & Grocers Ltd	Barking	A	0
@@ -11393,6 +11383,7 @@ Lincoln Bishop University	Lincoln	A	0
 Linda Boronkay Design Studio LTD.	London	A	0
 Linden Burradon (Anglo Beef Processors UK trading as Linden Burradon)	Cramlington	A	0
 Lindle & Banison Management Ltd	London	A	0
+Linear Building Innovations Ltd	Milton Keynes	A	0
 Ling Pollack Ltd T/A Mint Bay	Highbridge	A	0
 LINGAM BUILDERS MERCHANT LIMITED	Barnet	A	0
 Lingaro Britain Ltd	London	A	0,2
@@ -11521,7 +11512,6 @@ London Pulse t/a London Pulse Basketball Club	London	A	0
 LONDON RED BUS SOUVENIRS & GIFTS LIMITED	London	A	0
 London Regent Park Limited T/a Bonzai	London	A	0
 LONDON REPRESENTATIVE OFFICE, QINGDAO INTERNATIONAL CENTRE FOR BUSINESS & COMMERCE CO., LTD	London	A	0
-LONDON ROAD MEAT & GROCERIES LIMITED, T/A Bedford Halal Meat & Groceries	Bedford	A	0
 LONDON SCHOOL OF BUSINESS & COMPUTING LTD	London	A	0
 London South Bank University	London	A	0,9,12
 London Street Brasserie Ltd	Reading	A	0
@@ -11555,7 +11545,6 @@ Love Spice B29 Ltd	Birmingham	A	0
 Loved Ones Home Care Ltd t/a Bluebird Care East Suffolk and Great Yarmouth	Great Yarmouth	A	0
 LOWCOST BODYWORKS	Bradford	A	0
 LOWER 48 ENERGY BESS LTD	London	A	0
-Loyal Builders Ltd	Coventry	A	0
 LP Birmingham Limited, T/a Pepe's Piri Piri	Birmingham	A	0
 LPS 2 Limited t/a Big Box Padel Club	Huddersfield	A	11
 LS Beech Road Ltd	Manchester	A	0
@@ -11565,7 +11554,6 @@ LUCA PACIOLI BUSINESS SOLUTIONS LTD	Welwyn Garden City	A	0
 Lucerna Business Ltd	London	A	0
 Luciano Bar and Bistro	Peterlee	A	0
 Lucknow Borough Ltd	London	A	0
-Lucky Beach Ltd	Brighton	A	0
 Lucky Beans Childcare Limited	Tooting	A	0
 Lucky Bubble Shepherd's Bush Ltd	London	A	0
 Lucky Builders Ltd	Willenhall	A	0
@@ -11825,6 +11813,7 @@ Matchroom Boxing Limited	Brentwood	A	11
 MATHEW BRAY & MATTHEW COLLINS LTD	London	A	0
 Mathiesons Bakery Limited	Larbert	A	0
 MATI BARBERS 2 LTD	London	A	0
+Matter B2B Ltd	Leeds	A	0
 MATTHEW CLARK BIBENDUM LIMITED	Bristol	A	0
 Maurice J Bushell & Co. Limited	London	A	0
 Mauripharm Ltd T/A Buckley Pharmacy	Ashtead	A	0
@@ -12203,6 +12192,7 @@ MSN RETAIL (BENWICK) LTD	Benwick	A	0
 MSS BUILDING SERVICES LIMITED	Willenhall	A	0
 MSV Retail Limited T/A MFG Belmont	Sowerby Bridge	A	0
 MSV Trading Ltd TA Brookside Convenience Store	Rugby	A	0
+MSZ BRANDS LIMITED	Wolverhampton	A	0
 Mubrchester Coffee Ltd T/A Muffin Break	Chester	A	0
 Muckle Brig Limited	Edinburgh	A	0
 Mud Brand Limited	Newcastle upon Tyne	A	0
@@ -12411,7 +12401,7 @@ New Fame Foods Limited T/A Saravanaa Bhavan	Harrow	A	4
 New Food Bazaar Ltd	Leicester	A	0
 New Great Bridge Ltd	East Sussex	A	0
 New Kadampa Tradition - International Kadampa Buddhist Union	Ulverston	A	1,10
-NEW KENYA HALAL BUTCHERS LIMITED	Leytonstone	A	0
+NEW KENYA HALAL BUTCHERS LIMITED	Romford	A	0
 New Life Balance Ltd	London	A	0
 New Life Baptist Church	Birmingham	A	1
 New Life Bible Church	Middlesex	A	1
@@ -12538,7 +12528,6 @@ North End Baptist Church	Portsmouth	A	0
 North London Bikur Cholim	London	A	0
 North London Brickworks Ltd	Enfield	A	0
 North London Revival Bookshop	Harrow	A	10
-North London Spice Ltd T/A Bombay Rickshaw	London	A	0
 North London Ultrasound Limited T/A Hey Baby 4D Enfield	London	A	0
 NORTHANTS BOILER SPECIALISTS LTD	Northampton	A	0
 NORTHERN BALLET	Leeds	A	0,3
@@ -12688,7 +12677,6 @@ OPTIMUS BIZ SOLUTIONS LIMITED	Hounslow	A	0
 Optimus Indigo Limited t/a Bubble Magik	London	A	0
 Optimus Yellow Ltd t/a Bubble Magik	London	A	0
 Oracle Financial Services Software B.V.	London	A	0,4
-ORACLE FOOD BELFAST LTD	Belfast	A	0
 Orange Brand Services Limited	London	A	0,4
 Orange Business Holdings UK Limited	Slough	A	0,4
 Orange Care Ltd t/a The Beeches Nursing Home	Hayle	A	0
@@ -12856,6 +12844,7 @@ Peebles Baptist Church SCIO	Biggar	A	1
 Pegasus Kitchens and Bathrooms Limited	Harrow	A	0
 Pele Barbers Ltd	London	A	0
 Peli Biothermal Ltd	Leighton Buzzard	A	0
+Pencil and Brick Architects Ltd	London	A	0
 Pendle Borough Council	Nelson	A	0
 Penge Cakes Ltd T/A Cake Box	London	A	0
 Peninsula Business Services	Manchester	A	0
@@ -12876,6 +12865,7 @@ Percy Motors Birmingham Ltd.	Birmingham	A	0
 PERCYS BAKING UK LTD	Oxted	A	0
 PEREGRINE CORPORATE AND BUSINESS COMMUNICATIONS LIMITED	London	A	0
 Perenna Bank PLC	London	A	0
+Perfect Balance Clinic Ltd	Hatfield	A	0
 Perfect Beauty Reading LTD	Reading	A	0
 PERFECT EVENT LALHAVELI LTD T/A LAL Haveli Banquting Hall	Walsall	A	0,3
 Perfection Hair and Beauty	London	A	0
@@ -12976,7 +12966,6 @@ PLUTO BOOKS LIMITED	London	A	0
 PMB Battery Technologies UK Ltd	Blaenau	A	0,4
 PO BANNERCROSS LTD	Sheffield	A	0
 Pocha Bristol	Bristol	A	0
-POINT BLANK FRUIT LIMITED	Lamberhurst	A	0
 Point Blank Limited	London	A	0
 POISE HAIR AND BEAUTY FULHAM LTD	London	A	0
 Pol Food City Limited T/A Budgens	Greenford	A	0
@@ -13130,9 +13119,8 @@ Qandil Barber Shop Ltd	Newcastle upon Tyne	A	0
 Qatar National Bank (Q.P.S.C.), London Branch	London	A	0,4
 QEGS Blackburn Academy Trust	Blackburn	A	0
 QH High Broom Ltd	Crowborough	A	0
-Qing Liang Buddhist Association	London	A	10
+Qing Liang Buddhist Association	London	A	9,10
 QK BOUTIQUE LTD	Manchester	A	0
-QSR FUEL LTD T/a FRESHLY BAKED LTD	East Sussex	A	0
 Quadram Institute Bioscience	Norwich	A	0,12
 Quakers in Britain also known as the Religious Society of Friends	London	A	0
 Qualasept Ltd t/a Bath ASU	Corsham	A	0
@@ -13437,7 +13425,6 @@ Rodeos BBQ (Birmingham) LTD	Birmingham	A	0
 RODIN LIMITED t/a CORZA CAFE BAR RESTAURANT	London	A	0
 Rodizio Rico Birmingham Limited	Birmingham	A	0
 Roger Bullivant Limited	Swadlincote	A	0,4
-Rohan's Pub Company Ltd T/As The Blue Ball	Oakham	A	0
 ROJ BUILDING & CONSTRUCTION LTD	London	A	0
 Roland Berger	London	A	0,4
 Rolling Pin Bakery Ltd	Fulham	A	0
@@ -13472,6 +13459,7 @@ Round Bank Engineering Ltd	Halifax	A	0
 Round Bars Limited	Bolton	A	0
 Round Corner Brewing	Melton Mowbray	A	0
 ROVER BROTHERS IMPORT & EXPORT UK LIMITED (14895041)	Salford	A	2
+Rowland Brothers International Ltd	London	A	0
 Roxy Beauty Ltd	Bishop Auckland	A	0
 ROY BARBER'S LTD	Hayes	A	0
 Roy Victor Humphrey & Macayla J Burrows	Eye	A	0
@@ -13496,7 +13484,6 @@ RP BUILD LTD	England	A	0
 RQ Biotechnology Limited	London	A	0
 RR Asian Bar and Grill Limited	Clay Cross	A	0
 RRR Retail Limited t/a Best One	Southampton	A	0
-RS Bodytech Ltd	Windsor	A	0
 RS BUSINESS CONSULTANTS LTD	London	A	0
 RS Business Consulting Limited	London	A	0
 RS LANKA PETROLEUM LTD T/A BP	Stafford	A	0
@@ -13583,11 +13570,10 @@ Sadek Miah TA Bangla Bazar	Belfast	A	0
 SAF ACCOUNTING & BUSINESS SERVICES LTD	Bradford	A	0
 SAFA BROW BAR	Birmingham	A	0
 SAFARI BODYWORKS LTD	England	A	0
-Safari UK Bidco Limited	Salford	A	0,4
+Safari UK Bidco Limited	London	A	0,4
 safe building Ltd	Highwycombe	A	0
 SAFEBURYS BIRMINGHAM LTD	Birmingham	A	0
 Safer Birth Limited	Oxford	A	0
-SAFFRON BLUES CAFE LIMITED T/A SAFFRON BLUES CAFE	Salisbury	A	0
 Saffron Brand Consultants Ltd	London	A	0
 SAFFRON BRISTOL LIMITED T/A SAFFRON	Bristol	A	0
 Saffron Restaurant & Bar Ltd	Shetland	A	0
@@ -13597,7 +13583,7 @@ Safy Impex Limited T/A Spice Time and The Balti Company	Birmingham	A	0
 Sagron Builders Ltd	Luton	A	0
 SAHI BAZAR LTD T/A SHAHI BAZAR	Cheltenham	A	0
 SAHI BUILDERS LTD	Rugby	A	0
-Sai Accounting and Business Consultants Limited/ T/A PTOTAX PLUS ACCOUNTANTS	Ashford	A	0
+Sai Accounting and Business Consultants Limited	Ashford	A	0
 Sai Baba Cars Ltd	St Ives	A	0
 SAI BABA LOGISTICS GROUP LTD	Barry	A	0
 SAI BABA'S CAR SEAT COVERS LIMITED	Stockport	A	0
@@ -13728,16 +13714,17 @@ Scottish Families Affected by Alcohol and Drugs	Glasgow	A	0
 SCP Snacks Ltd T/A Biltong Boss	London	A	0
 Screen Burn Interactive Ltd	Glasgow	A	0
 SCS BUILDING AUTOMATION LTD	London	A	0,2
+Scullion Bruce and Company	Aberdeen	A	0
 Sculpted by Aimee (UK) Ltd	London	A	0
 SDC Builders Ltd	Bedford	A	0
 SDF RESTAURANT LTD T/A The Iskele Restaurant and Bar	London	A	0
 SDR Brothers Ltd	Welling	A	0
-SEA BIRDS WOMBWELL LIMITED T/A SEA BIRDS FISH AND CHIPS	Barnsley	A	0
 SEA GARDEN BITES LTD	London	A	0
 SeaSalt Bistro	Port Ellen	A	0
 SEASHELL BEAUTY LTD T/a Seashell Nails & Beauty Supply	London	A	0
 Secure Box Services Limited	Southend-on-Sea	A	0
 Secure Build Limited T/A Himalaya Tiles and Bathroom	Coventry	A	0
+Secure Trust Bank Public Limited Company	Solihull	A	0
 Sedbergh Hotel Enterprises Limited (The Black Bull)	Sedbergh	A	0
 See-Ability Ltd t/aThe Royal School For The Bllind	Leatherhead	A	0
 SEEMAS BEAUTY SALON LTD	Southampton	A	0
@@ -13798,6 +13785,7 @@ SHAHI MASALA LTD T/A Shahi Masala Buffet Restaurant	Birmingham	A	0
 Shahjalal Jame Mosque and Bangladeshi Community Centre	Wellingborough	A	1,10
 Shahnaz Balti	Newport	A	0
 SHAHZAD HALAL BUTCHER LTD	Ilford	A	0
+Shahzad Halal Butchers	Wembley	A	0
 Shakespeare Coffee And Bistro Ltd	London	A	0
 Shakespeare Fish Bar	Warwickshire	A	0
 Shakti Brighton LTD	Brighton	A	0
@@ -13981,7 +13969,6 @@ SKINNERGATE SPICE LIMITED T/A BOMBAY GATE	Durham	A	0
 Skipton Building Society	Skipton	A	0
 SKT BUILDERS LTD	Thornton Heath	A	0
 Sky Blue Medical Group	Coventry	A	0
-Sky British Enterprises Ltd	London	A	0
 SKY CARE NORTH WALES LTD T/A Bron Haul Care Home	Rhyl	A	0
 Skye Blue Productions Ltd	London	A	0,3
 Skylark Bed & Breakfast	Hounslow west	A	0
@@ -14061,7 +14048,6 @@ Somrat Builders LTD	Manchester	A	0
 SONALI BALTI (COVENTRY) LIMITED TA Sonali balti	Coventry	A	0
 Sonali Bangladesh UK Ltd	London	A	0,4
 Sonar Bangla Travels Ltd	London	A	0
-Sonderwell Bidco Limited	Wokingham	A	0
 Song's Sussex Limited trading as New Buffet Time	Eastbourne	A	0
 SONGLAP MEDIA GROUP LIMITED , T/A: Bangla Sanglap	London	A	0
 SONI HAIR & BEAUTY LTD	London	A	0
@@ -14070,7 +14056,6 @@ SONIC BUILDING SUPPLIES LTD T/A SONIC	Cranleigh	A	0
 Sonnet 43 Brew House	Durham	A	0
 Sony Europe B.V	Weybridge	A	0,4
 SOPA'S BEAUTY OF EAST GRINSTEAD LTD	East Grinstead	A	0
-Sortera Bio Limited	Cambridge	A	0
 Soteriou Banerji	London	A	0
 Soufflet Bairds Malt Ltd	Burton-on-Trent	A	0
 Source Bioscience (Storage) Limited (Trading as Astoriom)	Rochdale	A	0
@@ -14193,7 +14178,6 @@ SSJ BULLION LIMITED	Bristol	A	0
 SSK BUSINESS SERVICES LTD	Walsall	A	0
 St Albans Diocesan Board of Finance	St Albans	A	0,1,9,10
 St Andrews Bay Development (T/A Fairmont St Andrews)	St Andrews	A	0
-ST AUSTELL BREWERY COMPANY LIMITED	St.Austell	A	0
 St Barnabas Church	Cambridge	A	1
 St Barnabas Church	London	A	1,10
 St Barr Fishing Ltd	Fraserburgh	A	0
@@ -14416,7 +14400,6 @@ SWARA BEAUTY CARE LTD	London	A	0
 SWD Bespoke Ltd	Ascot	A	0
 Sweaty Betty Limited	London	A	0,4
 Swedish Orphan Biovitrum Ltd	Great Abington	A	0
-Sweepr Technologies UK Branch	Aberdeen	A	0
 Sweet Bee Organics Ltd	Frome	A	0
 Sweet Box Cardiff Limited	Cardiff	A	0
 Sweet Red Balls Limited	Hawick	A	0
@@ -14438,7 +14421,6 @@ SYEDS BOUTIQUE LTD	Caernarfon	A	0
 SYLHET BAZAR LIMITED	London	A	0
 Sylhet Mass Bazar Ltd	Birmingham	A	0
 Sylheti Bazar Limited, T/A, Sylheti Bazar	Oldham	A	0
-Sylhety Foods Ltd T/A Raj Bari	Bristol	A	0
 Syndex Bio Ltd	Cambridge	A	0
 Syno H Bloom Ltd	London	A	0
 Syntech Biofuel Limited	Rochester	A	0
@@ -14455,6 +14437,7 @@ T BAZAAR LIMITED	London	A	0
 T BEC RETAIL LTD	London	A	0
 T Bellingham Ltd t/a Liskeard Dental Centre	Cornwall	A	0
 T BEST DINER LIMITED	Bristol	A	0
+T J Retail Limited T/A Budgens	Thornley	A	0
 T N Beeston & Son	Market Drayton	A	0
 T P BENNETT SERVICES LTD	London	A	0
 T R Smith & Sons Builders Ltd	Sutton in Ashfield	A	0
@@ -14483,7 +14466,7 @@ Tailor Enterprise Limited T/A Lea Bridge Post Office & Newsagents	London	A	0
 Taj Bar & Kitchen Ltd	Prestwick	A	0
 TAJ BIGGAR LTD T/A TAJ MAHAL	Biggar	A	0
 TAJ HAIR AND BEAUTY LIMITED	London	A	0
-TAJ KITCHENS & BEDROOMS	Southall	A	0
+TAJ KITCHENS & BEDROOMS	High Wycombe	A	0
 TAJINDER PARMAR T/B Best One	Reading	A	0
 Takara Belmont (UK) Limited	Bow	A	0,4
 Takenaka Europe GmbH UK Branch	London	A	0,4
@@ -14503,6 +14486,7 @@ Tamworth Business Ltd t/a Delhi Divan	Tamworth	A	0
 Tandem Bank Limited	Blackpool	A	0
 Tandoori Street food by Jai Ho	Cheltenham	A	0
 Tanisha Beds Ltd	Bedfordshire	A	0
+TANISHQ LTD, TA Muffin Break	Sheffield	A	0
 Tanka Management Limited T/A Park Avenue Baker Street Hotel	London	A	0
 TANS BEAUTY LIMITED	Livingston	A	0
 Tansonns Ltd T/A Bluebird Care	Welling	A	0
@@ -15018,7 +15002,6 @@ The London Buddhist Centre	Bury St Edmunds	A	1,10
 The London Bullion Market Association Limited	London	A	0
 The Lounge Hotel & Bar	Penrith	A	0
 The Magic Bean Co Limited	Swansea	A	0
-The Magnet Bar (Derry) Ltd	Derry	A	0
 The Man Behind The Curtain Leeds Ltd	Leeds	A	0
 The Marine Biological Association of the United Kingdom	Plymouth	A	0
 The Market Bosworth School	Nuneaton	A	0
@@ -15096,7 +15079,6 @@ The Redeemed Christian Church of God Praise Embassy Basingstoke	Basingstoke	A	0
 THE REDEEMED CHRISTIAN CHURCH OF GOD STARS NATION CHURCH, BIRMINGHAM	Halesowen	A	1
 The Redeemed Christian Church of God, Zion Hill, Burton	Derby	A	1,10
 The Regency Restaurant (Brighton) Ltd	Brighton	A	0
-The Representative Body of the Church in Wales	Cardiff	A	1,10
 The Representative Office of Turkmenistan Airlines OJSC in UK of Great Britain and Northern Ireland	Harlow	A	0
 The Royal Ballet	London	A	0,3
 The Royal Ballet School	London	A	0,3
@@ -15157,7 +15139,6 @@ The West London Synagogue of British Jews	London	A	1
 The Wick At Both Ends Bars and Restaurants LTD	Sheffield	A	0
 The Willie Birkett Partnership	Stranraer	A	0
 The Windsor Boys' School	Windsor	A	0
-The Wok Restaurant Ltd t/a Bombay Wok	Hounslow	A	0
 The Women's Budget Group	London	A	0
 The Xpression Beauty Limited	Nottingham	A	0
 The Yan at Broadrayne Ltd	Grasmere	A	0
@@ -15260,6 +15241,7 @@ TOPURA LIMITED T/A Amigos Burgers & Shakes	Ilford	A	0
 Torcross Boat House Cafe and Takeaway	Kingsbridge	A	0
 Toros Blackburn Limited	Blackburn	A	0
 Toros Restaurant LTD T/A Hatay Brasserie	Kingston	A	0
+Torr Civils & Building Ltd	Isle of Raasay	A	0
 Torry Harris Business Solutions ( Europe) Limited	Bristol	A	0,4
 Torton Bodies Limited	Telford	A	0
 Tory Burch International	London	A	0
@@ -15546,19 +15528,20 @@ Vasave Business Solutions Ltd	Croydon	A	0
 VASTHIYAMPILLAI DAVIDPRAPAKARAN T/A BRIDGEFIELD MINI MARKET (Budgens)	Ashford	A	0
 VB Brothers Ltd T/A Tessall Express	Birmingham	A	0
 VD Brothers Ltd t/a Speedy Bites	Newtownabbey	A	0
-VD Shops Ltd TAs Barneys	Inverness	A	0
+VD Shops Ltd TAs Barneys	Invergordon	A	0
 VE BUILD LIMITED	Kenton	A	0
 Veba Waterloo Ltd. T/As Black Sheep Coffee	London	A	0
 Vector Bioscience Cambridge Ltd	Cambridge	A	0
 VEER NEWSAGENTS LTD T/A BEST ONE	London	A	0
 Vel & Samy Ltd t/a Near By	Belfast	A	0
 VELJI BHOVAN AND SONS (TRADING) LIMITED	Wembley	A	0
+VENEZIAA BAR & RESTAURANT LTD	Burton-On-Trent	A	0
 Ventnor Botanic Garden	Ventnor	A	0
 Venus by Maria Tash Limited	London	A	0,4
 Venus News & Booze Limited T/A Venus News	Southall	A	0
 Verafrank AJI LTD T/A Bluebird Care Newmarket, Fenland, Kings Lynn & West Norfolk	Ely	A	0
 VERANDAH BERKO LTD	Berkhamsted	A	0
-Verdiva Bio Limited	Guildford	A	0
+Verdiva Bio Limited	London	A	0
 Verso Biosense Limited	Oxford	A	0
 Very Peri Chicken Ltd t/a chick'n box	Croydon	A	0
 Vestel Holland B.V. UK Branch Office	Langley	A	0,4
@@ -15676,6 +15659,7 @@ Watergate Bay Hotel Limited T/A Watergate Bay Hotel	Newquay	A	0
 WATERSEDGE BLUE LTD T/A Exmoor Dental Centre	Minehead	A	0
 Waterstones Bookseller Ltd	London	A	0
 Watford Borough Council	Watford	A	0
+WATNEY SUPERMARKET LIMITED t/a Priyo Bazzar	London	A	0
 Watney Supermarket Ltd T/A Priyo Bazzar	London	A	0
 Waukesha Bearings Ltd	Glasgow	A	0,4
 Waverley Borough Council	Godalming	A	0
@@ -15713,6 +15697,7 @@ Wellperson Ltd t/a Botolph Bridge Pharmacy	Peterborough	A	0
 Wells Fargo Bank N.A.	London	A	0,4
 WEMBLEY SPIRITS LIMITED T/A Brothers Superstore	Wembley	A	0
 WENTWORTH HEALTHCARE LTD T/A BEAUMONT COURT CARE HOME	Cornwall	A	0
+Wernick Buildings Ltd	Margam	A	0
 West Bars Tandoori	Chesterfield	A	0
 West Base Electronics Ltd	Ruislip	A	0
 West Berkshire District Council	Newbury	A	0
@@ -15723,6 +15708,7 @@ West Bromwich Albion FC	West Bromwich	A	0,11
 West Bromwich Building Society	West Bromwich	A	0
 West Buckland Bloodstock Ltd	Somerset	A	0
 West Buckland School	Barnstaple	A	9
+WEST BYFLEET HOSPITALITY LIMITED	West Byfleet	A	0
 West End Barbers	Halifax	A	0
 West Face School of Business Ltd	London	A	0
 WEST FISH BAR LIMITED	Leicester	A	0
@@ -15943,4 +15929,5 @@ ZS Trading Enterprises LTD T/A Bubbleology	London	A	0
 Ztos Business Care Limited	London	A	0
 ZUB & BROTHER'S COMPANY LTD	Leigh	A	0
 Zubair Qureshi t/a Z A Builders	Blackburn	A	0
+Zula Burger Limited	London	A	0
 ZYKA BOUTIQUE INDIAN RESTAURANT LTD	Hexham	A	0

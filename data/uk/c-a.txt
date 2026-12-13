@@ -1,5 +1,6 @@
 13 Local Limited	Addlestone	A	0
 1SW EVENTS LONDON LTD	Alfreds Way	A	0
+2K Polymer Systems Ltd	Alfreton	A	0
 2SK Care Homes Ltd	Abergele	A	0
 2tees AfroCaribbean Foods Ltd	Andover	A	0
 3 Associates Capital Management Limited	Amersham	A	0
@@ -87,7 +88,6 @@ Acocks green dental practice	Acocks Green	A	0
 Acqua Doria LTD	Alton	A	0
 Acreedo Tattoos	Abingdon	A	0
 Acron Aviation Training Solutions Limited	Altrincham	A	0,4
-ACTIVECORE LIMITED	Altrincham	A	0
 Activecore Limited t/a WellTech	Altrincham	A	0
 activpayroll Ltd.	Aberdeen	A	0
 ACUMEN IBC LTD	Abingdon	A	0
@@ -306,6 +306,7 @@ Astellas Pharma Europe Ltd	Addlestone	A	0,4
 Asthma and Allergy Foundation	Aberdeen	A	0
 Atherton Cricket Club	Atherton	A	11
 Atlantic Renewables	Altrincham	A	0
+Atlas Security Solutions Limited	Aldershot	A	0
 ATOZ Everthing Limited	Ashton-Under-Lyne	A	0
 ATSC TYRES & SERVICE CENTRE LTD	Ardwick	A	0
 ATTLEBOROUGH CONVENIENCE STORE LTD	Attleborough	A	0
@@ -649,6 +650,7 @@ Dage Precision Industries Limited	Aylesbury	A	0,4
 Dairyfresh Ltd	Aston	A	0
 Daisy Trading Ltd T/A Cosmo Aberdeen	Aberdeen	A	0
 Damo Altrincham Ltd	Altrincham	A	0
+Dan Skelton Racing Ltd	Alcester	A	0
 Dana Petroleum Limited	Aberdeen	A	0,4
 Danestone Medical Practice LLP	Aberdeen	A	0
 DANTON ASSOCIATES LIMITED	Aylesbury	A	0
@@ -778,6 +780,7 @@ EnergyVue Services Limited	Aberdeen	A	0
 EnerMech Limited	Aberdeen	A	0,4
 ENERTECH SYNERGIES LTD.	Aberdeenshire	A	0
 Enfield Cricket Club	Accrington	A	11
+ENLIGHTEN SMILES LTD	Acton, London	A	0
 Ennovi Advanced Mobility Solutions UK Ltd	Arbroath	A	0,4
 Enovate Systems Limited	Aberdeen	A	0,4
 ENQUEST BRITAIN LIMITED	Aberdeen	A	0,4
@@ -875,6 +878,7 @@ Florence Dental Laboratory Ltd	Aberdeen	A	0
 Flowbird Ltd	Ashford	A	0
 Flowmax Ltd	Aylesbury	A	0
 FLSmidth UK Limited	Altrincham	A	0,4
+Flyer AI Ltd	Ansty, Salisbury	A	0
 FM (CKAF) LTD T/A SUBWAY	Amersham	A	0
 Fone Care Ltd	Abingdon	A	0
 Fone Care Wells Limited t/as iTech Andover	Andover	A	0
@@ -895,6 +899,7 @@ Frank Wright Limited t/a Trouw Nutrition GB	Ashbourne	A	0,4
 Fresh On The Go Ltd	Alloa	A	0
 FRUITFIELD SERVICE STATION LIMITED	Armagh	A	0
 FST (Scotland) Ltd t/a Swagelok Scotland Teesside & Ireland	Aberdeenshire	A	0
+Fuel Fixer ltd	Ashurst Wood	A	0
 Furlong Business Solutions Ltd	Andover	A	4
 Furness Cars and Commercials Ltd	Askam in Furness	A	0
 FURNITURE BROS LTD	Accrington	A	0
@@ -936,7 +941,6 @@ Get Golfing Head office	Ash	A	0,9
 GEW2 Ltd	Annesley	A	0
 GI OIL & GAS LIMITED	Aberdeen	A	0
 Gigaclear Limited	Abingdon	A	0
-GIGACLEAR PLC	Abingdon	A	0
 GILES PUBLICATION SERVICES LTD	Ascot	A	0
 GIVAUDAN UK LTD	Ashford	A	0,4,7
 Giving Hope Care Ltd	Ashford	A	0
@@ -1049,7 +1053,6 @@ Heliwork (Services) Limited	Andover	A	0
 Helix Offshore Crewing Services Ltd	Aberdeen	A	0
 Helix Technologies Limited	Abingdon	A	0
 Hello Bio Limited	Avonmouth	A	0
-Hemel Butchers Ltd	Aylesbury	A	0
 Hen & Chicken Service Station	Alton, Hampshire	A	0
 Hendren Construction Limited	Armagh	A	0
 Herath Associates Limited	Amersham	A	0
@@ -1170,10 +1173,12 @@ JAKSIS LTD (Trading as Nisa Brow)	Altrincham	A	0
 James Dewhurst Ltd	Accrington	A	0,4
 James White Drinks LTD	Ashbocking	A	0
 Jamieson & Carry	Aberdeen	A	0
+Jamieson Management (Scotland) Ltd	Alness	A	0,8
 Jan De Nul UK Limited	Ascot	A	0
 Janus Conservation Limited	Aylesbury	A	0
 Jarsis UK Ltd	Altrincham	A	0
 Jasmin Vardimon Company	Ashford	A	0,3
+Jasper Education & Support Services Limited t/a Jess Care	Ardleigh	A	0
 JATHEESAN LTD	Aylesbury	A	0
 Jay Two En Three Ltd T/a Gareth Rees Newsagents	Aberdare	A	0
 JAYA'S G D LTD T/A JAYAS GERMAN DONNER & DESSERTS	Ardrossan	A	0
@@ -1276,7 +1281,6 @@ Koshia Jose t/a Andover Stores	Andover	A	0
 KP Tippers Ltd	Acton	A	0
 KRISH CONVENIENCE LTD	Aberdeen	A	0
 KRISHNAPILLAI THAVAKUMAR T/A ANDOVER STORE	Aldershot	A	0
-KS Fast Foods Ltd	Aberdeen	A	0
 Kumars Mini Mart Private LTD	Andover	A	0
 L&N Scotland Limited	Aberdeen	A	0
 L'artisan du Chocolat Limited	Ashford	A	0
@@ -1376,6 +1380,7 @@ MAKSONS CONVENIENCE RETAIL LTD	Aylesbury	A	0
 Malankara Mar Thoma Syrian Church Diocese of UK, Europe and Africa	Ashford	A	1
 Malcolm Bastard Bloodstock LTD	Aldbourne	A	0
 Malinggo Restaurant	Aldershot	A	0
+MALINGGO UK LTD	Aldershot	A	0
 MALINI12 LTD T/A Max convenience store	Aberdeen	A	0
 Malthouse Surgery	Abingdon	A	0
 MAMACITA FOUNDATION	Aberdeen	A	0,9
@@ -1500,6 +1505,7 @@ Modvic Group of Companies Limited	Ashford	A	0
 Mohsin Khan t/a Adelles Too	Airdrie	A	0
 Mojo coffee & Food House	Aberdeen	A	0
 Monitor Systems Scotland Limited	Aberdeen	A	0
+Monkey Puzzle Day Nursery Altrincham	Altrincham	A	0
 Monmouthshire Limited TA The Kings Head Hotel	Abergavenny	A	0
 Montane Ltd.	Ashington	A	0
 Moorefield Farm Limited	Alverchurch	A	0
@@ -1531,7 +1537,6 @@ Munal Tandoori LTD	Antrim	A	0
 MV Fruehauf Limited	Airdrie	A	0
 MWCLUBB LIMITED	Aberdeen	A	0
 MY ABASEEN ACCRINGTON LTD	Accrington	A	0
-My Care (Grampian) Limited	Aberdeen	A	0
 My Gelato Ltd	Audley	A	0
 MyKeyPeople Ltd	Andover	A	0
 MYURAN LTD T/A NISA LOCAL	Ashington	A	0
@@ -1640,7 +1645,6 @@ Oakfield Psychological Services Limited	Altrincham	B	0
 Oakfield Surgery	Aylesbury	A	0
 Oakview Medical Practice (85403)	Alexandria	A	0
 Oasis Christian Fellowship	Aberdeen	A	1
-Obelisk Legal Support Solutions Limited	Aylesbury	A	0
 Ocean Installer Limited	Aberdeen	A	0
 Oceaneering International Services Limited	Aberdeen	A	0,4
 OceanWise Limited	Alton	A	0
@@ -1673,6 +1677,7 @@ ORACARE (SCOTLAND) LIMITED	Aberdeen	A	0
 Orano Limited	Abingdon	A	0,4
 Orbit Grill Limited	Acton	A	0
 Ordara Limited	Andover	A	0
+Ordoclub Ltd	Altrincham	A	0
 ORGANIC GRAPE SPIRIT LTD	Ashford	A	0
 Ori healthcare ltd	Andover	A	0
 Oriel Surgery	Antrim	A	0
@@ -1737,6 +1742,7 @@ Petroflow Integrated Consultants LTD	Aberdeen	A	0
 Petrogas North Sea Limited	Aberdeen	A	0,4
 Petrolink Services Limited (UK)	Aberdeen	A	0,4
 Petroventure.UK Ltd	Aberdeen	A	0
+PETTY, WOOD & CO. LIMITED	Andover	A	0
 Peverel Court Limited	Aylesbury	A	0
 PG Village Garage Limited	Aldershot	A	0
 PHAIDRA, LTD	Altrincham	A	0
@@ -1768,6 +1774,7 @@ PLUS BEE.COM LTD	Acton, London	A	0
 PMJ HOSPITALITY LTD T/A FIFE ARM HOTEL	Aberdeenshire	A	0
 PNEUTROL INTERNATIONAL LIMITED	Antrim	A	0
 Podplus Limited	Ashford	A	0
+Poindexter Labs Ltd	Ascot	A	0
 POLOLOKO LIMITED	Accrington	A	0
 Pontifical Institute of the Religious Teachers Filippini	Alton	A	1
 Pontus Research Ltd	Aberdare	A	0
@@ -1869,7 +1876,6 @@ Raycare Ltd T/A Summerhill	Alnwick	A	0
 Raymart Developments Ltd	Ahoghill	A	0
 Rayners (Extra Care Home) Limited	Amersham	A	0
 Raytec Limited	Ashington	A	0
-RB TRAVELS LTD	Ashton-Under-Lyne	A	0
 RCCG Jesus House Aberdeen	Aberdeen	A	0,1
 RCS MOSSLEY LTD	Ashton Under Lyne,	A	0
 RDR ARAM LTD T/A Subway	Aylesbury	A	0
@@ -1896,7 +1902,6 @@ Remap Consulting UK Ltd	Alderley	A	0
 Remyck House	Aldershot	A	0
 Repligen UK Ltd	Altrincham	A	0,4
 Replimune Limited	Abingdon	A	0,4
-Repsol Resources UK Limited	Aberdeen	A	0,4
 Repsol Sinopec Resources UK Limited	Aberdeen	A	0,4
 Request Services Ltd	Alton	A	0
 Resodyn Europe Limited	Aylesbury	A	0
@@ -1980,7 +1985,7 @@ Saffron Indian Restaurant	Abroath	A	0
 Sahar Fried & Grill Chicken Ashton Ltd	Ashton Under Lyne	A	0
 SAHARA WHOLESALE LIMITED	Aldershot	A	0
 Sahil Food Consultancy Limited T/A Great Indian Kitchen	Altrincham	A	0
-Sai Accounting and Business Consultants Limited/ T/A PTOTAX PLUS ACCOUNTANTS	Ashford	A	0
+Sai Accounting and Business Consultants Limited	Ashford	A	0
 SAI Properties services Ltd	Ashford	A	0
 SAI SREE CONSULTING LIMITED	Altrincham	A	0
 SailoTech UK Ltd	Aylesbury	A	0
@@ -2001,7 +2006,6 @@ SANDHU PERI PERI LTD	Aberdeen	A	0
 SANDRACHAIRCOVERS LIMITED	Aberdeen	A	0
 SANGHERA CONSTRUCTION LTD	Ashford	A	0
 Sanibonani Ltd	Altrincham	A	0
-SANT RESTAURANT'S LTD	Ashton Under Lyne	A	0
 Santec Europe Ltd.	Abingdon	A	0
 Santos Diner Ltd	Aylesford	A	0
 SANVI JEWELLERS LTD	Aldershot	A	0
@@ -2026,6 +2030,7 @@ Scotstown Medical Group	Aberdeen	A	0
 Scott and Chase Hair & Beauty Ltd	Amersham	A	0
 Scott and Chase Hair & Beauty Ltd T/A Gatsby & Miller	Amersham	A	0
 Scottish Autism	Alloa	A	0
+Scullion Bruce and Company	Aberdeen	A	0
 SDG	Armagh	A	0
 Seafood Ecosse Limited	Aberdeen	A	0
 Sealand Projects Limited	Aberdeen	A	0,4
@@ -2092,7 +2097,6 @@ Signode UK Ltd	Aldridge	A	0
 Silicon Shops Limited	Alloa	A	0
 Sillywater Ltd T/A Caremark (Arun)	Arundel	A	0
 Silomarg Ltd	Alfreton	A	0
-Sim Trava (North West) Limited	Altrincham	A	0
 Simeon Care for the Elderly	Aberdeen	A	0,9
 Simon Beckett t/a SB Cars	Abingdon	A	0
 Simply Thai Ltd	Alyesbury	A	0
@@ -2133,7 +2137,6 @@ Solax Power UK Limited	Atherstone	A	0,4
 Solstad Offshore UK Ltd	Aberdeen	A	0
 SOPHOS LIMITED	Abingdon	A	0,4
 SOS SALES LTD	Armagh	A	0
-Source Group International Limited	Addlestone	A	0,4
 South Ayrshire Council	Ayr	A	0
 South Beach Medical Centre	Ardrossan	A	0
 South west pubs Ltd	Andover	A	0
@@ -2226,7 +2229,6 @@ Sunmagic Juices Ltd	Ashford	A	0
 SUNNINGHILL FOOD LIMITED	Ascot	A	0
 Sunny's Local Limited	Ashton-Under-Lyne	A	0
 Sunnyside House Limited	Aveley	B	0
-Supasweep Ltd	Apsley Guise	A	0
 Superior Garment Care Ltd trading as Village Dry Cleaners	Armersham	A	0
 Superior Wild Well Energy Services Limited	Aberdeen	A	0,4
 Supplement Factory Ltd	Ashford	A	0
@@ -2241,7 +2243,6 @@ SWAMI HARI LTD	Abertillery	A	0
 SWAN VETERINARY PRACTICE	Aberdeen	A	0
 Swart Evaluation Ltd	Amersham	A	0
 SWD Bespoke Ltd	Ascot	A	0
-Sweepr Technologies UK Branch	Aberdeen	A	0
 Swift Cargo International Limited	Ashton-Under-Lyne	A	0
 SYCAMORE CHURCH RCCG	Ancoats	A	1,9
 SYLHET HOSPITALITY LIMITED	Anglesey	A	0
@@ -2312,12 +2313,15 @@ The Cambridge Practice	Aldershot	A	0
 The Cedars Care Home (Ashford) Ltd t/a The Cedars Care Home	Ashford	A	0
 The Cedars Rest Home	Altrincham	A	0
 The Chip Co	Aylesbury	A	0
+The Cock Inn Mugginton Limited T/A The Cock Inn Mugginton	Ashbourne	A	0
 The Coconut Bunch Ltd T/A The Coconut Bunch	Ayr	A	0
 The Complete Works Alternative Education	Aldgate East	A	0
 The Conveyor and Elevator Company Ltd	Accrington	A	0
+The Coral Pub Company Acquisition Limited	Attleborough	A	0
 THE COYLTON FISH AND CHIPS	Ayr	A	0
 The Curry Kitchen	Aberdeen	A	0
 The Duncombe Arms Limited	Ashbourne	A	0
+The Economic Competitiveness Project Limited	Axbridge	A	0
 The Eltermere Inn	Ambleside	A	0
 The Epiphany Trust	Astley	A	0,1,3,9
 The Gables	Afford	A	0
@@ -2341,7 +2345,6 @@ The Koppers Care Limited T/A The Koppers Specialist Memory Care Home	Axminster	A
 The Koppers Care Ltd T/A The Koppers Specialist Memory Care Home	Axminster	A	0
 THE LAURELS RESIDENTIAL CARE LTD	Aberdare	A	0
 The Lawns Residential care home Ltd	Alvechurch	A	0
-The Legends Indian Restaurant	Alloa	A	0
 The Lennox Practice	Alexandria	A	0
 The Magical Kingdom Nursery and Preschool	Accrington	A	0
 The Marist Schools	Ascot	A	0
@@ -2369,6 +2372,7 @@ The Scottish Crannog Centre Trust	Aberfeldy	A	0,9
 The Scottish Haitian Foundation	Avoch	A	9
 The SP Bar	Andover	A	0
 The Swan Hotel (Warwick Corporation Ltd)	Alresford	A	0
+The Tanera Project	Achiltibuie, Ullapool	A	0
 THE THATCHED TAVERN LTD	Ascot	A	0
 The Tudor (Ayr) Ltd	Ayr	A	0
 The Upham Pub Company Limited TA Upham Inns	Ascot	A	0
@@ -2416,6 +2420,7 @@ TraQs Consulting Limited	Ascot	A	0
 Treloar Trust	Alton	A	0
 TreQ Global Ltd	Abingdon	A	0
 Trinity Peaks Limited	Aylesbury	A	0
+Trinity Support & Care Services Limited	Armagh	A	0
 TRINTUK LIMITED	Altrincham	A	0
 Trouw UK Ltd t/a Trouw Nutrition	Ashbourne	A	4
 Troy IT Consultancy Limited	Ardwick	A	0
@@ -2510,6 +2515,7 @@ VP-AV Ltd	Andover	A	0
 VPJ Healthcare Services Limited	Aberdeen	A	0
 VPN Global Testing Services Ltd	Altrincham	A	0
 VR FOOD & WINE LTD	Ashington	A	0
+VRD Networkers Limited	Amersham	A	0
 Vsim Technology Limited	Altrincham	A	0
 VSK CONSULTANTS LIMITED	Aylesbury	A	0
 VSK RETAIL LTD T/A NEW SPICE OF ASIA	Aberdeen	A	0
@@ -2585,6 +2591,7 @@ Xpert Energy Installations Ltd	Aldermaston	A	0
 Yaal Cash & Carry Ltd T/A One Stop	Aylesbury	A	0
 YANSH TECHNOLOGIES LTD	Amersham	A	0
 Yatson & Co Ltd	Ambleside	A	0
+YATTON MASTOR & CO LTD/Imperial Spice	Avon	A	0
 YB Holding Ltd trading as Bridge of Don Dental & Aesthetic Clinic	Aberdeen	A	0
 YCC Ltd	Acton	A	0
 Yellow Panther Digital Ltd	Ashton-Under-Lyne	A	0

@@ -23,6 +23,7 @@ Aahaar Limited	Orpington	A	0
 Aardvark EM Limited	Ottery St Mary	A	0
 ABBIS FILLING STATION	Ossett	A	0
 ABC Builder (Aiub Building Construction)	Oldham	A	0
+Abdul Wahab	Oldham	A	0
 ABDULLAH HOTEL AND RESTAURANT LIMITED	Oldham	A	0
 Abi-Support Limited	Oxfordshire	A	0
 Abida Khan T/A Lee Street Post Office	Oldham	A	0
@@ -127,7 +128,6 @@ Asystec NI Limited	Omagh	A	0
 ATAMATE CONTROLS LTD	Oxford	A	0
 Atamate Ltd	Oxford	A	0
 ATIF STORE LTD T/A ATIF SUPER STORE	Oxford	A	0
-ATLANTIS MIF LTD	Oxford	A	0
 ATNY LTD	Oldbury	A	0
 ATS ACCOUNTANTS LTD	Oldham	A	0
 ATTIS ZEUS LTD	Oxford	A	0
@@ -173,6 +173,7 @@ Beaconsfield Dental Services	Orpington	A	0
 Beaumont Elms Practice	Oxford	A	0
 Beautiful Voice Limited	Oxford	A	0
 BECKLEY PSYTECH LIMITED	Oxford	A	0
+Behaviour Consulting Limited	Oxfordshire	A	0
 Belgrave Auto Spares Ltd	Oldham	A	0
 BELLA SPICE LIMITED	Oxfordshire	A	0
 BENNYS PROPERTY DEVELOPMENT LTD	Oldham	A	0
@@ -419,7 +420,6 @@ ESA HEALTHCARE LTD	Oldham	A	0
 Essa Food Oldham Ltd T/A Essa Cash & Carry	Oldham	A	0
 Essential Household Oldham Limited	Oldham	A	0
 Essential Support For SME Ltd	Oldham	A	0
-Esso Wholesale Ltd	Oldham	A	0
 Et Al Design Consultants Ltd	Oxford	A	0
 ETHEX INVESTMENT CLUB LTD	Oxford	A	0
 Ethos Hotels Ltd	Oxford	A	0
@@ -462,7 +462,6 @@ Folly Bridge Brasserie Ltd	Oxford	A	0
 FOODPLATE LTD	Oxford	A	0
 Forethought Research	Oxford	A	0
 Form Builders Ltd	Omagh	A	0
-Fortunate Masiye Consulting	Oxford	A	0
 FORWARD CONSTRUCTION AGENCY LTD	Oldbury	A	0
 four heads limited	Oldham	A	0
 FOURWAYS MOT CENTRE LTD	Oldham	A	0
@@ -607,6 +606,7 @@ IMMIGRATION ADVICE SERVICE LTD	Oldham	A	0
 IMPACT INVESTMENT UK	Oldham	A	0
 imperial manchester ltd	Oldham	A	0
 Improvenergy Solutions Ltd	Oldham	A	0
+INDIYA FOOD LIMITED	Orpington	A	0
 Indiya Food Limited T/A Indiya Bar & Restaurant	Orpington	A	0
 INDUS TEXTILES LTD	Oldham	A	0
 INDUSTRIAL DIELECTRICS UK LTD T/A IDI COMPOSITES INTERNATIONAL	Oldbury	A	0,4
@@ -635,9 +635,11 @@ ItSo Creative Ltd	Ongar	A	0
 Ivy Farm Technologies	Oxford	A	0
 J S N Fireaway Ltd TAFireaway Pizza	Orpington	A	0
 J&D UK immigration Services LTD.	Oldbury	A	0
+J&M Care Ltd	Orton Southgate	A	0
 J.V. Growth Limited	Oxford	A	0
 James Elliott Limited	Oakham	A	0
 Jaryah Limited	Oakham	A	0
+JASON GILLETT GROUNDWORKS LIMITED	Oxford	A	0
 Jason Shop Fittings	Ormskirk	A	0
 Javed & Co Accountants	Oldham	A	0
 JB Quick Services Limited	Oldbury	A	0
@@ -683,6 +685,7 @@ Khurana Traders Ltd	Oxford	A	0
 KHYBER BAKERY	Oldham	A	0
 Khyber Catering	Oldham	A	0
 Killymeal Holdings	Omagh	A	0
+KINBADE LTD	Oldham	A	0
 Kinetix Corporate Finance LLP	Oxford	A	0
 Kingsmead Physiotherapy Clinic Ltd	Oxted	A	0
 Klash Limited	Oldham	A	0
@@ -701,6 +704,7 @@ KVH Shuttering	Omagh	A	0
 Kyoto Fusioneering UK Ltd.	Oxford	A	0
 L2S2 Ltd	Oakington, Cambridgeshire	A	0
 Laerdal Medical Limited	Orpington	A	0
+LAFFORD CO LTD	Orpington	A	0
 Lagan Energy Engineering Limited	Omagh	A	0
 Lands' End Europe Limited	Oakham	A	0,4
 Larkmead Services	Oxon	A	0
@@ -714,7 +718,6 @@ Leading Quality Assurance Limited	Orpington	A	0
 LEARN-WORLD.IO LIMITED	Oxford	A	0
 Lee's Mini Market	Oldham	A	0
 Lees Medical Practice	Oldham	A	0
-Leith Hill Plant Ltd	Ockley	A	0
 Liam Bradley Ltd	Omagh	A	0
 Lightricity Ltd	Oxford	A	0
 LILY (OXFORD) LTD	Oxford	A	0
@@ -754,6 +757,7 @@ Mach42 Ltd	Oxford	A	0
 Maddaford Care Services Ltd trading as Lakeside Residential home	Okehampton	A	0
 MAE 2 LTD	Oxfordshire	A	0
 Magdalen College School	Oxford	A	0,9
+Maguire Earthworks Ltd	Omagh	A	0
 MAHALAXMI TRADING LIMITED T/A THE GURKHA PALACE	Oxford	A	0
 Maharaja Drinks Emporium Limited	Oxford	A	0
 Mahteens Beauty Salon Ltd	Oldham	A	0
@@ -1055,7 +1059,6 @@ Pageprop Limited T/A Iffley Dental Care	Oxford	A	0
 PAK REAL ESTATE LIMITED	Oldham	A	0
 Palace International Ltd. (trading as Spectro Jet-Care)	Odiham	A	0
 Panic Deliveries Limited	Oldbury	A	0
-Panjab Logistics Limited	Oxford	A	0
 Pankas Foods Ltd T/A Subway	Oxfordshire	A	0
 Paradise Day Care Limited	Oldham	A	0
 Parados Group Ltd	Oxford	A	0
@@ -1135,7 +1138,6 @@ QuantrolOx Ltd	Oxford	A	0
 Quantum Detectors Ltd	Oxford	A	0
 Quantum Dice Limited	Oxford	A	0
 QUANTUM PERFORMANCE CONSULTANTS LTD	Oldham	A	0
-Quianto Polo Limited	Oxfordshire	A	11
 R & G Sparkes Ltd	Oxted	A	0
 R & S Oakham Ltd	Oakham	A	0
 R Gledhill Limited	Oldham	A	0
@@ -1177,7 +1179,6 @@ Robert May's School	Odiham	A	0
 Rochcare Ltd	Oswaldtwistle	A	0
 Rocket Flair Studios Ltd	Omagh	A	0
 Rockland Greys Limited	Oldham	A	0
-Rohan's Pub Company Ltd T/As The Blue Ball	Oakham	A	0
 ROHMA CONSULTANCY LTD	Oxford	A	0
 Roman Catholic Diocese of Argyll and the Isles	Oban	A	1,10
 Romax Marketing and Distribution Ltd	Orpington	A	0
@@ -1284,6 +1285,7 @@ Smartel Communications Ltd T/A Hunt Smartphones	Oldham	A	0
 SMASHOFFICIAL LIMITED	Oldham	A	0
 Smithy Mushrooms Ltd	Ormskirk	A	4
 Sofa-so-good Oldham Limited	Oldham	A	0
+SOK UK Limited	Okehampton	A	0
 Solid State Logic UK Ltd t/a Solid State Logic	Oxford	A	0,4
 SONALI SUPERMARKET OLDHAM LIMITED	Oldham	A	0
 Sonum International UK Limited	Ockley	A	0
@@ -1291,6 +1293,7 @@ Sorella Restaurant Limited	Oldham	A	0
 SORTLIST LTD	Oxford	A	0
 Soulfood Spices Limited t/a The Ampleforth Arms	Oxford	A	0
 South East London Mind	Orpington	A	0
+SOUTH EAST PHARMA LIMITED	Orpington	A	0
 SP Glass Holdings B.V.	Omskirk	A	0
 SP1 Solutions Ltd	Oxford	A	0
 Sparklean.Ox Limited	Oxford	A	0
@@ -1370,7 +1373,6 @@ TECHNOWSHOP LIMITED	Oldbury	A	0
 Temile Development Company Ltd	Ovington	A	0,4
 Temple Cowley Medical Group	Oxford	A	0
 Temple Street Dental Practice	Oxford	A	0
-TENLITE VENTURES LTD	Oldbury	A	0
 TESMARK LTD	Oldham	A	0
 TFP Fertility Group Limited	Oxford	A	0
 TFP Fertility Holding Ltd	Oxford	A	0,4
@@ -1415,12 +1417,14 @@ The Parochial Church Council of the Ecclesiastical Parish of St Andrew's Oxford	
 The Pasternak Trust	Oxford	A	9
 The Physio Practice Ltd	Oxford	A	0
 The Pizza Munch limited (T/A Pizza Pan Express)	Oldham	A	0
+The Procurement Partnership Limited	Oakington	A	0
 The Rhodes Trust	Oxford	A	0
 The Sleep People	Ossett	A	0
 The Snooty Mehmaan Restaurant Ltd	Oxfordshire	A	0
 THE STAR AND GARTER (THAME) LTD	Oxon	A	0
 The TBP Company & Associates Ltd	Oldham	A	0
 The Three Sisters (N.I) Ltd	Omagh	A	0
+The Traditional Congregation of the Most Holy Redeemer	Orkney	A	1
 The Vine & Spice	Oxford	A	0
 The White Rabbit Pizza Co. Ltd	Oxon	A	0
 The Wild Thyme Hotel Group Limited	Over	A	0
@@ -1452,7 +1456,6 @@ TREES HOTEL LTD T/A TREE HOTEL	Oxford	A	0
 Treetops Nursing Home	Oldham	A	0
 TRES ALCHEMIX LTD	Oxford	A	0
 Triple J Aviation Engineering	Oxford	A	0
-TRISHI ENTERPRISE LIMITED	Oxford	A	0
 TRITON SOFTWARE LTD	Oldmeldrum	A	0
 Triumphant Church International	Orpington	A	9
 TSE Restaurants Limited T/A Xi'an Oxford	Oxford	A	0
@@ -1502,7 +1505,7 @@ Vici Property Group Ltd	Ormskirk	A	0
 VICTORIA BUSINESS ADVISORS LIMITED	Oldham	A	0
 Villa General Store	Oldham	A	0
 Virtual Alliance Limited	Oxford	A	0
-Vishomil Limited	Oldham	B	0
+Vishomil Limited	Oldham	A	0
 VISION HOMES ASSOCIATION	Oldbury	A	0
 Vision Photography Uk Ltd	Oldham	A	0
 Visiting Angels Manchester East	Oldham	A	0
@@ -1579,4 +1582,5 @@ Zion Worl Food Limited	Oxfordshire	A	0
 Ziyun Ltd	Oxford	A	0
 Zooplus Services Limited	Oxford	A	0
 ZS Latest Tech Ltd T/A Royton Phones	Oldham	A	0
+Zubway Ltd	Oldham	A	0
 Zzoomm Plc	Oxford	A	0

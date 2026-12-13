@@ -168,7 +168,6 @@ A1 HALAL MEATS LIMITED	Nottingham	A	0
 A1 PRIVATE HIRE LTD	Nottingham	A	0
 A1 Quality Home Care Limited	Colchester	A	0
 A1 Quality Homecare Ltd	Hastings	A	0
-A1 Sushi Limited trading as Miso Hungry	Slough	A	0
 A2Z diy hardware plumbing and heating merchant ltd	Birmingham	A	0
 A2Z Home Care Services Limited	Watford	A	0
 A2Z HOME SOLUTIONS LTD	Glasgow	A	0
@@ -187,6 +186,7 @@ AAB Home Builds Ltd	Hertfordshire	A	0
 Aadamson House Care Home	Preston	A	0
 AADYA'S HOMES LTD	Ayr	A	0
 Aahana House	Coulsdon	A	0
+AALIA HEALTH CARE LIMITED	Bridlington	A	0
 Aalto HAPS Ltd	Farnborough	A	0
 AAP INVESTMENTS LIMITED T/A Hop Inn	Bournemouth	A	0
 AAR CARS HUB LTD	Croydon	A	0
@@ -251,14 +251,13 @@ Aberdeen Hindu Temple Trust	Aberdeen	A	10
 Abergarw Care Home Limited	Bridgend	A	0
 ABETTER HEALTH LTD	Newport	A	0
 Abide Consulting Ltd TA Driver Hire Romford	Romford	A	0
-Abide Home Care Limited	Brixham	A	0
 ABIEL HOLDINGS LTD T/A LINDENS REST HOME	Manchester	A	0
 Ability Healthcare Cannock Ltd	Walsall	A	0
 Ability Housing Association	Staines	A	0
 Abington Park View Care Home	Northampton	A	0
 Able Care ( Menwinnion) Ltd t/a Menwinnion Country House Care Home	Penzance	A	0
 Able Care Huddersfield Ltd	Huddersfield	A	0
-ABLE HANDS HEALTHCARE LTD	Units 64 A, B & C	A	0
+ABLE HANDS HEALTHCARE LTD	Rochester	A	0
 Ablecare (Helston) Limited	Cornwall	A	0
 AbleCare (Menwinnion) Ltd T/A Menwinnion Country House Care Home	Penzance	A	0
 ABLEGRANGE SEVERN HEIGHTS LTD	Worcester	A	0
@@ -295,7 +294,6 @@ ACE HEALTHCARE SOLUTIONS LIMITED	Walsall	A	0
 Ace Home Care Services Limited t/a Ace Homecare London	London	A	0
 ACE Hotels Trading Ltd	London	A	0
 Ace of Hearts Creative Limited	London	A	0
-Ace24 Healthcare Ltd	Colchester	A	0
 ACEPAY LIMITED TRADING AS THE COTTAGE NURSING HOME	Walsall	A	0
 ACER HEALTH CARE LTD	Birmingham	A	0
 Aces Haven Ltd	Staines	A	0
@@ -358,7 +356,6 @@ Adina Home Care Service Ltd.	Pinner	A	0
 ADL Homestore	Birmingham	A	0
 ADLER HOSPITALITY LIMITED	Slough	A	0
 ADM Care Homes Limited T/A The Beeches	Rushden	A	0
-ADM Healthcare Limited	Wednesbury	A	0
 Adman's Health Care Ltd	Bolton	A	0
 Admax Corporate Homes Ltd	Dudley	A	0
 Admiral Healthcare ltd.	Streatham	A	0
@@ -461,6 +458,7 @@ AK GROCERIES & HALAL MEAT LTD	Birmingham	A	0
 AK HAIRSTYLES LTD	London	A	0
 AK HOT PIZZA 4 U LTD	London	A	0
 AK KEBAB HOUSE LIMITED	Birmingham	A	0
+AK247 HOMES LIMITED	London	A	0
 Akasaka Holding Ltd	Milton Keynes	A	0
 AKB Developments Ltd t/a Cross Keys Hotel	Kelso	A	0
 Akesis Health UK Ltd	London	A	0
@@ -540,8 +538,6 @@ Alcester HomeCare Agency	Alcester	A	0
 Alchemis Holdings Ltd	London	A	0
 Alcis Holdings Limited	Guildford	A	0
 Alcumus Holdings Ltd	Nantgarw	A	0
-Aldanat care services Aldanat Community Hub	Essex	A	0
-ALDANAT CARE SERVICES, Aldanat Community HubThe Street	Essex	A	0
 Aldbourne Nursing Home Ltd.	Marlborough	A	0
 Alder Hey Childrens NHS Foundation Trust	Liverpool	A	0
 Aldersgate Holding Company Limited	London	A	0,4
@@ -739,7 +735,6 @@ Anderson Wilde and Harris	London	A	0
 Andile Homecare LTD	Gloucester	A	0
 Andover Kebab & Pizza House Ltd	Andover	A	0
 Andra Health Ltd	Derby	A	0
-Andras House Limited	Belfast	A	0
 Andrea Healthcare	Ipswich	A	0
 Andrew Homes Ltd	Borehamwood	A	0
 Andrews Sykes Hire	Wednesbury	A	0
@@ -777,8 +772,6 @@ ANH CARE HOMES LTD	Saint Austell	A	0
 Ani's House Ltd	Stourport-on-Severn	A	0
 Animal Plant and Health Agency	Addlestone	A	0
 Anita Larkin T/A White Hill House	Chesham	A	0
-ANKH Concepts Hospitality Management Limited	London	A	0
-ANKH HOUSES LTD	London	A	0
 Anley Hall Nursing Home	Settle	A	0
 AnM Home Solutions Ltd	Mitcham	A	0
 Ann Tuplin Care Homes Ltd	Brigg	A	0
@@ -835,6 +828,7 @@ Applegarth Care Home Limited	Maidenhead	A	0
 Apples and Honey Nightingale CIC	London	A	0
 Appleton Assets Management Ltd T/A 'The Jar, Healthy Vending'	London	A	0
 Appletree Dental Studio (Herne) Ltd	Herne	A	0
+Applewood Healthcare (Peterborough) LLP t/a Cherry Grove Nursing Home	Peterborough	A	0
 April Holdings Ltd	London	A	0
 Aqffin Limited t/a Muku Hair Salon	London	A	0
 Aquarius Population Health	London	A	0
@@ -872,7 +866,6 @@ Ardonagh Specialty Holdings Ltd.	London	A	0
 ARG BUSINESS ASSOCIATES LIMITED t/a Redcroft Care Home	Colwyn Bay	A	0
 ARG Global Ltd t/a Tarry's Residential Home	Enfield	A	0
 Aria Development Holdings Limited	London	A	0
-Aria Healthcare Group Ltd	Colchester	A	0
 Ariana Banqueting Hall	London	A	0
 Ariel Healthcare	Chard	A	0
 ARIES GLOBAL SOFTWARE HOLDING LIMITED	London	A	0
@@ -945,7 +938,6 @@ Ashbrook Care Home	Coalisland	A	0
 Ashburton House Care Home Ltd	Ashburton	A	0
 Ashby Falcon Ltd t/a The Falcon Hotel	Northampton	A	0
 Ashby Hastings Cricket Club	Ashby De La Zouch	A	11
-Ashcroft Hollow Care Home	Cannock	A	0
 Ashdown Care Homes Limited	Ponteland	A	0
 Ashdown House Care Home	Daventry	A	0
 Asheborough House Care Centre ltd	Kingston Upon Thames	A	0
@@ -1049,6 +1041,7 @@ Atalanta Healthcare Services Limited	London	A	0
 ATC Holdings Limited	Poyle	A	0
 Atcha Holdings Limited	London	A	0
 ATFGROUP LIMITED T/A IT House UK	London	A	0
+Athena Care Homes (Gaywood) Limited	Laindon	A	0
 Athena Care Homes (Monmouth) Limited	Laindon,	A	0
 Athena Housing and Support Limited	Kempston	A	0
 ATHERTON HOUSE NURSERY LIMITED	Liverpool	A	0
@@ -1086,10 +1079,12 @@ AUTO CLINIC (HIGH WYCOMBE) LIMITED	High Wycombe	A	0
 AUTO HUB & TRADING LTD	West Bromwich	A	0
 AUTO SPA HAND CAR WASH LTD	Southampton	A	0
 Automation Holdco Limited	Farnborough	A	0
+AutoScale HQ	Edinburgh	A	0
 Autumn Lodge Hove Ltd	Hove	A	0
 Auxilium Housing Association	Blackburn	A	0
 AUXILLIUM HOUSING GROUP LIMITED	London	A	0
 AV Haulage Ltd	Iver	A	0
+AVA CARE GROUP LTD T/A Highfield Residential Home	Dudley	A	0
 AVALERE HEALTH GLOBAL LIMITED	London	A	0,4
 Avalon Guest House - Hyde Park Guest House	Leeds	A	0
 Avana Healthcare Limited	Kent	A	0
@@ -1219,6 +1214,7 @@ Balshaw's CE High School	Leyland	A	0
 BALTI HOUSE DUNMOW LTD	Cambridge	A	0
 Balti Hut Earlsdon Ltd	Coventry	A	0
 bambooh Hook Norton Ltd	Hook Norton	A	0
+Bamburgh House Ltd	Colchester	A	0
 Bamford Care Homes Limited	Plymouth	A	0
 Bampton Healthcare Ltd	Bampton	A	0
 Banbury Heath Ltd	Surrey	A	0
@@ -1446,7 +1442,6 @@ Bespoke Healthcare Ltd	Preston	A	0
 BESPOKE HOME PRODUCTS LIMITED	South Ruislip	A	0
 Bespoke Home Services Limited	Isleworth	A	0
 Bespoke Hotels (Cotswolds) Ltd	Newport	A	0
-Bespoke Hotels (ISIS) 2 Limited	Warrington	A	0
 Best At Home Adult Care Private Limited	Altrincham	A	0
 Best at home adult care private limited	Broadheath,Altrincham	A	0
 Best At Home Domiciliary Care Services Ltd	Mitcham	A	0
@@ -1471,6 +1466,7 @@ Better Home Care Services Limited	London	A	0
 Better Homes Build Limited	London	A	0
 BEVERLEY LEISURE HOMES LIMITED	Beverley	A	0
 Beverley Park Nursing Home	Manchester	A	0
+Bexley Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 Bexleyheath Curry House Ltd T/A Radhuny Express	Bexleyheath	A	0
 Beyond Health Limited	London	A	0
 Beyond Holdings Limited	Newmarket	A	0
@@ -1486,7 +1482,6 @@ Bicester Health Centre	Bicester	A	0
 Bicester Specsavers Hearcare Limited	Bicester	A	0
 Bickiepegs Healthcare Limited	London	A	0
 Biddlestone Health Group	Newcastle upon Tyne	A	0
-BIG HEALTHCARE LIMITED	Stoke-On-Trent	A	0
 Big Hearts Community Trust	Edinburgh	A	0
 Big Hearts Recruitment Ltd	Andover	A	0
 Big Huge Money Ltd	London	A	3
@@ -1506,7 +1501,6 @@ BIOS Health Ltd	Cambridge	A	0
 BIOSPHERE HERBAL LTD	Northampton	A	0
 Bira care homes ltd TA Avenue road Nursing Home	Abergavvany	A	0
 Birches Head Medical Centre	Stoke-on-Trent	A	0
-BIRCHFIELD HOTEL LTD	Catford	A	0
 Birchfield Residential Care Home Limited	Blackburn	A	0
 Birchills Health Centre	Walsall	A	0
 Birchlands (Haxby) Limited	Haxby	A	0
@@ -1541,7 +1535,6 @@ BISS HAIRDRESSERS LTD	Luton	A	0
 Bistre Nursing Home,	Buckley	A	0
 BITAK HEALTHCARE LIMITED	Boscombe Down Business	A	0
 Bitterne Care Homes Ltd T/A St Katherine Care Home	Southampton	A	0
-Bixely Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 BIZGROW HOLDINGS LTD	Essex	A	0
 BJS HAULAGE LIMITED	Wednesbury	A	0
 Black Country Healthcare NHS Foundation Trust	West Bromwich	A	0
@@ -1597,7 +1590,6 @@ Blue Heart Clinics	Dunstable	A	0
 BLUE HERON CATERING LIMITED T/A BANGALORE EXPRESS	London	A	0
 Blue Heron Research Partners (UK) Limited	London	A	0,4
 BLUE HOMES CARE LIMITED	Ilford	A	0
-Blue Horizon Asset Management Limited	London	A	0
 BLUE HORSE CONSTRUCTION LTD	Slough	A	0
 Blue Horse Group Ltd	Peterborough	A	0
 BLUE HORSE RETAIL LIMITED	Inkberrow	A	0
@@ -1645,7 +1637,6 @@ Boarbank Hall Convalescent Home	Grange-over-sands	A	0
 Boars Tye Residential Home Limited	Witham	A	0
 Boars Tye Residential Home Ltd	Witham	A	0
 Bod Heulog Dental Care Ltd	Rhyl	A	0
-Bodmin Specsavers Hearcare Limited	Bodmin	A	0
 Body and Mind Healthcare Clinic	London	A	0
 Body Logic Health Ltd	London	A	0
 Bog Brew Beers Limited t/a Six Hills Brewing	Stevenage	A	0
@@ -1728,6 +1719,7 @@ BRANCASTER HOMECARE LIMITED	Kendal	A	0
 Brand Design Hub LTD	London	A	0
 BRANDED HOUSEWARES LTD	Wolverhampton	A	0
 BRANDS BY JANAN (CHEETHAM HILL) LIMITED	Manchester	A	0
+BRANDS BY JANAN (CHEETHAM HILL) LIMITED T/A JANAN	Manchester	A	0
 Bransford Lodge Ltd T/A The Bank House Hotel, Spa & Golf Club	Bransford	A	0
 Branston & Heighington Family Practice	Branston	A	0
 Brave Hearts International Limited	Ilford	A	0
@@ -1780,8 +1772,10 @@ Brightblessing Healthcare Ltd	Milton Keynes	A	0
 Brighter Beginnings (HW) Ltd	London	A	0
 Brighter Day Care at Home Ltd	Salisbury	A	0
 Brighter Days Care at Home Ltd	Durrington	A	0
+Brighter Futures Homes Limited / Monica House	Whetstone	A	0
 Brighter Hope Fishing (Shetland) Ltd	Lerwick	A	0
 BRIGHTER HORIZON HOMES LIMITED	Coulsdon	A	0
+Brighter Horizons Residential Care LTD	Luton	A	0
 Brighton & Hove Albion Football Club	Brighton	A	0,11
 Brighton & Hove Albion Women's Football Club	Brighton	A	11
 Brighton & Hove City Council	Hove	A	0
@@ -1812,7 +1806,6 @@ BritMed Healthcare Ltd	Chatham	A	0
 Brittania Hindu (Shiva) Temple Trust	London	A	10
 Brixton Foods Halal Meat LTD	London	A	0
 Brixton Hill Group Practice	Brixton	A	0
-Broadlands Hall Ltd	Nr Haverhill	A	0
 Broadlands Residential Care Home Ltd t/a Broadlands Care Home	Nottingham	A	0
 Broadleys Veterinary Hospital	Stirling	A	0
 Broadoak Group of Care Homes	Nottingham	A	0
@@ -1888,6 +1881,7 @@ BRYN ILLTYD CARE HOME LTD	Carmarthen	A	0
 Bryn Yr Haul Nursing Home	Mold	A	0
 Brynhaulog Limited T/A Sunnybank Care Home	Newport	A	0
 Bryson House Ltd	Milton Keynes	A	0
+BSB HAULAGE LTD	Southall	A	0
 BSH Home Appliances Ltd	Wolverton	A	0,4
 BSHINE HAIR &BEAUTY LTD	Kent	A	0
 BSK DW Holdings Limited	Duxford	A	0
@@ -1937,7 +1931,6 @@ Burton Hunt	Lincoln	A	0
 Bury House Dental Practice	Stowmarket	A	0
 Busby House Dental Centre Limited	Harrow	A	0
 Busbys Hair and Beauty Limited	Ealing	A	0
-Bush House Pembroke Holding Limited t/a Glanenig Carehome	Talgarth	A	0
 Bush House Pembroke Limited	Pembrokeshire	A	0
 Bush House Veterinary Group	Llandeilo	A	0
 Bushey Heath Dental Centre	Herts	A	0
@@ -2101,12 +2094,10 @@ Care Horizons ltd	Yate	A	0
 CARE IN HANDS LIMITED	Saundersfoot	A	0
 Care Moments Healthcare Ltd	Crawley	A	0
 Care Partners Health Care LTD	Dunfermline	A	0
-Care Provision Healthcare Limited t/as Philia Lodge Rest Home	Peterborough	A	0
 Care Solutions Homecare Ltd	Stranraer	A	0
 care solutions st helens limited T-A	St.Helens	A	0
 Care To You Healthcare Limited	Eastbourne	A	0
 Care with Heart	Abingdon	A	0
-Care+ Medicines Limited T/ A Wilmslow Road Pharmacy - Chemists & Health Clinic	Manchester	A	0
 Care4us health Care Limited	Bury	A	0
 Carebase (Colchester) Limited trading as Alderwood Care Home	Colchester	A	0
 Carebase (Hemel) Limited t/a Water Mill House Care Home	Hertfordshire	A	0
@@ -2122,6 +2113,7 @@ Carelink Homecare Services LTD	Bangor	A	0
 Carelytical Home Care Limted	Accrington	A	0
 CareMax Homecare Services Ltd	Brentwood	A	0
 Careplex Limited (t/a Tudor Rose Rest Home)	Birmingham	A	0
+Careplus Health Limited	Manchester	A	0
 CarePlus Healthcare Services Ltd	London	A	0
 Carers at Home limited	Godalming	A	0
 Carers Direct Homecare	Leicester	A	0
@@ -2189,7 +2181,6 @@ Cass Hayward LLP	Chepstow	A	0
 Castle Craig Hospital	West Linton	A	0
 Castle Grove Nursing Home	Tiverton	A	0
 Castle Grove Retirement Home Partnership	Tiverton	A	0
-Castle Harbour Investments Limited	London	A	0
 Castle Hayes Pursey LLP	London	A	0
 Castle Healthcare Practice	Nottingham	A	0
 Castle Hill House Ltd	Bodmin	A	0
@@ -2296,6 +2287,7 @@ Chailey Heritage Foundation	Lewes	A	0
 Chain of Hope	London	A	0,9
 CHAKRA HOLIDAYS & EVENTS LIMITED T/A CHAKRA HOLIDAYS	West Midlands	A	0
 CHALCRAFT HALL LTD t/as Chalcraft Hall Care Home	Bognor Regis	A	0
+Chalemere Limited t/a Ashfield Court Care Home	Harrogate	A	0
 Champion Health Plus Ltd	Fareham, Lee-on-the-Solent	A	0
 CHAMPNEYS HENLOW LIMITED	London	A	0
 Chandlers Garage Holdings Limited	Kent	A	0,4
@@ -2749,15 +2741,17 @@ COTTAGE HOMECARE SERVICES LTD.	Heywood	A	0
 Cotteswold House Dental Care (Gloucester) Ltd	Gloucester	A	0
 Cottongrass Homes Limited	Bramhall	A	0
 Coulson and Collings Care Home LTD	Bolton	A	0
+Country Court Care Homes 10 Limited	Peterborough	A	0
 Country Court Care Homes 10 Limited	Werrington	A	0
 Country Court Care Homes 11 OpCo Limited	Peterborough	A	0
 Country Court Care Homes 13 OpCo Limited	Peterborough	A	0
-COUNTRY COURT CARE HOMES 14 LIMITED	Peterborough	A	0
+Country Court Care Homes 14 Limited	Peterborough	A	0
 Country Court Care Homes 15 OpCo Limited	Peterborough	A	0
 Country Court Care Homes 2 Ltd	Werrington	A	0
 Country Court Care Homes 3 OpCo Limited	Werrington	A	0
 Country Court Care Homes 5 Limited	Peterborough	A	0
 COUNTRY COURT CARE HOMES 6 LIMITED	Werrington	A	0
+Country Court Care Homes 6Limited	Peterborough	A	0
 Country Court Care Homes 7 Opco Limited	Werrington	A	0
 Country Court Care Homes Limited	Werrington	A	0
 Country Homes For Children Limited	Stone	A	0
@@ -2920,6 +2914,7 @@ Curry In A Hurry Limited	Southampton	A	0
 Curryz House Ltd	Leeds	A	0
 CUSTOM HOME CARE LTD.	Sheffield	A	0
 Cut the Mustard (Holdings) Limited	Biddulph	A	0
+Cutrale Group Holdings Limited	London	A	0
 Cutting Edge Music (Holdings) Ltd	London	A	0,4
 CW Holborn Limited T/A Chaiiwala	London	A	0
 Cwm Cartref Care Home	Pontardawe	A	0
@@ -3002,6 +2997,7 @@ Dartford Home Care ltd t/a Home Instead Dartford	Erith	A	0
 DARUL HADIS LATIFIAH NORTHWEST	Oldham	A	0
 Darul Uloom Azizia Hussainia	London	A	9
 Darwen Healthcare (Dr M Ninan and Partners)	Blackburn	A	0
+Darwen Healthlink	Darwen	A	0
 Dascare Home Ltd	Wolverhampton	A	0
 Dash Care T/A Oak House Care Home	Axminster	A	0
 DASH LINEN HIRE (UK) LTD	London	A	0
@@ -3014,7 +3010,6 @@ Daughters of Mary Help of Christians	Liverpool	A	1,9,10
 Daughters of the Heart of Mary	Wimbledon	A	1
 Davenport Manor Residential Home Ltd	Stockport	A	0
 Daventry Healthcare Limited	Daventry	A	0
-DAVID & HANNAH DOWNEY T/A THE BANK	Newry	A	0
 David Cargill House SCIO	Glasgow	A	0
 david haward associates, chartered architects	St David'S	A	0
 David Hockney UK Limited	London	A	0
@@ -3055,6 +3050,7 @@ Delphic HSE Solutions Limited	Camberley	A	0,4
 DELPHINE HOMECARE LIMITED	Western Super Mare	A	0
 Delrose House Ltd	Ilford	A	0
 Delta H Consulting Ltd	London	A	0
+Delta Healthcare	Hull	A	0
 Delta HV Limited	Polegate	A	0
 Delta Slaley Hall Op Co Limited Slaley Hall Hotel	Hexham	A	0
 Delton Homes Limited	Derby	A	0
@@ -3084,6 +3080,7 @@ Dependable Home Care Services	Worcester	A	0
 Dependable Social & Mental Health Limited	Abingdon	A	0
 DEPOT HIRE LTD	Berwick Upon Tweed	A	0
 Dept UK Holding Ltd	Manchester	A	0
+Derby and Burton Hospitals Charity	Derby	A	0
 Derby Care Home Ltd t/a Westside Nursing Home	Derby	A	0
 Derby Desserts Destiny Ltd t/a Heavenly Desserts	Derby	A	0
 Derby Halal Meat Limited	Derby	A	0
@@ -3098,7 +3095,6 @@ DES Healthcare Ltd	Lincoln	A	0
 Desai Care Homes	Bristol	A	0
 DESERT HARBOUR UK LTD	Birmingham	A	0
 DESI TENT HIRE LIMITED	Leicester	A	0
-DESSERT SHOP HOLDINGS LTD	Wolverhampton	A	0
 Desserts Hub Limited T/A Heavenly Desserts	London	A	0
 Destined Home Care Support Ltd	Bedford	A	0
 DESTINY HAVEN CHILDCARE LTD	London	A	0
@@ -3147,7 +3143,7 @@ Digital Asset Holdings UK LTD	London	A	0
 Digital First Holdings UK Limited	London	A	0
 Digital Health and Care Wales	Cardiff	A	0
 Digital Health Intelligence Ltd	London	A	0
-DIGITAL SERVICES HUB LIMITED	London	A	0
+DIGITAL SERVICES HUB LIMITED	London	B	0
 Dignified Homecare	Hornchurch	A	0
 Dignity Direct Homecare Ltd	London	A	0
 DIGNITY EXPRESS HEALTH CARE LTD	Coventry	A	0
@@ -3273,6 +3269,7 @@ DR Alia Faki trading as AF Dental Hackney	London	A	0
 Dr Altaf Hussain	Huddersfield	A	0
 Dr Carmel Morris and Partners, Heald Green Health Centre 2	Cheadle	A	0
 Dr Challoner's High School	Little Chalfont	A	0
+Dr Haider & Partners	Coventry	A	0
 DR HAMMER LTD	London	A	0
 Dr Harris & Partners	Glasgow	A	0
 Dr Holden and Partners	Matlock	A	0
@@ -3290,7 +3287,6 @@ Dragonfly Holdings Ltd	London	A	0
 Dragonheart Homes Limited	Orton Southgate	A	0
 DRAYCOTE HOTEL & WHITEFIELDS GOLF COMPLEX	Rugby	A	0
 Drayton Manor High School	London	A	0
-Dream Care Norwich Ltd TA Fuchsia Homecare Norwich	Taverham	A	0
 DREAM GLOBAL HOLDINGS (UK) LTD	London	A	0
 Dream Home Care Ltd.	Wembley	A	0
 Dream Home Creations Ltd	Slough	A	0
@@ -3320,6 +3316,7 @@ Drym Health Ltd	Leicester	A	0
 DS Homecare Ltd t/a DS Homecare	Manchester	A	0
 DS PUBLIC HOUSE LTD T/A MARQUESS OF EXETER	Oakham	A	0
 DSL Care Ltd T/A Wellcross Grange Nursing Home	Horsham	A	0
+DSSB Merry Hill Ltd T/A Guardian Jewellery	West Midlands	A	0
 DST Holdings Ltd	Halifax	A	0
 DT HEALTH & FITNESS SOLUTIONS LT	London	A	0
 DT RETAIL LTD T/A HINCKLEY OFF LICENSE	Hinckley	A	0
@@ -3470,7 +3467,6 @@ ECO GREEN HOME GRANTS LTD	Slough	A	0
 ECO HEATING WM LTD	Birmingham	A	0
 ECO HOME PLANS LTD	Birmingham	A	0
 Eco Homes Direct Ltd	Cardiff	A	0
-ECO HOMEZ LIMITED	London	A	0
 ECO HORIZON LTD	Slough	A	0
 Eco Sourcing Hub LTD	Sale	A	0
 Eco Travel Private Hire Ltd	Stoke On Trent	A	0
@@ -3560,6 +3556,7 @@ Elisabete Sousa Hair Limited	London	A	0
 ELITE CARE AT HOME LTD	Dumfriesshire	A	0
 ELITE CARE HOMES LTD	Birmingham	A	0
 Elite Choice Home Care Ltd	Sayers Common	A	0
+ELITE HIMALAYAN ADVENTURES PRIVATE LIMITED	Basingstoke	A	0
 Elite Home Care Services Ltd	Hartlepool	A	0
 Elite Hotels (Rotherwick) Ltd	Forest Row	A	0
 Elite Housewares(UK) Ltd	Luton	A	0
@@ -3603,6 +3600,7 @@ Embassy of the Hashemite Kingdom of Jordan	London	A	5
 EMBASSY OF THE REPUBLIC OF HAITI	London	A	5
 Embellish Harrow Ltd T/A Embellish Hair And Beauty	London	A	0
 Embrace Healthcare Ltd	Doncaster	A	0
+EMERALD CARE HOME LTD	Bournemouth	A	0
 EMERALD HOUSE LETTINGS LTD	London	A	0
 EMERALDS HOLDINGS LTD	London	A	0
 EMJ &GP Ltd trading as Park View Care home	Neath	A	0
@@ -3810,6 +3808,7 @@ FACULTY OF PUBLIC HEALTH OF THE ROYAL COLLEGES OF PHYSICIANS OF THE UNITED KINGD
 FAIR EVER HOUSING LTD	London	A	0
 FAIR PRICE HOME DECOR CROYDON LTD	Croydon	A	0
 Fairburn House	Muir Of Ord	A	0
+Faircross Care Home London Limited	Essex	A	0
 FAIRDENE LODGE CARE HOME LIMITED	Hove	A	0
 Fairfield Healthcare LTD	Lyme Regis	A	0
 Fairfield Independent Hospital	St Helens	A	0
@@ -3866,7 +3865,6 @@ Farrington Homes Limited	Kenton	A	0
 Fastflow Heating and Plumbing Ltd	Preston	A	0
 FASTLINK HAULAGE LTD	Normanton,	A	0
 Fat Badger Harrogate (UK) Ltd	Harrogate	A	0
-FAT CAT HOSPITALITY LIMITED	Coventry	A	0
 Fat Cat Leisure Hampton Ltd	Hampton	A	0
 FAT RASCAL HOSPITALITY LIMITED T/A THE ROYAL HOTEL	Carnforth	A	0
 Fauld Nursing Home	Burton-On-Trent	A	0
@@ -4039,7 +4037,6 @@ Forest Residential Care Homes Ltd	London	A	0
 Forest View Residential Care Home	Walthamstow	A	0
 Forester Holdings (Europe) Limited	Bromley	A	0,4
 FOREVER KIN HEALTHCARE LTD	Swansea	A	0
-FOREVER WARM HOMES LIMITED	Newtownhamilton	A	0
 Forfar Hardware Ltd (Trading as David Irons - DIY Homeware & Department Store)	Forfar	A	0
 Forfar Hot Food Limited	Essex	A	0
 Forge Care Homes Ltd	Cardiff	A	0
@@ -4227,7 +4224,6 @@ GENERAL HEALTHCARE LTD	Hayes	A	0
 General High Voltage Industries Ltd	Bridgnorth	A	0
 General HVAC Solutions UK Ltd	Elstree	A	0,4,7
 General Store Pentre Halkyn Ltd	Liverpool	A	0
-Generate UK Holdings Limited	London	A	0,4
 Generated Health Limited	London	A	0
 Generator Hostels Ltd	London	A	0,4
 Genese Moorland Hotel Limited T/A The Moorland Hotel	Plymouth	A	0
@@ -4286,6 +4282,7 @@ GILL HK LTD	Bradford	A	0
 Gill's Transport Heathrow Ltd	Hemel Hempstead	A	0
 Gillaroo Lodge Nursing Home Limited	Larne	A	0
 GILLS HAULAGE LTD	Slough	A	0
+GILLS TRANSPORT HEATHROW LTD	Hemel Hempstead	A	0
 Gilpin Lodge Country House Hotel Limited	Windermere	A	0
 Giltbrook Health Care Limited	Nottingham	A	0
 GINGER & SPICE HAYES LTD	Hayes	A	0
@@ -4315,6 +4312,7 @@ Gleam Healthcare Ltd	Doncaster	A	0
 Glen Dimplex Home Appliances Ltd	Prescot	A	0
 Glen Rothay Hotel Ltd	Ambleside	A	0
 Glenavon House Hotel 1982 Ltd	Cookstown	A	0
+Glencare Homes Limited	Exeter	A	0
 Glencarron Homes Ltd	Newry	B	0
 Glencoe Care Limited t/a Glencoe Nursing Home	Hayle	A	0
 Glendola Leisure (Holdings) Limited	Heathrow	A	0
@@ -4497,7 +4495,7 @@ green bridge community housing	Sheffield	A	0
 GREEN HALL HOUSING LIMITED	Birmingham	A	0
 Green Harvest Capital Consulting Limited	Exeter	A	0
 GREEN HEALTH UTILITIES SERVICES LTD	London	A	0
-Green Hill Band Ltd	Kingsclere	A	0
+Green Hill Band Ltd	Heckfield	A	0
 Green Hollow Veterinary Surgery	Shrewsbury	A	0
 Green Home Plans Limited	Birmingham	A	0
 GREEN HYBRID GLOBAL LTD	Leicester	A	0
@@ -4560,7 +4558,6 @@ Grosvenor Gardens Holdings Limited	London	A	0
 Grosvenor House Suites	London	A	0
 GROSVENOR PARK CARE HOME	Manchester	A	0
 Grounded Kitchen in High Wycombe	High Wycombe	A	0
-GROUP ENTERTAINER LTD T/A SUMMER HOUSE BAR & GRILL	Birmingham	A	0
 Grove Green Healthcare Ltd T/A BowerChemist	London	A	0
 Grove Hill Care Home	Highworth	A	0
 Grove House Practice	Runcorn	A	0
@@ -4613,6 +4610,7 @@ Guyatt House Care Ltd	Cambridge	A	0
 GVL HANTS LTD T/A PREMIER	Petersfield,	A	0
 Gwendolen House Nursery School Limited	London	A	0
 Gwernllwyn Care Home	Llanelli	A	0
+GYM4LESS HOUNSLOW LTD	Hounslow	A	0
 H & A Bal Haulage Ltd	Hounslow	A	0
 H & A KEBAB LTD	Swindon	A	0
 H & C Aircon Limited	Harrow	A	0
@@ -4677,7 +4675,7 @@ H Birds Ltd	Reading	A	0
 H D HIRANI BUILDERS LTD	Welling	A	0
 H D Retail Limited	Carshalton	A	0
 H Dawson Sons and Company (Wool) Ltd	Shipley	A	0,4
-H E DIRECT LTD	London, England,	B	0
+H E DIRECT LTD	London, England,	A	0
 H Equestrian Limited	Newent	A	0
 H G Walter Limited	London	A	0
 H Huntsman & Sons Ltd	London	A	0
@@ -5276,6 +5274,7 @@ Hammersmith and Fulham Partnership	London	A	0
 HAMMERSMITH HEALTHCARE LTD	London	A	0
 HAMMERSMITH ISLAMIC ASSOCIATION	London	A	9
 Hammersmith Medicines Research Ltd	London	A	0
+Hammersmith Preschool Willows Limited	London	A	0
 Hammerson Plc	London	A	0,4
 Hammertech Software UK Ltd	London	A	0,2,4
 Hammond Partners LLP	London	A	0
@@ -5417,7 +5416,6 @@ HANGAR 13 UK LIMITED	Brighton	A	0,4
 HANGERCRAFT LIMITED	London	A	0
 Hanging Heaton Cricket Club	Batley	A	11
 HANGLETON CHAUDHARI BURGER LIMITED	Hove	A	0
-HANGLETON DENTAL PRACTICE LIMITED	Hove	A	0
 Hangloose London	Greenhithe	A	0
 HANGMAN LONDON LTD	Kew Gardens	A	0
 Hanh Hoang T/a Nail Plaza	Twickenham	A	0
@@ -5556,7 +5554,6 @@ Happy Family Care Services Ltd	Carshalton	A	0
 Happy Finish Ltd	London	A	0
 HAPPY FOOD LIMITED	London	A	0
 HAPPY FOOD STREET LTD T/A Happy Eats	Glasgow	A	0
-HAPPY HEALTHY LIFE	Hastings	A	0
 HAPPY HEAVEN LTD	Bury	A	0
 Happy Home Store Limited	London	A	0
 Happy Hour Productions Ltd	Bristol	A	0,3
@@ -5607,6 +5604,7 @@ HARBANS GENERAL TRADING UK LIMITED	Hayes	A	0
 Harbert Management Corporation (Europe) LLC	London	A	0,4
 Harbor Global UK Professional Services Ltd	London	A	0,4
 Harbor Housing C.I.C	Bracknell	A	9
+Harbor Lights Entertainment (UK) Limited	Nottingham	A	0
 Harborne Academy	Birmingham	A	0
 Harborne Cricket Club	Birmingham	A	11
 Harborne Medical	Harborne	A	0
@@ -5643,6 +5641,7 @@ HARDING CHIROPRACTIC LIMITED	Dunkirk	A	0
 Harding Loevner (UK) Ltd.	London	A	0,4
 HARDING STORE LIMITED	London	A	0
 HARDLEY SOLUTIONS LTD	London	A	0
+Hardlife UK Ltd	Milton keynes	A	0
 Hardman Structural Engineers Ltd	London	A	0
 HARDMAN TRADING LTD	Liverpool	A	0
 Hardwick Dene Limited	St Neots	A	0
@@ -5747,7 +5746,6 @@ Harley Street Dental Studio	London	A	0
 Harley Street ENT Clinic Ltd	London	A	0
 Harley Street Fertility Clinic	London	A	0
 Harley Street Gynaecology Ltd	London	A	0
-Harley Street Healthcare Limited	Sheffield	A	0
 Harley Street Hearing	London	A	0
 HARLEY STREET HOSPITAL LTD	London	A	0
 Harley Street Injectables Limited	London	A	0
@@ -5894,6 +5892,7 @@ HARROW FOOD & WINE (UK) LTD	Harrow	A	0
 Harrow Food Centre	Harrow	A	0
 Harrow Health CIC	Northwood	A	0
 HARROW HIGH SCHOOL	Harrow	A	0
+Harrow Hospitality Ltd -T/A- Spice Village	Harrow	A	0
 Harrow Independent College	London	A	0
 HARROW KITCHEN LTD	Pinner	A	0
 Harrow Lane Dental Surgery	East Sussex	A	0
@@ -6046,12 +6045,14 @@ Haseltine Lake Kempner LLP	Bristol	A	0
 Hash Foods Ltd T/A Subway	Leeds	A	0
 HASH MINDS SOLUTIONS LTD	Coventry	A	0
 HASH PHOENIX LIMITED	Ilford	A	0
+HASH, Ltd.	London	A	0
 HASHAM & SONS LTD.	Birmingham	A	0
 Hashdex Europe Limited	London	A	0
 HASHEM CONSULTANCY LTD	London	A	0
 Hashim Omar Abbas T/A Well Done	Brighton	A	0
 HASHMI INTERNATIONAL LTD	Hornchurch	A	0
 HASHMITE ENTERPRISE LTD	Birmingham	A	0
+Hashtag Hive Limited	Horsham	A	0
 HASHTAG RESTAURANTS LTD	Bolton,	A	0
 Hasib Food Trading Ltd	London	A	0
 Hasienda Limited t/as Casa De Moor	Chorlton	A	0
@@ -6095,7 +6096,6 @@ HASU BIOTECH LTD	Berkshire	A	0
 HASUNA MEDIA LTD	London	A	0
 Hat Trick Productions Ltd	London	A	3
 Hatch & Mason Ltd	London	A	0
-HATCH & ROCKET LTD T/A TRIBEZ STEAK & GRILL	Rochdale	A	0
 HATCH ASSOCIATES LIMITED	London	A	0,4
 Hatch Brothers Limited	Magherafelt	A	0
 Hatch End High School	Harrow	A	0
@@ -6826,6 +6826,7 @@ HECKFIELD CATERING LIMITED	London	A	0
 Heckfield Management Limited t/a Heckfield Place	Hook	A	0
 Heckler & Koch (UK) Limited	Nottingham	A	0
 Hecny Forwarding Limited	Hayes	A	0
+Hecny Logistics Limited	Hayes	A	0
 Hectic Lifestyles Ltd	Rochester	A	0
 Hector Fabio Osorio Rios	London	A	0
 Hector House (Glasgow) Limited	Glasgow	B	0
@@ -6878,6 +6879,7 @@ HEKSH LIMITED t/a Northwood Convenience Store	Northwood	A	0
 HEL Ltd	Borehamwood	A	0
 Helaba-Landesbank Hessen Thringen	London	A	0
 Helabhoomi Products Limited	Grays	A	0
+Helabhoomi Products Ltd	Grays	A	0
 Helen & Douglas House	Oxford	A	0
 Helena Biosciences Europe	Gateshead	A	0
 Helenmaa LTD	Reading	A	0
@@ -6974,7 +6976,6 @@ HEMAXI BEAUTY (MIDLANDS) LIMITED	Birmingham	A	0
 Hembury Fort House	Honiton	A	0
 HEMDEM INTERIOR LTD	London	A	0
 Hemeema Ltd	London	A	0
-Hemel Butchers Ltd	Aylesbury	A	0
 Hemel Car Sales Ltd	Hemel Hempstead	A	0
 HEMEL EGGS AND DAIRY LIMITED	Dunstable	A	0
 Hemel Foods Ltd	Hemel Hempstead	A	0
@@ -6996,6 +6997,7 @@ Hemsby Express Limited	Norfolk	A	0
 Hemsley Fraser Group	Plymouth	A	0
 Hemswell Antique Centres Ltd	Gainsborough	A	0
 Hen & Chicken Service Station	Alton, Hampshire	A	0
+Hen and Chickens Derby Limited t/a Hen & Chickens	Derby	A	0
 Henas Curry Ltd (T/A Elachi Indian)	Driffield	A	0
 Henbury Polo Ltd	Henbury	A	11
 Hench Luton LTD	Luton	A	0
@@ -7042,6 +7044,7 @@ Henley Retail GC Limited	Brockworth	A	0
 Henley Retail Group Limited	West Bromwich	A	0
 HENLEY RETAIL MG LIMITED	Coventry	A	0
 Henley Retail RL Limited	Rugeley	A	0
+Henley Road Pharm Ltd	Coventry	A	0
 Henley Theatre Services Ltd.	Wallingford	A	0
 Henlle Hall Holidays	Oswestry	A	0
 Henlly Robert-Atputhanathan t /a Jet Petrol Station	Woking	A	0
@@ -7141,6 +7144,7 @@ Heritage Furniture (UK) Limited	Blackburn	A	0
 Heritage Global Foods Ltd	Swindon	A	0
 Heritage Holdings Corp UK Limited	London	A	0
 Heritage Homecare Ltd	Selby	A	0
+HERITAGE HOMES ROOFING & BUILDING CONTRACTORS LTD	Basildon	A	0
 HERITAGE HOSPITALITY HOLDING LTD	London,	A	0
 Heritage Law (Norwich) Limited	Norwich	A	0
 Heritage Leicester Limited	Leicester	A	0
@@ -7607,7 +7611,6 @@ HighRes Biosolutions Ltd	Manchester	A	0
 Highroads NI Limited	Belfast	A	0,4
 Highspot UK Limited	London	A	0,4
 Highstead Consulting Limited T/A Highstead Partners Limited	London	A	0
-HIGHTEKERS SERVICES LTD	London	A	0
 Hightest Technology Limited	Hampton	A	0
 Hightown St. Mary's Cricket Club	Liverpool	A	11
 Hightown Tandoori	Wrexham	A	0
@@ -7630,6 +7633,7 @@ HIJAZ LIMITED	London	A	0
 Hijaz Travel Limited	Birmingham	A	0
 HIK Limited	London	A	0
 Hikapee Ltd.	Epsom	A	0,3
+Hikari (JP) Limited	Leeds	A	0
 Hikma Pharmaceuticals PLC	London	A	0,4
 Hikvision UK Limited	Uxbridge	A	0,4
 Hil & Oz Limited	London	A	0
@@ -7773,7 +7777,6 @@ HIMALAYA VAJRA LIMITED	Staines	A	0
 HIMALAYAN CURRY BRECON LTD	Brecon	A	0
 Himalayan Curry House Ltd T/A KATHMANDU INN RESTAURANT	Ballyclare	A	0
 HIMALAYAN DRY CLEANING LIMITED T/A DEE'S DRY CLEANERS	Thatcham	A	0
-HIMALAYAN G4 LIMITED t/a The Everest	Edinburgh	A	0
 Himalayan Garden Limited	Hindhead	A	0
 HIMALAYAN GURKHA LTD	Leicester	A	0
 HIMALAYAN LTD t/a EVEREST CASH & CARRY	Folkestone	A	0
@@ -8109,7 +8112,6 @@ HNC EMPIRE ESTATES LIMITED	London	A	0
 HNFC Investment Group Ltd	Newcastle Upon Tyne	A	0
 HNG Online Ltd	London	A	0
 HNH Online Ltd	Wallington	A	0
-HNK Legal Limited	London	A	0
 HNLMOTORS LTD	Wakefield	A	0
 HNOE Limited T/A Tap Management	London	A	0
 HNP & SONS LTD T/A GATEWAYS NEWSAGENTS	Leeds	A	0
@@ -8138,11 +8140,12 @@ Hobbs Rehabilitation Ltd trading as Hobbs Rehab	Winchester	A	0
 Hobo Pictures Ltd	London	A	0
 HOBSON CONVENIENCE LTD	England	A	0
 HOBSON SQUARE LTD	Great Kneighton	A	0
+Hobson's Fish and Chips Ltd	London	A	0
 HOBSONS FISH & CHIPS CHARING CROSS LTD	London	A	0
 HOBSONS SOHO LTD	London	A	0
 Hoburne Group	Christchurch	A	0
 Hobz Bakery Ltd	Edinburgh	A	0
-Hoc Age Limited	London	A	0
+Hoc Age Limited	Leicster	A	0
 HOC: MK LTD	Milton Keynes	A	0
 Hochiki Europe UK Ltd	Gillingham	A	0,4
 Hochtief (UK) Construction Limited	Swindon	A	0,4
@@ -8212,6 +8215,7 @@ Holibob	Edinburgh	A	0
 HOLIBROOK HOUSE LIMITED	London	A	0
 Holiday Best Limited	Brentwood	A	0
 Holiday Extras Limited	Hythe	A	0
+Holiday Inn London Luton North	Luton	A	0
 Holiday Money Exchange Ltd	London	A	0
 HOLIDAY RESERVATIONS UK LTD	Gloucester	A	0
 HolidayFox Ltd	London	A	0
@@ -8384,7 +8388,6 @@ Holyrood Dental Care Ltd	Edinburgh	A	0
 Holyrood Evangelical Church	Edinburgh	A	1
 Holyspirit Home Care	Worksop	A	0
 HOLYWELL CARE LIMITED	Brent Knoll	A	0
-Holywell Children's Services Limited	Lancaster	A	0
 HOLYWELL CONVENINCE STORE LTD	Amersham	A	0
 Holywood Cricket Club	Holywood	A	11
 Holyword City Church Glasgow	Glasgow	A	1,10
@@ -8512,7 +8515,7 @@ HOMEGAIN LIMITED	London	A	0
 HOMEGRACE CO. LTD	Rochdale	A	0
 Homehelp (Solihull) Limited	Solihull	A	0
 HOMELEAD CARE LTD	Wolverhampton	A	0
-Homeleigh Residential Care Home	London	A	0
+Homeleigh Residential Care Home	London	B	0
 HOMELESS OXFORDSHIRE LIMITED	Oxford	A	0
 HOMELINK PROPERTY SERVICES LIMITED	Bedford	A	0
 Homelink Technologies	Bristol	A	0
@@ -8679,7 +8682,6 @@ Hope Health Kare Limited	Doncaster	A	0
 Hope Home Care Services LTD	Barnet	A	0
 HOPE HOMESTAY LIMITED	Leeds	A	0
 Hope In Care Services	Rotherham	A	0
-Hope Inns LLP	Horsham	A	0
 HOPE LIGHTING SOLUTIONS LTD	Hounslow	A	0
 Hope Minimarket Ltd	London	A	0
 Hope Physiotherapy Clinic Ltd	Lee on the Solent	A	0
@@ -8747,6 +8749,7 @@ Horizon Dental Laboratory	Derby	A	0
 HORIZON EAGLE LTD	London	A	0
 Horizon Foods Distributors Limited	Coventry	A	0
 Horizon Fostering Service	Kingsbury	A	0
+HORIZON FREIGHT LTD	Slough	A	0
 Horizon Health Ltd	Rochester	A	0
 Horizon Healthcare	Derby	A	0
 Horizon Healthcare Homes Ltd	Leeds	A	0
@@ -8892,7 +8895,7 @@ Hotels International Ltd	Morpeth	A	0
 Hotels with a View Limited	Bath	A	0
 Hothfield Service Station	Ashford	A	0
 HOTHI BIRTLEY LIMITED T/A Nisa Local	Birtley	A	0
-Hotic Shoes Limited	Hertfordshire	A	2
+Hotic Shoes Limited	Watford	A	2
 HOTKA SERVICES LTD	Gravesend	A	0
 HOTPOINT UK APPLIANCES LIMITED	Peterborough	A	0,4,7
 HOTPOT (PETERBOROUGH) LTD	Peterborough	A	0
@@ -8922,6 +8925,7 @@ Hounslow Enforcement Ltd trading as Parking Control	London	A	0
 HOUNSLOW FAMILY PRACTICE	Hounslow	A	0
 HOUNSLOW FRUIT AND VEG LTD	Hounslow	A	0
 Hounslow Lahori Kadahi Ltd	Middlesex	A	0
+Hounslow Medical Centre	Hounslow	A	0
 Hounslow Prime Childcare Limited	Hounslow	A	0
 Hounslow Retail Ltd	Hounslow	A	0
 Hounslow Tyres Ltd	Hounslow Middlesex	A	0
@@ -8929,7 +8933,6 @@ Hounslow Visionplus Limited t/a Specsavers	Hounslow	A	0
 Hour of Grace Family Chapel International	Leeds	A	1,9,10
 Hourglass Cosmetics UK Limited	London	A	0
 Hourly Solutions Ltd	Sutton	A	0
-Housden & Sjoholm Ltd - trading as Outpost	London	A	0
 House + Holme Limited	London	A	0
 HOUSE 2 HOME IMPROVEMENTS LTD	Slough	A	0
 House and Jackson LLP	Ingatestone	A	0
@@ -8956,6 +8959,7 @@ House of Guidance Ltd	Birmingham	A	0
 House of Hackney Ltd	London	A	0
 HOUSE OF HORTICULTURISTS LTD	London	A	0
 House of Kaila's Ltd	Sutton	A	0
+House of Kelly Consulting Ltd	Lutterworth	A	0
 House of Learning Ltd	Croydon	A	0
 House of Leather UK Ltd	Walthamstow	A	0
 House of Liberty Ministry	Croydon	A	1,3,9,10
@@ -9115,7 +9119,8 @@ HR HAULAGE LIMITED	Derby	A	0
 HR Homes Limited.	Corby	A	0
 HR Leaders Ltd	London	A	0
 HR Mot & Services Ltd	Southall	A	0
-HR Path UK Ltd	Rickmansworth	A	0
+HR PATH LEGACY LIMITED	Rickmansworth	A	0
+HR PATH UK LTD	London	A	0
 HR Pharma Limited	Bolton	A	0
 HR Prittlewell Limited t/a Hunt Roche	Thorpe Bay	A	0
 HR Recruitment & consultancy Services Limited	Ilford	A	0
@@ -9137,6 +9142,7 @@ HRIDHA LIMITED	Trowbridge	A	0
 Hrini Ltd	London	A	0
 HRM Homecare Services	Kilmarnock	A	0
 HRM INTERNATIONAL LIMITED T/A SPECSCART	Bury	A	0
+HRM TRADE LIMITED	Bolton	A	0
 HRMANI KITCHEN & BEDROOM LTD	Ilford	A	0
 HRMNY	Clacton on Sea	A	0,12
 HRN Enterprises Ltd t/a The 19 Cub	Edgware	A	0
@@ -9166,7 +9172,6 @@ HS LOTHIAN LTD	Livingston	A	0
 HS Printing & Computing Ltd T/A Broadway Printers & Computers	Wallington	A	0
 HS STAFFORD LTD T/A Nishads	Stafford	A	0
 HS Subs1 Ltd	Redditch	A	0
-HS Traders Ltd	Halifax	A	0
 HS UK Enterprise Ltd	Newbridge,	A	0
 HS&A LIMITED	Newcastle Upon Tyne	A	0
 HS&M LTD	London	A	0
@@ -9346,7 +9351,6 @@ Hugo Harrison Limited	London	A	0
 Hugo Technologies Limited	Bromley	A	0
 HUGUENOT SERVICES LIMITED	London	A	0
 Huhtamaki (Lurgan) Ltd	Craigavon	A	0
-Huhtamaki BCP Limited	Blackburn	A	0,4
 Huientz UK Ltd	London	A	0
 HUIKANG HEALTHCARE LTD	Buckinghamshire	A	0
 Hujjat-ul-Islam Hitchin Mosque	Hitchin	A	1
@@ -9403,7 +9407,6 @@ Human Rights Watch, London Branch	London	A	0,4
 Human Security UK Limited	Altrincham	A	0,4
 Human Support Group Ltd - (HSG)	Nottingham	A	0
 HUMANAYZ LTD	Rye	A	0
-Humanicare Limited	Stanmore	A	0
 HUMANIFY	Birmingham	A	0,9
 Humanihut (UK) Ltd	Bristol	A	0
 Humanis AI Ltd	London	A	0
@@ -9443,7 +9446,6 @@ Hummingbird Heymaa Trading Ltd	London	A	0
 Hummingbird Home Care Yeovil Ltd	Yeovil	A	0
 Hummingbird Resources PLC	London	A	0
 Hummingbird UK Partners Limited	Birmingham	A	0
-Hummingbird UK Partners Limited	London	A	0,4
 Hummingle Technology And Media Private Limited	Stoke-on-trent	A	0
 Humphrey Munson (Cabinetmarkers) Limited	Felsted	A	0
 Humphreys & Co.	Bristol	A	0
@@ -9680,6 +9682,7 @@ Hyderabadi Spice Ltd	London, Greater London	A	0
 Hyders Beds Ltd	Dewsbury	A	0
 Hydes Brewery Ltd	Salford	A	0
 Hydeway Limited T/A RSG Motor Group	Ascot	A	0
+HYDP LTD	London	A	0
 HYDRA DIESEL INNOVATIONS UK LIMITED (15349038)	England	A	2
 Hydra EVC Ltd	Rayleigh	A	0
 HYDRA STUDIOS LTD	Glasgow	A	0
@@ -9721,6 +9724,7 @@ Hydrowing Ltd	Penryn	A	0
 HYDSOFT (UK) LTD	London	A	0
 Hye Eun Ree T/A Kimchi Planet	Newcastle	A	0
 Hyelite Home Investments Ltd	Borehamwood	A	0
+Hyfire Wireless Fire Solutions Limited	Kenilworth	A	0
 HyFlux LTD	Swansea	A	0
 Hygge Children's Social Care Limited	Northamptonshire	A	0
 HyImpulse UK Ltd	Lerwick	A	0
@@ -9937,6 +9941,7 @@ Instyle Hair&Beauty LTD	Wakefield	A	0
 Integral Powertrain Limited t/a Helix	Milton Keynes	A	0
 Integral Powertrain Ltd (trading as helix)	Milton Keynes	A	0,4
 Integral Services Ltd T/A HCE	Eastleigh	A	0
+Integrated Nursing Home Ltd	Leighton Buzzard	A	0
 Intensiv Filter Himenviro (UK) Ltd.	Walsall	A	0
 Intent HQ Limited	London	A	0
 Interactive Health Ltd	Inverness	A	0
@@ -10094,7 +10099,6 @@ Jay Hanuman CS Ltd	Edgware	A	0
 JAY MATAJI LIMITED T/A HILLFIELD NEWSAGENTS	Morden	A	0
 JAYASHRI PONNUSAMI T/A HEATH SIDE STORES	Petersfield	A	0
 Jaykishan Lostock Hall Limited	Lostock Hall	A	0
-Jays Homecare Ltd	Enfield	A	0
 Jays Plumbing, Heating & Electrical Ltd	Stockton On Tees	A	0
 JB Drax Honore (UK) Ltd	London	A	0,4
 JD Haspel LTD	London	A	0
@@ -10386,8 +10390,6 @@ Kind Healthcare Ltd	Nottingham	A	0
 Kind Hearts Care Company Ltd	Woking	A	0
 Kindergarten Forest Hill Ltd	London	A	0
 KINDLE HEATING AND MAINTENANCE LIMITED	Preston	A	0
-Kindred Hearts Ltd	Tonbridge	A	0
-Kindred Hearts Ltd t/a My Homecare West Kent	Tonbridge	A	0
 Kineton Manor Nursing Home	Warwick	A	0
 King Harold Academy	Waltham Abbey	A	0
 King Harolds Head	Waltham Abbey	A	0
@@ -10395,7 +10397,6 @@ King Solomon High School	Ilford	A	0
 King's College Hospital Charity	London	A	0
 KINGDOM CARE CHILDREN HOME LTD	Woodford Green	A	0
 Kingdom Health Limited	Manchester	A	0
-Kingdom Health Limited	Shrewsbury	A	0
 Kingdom Healthcare Ltd	Downpatrick	A	0
 Kingdom Heritage Christian Fellowship	Croydon	A	1,9,10
 Kingdom Hotel Investments (UK) Ltd	London	A	0,4
@@ -10427,7 +10428,6 @@ Kirby and Haslam	Norwich	A	0
 Kirkburton Health Centre	Huddersfield	A	0
 KIRKBY HEALTH CENTRE	Kirkby In Ashfield	A	0
 Kirkcaldy House Spice Limited t/a Amritsar Tandoori Restaurant	Kirkcaldy	A	0
-Kirkcaldy House Spice ltd	Kirkcaldy	A	0
 KIRKLANDS HEALTHCARE LIMITED	Harrow	A	0
 Kirklands Hotel Kinross Ltd	Kinross	A	0
 KISMAT HALAL MEAT LIMITED	Birmingham	A	0
@@ -10626,6 +10626,7 @@ Learning Stars Montessori Children's House	Wembley	A	0
 Leathwaite Human Capital Limited	London	A	0
 LEAZES HALL CARE HOME LTD	Burnopfield	A	0
 LEBRIZ HOSPITALITY LTD	Edinburgh	A	0
+Leci Holdings Ltd	London	A	0
 Ledbury Health Partnership	Ledbury	A	0
 Ledmore Sussex Hospitality Limited	Graffham, Petworth	A	0
 Lee House Surgery	Windsor	A	0
@@ -10649,7 +10650,6 @@ LEICESTER TERRACE HEALTH CARE CENTRE	Northampton	A	0
 Leif Hoegh (UK) Limited	London	A	0,4
 LEIGHTON GRILL HOUSE LIMITED	Luton	A	0
 Leisure Care Homes Limited	Bulwell	A	0
-Leith Hill Plant Ltd	Ockley	A	0
 Lemon Head Prints Limited	London	A	0
 Lemon Pepper Holdings Limited	London	A	0
 Lending Hands In Care Ltd	Cornwall	A	0
@@ -10751,7 +10751,7 @@ Lister House Surgery	Luton	A	0
 Literal Humans LTD	Covent Garden	A	0
 LITON AHMED T/A STARLIGHT LINEN HIRE SERVICES	Essex	A	0
 LITTLE ACORNS HOLDINGS LTD	Clitheroe	A	0
-Little Acre Care Home	Wigton	A	0
+Little Acre Care Home	Wigton	B	0
 Little Angels Day Nursery & Pre-Prep School Highbury Limited	London	A	0
 Little Brocklesby House Ltd	Great Limber	A	0
 Little Court Care Home Ltd	Tunbridge Wells	A	0
@@ -10865,7 +10865,6 @@ London Metro Hotels Ltd	London	A	0
 London North West University Healthcare NHS Trust	Harrow	A	0
 London Portman Hotel Ltd T/A Nobu Hotel London Portman Square	London	A	0
 London Private Hire Ltd	London	A	0
-LONDON ROAD MEAT & GROCERIES LIMITED, T/A Bedford Halal Meat & Groceries	Bedford	A	0
 London School of Hygiene & Tropical Medicine	London	A	0,12
 LONDON SCHOOL OF LEARNING HUB LTD	London	A	0
 LONDON SCHOOL OF MEDICAL & HEALTH SCIENCES LIMITED	London	A	0
@@ -10896,7 +10895,7 @@ Loughshore Autos T/A Quinn's Coach Hire Ltd.	Dungannon	A	0
 Loughton Hall Ltd	Loughton	A	0
 Loughview Templepatrick Hotel Ltd	Templepatrick	A	0
 Louis Hine	Reading	A	11
-Louisa Homecare ltd	Trowbridge	A	0
+Louisa Homecare ltd	Westbury	A	0
 Louma Country Hotel	Dorset	A	0
 Louts Ltd Trading as Lotus House	Marlborough	A	0
 Lovage Homecare Ltd	Wolverhampton	A	0
@@ -10951,7 +10950,6 @@ LUXURY HAIR & BEAUTY LTD	Stoke On Trent	A	0
 Luxury Style Hairdresser LTD	London	A	0
 Luxurycare Aranlaw House Limited	Bournemouth	A	0
 Luxurycare Kingsman House Limited	Bournemouth	A	0
-Luxurycare Seabourne House Limited	Bournemouth	A	0
 LV & JL t/a Broadoak Manor Nursing Home	Hertford	A	0
 LWT Health Care Limited T/A Streatfeild House	St.Leonard on sea	A	0
 LX Hausys Europe GMBH	West Malling	A	0
@@ -11063,7 +11061,7 @@ Maguire Care Limited T/A Walfinch Reigate & Horsham	Reigate	A	0
 Maguire Hotels Limited t/a Millbrook Lodge Hotel	Ballynahinch	A	0
 MAH HOLDING GROUP LTD	London	A	0
 Mah Operation Ltd T/A Hala Lebanese	Reading	A	0
-MAHARAJA HOSPITALITY LIMITED	Hounslow	A	0
+MAHARAJA HOSPITALITY LIMITED	Baldock	A	0
 Mahboob Muhammad Ayub T/A Imaan Halal Meat	Huddersfield	A	0
 MAHHAD HALAL MEAT LTD	Slough	A	0
 MAHOGANY HOUSE(NEWTOWN)LTD T/A MAHOGANY CARE HOME	Wigan	A	0
@@ -11155,6 +11153,7 @@ Margaret Howell Limited	London	A	0,4
 Margaret Rose Care Ltd T/As Warberries Nursing Home	Torquay	A	0
 Margarets Homecare Services Ltd	Bournemouth	A	0
 Margate House Limited	London	A	0
+Margery Hall Stud	Tadworth	A	0
 Maria Residential Home EMI Ltd	High Wycombe	A	0
 Marian House Care Home	Uxbridge	A	0
 MARICARE LIMITED T/A BEECH HAVEN CARE HOME	Oxfordshire	A	0
@@ -11323,6 +11322,7 @@ MEDINA HAIR & BEAUTY LTD	Slough	A	0
 Medinova healthcare Ltd	Hounslow	A	0
 Mediq Healthcare UK Limited	Derby	A	0
 Mediservices Healthcare Limited	Redditch	A	0
+MEDISHARE HS LTD	London	A	0
 Mediwell Healthcare UK Limited	London	A	0
 Mediwell Healthcare UK Ltd	London	A	0
 Medix Health Limited	Heanor	A	0
@@ -11434,7 +11434,7 @@ MIG House residential care home Limited	London	B	0
 Mighty Health Care Limited	Cardiff	A	0
 Mike Pownall Ltd Broughton House Care Home	Liverpool	A	0
 Mildmay Mission Hospital	London	A	0
-Milewood Healthcare Limited	Salisbury, Ringwood	A	0
+Milewood Healthcare Limited	Doncaster	A	0
 Milford Hall Cricket Club	Stafford	A	11
 Milford Hall Hotel Limited	Salisbury	A	0
 Mill End Hotel (UK) Limited	Chagford	A	0
@@ -11582,7 +11582,6 @@ MOONLIGHT PVT LIMITED T/A GREAT HIMALAYAS NEPALESE RESTARUANT AND BAR	Southport	
 Moonshot Holdings Limited	London	A	0
 Moor House Residential Care Home	Middlesex	A	0
 Moor House School & College	Oxted	A	0
-MOOR PARK HOUSE LIMITED	Preston	A	0
 Moorcroft Residential Care Home Ltd	Llandudno	A	0
 Moore House School	Bathgate	A	0
 Moorfields Eye Hospital NHS foundation Trust	London	A	0
@@ -11755,7 +11754,6 @@ Muslim Charity Helping the Needy	Retford	A	0,9
 Muslim Hands	Nottingham	A	0,4,9,10
 Mustafa Homes & Development Ltd	Woking	A	0
 Mustang Hospitality Ltd T/A Kathmandu Restaurant and Bar	Solihull	A	0
-MUTEURO LIMITED T/A MORIAH HEALTHCARE SERVICES	Norwich	A	0
 Muthu Clumber Park Hotel & Spa	Worksop	A	0,4
 Muve Healthcare Ltd	Birmingham	A	0
 Mvecare Health Solutions	Sheffield	A	0
@@ -11820,7 +11818,6 @@ NARIYAL LTD t/a HATHI	Nutley	A	0
 Nash Care Homes Ltd	Redhill	A	0
 Nash Homecare Ltd	Hemel Hempstead	A	0
 NASSH HEALTHCARE LTD	Derby	A	0
-NASYA HEALTH LIMITED	High Wycombe	A	0
 Nat Tech Holdings UK Ltd	London	A	0
 Nathan Maysey and Claire Thomas t/a Lindum House	Swindon	A	0
 National Care Holdings Ltd	London	A	0
@@ -11944,7 +11941,7 @@ New Hyderabad Darbar Limited T/A Hyderabad Darbar	London	A	0
 New Hythe Mini Market LTD	Aylesford, Kent	A	0
 New Inn Hotel	Lechlade	A	0
 NEW KASHMIR HALAL MEAT	Birmingham	A	0
-NEW KENYA HALAL BUTCHERS LIMITED	Leytonstone	A	0
+NEW KENYA HALAL BUTCHERS LIMITED	Romford	A	0
 New Leaf Healthcare Service Ltd	Willenhall	A	0
 NEW LEAF HOUSING LTD	Birmingham	A	0
 New Linden Hotel Limited	London	A	0
@@ -11991,6 +11988,7 @@ NEXUS HOUSING LTD	Birmingham	A	0
 NFC Health & Social Care Limited	St Helens	A	0
 NFC Homes Limited	London	A	0
 NG Healthcare	Stoke on Trent	A	0
+NGHTINGALE CARE LIMITED T/A WOODLANDS RIDGE NURSING HOME	Southampton	A	0
 NH Haydock Ltd T/A Rangoli Sankey Arms	Saint Helens	A	0
 NHS Highland	Inverness	A	0
 NHV Helicopters Limited	Aberdeen	A	0
@@ -12006,7 +12004,6 @@ Nigel Holland	Widnes	A	0
 Nigeria High Commission London	London	A	0,5
 Nightingale Hammerson	London	A	0,9
 Nightingale Health UK Limited	London	A	4
-Nightingale Home Care (Scotland) Ltd	Falkirk	A	0
 Nightingale Home Care Scotland Ltd	Falkirk	A	0
 Nightingale House Hospice	Wrexham	A	0
 Nightingale Residential Care Home Ltd	Romford	A	0
@@ -12080,6 +12077,7 @@ North Down Hockey Club	Comber	A	11
 North Eastern Derbyshire Healthcare Ltd	Chesterfield	A	0
 North Ferriby Nursing Home	North Ferriby	A	0
 North Finchley Specsavers Hearcare Limited	London	A	0
+North Hants Golf Club Limited	Fleet	A	0
 North Haven Infrastructure III Holdings Limited	London	A	0
 North Heath Care Home Ltd t/a Heathfield Court Care Home	Erith	A	0
 North Highland (UK) Limited	London	A	0,4
@@ -12163,6 +12161,7 @@ NS INTELLIGENCE HOLDINGS LTD	Wantage	A	0
 NSAH (Alliance Homes) Limited	Portishead	A	0
 NSD HAULAGE LTD	Ipswich	A	0
 NSR CARE HOME LTD	Banstead	A	0
+NT HOTELS LTD	Mitcham	A	0
 NTS Cambridge Holding Ltd	Cambridge	A	4
 Nubian Hair Salon	Chemsford	A	0
 Nudawn Housing and Support Services ltd	London	A	0
@@ -12526,7 +12525,6 @@ Paramount24 Healthcare Limited	Sheffield	A	0
 Pareesay Holdings Limited T/A The Bombay Social	Esher	A	0
 Parenting for Lifelong Health	Oxford	A	0,9
 Pari Home Style LTD	Edgware	A	0
-PARIKAR LIMITED T/A HIMALAYAN CURRY	Lincoln	A	0
 PARK CRESCENT HOTEL LTD	Manchester	A	0
 PARK GROVE RESIDENTIAL HOME LIMITED	Burscough	A	0
 Park Hall Hotel (Wolverhampton) LTD	Wolverhampton	A	0
@@ -12619,6 +12617,7 @@ Peel Hunt LLP	London	A	0
 PEGASUS CARE HOMES LIMITED	Birmingham	A	0
 Pegasus Havens Limited	Birmingham	A	0
 Pembroke Arms Hotel	Salisbury	A	0
+Pembroke Haven (Residential Homes) Ltd	Pembroke Dock	A	0
 PEMBROKE NURSING HOMES LTD	Colwyn Bay	A	0
 Pen Y Garth Care Homes Ltd	Wrexham	A	0
 Pen-coed Residential Care Home	Saundersfoot	A	0
@@ -12666,6 +12665,7 @@ Pet Healthcare Centers Ltd	Wigan	A	0
 Pet House Vets Ltd	Birmingham	A	0
 Petainer UK Holdings Limited	London	A	0
 Peter Hambro Limited	Newbury	A	0
+Peter House Care Ltd	Essex	A	0
 PETER'S HUB LTD	Chester	A	0
 PETERBOROUGH LAUNDRY & LINEN HIRE SERVICES LTD	Peterborough	A	0
 PETROCELL HOLDINGS LIMITED	Shirley	A	0
@@ -12760,7 +12760,6 @@ PLASHET ZONE LIMITED T/A HACKNEY FURNITURE	London	A	0
 Plasma of Hope	Walsall	A	0
 PLASMIC HEALTHSCIENCES UK LTD	Luton	A	0
 Platinum Care (Devon) Ltd t/a Hyne Town House	Dartmouth	A	0
-Platinum Care Homes (Stanwell) Ltd	Stanwell	A	0
 PLATINUM COACH HIRE LIMITED	High Wycombe	A	0
 PLATINUM HEALTHCARE SERVICESLTD	Bidford-On-Avon	A	0
 PLATINUM HEALTHCARE STAFFING LIMITED	Slough	A	0
@@ -12790,7 +12789,6 @@ Polefield Nursing Home	Manchester	A	0
 Polish Citizen Committee Housing Association Limited	Kent	A	10
 Polish Residential Care Home	Corby	A	10
 POLOPLUS LIMITED TA Pizza Italia & Kebab House	Coventry	A	0
-Polygon Public House Limited	London	A	0
 Ponsbourne Park Hotel Ltd	Hertford	A	0
 Pool Cottages (Kenilworth) Limited T/A Holiday Inn	Aberdeen	A	0
 Poole High School	Poole	A	0
@@ -12923,7 +12921,6 @@ PRINTED GIFT HOUSE LTD	Newcastle-Under-Lyme	A	0
 PRIOCARE HEALTH SOLUTIONS LTD	London	A	0
 PriorcareHomes Limited / Fernlea Residential Home	Stoke-On-Trent	A	0
 PRIORITY CARE HOME LIMITED	Bradford	A	0
-Priority Choice Health Care Limited	Rotherham	A	0
 PRIORITY HOME CARE DORSET LTD	Wimborne	A	0
 Priory CC147 Limited t/a Watford House Care Home	New Mills	A	0
 PRIORY CC150 LIMITED t/a Doonbank House Care Home	Ayr	A	0
@@ -12975,6 +12972,7 @@ Prospect Tree Healthcare	Wolverhampton	A	0
 Prosperity Housing Group Limited T/A Paula's House	Smethwick	A	0
 Prosperity Plus Healthcare Limited	Altrincham	A	0
 ProSports Cars t/a Hull Seahawks Ltd	Hull	A	11
+Protea Care Homes (Kent) Ltd	Watford	A	0
 Prova Health Limited	Bermondsey	A	0
 Proven Project (District Heating) Ltd	London	A	0
 PROVENANCE HOTELS LIMITED	Wetherby	A	0
@@ -13048,7 +13046,6 @@ Quality Health &Homecare Services Ltd	Evesham	A	0
 Quality Healthcare Agency Limited	East Sussex	A	0
 Quality Healthcare Professionals LTD	Bournemouth	A	0
 Quality Houseware Ltd	London	A	0
-QUALITY HOUSING & SOCIAL CARE LIMITED	London	A	0
 Quality of Life Homecare Ltd	London	A	0
 Qualter Hall & Co. Ltd	Barnsley	A	0
 QuantCo Holding Ltd	London	A	0,4
@@ -13178,6 +13175,7 @@ RAOS HEALTHCARE LIMITED T/A PARKVIEW DISPENSING CHEMIST	Leicester	A	0
 RAPHA CATERING HARBURY LTD T/A HARBURY CATCH	Warwick	A	0
 RAPHA HAVEN LIMITED	Maidstone	A	0
 Rapid Home Warranties ltd	Bradford	A	0
+Rapport Home Furnishings Limited	Luton	A	0
 RASHID HALAL MEAT LTD t/a Rashid Halal Meat & Grocers	Derby	A	0
 Rashmini Hewavitharana (Sole Trader) T/A Rainbow Ever	Dundee	A	0
 Ratan Care Homes Limited	Coventry	A	0
@@ -13332,6 +13330,7 @@ ResoLex (Holdings) Limited	London	A	0
 Responsible Home Carers Limited	London	A	0
 Resso Holdings Limited	Harrow	A	0
 Rest Assured Homecare UK Limited	Kings Lynn	A	0
+REST IN HORLEY LTD	Harrow	A	0
 Restful Homes Group Ltd	Stonnall	A	0
 Resthaven Nursing Home	Gloucestershire	A	0
 Restoring Health Limited	Maidstone	A	0
@@ -13421,6 +13420,7 @@ Ritagreen healthcare services ltd	London	A	0
 RITU HAIR & BEAUTY SALOON LIMITED	Hayes	A	0
 Ritz Hotel (London) Limited	London	A	0
 Ritzi Care Homes Ltd	New Malden	A	0
+Rivendale Lodge EMI Care Home	East Sussex	A	0
 RIVER EXE HEALTH CARE LTD	Exmouth	A	0
 River Hill Ministries	Birmingham	A	9,10
 Riverbank Hotel Operator Limited	London	A	0
@@ -13540,6 +13540,7 @@ rosslyn house dental practice	Longton	A	0
 Roster Home Care Ltd	Norwich	A	0
 Rosy Hair & Beauty	Stourbridge	A	0
 Rotamat Limited t/a Huber Technology	Chippenham	A	0
+Roth & Mogul Media Holdings Ltd	Manchester	A	0
 Rothay Garden Hotel Ltd	Grasmere	A	0
 Rotherham Doncaster and South Humber NHS Foundation Trust	Doncaster	A	0
 Rotherwood Healthcare (Colwall) Limited	Malvern	A	0
@@ -13615,6 +13616,7 @@ Rula Homecare Limited	Ipswich	A	0
 Run Healthcare Limited	Windsor	A	0
 Running Hare Investment Management LLP	Birmingham	A	0
 Running Hare Restaurants Limited	London	A	0
+Runwood Homes Limited	Southend-on-Sea	A	0
 Runwood Homes Ltd	Hadleigh	A	0
 Rushden & Higham Town Cricket Club	Rushden	A	11
 Russell Court Care Home Ltd	Dudley	A	0
@@ -13704,7 +13706,6 @@ Safran Helicopter Engines UK Limited	Fareham	A	0,4
 SAG Living Hope Limited	Milton Keynes	A	0
 SAGAR NASHTA HOUSE LTD	Ilford,	A	0
 SAGCO HALAL MEAT LTD	Grays	A	0
-SAGE CARE HOMES (HAZELDENE) LIMITED	Blackburn	A	0
 SAGE CARE HOMES (JANSONDEAN) LIMITED	Beckenham	A	0
 SAGE CARE HOMES (WILLOWBANK) LIMITED	Burnley	A	0
 SAHARA SUPPORTED HOUSING LTD	Birmingham	A	0
@@ -13779,6 +13780,7 @@ Sandown Nursing Home LLP	Sandown	A	0
 Sandton Healthcare Limited	Stevenage	A	0
 Sandvik Holdings Limited	Halesowen	A	0,4
 SANDWELL AND WEST BIRMINGHAM HOSPITALS NHS TRUST	West Bromwich	A	0
+SANDY ARTHUR COACH HIRE LIMITED	Limavady	A	0
 Sandymount House Ltd	Rhosneigr	A	0
 Sanius Health Ltd	Kings Langley	A	0
 SANJANI FOOD AND WINE LTD T/A Hampstead Food and Wine	London	A	0
@@ -13883,13 +13885,14 @@ Sears Healthcare Ltd	Newbury	A	0
 Season Harvest NI Ltd	Claudy	A	0
 Seaswift House	Seaton	A	0
 Seaview House Care Limited	Clacton on sea	A	0
-SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	A	0
+SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	B	0
 SEAVIEW RESIDENTIAL HOME LIMITED	Sothsea	A	0
 SECOND CITY HOUSING PROPERTIES LTD	Birmingham	A	0
 SECOND HALF PRODUCTIONS	London	A	3
 Second Nature Healthy Habits Ltd	London	A	0
 Secure Build Limited T/A Himalaya Tiles and Bathroom	Coventry	A	0
 secure healthcare Limited	Wolverhampton	A	0
+SECURE HOMES MANAGEMENT LIMITED	Birmingham	A	0
 Security and Homeworks LIMITED	Birmingham	A	0
 Sedbergh Hotel Enterprises Limited (The Black Bull)	Sedbergh	A	0
 Seed Healthcare Services Ltd	Manchester	A	0
@@ -13937,13 +13940,11 @@ SETH'S HEALTHCARE LIMITED	Leeds	A	0
 SETI HOLDINGS LIMITED	Tunbridge Wells	A	0
 Seva Education, Health & Care Ltd	London	A	0
 Sevaline Carehomes Limited t/a Heaton House Care Home	Bolton	A	0
-SEVCAN HEALTH TOURISM CONSULTANCY LTD	Liverpool	A	0
 Seven Hills Communications Limited	London	A	0
 Seven Hills Practice Limited	Edinburgh	A	0
 SEVEN HILLS RETAIL LTD	Burton-on-Trent	A	0
 Seven hotels Ltd	Southend-On-Sea	A	0
 SEVEN STEPS HEALTHCARE LTD	Leicester	A	0
-Seventy Four Healthcare Limited	Hull	A	0
 Seymour Hotels Limited	Worcester	A	0
 Seymour House Residential Care Homes Limited	Middlesex	A	0
 Seyon Rengan T/as High Street News	Kettering	A	0
@@ -13969,6 +13970,7 @@ Shafiq's Halal Meats	Burnley	A	0
 Shafiqul & Shoriful Haque	Amersham	A	0
 Shaftesbury Hotel Dundee Ltd	Dundee	A	0
 Shaftesbury Hotel Limited	London	A	0
+Shagun Holdings Ltd	Tunbridge Wells	A	0
 Shah Halal Meat Limited	London	A	0
 Shah investments holding ltd T/A Subway Bradford University Store	Bradford	A	0
 Shah Jee Food & Halal Meet Ltd	Alperton	A	0
@@ -13977,6 +13979,7 @@ Shahid Halal Poultry Ltd	Derby	A	0
 Shahid Iqbal T/A Lancashire Halal Meat Centre	Burnley	A	0
 SHAHS HALAL FOOD LTD T/A SHAHS HALAL FOOD	London	A	0
 SHAHZAD HALAL BUTCHER LTD	Ilford	A	0
+Shahzad Halal Butchers	Wembley	A	0
 Shahzad Halal Meat	Essex	A	0
 SHAIKH HEALTHCARE LTD T/A MARLAND COURT	Rochdale	A	0
 Shaka Laka Hair and Cosmetics	London	A	0
@@ -13986,6 +13989,7 @@ Shakthi Healthcare Limited	London	A	0
 Shalimar Halal Butchers Limited	Harrow	A	0
 SHALOM HEALTH RECRUITMENT LTD	Dagenham East	A	0
 Shalom Homecare Ltd	Leicester	A	0
+Shalom Homes Ltd	London	A	0
 SHALOM HOT BAGELS LIMITED	Ilford	A	0
 Shammah Healthcare Limited	Guildford	A	0
 SHAN HALAL PRODUCTS LIMITED	Leicester	A	0
@@ -14165,7 +14169,6 @@ Sisters For Life (SFL) Healthcare Ltd	Chester	A	0
 Sisters Hospitallers of the Sacred Heart of Jesus CIO	London	A	0,1,10
 Sisters of the Holy Family of Bordeaux	London	A	0,1,9,10
 Sisters of the Sacred Hearts of Jesus and Mary CIO	Woodford Bridge	A	1,10
-SIX DEGREES HOLDINGS LIMITED	London	A	0,4
 Siya Properties Limited T/A The Falcon Hotel	Farnborough	A	0
 SIYANA LTD T/A SPICE HUT	Northampton	A	0
 SJC Hutchinson Engineering Ltd	Coleraine	A	0
@@ -14173,7 +14176,7 @@ SJS Flore Ltd t/a The White Hart	Northampton	A	0
 SJS Holdings Ltd	Birmingham	A	0
 SJV Group T/A Happy Journeys Day Nursery	London	A	0
 SK HALAL FOOD LIMITED	High Wycombe	A	0
-SK HYNIX UK LIMITED	Weybridge	A	4
+SK HYNIX UK LIMITED	Staines-Upon-Thames	A	4
 Skanda Hythe Ltd t/a Don Air, The Treats and The Cafe	Hythe	A	0
 Skara Holdings Limited	Aberdeen	A	0
 SKB Serenity Care Homes LTD	London	A	0
@@ -14215,7 +14218,7 @@ SMART HAIR INTL LIMITED	Chadwelll St Mary,	A	0
 SMART HEALTHCARE & DIAGNOSTICS LTD	Keighley	A	0
 Smart Heating Maintenance Limited	London	A	0
 Smart Home Design and Construction Ltd	London	A	0
-Smart Home Visits Ltd	Rotherham	A	0
+Smart Home Visits Ltd	Harrogate	A	0
 SMART HOST GROUP LTD	London	A	0
 SMART MOVE SUPPORTED HOUSING LTD T/A SMART MOVE	Birmingham	A	0
 Smart plumbing and heating ltd	Bristol	A	0
@@ -14273,6 +14276,7 @@ Solihull Community Housing	Solihull	A	0
 Solihull Healthcare Partnership	Solihull	A	0
 Solihull Hospitality Limited	Solihull	A	0
 Solinq Holding Limited	London	A	0
+Solo Home Energy ltd	Birmingham	A	0
 Solutions 4 Health Ltd	Reading	A	0
 Solve Housing Limited	Smethwick	A	0
 Solway Sharks Ice Hockey Club	Dumfries	A	11
@@ -14372,7 +14376,7 @@ Spectrum Community Health CIC	Wakefield	A	0
 Spectrum IT Hub Limited	Swindon	A	0
 Speed Group (Holdings) Ltd	Gatwick	A	0
 Speeds Health Care	Chester	A	0
-SPEEDY HAULAGE LTD	Hayes	A	0
+SPEEDY HAULAGE LTD	Southal	A	0
 Speedy Hire PLC	Newton Le Willows	A	0
 Spellman High Voltage Electronics Ltd	Pulborough	A	0
 Spemple Ltd T/A Rosebery House Residential Home	Eastbourne	A	0
@@ -14532,7 +14536,6 @@ ST NEOTS GRILL HOUSE LTD	St Neots	A	0
 St Nicholas Hospice Care	Bury St Edmunds	A	0
 St Nicholas House Ltd	Powys	A	0
 St Oswald's Hospice	Newcastle upon Tyne	A	0
-St Oswalds Care Home	Warrington	A	0
 St Pancras Hotel Grp Ltd	London	A	0
 St Pancras Hotel Services Ltd	London	A	0
 St Paul's C of E Primary School, Kingston Hill	Kingston Upon Thames	A	0
@@ -14598,8 +14601,8 @@ Starfish & Coffee House Ltd	London	A	0
 Starlight Healthcare Limited	Southampton	A	0
 Starline Holdings Technology Ltd	Reading	A	0
 Starmedi Healthcare Services Ltd	Swindon	A	0
+STARRY HOSPITALITY LIMITED	London	A	0
 Stars N Jars (Haverhill) Ltd	Haverhill	A	0
-station hotel newcastle ltd	Newcastle upon tyne	A	0
 Station House Surgery	Kendal	A	0
 Station Plumbing and Hardware Ltd	Birmingham	A	0
 Station View Health Centre	Hinckley	A	0
@@ -14641,7 +14644,6 @@ Stoke Rochford Hall 1 Limited t/a Stoke Rochford Hall Hotel	Grantham	A	0
 STOKELEIGH LODGE RETIREMENT HOME LTD	Avon	A	0
 Stokely Healthcare Ltd	Taunton	A	0
 STOKEN HEALTHCARE LTD	Warrington	A	0
-Stone Harbor Services (UK) Ltd	London	A	0,4
 Stone House Care and Medical Limited	Kidderminster	A	0
 Stone House Home Limited	Aylesbury	A	0
 Stone House Hotel Blackpool Ltd	Blackpool	A	0
@@ -14652,7 +14654,6 @@ Stonecross Care Home (Kendal) Ltd	Kendal	A	0
 Stonehaven Healthcare LTD	Ashburton	A	0
 Stonehaven Residential Home Ltd	Spalding	A	0
 STONELEIGH CARE HOME LIMITED	Dudley	A	0
-Stoneleigh Residential Care Home	Weston super Mare	A	0
 Stonesby House Ltd	Wigston	A	0
 Stonewood Builders Holdings Limited	Chippenham	A	0
 Stoney Knolls Children's Home Ltd.	Buxton	A	0
@@ -14777,7 +14778,7 @@ Support at Home Ltd	Widnes	A	0
 Support By Heart Ltd	Ilford	A	0
 Support Haven Ltd Trading as Xen Care Services	Ipswich	A	0
 Support Health and Wellbeing limited	Sunderland	A	0
-SUPPORT HEALTH CARE LTD	Manchester	A	0
+SUPPORT HEALTH CARE LTD	Bolton	A	0
 Support Horizons Community Interest Company	Wokingham	A	0
 Suprav Hotels Ltd t/a Haughton Arms Hotel	Alford Aberdeenshire,	A	0
 Suprav Hotels Ltd t/as Haughton Arms Hotel	Aberdeenshire	A	0
@@ -14809,7 +14810,6 @@ Surya Hotels Limited	Colchester	A	0
 Susan Harter Studios Limited	Totnes	A	2
 SUSHI & BENTO HOUSE LTD	Basildon	A	0
 Sushi Handroll Limited	London	A	0
-Sushi Haven Chikchak Noodles	Borehamwood	A	0
 Sussex Health Care	Horsham	A	0
 Sussex Homecare Support Limited T/A Good Oaks Home Care (Mid-Sussex)	Burgess Hill	A	0
 SUSSEX HOTELS LIMITED	London	A	0
@@ -14913,7 +14913,6 @@ TAJ HAIR AND BEAUTY LIMITED	London	A	0
 TAK HEALTHCARE LIMITED T/A Richmond Pharmacy	Birmingham	A	0
 Take Hold Church SCIO	Edinburgh	A	1,9,10
 Takepart Limited T/A Heliosa	Congleton	A	0
-Taks Healthcare LTD	Stevenage	A	0
 Talash Hotels Ltd t/a Barons Court Hotel	Walsall	A	0
 TALBOT HOUSE CARE HOME	Rugeley	A	0
 Talib Hair Salon	Rochdale	A	0
@@ -15008,7 +15007,6 @@ Ten Square Hotel	Belfast	A	0
 Tenda Hands Homecare Ltd t/a Tenda Home Care Ltd	Northolt Ealing	A	0
 Tender Hands LTD	Milford	A	0
 TENDER HEARTS SUPPORT SERVICES LIMITED	London	A	0
-Tender Touch Hair Studio Limited	Milton Keynes	A	0
 TEP Holdings LTD	Manchester	A	0
 TEPPANYAKI STOCKTON HEATH	Warrington	A	0
 Tera healthcare	Norwich	A	0
@@ -15126,7 +15124,7 @@ The Court Hotel Group	Cockermouth	A	0
 The Croft Care Home (Whalley) Limited	Lancashire	A	0
 The Croft ECM Care Limited T/A The Croft Residential Home	New Abbot	A	0
 The Crouch Hall Road Surgery	London	A	0
-The Crown Hotel (Wetheral) Limited	Carlisle	A	0
+The Crown Hotel (Wetheral) Limited	Carlisle	B	0
 The Crown Hotel Bawtry Ltd	Doncaster	A	0
 The Crown Venture Limited T/A Hasina Tandoori Restaurant	Essex	A	0
 The Dales (Northwest) Ltd t/a The Dales Care Home	Wirral	A	0
@@ -15148,7 +15146,7 @@ The Evewell (Harley Street) Limited	London	A	0
 The Fairy Falls Hotel	Trefriw	A	0
 The Faith Health Project	Lford	A	9
 The Farnborough (War Memorial) Housing Society Limited T/A Knellwood Residential Care Home	Farnborough	A	0
-THE FATHER'S HOUSE CHURCH	Chessington	A	0,9
+THE FATHER'S HOUSE CHURCH	Chessington	A	0,9,10
 The Feathers Hotel	Woodstock	A	0
 The Fellows House Ltd	Cambridge	A	0
 THE FER VIEW RESIDENTIAL CARE HOME	London	A	0
@@ -15201,7 +15199,6 @@ The Greyfriars Hotel Services ltd	Folkestone	A	0
 THE HACKETT GROUP LIMITED	London	A	0,4
 The Hadleigh Vets	Hadleigh	A	0
 The Haigh Engineering Co Ltd	Ross on Wye	A	0
-THE HAIR DR - HAIR TRANSPLANT CLINICS LTD	Leeds	A	0
 THE HAJEE DESI KHANNA LTD	Birmingham	A	0
 The Halfway House	Broughshane	A	0
 The Halkin Partnership Ltd	London	A	0
@@ -15247,7 +15244,7 @@ THE HEADLAND HOTEL TORQUAY LIMITED	Torquay	A	0
 THE HEALING HUB MENTAL WELLNESS LTD	London	A	0
 THE HEALTH GRAIN LTD	Dromara	A	0
 The Health Lottery Limited	London	A	0
-The Healthcare Management Trust	Durham	A	0
+The Healthcare Management Trust	Swansea	A	0
 The Healthcare Messaging Group Ltd	London	A	0
 THE HEALTHY EMPLOYMENT HUB CIC	Oldbury	A	0
 The Healthy Living Store Limited	London	A	0
@@ -15297,7 +15294,6 @@ THE HOBO DESIGN STUDIO LTD	Croydon	A	0
 The Hoffman Agency UK Limited	London	A	0
 The Holbrook and Shotley Practice	Ipswich	A	0
 The Hole In The Wall Cambridge Limited	Cambridge	A	0
-THE HOLLANDS CARE HOMES LIMITED	Bolton	A	0
 The Hollies Rest Home	Southport	A	0
 The Holmes Care Group Scotland Limited	Upminster	A	0
 The Holt Hotel	Steeple Aston	A	0
@@ -15341,6 +15337,7 @@ The Hoxton (Southwark) Limited	London	A	0
 THE HUB STORES LIMITED	Harrow	A	0
 The Hubs Studios London Limited	London	A	0
 The Huddersfield Town AFC Limited	Huddersfield	A	0,11
+THE HUDDLE FC LTD	London	A	0
 The HudsonBec Group	London	A	0,3
 The Human Dignity Trust	London	A	0
 The Humbleyard Practice	Norwich	A	0
@@ -15399,11 +15396,9 @@ The Mint Pub Company Limited T/A The Milk House	Sissinghurst, Cranbrook	A	0
 The Montessori House, Wantage Ltd	Ardington, Wantage	A	0
 The Moon Hub Ltd	London	A	0
 The Mosque of the Custodian of the two Holy Mosques and Islamic Centre of Edinburgh Trust Ltd	Edinburgh	A	0
-The Mount Hotel Country Manor	Wolverhampton	A	0
 The Mounts HC Pharmacy	Northampton	A	0
 The Nare Hotel Co Ltd	Truro	A	0
 The National Energy Hub	Birmingham	A	0
-The National Hotel Inn Ltd	Dingwall	A	0
 The Native Hotel Company Limited	Gloucester	A	0
 The Nawab Hotel's LTD	London	A	0
 The New Craft House Ltd.	London	A	0
@@ -15537,6 +15532,7 @@ The Sword of The Spirit & Healing Ministry	Birmingham	A	9,10
 THE TANDOORI HUT TN LTD	Romney Marsh	A	0
 The Teesdale Hotel	Middleton-in-Teesdale,	A	0
 The thai kitchen Hampton Limited	Hampton Hill	A	0
+The Traditional Congregation of the Most Holy Redeemer	Orkney	A	1
 THE TRAVEL HOUSE LTD	West Drayton	A	0
 The Trinity House Ministries	Kent	A	1
 The University of Nottingham Health Service	Nottingham	A	0
@@ -15807,7 +15803,6 @@ True Homecare Limited	Stockport	A	0
 TRUE TONE HEARING SOLUTIONS LTD	Darwen	A	0
 Trueark Healthcare Ltd	Ipswich	A	0
 Truemans heath filing station	Birmingham	A	0
-TRUETEA LTD T/A CUPP HARROW	London	A	0
 Trust Electric Heating	Garforth	A	0
 Trust Group Holdings LTD	Leicester	A	0
 Trust Homecare Solution Burton-on-Trent Limited	Burton-on-Trent	A	0
@@ -15842,7 +15837,7 @@ Tunstall Healthcare (UK) Limited	Whitley	A	0,4
 TUPTON HEALTHCARE LIMITED	St. Helens	A	0
 Turay Homes Ltd	Bournemouth	A	0
 Turing House School	Twickenham	A	0
-TURKISH HOUSEHOLD (UK) LIMITED	London	A	0
+TURKISH HOUSEHOLD (UK) LIMITED	Waltham Abbey	A	0
 TURKIYE HALK BANKASI A.S. (LONDON REPRESENTATIVE OFFICE)	London	A	0
 Turnbulls Health Care Limited	Leicester	A	0
 Turner Home	Liverpool	A	0
@@ -15931,7 +15926,6 @@ UNI SPACE HOLDINGS LTD	England	A	0
 UNI-FLY HeliworX Limited	Warwick	A	0
 Unified Haulier Ltd	Feltham	A	0
 Unified Home Care Limited	Cambridge	A	0
-Unified Home Care Limited	Waterbeach	A	0
 Uniq Health Ltd t/a Tuune	Sawston	A	0
 Uniq Healthcare Limited	Datchet	A	0
 Unique Auto Hire Ltd	London	A	0
@@ -15989,7 +15983,7 @@ Upper Shirley High School	Southampton	A	0
 Upton Park Fish Bazaar & Halal Meat	London	A	0
 Uptown Heron Restaurant Ltd T/A Cosmo Eastbourne	Eastbourne	A	0
 Upwell Health Centre	Wisbech	A	0
-Ur Hands Care Ltd	Luton	A	0
+Ur Hands Care Ltd	Luton	B	0
 URBAN BRASS HARDWARE LTD	London	A	0
 URBAN HOUSING LTD	Greenford	A	0
 Urbanchain HUB CIC	Manchester	A	0
@@ -16081,6 +16075,7 @@ VICARAGE RESIDENTIAL CARE HOME LTD	Kent	A	0
 Vicky 1 Limited t/a Ayat's Curry House	West Kilbride	A	0
 Victoria Curry House Ltd	London	A	0
 VICTORIA DOCK (HULL) LTD	Hull	A	0
+VICTORIA HOUSE (WALLASEY) LTD T/A VICTORIA HOUSE RESIDENTIAL CARE HOME	Merseyside	A	0
 Victoria Lodge Care Home Ltd	Worthing	A	0
 Victoria Park Health Centre	Leicester	A	0
 VICTORIA POINT HOTEL LTD T/as Hampton by Hilton Ashford International	Kent	A	0
@@ -16138,6 +16133,7 @@ VITALITY HOME HEALTH (SEVENOAKS) LTD	Sevenoaks	A	0
 Vitality Home Health Ltd	Harrow	A	0
 VITALVIEW HEALTH LTD	London	P	2
 VITRADE HOLDINGS LTD	Acton	A	0
+VIVA HEALTH LABORATORIES LIMITED	Windsor	A	0
 Vivek House Investments Limited T/A Holiday Inn London - Watford Junction	Watford	A	0
 VIVID Housing Limited	Portsmouth	A	0
 Vivo Health Ltd	Bristol	A	0
@@ -16268,7 +16264,6 @@ Wells House Ltd	Wells	A	0
 Wellspring Care Homes Ltd	London	A	0
 WELLWISE HEALTH LIMITED	Essex	A	0
 Wellwise Health Limited	Leigh-on-sea	A	0
-Wellworth Halal Meat	Birmingham	A	0
 Welsh Fire (The Hundred) Limited	Cardiff	A	0,11
 Wema Health Care and Support Services Ltd	Dudley	A	0
 Wembley High Street Dental Practice	London	A	0
@@ -16287,6 +16282,7 @@ Wessex Children's Hospice Trust	Sutton Scotney	A	0
 West 1 Health	London	A	0
 WEST 4 PLUMBING & HEATING LTD	London	A	0
 WEST AND HUNTER LIMITED	London	A	0
+WEST BYFLEET HOSPITALITY LIMITED	West Byfleet	A	0
 West Cross Hotel Ltd.	Swansea	A	0
 WEST EARLHAM DENTAL HEALTH PRACTICE LIMITED	Norfolk	A	0
 West End Dental Holdings Limited	Colwyn Bay	A	0
@@ -16417,6 +16413,7 @@ Wild Acres Rest Home Limited	Wokingham	A	0
 WILD AT HEART SILVER	Doncaster	A	0
 Wildflower Home Care	Godalming	A	0
 Willan House (Stainfield) Limited	Lincoln	A	0
+Willan House (Stainfield) Limited	Market Rasen	A	0
 Willbern Care Limited T/a Courtlands Care Home	Penzance	A	0
 Willcox Bros Ltd t/a AbleCare Homes	Bristol	A	0
 Willett House Vets Limited	Staines	A	0
@@ -16438,7 +16435,6 @@ willow home care Leeds LTD	Leeds	A	0
 Willow Home Care Ltd	Shropshire	A	0
 Willow Tree Nursing Home	Rugby	A	0
 Willow View Care Home	Stockton-on-Tees	A	0
-Willowbank Rest Home	Clayton Le Woods	A	0
 Willowbrook Healthcare Limited	Northampton	A	0
 Willowbrook house	Cardiff	A	0
 WILLOWMEAD RESIDENTIAL HOME LIMITED	Surrey	A	0
@@ -16545,7 +16541,7 @@ Woodside Hall Nursing Home	Hailsham	A	0
 Woodsley & Holt Park PCN	Leeds	A	0
 Woodstown Healthcare Limited	Banstead	A	0
 Woodview Care Home	Lincoln	A	0
-Woodway House Residential Care Home	Leicester	B	0
+Woodway House Residential Care Home	Leicester	A	0
 Woolgar Hunter Limited	Glasgow	A	0
 Woolpit Health Centre	Bury St Edmunds	A	0
 WOOLTON GRANGE LIMITED T/A WOOLTON GRANGE CARE HOME	Liverpool	A	0
@@ -16617,7 +16613,6 @@ XRP Health Ltd	London	A	0
 Xtra Healthcare	Corby	A	0
 XWORKS TRAINING LIMITED T/A Smileworks Aesthetic Training HUB	Liverpool	A	0
 Y H A Ltd	Berkshire	A	0
-Y HERO LTD	Swansea	A	0
 Y Plas Care Home	Swansea	A	0
 Y&H HOLDINGS LTD T/A LITTLE LEVER FILLING STATION LTD	Bolton	A	0
 Y2 Property Holding Limited	London	A	0
@@ -16731,3 +16726,4 @@ Zosh Ltd t/a Blossom Home Care	Ayr	A	0
 ZOSH OCCUPATIONAL HEALTH LIMITED	Lancaster	A	0
 ZTW Healthcare Ltd T/as Herts Homecare	Hemel Hempstead	A	0
 ZUMAR HALAL MEAT LTD	Woking	A	0
+ZUMIN LIMITED t/a THE STRAND HOTEL	Eastbourne	A	0

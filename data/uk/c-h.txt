@@ -33,7 +33,6 @@
 543 Dental Centre Ltd	Hull	A	0
 5G Communications Limited	High Wycombe	A	0
 5S STORE LTD	Hinckley	A	0
-5th Floor	Hounslow	A	0
 6INTO7 Ltd	Halifax	A	0
 7 Star Ltd	Hayes	A	0
 7 TO 7 NEWS LIMITED T/A PREMIER STORE	Herne Bay	A	0
@@ -150,7 +149,6 @@ Actionstep Operations UK Limited	High Wycombe	A	0
 Activate Accident Repair	Halifax	A	0
 Active Social Care Limited	Huddersfield	A	0
 ACTUARIAL ADVISORY SERVICES LIMITED	Hornchurch	A	0
-Acuma Solutions Limited	Harrow	A	0,4
 AD Architects	Hertford	A	0
 ADA (HUDDS) LTD	Huddersfield	A	0
 ADAM BALTI & PIZZA LIMITED	Harrogate	A	0
@@ -187,7 +185,7 @@ AE Portsoken Asset Management Ltd	Hampstead	A	0,4
 Aegean Airlines SA	Hounslow	A	0,4
 Aerius Marine UK Ltd	Hartlepool	A	0
 AERO HEALTHCARE LTD	Horsham	A	0
-AEROSPHERES (UK) LIMITED	Harrow	A	0
+AEROSPHERES (UK) LIMITED	Hemel Hempstead	A	0
 AESN LIMITED	Heathrow	A	0
 Aesthetic care beauty clinic ltd	Heywood	A	0
 AFC Asian Food Centre Limited	Hounslow	A	0
@@ -230,6 +228,7 @@ Ainsley Saddlery Ltd	Hungerford	A	11
 Aintu Limited T/A Union Business Finance	Hemel Hempstead	A	0
 Air Business Ltd	Hatfield	A	0
 Airah Enterprise Ltd	Hatfield	A	0
+AIRBON LTD	Halstead	A	0
 AIRBOOKINGS UK LTD T/A VIP Express	Hayes	A	0
 Airbox Fulfilment Ltd	Hounslow	A	0
 Airflow Developments Ltd	High Wycombe	A	0
@@ -279,7 +278,6 @@ ALLANDALE CARE GROUP LIMITED	Heswall, Wirral	A	0
 ALLAWAY HEALTHCARE LIMITED	Hampshire	A	0
 Allen Speech & Language Ltd	Heybridge	A	0
 Allenby Commercial (Construction) Ltd	Hull	A	0
-Allfor Care Services Ltd	Hounslow	A	0
 Alliance Community Home Care Ltd	Holmfirth	A	0
 Alliance Dental Care Limited	Hertfordshire	A	0
 Alliance for Better Care CIC	Horley	A	0
@@ -332,7 +330,6 @@ Amin Services Ltd T/A A One Care and Services	Hatfield	A	0
 Amina Technologies Ltd	Huntingdon	A	0
 AMITY DENTAL WELLNESS LIMITED T/A Dalkeith House Dental Practice	Hampshire	A	0
 AMMERAAL BELTECH LIMITED	Hertford	A	0
-AMN Business Solutions Limited T/a TaxAssist Accountants	Hounslow	A	0
 AMP Strategies Limited	Haywards Heath	A	0
 Ample Ebusiness Ltd	Hayes	A	0
 Amplified Global	Hove	A	0
@@ -744,7 +741,6 @@ BLANTYRE NEWS LTD	Hamilton	A	0
 BLAZE PARKING MANAGEMENT LTD	Hounslow	A	0
 Blocks Online Limited	Harrow	A	0
 BLOOMDEAN LIMITED	Harrogate	A	0
-Blossom Educare Ltd	Hull	A	0
 Blowplast Limited	High Wycombe	A	0
 Blue Funnel Logistics Ltd	Harrow	A	0,4
 Blue Lily Home Care Limited	Harrow	A	0
@@ -755,7 +751,6 @@ Bluebell Residential Home Ltd	Hull	A	0
 Bluebird IT Solutions Limited	High Wycombe	A	0,4
 BLUEGRID TECHNOLOGY LTD	Hemel Hamstead	A	0
 Blueline Enterprise Limited	Harrow	A	0
-Bluesmart Ltd	Hertfordshire	A	0
 BLUEWATER CARE LIMITED	Huddersfield	A	0
 BluWin Limited	Huddersfield	A	0
 BM Coaches & Rental Ltd	Hayes	A	0
@@ -957,7 +952,6 @@ Cambridge Medical Technologies Limited	Harston	A	0
 Cambridgeshire and Peterborough Combined Authority	Huntington	A	0
 Cambridgeshire County Council	Huntingdon	A	0
 Cambridgeshire Sports Physio and Back Care Ltd	Huntingdon	A	0
-Camertown Timber Merchants Limited	Hillingdon	A	0
 Camfil Ltd	Haslingden	A	0
 Campaign Master (UK) Ltd	Harrow	A	0
 Campbell & Dumville (NW) Ltd	Heywood	A	0
@@ -1058,6 +1052,7 @@ Chacha G Ltd T/A Lala Peshawari	Hounslow	A	0
 CHACHA JEWELLERS (HALIFAX) LTD	Halifax	A	0
 Chadwick Practice	Hartlepool	A	0
 Chakra Psychics Ltd	Hampshire	A	0
+Chalemere Limited t/a Ashfield Court Care Home	Harrogate	A	0
 Chalknduster Tutors Limited	Hounslow	A	0
 Chameleon Technology Ltd	Harrogate	A	0
 Champion Contract Services (North East) Limited	Hinderwell	A	0
@@ -1268,7 +1263,6 @@ Crazy Fried Chicken Limited	Hertfordshire	A	0
 CRC (London) Limited	Herts	A	0
 Create Digital Solutions Ltd	Harrow	A	0
 Creative Care Home Limited	Halifax	A	0
-CREATUM CONSULTING LTD	Heathrow	A	0
 Credit Resource Solutions Limited	Halifax	A	0
 Crendon Dental Centre	High Wycombe	A	0
 CRESCENT STONE LTD	Hounslow	A	0
@@ -1387,6 +1381,7 @@ Delight Global Logistics UK Ltd	Harrogate	A	0
 Delta Air Lines Inc	Hammersmith	A	0,4
 DELTA CARAVANS INTERNATIONAL LTD	Hull	A	0
 Delta Electronics (UK) Ltd	Hemel Hempstead	A	0,4
+Delta Healthcare	Hull	A	0
 Delta Slaley Hall Op Co Limited Slaley Hall Hotel	Hexham	A	0
 DELTABASE COMMUNICATIONS LIMITED	Hounslow	A	0
 Deltec International Couriers Ltd	Hounslow	A	0,4
@@ -1520,7 +1515,6 @@ Dreams Fitted Home Interiors Ltd	Hayes	A	0
 Dreams Foods Limited T/A Creams Cafe	Hounslow	A	0
 Drift Limits Ltd	Hemel Hempstead	A	0
 Drill Service (Horley) Limited	Horley	A	0
-Driven International Ltd	Hook	A	0
 Driven International LTD.	Hook	A	0
 DRP UK LTD	Hartlebury	A	0
 Drucegrove Limited	Harlow	A	0
@@ -1682,7 +1676,6 @@ Enhance Healthcare Holdings Ltd	Hamilton	A	0
 ENIGMA INT LTD	Hindley	A	0
 ENJO Limited T/A ENJO UK	Harpenden	A	0
 Enkae Prestige Motors	Huddersfield	A	0
-Ennis Enterprises Ltd	Holywood	A	0
 Enoteca Scotland Ltd	Hamilton	A	0
 Entec International	Halesowen	A	0
 Enterprise SK (GB) LIMITED	Hampshire	A	0
@@ -1781,7 +1774,6 @@ Fairman Knight and Sons (UK) Limited	Holbeach	A	0
 Faizan-E-Madina Halifax	Halifax	A	1,10
 Falooda wala ltd	Hayes	A	0
 Families First (North East)	Hartlepool	A	0
-Family Circles Services Ltd	Herefordshire	A	0
 Family Psychology Mutual Community Interest Company	Huntingdon	A	0
 Fan Systems Group Limited	Halifax	A	0
 Fanco Ltd T/A 365 Medicare	Hyde	A	0
@@ -1917,7 +1909,7 @@ Four Tomatoes Limited	Hailsham	A	0
 Fourstones Paper Mill Co Ltd	Hexham	A	0
 Fourth and Church	Hove	A	0
 Fox and Herb - Cafe, Restaurant and Cocktail Bar	Halstead	A	0
-Foxglove Supported Living Limited	Hull	A	0
+Foxglove Supported Living Limited	Hull	B	0
 Foxholes Nursing Home Limited	Hertfordshire	A	0
 Frangos	Handforth	A	0
 Frank Day Upholstery Ltd	High Wycombe	A	0
@@ -1951,7 +1943,6 @@ FS BARRAWAZ UK LTD	Hounslow	A	0
 FT HAYWARDS LTD	Haywards Heath	A	0
 FTCROWD Limited	Harlsdon	A	0
 FTT (LONDON) LIMITED	Highgate	A	0
-FTZ FOODS LIMITED	Harlow	A	0
 Fuel Cell Systems Limited	Hungerford	A	0
 Fuelco Limited	Harrow	A	0,4
 Fugen UK Limited	Harrow	A	0
@@ -2066,6 +2057,7 @@ GIFTBRIT LTD	Harrow	A	0
 GILL & VIRK COURIER LTD	Hounslow	A	0
 GILL BOYS LTD	Hayes	A	0
 Gill's Transport Heathrow Ltd	Hemel Hempstead	A	0
+GILLS TRANSPORT HEATHROW LTD	Hemel Hempstead	A	0
 GINGER & SPICE HAYES LTD	Hayes	A	0
 GINGER BAR HERTS LTD T/A GINGER BAR & RESTAURANT	Hertfordshire	A	0
 Ginger Digital Ltd	Hungerford	A	0
@@ -2184,6 +2176,7 @@ GREEN ARROW CARE PROVIDERS LIMITED	Hackney	A	0
 GREEN CABIN LONDON LTD	Harrow	A	0
 Green Care Contracts Limited	Harlow	A	0
 GREEN DEAL ENERGY ADVISOR LTD	Huddersfield	A	0
+Green Hill Band Ltd	Heckfield	A	0
 GREEN LION DISTRIBUTION LIMITED	Hayes,	A	0
 Green Palm Marine Consultancy Ltd	Hull	A	0
 Green Wise Ltd T/A Raj Garden	Herts	A	0
@@ -2235,6 +2228,7 @@ GW Leeds Limited	Huddersfield	A	0
 GWP Software Solutions Limited t/a FormusPro	Hereford	A	0
 GWS Windows & Plastic Centre Ltd	High Wycombe	A	0
 GXPRESS SOLUTIONS LTD	Harmondsworth	A	0
+GYM4LESS HOUNSLOW LTD	Hounslow	A	0
 GYU Limited	Harrow	A	0
 H & A Bal Haulage Ltd	Hounslow	A	0
 H & C Aircon Limited	Harrow	A	0
@@ -2293,7 +2287,6 @@ Hampton Tech Repair Limited	Hampton Hill	A	0
 Hamshaw Care Home Ltd	Heanor	A	0
 Hamshi Ltd	Hasting Hill	A	0
 HANGLETON CHAUDHARI BURGER LIMITED	Hove	A	0
-HANGLETON DENTAL PRACTICE LIMITED	Hove	A	0
 Hanmere Polythene Limited	Hertfordshire	A	0
 HANNAH LONDON BEAUTY LTD	Harrow	A	0
 Hansra Construction Ltd	Hayes	A	0
@@ -2302,7 +2295,6 @@ Hanworth Plumbing & Electrical Ltd	Hanworth	A	0
 HAP CARE HOMES LTD	Halesowen	A	0
 HAP Chartered Architects Ltd	High Wycombe	A	0
 Happy Days Nursery	Harrow	A	0
-HAPPY HEALTHY LIFE	Hastings	A	0
 Happy Rugby Ltd	Hereford	A	0
 HAPPY SHOPPER	Hull	A	0
 HAPPYHOME PLUMBING AND ELECTRICAL (UK) LTD	Hayes	A	0
@@ -2350,6 +2342,7 @@ Harrow Cafe Ltd. T/As Treat	Harrow	A	0
 HARROW FOOD & WINE (UK) LTD	Harrow	A	0
 Harrow Food Centre	Harrow	A	0
 HARROW HIGH SCHOOL	Harrow	A	0
+Harrow Hospitality Ltd -T/A- Spice Village	Harrow	A	0
 Harrow Local Food & Wine Limited	Harrow	A	0
 Harrow Multiple Sclerosis Therapy Centre	Harrow	A	0
 Harrow School	Harrow on the Hill	A	0
@@ -2370,6 +2363,7 @@ HARVEC LIMITED	Hertfordshire	A	0
 Harvest Christian Fellowship t/a Harvest Church	Hamilton	A	1
 Harwich Chicken Ltd	Harwich	A	0
 HASHMI INTERNATIONAL LTD	Hornchurch	A	0
+Hashtag Hive Limited	Horsham	A	0
 Haskoch Limited	Harlow	A	0
 Haslingden Cricket Club	Haslingden	A	11
 Haslingden Service Station LTD	Haslingden	A	0
@@ -2468,6 +2462,7 @@ HEAVENLY BUILDING SERVICES LTD	Harlow	A	0
 Hebden Bridge Group Practice	Hebden Bridge	A	0
 Heckfield Management Limited t/a Heckfield Place	Hook	A	0
 Hecny Forwarding Limited	Hayes	A	0
+Hecny Logistics Limited	Hayes	A	0
 Hectorside Ltd t/a Dunns Chemist	Hounslow	A	0
 Hedgewood school	Hayes	A	0
 Heidelberg Engineering Limited	Hemel Hempstead	A	0
@@ -2602,7 +2597,6 @@ Honiton Surgery	Honiton	A	0
 Honley Cricket Club	Huddersfield	A	11
 Hoople Ltd	Hereford	A	0
 HOP Consulting Ltd	Hove	A	0
-Hope Inns LLP	Horsham	A	0
 HOPE LIGHTING SOLUTIONS LTD	Hounslow	A	0
 Hopeman Baptist Church	Hopeman	A	1
 HOPS HQ Limited	Hemel Hempstead	A	0
@@ -2627,13 +2621,13 @@ Hot Wheelz Car Wash Ltd	Halesowen	A	0
 Hotel Chocolat Limited	Huntingdon	A	0
 HOTEL CO 51 UK LIMITED	Hounslow	A	0,4
 HOTEL VENTURES LTD	Hainault	A	0
-Hotic Shoes Limited	Hertfordshire	A	2
 Houghton Medical Group	Houghton le Spring	A	0
 Hound and Heralds Ltd	Haworth	A	0
 HOUNSLOW AROMATIC CUISINE LTD	Hounslow	A	0
 Hounslow Arts Centre Ltd.	Hounslow	A	0
 HOUNSLOW FAMILY PRACTICE	Hounslow	A	0
 HOUNSLOW FRUIT AND VEG LTD	Hounslow	A	0
+Hounslow Medical Centre	Hounslow	A	0
 Hounslow Prime Childcare Limited	Hounslow	A	0
 Hounslow Retail Ltd	Hounslow	A	0
 Hounslow Tyres Ltd	Hounslow Middlesex	A	0
@@ -2648,7 +2642,6 @@ HP SONS LTD	Hackney	A	0
 HPC Laser Ltd	Halifax	A	0
 HPL Global UK Ltd.	Halifax	A	0
 HPurohit Infracon Limited	Harrow	A	0
-HS Traders Ltd	Halifax	A	0
 HTS Group LTD	Harlow	A	0
 HTS Vehicle Sales Ltd	Helpringham	A	0
 HUB CRAFT TRADING LTD	Hammersmith	A	0
@@ -2714,6 +2707,7 @@ IBERIA LINEAS AEREAS DE ESPANA SA OPERADORA	Harmondsworth, West Drayton	A	0
 IBIS Integrated Bindery Systems Ltd	High Wycombe	A	0
 Iboski African Shop Ltd	Hartlepool	A	0
 IBU Consulting Ltd	Harrow	A	0
+ICDS Constructors (UK) Limited	Harrow	A	0,4
 Ice Box 85 Limited t/a Maple Cryotherapy	Hamilton	A	0
 Icelabz Solutions Ltd	Harrow	A	0
 Icone International LTD	Harrow	A	0
@@ -2753,7 +2747,6 @@ INAA'S LIMITED T/A The Shop by The Park	Hertfordshire	A	0
 INCLUSIVE CHILDREN SERVICES LTD	Harrow	A	0
 Incos Limited	Harrow	A	0
 INCRYSTALS LIMITED T/A TAPORI CURRY BAR	Harrow	A	0
-INCTURE TECHNOLOGY LIMITED	Harrow	A	0,4
 Indaver Rivenhall Limited	Harlow	A	0,4
 INDI TOUR & TRAVEL LTD.	Hayes	A	0
 IndiaCast UK Ltd	Harrow	A	0,3,4
@@ -2761,6 +2754,7 @@ Indian Ocean Cambs Ltd	Histon	A	0
 INDIAN SPICE TANDOORI LTD T/A Cowfold Cottage Tandoori	Horsham	A	0
 Individualised care Ltd	Haringey	A	0
 Indo-UK Film Company	Hounslow	A	0,3
+Indus Services Limited	Hounslow	A	0
 Industrial Blower Services Limited	Hanwell	A	0
 INFINITE CARE NETWORK LTD	Hersham,	A	0
 Infinite Podiatry and Physiotherapy	Hereford.	A	0
@@ -2854,6 +2848,7 @@ J C DRYLINING (LONDON) LTD	Hemel Hempstead	A	0
 J COFFEY CONSTRUCTION LTD	Harrow	A	0
 J D Richmond & Son Ltd	Horsham	A	0
 J D Supplier Ltd	Hayes	A	0
+J G Clifford Dispensing Chemist	Huntingdon	A	0
 J N Food & Wine Limited	Hastings	A	0
 J N Stores Limited	Hengoed	A	0
 J R Rix & Sons	Hull	A	0
@@ -3024,7 +3019,6 @@ Kashmir Spice Limited	High Wycombe	A	0
 Kashmir Stores	Huddersfield	A	0
 KAU Media Group Ltd	Hammersmith	A	0
 KAY PLUS LIMITED	Harrow	A	0
-Kaya Builders Limited	Harrow	A	0
 Kayanis Restaurants Limited	High Wycombe	A	0
 KB & A Ltd	Huddersfield	A	0
 KBC Pr & Marketing Ltd	Haywards Heath	A	0
@@ -3236,9 +3230,7 @@ Leeds Road Laundry	Harrogate	A	0
 Leeds Road Practice	Harrogate	A	0
 Leemount Balti House Ltd	Halifax	A	0
 LEGEND SERVICES UK LTD	Hornchurch, Romford	A	0
-Leisure Employment Services	Hemel Hempstead	A	0,3
 LENMARK CONSTRUCTION LIMITED	Haywards Heath	A	0
-LEOMINSTER SPICE LIMITED, T/A TASTE OF INDIA	Herefordshire	A	0
 Leonids Education Group Ltd	Harrow	A	0
 Lepton Highlanders Cricket Club	Huddersfield	A	11
 LER Group Ltd	Hemel Hempstead	A	0
@@ -3337,7 +3329,7 @@ LONDON PRIME CONSTRUCTION AND BUILDERS LTD	Hounslow	A	0
 LONDON SCHOOL OF EXCELLENCE LTD	Hornchurch	A	0
 London Spice F H C Ltd T/A London Spice	Harrow	A	0
 London Technology Club	Hemel Hampstead	A	0
-London Training Group Limited	Hounslow	A	0
+LONDON TRAINING GROUP LIMITED	Hounslow	A	0
 LONDONS COMMUNITY KITCHEN CIC	Harrow	A	0
 Longdays (Derby) Limited Trading as Premier Goseley Store	Hartshorne	A	0
 Looking Good Ltd	Hull	A	0
@@ -3377,7 +3369,7 @@ Lupine Canine Limited	Horsforth	A	0
 Lutine Bell Ltd	Haywards Heath	A	0
 Luton Business Hub Limited	High Wycombe	A	0
 LUTON MART LIMITED	Hertfordshire	A	0
-Luvata Welwyn Garden Limited	Hertfordshire	A	0
+Luvata Welwyn Garden Limited	Hertfordshire	A	0,4
 Lux Property Services Limited	Hoddesdon	A	0
 Luxinar Ltd	Hessle	A	0
 LUXURY FLOORS LIMITED	Hayes	A	0
@@ -3451,7 +3443,6 @@ MAH NE LTD	Hebburn	A	0
 MAHA POST LIMITED	Hull	A	0
 Mahal Roofing & Construction Ltd	Hounslow	A	0
 Mahamaya Foods Ltd	Hayes	A	0
-MAHARAJA HOSPITALITY LIMITED	Hounslow	A	0
 Mahavir Foundation	Harrow	A	0,1,10
 Mahboob Muhammad Ayub T/A Imaan Halal Meat	Huddersfield	A	0
 Mahir Ali	Huddersfield	A	0
@@ -3463,6 +3454,7 @@ MAJOR ESTATES (HARROW) LIMITED	Harrow	A	0
 MAK FOODS (HW) LIMITED	High Wycombe	A	0
 Makesworth Ltd	Harrow	A	0
 Makintha Kantharupan T/A Oval Stores -Premier	Hereford	A	0
+MAKK LOW CARBON INSTALLATIONS LTD	High Wycombe	A	0
 Malathy Group Limited	Hertfordshire	A	0
 MALAYSIAN DELIGHT (WARWICKSHIRE) LIMITED	Harborne	A	0
 Malde & Co	Harrow	A	0
@@ -3517,6 +3509,7 @@ MARKAZI JAMIA MASJID GHAUSIA	Huddersfield	A	1,10
 markazi jamia mosque riza	Huddersfield	A	1,10
 Market Direct Ltd	Hounslow	A	0
 MARKET SHOPPY LTD	Hounslow	A	0
+Marketing Singals Ltd	Halifax	A	0
 MARKETPRICE.NG LTD	Hull	A	0
 MARKS-V LIMITED	Hatfield	A	0
 MARLIYAH T4 LIMITED T/A T4 Tea For You	Hackney	A	0
@@ -3657,6 +3650,7 @@ Miles Shipping Limited	Heston	A	0
 MILL MEADOWS CHILD CARE LTD	Harrow	A	0
 Millbrook Limited T/A Mowchak Tandoori Restaurant	Hampshire	A	0
 MILLENIUM HOTELS LTD	Hounslow	A	0
+MILLENNIAM LTD	Harrow	A	0
 Millennium Venture Ltd	Huddersfield	A	0
 Millet Food Limited	Harrow	A	0
 MILLSONS LTD	Hertfordshire	A	0
@@ -3713,6 +3707,7 @@ Mohanji Foundation UK	Huntly	A	0,9,10
 MOJOS MA LIMITED	Hertfordshire	A	0
 MOLBREEDING BIOTECHNOLOGY LTD	Harlow	A	0,4
 Molecular Products Ltd	Harlow	A	4
+Moledina Ltd	Hornchurch	A	0
 MOMO AND SUSHI LTD	Hammersmith	A	0
 Mona (London) Foods Limited, T/A Kebabish	Harrow	A	0
 Monark Limited	Harrogate	A	0
@@ -3798,7 +3793,6 @@ Mulberry Care Homes Ltd	Huddersfield	A	0
 Mulmar Foodservices Solutions	Hatfield	A	0
 Multex Chemicals Ltd	Hull	A	0
 Multi Trade links UK ltd	Harrow	A	0
-Multi-Care Community Services Ltd	Huntingdon	A	0
 MultiCare Services (UK) Limited	Hemel Hempstead	A	0
 MULTIMESH (UK) LTD	Haydock	A	0
 MUMBAI FUSION CATERING LTD	Harrow	A	0
@@ -3852,7 +3846,6 @@ Nanomerics Ltd	Harrow	A	0
 Nas Distributions Limited	Hayes	A	0
 Nash Homecare Ltd	Hemel Hempstead	A	0
 Nash Supermarket T/A Daily Local	Halesowen	A	0
-NASYA HEALTH LIMITED	High Wycombe	A	0
 Natara Global	Hartlepool	A	0,4
 National Learning Group	Hexham	A	0
 National Museums NI	Holywood	A	0
@@ -3935,6 +3928,7 @@ Nexus Values Ltd	Hornchurch	A	0
 NF FOOD PLUS LIMITED	Hebburn	A	0
 NG Terminal Ltd	Harmondsworth	A	0
 NGK Spark Plugs (UK) Limited	Hemel Hempstead	A	4
+Nicholas Mee & Company Ltd	Hertfordshire	A	0
 Nicholas Webb Architects PLC	Hertfordshire	A	0
 Nidderdale Group Practice	Harrogate	A	0
 NIJJERCO LTD	Hitchin	A	0
@@ -3950,7 +3944,7 @@ NITYA INTERNATIONAL LTD	Hendon	A	0
 NIVO MANAGEMENT LIMITED	Huntingdon	A	0
 NIZA SOUTHWATER LTD	Horsham West	A	0
 Nizam Indian Restaurant Limited	Haywards Heath	A	0
-NKM ASSOCIATES LTD	Hayes	A	0
+NKM ASSOCIATES LTD	Hounslow	A	0
 NL Group Limited t/a NLG Health	Hull	A	0
 NMIBLE LTD	Harrow	A	0
 NN FREIGHT LTD	Hounslow	A	0
@@ -3990,6 +3984,7 @@ NSN Retail Ltd	Hayes	A	0
 NSN TRADERS LTD	Henley-On-Thames	A	0
 Ntek Consultancy Ltd	Hounslow	A	0
 NTJ DESIGN AND BUILD LIMITED	Harpenden	A	0
+NTS Motor Fuel Ltd	Hereford	A	0
 NTT Global Data Centers EMEA UK Ltd	Hemel Hempstead	A	0,4
 NUIHH Limited	Harlesden	A	0
 NuPlanet Sustainable Solutions Limited	Hove	A	0
@@ -4218,6 +4213,7 @@ Pepco import export ltd	Harrow	A	0
 Perceptive Consulting Solutions Ltd	Harlestone	A	0
 Perennial Pharma Ltd	Hatfield	A	0
 Perfect Associates Group Limited	Hazel Grove	A	0
+Perfect Balance Clinic Ltd	Hatfield	A	0
 PERFECT2TRADE LTD	Hedge End	A	0
 PERI HULL LTD	Hull	A	0
 Peri Peri St Albans LTD	Hertfordshire	A	0
@@ -4243,6 +4239,7 @@ Philadelphia Church of God	Henley-In-Arden	A	1,10
 Philadelphia Cricket and Community Club	Houghton le Spring	A	11
 Philip A Cheshire Ltd	Hoddesdon	A	0
 Philippe Sivakumar t/as Sophie Convenience Store	Huntingdon	A	0
+Phoenix Global Media Network Limited	Harrow	A	0
 PHONE CLOUD PLUS LTD	Hull, East Riding Of Yorkshire	A	0
 Phone Fix HD Limited	Huddersfield	A	0
 PHONE HOUSE (SOMERSET) LIMITED	Hereford	A	0
@@ -4265,7 +4262,6 @@ Pind Punjabi Ltd	Hayes	A	0
 Pinecourt Limited T/A Crossway House	Havant	A	0
 PINNACLE CARE HOMES LIMITED T/A MARYFIELD CARE HOME	Hook	A	0
 Pinnacle Estate (S&L) Ltd	Harrow	A	0
-PINNACLE VISION UK LTD	Hounslow	A	0
 Pioneer Global Services ltd t/a PineVox	Harrow	A	0
 PIONEER PUMP LIMITED	Hadleigh	A	0
 Pioneer Wall Cladding & Building Insulation Ltd	Hersham	A	0
@@ -4290,7 +4286,6 @@ PLANNING GAIN SPECIALIST LTD	Harrow	A	0
 Plant and Vehicle Services Ltd	Halstead	A	0
 Plant Raisers Limited	Howden	A	0
 PLANTATION VILLA UK PVT LTD	Hereford	A	0
-Plants Paradise Ltd	Hounslow	A	0
 PLAS DERWEN NURSING HOME	Holywell	A	0
 PLATINUM CARE LIMITED	Hertford	A	0
 PLATINUM COACH HIRE LIMITED	High Wycombe	A	0
@@ -4381,6 +4376,7 @@ Pro Weee Ltd	Huddersfield	A	0
 Pro-Taxman Limited	Hounslow	A	0
 Probe Test Solutions Limited	Hamilton	A	0
 Procare Health Limited	Haslemere	A	0
+Procast Resources Ltd	Hamilton	A	0
 PRODHKS LTD	Horley	A	0
 PROFESSIONAL LEARNING AND CONSULTING HUB LIMITED	Harrow	A	0
 PROFESSIONAL UK ESTATE AGENT LTD	Harrow	A	0
@@ -4606,6 +4602,7 @@ Repa Engineering Limited	Hounslow	A	0
 Resource Finder Recruitment Ltd	Hull	A	0
 ResQ Limited	Hull	A	0
 Resso Holdings Limited	Harrow	A	0
+REST IN HORLEY LTD	Harrow	A	0
 Restaurant Services Ltd t/a Raj	High Wycombe	A	0
 Rethrodent Limited T/A Rozsa Dental Clinic	Henley-on-Thames	A	0
 Retreats Group Limited	Haverfordwest	A	0
@@ -4814,7 +4811,6 @@ Sams Chicken Limited	Harrow	A	0
 Samvedya Technologies Limited	Hounslow	A	0
 SAN JOHN LTD	Hove	A	0
 San's Home Decor	Hull	A	0
-Sand In Your Eye LTD	Hebden Bridge	A	3
 Sandea Wholesale Ltd	Harrow	A	0
 Sanders School	Hornchurch	A	0
 Sandha Brothers Construction LTD	Hayes	A	0
@@ -4840,7 +4836,6 @@ SAS Dream House LTD	Hayes	A	0
 SAS Healthcare	Heald Green	A	0
 SASS Enterprise Limited T/A Paparizzaa - High Wycombe	High Wycombe	A	0
 SASTI CONVENIENCE LTDT/A FAMILYSHOPPER WAWNE	Hull	A	0
-Satcom Direct International Limited	Hampshire	A	0,4
 Satellite Applications Catapult	Harwell	A	0
 SatFocus Ltd	Harrow	A	0
 Sathya Sai Services Limited	Hertfordshire	A	0
@@ -4911,7 +4906,6 @@ SERVERSHOPPING.COM LTD	Hampshire	A	0
 Service Box Group Limited	Hove	A	0
 Servify UK Limited	Hammersmith	A	0,4
 SEVEN STARS MOTORS LTD	Hounslow	A	0
-Seventy Four Healthcare Limited	Hull	A	0
 Sew Perfect (Oxted) Ltd t/a Sew Perfect Oxted	Horsham	A	0
 Sewell Group Ltd.	Hull	A	0
 SEZ DISTRIBUTION LIMITED	Huddersfield	A	0
@@ -5020,6 +5014,7 @@ Silverleaf Care Homes Ltd	Hythe	A	0
 SIM AUTOS LTD	Hitchin	A	0
 SIM DISTRIBUTORS LTD	Hounslow	A	0
 SIM INTERNATIONAL (UK)	Histon	A	1
+Sim Trava (North West) Limited	Hale	A	0
 SIMICARE LIMITED	Hastings	A	0
 Simmons (Bakers) Limited	Hatfield	A	0
 Simon Mack Architecture Limited	Henley on Thames	A	0
@@ -5090,6 +5085,7 @@ Smart Currency Exchange Limited	Hammersmith	A	0
 SMART FONE CASE LIMITED	Haverfordwest	A	0
 Smart Fonez	Huddersfield	A	0
 Smart glazing & home improvements ltd	Harefield, Uxbridge,	A	0
+Smart Home Visits Ltd	Harrogate	A	0
 Smart Kitchen and Bedroom Ltd	Hayes	A	0
 Smart Telecom Services STS LTD	Harrow	A	0
 Smart Wooden Stairs Ltd	Hayes	A	0
@@ -5146,7 +5142,6 @@ SOPARCO UK LTD	Huntingdon	A	0
 Sophie Taylor-West Limited	Hove	A	0
 Sophoi Limited	Haywards Heath	A	0
 Soulbei UK ltd	Hampton	A	4
-Sound and Music	Huddersfield	A	3
 Soundhush Limited	High Wycombe	A	0
 South Care Homes Ltd	Hailsham	A	0
 South West Dental Ltd	Hampshire	A	0
@@ -5177,7 +5172,6 @@ Speed Services Ltd	Harrow	A	0
 SPEED SOLUTIONS CONSULTANCY LTD	Hemel Hempstead	A	0
 Speedeck	Houghton Regis	A	0
 Speedinvest Ltd	Hastings	A	0,4
-SPEEDY HAULAGE LTD	Hayes	A	0
 Speedy Iron Limited	High Wycombe	A	0
 SPEEDY LINKS LTD	Hounslow	A	0
 SpeedyHelper Ltd	Harrow	A	0
@@ -5205,6 +5199,7 @@ SPS-Providea Limited	High Wycombe	A	0,4
 SQR Group Ltd	Holywell	A	0
 SQUARE LEISURE AND ENTERTAINMENT LIMITED	Harmondsworth	A	0
 Sran Whitfield Consulting Ltd.	Hampton Hill	A	0
+SRE Consultancy Ltd	Harrow	A	0
 Sree Ayyappa Seva Sangam (London)	Harrow	A	1
 SREE DHANYA LTD	Hayes	A	0
 Sri Guru Singh Sabha Gurdwara	Hitchin	A	1,10
@@ -5233,6 +5228,7 @@ St Andrews Surgery	Hull	A	0
 St Anne's Residential Home Limited	Holsworthy	A	0
 St Bede's School Trust Sussex	Hailsham	A	0,9
 St Dominic's Sixth Form College	Harrow-on-the-Hill	A	0,10
+St Francis Of Assisi Catholic Academy Trust	Hertfordshire	A	0
 St Helens Foods Ltd T/A THE DELISH	Hazel Grove	A	0
 St James's Montefiore Cricket Club	Hassocks	A	11
 St John's Hampton Wick	Hampton Wick	A	9
@@ -5284,9 +5280,10 @@ Stewards Academy Trust	Harlow	A	0
 STIRLING CASTLE CONSTRUCTION LIMITED	Hounslow	A	0
 Stok.ly Ltd	Hereford	A	0
 Stomp Productions Ltd	Hove	A	3
+Stoneferry Post Office And Jackpot	Hull	A	0
 Stonegrove Refrigeration Services Ltd	Harlow	A	0
 Stonehouse Property Care Ltd	Henley-on-Thames	A	0
-Storage Systems Installation Ltd	Hinckley	A	0,4
+Storage Systems Installation Ltd	Hinckley	A	0,4,7
 Stour Vale Academy Trust	Halesowen	A	9
 Stow Healthcare (MP) Ltd	Huntingdon	A	0
 Straightpoint UK Ltd	Havant	A	0
@@ -5400,6 +5397,7 @@ T4 Hayes Ltd T/A T4	Hayes	A	0
 Tabernacle Congregational Church, Haverfordwest	Haverfordwest	A	1
 Tabore Mar Thoma Church	Heywood	A	1
 TACOS AND BURGERS LIMITED	High Wycombe	A	0
+TAJ KITCHENS & BEDROOMS	High Wycombe	A	0
 Takaa Tak Ltd	Hounslow	A	0
 Talent Gold Plus Limited	Harrow	A	0
 Talenteam Limited	Harrow	A	0
@@ -5426,7 +5424,6 @@ Tasty Bitez Ltd T/A SUBWAY	Hatfield	A	0
 Taurus Healthcare Limited	Hereford	A	0
 TAX ACCOUNTANTS (BUCKS AND HERTS) LTD t/a TAXASSIST ACCOUNTANTS	Harpenden	A	0
 TAX ACCOUNTANTS (HAMPTON) LIMITED	Hampton	A	0
-Tax On Time Limited	Hayes	A	0
 Taxvise Limited	Huddersfield	A	0
 TAXVISE MANAGEMENT CONSULTANTS LTD	Huddersfield	A	0
 Taylex Displays Limited	Halsowen	A	0
@@ -5550,6 +5547,7 @@ The Grange Rest Home Limited	Hove East Sussex	A	0
 THE GRASSHOPPER ( HARROW) LTD	Harrow	A	0
 The Greatham Foundation	Hartlepool	A	0
 The Greenacres day nursery school LTD	Hampton	A	0
+The Gurkha Centre	Hayes	A	0
 The Hadleigh Vets	Hadleigh	A	0
 THE HARROW PHARMACY LTD	Harrow	A	0
 The Hawkley Inn Limited	Hawkley	A	0
@@ -5567,7 +5565,7 @@ The Huntsmith Limited	Hornchurch	A	0
 THE HYDE NEWSAGENTS SHOP LIMITED T/A THE HYDE CONVENIENCE STORE	Hertfordshire	A	0
 THE INDIAN CROWN RESTAURANT LTD	Harrow	A	0
 The Italian Room Limited	Hamilton	A	0
-The Jerk Chicken Man Ltd	Hertford	A	0
+The Jerk chicken Man LTD	Hertford	A	0
 The John Lyon School	Harrow on the Hill	A	0
 The Jolly Coopers	Hampton	A	0
 The Jones Family Practice	Hockley	A	0
@@ -5578,7 +5576,6 @@ The Kingsway Park Hotel	Hyde Park	A	0
 THE KRAVE PERI PERI LIMITED	Hatfield	A	0
 THE KSB BUILDING COMPANY LTD	Hayes	A	0
 THE LADY ELEANOR HOLLES SCHOOL	Hampton	A	0
-The Laleham Ltd t/a The Laleham	Herne Bay	A	0
 The Late Shop	Haverfordwest	A	0
 The Leadership Factor Ltd	Huddersfield	A	0
 The Limes Care Home	Henlow	A	0
@@ -5636,6 +5633,7 @@ The Spice Box Haverfordwest Ltd	Haverfordwest	A	0
 The Sunrise Recruitment Ltd	Harrow	A	0
 The SUPERULTRARARE Limited	Huddersfield	A	0
 The Surgery	Horndon -On- The- Hill	A	0
+The Surgery (Dr S R Dey)	Hornchurch	A	0
 The thai kitchen Hampton Limited	Hampton Hill	A	0
 The ThaiWay	Hoveton	A	0
 The Trade Tribe Investments Ltd	Hitchin	A	0
@@ -5650,7 +5648,6 @@ The White Hart	Halstead	A	0
 The White House Dental Practice	Hull	A	0
 The White Oaks Consultancy Limited	Hook	A	0
 The Whole Caboodle Ltd	Harrogate	A	0
-The Wok Restaurant Ltd t/a Bombay Wok	Hounslow	A	0
 The Wooden Sash Window Co (UK ) Ltd	Hove	A	0
 The ZDL Group Limited	Hove	A	0
 Theiva Nagarasa T/A Lifestyle Express	Hartlepool	A	0
@@ -5672,7 +5669,6 @@ Thornage Hall Independent Living	Holt	A	9
 Those Aren't Mountains Ltd	Hackney	A	0
 Thoucentric Limited	Harrow	A	0,4
 Thoughtful Consultancy Limited	Hove	A	0
-Thoughtful Consultancy limited t/a Roundhay Digital	Hove	A	0
 Three Shires Care Limited T/A Home Instead Hereford	Hereford	A	0
 Three Strawberry Group Ltd	Hounslow	A	0
 THRISA SUPER STORE LTD	Harrow,	A	0
@@ -5740,7 +5736,6 @@ Total IT Global UK Limited	Harrow	A	0
 Total Tax Accountancy Limited	High Wycombe	A	0
 Touchlight Genetics Limited	Hampton	A	0
 Toureen Contractors Limited	Harrow	A	0
-Town Tea Cafe Ltd	Hayes	A	0
 Trace One Ltd	Hemel Hempstead	A	0,4
 TRADE AFTERMARKET LIMITED	Hayes	A	0
 TRADE MARK UNION LIMITED	Hove	A	0
@@ -5750,7 +5745,6 @@ Transhomes UK Ltd	Hayes	A	0
 Transmission Engineering Services Limited	Hebburn	A	0
 Transonics PLC	Hemel Hempstead	A	0
 Transylvania Wine LTD	Halifax	A	0
-TRAV EXPERT LIMITED	Hounslow	A	0
 TRAVELGLOBEUK LIMITED	Harrow	A	0
 TRAVELMINT LIMITED	Hounslow	A	0
 TRB Lightweight Structures Limited	Huntingdon	A	0
@@ -5795,6 +5789,7 @@ TURBO K9 SECURITY LTD	Hucknall	A	0
 Turbo Precision Components Limited	Huddersfield	A	0
 TURNBULL & SCOTT (ENGINEERS) LIMITED	Hawick	A	0
 Tusker House	Hastings	A	0
+TVA Technology Ltd t/a Electricshop	Herts	A	0
 TW FOOD COURT LTD - TRADING AS MENARA LOUNGE	Hounslow	A	0
 TW12Pub Limited T/a The Duke of Clarence	Hampton	A	0
 Tweendykes Wines	Hull	A	0
@@ -5887,6 +5882,7 @@ V12 Sports & Classics	Hinckley	A	0
 VA Structures LTD	Hounslow	A	0
 Vaccination UK	Hitchin	A	0
 VAK ENTERPRISE LIMITED	Houghton Regis	A	0
+VALECTRIX LTD	Harrow	A	0
 Valentinos Seaton Ltd	Hartlepool	A	0
 VALIANT ENGINEERING CONSULTING SERVICES LTD	Huntingdon	A	0
 Valid Productions Limited	Haywards Heath	A	3
@@ -6107,7 +6103,6 @@ WINGATE ELECTRICAL PLC	Hampshire	A	0
 Winparks Practice Ltd	Hounslow	A	0
 WINPOWER DIRECT LTD	Hounslow	A	0
 WISE	High Wycombe	A	1,10
-Wish Max Commodities Ltd	Harrow	A	0
 Wissen Technology Limited	Harrow	A	0,4
 WIZ TECHNOLOGIES LTD	Hounslow	A	0
 WMH Systems Engineering Limited	Hayes	A	0
@@ -6131,6 +6126,7 @@ WOOLROW FARM LTD	Huddersfield	A	0
 Worklifewell Healthcare Ltd	Harrow	A	0
 World Harvest (UK)	Harrow	A	1,9,10
 World Land Trust	Halesworth	A	0,9
+WORQCOMPANY UK LTD	Harrow	A	0
 Worry+Peace Technology Limited	High Wycombe	A	0
 Worthing Thunder CIC	Haywards Heath	A	11
 Wrafton House	Hatfield	A	0
@@ -6215,7 +6211,6 @@ ZH ACCOUNTING LTD	Huddersfield	A	0
 ZH Transport Limited	High Wycombe	A	0
 ZHB Services Ltd	Hounslow	A	0
 ZILANIS ASIAN GRILL LTD	Halesowen	A	0
-ZINNIA CARE LIMITED	Hemel Hempstead	A	0
 Zion Technology Ltd	Hickley	A	0
 ZISZIS FOOD LIMITED	Hertford Heath	A	0
 ZM IT TECHNOLOGIES LTD	Harrow	A	0

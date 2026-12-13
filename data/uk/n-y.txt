@@ -53,7 +53,7 @@ Bijoy Youth Group	London	A	1
 BIM Yorkshire Ltd	Bardsey	A	0
 BK Restaurant(Yorkshire) Ltd	Hallifax	A	0
 Black and Yellow Construction Limited	Crawley	A	0
-Blue Yonder Technology Solutions (UK) Limited	Bracknell	A	0,4
+Blue Yonder Technology Solutions (UK) Limited	London	A	0,4
 Blue Yonder Technology Solutions UK Limited	Bracknell	A	0,4
 BOX 4 YOU LIMITED	Bexleyheath	A	0
 BRANDON CENTRE FOR COUNSELLING AND PSYCHOTHERAPY FOR YOUNG PEOPLE	London	A	9
@@ -80,7 +80,7 @@ Care Centres Wales Limited T/A Pen Y Bryn Care Home	Swansea	A	0
 Care Dynamics Yorkshire Ltd	Keighley	A	0
 Care for your life Ltd	Skegness	A	0
 Care To You Healthcare Limited	Eastbourne	A	0
-CARE2CARE (YORKSHIRE) LTD	Clayton	A	0
+CARE2CARE (YORKSHIRE) LTD	Bingley	A	0
 Carers to You Ltd	Wolverhampton	A	0
 Caridon Young Living	Croydon	A	0
 Cars Yard Limited	London	A	0
@@ -407,7 +407,6 @@ S Yorke Ltd	Edinburgh	A	0
 S&S TRADING (YORKSHIRE) LTD T/A STANNINGTON CONVENIENCE STORE	Sheffield	A	0
 SAATCHI YATES PARTNERS	London	A	0
 SAFER HANDS YOUTH SERVICE LTD	London	A	0
-Sand In Your Eye LTD	Hebden Bridge	A	3
 Sandburn York Limited	York	A	0
 Sapphire Homecare Yorkshire Ltd	Leigh	A	0
 SAS YORKSHIRE ACCOUNTANTS LTD	Batley	A	0
@@ -531,6 +530,7 @@ Wheel Get You There Limited	Hayes	A	0
 WILD YAK 62 LTD	London	A	0
 Wild Yak Limited	London	A	3
 WMG Academy for Young Engineers	Coventry	A	0
+Wordsmith Awards/ Young Identity	Manchester	A	0
 Wow interiors Yorkshire	Wakefield	A	0
 WR York Limited/TA York Estates Knightsbridge	London	A	0
 Y & A Motors Limited	Luton	A	0
@@ -546,7 +546,6 @@ Y AND A Supplies Ltd	Blackburn	A	0
 Y G BUILDERS LIMITED	London	A	0
 Y G London Limited	London	A	0
 Y H A Ltd	Berkshire	A	0
-Y HERO LTD	Swansea	A	0
 Y International (UK) Ltd	Birmingham	A	0
 Y K (UK) LIMITED	Barking	A	0
 Y K SPICES LTD T/A AKASH TANDOORI RESTAURANT	Surrey	A	0
@@ -626,7 +625,7 @@ Yalla Dev Ltd	London	A	0
 Yam dairy Limited	Bradford	A	0
 YAM TRADING LTD	Enfield	A	0
 Yamabahce Limited	London	A	0
-Yamada & Partners Europe Limited	London	P	2
+Yamada & Partners Europe Limited	London	A	2
 Yamaha Music Europe GmbH (UK)	Milton Keynes	A	0,3,4
 Yamama Group Ltd	Liverpool	A	0
 YAMAN ACADEMY LTD	London	A	0
@@ -648,7 +647,6 @@ Yanis Foams And Mattresses Limited	London	A	0
 Yanis Support and Care Provisions	Norwich	A	0
 YANKEES TAKEAWAY	Torquay	A	0
 YANSH TECHNOLOGIES LTD	Amersham	A	0
-Yaojiang Construction Engineering Ltd	London	A	0
 YAP Global ltd	London	A	0
 Yap Plant Maniax LTD	London	A	0
 YAPI LIMITED	Maidenhead	A	0
@@ -686,7 +684,7 @@ YASAR KHAN T/A LOWER AUDLEY MOT CENTRE	Blackburn	A	0
 YASEEM BARBER LONDON LIMITED	Ilford	A	0
 YASEEN CONSULTANCY LTD	Bristol	A	0
 YASEEN FRUIT & VEG LTD	London	A	0
-Yash Chand Limited	London	A	0
+Yash Chand Limited	Welling	A	0
 Yash Retail LTD	Portsmouth	A	0
 Yash Technologies Europe Ltd	London	A	0,4
 Yashhprem Ltd T/A Bombay Nnakka	Staines	A	0
@@ -716,6 +714,7 @@ Yatizeel Limited	Colchester	A	0
 Yatson & Co Ltd	Ambleside	A	0
 Yatton Dental and implant centre	Yatton	A	0
 YATTON MASTOR & CO LTD	Bristol	A	0
+YATTON MASTOR & CO LTD/Imperial Spice	Avon	A	0
 Yau Brothers & Company Limited	Southampton	A	0
 Yavica UK Ltd	London	A	0
 Yavneh College	Herts	A	0,9
@@ -724,6 +723,7 @@ Yawee Foods Ltd	Colchester	A	0
 YAWIN LTD	St. Leonards-On-Sea	A	0
 Yaxley Wines Ltd	Yaxley	A	0
 YAY!STARTER MARKETING LTD	London	A	0
+Yaya's Grill Ltd t/as Yaya's Restaurant	Manchester	A	0
 YAYCON LTD	London	A	0
 YayYay Limited	Guildford	A	0
 YAZ REAL ESTATE LTD	London	A	0

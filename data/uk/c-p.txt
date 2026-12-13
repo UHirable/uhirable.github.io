@@ -35,7 +35,6 @@ A Professional Guarding Facilities Management Limited	Park Royal, London	A	0
 A Squared Engineering Ltd	Perth	A	0
 A STAR DECORATORS LIMITED	Poole	A	0
 A&B Convenience Store (Wales) Limited	Pontyclun	A	0
-A&J Big Tops Ltd	Peterborough	A	0
 A. L. Sayers (Holbeton) Limited	Plymouth	A	0
 A.B.F. Holdings Limited	Peterborough	A	0
 A.K Marine Services Ltd	Peterborough	A	0
@@ -194,6 +193,7 @@ Apex Civil solutions Limited	Preston	A	0
 APEX ENGINES LIMTED	Preston	A	0
 Apple Dental Studios Ltd.	Pinner	A	0
 APPLE SOCIAL CARE LTD	Preston	A	0
+Applewood Healthcare (Peterborough) LLP t/a Cherry Grove Nursing Home	Peterborough	A	0
 Applied Manufacturing Technologies Ltd	Pembroke	A	0
 Approve Services Limited	Portsmouth	A	0
 AQ Retail Ltd	Paisley	A	0
@@ -377,7 +377,6 @@ Blue Sky Portsmouth Limited	Portsmouth	A	0
 BLUECO HEALTHCARE LIMITED	Preston	A	0
 BobatM Limited T/A Bobat Pharmacy	Portsmouth	A	0
 Boca Bar Group Ltd T/A The Tipsy Cow	Poulton Le Fylde	A	0
-Boca Restaurants Ltd	Poulton Le Fylde	A	0
 Body Jewellery Ltd	Poole	A	0
 BOMBAY CUISINE LIMITED	Penzance	A	0
 BOMBAY DELI LTD	Paisley	A	0
@@ -404,7 +403,6 @@ Bricz Supply Chain Ltd	Preston	A	0,4
 Bride Avenue UK Ltd	Pinner	A	0
 Bridge Cafe LTD	Portsmouth	A	0
 Bridge of Earn Dental Practice (Bridge of Earn Associates)	Perth	A	0
-Bridgedale PCN	Preston	A	0
 Bridgewater Loans Ltd	Preston	A	0
 Bridport Operator Ltd	Plymouth	A	0
 Bright Lives Care	Peterborough	A	0
@@ -455,7 +453,6 @@ Captios Limited t/a	Peterborough	A	0
 Caramel Express Perth Limited	Perth	A	0
 Care Esteem Limited	Preston	A	0
 Care Homes of Distinction (Wray Park) Limited	Poole	A	0
-Care Provision Healthcare Limited t/as Philia Lodge Rest Home	Peterborough	A	0
 Care Resource Bureau Ltd	Penn	A	0
 Care South	Poole	A	0
 Caredo Ltd	Preston	A	0
@@ -466,7 +463,6 @@ Carestaff Solutions LTD	Preston	A	0
 CareTech Holdings PLC	Potters Bar	A	0
 Cariad Care Group Ltd	Pembroke Dock	A	0
 Cariad Care Homes Limited	Porthmadog	A	0
-Caring Crew Limited	Peterborough	A	0
 Caring Hearts Limited	Paisley	A	0
 Carleton Dental Practice	Portadown	A	0
 Carlisle Diocesan Board of Finance Ltd	Penrith	A	1
@@ -556,6 +552,7 @@ CLdN Ro Ro Agencies Ltd	Purfleet-On-Thames	A	0
 Clear Thinking Care Limited	Plymouth	A	0
 Clearlift Material Handling Ltd	Portadown	A	0
 Clearwater Dynamics Ltd	Poole	A	0
+Clearway Disposals Limited	Portadown	A	0
 Clementine Communications	Parsons Green	A	0
 Clever Student Lets Ltd	Plymouth	A	0
 Clock Clinic Limited (The)	Putney	A	0
@@ -588,6 +585,7 @@ Conscia Group UK Ltd	Portsmouth	A	0
 Consilium Contracting Services	Paisley	A	0
 Construction Industry Training Board (CITB)	Peterborough	A	0
 Consult Physio Limited	Peterborough	A	0
+Cooper Energy Engineering Limited	Peterborough	A	0
 Coperion UK Ltd	Peterborough	A	0
 Copner Mini Market	Portsmouth	A	0
 Copyright Administration Services Limited	Pewsey	A	0,4
@@ -600,11 +598,13 @@ Cornwall Old Peoples Housing Society	Perranporth	A	0
 CORQ Studio	Poole	A	0
 Corrigall Fishing Ltd	Portree	A	0
 COSMEDIC SHOP LTD	Preston	A	0
+Country Court Care Homes 10 Limited	Peterborough	A	0
 Country Court Care Homes 11 OpCo Limited	Peterborough	A	0
 Country Court Care Homes 13 OpCo Limited	Peterborough	A	0
-COUNTRY COURT CARE HOMES 14 LIMITED	Peterborough	A	0
+Country Court Care Homes 14 Limited	Peterborough	A	0
 Country Court Care Homes 15 OpCo Limited	Peterborough	A	0
 Country Court Care Homes 5 Limited	Peterborough	A	0
+Country Court Care Homes 6Limited	Peterborough	A	0
 COUNTRY HOUSE RESTAURANTS LIMITED T/A SECRET ALLEY	Portsmouth	A	0
 COUNTY NEWS SHOP LTD	Perth	A	0
 Coveris Flexibles Holdings UK Limited	Pinchbeck	A	0,4
@@ -708,6 +708,7 @@ DM & FM Jones Calcourt Farms	Powys	A	0
 DM & LU LIMITED T/A GURKHAS KITCHEN	Playmouth	A	0
 DMart Living Limited	Peckham	A	0
 DMC Healthcare	Peckham	A	0
+DNBGP LTD	Peterhead	A	0
 DNP HOSPITALITY LTD T/A GURKHA DURBAAR	Peterborough	A	0
 Dodd & Co Services Limited	Penrith	A	0
 DOMUK PIZZA	Peterborough	A	0
@@ -745,6 +746,7 @@ DYNAMIC BLENDS LIMITED,TA ShakeTastic Pinner	Pinner	A	0
 E-Leather Ltd	Peterborough	A	0
 E-Service (Europe) Ltd	Potters Bar	A	0
 E2IMPORT LTD	Portsmouth	A	0
+EAA RETAIL SERVICES LTD T/AS GREGGS	Plymouth	A	0
 EAGLE FOODS LTD	Peterborough	A	0
 East Shore Partnership	Portsmouth	A	0
 East West Connect Limited	Perivale	A	0
@@ -777,13 +779,11 @@ Eikon Peters Technology Consulting Ltd	Preston	A	0
 EK DENTAL AND AESTHETICS LTD	Peterborough	A	0
 Elder and Paton (Perth) Ltd	Perth	A	0
 ELDERWOOD MOTORS LTD	Peterborough	A	0
-Electropages Media Limited	Poole	A	0,4
 ELEVACE LIMITED	Perivale Greenford	A	0
 ELHOOT RESTAURANT LTD	Peterborough	A	0
 ELITE CARE PVT LIMITED	Portsmouth	A	0
 Elite Ltd	Portsmouth	A	0
 Elite Metalcraft Co Limited	Perivale	A	0
-Elizabeth Scarlett Ltd	Potters Bar	A	0
 Ellen Fay Solicitors	Preston	A	0
 Ellis Dental Practice Limited	Pontefract	A	0
 Eltek Systems Limited	Peterborough	A	0
@@ -897,6 +897,7 @@ For You Healthcare Limited	Peterborough	A	0
 Formlabs Inc (UK) Limited	Plymouth	A	0
 Fortingall Hotel	Perth	A	0
 FORTUNE RETAIL LIMITED	Potters Bar	A	0
+Fox Morris Group Ltd	Preston	A	0
 Fox Studios Limited	Plymouth	A	0
 Frank Bird Poultry Ltd	Penrith	A	0
 FRANK GILLESPIE TRADE SALES LTD	Paisley	A	0
@@ -1145,7 +1146,6 @@ Ikash t/a TaxAssist Accountants	Pinner	A	0
 IL PESCATORE TRADING LIMITED	Paisley,	A	0
 ILE OBE Ltd	Portsmouth	A	0
 Ilene Ltd	Portavogie	A	0
-Illuminet Solutions Limited	Poole	A	0
 IMPERIAL WORLD TECHNOLOGIES LTD T/A PHOTOPLACE	Pinner	A	0
 IMRAN MAAN LTD	Pinner	A	0
 IMT Aviation Scotland Ltd	Prestwick	A	0
@@ -1168,7 +1168,6 @@ Innovative Safety Systems Limited	Pershore	A	0
 InSite Technical Services Limited	Pembroke Dock	A	0
 Inspire Education Group	Peterborough	A	0
 Inspired Indian Limited T/A Sakonis Restaurant	Pinner, Hatch End	A	0
-Inspired PLC	Preston	A	0
 INSPIRING ON - HEALTHCARE LTD	Plymouth	A	0
 Institute of Occupational Medicine	Penicuik	A	0
 InSync Technology Ltd	Petersfield	A	0
@@ -1220,7 +1219,6 @@ James Hall & Co Ltd	Preston	A	0
 JAMMA INTERNATIONAL	Pirbright	A	0
 Jan Capital Ltd	Preston	A	0
 JANNAT FOOD STORES LTD	Peterborough	A	0
-Japan Centre Group Ltd	Park Royal	A	0
 JARMQ Ltd	Peterborough	A	0
 Jasi Company (UK) Limited	Plymouth	A	0
 Jay Rose Care Limited t/as Durnsford Lodge	Plymouth	A	0
@@ -1411,6 +1409,7 @@ Little Bit Extra Limited	Portsmouth	A	0
 Little Oldway Ltd	Paignton	A	0
 Little Owl Dental	Powys	A	0
 Little Petra Ltd	Papworth Everard	A	0
+Little Raccoons Day Nursery (Pinner) Limited	Pinner	A	0
 Littlewood Manor Ltd	Preston	A	0
 LiuGong Machinery UK Ltd	Portsmouth	A	0,4
 Livewell Southwest (CIC)	Plymouth	A	0
@@ -1570,7 +1569,6 @@ MONKLAN LTD	Peckham	A	0
 MONTROSE RETAIL LTD	Prestwick	A	0
 MONZA SPORTS TUNING LTD	Pulborough	A	0
 MOONLIGHT DENTAL SURGERIES LIMITED	Poole	A	0
-MOOR PARK HOUSE LIMITED	Preston	A	0
 Moorcroft (Leeds) Ltd	Pontefract	A	0
 moorgate care home	Plymouth	A	0
 Moorside Precision Ltd	Poole, Dorset	A	0
@@ -1804,7 +1802,9 @@ Pearl Vital Care Company Ltd	Preston	A	0
 Peckham Visionplus Limited t/a Specsavers	Peckham	A	0
 Pembroke Dock Community School	Pembroke Dock	A	9
 Pembroke Dock Specsavers Limited	Pembroke	A	0
+Pembroke Haven (Residential Homes) Ltd	Pembroke Dock	A	0
 Pembroke Medical Group	Paignton	A	0
+PEMROS DENTAL PRACTICE LTD	Plymouth	A	0
 Penarth Post Office	Penarth	A	0
 Pendennis Care Home	Paignton	A	0
 Penhill Food and Wine	Penhill, Swindon	A	0
@@ -2133,6 +2133,7 @@ RTR Catering Ltd T/A Moulin Hotel	Pitlochry	A	0
 RTW Surgeries Ltd	Peterborough	A	0
 RUBY CARE SOLUTIONS LTD	Peterborough	A	0
 Ruby's Food Products Ltd	Perivale	A	0
+Rudra Retails Ltd	Portsmouth	A	0
 Rumana Tandoori LTD	Portsmouth	A	0
 Ruthra Retail Limited	Peterborough	A	0
 RVT Architects	Purley	A	0
@@ -2298,6 +2299,7 @@ Sopro Group Limited	Poole	A	0
 South Central Clothing Limited	Portsmouth	A	0
 South Coast Stone	Poole	A	0
 SOUTH LEGACY LIMITED T/A EAST IN THE WEST	Paignton	A	0
+South Wales Electrical Training Ltd	Port Talbot	A	0
 South Wales Industrial Equipment Limited	Port Talbot	A	0
 South West Care Homes Limited	Plymouth	A	0
 South West Environmental Parks Ltd	Paignton	A	0
@@ -2412,7 +2414,6 @@ Swan Medical Group	Petersfield	A	0
 Swansea Bay University Local Health Board	Port Talbot	A	0
 Swift Precision Limited	Pinxton	A	0
 SWIFT TRANSPORT SERVICES 24/7 LTD	Peterborough	A	0
-Swillbrook Limited	Preston	A	0
 SWS Certification Services Ltd	Port Talbot	A	0
 T & G TRADERS LTD	Plymouth, Devon	A	0
 T. A. COLBOURNE PROJECTS LIMITED	Poole	A	0
@@ -2429,7 +2430,6 @@ TALENT BY UK LIMITED	Preston	A	0
 TALIB CONSULTANCY (UK) LIMITED	Portsmouth	A	0
 Tall Ships Youth Trust	Portsmouth	A	0
 TAM FOODS LTD	Paisley	A	0
-Tamar Care Services Southwest Ltd	Plymouth	A	0
 Tams Packaging Limited	Potters Bar	A	0
 Tarlu Ltd	Poole	A	0
 Taseen Cuisine Limited T/A School of Spice	Plymouth	A	0
@@ -2570,6 +2570,7 @@ toob Limited	Portsmouth	A	0
 TOP BLADE (PORTADOWN) LIMITED	Portadown	A	0
 TopDog Developments Ltd	Peterborough	A	0
 Torbay Pharmaceuticals	Paignton	A	0
+TOTAL CARE RESOURCES LTD	Peterborough	A	0
 Total Health Care Clinics Limited	Peterborough	A	0
 Total Healthcare Limited	Peterborough	A	0
 Totally Natural Solutions Ltd	Paddock Wood	A	0
@@ -2735,7 +2736,6 @@ White Dental	Pickering	A	0
 White Logistics and Storage Limited	Pershore	A	0
 White Moss Consulting LTD	Ponteland	A	0
 White Pepper Cookery Limited	Poole	A	0
-White Skye Limited	Portadown	A	0
 Whitefriars Green Practice	Perth	A	0
 Wightlink Ltd	Portsmouth	A	0
 Wiki Soft Tech Limited	Preston	A	0
@@ -2747,6 +2747,7 @@ Wink Brow Bar Limited	Portsmouth	A	0
 Winstall Ltd	Preston	A	0
 WINSTAR LIMITED	Preston	A	0
 Wirral Lifestart Living Services Limited	Prenton	A	0
+Wise Immigration Ltd	Portsmouth	A	0
 WJ and R Parkinson	Preston	A	0
 WONDA AFRICAN FOOD STORE LIMITED	Plymouth	A	0
 Wonda Afro Caribbean Restaurant and Bakery LTD	Plymouth	A	0

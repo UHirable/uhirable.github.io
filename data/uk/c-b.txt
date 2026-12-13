@@ -27,6 +27,7 @@
 2020 Innovation Training Limited	Birmingham	A	0
 214 Limited T/A Chai Naasto	Beckenham	A	0
 238JG Ltd	Britsol	A	0
+24/7 MY MART LIMITED	Brierly Hill	A	0
 247 ALLIANCE LTD	Birmingham	A	0
 247 Commerce Ltd	Brentford	A	0
 29 Spices	Bournemouth	A	0
@@ -101,6 +102,7 @@ A & V TAKE AWAY LTD	Borehamwood	A	0
 A &A Desserts Ltd	Bolton	A	0
 A 1 Daimond Halal Meat Limited	Bradford	A	0
 A A LEISURES LTD	Birmingham	A	0
+A and C Fuels Limited	Birstall	A	0
 A AND Z FASHIONS LTD	Birmingham	A	0
 A AND Z PIZZA LIMITED	Bathgate	A	0
 A B Graphic International Limited	Bridlington	A	0
@@ -215,6 +217,7 @@ Aadam And Co Limited	Bolton	A	0
 Aadhiulakam Ltd	Bedford	A	0
 AAE FAST FOOD LIMITED T/A BOOM BIRD	Brighton	A	0
 AAKWA GROUP LTD	Burton-On-Trent	A	0
+AALIA HEALTH CARE LIMITED	Bridlington	A	0
 Aanco (UK) Limited t/a Made for Trade	Bllingham	A	0
 AAP INVESTMENTS LIMITED T/A Hop Inn	Bournemouth	A	0
 Aapke Meizban Ltd T/A Aapke Meizban	Birmingham	A	0
@@ -235,6 +238,7 @@ ABASEEN ORIGINAL KEBAB HOUSE LIMITED	Bradford	A	0
 Abbasi's	Betws-Y-Coed	A	0
 Abbey & Co Associates Ltd	Bolton	A	0
 ABBEY AMBITIONS	Blackwood	A	0
+Abbey Attachments Ltd	Bury	A	0
 Abbey Court Care Home	Bourne	A	0
 Abbey Dale Medical Centre	Blackpool	A	0
 Abbey Grange Care Home Ltd	Burnley	A	0
@@ -245,6 +249,7 @@ Abbey Veterinary Group Ltd	Barnsley	A	0
 Abbeyfield Ballachulish Society Ltd	Ballachulish	A	0
 ABBEYFIELD NEIGHBOURHOOD STORE	Bedford	A	0
 Abbeyfield Strathgryffe Society Ltd	Bridge of Weir	A	0
+Abbeywood (Tottington) Limited	Bury	A	0
 Abbott Lyon Ltd	Bath	A	0
 Abby Services Ltd	Boston	A	0
 ABC WORLDWIDE LTD	Belfast	A	0
@@ -256,7 +261,6 @@ Abergarw Care Home Limited	Bridgend	A	0
 ABEXON LTD	Bristol	A	0
 ABHINAV CONSTRUCTIONS LTD	Bedworth	A	0
 ABIB PLUMBING AND BUILDING MANAGEMENT LIMITED	Barking	A	0
-Abide Home Care Limited	Brixham	A	0
 ABIJAN LTD T/A Selekt Chicken	Bedfont	A	0
 Ablecross Care Services	Brentwood	A	0
 ABM Academy Limited	Blackpool	A	0
@@ -376,6 +380,7 @@ ADI UK Limited	Bolton	A	0
 Adido Limited	Bournemouth	A	0
 Adient Seating UK Ltd	Birmingham	A	0,4
 Adil Abbasi T/A Mobilicious	Birmingham	A	0
+Adil Distribution Limited	Bolton	A	0
 Adil Electronics Ltd	Bolton	A	0
 ADL Homestore	Birmingham	A	0
 Adman's Health Care Ltd	Bolton	A	0
@@ -388,6 +393,7 @@ ADS COMPONENTS LIMITED	Barking	A	0
 adthera bio Ltd	Birmingham	A	0
 ADTRAN Europe Limited	Basingstoke	A	0,4
 Adult Transition Services ltd	Brackley	A	0
+ADVANCE FLOORING SOLUTIONS LTD	Bellshill	A	0
 Advance Grid Solutions Limited	Bellshill	A	0
 Advance Metals LTD	Birmingham	A	0
 Advance Social Care Ltd	Burnley	A	0
@@ -613,6 +619,7 @@ Alatas UK Limited	Bradford	A	0,4
 Alba Beds Limited	Barking	A	0
 Alba Construction Limited	Birmingham	A	0
 Alba Holdings LLP	Barking	A	0
+Albany International Ltd	Bury	A	0
 Albert Fry Associates Ltd	Belfast	A	0
 Albert Roger Limited	Bracknell	A	0
 Albert Tyres UK Limited	Blackburn	A	0
@@ -746,7 +753,6 @@ AM & LM Limited	Birmingham	A	0
 AM BODY REPAIRS LIMITED	Birmingham	A	0
 AM CAR PARTS LIMITED	Barking	A	0
 AM Civil Engineering Services Ltd	Belfast	A	0
-AM Low Carbon Consulting Limited	Brockenhurst	A	0
 AM Pakistan Catering Ltd	Birmingham	A	0
 AM PROPERTY INVEST LTD	Bury	A	0
 AM Victual Ltd	Birmingham	A	0
@@ -854,7 +860,6 @@ ANCHOR STORES LIMITED	Bristol	A	0
 Andhra Bhavan Wellington Place Limited (T/A) Andhra Bhavan Limited	Belfast	A	0
 ANDJAN LIMITED	Brixham	A	0
 Andor Technology	Belfast	A	0,4
-Andras House Limited	Belfast	A	0
 Andrea &Adrian Food & Wine	Beckenham	A	0
 Andretti Formula E Ltd	Banbury	A	0
 Andrew Homes Ltd	Borehamwood	A	0
@@ -890,7 +895,6 @@ ANIYAR UK LTD	Brandon	A	0
 Ann Tuplin Care Homes Ltd	Brigg	A	0
 Anna French Associates Ltd	Bedfordshire	A	0
 Annapurna Private Ltd t/a Tikka Flame	Bristol	A	0
-ANNE ZAMORA LIMITED	Barking	A	0
 ANOJ LTD	Beckenham	A	0
 Anomali Ltd	Belfast	A	0,4
 ANP Solicitors Limited	Benfleet	A	0
@@ -977,6 +981,7 @@ AR5 GROUP LIMITED,TA McDonald's	Blackburn	A	0
 Araf Coleshill Ltd T/A Indian Lounge	Birmingham	A	0
 Aras Software Ltd	Birmingham	A	0
 ARAVINTHAN VADIVELU T/A LOCAL FOOD AND WINE	Birmingham	A	0
+Arb Research Ltd	Bristol	A	0
 Arbtech Services Ltd	Bretton	A	0
 ARC Community Care Ltd	Blackpool	A	0
 ARC Dental Surgery	Blackpool	A	0
@@ -1013,12 +1018,12 @@ Argentum Lodge Ltd	Bristol	A	0
 Argon Medical Devices UK Ltd	Burton on Trent	A	0
 Argos Industries Limited	Bradford	A	0
 Argyle Satellite LTD	Birkenhead	A	0
-ARHZ IT Services Ltd	Brentford	A	0
 ARIS Software UK Limited	Bracknell	A	0
 Arise Youth Support Limited	Banbury	A	0
 Arisha Worldwide Limited t/a The Albany Hotel	Blackpool	A	0
 Ariston UK Ltd	Brentwood	A	0
 Ariya African Restaurant & Bar	Bradford	A	0
+Ark Accountants and Auditors Limited	Bolton	A	0
 ARK CLS Limited	Bedford	A	0
 ARK Consultancy Ltd	Birmingham	A	0
 ARK FOODS BOGNOR REGIS LTD	Bognor Regis	A	0
@@ -1190,6 +1195,7 @@ Aston University	Birmingham	A	0,12
 Aston Villa FC Limited	Birmingham	A	0,11
 Aston Villa Football Club Limited	Birmingham	A	0,4
 Aston Villa Women's Football Club Limited	Birmingham	A	11
+ASTORIA FOODS LIMITED T/A DOMINOS	Birmingham	A	0
 Astral Neutronics Ltd (trading as Astral Systems)	Bristol	A	0
 ASTROLUXE LIMITED	Birmingham	A	0
 ASTS BRISTOL LIMITED T/A Chilli Masala	Bristol	A	0
@@ -1280,6 +1286,7 @@ AVANT TECNO (UK) LTD	Bridgham, Norwich	A	0
 Avartek Ltd	Bradford	A	0
 Avatar Recruitment Consultancy Limited	Bracknell	A	0
 Avatar SWH Limited T/a Selly Wood House Nursing Home	Birmingham	A	0
+Ave Maria Care Limited	Birmingham	A	0
 Avensis Support Limited	Bradford	A	0
 AVENUES HEALTHCARE LTD	Burnley	A	0
 Avi Courier Express Limited	Birmingham	A	0
@@ -1350,6 +1357,7 @@ AZAD SUPERMARKET ALUMROCK LIMITED	Birmingham, West Midlands	A	0
 Azbil Telstar UK Ltd	Batley	A	0,4
 Azeem Accountants Ltd	Bradford	A	0
 Azeena Ltd	Bradford	A	0
+Azets NI Limited	Belfast	A	0
 AZHAR'S STORAGE LTD	Batley	A	0
 AZIZ FASHIONS (UK) LTD	Bradford	A	0
 Aziz property managment uk limited	Birmingham	A	0
@@ -1420,6 +1428,7 @@ Bahee Ltd	Bromley	A	0
 Bailey and Jones Country Limited	Basingstoke	A	0
 Bailey Caravans Ltd	Bristol	A	0
 BAILEY'S WHOLESALE FRUIT DISTRIBUTORS LIMITED	Bradford	A	0
+BAKER GOODCHILD DIRECT MARKETING LIMITED	Birmingham	A	0
 Baker Hughes Energy Technology UK Limited	Bristol	A	0,4,7
 Baker Self Adhesive Labels	Brentwood	A	0
 Baker Tilly Mooney Moore	Belfast	A	0
@@ -1528,6 +1537,7 @@ Barnstaple Specsavers Limited	Barnstaple	A	0
 BARNT GREEN CRICKET CLUB	Birmingham	A	11
 Barrels Super Store Ltd	Brandon	A	0
 BARRINGTON STORES LIMITED	Barrington	A	0
+Barrow Bluebirds Limited	Barrow-in-Furness	A	0
 barrow cricket club	Barrow In Furness	A	11
 Barrow Eats Limited	Barrow-in-Furness	A	0
 BARROW LOCAL LIMITED	Barrow-In-Furness	A	0
@@ -1629,6 +1639,7 @@ Beatrice Care Limited	Bolton	A	0
 Beaufort Care Ltd	Barnet	A	0
 Beaufort Healthcare Limited	Birkenhead	A	0
 Beaumont Care Homes Limited	Bangor	A	0
+Beautology Laser & IPL Services Ltd	Bedford	A	0
 Beautology UK Ltd	Bristol	A	0
 BEAUTY CENTRAL BHAM LTD TA BEAUTY CENTRAL	Birmingham	A	0
 BEAUTY COSMETICS (BEDFORD) LIMITED	Bedford	A	0
@@ -1845,6 +1856,7 @@ Bia Analytical Ltd	Belfast	A	0
 BIBLOS LTD	Bristol	A	0
 Bicester Health Centre	Bicester	A	0
 Bicester Motion Management Services Limited	Bicester	A	0
+Bicester Motion Management Services Newco Limited	Bicester	A	0
 Bicester Pizza Limited	Bicester	A	0
 Bicester Specsavers Hearcare Limited	Bicester	A	0
 Bicester Veterinary Centre Ltd	Bicester	A	0
@@ -1926,7 +1938,7 @@ Birmingham High Performance Turbomachinery Limited	Birmingham	A	0
 Birmingham Hippodrome Theatre Trust	Birmingham	A	3
 BIRMINGHAM HOUSING C.I.C	Birmingham	A	0
 Birmingham Industrial Therapy Association Limited	Birmingham	A	0
-Birmingham Jami Masjid & Islamic Centre	Birmingham	A	1
+Birmingham Jami Masjid & Islamic Centre	Birmingham	A	0,1,10
 Birmingham Jewish Community Care	Birmingham	A	0
 Birmingham Joinery Ltd	Birmingham	A	0
 Birmingham Karma Ling	Birmingham	A	10
@@ -1935,6 +1947,7 @@ BIRMINGHAM MOSQUE TRUST LTD	Birmingham	A	1
 Birmingham Museums Trust	Birmingham	A	0
 BIRMINGHAM MUSLIM FOUNDATION LTD	Birmingham	A	0
 Birmingham Newman University	Birmingham	A	0
+Birmingham Open Media Community Interest Company	Birmingham	A	0
 Birmingham Opera Company	Birmingham	A	3
 Birmingham Pentecostal Fellowship	Birmingham	A	1
 Birmingham Periodontal & Implant Centre	Birmingham	A	0
@@ -2069,7 +2082,6 @@ Blue Thorn Technology Ltd	Birmingham	A	0
 BLUE TICKS LOGISTICS LIMITED	Buckinghamshire	A	0
 Blue Tool Box Limited	Bradford	A	0
 Blue Ventures Conservation	Bristol	A	0
-Blue Yonder Technology Solutions (UK) Limited	Bracknell	A	0,4
 Blue Yonder Technology Solutions UK Limited	Bracknell	A	0,4
 BLUEBELL HOTEL AND GOLF CLUB	Belford	A	0
 Blueberry Production Limited	Birmingham	A	0
@@ -2106,7 +2118,6 @@ Bob Paterson Agency / BPA Live	Bury St Edmunds	A	3
 Bobby the Builder Limited	Birmingham	A	0
 Bobby's Punjabi Food Corner	Birmingham	A	0
 Bobbys News Agents Limited	Bristol	A	0
-Bodmin Specsavers Hearcare Limited	Bodmin	A	0
 Bodmin Specsavers Limited	Bodmin	A	0
 Bodmin Specsavers Ltd T/A Specsavers Opticians	Bodmin	A	0
 Body in Motion	Bournemouth	A	0
@@ -2119,6 +2130,7 @@ Bognor Regis Specsavers Hearcare Limited	Bognor Regis	A	0
 Bognor Regis Visionplus Limited T/A Specsavers Opticians	Bognor Regis	A	0
 Boldon Picture Framing Limited	Boldon	A	0
 Boleros Pizzeria Limited	Berkshire	A	0
+Bolt & Nut Manufacturing Limited	Birmingham	A	0,4
 Bolters Corner Nursing Home	Banstead	A	0
 BOLTNN LTD	Bolton	A	0
 BOLTON BUILDERS AND PLUMBERS LTD	Bolton	A	0
@@ -2290,6 +2302,7 @@ BREWBLACK LTD	Basildon	A	0
 Brewery Restaurants Ltd T/A The Muddlers Club	Belfast	A	0
 Brian Armistead Ltd t/a Sinkfall Recycling	Barrow in Furness	A	0
 Brickability Group plc	Bridgend	A	0
+Bricket Wood Care Limited	Bricketwood	A	0
 Bridec Melamine Boards Ltd	Bridport	A	0
 BRIDGE HOUSING UK LIMITED	Birmingham	A	0
 Bridge of Orchy Hotel	Bridge Of Orchy	A	0
@@ -2348,7 +2361,6 @@ Brislington News	Bristol	A	0
 Brislington News Ltd	Bristol	A	0
 Bristol Airport Limited	Bristol	A	0
 Bristol Batteries Ltd	Bristol	A	0
-Bristol Bawarchi Limited t/a King of Biryani	Bristol	A	0
 Bristol Best Halal Butcher Ltd	Bristol	A	0
 Bristol Cafe Ltd	Bristol	A	0
 Bristol Cakebox Limited	Bristol	A	0
@@ -2393,7 +2405,6 @@ Brit Amber Fashion LTD	Bury	A	0
 BRIT DIAMOND LIMITED	Bury	A	0
 BRIT GLAZING LTD	Bexley	A	0
 Brita Water Filter Systems Limited	Bicester	A	0,4
-BRITANNIA DESIGN AND PRINTING LIMITED	Birmingham	A	0
 Britannia Onsite Concrete Ltd	Birmingham	A	0
 Britasia TV Networks Ltd	Birmingham	A	0
 Brithdir Mawr Cyfyngedig	Bangor	A	0
@@ -2502,11 +2513,13 @@ Buckhurst Hill Cricket Club	Buckhurst Hill	A	11
 Buckingham Fort Restaurant Ltd	Buckingham	A	0
 BUCKINGHAM HOME CARE LTD T/A BUCKINGHAM HOME CARE	Buckingham	A	0
 Buckingham News	Buckinghamshire	A	0
+Buckingham Parish Church	Buckingham	A	0
 BUCKINGHAM STORES	Buckingham	A	0
 Buckingham Town Cricket Club	Buckingham	A	11
 Buckinghamshire New University	Buckinghamshire	A	0,12
 Buckley Express	Buckley	A	0
 Bud Systems Ltd	Bristol	A	0
+Buddy & Barney Ltd	Bath	A	0
 Budget Express	Borehamwood	A	0
 Budlite Security and Facility ManagementLimited	Belfast	A	0
 Buds Limited T/A Catherine House Day Nursery Schools	Birmingham	A	0
@@ -2599,6 +2612,7 @@ Byron Bakery Ltd	Ballater	A	0
 ByteSnap Design Limited	Birmingham	A	0
 Bywaters (Leyton) Ltd	Bromley-By-Bow	A	0
 Byway House Care Home	Bognor Regis	A	0
+C & A Coates	Burton-on-Trent	A	0
 C Brandauer and Co Ltd	Birmingham	A	0
 C De Vision Productions Ltd	Birmingham	A	3
 C Wzrd Limited	Birmingham	A	0
@@ -2687,7 +2701,6 @@ Capital First Resourcing Limited	Bedford	A	0
 Capital Reinforcing (Ireland) Ltd	Bromborough	A	0
 Capital State	Birmingham	A	0
 Capital Tax Accountants	Borehamwood	A	0
-CAPITAL UK GROUP SERVICES LTD	Brighton	A	0
 CAPLET PHARMA LIMITED	Barnet	A	0
 Capontree Ltd	Brampton	A	0
 Capparelli Limited	Belfast	A	0
@@ -2713,7 +2726,6 @@ Care At My Home Ltd	Beckenham	A	0
 Care By Us Limited	Bishop's Stortford	A	0
 Care City Innovation C.I.C	Barking	A	0
 Care Connect Bury Ltd	Bury	A	0
-CARE DYNAMICS LTD	Bournemouth	A	0
 Care Essence Support Ltd	Bexleyheath	A	0
 Care First 24 Ltd	Brasted	A	0
 Care First Class (UK) Ltd	Birmingham	A	0
@@ -2736,6 +2748,7 @@ Care Unique Limited	Bradford	A	0
 Care Unite Ltd	Bristol	A	0
 CARE VISION CMS UK LTD	Bromley	A	0
 CARE-IN-WALES LTD	Barry	A	0
+CARE2CARE (YORKSHIRE) LTD	Bingley	A	0
 Care4Less Limited	Birmingham	A	0
 Care4us health Care Limited	Bury	A	0
 Careach Limited	Birmingham	A	0
@@ -2814,7 +2827,6 @@ Cawood Scientific Limited	Bracknell	A	0,4
 Cawthorne Cricket Club	Barnsley	A	11
 CBC Contractors	Bradford	A	0
 CC 36 Limited	Bury	A	0
-CC BANBURY LIMITED	Banbury	A	0
 CC BANSTEAD LTD	Banstead	A	0
 CC Fortune Limited	Blackpool	A	0
 CCC New Jerusalem Ministries	Bermondsey	A	9
@@ -2839,7 +2851,6 @@ CELLENTRIC LTD	Barking	A	0
 CELLULAR LAND LTD	Birmingham	A	0
 CellVoyant Technologies Limited	Bristol	A	0
 Celtic Dawn Fishing Limited	Birsay	A	0
-CENOVO LTD	Birmingham	A	0
 Centerprise International Ltd	Basingstoke	A	0
 Central Carpets (Bolton) Ltd	Bolton	A	0
 Central Fleet Solutions Ltd	Bathgate	A	0
@@ -2931,6 +2942,7 @@ Cherish UK Limited	Blackpool	A	0
 CHERISH VAPOR LTD	Birmingham	A	0
 Cheriton Homecare Limited	Brighton	A	0
 Cherry Orchards Care Ltd	Bristol	A	0
+Cherry Tree Cricket Club	Blackburn	A	11
 Cherville Ltd ta. Elite Care Agency	Bicester	A	0
 Cherwell Business Services Ltd	Banbury	A	0
 Cherwell District Council	Banbury	A	0
@@ -3065,11 +3077,13 @@ Claimdesk Limited	Bradford	A	0
 Clanmil Housing Association Ltd	Belfast	A	0
 Clapham Discount Food and Wine	Bedford	A	0
 CLARA BARTONS CARE SERVICES LTD	Birmingham	A	0
+Claremont Dental Studio	Basingstoke	A	0
 CLAREMONT LIVING LIMITED	Birmingham	A	0
 CLARENDON AUTOMOTIVE PERFORMANCE LTD	Birmingham	A	0
 Clarendon Hotel (Blackheath) Ltd	Blackheath	A	0
 CLARENDON STUDIO LTD	Birmingham	A	0,3
 Clarissa's Home Healthcare Services Ltd	Bicester	A	0
+Clarity Environmental	Brighton	A	0
 CLARITY STORES LTD	Bexhill	A	0
 Clark and Carter Restorations Ltd	Braintree	A	0
 Clark Insurance UK Ltd	Bristol	A	0
@@ -3086,6 +3100,7 @@ Clearwater Corporate Finance LLP	Birmingham	A	0,4
 Cleaver Property Management Limited	Berkshire	A	0
 Cleeve Cricket Club	Bristol	A	11
 Clemessy UK Ltd	Bristol	A	0,4,7
+Clenergy International (UK) Ltd	Birmingham	A	0
 Cleone Foods Limited	Birmingham	A	0
 Cleos Caring Corner Day Nursery Ltd	Bristol	A	0
 Clermont Consultants (UK) Limited	Borehamwood	A	0
@@ -3236,7 +3251,6 @@ Consortium Maritime Trading Ltd	Bicester	A	0
 Constantia Healthcare Limited	Beverley	A	0
 Constantinople Bistro LtD	Brighton	A	0
 Constellation Education Services	Bristol	A	0
-CONSTRUCTIONS 4 ALL LTD	Bradford	A	0
 CONSTRUKTCLT LIMITED	Berkhamsted, Herts,	A	0
 Consult Red Ltd	Bradford	A	0
 Consultation For Everyone Ltd	Birmingham	A	0
@@ -3403,6 +3417,7 @@ Crowder & Co Ltd	Birkenhead	A	0
 Crown Cars Solihull Ltd	Birmingham	A	0
 Crown Cash & Carry Ltd	Barking	A	0
 CROWN COMFORTS LTD	Bradford	A	0
+Crown Foods (Bradford) LTD	Bradford	A	0
 Crown Gas & Power Limited	Bury	A	0
 Crown Heights Medical Centre	Basingstoke	A	0
 Crown Hotel Blockley Limited	Brackley	A	0
@@ -3438,7 +3453,6 @@ Cube Desserts Express Limited	Bolton	A	0
 Cubestech Limited	Brentford	A	0
 Cudo Ventures Ltd	Bournemouth	A	0
 Culford School	Bury St. Edmunds	A	0,9
-Culuru Consulting Limited	Borehamwood	A	0
 Cumberland Electrochemical Ltd	Bicester	A	0
 Cumbria Supermarket Ltd	Barrow-In-Furness	A	0
 Cumulus Neuroscience	Belfast	A	0
@@ -3587,6 +3601,7 @@ Daylight Glazing Limited	Borehamwood	A	0
 Dayspring Chapel Ministries	Bristol	A	1,10
 Dayspring Church Birmingham	Birmingham	A	1
 Dazzling Engineering Ltd	Bristol	A	0,4
+DBL MAX Limited	Bromborough	A	0
 DBM Building Contractors Ltd	Bathgate	A	0
 DBZ Khan Ltd	Bilston	A	0
 DC Construction (Midlands) Limited	Birmingham	A	0
@@ -3810,7 +3825,6 @@ Domo Group Ltd	Bristol	A	0
 Doncaster Townfields Squash Club CIC	Bennettorpe	A	11
 Donite Plastics LTD	Belfast	A	0
 Donnelly & Taggart (Ballymena) Ltd	Ballymena	A	0
-Donutelier London Limited	Barnet	A	0
 Donuts N Chai Limited	Birmingham	A	0
 Dooggu Private Limited T/A GLOUCESTER ROAD SUPERMARKET	Bristol	A	0
 Doosan Water UK Ltd	Birmingham	A	0,4
@@ -3871,6 +3885,7 @@ Draeger Safety UK Ltd	Blyth	A	0
 Draexlmaier Automotive UK Ltd	Birmingham	A	0
 DRAGON BRIDGEND LIMITED	Bridgend	A	0
 Dragon Garden	Boston	A	0
+Dragon Information Systems Limited	Buckinghamshire	A	0
 Dragon's Delicacy Restaurant	Bristol	A	0
 Drayport Ltd t/a Mobile Booth	Birmingham	A	0
 drb Ignite Multi Academy Trust	Birmingham	A	0
@@ -3977,6 +3992,7 @@ E-Sparkle Solutions (Europe) Ltd	Bolton	A	0
 E-VOLCANO LTD	Birmingham	A	0
 E-WAH LTD	Birmingham	A	0
 E. U. FABRICS LTD	Birmingham	A	0
+E.N.E. Limited	Banbridge	A	0
 E.ON Control Solutions Ltd	Bury	A	0
 E2 ELECTRICAL LIMITED	Birmingham	A	0
 E2E CYBER SOLUTIONS LTD	Birmingham	A	0
@@ -4192,6 +4208,7 @@ Elite Edge Corporation Limited	Bexleyheath	A	0
 ELITE FINANCIAL CONSULTANTS LTD	Birmingham	A	0
 ELITE GADGETS REPAIR LTD T/A PHONES DOCTOR	Bradford	A	0
 Elite Granite Ltd	Birmingham	A	0
+ELITE HIMALAYAN ADVENTURES PRIVATE LIMITED	Basingstoke	A	0
 Elite Kick-Boxing/Boxing Ltd	Bolton	A	11
 Elite Law Solicitors Limited	Buckinghamshire	A	0
 ELITE MUSIC MANAGEMENT	Brighton	A	3
@@ -4200,6 +4217,7 @@ Elite Poultry Ltd	Bristol	A	0
 Elite Vision	Barkingside	A	0
 Elixir South Ltd T/A Chickaros	Bournemouth	A	0
 Elizabeth Court Rest Home Limited	Bexhill On Sea	A	0
+Elizabeth Scarlett Ltd	Brookmans Park, Hatfield	A	0
 Elizabeth Taylor, Charles Taylor, Louise Hudman t/a Collyhurst	Bedworth	A	0
 ELIZABETHAN COTTAGE LIMITED	Brighton	A	0
 Ella Arya Ltd	Bournemouth	A	0
@@ -4219,6 +4237,7 @@ Elyon LTD	Birmingham	A	0
 Elysium Healthcare	Borehamwood	A	0
 Elyzium Ltd.	Bolton	A	0
 Emballator UK Ltd	Bradford	A	0
+EMERALD CARE HOME LTD	Bournemouth	A	0
 Emerald Publishing Limited	Bingley	A	0
 Emerald Tech UK Ltd	Basildon	A	0
 Emerald Technology Recruitment Limited	Birmingham	A	0
@@ -4233,7 +4252,6 @@ Empire Healthcare Ltd	Burnt Oak	A	0
 Empire Lettings and Property Management Limited	Birmingham	A	0
 Empire of God Father, Son and The Holy Spirit Ministries	Burton-on-Trent	A	0,1,9,10
 EMPORIA TILE CENTRE LTD	Birmingham	A	0
-EMPOWER SECURITY SERVICES LTD	Birmingham	A	0
 EMV Capital PLC	Beaconsfield	A	0
 Enable (WM) Limited	Birmingham	A	0
 Enable Care and Support Limited	Bracknell	A	0
@@ -4482,6 +4500,7 @@ Factor Law Ltd t/a Factor	Belfast	A	0,4
 FAHIQAH'S LEARNING ACADEMY LTD	Birmingham	A	0
 FAIR BARGAIN LTD	Bury	A	0
 Fair Deal Music Limited	Birmingham	A	0
+FAIR MOVE ESTATE AGENT LIMITED	Bolton	A	0
 FAIR TAX ACCOUNTANTS LTD	Birmingham	A	0
 Fairbanks Traditional Fish & Chips Ltd	Bristol	A	0
 FAIRCROSS LAUNDERETTE LTD	Barking	A	0
@@ -4538,7 +4557,6 @@ Farsound Aviation Limited	Brentwood	A	0
 Faruk Motors	Bolton	A	0
 Fashion Fun Limited	Birmingham	A	0
 Fast Fwd Multimedia Ltd	Birmingham	A	0
-FAST GUJ CONSTRUCTION LIMITED	Barking	A	0
 FAST PROPERTY DEVELOPERS LTD	Brentford	A	0
 FAST TRACK PIZZA LIMITED TA Chop Wok	Birmingham	A	0
 FASTISPEED LIMITED T/A British Creative Institute	Birmingham	A	0
@@ -4623,6 +4641,7 @@ Fine Point Films	Belfast	A	0,3
 FINE STITCH ABAYAS	Blackburn	A	0
 FINEOS UK Limited	Bedford	A	0,4
 Finesse Bakery Limited	Bradford	A	0
+Finest Smile LTD	Bournemouth	A	0
 Finman Group UK Ltd	Birmingham	A	0
 FINSA UK LTD	Birkenhead	A	4
 FinTrU Limited	Belfast	A	0
@@ -4766,6 +4785,7 @@ FOREVER 1 LTD T/A GLAMOUR FOREVER	Birmingham	A	0
 Forget Me Not Caring Ltd	Benfleet	A	0
 ForJo LTD	Brentwood	A	0
 Forklift Hire and Sales Limited	Barnsley	A	0
+FORMA FUTURE LIMITED	Bristol	A	0
 Formac Electronics Ltd	Bath	A	0
 FORMAL TECHNOLOGY LIMITED	Bradwell	A	0
 Format Engineers Ltd	Bath	A	0
@@ -4836,7 +4856,6 @@ FRESHERS DELIVERY LTD	Bournemouth	A	0
 Freshphase Limited	Bolton	A	0
 FRESHWAY SUPERMARKET LTD	Birmingham	A	0
 Freshways Business Solutions Limited	Birmingham	A	0
-Freyda Limited	Bristol	A	0
 FREYR LIFE SCIENCES LTD	Berkshire	A	0,4
 FRIEND-FOR-EVER LIMITED	Bath	A	0
 Friend-James Ltd	Brighton	A	0
@@ -4933,7 +4952,6 @@ GAGG TRANSPORT LTD	Batley	A	0
 Gai-Tronics UK	Burton on Trent	A	0
 Gainsborough Hotel (Bath) Ltd	Bath	A	0,4
 Galaxy 91 Ltd	Bourne	A	0
-Galaxy Foods (PVT) Ltd	Bournemouth	A	0
 GALAXY MANAGEMENT SOLUTIONS LIMITED	Birmingham	A	0
 GALAXY SHOPFITTER LTD	Barking	A	0
 GALAXY SKILLS AND TRAINING LTD	Bromley	A	0
@@ -5154,6 +5172,7 @@ GO Mammoth	Bristol	A	0
 GO MIX MAX TRADING LTD	Birmingham	A	0
 GO-BLUE LIMITED	Burgess Hill	A	0
 GO-COOL INDIAN PURE VEGETARIAN FOOD LIMITED	Birmingham	A	0
+Go-Pak Group	Bristol	A	0
 Go-To Outsourcing	Bromsgrove	A	0
 GOALTECH IT LTD	Bath	A	0
 Gobble Ltd	Birmingham	A	0
@@ -5291,7 +5310,7 @@ Greek Orthodox Cathedral of the Dormition of Theotokos and Saint Andrew	Birmingh
 Green & Olive Legal Limited	Birmingham	A	0
 GREEN AGE PARTNERS (UK) LTD	Bletchley	A	0
 GREEN COLLAR RESOURCES LTD	Birmingham	A	0
-Green Delta Consulting Ltd	Birmingham	A	0
+Green Delta Consulting Ltd	Burton-On-Trent	A	0
 Green Dental Practice	Bristol	A	0
 GREEN DESTINATIONS LTD	Birmingham	A	0
 Green Earth Business Solution UK LTD	Bradford,	A	0
@@ -5340,7 +5359,6 @@ Grocery Kingdom Ltd.	Birmingham	A	0
 GROPATH EDUCATION CONSULTING LTD	Birmingham	A	0
 Grounded Resource Limited	Bolton	A	0
 Groundsure Limited	Brighton	A	0
-GROUP ENTERTAINER LTD T/A SUMMER HOUSE BAR & GRILL	Birmingham	A	0
 Grove Care Limited	Bristol	A	0
 Grove Care Ltd	Bristol	A	0
 Grove Greendeal Ltd	Bradford	A	0
@@ -5687,6 +5705,7 @@ Herbal Cure International Ltd	Bradford	A	0
 HERBS LEVER STREET LIMITED	Bolton	A	0
 HERBSNBEANS Limited	Birmingham	A	0
 Heritage Furniture (UK) Limited	Blackburn	A	0
+HERITAGE HOMES ROOFING & BUILDING CONTRACTORS LTD	Basildon	A	0
 Heritage Trust Network	Birmingham	A	0
 Hermes Logistics Technologies Ltd	Bracknell	A	0
 Hermitage Post Office and Stores	Berkshire	A	0
@@ -5903,6 +5922,7 @@ HR Restaurants Ltd	Bristol	A	0
 HRA IT CONSULTANTS & RECRUITERS LTD	Birmingham	A	0
 HRB Hotel Company Ltd T/A Hyatt Regency Birmingham	Birmingham	A	0
 HRM INTERNATIONAL LIMITED T/A SPECSCART	Bury	A	0
+HRM TRADE LIMITED	Bolton	A	0
 HS CARS (YORKSHIRE) LTD	Bradford	A	0
 HS DESIGN LONDON LTD	Brighton	A	0
 HS Health Group Limited	Boston	A	0
@@ -5923,7 +5943,6 @@ HUBER+SUHNER (UK) LTD	Bicester	A	0,4
 Huboo Tech LTD.	Bristol	A	0
 HUC CORPORATION LTD	Birmingham	A	0
 Hugo Technologies Limited	Bromley	A	0
-Huhtamaki BCP Limited	Blackburn	A	0,4
 HUIKANG HEALTHCARE LTD	Buckinghamshire	A	0
 Hult International Business School	Bloomsbury	A	0,4
 Hulton Care home	Birmingham	A	0
@@ -5976,7 +5995,7 @@ I Motor Cars Limited t/a Nigel Langs Garage	Bolton	A	0
 I Tech Accessories LTD	Bishop Stortford	A	0
 I&I ENTERPRISES LTD	Birmingham	A	0
 i-Flow Autotec Ltd	Birmingham	A	0
-I-Link Solutions UK Limited	Bolton	A	0
+I-Link Solutions UK Limited	Bury	A	0
 I.A AUTO REPAIRS LTD	Bradford	A	0
 I.C.S. (UK) Limited	Bradford	A	0
 I.T. Alliance	Belfast	A	0
@@ -6013,7 +6032,6 @@ IDEAL HAIR STYLE	Burnley	A	0
 IDEAL HEATING & PLUMBING SERVICES LTD	Birmingham	A	0
 Ideal Networks	Brighton	A	0
 Ideals UK Packaging Ltd	Bolton	A	0
-Idemitsu Europe Ltd	Bexley	P	2
 IDIS EUROPE LTD	Brentford	A	4
 Idle Medical Centre	Bradford	A	0
 IES	Bristol	A	0
@@ -6086,6 +6104,7 @@ Impra Wood Protection Ltd	Barrow in Furness	A	0
 Impress Blinds Ltd	Batley	A	0
 Impressions Care Agency Ltd	Bournemouth	A	0
 Impressions Orthodontics Limited	Buckinghamshire	A	0
+IMPULSE DEALS LTD	Blackpool	A	0
 IMPULSE STORES LTD	Bury	A	0
 Imran Auto's & Repair Centre	Birmingham	A	0
 IMRANMRD LTD	Bristol	A	0
@@ -6107,7 +6126,6 @@ Independent Technology Systems Limited	Bristol	A	0,4
 Independent Vascular Services Ltd	Bolton	A	0
 Inder Empire Ltd TA One Stop	Bridgend	A	0
 INDEX LEARNING LTD	Barking	A	0
-Indian Affair Limited	Birmingham	A	0
 Indian Cafe Racer Limited	Birmingham	A	0
 INDIAN KITCHEN 2025 LTD t/a Royal Balti	Barry	A	0
 INDIAN LOUNGE RAMSBOTTOM LTD	Bury	A	0
@@ -6187,7 +6205,7 @@ Inspired Thinking Group (ITG) Limited	Birmingham	A	0
 INSTALLER SOLUTIONS LTD	Bury	A	0
 Instant Accounting Solutions Ltd	Birmingham	A	0
 INSTATECH GLOBAL LTD	Brentford	A	0
-Institute of Art and Law Limited	Builth Wells	A	0
+Institute of Art and Law Limited	Brecon	A	0
 Institute of Development Studies	Brighton	A	0,9,12
 Instonians	Belfast	A	11
 INSTRADING LTD	Bedworth	A	0
@@ -6203,6 +6221,7 @@ Integrate (Europe) Ltd.	Brixton	A	0
 Integrate UK	Bristol	A	0
 Integrated Designs and Associate's	Birmingham	A	0
 Integrated Digital Solutions Limited	Buckinghamshire	A	0
+Integrated Ecological Solutions Ltd	Bristol	A	0
 Integrated Geochemical Interpretation Ltd.	Bideford	A	0
 Integrated Services Design Ltd	Belfast	A	0
 Integrated Support Services Ltd	Benfleet	A	0
@@ -6423,6 +6442,7 @@ JANUSH FOOD & WINE LTD	Biggleswade	A	0
 Jaomar Ltd	Borehamwood	A	0
 JAP CAR BREAKERS LIMITED	Birmingham	A	0
 JAP CAR FINDER LIMITED	Bradford	A	0
+Japan Auto Sales Ltd	Birmingham	A	0
 JAPAN AUTOPARTS LTD	Bristol	A	0
 Japanese Imported Vehicles Ltd	Birmingham	A	0
 JARA FINANCE LTD	Birmingham	A	0
@@ -6506,6 +6526,7 @@ Jimy Brothers Group UK Ltd	Birmingham	A	0
 Jinda Construction Ltd	Bexleyheath	A	0
 JIOSTAR UK LIMITED	Brentford	A	0
 JIREH HOMECARE LIMITED (Co Reg: 10843126)	Birmingham	A	0
+Jirehs Grace LTD	Bournemouth	A	0
 Jisc	Bristol	A	0
 Jit Singh & Sarup Singh T/As J&S Supermarket	Basildon	A	0
 Jiva Solicitors Limited	Bolton	A	0
@@ -6692,7 +6713,6 @@ Kapish Ltd T/A The Local	Bacup	A	0
 kaprabazaar ltd	Birmingham	A	0
 Kaprix Powerhouse Logistics Limited	Bushey	A	0
 KARACHIST'S FOODS AND SERVICES LIMITED	Bolton	A	0
-KARAHI KINGH LTD	Birmingham	A	0
 KARAHI KINS VILLAGE LTD	Birmingham	A	0
 Karcher (U.K.) Ltd	Banbury	A	0
 KARDAS LIMITED	Brighton	A	0
@@ -6908,6 +6928,7 @@ KKVB Services Ltd	Bromley	A	0
 Klassic Trade Frames (UK) Limited	Birmingham	A	0
 KLAW UK LIMITED	Burnham	A	0
 KLEJ Ltd t/a Bluebird Care	Barnet	A	0
+Kliklok International Limited	Bristol	A	0
 KLM Royal Dutch Airlines	Bedfont	A	0
 KM CATERING LIMITED	Bedfordshire	A	0
 KM Services Nationwide Ltd	Bolton	A	0
@@ -6946,7 +6967,6 @@ Koya Properties Limited	Barry, Wales	A	0
 KP Brother Ltd	Belvedere	A	0
 KP Hill Service Station	Blackley	A	0
 KPH Global Limited	Birmingham	A	0
-KPH Paradise Ltd T/A One Stop	Birmingham	A	0
 KPH Supermarkets Ltd	Birmingham	A	0
 KPMG Ireland	Belfast	A	0,4
 KPP Ventures Ltd	Brighton	A	0,4
@@ -7048,7 +7068,6 @@ Lakes Hotel & Spa	Bowness	A	0
 LAKRAJ CAKE BOX LTD	Basildon	A	0
 Laksa Solutions Ltd	Bristol	A	0
 Lala Bazar Ltd T/A Andy's Fruits	Bletchley	A	0
-LALA UK LIMITED	Bicester	A	0
 LAMAYA RESTAURANT BRISTOL LTD	Bristol	A	0
 LAMBERTS BEDFORD LTD	Bedford	A	0
 Lambrook School	Bracknell	A	0,9
@@ -7105,6 +7124,7 @@ LAVISH CONSTRUCTION LTD	Birmingham	A	0
 LaVisionUK Ltd	Bicester	A	0
 Law Centre Northern Ireland	Belfast	A	0
 Lawrence Kurt Solicitors	Birmingham	A	0
+Laxant Limited	Basingstoke	A	0
 Layanson Pharma Ltd	Bristol	A	0
 Layer 9	Beckenham	A	0
 Layton Medical Centre	Blackpool	A	0
@@ -7114,7 +7134,6 @@ LCMB Building Performance Ltd	Banbury	A	0
 LCMB Therahealth Homecare Ltd	Bourne	A	0
 LDN AUTO SERVICES LTD	Braintree	A	0
 LE MYSTIC RESTAURANT LTD	Birmingham	A	0
-Le Poer Polo Limited	Binfield	A	11
 Lead2 Consulting Limited	Brighton	A	0
 LEADING TALENT LIMITED	Bridgend	A	0
 Leakers Bakery	Bridport	A	0
@@ -7140,6 +7159,7 @@ Lehri House Limited	Birmingham	A	0
 Leisure Care Homes Limited	Bulwell	A	0
 Lely Atlantic Limited	Birmingham	A	0
 Lencarta Limited	Bradford	A	0
+Leo Design Systems Limited	Barking Essex	A	0
 LEON LU & CO. LTD	Belfast	A	0
 Leonardo UK Ltd	Basildon	A	0,4,14
 Leonid Group Ltd	Bishop's Stortford	A	0
@@ -7315,7 +7335,6 @@ London Graduate College Ltd	Birmingham	A	0
 LONDON HIT LTD	Bicester	A	0
 LONDON KNIGHTSBRIDGE COSMETIC CLINIC LIMITED	Barnsley,	A	0
 LONDON METALLICS LTD	Brentford	A	0
-LONDON ROAD MEAT & GROCERIES LIMITED, T/A Bedford Halal Meat & Groceries	Bedford	A	0
 London South East Academies Trust	Bromley	A	0
 London Steel Fabrication Ltd	Barking	A	0
 London to Brighton electric vehicle rally Ltd	Brighton	A	0
@@ -7375,7 +7394,6 @@ LTC Healthcare	Boroughbridge	A	0
 LUBNA FOODS LIMITED	Bradford	A	0
 Lucas Systems Limited	Bracknell	A	0,4
 LUCIA'S KINGDOM LIMITED t/s Wafflemeister	Brighton	A	0
-Lucky Beach Ltd	Brighton	A	0
 Lucky Number 3 Ltd	Blackpool, Lancashire	A	0
 LUCKY STAR FISH & CHIPS LTD	Bury St Edmunds	A	0
 Luckytea limited	Borehamwood	A	0
@@ -7402,7 +7420,6 @@ Luxurycare Aranlaw House Limited	Bournemouth	A	0
 Luxurycare Eagles Mount Ltd	Bournemouth	B	0
 Luxurycare Kingsman House Limited	Bournemouth	A	0
 Luxurycare Regency Manor Care Limited	Bournemouth	A	0
-Luxurycare Seabourne House Limited	Bournemouth	A	0
 LUZARDI UK LIMITED	Bradford	A	0
 LV Care Ltd	Bournemouth	A	0
 LWJ ESTATES LIMITED	Birmingham	A	0
@@ -7417,6 +7434,7 @@ M & S Food and Wine	Brighton	A	0
 M A CATERING EQUIPMENT LIMITED	Bradford	A	0
 M A CONSULTANTS BLACKBURN LTD	Blackburn	A	0
 M A EDWARDS ACCOUNTANTS LTD	Birmingham	A	0
+M A Trading International UK Ltd	Basildon	P	2
 M Akhtar Enterprises Ltd t/a Bravo	Broxburn	A	0
 M and M Yorkshire Stone Products Limited	Bingley	A	0
 M B DEAN ACCOUNTANTS	Bradford	A	0
@@ -7464,6 +7482,7 @@ M&Y Engineering Limited	Bromley	A	0
 M&ZEE INSULATION LTD	Birmingham	A	0
 M-Bitz Ltd	Bracknell	A	0
 M-Bitz Ltd	Bromley	A	0
+M-Tec Engineering Projects Ltd	Birmingham	A	0
 M. K. KITCHEN AND BEDROOMS LTD	Bury	A	0
 M.A. BEGUM ENTERPRISE LTD T/A The Pavilion	Bolton	A	0
 M.B MOBILES LTD	Birkenhead	A	0
@@ -7489,7 +7508,7 @@ Mac Grocers Ltd	Bathgate	A	0
 MAC plc	Blackpool	A	0
 MAC roofing and contracting ltd	Bromborough	A	0
 Macc Care (Marsh Hill) limited	Birmingham	A	0
-Macc Care Limited	Birmingham	A	0
+Macc Care Limited	Birmingham	B	0
 MacConvilles Ltd	Brighton	A	0
 Macdonald Hotels Limited	Bathgate	A	0
 Mace Stores	Bury St Edmunds	A	0
@@ -7499,6 +7518,7 @@ MACH Acoustics Limited	Bristol	A	0
 Mach Bazaar	Burnley	A	0
 Machos Ltd T/A Machos	Bolton	A	0
 Maclellan Foundation Scotland Limited	Bridge of Allan	A	1
+MACLEODS PHARMA UK LIMITED	Billingham	A	0
 Macmillan Publishers International Limited	Basingstoke	A	0,4
 MAD CONTRACTORS	Bradford	A	0
 MADAME PHO ST. ANNES LTD	Belfast	A	0
@@ -7535,6 +7555,7 @@ Mahad Trading Limited	Birmingham	A	0
 Mahamevnawa International Meditation Centre	Basildon	A	1,9,10
 MAHAQ FOODS LIMITED	Batley	A	0
 Maharaj Foods Limited	Bourne End	A	0
+MAHARAJA HOSPITALITY LIMITED	Baldock	A	0
 MAHARJAN FOODS LIMITED	Belfast	A	0
 Mahason Limited	Belper	A	0
 Mahdi Travel & Tours LTD	Birmingham	A	0
@@ -7554,7 +7575,6 @@ MAJAJAN LTD	Birmingham	A	0
 Majestic Care North West Ltd.	Burnley	A	0
 MAJESTIC MEAT LTD	Bradford	A	0
 Majestic Taste LTD T/A Al Faisals	Birmingham	A	0
-Majestic-12 Ltd	Birmingham	A	0
 Maji Financial Wellbeing Ltd	Beckenham	A	0
 MAJOR CURRY AFFAIR BURNTWOOD LTD	Burntwood	A	0
 Major Foods Ltd	Barking	A	0
@@ -7817,6 +7837,7 @@ Meet Resources Limited	Bridgwater	A	0
 Mega Choice Support Ltd	Brackmills	A	0
 Mega Fortris (UK) Limited	Burntwood	A	0
 MEGA TYRE STORE LIMITED	Banbury	A	0
+Megastone Technology Consulting Limited	Birmingham	A	0
 MEGASTORE 2 U LIMITED T/A MEGASTORE 2 U	Birmingham	A	0
 Megha UK LTD	Banbury	A	0
 Meghna Bristol Ltd	Bristol	A	0
@@ -7834,7 +7855,6 @@ Melru Healthcare Limited	Birmingham	A	0
 Meltdown Bradford Limited	Bradford	A	0
 Memaday Consulting Limited	Brighton	A	0
 Memoirz LTD	Birmingham	A	0
-Memon & Co Enterprise Limited	Bradford	A	0
 Memonz Trading Ltd t/a Pack & Send	Birmingham	A	0
 MENAM FINANCIAL CONSULTING LTD	Blackburn,	A	0
 MENDIP LODGE	Bristol	A	0
@@ -7842,6 +7862,7 @@ Menlo Security Limited	Bracknell	A	0,4
 Mentat Technology Limited	Byfield	A	0
 MENTEC LTD	Bolton	A	0
 Mep Measure Limited	Birkenhead	A	0
+Meraj Limited	Brentford	A	0
 Mercedes-Benz Grand Prix Ltd	Brackley	A	0,11
 Merchant Finance London Limited	Bristol	A	0
 Mercur Solutions (UK) Ltd	Bracknell	A	0,4
@@ -7988,6 +8009,7 @@ Mimis Kebabs Limited T/A Mimis Foods	Birmingham	A	0
 MINADEIN UK Ltd.	Brighton	A	2
 Mind in Bradford	Bradford	A	0
 Mind The Gap Limited	Bradford	A	0
+MIND3 LTD	Bromley	A	0
 MINDFUL MONTESSORI LTD	Bexley	A	0
 Mindful Technologies Limited	Birmingham	A	0
 MINDFULL PRESENCE LTD	Blackburn	A	0
@@ -7995,6 +8017,7 @@ MindMill (HR) Software Ltd	Belfast	A	0
 Mindqube Limited	Brentford	A	0
 Mineral Healthcare Limited	Birmingham	A	0
 Minerva GB England Limited	Birmigham	A	0
+Minerva Photographics Limited	Bolton	A	0
 Ming Catering Equipment Ltd	Birmingham	A	0
 MINHA HOMES LTD	Bury	A	0
 MINI MINERS NURSERY LTD	Burnage	A	0
@@ -8004,7 +8027,6 @@ Minimeals catering ltd	Bristol	A	0
 Ministry of Defence; Defence Business Services	Bristol	A	0
 Ministry of Fitness	Bristol	A	0
 MINNIS BAY SUPERMARKET LTD	Birchington	A	0
-Minor, Weir and Willis	Birmingham	A	0
 MINORO LIMITED	Bedford	A	0
 Mint Room	Bath	A	0
 Mintec Limited	Bourne End	A	0,4
@@ -8155,7 +8177,6 @@ MortgageSourcetec Limited	Bournemouth	A	0
 Mortifz Birmingham Ltd T/A Mortif	Birmingham	A	0
 Mosaic Operative Ltd	Beckenham	A	0
 Mosaic Therapeutics Limited	Babraham	A	0
-Moseley Ashfield Cricket Club	Birmingham	A	11
 Moses Basket Limited	Belvedere	A	0
 Mostyn Lodge Keynsham Limited	Bristol	A	0
 MOT Models Limited	Berkhamsted	A	0,3
@@ -8275,6 +8296,7 @@ MT COMPONENTS LIMITED	Birmingham	A	0
 MT Energy Limited	Bolton	A	0
 MT LOGISTICS GROUP LTD	Birmingham	A	0
 MTC KITCHENS SPECIALISTS LTD	Birmingham	A	0
+MTD Technology Limited	Brockenhurst	A	0
 Mtg Catering Ltd	Birmingham	A	0
 MTIX LTD	Brighouse	A	0
 MTJ6 Limited	Bradford	A	0
@@ -8686,6 +8708,7 @@ Northern Ireland Sports Forum	Belfast	A	0
 Northern Ireland Volleyball	Ballymoney	A	11
 NORTHERN SHORE (BIRMINGHAM) LIMITED	Birmingham	A	0
 Northern Valve & Fitting Company Limited	Blackpool	A	0
+Northern Wolf Trading Company Limited	Birkenhead	A	0
 Northgate Healthcare Holdings Limited	Bridgnorth	A	0
 NORTHGATE HEALTHCARE LIMITED	Bridgnorth	A	0
 NorthLainesDentalPractice	Brighton	A	0
@@ -8857,6 +8880,7 @@ ON POINT STUDY LIMITED	Barking	A	0
 ON Semiconductor Limited	Bracknell, Berkshire	A	0
 On Site Security	Bristol	A	0
 On time care	Basingstoke	A	0
+ON TIME CARE LTD	Basingstoke	A	0
 On Track Education Services	Bedford	A	0
 ON TRAVELS LIMITED	Bury	A	0
 Once For All	Basingstoke	A	0
@@ -8868,6 +8892,7 @@ ONE HOLDING NORTH LIMITED TA BEDMASTER	Batley	A	0
 One London City Limited	Barnet	A	0
 One Mission Society	Belfast	A	1,10
 One Nation	Batley	A	0
+One Pool And Spa Wellness Manufacturing Trade Ltd	Beverley	A	0
 One Scientific Ltd	Bristol	A	0
 ONE SQUARE ONE LIMITED	Bolton	A	0
 ONE STOP CAR CLINIC LTD	Bradford	A	0
@@ -8912,7 +8937,6 @@ Operations Nation Ltd	Bedford	A	0
 Opheem Ltd	Birmingham	A	0
 Optility Limited	Birmingham	A	0
 Optilogic UK Ltd	Birmingham	A	0
-OPTIM SYSTEM LTD	Baldock	A	0
 Optimal Marketing Limited	Bolton	A	0
 OPTIMAL WESTMIDLANDS LTD	Birmingham	A	0
 Optimised Care Limited T/A Optimised Care	Bromsgrove	A	0
@@ -8929,7 +8953,6 @@ Opus Safety Ltd	Birmingham	A	0
 Opus Waterproofing Solutions Ltd	Borough Green	A	0
 OpusApeiro Ltd	Bristol	A	0
 ORACLE CONSTRUCTION PROJECTS LTD	Bolton	A	0
-ORACLE FOOD BELFAST LTD	Belfast	A	0
 Orange Shop Ltd T/A Orange Shop Supermarket	Borehamwood	A	0
 Oranmore Precast Ltd	Brandon	A	0
 Orbis Partners Limited	Birmingham	A	0
@@ -9001,6 +9024,7 @@ OXFORD CARE HOMES LIMITED T/A FAIRHOLME HOUSE	Banbury	A	0
 OXFORD HOMEWARE LTD	Birmingham	A	0
 Oxford Kitchens and Bathrooms ltd	Bladon	A	0
 Oxford Polo Limited	Bicester	A	0,11
+Oxford Technical Solutions Limited	Bicester	A	0
 OXIJAN LTD	Bolton	A	0
 Oxoid Limited	Basingstoke	A	0,4
 OYSLANS FORECOURT ENGINEERING LIMITED T/A GULF	Birmingham	A	0
@@ -9180,6 +9204,7 @@ Penleigh Care Homes Ltd	Bristol	A	0
 Penllwyn Premier Shop	Blackwood	A	0
 Penman Consulting Limited	Bridlington	A	0
 PennEngineering Fastening Technologies (Europe) Ltd	Burnley	A	0,4
+PENNINE MANUFACTURING LIMITED	Bolton	A	0
 PENNINE PNEUMATIC SERVICES LTD	Brighouse	A	0
 PENNY BLACK TATTOO PARLOUR LIMITED	Brentwood	A	0
 Pensnett Fish Bar Ltd	Birmingham	A	0
@@ -9196,6 +9221,7 @@ Percy Motors Birmingham Ltd.	Birmingham	A	0
 Peregrine Print Limited	Bradford	A	0
 Perfect Subs Limited	Birmingham	A	0
 Perfetti Van Melle - PVM UK	Berkshire	A	0,4
+Perfetti Van Melle - PVM UK Limited	Berkshire	A	0,4
 Perforce Software UK Ltd	Bracknell	A	0,4
 PERI PERI CHESHAM LTD T/A Peri Peri Original	Buckinghamshire	A	0
 PERI PERI PERRY BARR LIMITED	Birmingham	A	0
@@ -9216,6 +9242,7 @@ Pets Choice	Blackburn	A	0
 Pets Foods LTD	Blackpool	A	0
 Petts Wood Mandarin-English Preschool	Bromley	A	0
 PEXLTA SFX LIMITED	Burnley	A	0
+Pfaudler Ltd	Bolton	A	0
 PFS Global Services UK Limited	Basingstoke	A	0,4
 PG Newsagents Ltd T/A Goodnews	Bristol	A	0
 PGP Alfred House Ltd	Bury	A	0
@@ -9257,8 +9284,8 @@ Phone.com (Sole Trader)	Birmingham	A	0
 Phones & Gadgets Limited	Barking	A	0
 Phones Hut Ltd.	Blackburn	A	0
 PHONES MASTER LTD	Bury	A	0
+Phonexa, Ltd	Bournemouth	A	0
 PHOS CYCLE LIMITED	Birmingham	A	0
-Phos Services Ltd	Bromley	A	0
 PHOTON TECHNOLOGIES LIMITED	Bristol	A	0
 Phpneshopbristol Limited T/A Tech Revive	Bristol	A	0
 Phynova Group Limited	Banbury	A	0
@@ -9287,7 +9314,6 @@ Pinfold Medical Practice	Bishop Auckland	A	0
 Pinford End House Nursing Home	Bury St. Edmunds	A	0
 Ping Identity Limited	Bristol	A	0,4
 PingPong Digital Ltd.	Birmingham	A	0,4
-PINK CASTLE LIMITED	Bridgnorth	A	0
 Pink Garlic Tandoori LTD	Barry	A	0
 PINNACLE ACCOUNTANTS YORKSHIRE LTD	Bradford	A	0
 Pinnacle Computing Support Limited	Belfast	A	0
@@ -9817,7 +9843,6 @@ Ramana Foods Limited	Basingstoke	A	0
 Ramark Systems Limited	Brentford	A	0
 Ramgarhia Sikh Society Bedford	Bedford	A	1
 Ramgarhia Sikh Temple	Birmingham	A	1,10
-Ramla Investments Ltd trading as Ela and Dhani	Barnes	A	0
 Ramsay Health Care UK	Bedford	A	0,4
 Ramsbottom Cricket Club	Bury	A	11
 Rana Traders 2 Ltd t/a Nafees Bakers & Sweets	Bedford	A	0
@@ -10042,7 +10067,6 @@ Rhesus Care Limited	Birmingham	A	0
 Rhino Agency	Bromley	A	3
 RHINO BUILD (MCR) LTD	Bury	A	0
 Rhino Construction Bolton Ltd	Bolton	A	0
-RI LOGISTICS LIMITED	Birmingham	A	0
 Riaz Sweets LTD	Birmingham	A	0
 Ribble Homecare LTD	Blackburn	A	0
 RIBBLE VALLEY FORECOURT LTD	Burnley	A	0
@@ -10384,7 +10408,6 @@ Safran Nacelles Limited	Burnley	A	0
 Safy Impex Limited T/A Spice Time and The Balti Company	Birmingham	A	0
 SAGARSONS (UK) LIMITED	Bedford	A	0
 Sage Automotive Interiors Limited	Burnley	A	4
-SAGE CARE HOMES (HAZELDENE) LIMITED	Blackburn	A	0
 SAGE CARE HOMES (JANSONDEAN) LIMITED	Beckenham	A	0
 SAGE CARE HOMES (WILLOWBANK) LIMITED	Burnley	A	0
 Sage Care Ltd	Boscombe	A	0
@@ -10440,6 +10463,7 @@ Salsify Global UK Limited	Bristol	A	0,4
 Salt Allay Limited	Birmingham	A	0
 Saltdean & Rottingdean Medical Practice	Brighton	A	0
 SALTYCO LTD	Bristol	A	0
+Salunda Limited	Bicester	A	0
 Salvete Care Home	Bedford	A	0
 SAM & CO (BLACKPOOL) LTD	Blackpool	A	0
 SAM EXOTICS LIMITED	Birmingham	A	0
@@ -10578,6 +10602,7 @@ Science in Sport Ltd	Blackburn	A	0
 SCIENCO LIMITED	Bristol	A	0
 Sciensus Pharma Services Limited	Burton on Trent	A	0
 SCM Group (UK) Limited	Bulwell	A	0,4
+SCN Trading Ltd	Basildon	A	0
 Scoops Retail Ltd	Bristol	A	0
 SCOPE CARE SERVICES LTD	Buckinghamshire	A	0
 SCOPE EVENTS ENTERTAINMENT LIMITED	Birmingham	A	3
@@ -10599,18 +10624,18 @@ SDL Group Ltd	Burnley	A	0
 SDP MEDIA LTD	Blackburn	A	0
 SDR Care Services	Brighton	A	0
 SDS LTD	Bristol	A	0
-SEA BIRDS WOMBWELL LIMITED T/A SEA BIRDS FISH AND CHIPS	Barnsley	A	0
 Sea Sisters Ltd	Bridport	A	0
 Seacliff Care Home	Bournemouth	A	0
 Seacliff Douglas Ltd T/As The Jamaica Inn;	Bangor	A	0
 SEASIDE CHIPPY LTD	Blackpool	A	0
-SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	A	0
+SEAVIEW HOUSE PRIVATE NURSING HOME	Bangor	B	0
 Secaplus Limited	Basildon	A	0
 Secaudi Limited	Birmingham	A	0
 SECCURO SECURITY SERVICES LTD	Birmingham	A	0
 SECOND CITY HOUSING PROPERTIES LTD	Birmingham	A	0
 Second Impact Games	Brighton	A	0
 Secure FM Ltd	Bolton	A	0
+SECURE HOMES MANAGEMENT LIMITED	Birmingham	A	0
 Secure My World Ltd	Bolton	A	0
 Secure Parking Solutions Limited	Birmingham	A	0
 Secure Risk Management Limited	Birmingham	A	0
@@ -10733,6 +10758,7 @@ Shaheer Petroleum Ltd	Bradford	A	0
 SHAHI MASALA LTD T/A Shahi Masala Buffet Restaurant	Birmingham	A	0
 Shahid Iqbal T/A Lancashire Halal Meat Centre	Burnley	A	0
 Shahjalal Takeaway Limited	Bootle	A	0
+Shahs Logistics Ltd	Bolton	A	0
 SHAIKHJI TELECOM LTD	Birmingham	A	0
 Shailm Ltd	Beaminster	A	0
 Shaily Innovations Ltd	Brentford	A	0,4
@@ -10742,7 +10768,7 @@ Shaks & sons Ltd	Birmingham	A	0
 Shakti Brighton LTD	Brighton	A	0
 SHAKYA LTD	Birmingham	A	0
 Shanghai Ye Limited	Birmingham	A	0
-Shanishah Limited	Bury	A	0
+SHANISHAH LIMITED	Bury	A	0
 Shannon Court Care Home Limited	Bolton	A	0
 Shanta Cake LTD	Bolton	A	0
 Shanthy Ltd	Bristol	A	0
@@ -11008,6 +11034,7 @@ Small is Beautiful Ltd TA Teepee Day Nursery	Bracknell	A	0
 Small Talk Nurseries Limited	Birmingham	A	0
 Smart Awnings and Canopies Limited	Bristol	A	0
 SMART CARPET & FLOORING LTD	Birmingham	A	0
+Smart Citizen Charitable Foundation	Birmingham	A	0,9
 Smart Education Wales	Bridgend	A	0
 SMART ETECH LTD	Bolton	A	0
 SMART EYE SERVICES LTD	Blackburn	A	0
@@ -11044,6 +11071,7 @@ SMILE CARE TWYFORD LIMITED	Burnham	A	0
 SMILE CARE UNITED LTD	Burnham	A	0
 Smile Dental Centre	Basildon	A	0
 Smile Europe Limited	Birmingham	A	0
+Smile IT Solutions Limited	Borehamwood	A	0
 Smiles Unlimited Dorset Limited t/a Alaska House Dental Practice	Blandford Forum	A	0
 Smilewell Dental Ltd	Borehamwood	A	0
 Smith Stone Walters Limited	Bromley	A	0
@@ -11114,6 +11142,7 @@ SoliHealth Ltd	Birmingham	A	0
 SOLIHULL LOCAL LTD	Birmingham	A	0
 Solina Coatings UK Ltd	Biggleswade	A	0,4
 Solink (UK) Limited	Birmingham	A	0,4
+Solo Home Energy ltd	Birmingham	A	0
 Solution17 Ltd	Brighton	A	0
 Solutiondot Ltd	Birmingham	A	0
 Solve Money Ltd	Bath	A	0
@@ -11224,7 +11253,6 @@ Spherica Business Solutions Ltd	Birmingham	A	0
 Spica Technologies Ltd	Birmingham	A	0
 Spice Burntisland Limited t/a Kingswood Hotel	Burntisland	A	0
 Spice Canvas Ltd	Bristol	A	0
-Spice Colliery Ltd	Boldon Colliery	A	0
 Spice Cottage	Bathgate	A	0
 SPICE FLAVOUR BROMELY LTD	Bromley	A	0
 Spice Hut Braintree Ltd T/A The Ruby	Braintree	A	0
@@ -11248,6 +11276,7 @@ Sport Structures Ltd	Birmingham	A	0
 Sporting Data Limited	Brighton	A	0
 Sports and Spinal Physio LTD	Brentwood	A	0
 SPORTS CAFE (BFD) LIMITED	Bradford	A	0
+Sports Fan Outreach International	Birmingham	A	1
 Sports Heroes Limited t/a Education 1st	Bristol	A	0
 Spot promotions LTD	Bury	A	0
 SPOTLIGHTGB LTD	Birmingham	A	0
@@ -11433,7 +11462,6 @@ Stepping Out Inns LTD T/A The Hare & Hounds	Biggleswade	A	0
 Stepping Stones Care(Midlands)Ltd	Birmingham	A	0
 Stepstone Housing Limited	Birmingham	A	0
 Steri Products Ltd	Braintree	A	0
-STERLING ESSENCE CARE LTD	Benfleet	A	0
 Sterling Pharmaceuticals Limited	Birmingham	A	0
 Sterling Solutions London Limited	Brentford	A	0
 STERLING STREET LIMITED	Billericay	A	0
@@ -11513,6 +11541,7 @@ Sub-Tech Contracts Ltd	Barking	A	0
 Subculture Media	Bangor	A	3
 Subex Ltd	Barking	A	0
 SUBHAN HALAL MEATS 1 LTD	Birmingham	A	0
+Subprime Selections Ltd	Brentford	A	0
 Substrakt Ltd	Birmingham	A	0
 SUBWAY DIDCOT LIMITED	Berkshire	A	0
 Subway Hoyland Ltd	Barnsley	A	0
@@ -11594,6 +11623,7 @@ Supersaver Bootle	Bootle	A	0
 Supersonic General Ltd	Bradford	A	0
 Support 2 Independence	Birkenhead	A	0
 Support care recruitment	Belfast	A	0
+SUPPORT HEALTH CARE LTD	Bolton	A	0
 SUPPORTED LIVING ENABLEMENT SERVICES LTD	Basingstoke	A	0
 Supported Living Solutions (NW) Ltd	Bolton	A	0
 SUPPORTING CARE BARKING AND DAGENHAM LTD	Barking	A	0
@@ -11613,7 +11643,6 @@ Sure Surveyors Ltd	Burton-On-Trent	A	0
 Sure24 Limited	Bingham	A	0
 SureCare Bromley Limited	Bromley	A	0
 Surecare Health Limited	Birmingham	A	0
-Surefoot Communications Ltd	Burnham	A	0
 SURELYGROW LTD	Barking	A	0
 Suresh Sivarasa T/A's North Petherton Village Store	Bridgwater	A	0
 SURMA CURRY HOUSE LIMITED	Brightlingsea	A	0
@@ -11623,7 +11652,6 @@ Survitec Group	Birkenhead	A	0
 Surya Ganapathi Ltd	Birmingham	A	0
 SUSASH Sheffield Ltd	Bramley	A	0
 SUSHI & BENTO HOUSE LTD	Basildon	A	0
-Sushi Haven Chikchak Noodles	Borehamwood	A	0
 Sussex Community NHS FoundationTrust	Brighton	A	0
 Sussex Homecare Support Limited T/A Good Oaks Home Care (Mid-Sussex)	Burgess Hill	A	0
 SUSSEX INNOVATION CENTRE	Brighton	A	0
@@ -11679,7 +11707,6 @@ Sydney Hudson Ltd	Bedford	A	0
 SYED SERVICES LTD	Birmingham	A	0
 Sylhet Mass Bazar Ltd	Birmingham	A	0
 SYLHET SUPERMARKET LTD	Birmingham	A	0
-Sylhety Foods Ltd T/A Raj Bari	Bristol	A	0
 SYMBIOTIC STRATEGY LTD	Birmingham	A	0
 Synapse Media Technologies Ltd	Berkhamsted	A	0
 Syncron UK Limited	Birmingham	A	0
@@ -11807,6 +11834,7 @@ Taxplus Accountants Ltd	Barking	A	0
 Taybar Security Limited	Birmingham	A	0
 Tayese Academy of Arts & Culture London CIC	Bromley	A	3
 Taylor & Brown Furniture Ltd	Bradford	A	0
+Taylor and Taylor Care Ltd.	Banbury	A	0
 Taylor Made Golf Limited	Basingstoke	A	0,4
 Taylormade Law Limited	Bolton	A	0
 TAYLORS LEGAL SERVICES LIMITED	Blackburn	A	0
@@ -11910,7 +11938,6 @@ Tensys Ltd	Bath	A	0,4
 TEREBINTH LIMITED	Blackpool	A	0
 Ternary Chinese Restaurant Ltd	Belfast	A	0
 TerraQuest Solutions Limited	Birmingham	A	0
-TERRAVERDE TRADING CO. LTD	Bedford	A	0
 TERRIFIC TRAVEL LTD	Birmingham	A	0
 TERRY'S PATISSERIE LIMITED	Bargoed	A	0
 Tessolve Semiconductor Ltd	Bristol	A	0,4
@@ -12075,7 +12102,6 @@ THE HAZE AGENCY LTD.	Banstead	A	0
 The Heathers Residential Care Home Limited	Bromley	A	0
 The Hesdev Oak Limited	Bakewell	A	0
 The Highlander Belsay Ltd	Belsay	A	0
-THE HOLLANDS CARE HOMES LIMITED	Bolton	A	0
 The Horizon (New) Limited	Bristol	A	0
 The Hospice Charity Partnership	Birmingham	A	0
 The Incorporated Bishop's Stortford College Association	Bishop's Stortford	A	0,9
@@ -12163,6 +12189,7 @@ The Orchard Practice (AR) Ltd	Borehamwood	A	0
 THE ORCHID DENTAL & AESTHETIC CLINIC LTD	Brackley	A	0
 The Order of St. Augustine of the Mercy of Jesus	Burgess Hill	A	0
 The Oxford Health Company Ltd	Bicester	A	0
+THE P&B RETAILERS LTD	Bristol	A	0
 The Pais Project	Burnley	A	0,1,9,10
 THE PALACE HOTEL PAIGNTON LIMITED	Bath	A	0
 The Panton Practice	Bournemouth	A	0
@@ -12291,9 +12318,8 @@ THESHAWARMASHOP LIMITED	Birmingham	A	0
 thevividinc ltd	Birmingham	A	0
 Think Jam Limited	Borehamwood	A	0
 Think Trinity Limited	Bolton	A	0
-THINKINVEST GLOBAL LTD	Brentwood	A	0
+THINKINVEST GLOBAL LTD	Blackpool	A	0
 ThinkObject Limited	Birmingham	A	0
-Thira Restaurant Ltd	Blackburn	A	0
 Third Equation Ltd	Bristol	A	0
 Third Sector Design	Bickleigh	A	0
 THIRU FOOD & WINE LTD	Birkenhead	A	0
@@ -12441,6 +12467,7 @@ TPT Fire Maintenance Ltd	Basingstoke	A	0
 TRAC Associates Limited	Bury	A	0
 Tracer Management System Limited	Birmingham	A	0
 Tracerco Ltd	Billingham	A	0,4
+Track Record Global Ltd	Bicester	A	0
 Trackars Limited	Belfast	A	0
 Trade Adge Ltd t/a Hatter House Cafe	Bristol	A	0
 TRADE FURNITURE COMPANY LTD	Birstall	A	0
@@ -12484,6 +12511,7 @@ Treehouse Digital Limited	Bournemouth	A	0
 TREESPLEASE GAMES LTD	Brighton	A	0
 Treetops Care home	Bridgend	A	0
 Treetops Nursery Bootle	Bootle	A	0
+TREK COURIER LTD	Birmingham	A	0
 Treliant Limited	Belfast	A	0,4
 Trends Online Limited	Broxburn	A	0
 Trendy Livings LTD	Batley	A	0
@@ -12495,7 +12523,6 @@ TRI-PHARMA LIMITED	Birmingham	A	0
 TRIANGLE CONSULTING LTD	Birmingham	A	0
 Trianz Digital Ltd	Beckenham	A	0,4
 Trianz Limited	Beckenham	A	0,4
-Tribez Ltd t/a Tribez Steak and Grill	Blackburn	A	0
 Tricorn PC Limited t/a Tricorn PC	Birmingham	A	0
 Trimat Ltd	Brierley Hill	A	0
 TrimTabs Limited	Bridgend	A	0
@@ -12649,6 +12676,7 @@ ULFAT'S VENUES LIMITED	Birmingham	A	0,3
 ULMA POLYMER CONCRETE UK LIMITED	Bristol	A	0
 Ulster Orchestra Society Ltd	Belfast	A	0,3
 Ulster Rugby	Belfast	A	11
+Ultasound-Care Scanning Services Ltd	Birmingham	A	0
 Ultimate Accounting & Tax Solutions Ltd	Barking	A	0
 Ultimate Goods Limited	Birmingham	A	0
 Ultimate Sports Engineering	Bury	A	0
@@ -12805,7 +12833,7 @@ Vanguard Direct (Bham) Ltd	Birmingham	A	0
 VANGUARD UK TRADING LIMITED	Birmingham	A	0
 Vanquis Banking Group plc	Bradford	A	0
 Vantage point home improvments ltd	Bh8 9Rf	A	0
-VANTAGE TRADING LTD	Bradford	A	0
+Vantage Trading Ltd	Bradford	A	0
 VAPE SUPPLIER LIMITED	Birmingham	A	0
 Vape Tech Plus Ltd. T/A Vape Tech Plus	Bolton	A	0
 VapeGen Tech Ltd	Brentwood	A	0
@@ -12845,6 +12873,7 @@ Vel's Express Limited	Bexleyheath	A	0
 Velociti Solutions Limited	Bromsgrove	A	0
 Velocity Global Solutions Limited	Birmingham	A	0
 venetian healthcare limited	Bakewell	A	0
+VENEZIAA BAR & RESTAURANT LTD	Burton-On-Trent	A	0
 Venkatasai Solutions ltd	Bristol	A	0
 Vennegaard Capital Ltd	Bristol	A	0
 Vent-Tech Ltd	Bristol	A	0
@@ -12862,6 +12891,7 @@ VeriFi Limited	Bournemouth	A	0
 Veritas Hearing Ltd	Birmingham	A	0
 Veritas Point LTD	Barking	A	0
 Vernacare International Limited	Buckshaw Village	A	0,4
+Verner Trading Ltd c/o Kingdom of Sweets	Bury	A	0
 Verner Vinicius Oliveira da Silva	Birmingham	A	0
 Version 1 Solutions Limited	Birmingham	A	0,4
 Version 1 Technology Limited	Belfast	A	0
@@ -13126,7 +13156,6 @@ Wellmist UK Ltd	Bradford	A	0
 WELLNESSJOURNEY SERVICES LTD	Brighton	A	0
 Wellspring Solutions Private Limited	Bristol	A	0
 Wellspring Surgery	Bristol	A	0
-Wellworth Halal Meat	Birmingham	A	0
 Welton Connections Limited	Birmingham	A	0
 Wembdon Cricket Club	Bridgwater	A	11
 WEMBLEY PRESTIGE CARS LIMITED	Bushey	A	0
@@ -13570,7 +13599,6 @@ Zozo DMC Ltd.	Balloch	A	0
 ZS TECH LAB LTD	Birmingham	A	0
 ZTL LTD	Bournemouth	A	0
 Zubair Qureshi t/a Z A Builders	Blackburn	A	0
-Zubway Ltd	Bolton	A	0
 ZUDIIOCLUB LIMITED	Birmingham	A	0
 Zuken Group Limited	Bristol	A	0,4
 Zulu Group Ltd	Borehamwood	A	0

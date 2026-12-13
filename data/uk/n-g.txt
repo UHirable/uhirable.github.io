@@ -48,7 +48,6 @@
 4 GLOBAL CONSULTING LIMITED	Chiswick	A	0
 4 Seasons Grocery Ltd	Cardiff	A	0
 408 Media Group Ltd	Sandbach	A	0
-45 Gleneagles Close , South Oxhey	Watford	A	0
 4986 MILES LTD T/A GOAT	Upminster	A	0
 4C Research Group Limited	Bloxham, Banbury	A	0
 4S GLOBAL LIMITED	Coventry	A	0
@@ -91,7 +90,7 @@ A GROCERY LIMITED	London	A	0
 A H Hotel & Spa Ltd t/a Sketchley Grange Hotel & Spa	Hinkley	A	0
 A Hussain Growers	Sandy	A	0
 A K B Group Limited	Birmingham	A	0
-A K Green Ltd	Cheadle	A	0
+A K Green Ltd	Stockport	A	0
 A K GROCER & HALAL MEAT LIMITED	London	A	0
 A K Grocers & Halal Meat	Sheffield	A	0
 A LINE GEMMS & LOCAL PRIVATE HIRE LIMITED	Nelson	A	0
@@ -166,6 +165,7 @@ ABF Grain Products trading as Allied Bakeries	Maidenhead	A	0
 ABILITY RECRUITMENT GROUP LIMITED	Romford	A	0
 Abingdon Schools Group	Abingdon	A	0,9
 ABM GLOBAL COMPLIANCE (UK) LTD	London	A	0
+ABRS Group Limited	Sunderland	A	0
 ABS DEVELOPMENT GROUP LTD	London	A	0
 ABS TAUNTON LTD trading as India Gate	Bridgwater	A	0
 ABSG Ltd T/A The New Sunar Gow	Lutterworth	A	0
@@ -197,6 +197,7 @@ ACE Group International Limited	Gerrards Cross	A	0
 Aceso Global Health Consultants Limited	Greater London	A	0
 ACEVENTURES GROUP LTD	Willenhall	A	0
 ACG Advisors Group (UK) Ltd	London	A	0
+ACHAKILI GROUP LIMITED	Sunderland	A	0
 Achilles Group Limited	Abindgon	A	0,4
 Achuthan Arulananthan t/a Go Local	Grimsby	A	0
 ACI Group Ltd	Cookham	A	0
@@ -338,7 +339,6 @@ ALBRIGHTON GROUP SERVICES LTD	Wolverhampton	A	0
 Alcester Grammar School	Alcester	A	0
 Alchemy Care Greensleeves LTD	Crawley	A	0
 ALCO VALVES GROUP	Brighouse	A	0
-ALDBROOK LIMITED T/A JALSA GHAR	Dunmow	A	0
 Alder Grange Ltd	Stoke-on-Trent	A	0
 Aldermore Group PLC	Manchester	A	0,4
 Alexander Daniels Global	Birmingham	A	0
@@ -357,7 +357,7 @@ ALIS GLOBAL LTD	London	A	0
 All Global Media Limited	London	A	0
 ALL GRACE AFRICAN MARKET AND FOODS LTD	Clacton - On - Sea	A	0
 All Gravy Limited	London	A	0,4
-All Greens Wholesale Limited	London	A	0
+ALL GREENS WHOLESALE LIMITED	London	A	0
 All Grow Ltd	Cheriton	A	0
 All Saints Green Dental Clinic Ltd	Norwich	A	0
 All Saints Trust T/A Our Lady of Grace Catholic Infant School	London	A	0
@@ -486,6 +486,7 @@ ANS Group	Manchester	A	0
 Antares Global Management Limited	London	A	0,4
 Antea Group UK	Norwich	A	0
 ANTHONY GOLD SOLICITORS LLP	London	A	0
+Antolini Stone Gallery Limited	London	A	0
 ANTONIO GROCERY	Barnsley	A	0
 Antwerp Dental Group	Cambridge	A	0
 ANU'S SPORTING GOODS LIMITED	Bolton	A	0
@@ -510,6 +511,7 @@ Apple Tree Gifts Ltd	London	A	0
 Applebridge Geoenvironmental Ltd	Middlesbrough	A	0
 Appleby Grange	Appleby in Westmorland	A	0
 Appletree Global Ltd	Nottingham	A	0
+Applewood Healthcare (Peterborough) LLP t/a Cherry Grove Nursing Home	Peterborough	A	0
 Applied Information Group UK Limiited	London	A	0
 Applied Poultry Ltd T/A Applied Group	Brampton	A	0
 Apris GB, Ltd	London	A	0,4
@@ -555,7 +557,6 @@ ARG Global Ltd t/a Tarry's Residential Home	Enfield	A	0
 Argyle Medical Group	Pembroke Dock	A	0
 ARH Group Ltd	Shrewsbury	A	0
 ARIA GRACE LIMITED	London	A	0
-Aria Healthcare Group Ltd	Colchester	A	0
 ARIES GLOBAL SOFTWARE HOLDING LIMITED	London	A	0
 Arin Garages LTD	Dagenham	A	0
 Arish Global Services Ltd	Dunstable	A	0
@@ -648,6 +649,7 @@ ASK PROPERTIES GLASGOW LTD	Scotland	A	0
 ASKIT GEEKS LTD	Leeds	A	0
 ASL Restaurant Ltd T/A Ganesha Restaurant	Watford	A	0
 ASLAM GHUMMAN AND SONS	Armagh	A	0
+Asma Community Group	London	A	9
 ASN General Store Ltd	Cardiff	A	0
 ASP GLASGOW LTD T/A A&S Properties Glasgow	Glasgow	A	0
 Aspatria Medical Group	Aspatria	A	0
@@ -690,6 +692,7 @@ ATA GROUP GLOBAL LTD	London	A	0
 ATB Group UK Limited	Norwich	A	0,4
 Atelier Gooch Ltd	London	A	0
 Atempo Growth	London	A	0
+Athena Care Homes (Gaywood) Limited	Laindon	A	0
 Atlantic Group International Limited	Bristol	A	0
 Atlantic House Group Limited	London	A	0
 ATLANTIC MEDICAL GROUP	Penzance	A	0
@@ -702,7 +705,6 @@ Atrato Group Ltd	London	A	0
 ATS BRISTOL LIMITED T/A GARAM MASALA	Bristol	A	0
 ATS Global Entertainment Ltd	London	A	0,3
 ATS GROUP LTD T/A ALLIANCE TRANSFER SERVICE	Doncaster	A	0
-ATTR Group Limited T/A Mayura	London	A	0
 ATV Global Limited	Witney	A	0
 Auckland Medical Group	Bishop Auckland	A	0
 Augmenta Global ltd	Chelmsford	A	0
@@ -727,6 +729,7 @@ Autoneum Great Britain Limited	Stoke on Trent	A	0
 Autonomy Care Group Limited	Melksham	A	0
 Autotech Centre Garage Ltd	Chesham	A	0
 AUXILLIUM HOUSING GROUP LIMITED	London	A	0
+AVA CARE GROUP LTD T/A Highfield Residential Home	Dudley	A	0
 Avacta Group plc	Wetherby	A	0
 Aval Consulting Group Ltd	London	A	0
 AVALERE HEALTH GLOBAL LIMITED	London	A	0,4
@@ -734,7 +737,6 @@ Avalon Group	Harrogate	A	0
 Avalon Guest House - Hyde Park Guest House	Leeds	A	0
 AVANT GARDE NEW ELTHAM LTD	London	A	0
 AVANTI GAS LIMITED	Chesterfield	A	0,4
-Avanti Global Limited	London	A	0
 AVASK Global Compliance Ltd.	Richmond	A	0
 Avatar Group Limited T/A Avatar	Shropshire	A	0
 Avenir Group Limited	Milton Keynes	A	0
@@ -773,6 +775,7 @@ AZAD GROUP MALAKWAL LIMITED	Burnley	A	0
 Azam Market Gardner	Warrington	A	0
 Aztec Group Financial Services (UK) Limited	Fareham	A	0
 Azue Groups Ltd	Ilford	A	0
+Azura Global Risks Limited	Chesterfield	A	0
 B & G Liquor Ltd	Oldbury	A	0
 B & G LIQUOR STORES LTD	Oldbury	A	0
 B G B LTD	Coventry	A	0
@@ -799,6 +802,7 @@ Bailey Partnership (Group) LTD	Plymouth	A	0
 Baillie Gifford	Edinburgh	A	0,4
 Baily Garner LLP	London	A	0
 BAKE & GO LTD	Erith	A	0
+BAKER GOODCHILD DIRECT MARKETING LIMITED	Birmingham	A	0
 Bala Gold Ltd	Hull	A	0
 Balasingam Gnanavel T/A Chatterton Food & Wine	Bromley	A	0
 Baldwin Guggisberg Ltd.	Presteigne	A	0,3
@@ -817,7 +821,6 @@ BAND Advisory Group Limited	Barbican, London	A	0
 BANGA & GILL PROPERTIES LIMITED	Wolverhampton	A	0
 BANGOR GRAMMAR SCHOOL	Bangor	A	0
 Bank J. Safra Sarasin (Gibraltar) Ltd., London Branch	London	A	0
-Banning Dental Group Ltd	London	A	0
 Banning Dental Group Ltd	Slough	A	0
 Bansi Global Solutions Ltd	London	A	0
 Banwait Group Holdings Ltd	Wakefield	A	0
@@ -847,6 +850,7 @@ Bartholomew Medical Group	Goole	A	0
 BARTLETT GROUP PRACTICE	Frimley Green	A	0
 Bartley Green School	Birmingham	A	0
 BARTON VILLA YORK LTD T/A BURTON VILLA GUEST HOUSE	North Yorkshire	A	0
+BAS 1 Group Ltd	Rainham	A	0
 Base Genomics Ltd	Oxford	A	0
 BASINGSTOKE FOODS LTD t/a Honey And Ghee	Hampshire	A	0
 Bassna Investments Group Limited	Reading	A	0
@@ -1027,7 +1031,6 @@ Bloom Construction Group Ltd	London	A	0
 Bloom Group Holding Ltd	London	A	0
 BLOOM HEALTH GROUP LTD	London	A	0
 Bloomcare Greengables Ltd	Cheshire	A	0
-Bloomsbury Glass Ltd	West Bromwich	A	0
 Blossom Care Group Limited	Burton-On-Trent	A	0
 BLS Global Ltd	London	A	0
 BLUE BELL GURKHA PUB & RESTAURANT LTD	Upton Upon Severn	A	0
@@ -1155,7 +1158,6 @@ Broderick Group Ltd	Manchester	A	0
 BRODY GEEPANA LTD	Morecambe	A	0
 Brogan Group Ltd	Welwyn Garden City	A	0
 Bronllys Garage	Brecon	A	0
-Bronx Properties- Gloucester	Gloucester	A	0
 Brook Green Supply Limited	London	A	0
 Brook House Guernsey Ltd	London	A	0
 Brookfield Global Asset Management Limited	London	A	0,4
@@ -1202,7 +1204,6 @@ Burtonwood Generator & Switchgear Services Ltd	St. Helens	A	0
 BURY CONSTRUCTION GROUP LTD	Bury	A	0
 Bury GP Practices Ltd	Bury	A	0
 BUSE GASES LTD	West Bromwich	A	0
-Bush House Pembroke Holding Limited t/a Glanenig Carehome	Talgarth	A	0
 Bush House Veterinary Group	Llandeilo	A	0
 Business Centric Services Group Ltd	London	A	0,4
 BUSINESS COMMUNICATIONS AND SERVICES GROUP LIMITED	Manchester	A	0
@@ -1249,6 +1250,7 @@ CAIXA GERAL DE DEPOSITOS, S.A	London	A	0
 CAKE GLORY LTD LTD	Hayes	A	0
 CAKE HOUSE GRAVESEND LTD T/A CAKE HOUSE BAKERY	Gravesend	A	0
 CAKES & BAKES GOODMAYES LTD	Ilford	A	0
+CAKES AND BAKES GOODMAYES LIMITED	Ilford	A	0
 Cala Hotels Group Ltd	Stornoway	A	0
 Caldey Grange Care Ltd.	Kilgetty	A	0
 Caledonia Group Services Limited	London	A	0
@@ -1292,10 +1294,8 @@ Capital Access Group Ltd	London	A	0
 Capital Arches Group Ltd	London	A	0
 Capital City College Group	London	A	0
 Capital Energy Group Ltd	Barking	A	0
-Capital Markets Elite Group (UK) Limited	London	A	0,4
 CAPITAL MEAT AND GROCERY LTD	Edinburgh	A	0
 Capital Service Solutions Group Limited	Livingston	A	0
-CAPITAL UK GROUP SERVICES LTD	Brighton	A	0
 Captec Group Limited	Fareham	A	0
 Capuchin Franciscan Province of Great Britain	Erith	A	1,10
 Car Giant Limited	London	A	0
@@ -1395,7 +1395,6 @@ Center for Global Development Europe	London	A	0,4
 Central Garage (Cumnock) LLP	Cumnock	A	0
 Central Gurdwara Singh Sabha	Glasgow	A	1,10
 Central Pharma Cell and Gene Therapy Limited	Haverhill	A	0
-CENTRAL UK GROUP LIMITED	Wales	A	0
 Centre for Global Education	Belfast	A	9
 Centre for Good Relations Community Interest Company	Warrington	A	0
 Centre for the Governance of AI	London	A	0
@@ -1442,7 +1441,6 @@ Charndra Local Group Ltd	Gillingham	A	0
 Charnwood Community Medical Group	Loughborough	A	0
 Charter Global Ltd	Reading	A	0
 Charter Green Limited	Harrow	A	0
-CHASKA IN GRILL LTD	Leicester	A	0
 Chastleton Medical Group	Durham	A	0
 CHATTERBOX CAFE GRILL LIMITED T/A Chatterbox Cafe	Bognor Regis	A	0
 CHAUTARI PVT LIMITED T/A GURKHA VILLA	Aldershot	A	0
@@ -1660,7 +1658,6 @@ Compassionate Care Group Services Ltd	Altrincham	A	0
 Complement Genomics Limited	Lanchester	A	0
 COMPLETE CARE GROUP LIMITED trading as St Anne's Residential Care Home	Eastbourne	A	0
 Complete Cover Group Limited	Feltham	A	0
-COMPLETE GARDENING & FENCING SERVICES LTD	Southampton	A	0
 Comptoir Group PLC	London	A	0
 Compusoft GB Ltd	Ashby-de-la-Zouch	A	0,4
 Computer Gurus Limited	Tunbridge Wells	A	0
@@ -1768,6 +1765,7 @@ Crime Guard International Ltd	Wakefield	A	0
 Crimson Fortune Feast Ltd T/A JRC Global Buffet	Croydon	A	0
 Crisp Thinking Group Ltd t/a Resolver	Leeds	A	0
 CRM Team Global Limited	Bishop's Stortford	A	0
+Crockford Management Group LLP	London	A	0
 CROMPTON TECHNOLOGY GROUP LTD	Banbury	A	0
 Cromwell Group Holdings	Wigston	A	0
 Crookston Community Group	Glasgow	A	0
@@ -1817,6 +1815,7 @@ Curvature Group Ltd	Leighton Buzzard	A	0
 CUTE GIRL FASHION LTD	Leicester	A	0
 Cutlass Security Group Ltd	Ilford	A	0
 Cutler and Gross Limited	London	A	0
+Cutrale Group Holdings Limited	London	A	0
 CVP Global Services Ltd	London	A	0,4
 CVS Group Plc	Diss	A	0
 Cwmni Theatr Arad Goch	Aberystwyth	A	3
@@ -1921,6 +1920,7 @@ Decision Insight Information Group	West Malling	A	0
 Deem Global (UK) Limited	London	A	0
 Deenex Intl Limited T/A Greenbanks Heritage	Gravesend,	A	0
 Deep GRC London Ltd	Uxbridge	A	0
+Deep Green Technologies LTD	North Shields	A	0
 Deep Grey Research Ltd	London	A	0
 Deeplish Property Group Ltd	Rochdale	A	0
 Deerness Park Medical Group	Sunderland	A	0
@@ -2057,6 +2057,7 @@ Donesol Tech Services Ltd T/A Dr Gadgets	Romforfd	A	0
 Dong Dao Group UK Limited	Maidenhead	A	0
 Donnelly Bros Garages (Dungannon) Ltd	Dungannon	A	0
 Dooggu Private Limited T/A GLOUCESTER ROAD SUPERMARKET	Bristol	A	0
+Dooh It Global Limited	Leicester	A	0
 Dorchester Care Homes Limited T/A Gwendoline House Residential Home	Bristol	A	0
 Dormans Group Ltd	Magherafelt	A	0
 Dornier Group UK Ltd	Glasgow	A	0,4
@@ -2118,6 +2119,7 @@ DS Preston Garages Limited	Uxbridge	A	0
 DS Security Group Limited	London	A	0
 DSL Care Ltd T/A Wellcross Grange Nursing Home	Horsham	A	0
 DSL Group (Nottingham) Limited	Nottingham	A	0
+DSSB Merry Hill Ltd T/A Guardian Jewellery	West Midlands	A	0
 DST Global Investments Limited	London	A	0
 DT Global International Development UK Ltd	London	A	0
 DT Industrial Group UK Limited	Milton Keynes	A	0,4
@@ -2173,6 +2175,7 @@ E.A. Gibson Shipbrokers Ltd	London	A	0
 E.CA Economics GmbH	London	A	0,4
 E6 Glazing Limited	Gravesend	A	0
 EA Global AI Limited	Newport	A	0
+EAA RETAIL SERVICES LTD T/AS GREGGS	Plymouth	A	0
 EAC Global Services Ltd	Worcester	A	0
 Eagle Construction Group Ltd	Loughton	A	0
 Eakin Healthcare Group Limited	Comber	A	0
@@ -2211,6 +2214,7 @@ EBS GROUNDWORKS LTD	Slough	A	0
 Ebusiness Guru Limited	Park Royal	A	0
 EBUYER GATE LIMITED	Bradford	A	0
 Ec Markets Group Limited	London	A	0
+EC MK (GLEBE FARM) LTD	Milton Keynes	A	0
 EC-Council Global Limited	London	A	0
 Eccleston Green Filling Station Limited	Chorley	A	0
 ECCO Safety Group UK Ltd	Leeds	A	0
@@ -2252,15 +2256,15 @@ Edtech Games Development Limited	London	A	0
 EDUCATION FOR INDUSTRY GROUP	London	A	0
 Education Matters Group	Victoria	A	0
 EDUCATION OFFICE EMBASSY OF GREECE	London	A	0
-Edwardian Group Limited	London	A	0
 Effective Energy Group Ltd	Worksop	A	0
 EFL Global UK (PVT) LTD	Chelmsford	A	0
+EFT Group Limited	Southport	A	0
 EG Lewis Group Payroll Services Limited	Neath	A	0
 EGA TECH LIMITED T/A GRIDIRON	London	A	0
 Eggfree Cake Box Grays Ltd	Grays	A	0
 Ehlermann Rindfleisch Gadow MbB	London	A	0,12
 EHOAD GLOBAL SERVICES LTD	Kent	A	0
-Eiffage Genie Civil UK	Milton Keynes	A	0,4,7
+Eiffage Genie Civil UK	London	A	0,4,7
 EIG Global Energy (Europe) Limited	London	A	0,4
 Eight Group Service Partners Bidco Limited	London	A	0
 EIGHT&FOUR GROUP LIMITED	London	A	0
@@ -2393,7 +2397,6 @@ EP Medical Group Ltd	Altrincham	A	0
 EP&T Global Limited	London	A	0
 EPC UK GLOBAL LTD	Cheltenham	A	4
 EPG Business Limited (T/A EPIC Global Solutions)	Appley Bridge	A	0
-Epic Games UK ltd	Guildford	A	0,4
 Epic Games UK Ltd	London	A	0,4
 Eqonic Group Limited	London	A	0
 EQS Group Limited	London	A	0
@@ -2551,11 +2554,9 @@ Farm Fresh Grocers LTD	Plumstead	A	0
 Farnham Park Health Group	Farnham	A	0
 Farrant Group Limited	London	A	0
 Farsight Global Ltd	London	A	0
-Farthest Gate Ltd	London	A	0
 Fashion Gateway Limited	Manchester	A	0
 Fashion GPS Europe Ltd	London	A	0
 FAST GLOBAL LIMITED T/A FAST GLOBAL	London	A	0
-FAST GUJ CONSTRUCTION LIMITED	Barking	A	0
 FASTEX GLOBAL LIMITED	Slough	A	0
 Fastmarkets Global Limited	London	A	0,4
 Fawad Karimi, Abdul Matin Gadakhel, Mariam Nielofahr Karimi Heidari T/A G&F Supermarket	London	A	0
@@ -2692,6 +2693,7 @@ FORSYS GLOBAL UK LTD	Reading	A	0
 FORTEX GROCERS LTD T/A Key store	Glasgow	A	0
 Forthspring Inter Community Group	Belfast	A	9
 Fortis Games Limited	London	A	0,4
+Fortitude Equip Gym Installations and Servicing Ltd	Worsley	A	0
 Fortray Global Services Ltd.	London	A	0
 Fortress GB	London	A	0
 Fortress Investment Group (UK) Limited	London	A	0,4
@@ -2709,6 +2711,7 @@ Four way Bar and Grill Limited	Rowley Regis	A	0
 Foursquare Church (Great Britain)	Dunstable	A	1
 Foursquare Gospel Church (Praise Chapel)	London	A	1,10
 Fourtrees Group Limited	London	A	0
+Fox Morris Group Ltd	Preston	A	0
 Foxleigh Grove Nursing Home	Maidenhead	A	0
 Foyle Food Group	Omagh	A	0
 Foyles of Glasbury	Glasbury-on-Wye	A	0
@@ -3102,7 +3105,6 @@ Galaxy Digital UK Limited	London	A	0,4
 Galaxy Electrical Services Ltd	Woking	A	0
 Galaxy Explorers Day Nursery Limited	London	A	0
 Galaxy Extend Ltd	London	A	0
-Galaxy Foods (PVT) Ltd	Bournemouth	A	0
 GALAXY FOODS 1 LIMITED	Oxford	A	0
 Galaxy Foods Limited	Milton Keynes	A	0
 Galaxy GNS Accountants Ltd	Hayes	A	0
@@ -3219,7 +3221,6 @@ GANAPATHY STORE LTD	Glasgow	A	0
 GANAPATHYCC LTD	Wembley	A	0
 Gandecha & Pau Solicitors	London	A	0
 Gandhi Gravesend Ltd	Kent	A	0
-Gandhi Indian Cuisine	Exeter	A	0
 Gandhi Oriental Foods Limited	London	A	0
 Gandhi Retail Limited T/A Meanwood News and Booze	Leeds	A	0
 GANDHI TAKEAWAY LIMITED	Portsmouth	A	0
@@ -3277,7 +3278,8 @@ GARDEN OF INDIA ESSEX LTD	Harlow	A	0
 Garden Residential Care Home	Peterborough	A	0
 GARDEN SPICE LIMITED T/A NEEM TREE RESTAURANT	Hertfordshire	A	0
 Garden Street Dental	Barnsley	A	0
-Garden360 Landscaping Ltd	Manchester	A	0
+Garden Studios Operations Limited	London	A	0
+Garden360 Landscaping Ltd	Wilmslow	A	0
 Gardener Schools Group Limited	London	A	0
 Gardeners Dream Ltd	Glasgow	A	0
 Gardenia and Marsh Farm Practice	Luton	A	0
@@ -3632,7 +3634,7 @@ GEEKPHONE LTD	London	A	0
 Geekplus UK Limited	Daresbury	A	0
 Geeks and Beats Ltd	Ilford	A	0
 Geeks Ltd	Sutton	A	0
-Geely Auto UK Limited	Milton Keynes	A	0,4
+Geely Auto UK Limited	Coventry	A	0,4
 Geely Design UK Ltd	Coventry	A	0,4
 Geewick Limited	London	A	0
 Geezit Ltd. t/a the Tour Company	Glasgow	A	0
@@ -3648,6 +3650,7 @@ Gelato Amore Mio Ltd.	Swindon	A	0
 Gelato Group UK Limited	London	A	0,4
 Gelato Italia Wholesale	Shoeburyness	A	0
 Gelatoes House (Colchester) Ltd	London	A	0
+Gelcard Limited	London	A	0
 Geldenhuys Limited	Molesey	A	0
 Gelf Ltd T/A Back On Track Coffee	London	A	0
 Gelion Europe Ltd	Norwich	A	0
@@ -3749,7 +3752,6 @@ Generali Real Estate S.P.A	London	A	0,4
 GeneralMedicalServices Ltd	Stoke On Trent	A	0
 Generate FS Ltd	London	A	0
 Generate Partners Ltd	Henley on Thames	A	0
-Generate UK Holdings Limited	London	A	0,4
 Generated Health Limited	London	A	0
 Generation 10 Limited	Liverpool	A	0
 Generation 3 Limited	Winchester	A	0
@@ -4046,6 +4048,7 @@ GETTABOX LTD	Manchester	A	0
 Getty Images (UK) Ltd	London	A	0,4
 GetVolter Ltd T/A Volter	London	A	0
 GETWORK CONSTRUCTION AND TRAINING SERVICES LTD	Hayes	A	0
+GetYourGuide UK Limited	London	A	0,4
 GEV Wind Power Limited	Hessle	A	0
 GEW2 Ltd	Annesley	A	0
 GEWINNAN LTD	London	A	0
@@ -4148,7 +4151,6 @@ Ghir Ltd	Eastham	A	0
 GHK Restaurants Ltd t/a GT Road	Hayes	A	0
 GHL Bakery Equipment Ltd	Colchester	A	0
 GHO Capital Partners Advisory Ltd	London	A	0,4
-GHO Capital Partners LLP	London	A	0,4
 GHODIWALA LIMITED	Blackburn	A	0
 GHOSH ENTERPRISE UK LTD	London	A	0
 Ghost Motors Ltd	Cleckheaton	A	0
@@ -4243,7 +4245,6 @@ Gig Wholesale Ltd	Denton	A	0
 GIGA CUBE SOLUTIONS LIMITED	Bolton	A	0
 GIGA OPS LTD	Leicester	A	0
 Gigaclear Limited	Abingdon	A	0
-GIGACLEAR PLC	Abingdon	A	0
 GigaLegal Limited	London	A	0
 Gigalight Ltd	Derby	A	0
 GIGASERVE SERVICES LIMITED	Bristol	A	0
@@ -4319,6 +4320,7 @@ Gillingham Football Club	Gillingham	A	11
 GILLS FRY FRY LIMITED	Seaham	A	0
 GILLS HAULAGE LTD	Slough	A	0
 GILLS MEAT MARKET LIMITED	Slough	A	0
+GILLS TRANSPORT HEATHROW LTD	Hemel Hempstead	A	0
 Gillygrade Ltd	London	A	0
 GILLZ CARE LTD	Wolverhampton	A	0
 Gilmerton Groceries Ltd	Edinburgh	A	0
@@ -4415,7 +4417,6 @@ Giving What We Can UK	London	A	0
 GIZ FINANCIAL LTD	London	A	0
 GIZELLE LTD	Manchester	A	0
 GJ CONVENIENCE LTD T/A STOP SHOP	Lancashire	A	0
-GJ FOOD & WINE	Leeds	A	0
 GJ TEMPLEMAN SOLICITORS LIMITED	Pinner	A	0
 GJ Traders Ltd T/A Stop N Go	Helpringham	A	0
 GJ'S FOOD AND WINE LTD	London	A	0
@@ -4503,6 +4504,7 @@ Glance-Global Audience & Content Evolution Ltd	London	A	0
 Glancestyle Care Homes Limited	Cockpole Green	A	0
 Glancy Nicholls Architects Ltd	Birmingham	A	0
 Glandy Cross filling station and Post Office	Clynderwen	A	0
+Glanenig Ltd t/a Glanenig Carehome	Talgarth	A	0
 GLANENIG RESIDENTIAL HOME	Talgarth	A	0
 GLANUA UK LTD	Bishops Stortford	A	0
 GLAS Business Solutions Ltd	Pontypridd	A	0
@@ -4577,6 +4579,7 @@ Glebe Park Surgery	Lincoln	A	0
 Glebe Primary School	Uxbridge	A	0
 Glebedale Medical Practice	Stoke-On-Trent	A	0
 Glebefield Care Limited	Budleigh Salterton,	A	0
+Glebelands Practice	London	A	0
 GLEDDOCH RESORTS LIMITED	Langbank	A	0
 Gledhill Road Garage	Bradford	A	0
 Glee Care Ltd	Leicester	A	0
@@ -4609,6 +4612,7 @@ Glenbervie Care Limited	Larbert	A	0
 Glenbervie Clinic Limited T/A Glenbervie Dental Clinic	Larbert	A	0
 Glenburn Keystore Limited	Paisley	A	0
 Glencairn Dental Practice	Bebington	A	0
+Glencare Homes Limited	Exeter	A	0
 Glencarron Homes Ltd	Newry	B	0
 Glencoe Care Limited t/a Glencoe Nursing Home	Hayle	A	0
 Glencoe Properties Limited	Burton on Trent	A	0
@@ -4806,7 +4810,6 @@ GLOBAL FOOD KINGDOM LIMITED	Milton Keynes	A	0
 Global Food Mart Limited	Bristol	A	0
 GLOBAL FOODLAND LTD	London	A	0
 Global Foods International LTD	Walsall	A	0
-GLOBAL FOODS SOT LIMITED	Stoke-On-Trent	A	0
 Global Foods Trading Ltd	Southall	A	0
 Global Freight Solutions ltd	Crawley	A	0
 Global Fresh Food London Ltd	London	A	0
@@ -4882,7 +4885,7 @@ Global Merchandising Services Limited	London	A	0
 GLOBAL METAL FINISHERS LIMITED	Wolverhampton	A	0
 GLOBAL METAL RECYCLING LTD	Widnes	A	0
 Global Metcorp Limited	Harrow	A	0,4
-Global Minds Limited	Telford	A	0
+Global Minds Limited	Rickmansworth	A	0
 Global Motor Parts Ltd	Leicester	A	0
 GLOBAL MOTORING HUB LIMITED	Ashford	A	0
 GLOBAL MOTORS TRADING LIMITED T/A GLOBAL MOTORS	Wednesbury	A	0
@@ -5082,7 +5085,6 @@ GLORY LIFE CHURCH	Dagenham	A	1
 GLORY OF GOD MOUNTAIN OF LIFE MINISTRY	London	A	1
 Glory Technology Development UK Ltd	London	A	0,4
 Glorycrown Healthcare Ltd.	Maidstone	A	0
-GLORYLILLY Care Limited	Truro	A	0
 Glossop Cafeteria	Manchester	A	0
 Glossop Cricket & Bowling Club	Glossop	A	11
 Glossy Locks Hair Salon	Newport	A	0,3
@@ -5166,7 +5168,6 @@ GMG Brokers Ltd	London	A	0
 GMG Films Ltd	Willenhall	A	0,3
 GMH CHAUFFEUR SERVICE LTD	Rochdale	A	0
 GMJJ Group LTD	Liverpool	A	0
-GMK Advisory Ltd	London	A	0
 GMK Software Solutions Limited	Aylesbury	A	0
 GML Capital LLP	London	A	0
 GMO GlobalSign Limited	Maidstone	A	0,4
@@ -5234,6 +5235,7 @@ Go Doughnuts Upton Park Limited	London	A	0
 Go Far Together Limited d/b/a Black Women in Asset Management	London	A	0
 GO FIIT NUTRITION LIMITED	Stevenage	A	0
 GO FIT LIFE SCIENCE AND TECHNOLOGY UK LIMITED	London	A	0
+Go Flourish	Munlochy	A	9
 Go For It! (Respite & Social Care) Ltd	Oxford	A	0
 Go Fresh International Ltd	Surbiton	A	0
 Go Geothermal Ltd	Newton Aycliffe	A	0
@@ -5273,6 +5275,7 @@ Go X Speed	London	A	0
 GO-BLUE LIMITED	Burgess Hill	A	0
 GO-COOL INDIAN PURE VEGETARIAN FOOD LIMITED	Birmingham	A	0
 Go-Diy London Limited	London	A	0
+Go-Pak Group	Bristol	A	0
 Go-To Outsourcing	Bromsgrove	A	0
 GO1	London	A	0
 Go10 Limited	Exeter	A	0
@@ -5318,6 +5321,7 @@ GODAVARI KITCHENS LTD	Manchester	A	0
 Goddard Consulting LLP	London	A	0
 Goddard Littlefair Limited	London	A	0,3
 Goddard Veterinary Group Limited	Greater London	A	0
+Goddiva Limited	Romford	A	0
 Godel Technologies Europe Ltd	Manchester	A	0,4
 Godesic Limited T/A Cutover	London	A	0,4,6
 Godfather Pizza	Burton On Trent	A	0
@@ -5580,6 +5584,7 @@ Goldspot Restaurant Limited	Harlow	A	0
 Goldstar Accountants Ltd	Reading	A	0
 Goldstar Brand Limited T/A Caravan	London	A	0
 GOLDSTAR CABS LIMITED	Peterborough	A	0
+Goldstar Care Services Limited	Ilford	A	0
 GOLDSTAR DRY CLEANERS (UK) LIMITED	London	A	0
 GOLDSTAR EXPRESS LIMITED TA Little Giants Nursery	Uxbridge	A	0
 Goldstar Management Ltd.	Ilford	A	0
@@ -5723,6 +5728,7 @@ GOODS & SERVICES TECHNOLOGY LIMITED	London	A	0
 GOODS EMPORIUM LTD	Reading	A	0
 Goods Group Limited	Widnes	A	0
 GOODSEED CHURCH	Worcester Park	A	1
+Goodson Associates	Edinburgh	A	0
 GOODSTART LTD	London	A	0
 Goodstone Living Limited	London	A	0
 Goodstuff Holdings Limited	London	A	0
@@ -5937,7 +5943,6 @@ Grab Express Ltd	Silsoe Bedfordshire	A	0
 GRAB ME SUSHI LIMITED	London	A	0
 GRAB SOME FURNITURE LTD	Mitcham	A	0
 GRABEN PARTS UK LTD	Twickenham	A	0
-GRABIFY LTD	Glasgow	A	0
 Grabyo Limited	London	A	0
 Grace & Co (Retail) Ltd	Ashby de la Zouch	A	0
 GRACE & GLORY NEWS LIMITED	Brighton	A	0
@@ -5945,7 +5950,6 @@ GRACE 1442 LIMITED T/A Leelas	Oxfordshire	A	0
 Grace Academy Coventry	Coventry	A	0
 GRACE AND BLOSSOM	Sidcup	A	0
 Grace and Compassion Benedictines CIO	Brighton	A	1,10
-Grace and Mercy UK	Smethwick	A	0,9,10
 GRACE CARE 24/7 LTD	Eastbourne	A	0
 Grace Care Service Limited	Weybridge	A	0
 GRACE CARPETS FLOORING LTD	Sutton Coldfield	A	0
@@ -6097,7 +6101,6 @@ Grand Constructions Ltd	Nottingham	A	0
 GRAND CORPORATION LTD	London	A	0
 Grand Crescent Ltd	Luton	A	0
 Grand Cru Consulting Limited	Layham	A	0
-Grand Cru Consulting Ltd	Layhall	A	0
 GRAND DESIGNS INTERNATIONAL LTD	Greater London	A	0
 GRAND EATING LIMITED	Berkshire	A	0
 Grand Finish Ltd	Mitcham	A	0
@@ -6127,7 +6130,6 @@ Grand Station Events Limited	Wolverhampton	A	0
 GRAND SULTAN ONE LTD	Port Talbot	A	0
 Grand Tours Travel Ltd T/A Grand Prix Grand Tours	London	A	0
 Grand Union Farm Ltd	Rickmansworth	A	0
-GRAND UNION PUB CO LTD	Towcester	A	0
 Grand View Container Trading (UK) Limited	Amersham	A	0,4
 GRAND WINE LTD	Southsea	A	0
 Grand-Attic Limited	London	A	0
@@ -6460,12 +6462,11 @@ GREEN COLLAR RESOURCES LTD	Birmingham	A	0
 Green Colo Ltd	Portchester, Fareham	A	0
 GREEN COMPARED LTD	Romford	A	0
 Green Corridor	London	A	0
-Green County Ltd	Ilford	A	0
 Green Cross Ltd	Shepherds Bush	A	0
 Green Custard Ltd	Cambridge	A	0
 Green Deal Assist LTD	Sheffield	A	0
 GREEN DEAL ENERGY ADVISOR LTD	Huddersfield	A	0
-Green Delta Consulting Ltd	Birmingham	A	0
+Green Delta Consulting Ltd	Burton-On-Trent	A	0
 Green Dental Practice	Bristol	A	0
 GREEN DESTINATIONS LTD	Birmingham	A	0
 GREEN DOME INTERNATIONAL LTD	Coventry	A	0
@@ -6503,7 +6504,7 @@ Green Grass Management Ltd	London	A	0
 GREEN HALL HOUSING LIMITED	Birmingham	A	0
 Green Harvest Capital Consulting Limited	Exeter	A	0
 GREEN HEALTH UTILITIES SERVICES LTD	London	A	0
-Green Hill Band Ltd	Kingsclere	A	0
+Green Hill Band Ltd	Heckfield	A	0
 Green Hollow Veterinary Surgery	Shrewsbury	A	0
 Green Home Plans Limited	Birmingham	A	0
 GREEN HYBRID GLOBAL LTD	Leicester	A	0
@@ -6563,7 +6564,6 @@ Green Steps Society	London	A	3
 GREEN STORE AIRDRIE LTD	Airdrie	A	0
 Green Store Scotland Ltd	Airdrie, Scotland	A	0
 Green Street Advisors (UK) Limited	London	A	0,4
-GREEN SURMA LIMITED, T/A Bangla Spice	Leicester	A	0
 Green Team Christmas Trees Limited	Inverurie	A	0,4
 Green Technologies Limited t/a AA Labels	Peterborough	A	0
 Green Translations Ltd	Bradford	A	0
@@ -6593,7 +6593,6 @@ Greenback Recycling Technologies	London	A	0
 Greenbank Holidays Ltd	Northwich	A	0
 Greenbank Surgery	Warrington	A	0
 Greenbanks Residential Care Home	Maidstone	A	0
-Greenbea Food Ltd	London	A	0
 Greenberg Traurig, LLP	London	A	0,4
 GREENBIRDS ELECTRICAL & MAINTENANCE LTD	London	A	0
 Greenbrook Communications Limited	London	A	0
@@ -6982,7 +6981,6 @@ Groundwork London	London	A	0
 Group 1 Automotive UK Limited	Maidstone	A	0
 Group 55	Chorley	A	0
 Group Consultations Ltd	Glasgow	A	0
-GROUP ENTERTAINER LTD T/A SUMMER HOUSE BAR & GRILL	Birmingham	A	0
 GROUP FOR THE ROOTLESS WATFORD (GROW) RC	Watford	A	0
 Group Rhodes Limited	Wakefield	A	0
 Group RMC Management UK Limited	London	A	0,4
@@ -7070,6 +7068,7 @@ GRUB24UK LIMITED	London	A	0
 Gruber Logistics (UK) Limited	London	A	0
 GRUBS UP LIMITED	Taunton	A	0
 GRUBUSTERS LTD t/a Grubusters	Dundee	A	0
+Gruff Limited	London	A	0
 Grunberg and Co Ltd. Ta Grunberg and Co	London	A	0
 Grundfos Pumps Limited	Bedfordshire	A	0,4
 Grundon Waste Management	Benson, Wallingford	A	0
@@ -7250,6 +7249,7 @@ Guasco and Associates Ltd	Cheltenham	A	0
 gubb inns ltd	Yattendon	A	0
 GUCINARI BASE LIMITED	London	A	0
 Gud Ideas Marketing Ltd	Bedford	A	0
+Guden Solicitors	London	A	0
 Gudge Heath Lane Surgery	Fareham	A	0
 Guelder Eleven Limited	Warrington	A	0
 Guenther Bakeries UK Limited	Heywood	A	0,4
@@ -7522,7 +7522,6 @@ Gustavia Ltd	London	A	0
 GUSTO GEN LTD	Cwmbran	A	0
 Gusto Giusto Ltd	Whitstable	A	0
 GUSTO MILANO LIMITED	Cambridge	A	0
-Gusto Restaurants Limited T/A Gusto Italian	Knutsford	A	0
 GUSTO SINGH LTD	Kilmarnock	A	0
 GUSTOS PIZZA LIMITED	Liverpool	A	0
 Guthrie Castle Ltd	By Forfar	A	0
@@ -7580,6 +7579,7 @@ GXP Engaged Auditing Services Ltd	Kent	A	0
 GXPRESS SOLUTIONS LTD	Harmondsworth	A	0
 Gylden Pharma	Abingdon	A	0
 GYM ARMOR LTD	Bolton	A	0
+GYM4LESS HOUNSLOW LTD	Hounslow	A	0
 GYMNASIUM	London	A	0
 Gympass UK Limited	London	A	0,4
 Gymshark Ltd	Solihull	A	0,4,6
@@ -7689,7 +7689,6 @@ Harvest Property Group Ltd	London	A	0
 Harvester Grocery Ltd	Port Talbot	A	0
 Harvey Law Group (UK) Limited	Wimbledon	A	0
 Hasan Halal Meat & Groceries Ltd	London	A	0
-HATCH & ROCKET LTD T/A TRIBEZ STEAK & GRILL	Rochdale	A	0
 HATS Group Limited	London	A	0
 Hatton Group Holdings Limited	Cheltenham,	A	0
 Hatz Great Britain Limited	Hinckley	A	0
@@ -7796,7 +7795,6 @@ Hillview School for Girls	Tonbridge	A	0
 Hilti (Gt. Britain) Limited	Manchester	A	0,4,7
 Hilton Garden Inn Abingdon	Abingdon	A	0
 Hilton Grand Vacations (Europe) Limited	Lancaster	A	0,4
-HIMALAYAN G4 LIMITED t/a The Everest	Edinburgh	A	0
 Himalayan Garden Limited	Hindhead	A	0
 HIMALAYAN GURKHA LTD	Leicester	A	0
 HIMALAYAN NEPALESE CHULO LTD T/A EVEREST GURKHA	York	A	0
@@ -8167,7 +8165,6 @@ Isbah Graphics Ltd	Luton	A	0
 ISDC GLOBAL SERVICES LTD	Highwycombe	A	0
 ISEARCH GLOBAL LIMITED	South Croydon	A	0
 ISHA GROUP UK PVT LTD T/a The Souvlaki	London	A	0
-Ishaaq and Tahseen Ltd T/A German Doner Kebab	London	A	0
 ISIO GROUP LIMITED	London	A	0
 ISLAMIC SOCIETY OF GLOUCESTER	Gloucester	A	1
 Islamiyah Girls' High School	Blackburn	A	0
@@ -8199,6 +8196,7 @@ IVI Motorway Services Limited T/A German Doner Kebab	Boxworth	A	0
 Ivory Group Real Estate LTD	London	A	0
 IW Group Services (UK) Limited	London	A	0,4
 J & N Gold Traders Ltd	Dewsbury	A	0
+J G Clifford Dispensing Chemist	Huntingdon	A	0
 J G Orr Limited	Cupar	A	0
 J G Pears (Newark) Ltd	Newark	A	0
 J G Wang & Co ltd	Sudbury	A	0
@@ -8212,7 +8210,8 @@ J R Graham Agricultural Electrical	Knaresborough	A	0
 J S Gedge Ltd	St Leonards-on-Sea	A	0
 J S Gill Limited	Gloucestershire	A	0
 J&B HONOR GROUP LTD	Uxbridge	A	0
-J&E Group Ltd	Stirlingshire	A	0
+J&E Group Ltd	Glasgow	A	0
+J&H GLOBAL UK LTD	Manchester	A	0
 J&I GROUP LTD	London	A	0
 J&K Global Food Ltd	Romford	A	0
 J&L Gibbons LLP	London	A	0
@@ -8250,11 +8249,11 @@ Jan's Global Limited T/A DZRT	London	A	0
 JandP Group	Deeside	A	0
 Jane's Group UK Limited	Croydon	A	0,4
 January Group Ltd	London	A	0,3
-Japan Centre Group Ltd	Park Royal	A	0
 Japan Exchange Group, Inc.	London	A	4
 Japan Glasgow Motors Ltd	Wishaw	A	0
 JAPAN GREEN MEDICAL CENTRE LTD	London	A	0
 JAS GLOBAL SOLUTIONS LIMITED	Cheltenham	A	0
+JASON GILLETT GROUNDWORKS LIMITED	Oxford	A	0
 Jaspa Tea Group Limited	London	A	0
 JAT GLASS LTD	London	A	0
 JATTAN FOOD LTD T/A GURU INDIAN CUISINE	Newry	A	0
@@ -8301,6 +8300,7 @@ Jilani Halal Meat & Groceries Ltd	Clayhall	A	0
 Jim's Garage (Shetland) Ltd	Lerwick	A	0
 Jimmy Ground Works LTD	Bradford	A	0
 Jimy Brothers Group UK Ltd	Birmingham	A	0
+Jirehs Grace LTD	Bournemouth	A	0
 JJS Glad Ltd t/as Sienna Indian Cuisine	Datchet	A	0
 JK GROUP (UK) LIMITED	Coulsdon	A	0
 JK Peri Peri Limited T/A JK Peri Peri Grill	Kettering	A	0
@@ -8483,10 +8483,12 @@ Ki Group Services Limited	London	A	0
 KIAVI LIMITED T/A GUILDHALL PHARMACY & MCARDLE PHARMACY	Folkestone	A	0
 Kick ICT Group Limited	Bellshill	A	0
 Kier Group plc	Salford	A	0,4
+Kilnbridge Group Limited	London	A	0
 Kinder Genius Limited	Manchester	A	0
 Kinder World Day Nursery Group Limited	Manchester	A	0
 King George Road Surgery	Chatham	A	0
 King's Group Academies	Portsmouth	A	0
+KINGDOM DENTAL GLENROTHES LTD	Glenrothes	A	0
 Kingdom Elite Group Ltd T/A Kingdom Elite Group	London	A	0
 KINGDOM SECURITY SERVICES GROUP LIMITED	Harlesden	A	0
 Kings Dock Sports Group Limited	London	A	0,11
@@ -8532,7 +8534,6 @@ KOH GURKHA	Blandford Forum	A	0
 KOME GROUP LIMITED	London	A	0
 Komgree Group Limited	York	A	0
 KOMI GROUP	Manchester	A	0
-Konero Group Limited	Leeds	A	0
 KONEXUS RESOURCES GROUP LIMITED	London	A	0
 Konrad Group U.K. Limited	London	A	0
 Kool Group Ltd	London	A	0
@@ -8826,12 +8827,11 @@ London Mayfair Group Ltd	London	A	0
 LONDON MOBILE GADGET LTD	London	A	0
 LONDON PROPERTY GURU LIMITED	London	A	0
 LONDON RED BUS SOUVENIRS & GIFTS LIMITED	London	A	0
-LONDON ROAD MEAT & GROCERIES LIMITED, T/A Bedford Halal Meat & Groceries	Bedford	A	0
 London School of Commerce (A Division of St.Piran's School (GB) Limited	London	A	0,4
 London Security Guards Ltd	London	A	0
 London Social Group Ltd	London	A	0,3
 London Stock Exchange Group plc	London	A	0,4,5
-London Training Group Limited	Hounslow	A	0
+LONDON TRAINING GROUP LIMITED	Hounslow	A	0
 London Venue Group	London	A	0
 London Victoria Groups Ltd	London	A	0
 London VIP Group Limited	London	A	0
@@ -8892,7 +8892,7 @@ Luminous Garage Limited	Bolton	A	0
 Luna Group Holdings Ltd	London	A	0
 Lutheran Church in Great Britain Limited	London	A	9,10
 Lutheran Council of Great Britain	London	A	9
-Luvata Welwyn Garden Limited	Hertfordshire	A	0
+Luvata Welwyn Garden Limited	Hertfordshire	A	0,4
 Luxe Lawns Limited t/a Greenthumb	Woodford	A	0
 Luxfer Gas Cylinders Limited	Nottingham	A	0
 Luxion Group Limited	Eastleigh	A	0
@@ -8970,6 +8970,7 @@ MAHALAXMI TRADING LIMITED T/A THE GURKHA PALACE	Oxford	A	0
 MAHAVIR GROUP LTD	Durham	A	0
 Maher's Tawa, Grill and Karahi t/a Mahers Curry Limited	Derby	A	0
 Mainmark Ground Engineering (UK)	Milton Keynes	A	0
+Majestic Grounds Maintenance Ltd	Royston	A	0
 Major Chahal, Govinder Chahal, Pulvinder Chahal, Shuvneet Chahal T/A Stradbroke Post Office and Convenience Store & Premier	Sheffield	A	0
 MAK GLOBAL CONSULTANTS LTD	Ashton-Under-Lyne	A	0
 MAK-SYSTEM GROUP LIMITED	London	A	0,4
@@ -9091,7 +9092,6 @@ Mayru Gems Ltd.	London	A	0
 MAZEE GROUP LTD	Perth	A	0
 Mazik Global Limited	London	A	0
 Mazon Global Limited	Sunderland	A	0
-MAZZA CURRY & GRILL LIMITED	Crawley	A	0
 MBM Groundworks Limited	Hayes	A	0
 MC General Services (UK) Limited	London	A	0,4
 MC GOURMET LTD T/A THE GOURMET	North Lincolnshire	A	0
@@ -9159,6 +9159,7 @@ Merge Games Ltd	Macclesfield	A	0
 Merging Rivers Grange Ltd.	Kingston Upon Thames	A	0
 MERIDIAN GRAND LIMITED	London	A	0
 Meridian Investment Group Limited t/a Invicta Hotel	Plymouth	A	0
+Meridianis Global Ltd	Rochdale	A	0
 Merit Group Plc	London	A	0,4
 Merlin Entertainments Group Limited	London	A	0,4
 Merriman Grange Care Home	Worthing	A	0
@@ -9449,7 +9450,6 @@ MVK GROUP HOLDINGS LTD	London	A	0
 MVM ADVISORY GROUP LTD	London	A	0
 MWA Global Ltd	Southall	A	0
 MWC Group UK	Newark	A	0
-My Care (Grampian) Limited	Aberdeen	A	0
 My E-Pharmacare Limited trading as Dixons Green Pharmacy	Dudley	A	0
 My Father's House Assemblies Of God Church	Telford	A	1,9,10
 My Gelato Ltd	Audley	A	0
@@ -9605,7 +9605,6 @@ Next Gate Tech Limited	London	A	0,4
 Next Gear International Limited	Doncaster	A	0
 NEXT GEN DIAGNOSTICS UK LTD	Cambridge	A	0,4
 NEXT GEN MEDIA LIMITED	Farnborough	A	0
-Next Generation Construction Ltd	Slough	B	0
 Next Generation ICT LTD (TA Fractional Teams)	London	A	0
 Next Geosolutions UKCS Limited	Norwich	A	0
 NextLevel Pro Ltd t/a Guard dog Digital	Ipswich	A	0
@@ -9676,6 +9675,7 @@ Norman Foster, Margaret Foster, Barbara Foster T/A Greenvale House	Castlewellan	
 Norman Galloway Homes CIC	Nottingham	A	0
 Norris Green Specsavers Hearcare Ltd	Norris Green	A	0
 North East Fuel Group Ltd	Hartlepoo, Englandl	A	0
+North Hants Golf Club Limited	Fleet	A	0
 North Hill Gardens Ltd	Glasgow	A	0
 North London Grammar School	London	A	0
 North London Structures & Groundworks Limited	Bishops Stortford	A	0
@@ -9944,7 +9944,6 @@ Pacific Green Technologies (UK) Limited	London	A	0
 PACK GROUP LTD	London	A	0
 Pact Global Ltd	London	A	0
 Pad Thai House Group Ltd	London	A	0
-Padda Group Ltd	Llanelli	A	0
 Padel Hub Group Ltd	Slough	A	0
 Pak Double Glazing LTD	Barking	A	0
 PAK MOTORS (GLASGOW) LTD	Glasgow	A	0
@@ -10023,6 +10022,7 @@ Passion Greens Ltd	Southall	A	0
 PastorFrigor GB Limited	White Roding	A	0
 Pastures Convenience Limited T/A Fairway News and Booze & Go Local	Waltham	A	0
 PATAWARY LTD t/a GPS Glasgow	Glasgow,	A	0
+Patel's General Store Ltd T/as Grange Store	Gillingham	A	0
 PATELS GROUP LTD T/A THE SWAN HOTEL	Hythe	A	0
 Path for Global Health	London	A	0
 Pathfields Medical Group	Plymouth	A	0
@@ -10112,6 +10112,7 @@ Philadelphia Church of God	Henley-In-Arden	A	1,10
 Phillips Media Group Limited	Southampton	A	0
 Pho n go RW Ltd	Birmingham	A	0
 Phoenix Court Group Limited	London	A	0
+Phoenix Global Media Network Limited	Harrow	A	0
 PHOENIX GLOBALTRANS SOLUTIONS LIMITED	Rickmansworth	A	0
 PHOENIX GOLD HOME CARE & SUPPORT LIMITED	Nuneaton, Warwickshire	A	0
 Phoenix Group Management Services Limited	Birmingham	A	0,4
@@ -10555,6 +10556,7 @@ Redeemed Christian Church of God - RCCG My Fathers House Salford	Salford	A	1,10
 REDEEMED CHRISTIAN CHURCH OF GOD CITY OF DAVID STEVENAGE	Stevenage	A	1,9,10
 Redeemed Christian Church of God Emmanuel Christian Centre	Belfast	A	1,10
 REDEEMED CHRISTIAN CHURCH OF GOD SALVATION THEATRE	Birmingham	A	1
+Redeemed Christian Church of God( RCCG) Grace Assembly	Sheffield	A	1,10
 REDEEMED CHRISTIAN CHURCH OF GOD, TRUE VINE CENTRE	Thornton Heath	A	1,10
 Redeemed Christian Church of God, Victory Assembly	Sheffield	A	0,1,10
 REDEEMED CHRISTIAN CHURCH OF GOD,COVENANT RESTORATION ASSEMBLY	Nottingham	A	1
@@ -10631,6 +10633,7 @@ RH International Group Ltd	London	A	0
 RH London Gallery Ltd	Banbury	A	0,4
 Rheanon Ltd Trading as Rushey Green Pharmacy	London	A	0
 Rhema Gospel Church	Croydon	A	1,9,10
+Rhombus Care Group Ltd	Manchester	B	0
 RHONE GROUP LLP	London	A	0,4
 RIAA Barker Gillette (UK) LLP	London	A	0
 Rich & Mi Golders Ltd	London	A	0
@@ -10675,6 +10678,7 @@ Rizwan Halal Meat and Grocery	Leicester	A	0
 Rizwanhussein Abdullah Gulamhussein	London	A	0
 RJ Godwin & Mrs FNA Godwin t/a Homecare Services	Waterfoot	A	0
 RJ Power Group Limited	Chorley	A	0
+RK Dunblane Ltd t/a Mr Singhs India Gate	Dunblane	A	0
 RKT GILL LIMITED	Gravesend	A	0
 RKV RETAIL LTD T/ A RAJ GOWRY EXPRESS	Biggin Hill	A	0
 RM Gardening Ltd	Hereford	A	0
@@ -10812,7 +10816,6 @@ S & G MINIMARKET LIMITED	London	A	0
 S & G Patel Limited	Bexleyheath	A	0
 S & S Globetrotter Limited	Royal Wootton Bassett	A	0
 S & S Green Grocers Limited T/A Holloway Meat and Grocery	Oxford	A	0
-S & S Group Ltd TA Pepes Piri Piri	Reading	A	0
 S &R General Stores Ltd	Penygraig	A	0
 S A GROUP SERVICES LTD	London	A	0
 S Dobb and G Hudson	Belper	A	0
@@ -10913,7 +10916,6 @@ Sandon Global Engraving Technology Ltd	Runcorn	A	0
 SANIA (GB) LTD	Glasgow, Scotland	A	0
 SANJAY RETAIL LIMITED T/A SKIRCOAT GREEN POST OFFICE	Halifax	A	0
 Sanko Gosei UK Ltd	Skelmersdale	A	0,4
-Sano Genetics Limited	London	A	6
 Santa Fe Group Limited	London	A	0,4
 Santa Lucia Glasgow Limited	Glasgow	A	0
 Santini Group LTD	London	A	0
@@ -11046,7 +11048,6 @@ Serco Ltd t/a Serco Group	Hook	A	0,4
 Serendib Global Foods Ltd	Witney	A	0
 Serene Health Care Group Ltd	Amesbury	A	0
 Serenity Care Group Ltd	London	A	0
-Serenity Education Group	Eltham	A	0
 Service Box Group Limited	Hove	A	0
 Service Works Global Limited	London	A	0
 Service Works Global Ltd	London	A	0
@@ -11331,7 +11332,7 @@ SOPA'S BEAUTY OF EAST GRINSTEAD LTD	East Grinstead	A	0
 Sopro Group Limited	Poole	A	0
 SORS GT UK LTD	Manchester	A	0
 Soteria Children's Services Group Limited	Darlington	A	0
-Source Group International Limited	Addlestone	A	0,4
+Source Group International Limited	London	A	0,4
 South & East Leeds General Practice Group Ltd	Leeds	A	0
 South Cliff Dental Group	Crawley	A	0
 South Gloucestershire and Stroud Academy Trust	Stroud	A	0
@@ -11380,6 +11381,7 @@ Sparrows Offshore International Group Ltd	Aberdeen	A	0,4
 Sparta Global Limited	London	A	0
 SPECIAL BEES GLOBAL LIMITED	Aberdeen	A	0
 SPECIALEYES (GLASGOW) LTD T/A SPECIAL EYES	Glasgow	A	0
+Specialist Guarding Services Ltd	Glasgow	A	0
 Specialist Risk Group Limited	London	A	0
 Spectron GCS UK Ltd	Coventry	A	0
 Spectrum Group Services Limited	Wokingham	A	0
@@ -11687,7 +11689,6 @@ Suttons Medical Group	Spalding	A	0
 Suzuki GB Plc	Milton Keynes	A	4,11
 SV Croydon Limited - T/A Grand Sapphire	Croydon	A	0
 SV London Ltd T/A Cards Galore	London	A	0
-SVA MADRAS KITCHEN GB LIMITED	London	A	0
 SVW Group Ltd t/a Kiyoto Sushi	Borehamwood	A	0
 SW Global Resourcing Ltd	Glasgow	A	0
 SWA Butchers & Grocers Limited	Croydon	A	0
@@ -11746,7 +11747,6 @@ T GEN Limited	Manchester	A	0
 T I A (GB) Limited	Telford	A	0
 T R Group (Scot) Limited	Ayr	A	0
 T&D Media Group Ltd	Surrey	A	0
-T&J Legacy Group Limited	Seaford	A	0
 T2 GLOBAL TRADE LIMITED	London	A	0
 TABULA RASA GALLERY LTD	London	A	0
 Tache Gallery Limited	London	A	0
@@ -12202,6 +12202,7 @@ The Guardians of the Standard of Wrought Plate in Birmingham	Birmingham	A	0
 The Guild of Oriental Rugs Limited	London	A	0
 The Guinness Partnership	London	A	0
 The Gulf Research Centre Cambridge Limited	Cambridge	A	0
+The Gurkha Centre	Hayes	A	0
 The Gurkha Naan Ltd	Purley	A	0
 The Gurkha Square Limited	Fleet	A	0
 THE GURKHA VENUE LTD T/A The Palace	Aldershot	A	0
@@ -12253,7 +12254,6 @@ The LADbible Group Limited	Manchester	A	0
 THE LALUNA GROUP LTD	Gateshead	A	0
 The Law Firm Group Ltd	Great Bookham	A	0
 THE LIFE GODDESS INVESTMENTS LTD	London	A	0
-The Life Goddess Store Street Limited	London	A	0
 The Liverpool Football Club and Athletic Grounds Limited	Liverpool	A	0,11
 The London African Gospel Choir	Lewisham	A	0,3
 THE LONDON CARE GROUP LTD	London	A	0
@@ -12395,6 +12395,7 @@ THE REDEEMED CHRISTIAN CHURCH OF GOD MANIFEST CHURCH	Salford	A	1,10
 The Redeemed Christian Church of God Open Heavens Fife	Kirkcaldy	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE CITY	London	A	1
 The Redeemed Christian Church of God Praise Embassy Basingstoke	Basingstoke	A	0
+THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE EMBASSY ETON WICK	Windsor	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE PALACE	Northampton	A	1
 The Redeemed Christian church of God REHOBOTH Christian centre Chorley	Chorley	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD RIVERS OF LOVE	London	A	1,10
@@ -12514,7 +12515,7 @@ Thieme GB Limited	Tunbridge Wells	A	0
 THILIPKANTH GANESHAMOORTHY T/A COSTCUTTER	Kent	A	0
 Think Digital Group Ltd	London	A	0,3
 Think Green Land ltd	Wickford	A	0
-THINKINVEST GLOBAL LTD	Brentwood	A	0
+THINKINVEST GLOBAL LTD	Blackpool	A	0
 Third Bridge Group Limited	London	A	0,4
 Third Generation Environmentalism Ltd	London	A	0,4
 Third Kind Games Limited	Leamington Spa	A	0
@@ -12623,10 +12624,11 @@ Toyota Tsusho System Europe GmbH	London	A	0
 TP ICAP GROUP SERVICES LIMITED	London	A	0,4
 TPG The Project Group Ltd	Lurgan	A	0
 TPH Global LTD	Twickenham	A	0
+TPS GLOBAL LOGISTICS LIMITED	Larkfield,	A	0
 TPZ Group Ltd.	Witney	A	0
 TR GRANTS LIMITED	Romford	A	0
 Trace Group Limited	London	A	0
-Track Record Global Ltd	London	A	0
+Track Record Global Ltd	Bicester	A	0
 Tracker Group Limited	London	A	0
 Trade Genic Limited	Basingstoke	A	0
 TRADE REPUBLIC BANK GMBH - LONDON BRANCH	London	A	0
@@ -12660,7 +12662,6 @@ Triad Group Plc	Milton Keynes	A	0
 TRIANGLE GLOBAL TRADING LTD	England	A	0
 Tribal Group Plc	Sheffield	A	0,4
 Tribe Group Digital Limited	London	A	0,4
-Tribez Ltd t/a Tribez Steak and Grill	Blackburn	A	0
 TRIC GLOBAL LIMITED	London	A	0
 Trigger Group Ltd	London	A	0
 TRIMS GYM LIMITED	Crook	A	0
@@ -12684,7 +12685,6 @@ Trust Group Holdings LTD	Leicester	A	0
 Trusted Games Ltd	Twickenham	A	0
 Truvai Global Ltd	Reading	A	0
 TS Enterprises Group Limited T/As The Real Pizza Company Wigston	Wigston	A	0
-TS FIVE STARS GROUP LTD	London	A	0
 TS Group (PVT) Ltd TA Esquires Coffee	Guildford	A	0
 TSA TRADING LIMITED T/A SHELL GLASTONBURY	Glastonbury	A	0
 Tsuki Global Limited	Sheffield	A	0
@@ -12794,6 +12794,7 @@ United Grand Lodge of England	London	A	0
 UNITED HEALTHCARE GROUP LTD	Leicester	A	0
 United Molasses Group Limited	Belfast	A	0
 United Pentecostal Church of Great Britain & Ireland	London	A	1,10
+United Rental Group	Chesterfield	A	0
 United Wholesale Grocers Limited	Glasgow	A	0
 UNIVERSAL CONSULTANCY GLOBAL LIMITED	Manchester	A	0
 UNIVERSAL GARMENTS INTERNATIONAL LIMITED	Glossop	A	0
@@ -13243,6 +13244,7 @@ Yamaha Music Europe GmbH (UK)	Milton Keynes	A	0,3,4
 Yamama Group Ltd	Liverpool	A	0
 YANABIYA GULF INTERNATIONAL UK LTD	London	P	2
 YAP Global ltd	London	A	0
+Yaya's Grill Ltd t/as Yaya's Restaurant	Manchester	A	0
 YCG - YOUR CONSULTANTS GURUS LIMITED	Basildon	A	0
 YCS Group Ltd	Hounslow	A	0
 YELLOW DOOR PRIVATE LTD T/A YELLOW DOOR GROUP	Leicester	A	0

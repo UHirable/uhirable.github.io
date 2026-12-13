@@ -37,7 +37,6 @@ AL ZAYT LIMITED	Stratford	A	0
 ALI ZAYAN LTD	Birmingham	A	0
 ALPER ZAN CONSULTANCY LIMITED	Banbury	A	0
 Alpha Zone Ltd	Manchester	A	0
-ANNE ZAMORA LIMITED	Barking	A	0
 Armaan Zohaan Limited	Peterborough	A	0
 ASLI ZAIQA LTD	Leicester, England	A	0,3
 ATTIS ZEUS LTD	Oxford	A	0
@@ -769,6 +768,7 @@ Zepbrook Ltd	London	A	0
 Zephir Ltd	Malvern	A	0
 ZEPHYR ACCOUNTING LIMITED	London	A	0
 Zephyr Digital Consultancy Limited	London	A	0
+ZEPHYR SOLUTIONS AND SERVICES LTD t/A ZEPHYR SOLUTIONS	England	A	0
 Zephyr Technology Consulting Limited	London	A	0
 Zepp Health UK Limited	Reading	A	0,4
 Zeppelin Systems UK Ltd	Annesley	A	0
@@ -833,6 +833,7 @@ Zetland Capital Partners LLP	London	A	0
 ZETLAND MEDICAL PRACTICE	Marske By The Sea	A	0
 Zetron Limited	Hull	A	0
 Zetta Connect LTD	London	A	0
+ZETTA ELITE U.K. LIMITED	Dundee	A	0
 ZEUGMA KITCHEN LTD	London	A	0,6
 Zeurope International Limited	London	A	0
 Zeus Cars Ltd	Bedford	A	0
@@ -940,7 +941,6 @@ Zindiya Moseley Ltd	Birmingham	A	0
 ZINE CONSULTANCY AND EDITORIAL SERVICES LTD	London	A	0
 Zing Dev Limited	London	A	0
 Zinga Financial Services Limited	Uxbridge	A	0
-ZINNIA CARE LIMITED	Hemel Hempstead	A	0
 Zinnov UK Private Limited	London	A	0,4
 Zinus EU Ltd	London	A	0
 Zio Health Limited	London	A	0
@@ -1019,7 +1019,6 @@ Zocalo Ltd	Headley	A	0
 Zodiac Maritime Limited	London	A	0
 ZODS LTD	Huddersfield	A	0
 Zoe Aflame Christian Church	Wallasey	A	9
-ZOE CHRISTIAN CENTRE	London	A	9
 Zoe Communications Limited	London	A	0
 Zoe domcare limited	Cambuslang	A	0
 Zoe Limited	London	A	0,4
@@ -1034,6 +1033,7 @@ ZOJA TECHNOLOGIES LIMITED	Pudsey	A	0
 ZOKRIT FOOD LTD T/a Eastern Pavilion Restaurant	Edinburgh	A	0
 ZOLA LTD	Kent	A	0
 ZOLL Medical UK Limited	Cheshire	A	0,4
+ZOLPO LTD T/A Tapuach Ltd	London	A	0
 Zomangel Limited	London	A	0
 Zomato Drinks Limited T/A Mooboo Bubble Tea	Luton	A	0
 Zona Creative Ltd. T/A SALT.TV	London	A	0
@@ -1129,7 +1129,7 @@ Zuba Technologies	London	A	0
 Zubair Qureshi t/a Z A Builders	Blackburn	A	0
 ZUBER ADAM PATEL T/A WELFORD CHIPPY (SOLE TRADER)	Leicester	A	0
 ZUBI MALIK LIMITED	Gloucester	A	0
-Zubway Ltd	Bolton	A	0
+Zubway Ltd	Oldham	A	0
 Zucchetti UK Limited	Keynsham	A	0
 ZUCI SYSTEMS UK LIMITED	London	A	0
 Zudek International Limited	London	A	0
@@ -1143,6 +1143,7 @@ Zuhlke Engineering Ltd	London	A	0
 Zuish Medical Services Ltd	Chigwell	A	0
 Zuken Group Limited	Bristol	A	0,4
 ZUKER PROPERTY LTD	London	A	0
+Zula Burger Limited	London	A	0
 Zulfiquar Ali Murtaza t/a Capital Wholesalers	Edinburgh	A	0
 Zulu Group Ltd	Borehamwood	A	0
 ZULUS DUNDEE LTD	Dundee	A	0
@@ -1150,6 +1151,8 @@ Zuma Array Limited	London	A	0
 Zuma Labs Limited	London	A	0
 ZUMAR HALAL MEAT LTD	Woking	A	0
 ZUMI MARKET LIMITED	Liverpool	A	0
+ZUMIN LIMITED t/a THE STRAND HOTEL	Eastbourne	A	0
+Zumo Financial Services Limited	Edinburgh	A	0
 ZUMURUDA INVESTMENTS LTD	London	P	2
 ZUMZ Auto Limited	Glasgow	A	0
 Zung Leon UK Company Limited	London	A	0

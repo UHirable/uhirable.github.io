@@ -12,7 +12,6 @@
 21D Bioengineering Ltd	Warrington	A	0
 21D Clinical Limited	Warrington	A	0
 24-7 Prayer	Woking	A	1
-24/7 MY MART LIMITED	Wolverhampton	A	0
 247 CARS (WILLENHALL) LIMITED	Willenhall	A	0
 2H Offshore Engineering Ltd	Woking	A	0,4
 2TECK LIMITED	Waterlooville	A	0
@@ -31,7 +30,6 @@
 3S Knowledge Limited	Warwick	A	0
 4 Stars Private Limited	Westcliff-on-Sea	A	0
 43 Harbour News Ltd t/a Harbour News	Whitstable	A	0
-45 Gleneagles Close , South Oxhey	Watford	A	0
 4g Joinery Ltd	Wetherby	A	0
 5 CARE SERVICES LIMITED	Walsall	A	0
 5 Rivers Transport Ltd	Willenhall	A	0
@@ -146,6 +144,7 @@ ACCELERO LOGISTICS LTD	Wolverhampton	A	0
 Accelya Global Limited	Windsor	A	0
 Access Dignity Care Limited	Walton on the Naze	A	0
 Access Support 24 Limited	Weston-Super-Mare, Somerset	A	0
+Accolade Measurement Ltd	Welwyn Garden City	A	0
 Accord Multi Academy Trust	Wakefield	A	0
 ACCOUNTANCY & TAX SOLUTIONS (SW) LIMITED	Wimbledon	A	0
 Accounting & Business Serv Ltd	Woking	A	0
@@ -158,6 +157,7 @@ Acer UK Limited	West Drayton	A	0,4
 Acerinox (U.K.) LIMITED	West Midlands	A	0,4
 ACEVENTURES GROUP LTD	Willenhall	A	0
 Aciana Limited	Worcester	A	0
+Ackworth Services Station Ltd	Wakefield	A	0
 ACME CREDIT CONSULTANTS LIMITED	West Drayton	A	0
 Acme Pharma Limited	Welwyn Garden City	A	0
 ACMI UK LTD	Worcester	A	0
@@ -188,7 +188,7 @@ ADH Prime Foods Limited	Worthing	A	0
 Adigo Limited	Whitburn	A	0
 Adjust Software Limited	Watford	A	0,4
 Adler Pelzer Washington Limited	Washington	A	7,8
-ADM Healthcare Limited	Wednesbury	A	0
+Admin By Request EMEA Ltd	Woking	A	0
 ADMONGREL LTD	Weybridge, Surrey	A	0
 Adnan Barbers (Sole Trader)	West Midlands	A	0
 ADORN SPA LIMITED	Wembley	A	0
@@ -214,6 +214,7 @@ Aesthetica Dental Clinique	Warlingham	A	0
 AESTHEZIA LIMITED	Whiteley	A	0
 Aevitus Care Services Limited	Warminster	A	0
 Afdhal Hussain Sanitary Contracting UK LTD	Wembley	A	0
+Affinity Associates (Flemmings) Limited T/A Flemmings Chartered Accountants	Wembley	A	0
 Affinity Homecare Group Limited	Wilmslow	A	0
 AFOAKWA MARKET LTD	Walsall	A	0
 Africa Express Line Limited	West Malling	A	0
@@ -262,7 +263,6 @@ AJ & BD SERVICES LIMITED	Wednesbury	A	0
 AJ'S CONVENIENCE STORE LTD	Wigan	A	0
 AJA SERVICE STATION LTD T/A TEXACO	Worcestershire	A	0
 AJK GARMENTS LTD	Walsall	A	0
-AK Pharma Ltd	Willand	A	0
 AK Windows & Doors Ltd	Wolverhampton	A	0
 AK23 Ltd	Weybridge	A	0
 AKAL NEWS MIDLANDS LTD	Willenhall,	A	0
@@ -408,7 +408,6 @@ Andrews Sykes Hire	Wednesbury	A	0
 Anele OT Ltd	Warwick	A	0
 ANGAD PRIVATE LTD	West Sussex	A	0
 Angel Care Homes Limited	Wolverhampton	A	0
-ANGEL CARE NORTH LIMITED	Whickham	A	0
 Angel Cars (Woking) Ltd	Woking	A	0
 Anglia Community Eye Service Ltd	Wisbech	A	0
 Anglo Flooring Ltd	Wakefield	A	0
@@ -423,7 +422,6 @@ Ann Summers Ltd	Whyteleafe	A	0
 Anna's Aesthetics & Beauty Limited	Watford	A	0
 Annas Bar and Kitchen Limited	Whitehaven	A	0
 Anra Deals ltd	Windsor	A	0
-ANS Properties Constructions Limited	Watford	A	0
 Ansaldo Energia Switzerland Ltd	Wolverhampton	A	0,4
 ANSELL ELECTRICAL PRODUCTS LIMITED	Warrington	A	0,4
 Anthony Toby Homes Trust	Wokingham	A	0
@@ -649,12 +647,10 @@ BACKUP DATA LIMITED	Woolpit	A	0
 Badgers Lodge Limited	West Molesey	A	0
 Baghyarani Gnaniar T/A Wishaw Dental Clinic	Wishaw	A	0
 Bagi 39 Ltd	Wells	A	0
-BAHOO LIMITED	Wigan	A	0
 Bainland Country Park Ltd	Woodhall Spa	A	0
 Bairds Malt Limited	Witham	A	4
 Bajaj Polo UK Ltd	Winkfield	A	11
 BAJS Limited T/A Domino's Pizza	West Malling	A	0
-BAKER BOYS LIMITED	West Bromwich	A	0
 Baker Hicks Limited	Warwickshire	A	0,4
 Bal's Fish Bar Limited	Wolverhampton	A	0
 BALACHANDRAN THAMBIRASA	Warrington	A	0
@@ -672,6 +668,7 @@ Banwait Group Holdings Ltd	Wakefield	A	0
 BAPA LTD	West Berkshire	A	0
 BAR LANE RETAIL LTD	Wolverhampton	A	0
 Barbuss (UK) Limited	Warwick	A	0
+BARFIA ONLINE LTD	Wolverhampton	A	0
 BARGAIN BEERS	Wallasey	A	0
 Barhale Limited	Walsall	A	0
 Barham Global Limited	Watford	A	0
@@ -723,7 +720,6 @@ Beeches Homecare Kent LTD	Whitstable	A	0
 Bekash Restaurant	Wickford	A	0
 Beko plc	Watford	A	0,4
 Belfar Ltd	Wakefield	A	0
-BELIEVE & SONS LTD	Wolverhampton	A	0
 BELL SONS & CO (DRUGGISTS) LTD	Widnes	A	0
 BELLCARE DOMICILIARY CARE SERVICES LTD	Workington	A	0
 Bellegrove Dental Surgery Limited	Welling	A	0
@@ -743,8 +739,6 @@ Berkeley Pharma Limited	Whitstable	A	0
 Berlin Brands Group UK Ltd	Witney	A	0,4
 BERRYMOOR STORES LTD	Wellingborough	A	0
 Besmoke Limited	West Sussex	A	0
-Bespoke Hotels (ISIS) 2 Limited	Warrington	A	0
-BESPOKE LOG CABIN COMPANY LTD	Witnesham	A	0
 BEST CASK LTD	Wexham, Slough	A	0
 Best Choice Catering Ltd	West Bromwich	A	0
 BEST ONE	Wimbledon	A	0
@@ -792,7 +786,6 @@ Bilbrook Medical Centre	Wolverhampton	A	0
 Bill House Properties Limited	West Bromwich	A	0
 BILLINGE DISCOUNT LTD	Wigan	A	0
 BILLINGE NEWSAGENT LTD	Wigan	A	0
-BILSTON BALTI (WM) LTD (Trading as Bilston Balti)	Wolverhampton	A	0
 Bilston Drinks Stop	Wolverhampton	A	0
 BING BING FOODS LIMITED	Winchester	A	0
 BINOY INDIAN LTD	Windsor	A	0
@@ -823,7 +816,6 @@ BLACKSTONE SHIPPING UK LIMITED	Watford	A	0
 Blackstown Holdings Limited	Walton-On-Thames	A	0
 Bladon Technologies Ltd	Warwick	A	0
 BLENGOLD LIMITED T/a Temple Indian Fusion	Woodford	A	0
-Bloomsbury Glass Ltd	West Bromwich	A	0
 BLOOMSBURY REALTY MANAGEMENT LTD	Wembley	A	0
 Blu-Sky Care Limited	Wolverhampton	A	0
 Blue & Co ltd	Worcester	A	0
@@ -836,7 +828,6 @@ BLUE CROSS GROUP LTD	Wembley	A	0
 Blue Eyes UK Enterprises Limited	Wembley	A	0
 Blue house Pharmacy	Washington	A	0
 Blue Ice Machines LTD	Waltham Abbey	A	0
-Blue Marble Research Limited	Wells	A	0
 Blue Prism Limited	Warrington	A	0
 Blue Skies Healthcare	Walsall	A	0
 Blue Sky Dental Limited	West Lothian	A	0
@@ -880,6 +871,7 @@ Bosworth Care Home	Weymouth	A	0
 Botley Hill Hospitality LTD	Warlingham	A	0
 Bott and Co Solicitors Ltd	Wilmslow	A	0
 BOTTLE & BREW LIMITED T/A WV10 LOCAL	Wolverhampton	A	0
+Boulevard Construction Limited	Woodford Green	A	0
 Bournemouth 5 Domiciliary Specsavers Limited	Worthing	A	0
 Bowden Chemicals Limited	Worthing	A	0
 Bower & Bailey LLP	Witney	A	0
@@ -914,13 +906,13 @@ Brick Digital	Watford	A	0
 Bridgepoint Alliance Ltd	Wembley Park	A	0
 Bridgestone Europe NV/SA, UK Branch	Warwick	A	0,4
 Bright Consulting Partners Ltd	Warrington	A	0
+Brighter Futures Homes Limited / Monica House	Whetstone	A	0
 BRIGHTON IMPLANT CLINIC LIMITED (WORTHING)	Worthing	A	0
 Brighton Indian Ltd T/A Le Spice	Worthing	A	0
 BRIGHTON ROAD MOTORS LIMITED	Worthing	A	0
 Brightwater Care and Support Ltd	Wellingborough	A	0
 BRIGHTWAY SOLUTIONS LTD	Wembley	A	0
 Brightwell physiotherapy	Wallingford	A	0
-Brilliant Contracts Birmingham Ltd	Wolverhampton	A	0
 brilliant motors limited	Welling	A	0
 Brink Riley Properties	Witham	A	0
 Briss Technologies LIMITED	West Molesey	A	0
@@ -1103,7 +1095,6 @@ CASPIAN WALSALL LIMITED T/A CASPIAN PIZZA	Walsall	A	0
 Cassiobury Court	Watford	A	0
 Cassiobury Dental practice	Watford	A	0
 Cast Iron Games Limited	Wakefield	A	0
-castle central limited	Wes Bromwich	A	0
 Castle Craig Hospital	West Linton	A	0
 CASTLE FOOD DISTRIBUTION LTD	Witham	A	0
 Castlecroft Road Limited	Wolverhampton	A	0
@@ -1129,7 +1120,6 @@ CENTRAL AUTOPARTS	Wolverhampton	A	0
 Central Dental Care	Wembley	A	0
 Central Surrey Health Limited	Woking	A	0
 Central Trust Limited	Watford	A	0
-CENTRAL UK GROUP LIMITED	Wales	A	0
 CENTRE FOR ALTERNATIVE DISPUTE RESOLUTION EXPERTS (CADRE) LIMITED	Waterbeach	A	0
 Centre for Energy Equality	Warrington	A	0
 Centre for Good Relations Community Interest Company	Warrington	A	0
@@ -1236,6 +1226,7 @@ CL CAPITAL (UK) LIMITED	Wolverhampton	A	0
 CL Corporation Limited	Worcester Park	A	0
 CLACTON DENTAL CARE LTD (t/a Together Dental)	Watford	A	0
 Clan Contracting Ltd	Widnes	A	0
+Clandon Park Nursery Ltd	West Clandon	A	0
 Clanfield Stores Limited	Waterlooville	A	0
 CLARAS COCINA LTD	Wellingborough	A	0
 Claria Ltd	Warwick	A	0
@@ -1337,6 +1328,7 @@ CONFIDENT HOME CARE LIMITED	Worksop	A	0
 CONGREGATION OF THE SISTERS OF THE IMMACULATE HEART OF MARY, MOTHER OF CHRIST	Walsall	A	1,10
 Connaught House Veterinary Group Ltd	Wolverhampton	A	0
 Connect Into Care Limited	Willerby	A	0
+Connectec Limited	Wrexham	A	0
 Connectia Education Ltd	Woking	A	0
 Connector Subsea Solutions (UK) Ltd	Wednesbury	A	0
 Consillion (UK) Limited	Wokingham	A	0
@@ -1369,7 +1361,6 @@ Cornwall Express Pvt Ltd	Walmer	A	0
 Corona Energy Limited	Watford	A	0
 CORPORATE FINANCIAL MANAGEMENT SYSTEMS LIMITED	Watford	A	0
 Corporater UK Ltd	Warren Park	A	0
-COS Subs Limited T/A Subway	Wolverhampton	A	0
 COS Subs Ltd T/A Subway	Wolverhampton	A	0
 Cosmic Healthcare Ltd	Watford	A	0
 Cost Cutter Worcester Park	Worcester park	A	0
@@ -1440,7 +1431,6 @@ Crowthorne Care Surrey LTD	Woking	A	0
 Croydon Granite Ltd	Warlingham	A	0
 CRUCIAL REMOVALS LTD	Wednesbury	A	0
 Crunch Communications Limited	Wimbledon	A	0
-Crunch Communications Ltd	Wimbledon	A	0
 CRW (UK) Ltd	Wembley	A	0
 CRYSTAL HOUSE PLATINUM LIMITED	Wilmslow	A	0
 Crystal Pharmacy	Wembley	A	0
@@ -1520,6 +1510,7 @@ Daryoush Ghamari Sair T/A Market Street Dental Practice	Watford	A	0
 Dascare Home Ltd	Wolverhampton	A	0
 Dassault Systemes UK Ltd	Warwick	A	0,4
 Data Interconnect Ltd	Watchfield	A	0
+Datalink Technology Limited	Wirral	A	0
 DataMC UK Ltd	Wakefield	A	0
 Datel Computing Limited	Warrington	A	0
 Datum site Engineering services LTD	Widnes	A	0
@@ -1532,7 +1523,6 @@ Davjunnel Solicitors Ltd	Watford	A	0
 DBC Contracting Limited	Watford	A	0
 DC North West Ltd	Warrington	A	0
 DCA Design International	Warwick	A	0
-DCR Systems Limited	Waterlooville	A	0
 DDC London Ltd	Wembley	A	0
 DDC Outsourcing Solutions Limited	Worksop	A	0
 De Jure Chambers	Waterbeach	A	0
@@ -1586,7 +1576,6 @@ Design and Management Consultants Ltd	Warrington	A	0
 DESIGN ARC UK LIMITED	Watford	A	0,4
 Design Engine Architects Ltd	Winchester	A	0
 Desserlo Foods Limited	West Bromwich	A	0
-DESSERT SHOP HOLDINGS LTD	Wolverhampton	A	0
 Desserts.Wrexham Ltd T/A Kaspa's Desserts	Wrexham	A	0
 Deutsche Telekom (UK) Limited	Welwyn Garden City	A	0,4
 Dev Medical Limited	Welwyn Garden City	A	0
@@ -1667,6 +1656,7 @@ DMR Services Ltd	Walsall	A	0
 DMS Foods Limited	Watford	A	0
 DNA 3 RETAIL LTD T/A PREMIER	Wirral	A	0
 DND PVT LTD	Wembley,	A	0
+Docky Tech Limited	Warwick	A	0
 DOCUZ LTD	Wembley	A	0
 Dolce & Gabbana UK Limited	Worthing	A	0,4
 DOLPHIN CIVIL ENGINEERING LTD	Welwyn Garden City	A	0
@@ -1680,7 +1670,6 @@ Domo Tactical Communications (DTC) Limited	Whiteley	A	0,4
 Donald Reid Limited	Wokingham	A	0
 Donald S McGregor and Partners Ltd	Wick	A	0
 DORCHESTER ROAD DENTAL LIMITED	Weybridge	A	0
-DORRI LTD	Wembley	A	0
 DORSET ENTERPRISE LTD T/A OLD HARBOUR FISH AND CHIPS	Weymouth	A	0
 DOSA HUT LTD T/A DOSA HUT RESTAURANT	Wolverhampton	A	0
 Doshaheen Solutions UK Limited	Watford	A	0
@@ -1689,6 +1678,7 @@ Dotted Eyes Solutions t/a Field Dynamics Ltd	Worcester	A	0
 Double R Racing Ltd	Woking	A	0,11
 DOUX CHATON LIMITED	Widnes	A	0
 Dovedale Dental Practice	Wolverhampton	A	0
+DP Cleantech UK Limited	Wolverhampton	A	0
 Dr AMBEDKAR MEMORIAL COMMITTEE OF GREAT BRITIAN	Wolverhampton	A	1,10
 Dr B D McNeil & Partners	Whitland	A	0
 DR LOUISE MAY LIMITED T/A Kare Plus Wirral	Wirral	A	0
@@ -1717,9 +1707,11 @@ Dry Clean Express LTD	West Midlands	A	0
 DSG CONSTRUCTION LIMITED	Wolverhampton	A	0
 DSL Systems Ltd	West Bridgford	A	0
 DSM Dairy Products Limited	Whitecross	A	0
+DSSB Merry Hill Ltd T/A Guardian Jewellery	West Midlands	A	0
 DSUK LTD	Walthamstow	A	0
 DT&G LTD	Wirral	A	0
 Dua & Co Ltd	Watford	A	0
+DUA LOFTS LTD	Walthamstow	A	0
 Dubai Cars Limited	Windsor	A	0
 Dudley Road Dental Practice	Wolverhampton	A	0
 Dudley Taylor Pharmacies Ltd	Warwick	A	0
@@ -1727,6 +1719,7 @@ Duke Beds Ltd	Wakefield	A	0
 Dunamis Healthcare Limited	Wellingborough	A	0
 Duncan Print Group Ltd	Welwyn Garden City	A	0
 Dunton Environmental Limited	Walsall	A	0
+Durban Super Transport Limited	Whotton	A	0
 Durbar Hospitality Limited T/A Gurkha Royale Restaurant & Bar	Windsor	A	0
 Durr Ltd	Warwick	A	0,4
 Dust Design Ltd	Winchester	A	0
@@ -1881,7 +1874,7 @@ Enough Energy Ltd	Witney	A	0
 Enra Specialist Finance Ltd	Watford	A	0
 ENS Care and Support Limited	Westcliff on Sea	A	0
 ENS Innovation Centre Limited	Wrexham	A	0
-ENSOAURA LTD T/A FUSION CLAN	Warwick	A	0
+ENSOAURA LTD T/A FUSION CLAN	Warwick	B	0
 Enterprise Logistics & Courier Services Ltd	Waltham Cross	A	0
 Entertainment Partners UK Limited	Wokingham	A	0
 Envac UK Ldt	Warwick	A	0
@@ -1906,7 +1899,6 @@ Equinox Automation & controls Ltd.	Wellingborough	A	0
 Equippers Church	Weybridge	A	1,9
 ERA Home Security Ltd	Wolverhampton	A	0
 ERA Trading UK Ltd	West Malling	A	0
-Erdington Medical Ltd	Watford	A	0
 Ergofy Limited	Winchester	A	0
 Eric Moore Partnership Medical Practice	Warrington	A	0
 Erika Auto Commercial Ltd	Wolverhampton	A	0
@@ -2083,6 +2075,7 @@ Fisher Financial Advisors Ltd	Wallington	A	0
 Fishpools Ltd	Waltham Cross	A	0
 FitFactory Innovations Ltd	Warrington	A	0
 Fitness Business Profits	Worthing	A	0
+FitPharm Limited t/a Chobham Pharmacy	Woking	A	0
 FITZROY LODGE	Worthing	A	0
 Five Rivers Catering Division Limited	Walsall	A	0
 FIVE STAR ENTERPRISE LIMITED t/a Meriden Post Office	Watford	A	0
@@ -2137,6 +2130,7 @@ Formula Sound Limited	Wembley Middlesex	A	0
 FORT INVESTMENTS LONDON LTD	Waltham Cross	A	0
 Fortel Services Ltd	Walsall	A	0
 Fortis Hosting Limited	Watford	A	0
+Fortitude Equip Gym Installations and Servicing Ltd	Worsley	A	0
 Fortune Stores	Wigan	A	0
 Forum Contracts Ltd	Wickford	A	0
 Forum Energy Technologies (UK) Limited	Westhill	A	0
@@ -2225,6 +2219,7 @@ GALLO'S PIRI PIRI & GRILL LTD	Winchester	A	0
 GANAPATHYCC LTD	Wembley	A	0
 Ganesh Rathakrishnan	Whitstable	A	0
 Garcha Haulage Ltd	Walsall	A	0
+Garden360 Landscaping Ltd	Wilmslow	A	0
 Gardshol Enterprises Limited T/A The Savanna	Wimbledon	A	0
 Gareth Ward Chiropractic Limited	Wokingham	A	0
 Garvald West Linton	West Linton	A	0
@@ -2679,6 +2674,7 @@ Horizon Senior Care Limited	Wolverhampton	A	0
 Horizon Transitional Care Limited	Wolverhampton	A	0
 HOSPICE AT HOME WEST CUMBRIA	Workington	A	9
 Hospitaly Kin Limited	Walsall	A	0
+Hotic Shoes Limited	Watford	A	2
 Hough Green Garage Limited	Widnes	A	0
 Hough Green Health Park	Widnes	A	0
 House Brickwork Limited	West Drayton	A	0
@@ -2738,7 +2734,6 @@ I stools limited	Wakefield	A	0
 I&L Biosystems UK LTD	Woking	A	0
 i-Wonder Aggregator Services Ltd	Winchester	A	0
 I.T Transport Limited	West Midlands	A	0
-IA Aesthetics UK	Wolverhampton	A	0
 IAM Finance Limited	Watford	A	0
 Ian Morton Ltd	West Hill	A	0
 Ian Tappin t/a Lovat House Residential Care Home	Wokingham	A	0
@@ -2821,6 +2816,7 @@ Infinity Worx LTD	Weston-Super-Mare	A	0
 Information Edge Limited	Windlesham	A	0
 Infrastruct CS Ltd	Witney	A	0
 Ingevity UK Ltd	Warrington	A	0,4
+Inheritec Ltd	Wymondham	A	0
 Ink (Clothing) Limited	Watford	A	0
 inktec europe	Witney	A	0,4
 Innesco Ltd	White City	A	0
@@ -2985,6 +2981,7 @@ JAPJI SAI LTD	West Midlands	A	0
 JAS MOBILE LTD	Wembley	A	0
 Jasmin Powell Limited	Worthing	A	0
 JASMINE TAKEAWAY	West Midlands	A	0
+JASNAS LIMITED	West Kirby	A	0
 JASS CATERINGH	Wolverhampton	A	0,3
 JAY ESS CONSTRUCTION PVT LIMITED	West Drayton	A	0
 Jay Jay UK Private Limited	Watford	A	0,4
@@ -3076,7 +3073,6 @@ JSR CONTRACTS LIMITED	Wolverhampton	A	0
 JTE Consultants Ltd	West Sussex	A	0
 JTFOM UK LTD	Worcester	A	0
 JUGAAD KITCHEN LIMITED	Welling	A	0
-Julius Oshafi T/A IL Pellegrino	Watrord	A	0
 Jump Start Centre Limited	Witham	A	0
 JUNCTION 11 MOTORS LTD	Wolverhampton	A	0
 Junction Motors Watford Ltd	Watford	A	0
@@ -3105,7 +3101,6 @@ K THURANYA MATHY LTD	Westcliff-On-Sea	A	0
 K Transport Services (Midlands) Ltd	Wolverhampton	A	0
 K William Sipson Ltd T/A King William IV	West Drayton	A	0
 K&L ASSOCIATES (TECHNICAL & LOGISTICAL SUPPORT) LTD	Widnes	A	0
-K.H. Potatoes Ltd	Walsall	A	0
 K@A LOGISTICS LTD	West Drayton,	A	0
 KA Jewellers Limited	Wembley	A	0
 KA Walsall Limited	Walsall	A	0
@@ -3226,7 +3221,6 @@ Kirandeep Singh T/A Seaton Sluice Superstore	Whitley Bay	A	0
 Kirat Sohal Transport Ltd	Willenhall, West Midlands	A	0
 Kirsten's Care Ltd	Woolpit	A	0
 Kishone Enterprises Limited	Woodford Green	A	0
-KITE COURIER LIMITED	West Bromwich	A	0
 Klaire Carriers Limited	Wolverhampton	A	0
 Kleo Cloud Limited	Winchester	A	0
 Kleyn Healthcare Ltd	Warrington	A	0
@@ -3384,6 +3378,7 @@ Led Flex Limited	Winchester	A	0
 Lee House Surgery	Windsor	A	0
 LEE VALLEY CARE SERVICES LTD	Wembley Park	A	0
 Leeds and Bradford Boiler Company Limited	West Yorkshire	A	0
+leessa limited	Welwyn Garden City	A	0
 Legasea Ltd	Westhill	A	0
 Legh House Limited	Weymouth	A	0
 Lehrity Ltd	Watford	A	0
@@ -3435,7 +3430,7 @@ Links Furniture Limited	Watford	A	0
 Linn Products Ltd	Waterfoot	A	0
 LINSKI LTD	Walsall	A	0
 LIQUIDSUN LTD	Welwyn Garden City	A	0
-Little Acre Care Home	Wigton	A	0
+Little Acre Care Home	Wigton	B	0
 LITTLE DESSERT SHOP (HOLDINGS) LIMITED	Wolverhampton	A	0
 LITTLE DESSERT SHOP (WOLVERHAMPTON) LTD	Wolverhampton	A	0
 Little Dots Daycare LTD	Witney	A	0
@@ -3498,6 +3493,7 @@ LOTUS FEET ENTERPRISES UK LTD	Wembley	A	0
 Lotus Home Care Limited	Wakefield	A	0
 LOTUS STORES LTD T/A LONDIS	Weymouth	A	0
 LOUIE SANDWICH BAR OF NAZEING LIMITED	Waltham Abbey	A	0
+Louisa Homecare ltd	Westbury	A	0
 Lovage Homecare Ltd	Wolverhampton	A	0
 Love Shopping Direct Limited	Walsall	A	0
 Love To Care Home Care Northwest Ltd	Wirral	A	0
@@ -3536,7 +3532,6 @@ LUMAK SERVICES LIMITED	Wolverhampton	A	0
 Lumirithmic Limited	Wimborne	A	0
 Lundbeck Ltd	Watford	A	0,4
 Lupset Health Centre	Wakefield	A	0
-Luson Surgery	Wellington	A	0
 LUTON VISIONPLUS LIMITED T/A SPECSAVERS LUTON	Whitely	A	0
 LUV Financial Solutions LTD	Warrington	A	0
 Luve Coffee Company Ltd	Wimborne	A	0
@@ -3580,7 +3575,6 @@ M3J SOLUTIONS LTD	Wembley	A	0
 M5 CABS LIMITED	Worcester	A	0
 MA FINANCIAL CONSULTANCY LIMITED	Watford	A	0
 MAA Cash And Carry	Worthing	A	0
-Maahi Fast Food Limited T/A Vrindavan Vatika	Wembley	A	0
 Maahis Wrexham ltd	Wrexham	A	0
 Maan Transport Ltd	Wednesbury	A	0
 Maanvi Technologies Limited	West Bromwich	A	0
@@ -3639,6 +3633,7 @@ Man & Co	Westcliff On Sea	A	0
 Man Power Connections Ltd	Walsall	A	0
 MANALI LTD	Windsor	A	0
 Manantial LTD	Wantage	A	0
+MANAV CORPORATION LTD	West Sussex	A	0
 Manchester Christian Community	Warrington	A	3
 Manchester Superstore (Wakefield) Ltd	Wakefield	A	0
 Mancroft Healthcare Limited	Wolverhampton	A	0
@@ -3827,7 +3822,6 @@ MHA Carpenter Box	Worthing	A	0
 MHP Food UK Limited	Welwyn Garden City,	A	0
 MHT Europe a trading division of The Marmon Group Limited	Wellingborough	A	0
 MHZ TECHNOLOGIES LTD	Wilton, Salisbury	A	0
-Mi Amor Walsall Ltd	Walsall	A	0
 Miall Smith Limited T/A Peartree Pharmacy	Welwyn Garden City	A	0
 MIBSONS (WEST BROMWICH) LIMITED	West Bromwich	A	0
 Michaela Community School	Wembley	A	0
@@ -3880,6 +3874,7 @@ Miracle Social Care	Wolverhampton	A	0
 Mirage Distribution Ltd	West Bromwich	A	0
 Miran Catering Ltd	Worthing	A	0
 MIRATECH EUROPE LIMITED	Woking,	A	0
+MIRPUR OVERSEAS IT LTD	Woking	A	0
 Mirto Limited t/a Emporium Food Centre	West Drayton	A	0
 Miryco Consultants Ltd	Waterlooville	A	0
 Mitchellson Ltd	Wembley	A	0
@@ -3896,6 +3891,7 @@ MK SUPERMARKET STORE LTD	Woking	A	0
 MKG (UK) Ltd T/A Domino's Pizza	Walsall	A	0
 MKM Luxe Suisse Limited	Windsor	A	0
 MKP Consultants Ltd	Winchester	A	0
+MLK Transport Ltd	Walsall	A	0
 MM2 Care Homes Ltd	Wisbech	A	0
 MMA HOMES LTD	Woking	A	0
 MMA ON POINT LIMITED	West Sussex	A	0
@@ -3996,6 +3992,7 @@ MSS Care Ltd	Weston Super Mare	A	0
 MSS Infrastructure Limited	Watford	A	0
 MST & JAMES LTD	Wolverhampton	A	0
 MSUK TRANSPORT LIMITED	Wolverhampton	A	0
+MSZ BRANDS LIMITED	Wolverhampton	A	0
 MT GLOBEX LTD	Walsall	A	0
 MT HIGH TECH LTD	Warrington	A	0
 Mueller Europe Limited	West Midlands	A	0
@@ -4006,7 +4003,6 @@ MUKUNDI LIMITED	Warrington	A	0
 Mulberry Home Care Services Ltd	Weybridge	A	0
 Mulholland Plant Services Limited	West Calder	A	0
 MULTI-TURN LIMITED	Winchester	A	0
-Multicultural Richmond	Whitton Twickenham	A	0
 MULTILINES INTERIORS LTD	Wembley	A	0
 Multitop Accountants Ltd	Welling	A	0
 MUMBAI WOKINGHAM LTD	Wokingham	A	0
@@ -4082,6 +4078,7 @@ NC Coatings Ltd	Watford	A	0
 ND Brown Ltd	Wolverhampton	A	0
 NDL Software Ltd	Wetherby	A	0
 Neacole Cross-Border E-Commerce (UK) Ltd	Walsall	A	0
+NEARWAY LIMITED	Wembley	A	0
 NEDAL FOOD PRODUCTS LTD	Walsall	A	0
 Neelkanth Healthcare Limited	Welwyn Garden City	A	0
 NEEM TREE WELLING PHARMA LTD	Welling	A	0
@@ -4119,7 +4116,6 @@ New Look Retailers Ltd	Weymouth	A	0
 New Model UK Ltd	Wolverhampton	A	0
 New Prospects Association Limited	Whitley Bay	A	0
 New River Health	Ware	A	0
-New Shapla Watford Ltd	Watford	A	0
 New Smart Choices Limited	Wigan	A	0
 New Sri Kumaran Textiles Ltd T/A Chennai Silks	Wembley, England	A	0
 New Time Construction Ltd	Wolverhampton	A	0
@@ -4231,7 +4227,7 @@ NRS ECO LTD	Windsor	A	0
 NS INTELLIGENCE HOLDINGS LTD	Wantage	A	0
 NSM Foods Limited	Winchester	A	0
 NSN Local Express Ltd	Wealdstone, Harrow	A	0
-NTS Motor Fuel Ltd	Worcester Park	A	0
+NTS Retail Limited	Worcester Park	A	0
 Nuclear Restoration Services Limited	Warrington	A	0
 NUCSOFT LTD	Wembley	A	0,4,7
 Number 8 Resourcing Limited	Windsor	A	0
@@ -4274,7 +4270,6 @@ OLD WULFRUNIANS TETTENHALL CRICKET CLUB	Wolverhampton	A	11
 Oldhams of Westcliff Ltd	Westcliff	A	0
 Olio at The Chequers Ltd	Wickham Bishops	A	0
 Olive and Tree Limited	West Bromwich	A	0
-OLIVER SERVICES LTD	Willenhall	A	0
 OLIVER'S FISH BAR LIMITED	West Midlands	A	0
 Olives Healthcare Services Ltd	Welling	A	0
 Olsen Actuation UK Ltd	Warrington	A	0
@@ -4555,6 +4550,7 @@ PK INTERNATIONAL MONEY EXCHANGE LTD	Walsall	A	0
 PK Trading (SW) Ltd Trading as The Tiny Thai	Wadebridge	A	0
 Plan Limited	Woking	A	0,4
 Plant Integrity Management Ltd	Woodburn House	A	0
+Plants Paradise Ltd	Woking	A	0
 Plas Bod Llwyd Care Home	Wrexham	A	0
 Plasma of Hope	Walsall	A	0
 PLASTIC EXTRUDERS LTD	Wickford	A	0
@@ -4607,6 +4603,7 @@ Praise Tabernacle	Wembley	A	0,1,9,10
 Pramukh Kids Montessori	Wembley	A	0
 Pramukh Private LTD T/A Preston Food & Wine	Wembley,	A	0
 Pranda UK Limited	Wimbledon	A	0
+Pravas Sustainable Technologies LTD	Worcester	A	0
 Praxis IT Services Limited T/A Praxis Digital	Welling	A	0
 PRAYNGEL HEALTHCARE LIMITED	Wolverhampton	A	0
 PRECIOUS CARE HOMES LIMITED	Walsall	A	0
@@ -4674,6 +4671,7 @@ Proclean Equipment and Services Ltd	Woking	A	0
 Procon Wind Energy Limited	Warwick	A	0,4
 Product Care Hub Limited	Wigan	A	0
 Professional Carers Wirral Ltd	Wallasey	A	0
+Professional Carers Wirral Ltd	Wirral	A	0
 Professional Home Care Ltd	Woodstock	A	0
 Profuse Care Ltd	Welwyn Garden City	A	0
 Progress Adult Living Services Ltd	Wolverhampton	A	0
@@ -4696,6 +4694,7 @@ Prosper Care Solutions	Wolverhampton	A	0
 Prosperity Network Ltd	Warrington	A	0
 Prospero Int. Consulting	Windsor	A	0
 Prosperon Networks Ltd	Worthing	A	0
+Protea Care Homes (Kent) Ltd	Watford	A	0
 Protec Group Ltd	Warwick	A	0
 Protective Sportswear Ltd	Walsall	A	0
 Proton Payments Limited	Warrington	A	0
@@ -4715,10 +4714,8 @@ PTP Training Ltd	Walsall	A	0
 PUNJAB CIVILS LIMITED	Welling,	A	0
 PUNJABI CUISINE TIFFAN SERVICE LTD	Wolverhampton	A	0
 PURE CARE SERVICES LIMITED	West Bromwich	A	0
-Pure Care Support Limited	Wolverhampton	A	0
 PURECODE LTD	Warrington	A	0
 Purely Energy Ltd	Warrington	A	0
-Purple Willows Ltd	Welling	A	0
 Purplebistros Ltd	West Hendred	A	0
 Purplex Marketing Ltd	Weston super Mare	A	0
 PUSHTI PARIVAR UK LIMITED	Wembley	A	0,1,10
@@ -4835,7 +4832,6 @@ RCC Catering LTD	Walsall	A	0
 RCCG HOSANNA HOUSE CHRISTIAN CENTRE	Wolverhampton	A	1
 RCCG THRONE OF GRACE, WISBECH	Wisbech	A	1
 RCG SURREY LIMITED	Woking	A	0
-RCH-Care Limited	Wellingborough	A	0
 RCL Investments Limited	Weybridge	A	0,4
 RDSS Care Limited	Windsor	A	0
 RE Thompson & Co (Vacuum) Ltd	Whitchurch	A	0
@@ -5016,7 +5012,6 @@ Royal Park Nursing Home	Wolverhampton	A	0
 RPAJ CONTRACTOR LIMITED	Wolverhampton	A	0
 RPP Watford Limited t/a Roosters Piri Piri	Watford	A	0
 RRR Transport Ltd	Willenhall	A	0
-RS Bodytech Ltd	Windsor	A	0
 RS Food Services Limited	Warminster	A	0
 RS GLOBAL LTD	Wembley	A	0,4
 RS Property (Wembley) Ltd	Wembley	A	0
@@ -5195,6 +5190,7 @@ SB West Drayton Ltd	West Drayton	A	0
 SBS Haulage Limited	Willenhall	A	0
 SCAN ELECTRONICS LTD	Wallington	A	0
 Schenk UK Ltd	Widnes	A	0
+Schiedel Chimney Systems Limited	Washington	A	0
 Schleich UK Ltd	Watford	A	4,7
 Schlumberger Oilfield UK Ltd	Westhill	A	0,4
 Schoeller Allibert Limited	Winsford	A	0,4
@@ -5274,6 +5270,7 @@ SHADZCARE	Welwyn Garden City	A	0
 Shahjalal Jame Mosque and Bangladeshi Community Centre	Wellingborough	A	1,10
 Shahjalal Travels and Money Transfer	Walsall	A	0
 Shahran Group Ltd	West Drayton	A	0
+Shahzad Halal Butchers	Wembley	A	0
 Shakan Foods Limited	Woking	A	0
 Shakespeare Fish Bar	Warwickshire	A	0
 Shakoor & Co. Properties Ltd	Wakefield	A	0
@@ -5348,6 +5345,7 @@ Sidcot School	Winscombe	A	0
 Sidel UK Ltd	Welwyn Garden City	A	0
 Sidha Baba Limited	Worcester	A	0
 Sidhu Fast Food Ltd. T/A Milano Pizza	Woking	A	0
+Sierra CP Engineering Ltd	Worcester	A	0
 Sifcon International PLC	Waltham Cross	A	0
 SIGCARE LIMITED	Watford	A	0
 SIGMA OCCUPATIONAL HEALTH LTD	Wolverhampton	A	0
@@ -5392,7 +5390,6 @@ Sintali Ltd	Watford	A	0
 SIPSON SUPERSTORE LTD	Westdrayton	A	0
 Sirdarji Couriers Limited	Walsall	A	0
 Sirus Automotiove	Wednesbury	A	0
-SISL INFOTECH UK LTD	Watford	A	0,4,7
 Sisters of the Sacred Hearts of Jesus and Mary CIO	Woodford Bridge	A	1,10
 Sisua Ltd	Wimbledon	A	0
 SITHAMPARAPILLANI RANJAN AND REVATHY RANJAN T/A CASINO FILLING STATION	Wingham	A	0
@@ -5404,7 +5401,6 @@ Sixteen3 Limited	Warrington	A	0
 Siyamala Vaakeesan T/A Mersea Island Supermarket	West Mersea	A	0
 SJ Smith and Associates Dental Practice	Whitehaven	A	0
 SK CATERING LTD	Wolverhampton	A	0
-SK HYNIX UK LIMITED	Weybridge	A	4
 SK Security Services Ltd	Watford	A	0
 SK WINE AND FOOD LIMITED T/A REENA'S	West Drayton	A	0
 Skanda Accountants Ltd	Watford	A	0
@@ -5422,6 +5418,7 @@ Skystar Media Group Limited	Wolverley	A	3
 Skystar Stores Limited	Watford,	A	0
 SKYVIEW WINDOWS LTD	Willenhall	A	0
 Slay Wholesale Ltd t/a Pure	Warrington	A	0
+SLEEK AUTOMOTIVE LTD	Walkden	A	0
 Sleek Events Ltd	Wimbledon	A	0
 Slender Winter Partnership Limited	West Malling	A	0
 SLG HALAI LTD	Wigan	A	0
@@ -5435,6 +5432,7 @@ SMALL WORLD NURSERY(WATFORD) CIC	Watford	A	0
 SMART CELLS INTERNATIONAL LIMITED	West Drayton	A	0
 SMART CITY MK CIC	Woburn Sands	A	0
 Smart Electronics LTD	Wantage	A	0
+Smart Energy Services Ltd	Warwick	A	0
 Smart Forecourt Limited	Wimblington	A	0
 Smart Glazing London Limited	Watlington	A	0
 Smart IT Providers Limited	Wokingham	A	0
@@ -5481,7 +5479,6 @@ Som Raj T/A Pelsall News	Walsall	A	0
 Sometal Limited	Watford	A	0
 Somin R Ltd	Wembley	A	0
 Sonador Furniture Ltd	Wakefield	A	0
-Sonderwell Bidco Limited	Wokingham	A	0
 Sonia Asad Ltd	Wigan	A	0
 Sonias Limited	Wolverhampton	A	0
 Sonic Builders Limited	Watford	A	0
@@ -5518,7 +5515,6 @@ Southspicefood Limited	Welling	A	0
 SOUTHWEST HAMSEY GREEN LTD	Warlingham	A	0
 Southwest Pizza & Burger ltd T/A Fat Pizza	Weston-super-Mare,	A	0
 Southwick Newsagent Ltd	Westbury	A	0
-Sovereign Pension Services (UK) Ltd	Wirral	A	0,4
 Sow Kitchen Ltd	West Bromwich	A	0
 Sozio UK Ltd	Wellingborough	A	0
 SP Logistics Solutions Limited	Wembley	A	0
@@ -5626,7 +5622,6 @@ St George's (Wigan) Limited	Wigan	A	0
 St George's Crescent Surgery	Wrexham	A	0
 St Georges (Liverpool) Limited	Wallasey	A	0
 St Johns House Medical Centre	Worcester	A	0
-St Oswalds Care Home	Warrington	A	0
 St Patrick's Missionary Society	Weybridge	A	1,10
 St Philips Care Limited	Wednesfield	A	0
 St Richard's Hospice Foundation	Worcester	A	0
@@ -5683,7 +5678,6 @@ Stockwell Lodge Medical Centre	Waltham Cross	A	0
 Stocky Services limited Trading as Ala Turka	Warrington	A	0
 STOKEN HEALTHCARE LTD	Warrington	A	0
 STONEBRIDGE BOXING CLUB LTD	Wembley	A	11
-Stoneleigh Residential Care Home	Weston super Mare	A	0
 Stonesby House Ltd	Wigston	A	0
 Stonnall Care Ltd T/A Richmond Hall	Wa	A	0
 Storm Games Limited	Wolverhampton	A	0
@@ -5698,6 +5692,7 @@ Strong Life Care (Hesslewood House) Limited	Wakefield	A	0
 Strongfield Technologies Ltd	Wembley	A	0
 Stroud Practice	Walsall	A	0
 Stuart Beer and Co Ltd	Woodbridge	A	0
+Stuart Canvas Ltd	Warrington	A	0
 Stuart Miller Solicitors Ltd	Wood Green	A	0
 Stubby Lane Wines Limited T/A My Booze Corner	Wolverhampton	A	0
 STUDENTS FEE COLLECTION SERVICES LIMITED	Woolwich	A	0
@@ -5710,6 +5705,7 @@ Style Acre	Wallingford	A	0
 SUBA TRADING LTD	Wombwell	A	0
 Sublime Care Solution Limited	Wolverhampton	A	0
 Subra Foods Ltd	Weston-Super-Mare	A	0
+Subsea Insight Ltd	Wigan	A	0
 Suda Solutions UK Limited	Wakefield	A	0
 SUFY GROUP LIMITED	Walsall	A	0
 Sughna Ltd	Wigan	A	0
@@ -5934,6 +5930,7 @@ THAI BY THAI LTD	Wrexham	A	0
 Thai Limited	Ware	A	0
 THAIHUT LTD	Wembley	A	0
 Thaleron Limited	Woking	A	0
+THAMES ENGINE LTD	West Bromwich	A	0
 THAMESLINK LOGISTICS LTD	Wakefield	A	0
 Thanandharan Periyannan T/A Stanley Wines	Wigan	A	0
 Thanawala Management Limited	Wembley	A	0
@@ -5970,6 +5967,7 @@ The Buddha-Dhamma Fellowship	Warwick	A	1,10
 THE BUDDHAPADIPA TEMPLE TRUST	Wimbledon	A	1,9,10
 The Byrne's Dental Laboratory Limited	Witney	A	0
 The Cape of Good Hope	Warwick	A	0
+THE CAR DOCTOR (WOLVERHAMPTON) LTD	Willenhall	A	0
 The Cardinal Clinic	Windsor	A	0
 The Cedars Surgery	Weston-super-Mare	A	0
 The Challenge Academy Trust	Warrington	A	0
@@ -6042,7 +6040,6 @@ The Miss Jones Agency	Woodcote	A	3
 THE MONARCH PARTNERSHIP LTD	Wallington	A	0
 THE MOTOR GROUP LIMITED	Wisbech	A	0
 The Mount Camphill Community Ltd.	Wadhurst	A	0,9
-The Mount Hotel Country Manor	Wolverhampton	A	0
 The Music Continuum CIC	Wigan	A	3
 The NAV World Ltd	Waltham Cross	A	0
 The New Grange Care Home Ltd	Worthing	A	0
@@ -6056,7 +6053,6 @@ The Oldershaw School (Academy)	Wirral	A	0
 The Orange Tree ( Wolverhampton) Ltd	Wolverhampton	A	0
 the oven door limited	Wetherby	A	0
 The Oxfordshire Taxi Company Limited	Weston-Super-Mare	A	0
-THE P&B RETAILERS LTD	Worle	A	0
 The Palace Theatre Watford Limited	Watford	A	3
 The Palm Group Winchester Ltd	WInchester	A	0
 THE PARADISE PALACE T/A THE CONFERENCE SUITE	West Bromwich	A	0
@@ -6080,6 +6076,7 @@ The Redeemed Christian Church of God (RCCG) City of David Wolverhampton	Wolverha
 The Redeemed Christian Church of God (RCCG) Light House Parish	Wantage	A	1,10
 The Redeemed Christian Church of God (RCCG) Lighthouse Abingdon	Wantage	A	1,10
 THE REDEEMED CHRISTIAN CHURCH OF GOD LIVING WORD WORTHING	Worthing	A	1,9
+THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE EMBASSY ETON WICK	Windsor	A	1
 The RedLion Group Limited	West Bromwich	A	0
 The Rhallt Care LTD	Welshpool	A	0
 The Rolex Watch Company Limited	West Malling	A	0
@@ -6092,6 +6089,7 @@ The Shah Jahan Restaurant Ltd	Wiltshire	A	0
 The Shelley	Worthing	A	0
 The Ship Inn	Weston-super-Mare	A	0
 The Siemon Company Limited	Woking	A	0,4
+The Skincare Sanctuary Ltd	Windsor	A	0
 The Stars Childcare Group Limited	Worcester Park	A	0
 The Stickleback Fish Company Ltd	Welham Green, Hatfield	A	0
 THE STILL WATERS CHURCH	Wakefield	A	10
@@ -6195,6 +6193,7 @@ TOSNADE LTD	Walsall	A	0
 Total Care and Compliance Services Ltd	Welwyn Garden City	A	0
 Total Construction Supplies Ltd	Wolverhampton	A	0
 TotalEnergies E&P UK Limited	Westhill	A	0,4
+TotalEnergies Renewables UK Ltd	Westhill	A	0,4
 Totem Learning Ltd	Warwick	A	0
 TOTUS CONSTRUCTION LTD	Walton On Thames	A	0
 Tourvest Destination Management UK Limited	Woking	A	0,4
@@ -6216,7 +6215,6 @@ TRANS ASIA ENERGY SERVICES (UK) LTD	Westhill	A	0
 Transcrip Ltd	Wokingham	A	0
 Transformacy Group Ltd	Wantage	A	0
 Transitional Care Ltd	Wimbledon	A	0
-Transitions care (West Midlands) limited	Wolverhampton	A	0
 Transparity Solutions Limited	Wimborne	A	0
 Transputec Limited	Wembley	A	0,4
 Travel Hub Limited	Wembley	A	0
@@ -6274,12 +6272,13 @@ TunaAutismConsultancy Limited	Wilmslow	A	0
 Tundra International Limited	Weybridge	A	0
 Tunstall Healthcare (UK) Limited	Whitley	A	0,4
 Turck Banner Limited	Wickford	A	0
+TURKISH HOUSEHOLD (UK) LIMITED	Waltham Abbey	A	0
 TURKISH SHAWARMA LTD	Walsall	A	0
 Turknaz Limited	Whitley Bay	A	0
 TUV Rheinland Solutions Limited	Warrington	A	0
-TVA Technology Ltd t/a Electricshop	Welwyn Garden City	A	0
 TVision Technology Ltd	Woking	A	0
 TVS INTERFLEET LIMITED	Wisbech	A	0
+Twelve Oaks (RFE) LLP	Windlesham	A	11
 Twilight Health & Homecare Services Ltd	Wolverhampton	A	0
 Twinfix Limited	Warrington	A	0
 Twinkle Stars Nursery School Ltd	Wembley	A	0
@@ -6294,6 +6293,7 @@ UBUNTU GROUP LIMITED	Wellington	A	0
 Uday's Restaurant Ltd T/A Uday's Indian restaurant	Wolverhampton	A	0
 UDEX Architecture	Wembley	A	0
 UEES LTD T/A SMOKIN GRILL STEAKHOUSE AND BAR	Worcester Park	A	0
+UHUB LTD	Woking	A	0
 Ujima Ltd	Waterlooville	A	0
 UK APOTHECARY LIMITED	Woolwich	A	0
 UK Care Team Ltd	Whetstone	A	0
@@ -6327,7 +6327,6 @@ Under One Cloud Consultancy Ltd	Worthing	A	0
 UNI-FLY HeliworX Limited	Warwick	A	0
 Unicard Ltd	Wimborne	A	0
 UNICORN AUTOMOTIVE LIMITED	Waltham Abbey	A	0
-Unified Home Care Limited	Waterbeach	A	0
 Unifresh Wholesale Ltd	Walworth	A	0
 UnimaQ Ltd	Wrexham	A	0
 UNIMETAL LTD	Wolverhampton	A	0
@@ -6380,6 +6379,7 @@ US Food Ltd t/a Smoky Boys	Wakefield	A	0
 USSTAD HAULAGE LTD	Wolverhamton	A	0
 UTILITIES XPERTS LIMITED	Walton-On-Thames	A	0
 UVD LTD	West Bromwich	A	0
+UVD Ltd	West Browmich	A	0
 V Design Kitchen & Bedrooms Ltd	Wembley	A	0
 V Neck Creations	Wembley	A	0
 V Timber Ltd	Wakefield	A	0
@@ -6395,10 +6395,11 @@ VALENTINO WAKEFIELD LTD	Wakefield	A	0
 Valerian Steel Ltd T/A Munchies	Worcester	A	0
 Validhirst Limited	Wallington	A	0
 VALLEY NEST GLOBAL RESOURCES LIMITED	West Bromwich	A	0
+VALLI FORECOURTS LTD	Wakefield	A	0
+Valohai Limited	Warwick	A	0
 Valoris Trading Limited	Watford	P	2
 Van De Vallei Stud Limited	Wishaw	A	0
 Van den Herik UK Limited	Warwick	A	0,4
-VANGMAYI LTD	Washington	A	0
 VANITHASAN SUBRAMANIAM T/A YAS MINIMARKET COSTCUTTER	Watford	A	0
 VANLINK LOGISTICS LTD	Wolverhampton	A	0
 Vansh Enterprise Ltd	Windsor	A	0
@@ -6462,7 +6463,6 @@ Virani Food Products Limited	Wellingborough	A	0
 Viredev Limited	Warrington	A	0
 VIRU & SONS LTD	Worthing	A	0
 VISHAL JAIN	Wirral	A	0
-Visible Analytics Limited	Witney	A	0
 Vision Beyond Autism	Wilmslow	A	0
 Visionary Eyes Limited	Walthamstow	A	0
 VISIONTHREETECH LIMITED	Wilmslow	A	0
@@ -6471,6 +6471,7 @@ VISUAL MANAGEMENT SOLUTIONS LIMITED	Wembley	A	0
 Visualise Info Limited	Watford	A	0
 Viswa Lab UK Limited	Wynyard	A	0,4
 Vitality Care and Support Services	Walsall	A	0
+VIVA HEALTH LABORATORIES LIMITED	Windsor	A	0
 Viva instruments UK LTD	Watford	A	0
 Vivatinell Ltd	Wigan	A	0
 Vivek House Investments Limited T/A Holiday Inn London - Watford Junction	Watford	A	0
@@ -6642,6 +6643,7 @@ Werfen Limited	Warrington	A	0
 West 6 Auto Centre Limited	West Byfleet	A	0
 West Bromwich Albion FC	West Bromwich	A	0,11
 West Bromwich Building Society	West Bromwich	A	0
+WEST BYFLEET HOSPITALITY LIMITED	West Byfleet	A	0
 West Chiltington and Thakeham Cricket Club	West Chiltington	A	11
 West Chiropractic Limited	West Byfleet	A	0
 WEST DRAYTON POST OFFICE	West Drayton	A	0
@@ -6750,6 +6752,7 @@ WILMSLOW PHONES LTD	Wilmslow	A	0
 Wilmslow Ventures Ltd	Wilmslow	A	0
 Wilson James Ltd	Westcliff-On-Sea	A	0,8
 Wilson's School	Wallington	A	0
+Wilstead Pharmacy	Wilstead	A	0
 Wiltshire Aircraft Maintenance Ltd	Winchester	A	0
 Wimbledon Broadway Specsavers Ltd	Wimbledon	A	0
 wimbledon clinic	Wimbledon	A	0
@@ -6893,6 +6896,7 @@ Wykes Engineering Co (Rushden) Ltd	Wymington	A	0
 Wymeswold Pharmacy Limited	Wymeswold	A	0
 Wymondham CP LIMITED T/A Caprinos Pizza	Wymondham	A	0
 Wymondham Medical Partnership	Wymondham	A	0
+Wymondham Medical Services Ltd	Wymondham	A	0
 WYRLEY FISH BAR LIMITED	Walsall	A	0
 Wythall Residential Home	Wythall	A	0
 Xaz Click Solutions Ltd T/A Papa Johns	Waltham Cross	A	0
@@ -6910,6 +6914,7 @@ Ya Zheng Group LTD.	Wallington	A	0
 YAMAZAKI MAZAK (UK) LIMITED	Worcester	A	0,4
 YANG YUEN TANG LIMITED	Wembley	A	0
 Yardley of London Ltd	Windsor	A	0,4
+Yash Chand Limited	Welling	A	0
 YASHNOOR UK LTD	Watford	A	0
 Yasree Works and Trades Limited	Wickford	A	0
 Ye Corner Tyres Limited	Watford	A	0

@@ -99,7 +99,6 @@ Abbvie Limited	Maidenhead	A	0,4
 ABC Construction and Materials Limited	Manchester	A	0
 ABC EDUCATION CONSULTANCY LTD	Manchester	A	0
 ABC GLOBAL PVT LTD	Merseyside	A	0
-Abdul Wahab	Manchester	A	0
 Abduls Balti House	Manchester	A	0
 ABDULS C CARRY LTD	Middlesborough	A	0
 ABF Grain Products trading as Allied Bakeries	Maidenhead	A	0
@@ -295,12 +294,12 @@ Alliance Fish Ltd	Morpeth	A	0
 Alliance Francaise de Manchester	Manchester	A	0,9
 Allied Health South Lincolnshire Limited	Moulton	A	0
 Allied Solicitors Limited	Manchester	A	0
-ALLSPACE FURNISHINGS LTD	Manchester	A	0
 ALLURI TRADERS LTD	Motherwell	A	0
 ALM Foods Limited TA Subway	Manchester	A	0
 ALMIRAH CONSULTS LTD	Manchester	A	0
 Almond + Co	Manchester	A	0
 Alnylam UK Limited	Maidenhead	A	0,4
+ALOFT BY MARRIOTT MANCHESTER CITY CENTRE	Manchester	A	0
 ALPHA DIGITEK SOLUTIONS LTD	Middlesex	A	0
 ALPHA SAFETY SOLUTIONS LIMITED	Milton Keynes	A	0
 Alpha Vision 21 Limited	Manchester	A	0
@@ -422,6 +421,7 @@ Arcadian Loungue Ltd	Middleton	A	0,3
 Archea Spaces Ltd	Milton Keynes	A	0
 Archigrace Ltd	Maidenhead	A	0
 Archit Pharma Innovations Ltd	Maidenhead	A	0
+Architectural Coating Solutions Ltd	Manchester	A	0
 Architecture Unknown Limited	Manchester	A	0
 Archton Consulting Services Limited	Milton Keynes	A	0,3
 Archway Design Services Ltd	Minster	A	0
@@ -623,7 +623,6 @@ Bamford Collection Limited	Moreton-In-Marsh	A	0,4
 BAMU TRADING LTD	Manchester	A	0
 BAN JIN LIMITED	Manchester	A	0
 Bancroft Home Limited T/A Ashlands Care Home	Mansfield	A	0
-BANDBOX LAUNDRY LIMITED	Manchester	A	0
 BANDGI TECHNOLOGIES PVT LTD	Maidenhead	A	0
 BankiFi Technology Limited	Manchester	A	0
 BANO MERCHANDISING LTD	Middlesex	A	0
@@ -636,6 +635,7 @@ Bargain Booze	Manchester	A	0
 BARGAIN CENTRE LIMITED	Mitcham Surrey	A	0
 BARGAIN DEALS LTD	Manchester	A	0
 Bargain Island Ltd	Manchester	A	0
+Barhale Design Services Limited	Manchester	A	0
 Barings Limited	Manchester	A	0
 BARLOWORLD UK LIMITED	Maidenhead	A	0,4
 Barnards Green CC	Malvern	A	11
@@ -707,7 +707,6 @@ Best One Earlsway Convenience Store	Macclesfield	A	0
 Best One plus	Merseyside	A	0
 BEST TRADING (GM) LIMITED	Manchester	A	0
 Best UK Supplies Ltd T/A Go Local Extra	Manchester	A	0
-Best View Windows Ltd	Manchester	A	0
 BESTASIA INTERNATIONAL PVT LIMITED	Mitcham	A	0
 BESTFIELD CARE LIMITED	Milton Keynes	A	0
 Bestmark Properties Limited	Middlesbrough	A	0
@@ -861,6 +860,7 @@ Brain Tumour Research	Milton Keynes	A	0
 BRAINFLOSS UK PRIVATE LIMITED	Morden	A	0
 Bramley House	Mere	A	0
 BRANDS BY JANAN (CHEETHAM HILL) LIMITED	Manchester	A	0
+BRANDS BY JANAN (CHEETHAM HILL) LIMITED T/A JANAN	Manchester	A	0
 BRANDS BY JANAN (MANCHESTER) LIMITED	Manchester	A	0
 Brantingham Auto Manchester Limited t/a Brantingham Auto Centre	Manchester	A	0
 Brayleys Cars Ltd	Milton Keynes	A	0
@@ -902,6 +902,7 @@ Britelite Windows Ltd	Maidstone	A	0
 BRITGREEN ENERGY LTD	Manchester	A	0
 Britian Logistics Limited	Manchester	A	0
 British Cycling	Manchester	A	0,11
+British Mountaineering Council	Manchester	A	0
 Britlaw Chambers Ltd	Manchester	A	0
 BRITSURE SECURITY SERVICES LTD	Manchester	A	0
 Britta Ltd	Manchester	A	0
@@ -1018,9 +1019,9 @@ Care MK Ltd	Milton Keynes	A	0
 CARE REHAB LTD	Manchester	A	0
 CARE SUCCESS SERVICES LIMITED	Manchester	A	0
 Care Total Ltd	Manchester	A	0
-Care+ Medicines Limited T/ A Wilmslow Road Pharmacy - Chemists & Health Clinic	Manchester	A	0
 Care2care Agency Ltd	Manchester	A	0
 Carefreelushify Limited	Milton Keynes	A	0
+Careplus Health Limited	Manchester	A	0
 CareRecruit Solutions	Manchester	A	0
 CarFinance247	Mancheser	A	0
 CARFINANCED LIMITED	Middlesex,	A	0
@@ -1645,6 +1646,7 @@ EBBAY Limited	Moy	A	0
 Ebenezer Church Machen	Machen	A	1
 EBENEZER PROPERTY CONSULTANTS LTD	Milton Keynes	A	0
 EBI MOTORS UK LIMITED	Manchester	A	0
+EC MK (GLEBE FARM) LTD	Milton Keynes	A	0
 Eccles & Salford Islamic Society	Manchester	A	1
 Eccles Leisure Ltd T/A Ox Hotel and Suites Manchester	Manchester	A	0
 ECHKOUT LIMITED	Manchester	A	0
@@ -1689,8 +1691,6 @@ EGGFREE CAKE INN MK LIMITED	Milton Keynes	A	0
 EGYCO FOR CUSTOMS CLEARANCE LTD	Manchester	A	0
 EHYBRID LTD	Morden	A	0
 Eid Halal Meat ltd	Middlesex	A	0
-Eiffage Genie Civil UK	Milton Keynes	A	0,4,7
-EJG BUILDERS LTD	Mansfield	A	0
 Ekantika Limited	Manchester	A	0
 EKCO CLOUD AND SECURITY LIMITED	Milton Keynes	A	0
 EKCS UK Limited	Milton Keynes	A	0
@@ -1699,7 +1699,6 @@ Elcometer Limited	Manchester	A	0
 Electric Systems Limited	Manchester	A	0
 Electrical and Mechanical & Cooling Ltd	Middlesbrough	A	0
 Electricom Limited	Manchester	A	0
-Electrification Solutions Limited	Manchester	A	0
 ELECTRO DRAGON LTD T/A COSMO WORLD BUFFET RESTAURANT MANCHESTER	Manchester	A	0
 Electron-X LTD	Milton Keynes	A	0
 ELECTRONETIX LIMITED	Milton Keynes	A	0
@@ -1797,6 +1796,7 @@ Essel Innovation and Development Services Limited	Maidstone	A	0
 ESSENTIAL BARGAINS LIMITED	Manchester	A	0
 Essentra plc	Milton Keynes	A	0,4,7
 Esso Service Station Ardwick	Manchester	A	0
+ESSO WHOLESALE LTD	Manchester	A	0
 Este Medical Group (Manchester) Limited	Manchester	A	0
 Esteve Pharmaceuticals Ltd	Maidenhead	A	0
 Esvaran Foods Mills Ltd	Morden	A	0
@@ -1934,7 +1934,6 @@ Fireaway Woodhouse Ltd	Mansfield	A	0
 Fireglass Direct Ireland Ltd	Magherafelt	A	0
 Firemind Ltd	Maidstone	A	0,4
 Firetech (UK) Limited	Manchester	A	0
-Firmer Terrain Ltd.	Milton Keynes	A	0
 FIRST CHOICE ALUMINIUM H & P LIMITED	Manchester	A	0
 First Choice Care Limited	Middlesex	A	0
 First Circle Packaging Limited	Milton Keynes	A	0
@@ -2067,7 +2066,6 @@ GAJ CONSTRUCTION LTD	Manchester	A	0
 GAK ENTERPRISES LTD	Milton Keynes	A	0
 Galaxy Foods Limited	Milton Keynes	A	0
 Galaxy Mobiles Ltd	Manchester	A	0
-Garden360 Landscaping Ltd	Manchester	A	0
 GARLINGE UK LIMITED T/A COSTCUTTER	Margate	A	0
 GARSTON TRADING LTD	Manchester	A	0
 GB Healthcare Group Ltd	Mitcham	A	0
@@ -2076,7 +2074,6 @@ GB Maintenance Solutions Ltd	Morden	A	0
 GB MCR Group Limited Trading as German Donor Kebab	Manchester	A	0
 GCTEA Limited	Manchester	A	0
 GE & SW OAKES	Middlewich	A	0
-Geely Auto UK Limited	Milton Keynes	A	0,4
 Geldenhuys Limited	Molesey	A	0
 Gemini Exclusive Care Ltd	Milton Keynes	A	0
 GEMMOLOGY ROCKS LIMITED	Maidstone	A	0
@@ -2159,6 +2156,7 @@ GMCVO	Manchester	A	0
 GMO GlobalSign Limited	Maidstone	A	0,4
 GN RETAILERS LIMITED	Manchester	A	0
 GND Support Ltd	Milton Keynes	A	0
+Go Flourish	Munlochy	A	9
 GO To DOC	Manchester	A	0
 Gobind Food Limited	Middlesex	A	0
 GoChurch Global Ltd	Manchester	A	1,9,10
@@ -2326,6 +2324,7 @@ HANSON QUARRY PRODUCTS EUROPE LIMITED	Maidenhead	A	0,4
 Haowei Property Limited	Manchester	A	0,4
 Happy Adventures Tourism UK Limited	Manchester	A	0
 Harasoft Technologies Limited	Milton Keynes	A	0
+Hardlife UK Ltd	Milton keynes	A	0
 HARI & SAV'S LTD	Manchester	A	0
 Harlequin Software Ltd	Marlborough	A	0
 Harnbury Holdings Limited	Manchester	A	0
@@ -2513,7 +2512,6 @@ I N Fabrication Ltd	Mansfield	A	0
 I&A TRANSPOT LTD	Manchester	A	0
 I-COM	Manchester	A	0
 i5 Solutions Global Holdings UK Limited	Manchester	A	0
-IB BARBER COULSDON LTD	Mitcham,	A	0
 IBA ADVERTISING UK LIMITED	Manchester	A	0
 IBERICA DE COMPRAS CORPORATIVAS SL	Milton Keynes	A	4
 IBRAHIM FABRICS LIMITED	Manchester	A	0
@@ -2531,6 +2529,7 @@ IDEAL LOGISTICS & SERVICES LTD	Manchester	A	0
 IDEAL ONLINE LIMITED	Manchester	A	0
 Ideal Recycling Limited	Manchester	A	0
 IDUNA OMA LIMITED	Manchester	A	0
+IE SERVICES LTD	Morden	A	0
 IES Utilities Group Ltd	Manchester	A	0
 IFIXXTECH LTD	Manchester	A	0
 Ignite Health Care Ltd	Manchester	A	0
@@ -2667,6 +2666,7 @@ J Extra Mile Ltd	Middlesex	A	0
 J K Shah Limited	Manor Park	A	0
 J N Wright and Son	Melton Mowbray	A	0
 J NAILS AND SPA LTD	Milton Keynes	A	0
+J&H GLOBAL UK LTD	Manchester	A	0
 J&K Coaches Ltd	Magherafelt	A	0
 J&P ACCOUNTANTS LIMITED	Manchester	A	0
 J&Z Joinery Ltd	Manchester	A	0
@@ -2694,7 +2694,6 @@ JAPAFLEX LTD	Middlesbrough	A	0
 Japan Cars UK Ltd	Middlesex	A	0
 Jardines(UK) Ltd	Milton Keynes	A	0
 Jasmine Business Solutions Ltd	Milton Keynes	A	0
-JASNAS LIMITED	Merseyside	A	0
 Jav's Hairdresser Limited	Middlesex	A	0
 Jay & Sons Limited	Maesteg	A	0
 JAY MATAJI LIMITED T/A HILLFIELD NEWSAGENTS	Morden	A	0
@@ -2712,6 +2711,7 @@ Jegatheeswaran Janaththakan	Manchester	A	0
 Jehangiri Polo Limited	Maidenhead	A	11
 Jemcare Care Agency	Maryport	A	0
 JERK JUNCTION TRAFFORD LTD	Manchester	A	0
+Jersey Road Limited	Milton Keynes	A	0
 Jess Flowers Limited	Middlesex	A	0
 JESTIN ANABELLE SERVICES LIMITED	Milton Keynes	A	0
 JEYA ENTERPRISES LTD T/A ESSO	Milton Keynes	A	0
@@ -2736,6 +2736,7 @@ JMW Solicitors LLP	Manchester	A	0
 Joan Technologies Ltd	Milton Keynes	A	0
 JOESYL COURIER SERVICES LIMITED	Middlesex	A	0
 Johav Care Support Healthcare Limited	Milton Keynes	A	0
+John & Laura Renwick t/a J & L Renwick	Maldon	A	0
 John Atkinson Interiors Limited	Morley	A	0
 JOHN BULL CONVENIENCE STORE	Mexborough	A	0
 John Cotton Group Limited	Mirfield	A	0
@@ -3045,6 +3046,7 @@ LILY'S INDIAN VEGETARIAN DELI LTD T/A LILY'S DELI	Manchester	A	0
 Limagrain UK Limited	Market Rasen	A	0,4
 LIME LOUNGE (HIGH LANE) LIMITED	Manchester	A	0
 LINCO CARE LTD	Manchester	A	0
+Linear Building Innovations Ltd	Milton Keynes	A	0
 LINEAR MOMENTUM TRADERS LIMITED	Monmouth	A	0
 Lingam Ltd	Maidstone	A	0
 Link care solutions limited	Manchester	A	0
@@ -3123,7 +3125,8 @@ Lucknow Junction	Manchester	A	0
 LUCKY MAMA LTD	Manchester	A	0
 Lucky News	Maidstone	A	0
 LUCKY SCHOOL UNIFORM LTD	Manchester	A	0
-LUMMUS CONSULTANTS INTERNATIONAL LT	Milton Keynes	A	0
+LUMMUS CONSULTANTS INTERNATIONAL LT	Maidenhead	A	0
+LUNEX LIMITED	Manchester	A	0
 LUTON ENGINEERING SERVICES (SOUTHWEST) LTD	Manchester	A	0
 LUV2SLEEP LIMITED	Manchester	A	0
 Luvia Digital Ltd	Milton Keynes	A	0
@@ -3234,6 +3237,7 @@ Manchester Active Limited	Manchester	A	0
 Manchester Airport plc	Manchester	A	0
 MANCHESTER BLINDS LTD	Manchester	A	0
 Manchester Carpet and Flooring Ltd	Manchester	A	0
+Manchester Cathedral	Manchester	A	0
 MANCHESTER CD LTD T/A CHENNAI DOSA	Manchester	A	0
 MANCHESTER CENTRAL CONVENTION COMPLEX LTD	Manchester	A	0
 Manchester Chinese Academy of Dance Ltd	Manchester	A	0
@@ -3290,6 +3294,7 @@ Mansfield Nottingham Specsavers Limited	Mansfield	A	0
 Mansfield Town Football Club Limited	Mansfield	A	11
 Mansfield Town Football Club LTD	Mansfield	A	0
 Manshi Manchester Limited	Manchester	A	0
+MANTILLA NETWORK LTD	Manchester	A	0
 Manton Grange Farms	Marlborough	A	0
 Manton Park Farms Limited	Malborough	A	11
 Mantra Learning	Middleton	A	0
@@ -3356,6 +3361,7 @@ MASSALA LTD	Middlesbrough	A	0
 MAST UK LTD	Manchester	A	0
 MASTER CUT KENT LTD	Margate	A	0
 Master Motors MCR LTD	Manchester	A	0
+MatchWornShirt Ltd	Manchester	A	0
 Materials Processing Institute	Middlesbrough	A	0
 Matlockphones Ltd	Matlock	A	0
 Matrix Properties Services Limited	Mitcham	A	0
@@ -3375,9 +3381,10 @@ Maxwell Style Ltd	Manchester	A	0
 Maya Home Textile	Manchester	A	0
 Maycroft Dental Practice	Moreton	A	0
 Mayfield Cricket Club	Mayfield	A	11
+Mayfield Rose and Crown Ltd	Mayfield	A	0
 Mayfield School Ltd	Mayfield	A	0
 Maymana Market Ltd	Maidstone	A	0
-Mayo Engineering Ltd	March	A	0
+Mayo Engineering Ltd	Mansfield	A	0
 Mayphil (UK) Limited	Merthyr Tydfil	A	0
 MAYRES TRADING LTD	Manchester	A	0
 Mazaa Taste Ltd. T/ A Mazaa	Manchester	A	0
@@ -3531,6 +3538,7 @@ MISBAH ENTERPRISES LTD	Milton Keynes	A	0
 Miss Bold Ltd	Manchester	A	0
 Mission Foods Europe	Middlesex	A	0,4,7
 Mission Mars Limited	Manchester	A	0
+Mission Mars People Limited	Manchester	A	0
 Missionaries of Charity Brothers	Manchester	A	1,10
 Mistley Cricket Club	Manningtree	A	11
 Mitcham Dental Care	Mitcham	A	0
@@ -3539,6 +3547,7 @@ Mitcham International Dental Centre	Mitcham	A	0
 Mitcheldean Surgery	Mitcheldean	A	0
 Mitre Maintenance Ltd	Manchester	A	0
 Mitsubishi Pencil Co UK Ltd	Milton Keynes	A	4
+Mitti Operations (UK) Limited	Manchester	A	0,4
 MIXX MAGIC LTD	Manchester	A	0
 MJ Booze Ltd. T/As Maidenhead Food & Wine	Maidenhead	A	0
 MK ANALYTICS LTD	Milton Keynes	A	0
@@ -3819,7 +3828,6 @@ Next Level Exhibition Services Ltd	Maidenhead	A	0
 NEXT MOVE ESTATES LTD	Manchester	A	0
 Nextgen Automation Limited	Manchester	A	0
 NextGen Planners Limited	Manchester	A	0
-Nextview Consulting UK Limited	Manchester	A	0
 NEXUS BULIDERS (MCR) LTD	Manchester	A	0
 Nexus En Ltd T/A ProTax Plus Accountants	Manchester	A	0
 NFE STRUCTURAL LIMITED	Manchester	A	0
@@ -3899,7 +3907,6 @@ Novastar Infotech Limited	Milton Keynes	A	0
 NOVATECH MBL LTD T/A PEHNAWAH	Manchester	A	0
 NOVEMBER CUBES LIMITED	Mitcham	A	0
 NOVUS ERA LTD	Manchester	A	0
-Now Fix Ltd	Milton Keynes	A	0
 NQ Candy Consultants Ltd	Manchester	A	0
 NQ Management Limited	Manchester	A	0
 NQ64 Arcade Bars Ltd	Manchester	A	0
@@ -3911,6 +3918,7 @@ NS E WORKS LTD	Maidenhead	A	0
 NS Services Ltd	Manchester	A	0
 NSK Europe Limited	Maidenhead	A	0,4
 NSP Cases Limited	Maidstone	A	0
+NT HOTELS LTD	Mitcham	A	0
 NU WEB SYSTEMS LTD	Manchester	A	0
 Nubetech Limited	Maidstone	A	0
 Nuclear Decommissioning Authority	Moor Row	A	0
@@ -3959,7 +3967,6 @@ OLLIE CARE ALLIANCE LTD	Manchester	A	0
 Ollier Smurthwaite Architects Limited	Manchester	A	0
 Omah International Ltd (Operating Address)	Manchester	A	0
 Omega Maintenance Services Limited	Morden	A	0
-Ometis Ltd	Market Harborough	A	0
 OMF International	Manchester	A	0,1,9,10
 Omnisports Limited	Manchester	A	0
 OMRON ELECTRONICS LIMITED	Milton Keynes	A	0,4
@@ -3972,7 +3979,6 @@ One Heritage Property Development Limited	Manchester	A	0
 ONE HOME MINIMART LTD	Manchester	A	0
 One Plus Restaurant Limited	Manchester	A	0
 One Polo Limited	Maidstone	A	0
-One Search Ltd	Mayfair	A	0
 One Step Beyond Flooring Wholesale Ltd	Mitcham	A	0
 ONE STOP SHOP FITTINGS LTD	Manchester	A	0
 One World Realty Ltd	Manchester	A	0
@@ -4200,7 +4206,6 @@ Polti (UK) Limited	Manchester	A	0
 Popup Asylum LTD	Manchester	A	0
 Port Street Car Park Limited	Manchester	A	0
 Port2Port Maritime Security Limited	Manchester	A	0
-Porter & Lambert UK Ltd	Manchester	A	0
 PorthouseDean Ltd	Manchester	A	0
 Portland College	Mansfield	A	0
 PORTWAY CONVENIENCE LIMITED	Manchester	A	0
@@ -4233,6 +4238,7 @@ Premier Care Plus Ltd	Mold	A	0
 Premier Nursing Agency Ltd	Mansfield	A	0
 Premier Paper Group Ltd	Minworth	A	0,4
 PRESBYTERIAN CHURCH OF GHANA MIDLAND DISTRICT	Milton Keynes	A	0,1,9,10
+PRESIDENTIAL CARE LIMITED	Milton Keynes	A	0
 Prestige Associates Group Ltd	Manchester	A	0
 PRESTIGE HOME CARE LIMITED	Maidenhead	A	0
 Prestige Kitchen and Bedroom Limited	Middlesex	A	0
@@ -4340,6 +4346,7 @@ QQS 786 LTD	Manchester	A	0
 QSR Trading Limited	Meriden	A	0
 QUALITASCARE LIMITED	Morecambe,	A	0
 Qualitetch Components Ltd	March	A	0
+QUALITY FOOD INGREDIENTS COMPANY LIMITED	Middlesex	A	0
 Quality Life Matters Care Services Ltd	Milton Keynes	A	0
 Qualtex	Manchester	A	0
 Quantum 4 Ltd	Market Harborough	A	0
@@ -4373,6 +4380,7 @@ R.B. PLANT CONSTRUCTION LIMITED	Maidstone	A	0
 R.P.G SIGNHIRE LIMITED	Middlesex	A	0
 R2 Management Ltd	Malmesbury	A	0
 R2S Technologies Ltd	Manchester	A	0
+RA Accountants & Tax Advisors Limited	Middlesex	A	0
 RA BREAKDOWN RECOVERY LTD	Manchester	A	0
 RADAMIS FLOATING HOTELS LTD	Manchester	A	0,2
 RADCLIFFE CARE HOME LTD	Mirfield	B	0
@@ -4443,6 +4451,7 @@ RAYYAN CARES LIMITED	Manchester	A	0
 Raza Home Care Ltd	Morden	A	0
 RAZOR GROUP ACQUISITION VIII LTD	Milton Keynes	A	0
 RB CHEF LTD	Macclesfield	A	0
+RB TRAVELS LTD	Manchester	A	0
 RBB BUILDING LTD	Mitcham	A	0
 RBC Group	Melton Mowbray	A	0
 RCCG - Jubilee Church Manchester	Manchester	A	0,1,10
@@ -4475,7 +4484,6 @@ Red Production Company Limited	Manchester	A	3
 RED PYTHON LTD T/A SUBWAY	Middlesex	A	0
 Red Rocks Nursing Home Ltd	Merseyside	A	0
 RED&ORANGE LIMITED	Manchester	A	0
-Redboon Consultancy Services Ltd	Milton Keynes	A	0
 Redburn Utilities Ltd	Manchester	A	0
 Redcar Borough Bears Ltd	Middlesbrough	A	11
 Redditch Ventures Limited T/A Papa John's Pizza	Manchester	A	0
@@ -4530,6 +4538,7 @@ Rhenus Home Delivery Limited	Manchester	A	0,4,7
 Rhenus Logistics Limited	Manchester	A	0,4,7
 RHI Transport Ltd	Middlewich	A	0
 Rhodes Consulting Ltd	Manchester	A	0
+Rhombus Care Group Ltd	Manchester	B	0
 Ria Postal Limited T/A Post Office	Manchester	A	0
 Riaz Ibrahim Ltd	Manchester	A	0
 Ribbon Communications UK Ltd	Maidenhead	A	0,4
@@ -4600,6 +4609,7 @@ Ross Agri Services	Montrose	A	0
 Ross-shire Engineering Ltd	Muir of Ord	A	0
 Rossie Secure Accommodation Services	Montrose	A	0
 roswick ltd	Manchester	A	0
+Roth & Mogul Media Holdings Ltd	Manchester	A	0
 Rotherwood Healthcare (Colwall) Limited	Malvern	A	0
 Round Corner Brewing	Melton Mowbray	A	0
 Roundwood Surgery	Mansfield	A	0
@@ -4654,6 +4664,7 @@ S. Luca of Musselburgh Ltd	Musselburgh	A	0
 S.J.M. Limited trading as SJM Concerts	Manchester	A	0,3
 S.Satha & Co Limited	Manor Park	A	0
 S2 FOODS LIMITED T/A PEP'S PIRI PIRI	Manchester	A	0
+S2S SECURITY LTD	Manchester	A	0
 SAA RESTAURANT LTD	Manchester	A	0
 SAAJAN SAVORIES LIMITED	Manchester	A	0
 Saams Function Hall Limited T/A Saams Function Hall	Morden	A	0
@@ -4677,7 +4688,6 @@ SAFECARE CHRYSALIS LTD	Magherafelt	A	0
 SAFEGUARDING SECURITY SOLUTIONS LTD	Manchester	A	0
 SAFEM Ltd	Milton Keynes	A	0
 Safenames Ltd	Milton Keynes	A	0
-SafetyCulture (UK) Ltd	Manchester	A	0,4
 Safi Global Limited	Manchester	A	0
 SAG Living Hope Limited	Milton Keynes	A	0
 SAGA MOTOR GROUP LTD	Manchester	A	0
@@ -4735,7 +4745,6 @@ SAS MCR Ltd	Manchester	A	0
 SAS Software Limited	Marlow	A	0,4
 SASU LIMITED T/A WOLVERTON STATION BARBER	Milton Keynes	B	0
 Sathy Estates (Lettings) LTD	Middlesex	A	0
-Satkohis Empire Ltd	Morden	A	0
 Saver Express Retail Limited	Manchester	A	0
 Savers Express Limited t/a Premier	Manchester	A	0
 Sayona Bolton Ltd	Manchester	A	0
@@ -4756,6 +4765,7 @@ Schofield and Bloom Ltd	Manchester	A	0
 Schueco UK Limited	Milton Keynes	A	0
 SCHUNK Intec Limited	Milton Keynes	A	0
 Schwing Stetter (UK) Ltd	Marlow	A	0,4
+Scientifica Ltd	Maidenhead	A	0
 SCISSORS CUT LTD	Morden	A	0
 SCORPAY CONSULTANCY LTD	Manchester	A	0
 SCOTT MARINE CONSULTANTS LTD	Milton Keynes	A	0
@@ -4978,6 +4988,7 @@ SOCOMFY LTD	Manchester	A	0
 SOFA LOUNGE LIMITED	Milton Keynes	A	0
 Sofico Services UK LTD	Malvern	A	0
 Soft & Fresh Ltd	Manchester	A	0
+Softcat plc	Marlow	A	0
 SOFTFIX LIMITED	Manchester	A	0
 SOHAL HEALTHCARE LTD	Maldon	A	0
 SOK Group Ltd	Milton Keynes	A	0
@@ -5036,7 +5047,6 @@ Spirit Bridge Limited	Manchester	A	0
 Spitfire Creative Technologies	Margate	A	0
 SPLACE.WORLD LTD	Macclesfield	A	0
 SPM Plastics Limited t/a UPG International	Mid Glamorgan	A	0
-Spoormaker and Partners UK Ltd	Maidenhead	A	0
 Sport Taekwondo UK LImited	Manchester	A	11
 Sporting Knowledge Solutions Ltd	Manchester	A	0
 Sports Cars (England) Acquisitions Limited	Malvern	A	0
@@ -5121,7 +5131,6 @@ Sterling Meat Company Ltd	Manchester	A	0
 Sterling Partners Limited	Manchester	A	0
 STHAN M1 LTD	Manchester	A	0
 Stitches Tailoring Limited	Manchester	A	0
-Stockport Ventures Pizza Ltd t/a Papa John's Pizza	Manchester Denton	A	0
 Stone Paving Direct Limited	Milton Keynes	A	0
 Stone Solutions Stonemasons Ltd	Magherafelt	A	0
 Stone Spar Stores Ltd	Manchester	A	0
@@ -5180,7 +5189,6 @@ SUPERIOR SUSHI LTD	Milton Keynes	A	0
 SUPERIORZ TECH LTD	Manchester	A	0
 Supersonicz Limited	Manchester	A	0
 SUPPIAH MANOHARAN TRADING AS MORLEYS	Mitcham	A	0
-SUPPORT HEALTH CARE LTD	Manchester	A	0
 SUPREME CHILD CARE LTD	Manchester	A	0
 Sureskumar Kandiah (Sole trader)	Milton Keynes	A	0
 Surface Measurement Systems Limited	Middlesex	A	0
@@ -5326,7 +5334,6 @@ Telling Trade UK Limited	Manchester	A	0,4
 Teltonika United Kingdom Ltd	Manchester	A	0
 Templeton Dental Ltd	Milton-Under-Wychwood	A	0
 Tender Hands LTD	Milford	A	0
-Tender Touch Hair Studio Limited	Milton Keynes	A	0
 Tennants Distribution Limited	Manchester	A	0
 Tenos Ltd	Manchester	A	0
 Tensor Media Group Ltd	Maidstone, Kent	A	0
@@ -5356,7 +5363,6 @@ The Aime Group Ltd	Mitcham,	A	0
 The Alexandra Practice	Manchester	A	0
 THE ANCOATS VAPE LOUNGE LTD	Manchester	A	0
 The Andes Restaurant Ltd	Musselburgh	A	0
-THE APOSTOLIC CHURCH (LAWNA) MANCHESTER	Manchester	A	1
 The Arabic Church in Manchester	Manchester	A	1
 The Avenue Care Home Limited T/A The Avenue Care Home	Malvern	A	0
 THE BD KEBAB LIMITED	Manchester	A	0
@@ -5393,7 +5399,6 @@ The Dental Suite Hounslow	Middlesex	A	0
 THE DHAMMADHIPATI VIHARA (LONDON)	Middlesex	A	1,10
 The Essential English Centre Ltd	Manchester	A	0
 THE EXTREME STUNT SHOW LIMITED	Malmesbury	A	3
-The Ferntree Support Ltd	Milton Keynes	A	0
 The Forest of Marston Vale Trust	Marston Moretaine	A	0,9
 THE FOUR MODEL MANAGEMENT LTD	Manchester	A	3
 The Freemount	Manchester	A	0
@@ -5581,6 +5586,7 @@ Trade and Smile UK Ltd	Maidstone	A	0
 Tradebe Management Limited	Marlow	A	0,4
 Trafford Glass Ltd	Manchester	A	0
 Trafford Joinery Limited	Manchester	A	0
+Trafford Leisure CIC	Manchester	A	0
 Trafford Windows Manchester Ltd	Manchester	A	0
 Trams UK Limited T/A Dosa Express	Manchester	A	0
 TRANSFIT WELLNESS LIMITED	Manchester	A	0
@@ -5680,7 +5686,7 @@ UK Planet Tools	Milton Keynes	A	0
 UK POWER GENERATORS LTD	Manchester	A	0
 UK SIGN & PRINT LIMITED	Manchester	A	0
 UK Speeder Consulting Ltd	Manchester	A	0
-UK Sports Institute	Manchester	A	0,11
+UK Sports Institute	Marlow	A	0,11
 UK TOGETHER LIMITED	Manchester	A	0
 UK Water Plus Ltd	Manchester	A	0
 UK WS IMPORT LTD	Milton Keynes	A	0
@@ -5740,6 +5746,7 @@ USTAY GLOBAL LTD	Manchester	A	0
 Uthaya(uk) Ltd	Middlesbrough	A	0
 UV PHOTOGRAPHY LTD	Maidstone	A	0
 UXV HOLDINGS LIMITED	Manchester	A	0
+V & L CORPORATION LTD	Melton Mowbray	A	0
 V S Trading Limited	Maidenhead	A	0
 V-Square Technologies Ltd	Milton Keynes	A	0
 V4 Architects Ltd	Milton Keynes	A	0
@@ -5793,6 +5800,7 @@ Viamaster International Limited	Morley	A	0
 Vibes Trading Ltd	Manchester	A	0
 Victor Buyck Steel Construction UK Ltd	Margam	A	0,4
 VICTORIA APARTMENTS MIDDLESBROUGH LTD	Middlesbrough	A	0
+VICTORIA HOUSE (WALLASEY) LTD T/A VICTORIA HOUSE RESIDENTIAL CARE HOME	Merseyside	A	0
 Victoria's Smile Limited	Middlesex	A	9
 Vida Consultancy Ltd t/a Maclynn	Mayfair	A	0
 VIDHYA LTD	Manchester	A	0
@@ -5808,7 +5816,6 @@ VIP MEET & GREET SERVICES LTD	Morden	A	0
 Virax Biolabs (UK) Limited	Maidstone, Kent	A	0
 Vishram Nautam Patel	Manchester	A	0
 Vision Old Field Equipment Limited	Morden	A	0
-Vision Right Ltd	Monifieth	A	0
 Vision SS Limited	Milton Keynes	A	0
 Vision Survey Ltd	Manchester	A	0
 Vision Warehouse Limited	Middlesex	A	0
@@ -5839,6 +5846,7 @@ Volvo Car Financial Services UK Ltd	Maidenhead	A	0
 Volvo Car UK	Maidenhead	A	0,4,7
 Volvo Construction Equipment Haulers Limited	Motherwell	A	0,4
 Vortex Liquid Biopsy Solutions Ltd	Manchester	A	0
+VRDDHI RESTAURANTS Limited T/a The Souvlaki	Margate	A	0
 Vypr Validation Technologies Limited	Manchester	A	0
 W & W Wholesale Limited	Manchester	A	0
 W.E.Textiles Ltd	Manchester	A	0
@@ -5891,6 +5899,7 @@ Welcomm Communications Ltd.	Market Harborough	A	0
 Well Dunn Limited	Manchester	A	0
 Wellington Healthcare Limited	Manchester	A	0
 Werit UK Limited	Manchester	A	0
+Wernick Buildings Ltd	Margam	A	0
 West London Foods Covent Garden Ltd	Middlesex	A	0
 West Nottinghamshire College	Mansfield	A	0
 West park Mini Mart	Maidstone	A	0
@@ -5903,7 +5912,6 @@ Westwood Homecare (NORTHWEST) LIMITED	Manchester	A	0
 WH 459 Limited	Matlock	A	0
 Whale and dolphin Conservation	Moray	A	9
 Whiskey Villa Ltd	Manchester	A	0
-WHITE CHILLI LTD TA INDIAN VILLA	Motherwell	A	0
 WHITE EAGLES GEN TRADING LTD	Manchester	A	0
 White Lodge Care Home	Marlow	A	0
 Whitegate & Co Accountants Ltd	Manchester	A	0
@@ -5920,6 +5928,7 @@ WICKED NIGHTS LIMITED	Manchester	A	0
 WICLAN LIMITED	Manchester	A	0
 WIDE SOLUTION LTD	Manchester	A	0
 Wiki Networks Limited	Mitcham	A	0
+Willan House (Stainfield) Limited	Market Rasen	A	0
 William Elliott Limited	Mildenhall	A	0
 William Harper	Midhurst	A	11
 Willow Support Ltd	Marlow	A	0
@@ -5968,6 +5977,7 @@ Woodlands Care Centre	Macclesfield	A	0
 Woodley Hotels (Dorset) Ltd T/A Kelstone Court Nursing Home	Morden	A	0
 Woodrowe Healthcare Ltd	Markfield	A	0
 WORD OF HOPE BIBLE CHURCH	Manchester	A	0,1,10
+Wordsmith Awards/ Young Identity	Manchester	A	0
 WorkBuzz Analytics Limited	Milton Keynes	A	0
 WORKFORCE RECRUITMENT SOLUTIONS LTD	Manchester	A	0
 WorkForce Software Limited	Milton Keynes	A	0
@@ -6010,6 +6020,7 @@ Yamaha Music Europe GmbH (UK)	Milton Keynes	A	0,3,4
 Yamin Ltd - t/as The Spice Room	Moreton-In-Marsh	A	0
 YAPI LIMITED	Maidenhead	A	0
 Yardi Systems Limited	Milton Keynes	A	0,4
+Yaya's Grill Ltd t/as Yaya's Restaurant	Manchester	A	0
 YELLOWFIN EMEA LTD	Milton Keynes	A	4
 YEO Messaging Ltd	Matlock	A	0
 Yexle Limited	Milton Keynes	A	0,4

@@ -58,7 +58,6 @@ AL RAHEEM JEWELLERS LIMITED	London	A	0
 AL RAUF JEWLERS	Burnley	A	0
 Alan James & Sons	Pembrokeshire	A	0
 Alan Johnston Partnership Limited	Liverpool	A	0
-ALDBROOK LIMITED T/A JALSA GHAR	Dunmow	A	0
 ALDRIDGE TRADING LTD T/A Papa Johns Pizza	Coventry	A	0
 Alec Jarrett Limited	Bristol	A	0
 Alex Williams t/a JOHN ROLLINS INVESTMENT / CBS	Swansea	A	0
@@ -152,7 +151,7 @@ Big Joes Seafood Limited T/a Big Joes Fish and Chips	England	A	0
 Big Joints Ltd	London	A	0
 Billie Jean King Cup Limited	London	A	0
 BILLY'S J LTD	Rotherham	A	0
-Birmingham Jami Masjid & Islamic Centre	Birmingham	A	1
+Birmingham Jami Masjid & Islamic Centre	Birmingham	A	0,1,10
 Birmingham Jewish Community Care	Birmingham	A	0
 Birmingham Joinery Ltd	Birmingham	A	0
 BIRYANI JUNCTION Ltd	Kingsley Road	A	0
@@ -165,6 +164,7 @@ Bollywood Junction Ltd	Milton Keynes	A	0
 Bombay Junction Tikaway Limited	Leeds	A	0
 Brad Enterprise Limited T/A Phone Junkies	Taunton	A	0
 BRANDS BY JANAN (CHEETHAM HILL) LIMITED	Manchester	A	0
+BRANDS BY JANAN (CHEETHAM HILL) LIMITED T/A JANAN	Manchester	A	0
 BRANDS BY JANAN (MANCHESTER) LIMITED	Manchester	A	0
 Bridal Junction Ltd	London	A	0
 Bristol786 Limited, T/a Papa John's	Bristol	A	0
@@ -216,7 +216,6 @@ Charles Jeffrey Loverboy Limited	London	A	0
 Charles Jordan Construction Ltd	Birmingham	A	0
 Charlton Hill Surgery J82025	Andover	A	0
 CHASE JOINERY CONTRACTS LTD	London	A	0
-Cheek by Jowl Theatre Company Limited	London	A	3
 CHEN JIE SOLICITORS LTD	Glasgow	A	0
 Cherubim and Seraphim Movement Church, Jehovah Jireh District, Ayo Ni o UK	Cheetham Hill	A	1
 Chicken Junction Ltd	London	A	0
@@ -304,6 +303,7 @@ Dr Julian Medical Group Ltd	Kent	A	0
 Dr M J Cockerill	Coventry	A	0
 Drink Junction Ltd	Twickenham	A	0
 Drs S and J Dunn	Dumbarton	A	0
+DSSB Merry Hill Ltd T/A Guardian Jewellery	West Midlands	A	0
 Dubai Gold Jewellers Ltd	Manchester	A	0
 DURACHEM LTD TRADING AS JACKMANS PHARMACY	Herts	A	0
 DURGA AND SONS LTD T/A Jay Shree Krishna Jewellers UK	South Harrow	A	0
@@ -444,6 +444,7 @@ Her Juno Ltd	London	A	0
 Hiden Japanese Curry Lab	London	A	0
 HIGHER JUMP LOGISTICS LTD	Northampton	A	0
 Highland Sporting Estate (Mr Mark JAM Diks)	Tomintoul	A	0
+Hikari (JP) Limited	Leeds	A	0
 Hill House International Junior School	London	A	0
 Hipart Om Ltd. T/A Jotmans Store	Essex	A	0
 Hir Foods LTD T/A Jashir	Oakham	A	0
@@ -554,6 +555,7 @@ J F Polo Ltd	Bicester	A	11
 J F Stone Investment Limited T/A The American Dry Cleaning Company	London	A	0
 J Floris Ltd	London	A	0
 J Forrest & Son	Lockerbie	A	0
+J G Clifford Dispensing Chemist	Huntingdon	A	0
 J G Orr Limited	Cupar	A	0
 J G Pears (Newark) Ltd	Newark	A	0
 J G Wang & Co ltd	Sudbury	A	0
@@ -659,11 +661,12 @@ J&C Soul CIC	London	A	0,9
 J&D Pierce Contracts Limited	Glengarnock	A	0
 J&D UK immigration Services LTD.	Oldbury	A	0
 J&D Wilkie Ltd	Kirriemuir	A	0
-J&E Group Ltd	Stirlingshire	A	0
+J&E Group Ltd	Glasgow	A	0
 J&E Shepherd	Edinburgh	A	0
 J&F FOODS LTD	Lowestoft	A	0
 J&G Meakin Cricket Club	Stoke-on-Trent	A	11
 J&G TILING LTD	London	A	0
+J&H GLOBAL UK LTD	Manchester	A	0
 J&I Cleaning Services Ltd	Eastcote	A	0
 J&I ELECTRONICS LIMITED	London	A	0
 J&I GROUP LTD	London	A	0
@@ -681,6 +684,7 @@ J&K Services Limited T/A L & D News & Post Office	Luton	A	0
 J&L Gibbons LLP	London	A	0
 J&L Logistics Ltd	Radcliffe	A	0
 J&M Bargains Limited	London	A	0
+J&M Care Ltd	Orton Southgate	A	0
 J&MHEALTHCARE LTD	Peterborough	A	0
 J&N Family Choice Ltd	Bedford	A	0
 J&NT LTD trades as Shree Shringar	Leicester	A	0
@@ -1140,7 +1144,7 @@ Jamie Fobert Architects	London	A	0
 Jamie Wilson Productions Ltd	Sutton	A	3
 Jamieson & Carry	Aberdeen	A	0
 Jamieson Corporate Finance LLP	London	A	0
-Jamieson Management (Scotland) Ltd	Invergordon	A	0,8
+Jamieson Management (Scotland) Ltd	Alness	A	0,8
 Jamil & Munir Akhtar T/A J&M Halal Mini Market	Bradford	A	0
 JAMIL MANGAL TRAVEL & TOURS LIMITED	Edgware	A	0
 JAMIL'S BARBER LTD	London	A	0
@@ -1235,11 +1239,10 @@ JAPAFLEX LTD	Middlesbrough	A	0
 Japan Agency for Medical Research and Development	London	A	0
 Japan Airlines Co. Ltd	London	A	0,4
 JAPAN AT UK LIMITED	London	A	0
-Japan Auto Sales Ltd	Tipton	A	0
+Japan Auto Sales Ltd	Birmingham	A	0
 JAPAN AUTOPARTS LTD	Bristol	A	0
 Japan Bank for International Cooperation	London	A	0,4,7
 Japan Cars UK Ltd	Middlesex	A	0
-Japan Centre Group Ltd	Park Royal	A	0
 Japan Centre Retail Ltd	Wembley	A	0
 JAPAN CRAFT LTD	London	A	0
 Japan Derby Ltd	Derby	A	0
@@ -1268,6 +1271,7 @@ JAPZ IT Ltd	Chelmsford	A	0
 Jaquar and Company Private Ltd	Leeds	A	0
 JAR FRIENDS LTD	Romford	A	0
 JAR SOFTWARES LONDON LTD	London	A	0
+Jar Tracking Limited	London	A	0
 JARA FINANCE LTD	Birmingham	A	0
 Jara Solutions Ltd	Reading	A	0
 Jara Trading Limited	London	A	0
@@ -1333,10 +1337,11 @@ JASMINE JEWELLERY LTD	Bradford	A	0
 Jasmine News Limited	London	A	0
 JASMINE TAKEAWAY	West Midlands	A	0
 Jasmine Thai Limited	Exeter	A	0
-JASNAS LIMITED	Merseyside	A	0
+JASNAS LIMITED	West Kirby	A	0
 Jasnav Street Food Limited	New Mills	A	0
 JASNOOR FOOD AND WINE LIMITED	Enfield	A	0
 Jason Bruges Studio Ltd	London	A	0
+JASON GILLETT GROUNDWORKS LIMITED	Oxford	A	0
 Jason Hylton Court Nursing Home	Swadlincote	A	0
 Jason Maguire Ltd t/a Ivy Lodge Farm	Gloucester	A	0
 Jason Shop Fittings	Ormskirk	A	0
@@ -1348,6 +1353,7 @@ Jaspa (UK) Limited	Essex	A	0
 Jaspa Enfield Ltd T/A Fireaway Pizza	Kingswood	A	0
 Jaspa Tea Group Limited	London	A	0
 Jasper Associates Ltd	London	A	0
+Jasper Education & Support Services Limited t/a Jess Care	Ardleigh	A	0
 Jasper Education and Support Services Limited t/a Jess Care	Colchester	A	0
 Jasper Ridge Services UK Limited	London	A	0,4
 Jasper Vincent Solicitors	Southampton	A	0
@@ -1437,7 +1443,6 @@ JAYOVAL LIMITED	Coventry	A	0
 Jays Budgens	London	A	0
 Jays Convenience Store	Birmingham	A	0
 Jays Fruit & Veg Ltd	London	A	0
-Jays Homecare Ltd	Enfield	A	0
 Jays London Limited	London	A	0
 Jays News	Bedford	A	0
 Jays News Off Licence Limited	Ashton-Under-Lyne	A	0
@@ -1703,6 +1708,7 @@ Jerome Merchant & Partners Limited	London	A	0
 Jerome Trading Limited	Birmingham	A	0
 Jerpoint Capital (UK) Management Ltd	London	A	0
 Jersey Arms (Biscester) LTD	Bicester	A	0
+Jersey Road Limited	Milton Keynes	A	0
 Jersey Telecom (UK) Limited	Fareham	A	0
 Jerseytex Ltd	Tipton	A	0
 Jes Care Services Ltd	Nottingham	A	0
@@ -1747,6 +1753,7 @@ JESVIC LTD	Shropshire	A	0
 Jesyem Medicare Limited T/A Hendford Nursing Home	Epsom	A	0
 Jet Raj Ltd	Uxbridge	A	0
 Jet Set Events By Jenny Limited	Craigavon	A	3
+JET SHIPPING LTD	Northampton	A	0
 Jet Support Services Inc Ltd	Farnborough	A	0
 Jet Taxis Aylesbury Ltd	Bucks	A	0
 Jet Through Limited	Birmingham	A	0
@@ -1833,6 +1840,7 @@ JFC Tech Services Limited	London	A	0
 JFH Law LLP	London	A	0
 JFI NGO	Oxford	A	0
 JFL Seymours Lettings & Management Services (Woking) Limited	Woking	A	0
+JFormento Ltd	London	A	0
 JFrog UK Limited	London	A	0,4
 JFS School	Harrow	A	0
 JFZ CONSULTANCY LTD	Manchester	A	0
@@ -1957,6 +1965,7 @@ JIOSTAR UK LIMITED	Brentford	A	0
 JIOXFORD LIMITED T/A Ji the Chicken Shop	Oxford	A	0
 Jireh care and support ltd	Southend On Sea	A	0
 JIREH HOMECARE LIMITED (Co Reg: 10843126)	Birmingham	A	0
+Jirehs Grace LTD	Bournemouth	A	0
 Jisc	Bristol	A	0
 JISH AND ROY FOODS LTD	Southport	A	0
 Jisprita Ltd T/A Chocolate Box	Ashford	A	0
@@ -2109,7 +2118,6 @@ JM4 Foods Limited t/a London Burgers	London	A	0
 JMA ENGINEERING LTD	Croydon	A	0
 JMAN Group Limited	London	A	0,4
 JMARCHITECTS LTD	Edinburgh	A	0
-Jmazra Ltd T/A Johnnos Pizza	Reading	A	0
 JMB Design & Construction Ltd	London	A	0
 JMC Aviation Ltd	Exeter	A	0
 JMC Care Ltd	Croydon	A	0
@@ -2158,6 +2166,7 @@ JMS PROPERTIES (SCOTLAND) LTD	Airdrie	A	0
 JMS Recordz Worldwide Productions House Ltd	Burnham	A	0,3
 JMS Trading Limited	Birmingham	A	0
 JMT ENGINEERING (LADBROKE) LTD	Southam	A	0
+JMTechnical Manufacturing LTD	Thetford	A	0
 JMW Farms Ltd	Killylea	A	0
 JMW Solicitors LLP	Manchester	A	0
 JMW Vicary Limited	Teddington	A	0
@@ -2188,6 +2197,7 @@ JO SHOWA TRADING LTD	London	A	0
 JOA&IMA LIMITED Trading as Two Chefs Indian Restaurant	Weston-Super-Mare	A	0
 Joan Technologies Ltd	Milton Keynes	A	0
 JOAN'S CARERS LIMITED	Helensburgh	A	0
+Joana Technologies Limited	St Albans	A	0
 Joann Kerr T/A New Dawn Tattoo	Belfast	A	0
 Joanna Trading Limited	London	A	0
 Joanne Powlson	Bromley	A	0
@@ -2236,6 +2246,7 @@ JOHAL RETAILERS LIMITED	Sunderland	A	0
 JOHAL SUPERMARKET (UK) LTD	Birmingham	A	0
 Johav Care Support Healthcare Limited	Milton Keynes	A	0
 John & Jessica Dance	Newcastle upon Tyne	A	0
+John & Laura Renwick t/a J & L Renwick	Maldon	A	0
 JOHN & PASCALIS LTD	London	A	0
 John Ali Builders Ltd	London	A	0
 John Alistair Ross Johnston and the Trustees of the Late Mrs Deborah J Jess Johnston t/a Johnston Horsefeeds	Salisbury	A	0
@@ -2397,7 +2408,6 @@ JOJO'S RETAIL LTD	Bristol	A	0
 JOJU LIMITED	London	A	0
 Joker Charlie Club 1636 Limited	London	A	0
 Jokey UK Limited.	Corby	A	4
-Jolene Farmer Studio Ltd	London	A	0
 Jolens Ltd	London	A	0
 JOLIE NAILS & SPA LIMITED	London	A	0
 JOLIE SKIN CO. UK LTD	London	A	2
@@ -2518,6 +2528,7 @@ JOSLYN CONSTRUCTIONS LIMITED	Southall	A	0
 Joss Engineering (Barrow) Ltd	Barrow-in-Furness	A	0
 Joss Search & Selection Ltd	London	A	0
 Joss Search and Selection Ltd	London	A	0
+JoStudy Limited	Coventry	A	0
 JOT THE DOTS LIMITED	London	A	0
 JOTA DEVELOPMENT LIMITED	Frant	A	0
 Jotat Limited	St Albans	A	0
@@ -2847,7 +2858,6 @@ Julienest Catering Services Ltd	Barking	A	0
 Julius and Julius and Associates LLP	London	A	0
 Julius Baer International Limited	London	A	0,4,7
 Julius Distribution UK LTD	Nottingham	A	0
-Julius Oshafi T/A IL Pellegrino	Watrord	A	0
 Juls London Limited	London	A	0,4
 July VII Limited t/a Wykenhurst Residential Home	Hereford	A	0
 JULYNKA LTD	London	A	0
@@ -2855,6 +2865,7 @@ JUM-BO CONSULTING GROUP UK LTD	Aberdeen	A	0
 JUMA CATERING BRISTOL LTD	Bristol	A	0
 Juma Jubilee Limited	Chichester	A	0
 Jumar Solutions Limited	Birmingham	A	0,4
+Jumbley Ltd t/a Energie Fitness	London	A	0
 Jumbostore Limited	London	A	0
 Jumeriah Spice Ltd	Sheffield	A	0
 Jumi Cheese ltd	London	A	0
@@ -2978,7 +2989,7 @@ Just Miles Limited	Chigwell	A	0
 Just Move Nw Ltd	Manchester	A	0
 Just Muffin Limited T/A Muffin Break Blackpool	Blackpool	A	0
 JUST ONE HEALTH & SOCIAL CARE LIMITED	Liverpool	A	0
-JUST ORDER ONLINE LIMITED	London	A	0
+JUST ORDER ONLINE LIMITED	Corby	A	0
 Just Orthodontics Ltd	London	A	0
 JUST PROTECT IT LIMITED	Chigwell	A	0
 Just R Ltd	Carlisle	A	0
@@ -3049,6 +3060,7 @@ JXL GLOBAL LIMITED	London	A	0
 JXT Global (UK) Ltd	London	A	0
 JY Autocentres Limited	Orpington	A	0
 JY Property Cheltenham Limited	Cheltenham	A	0
+JYLIVING Limited	London	A	0
 Jyochan Ltd	London	A	0
 Jyot Construction Limited	Hounslow	A	0
 Jyoti Patel, Nimesh Patel and Pushpa Patel T/A M&P Newsagents	Preston	A	0
@@ -3129,6 +3141,7 @@ Local Jack Ltd	London	A	0
 LOLA ROSE JEWELLERY LIMITED	Bath	A	0,4
 LONDON G J SERVICES LTD	Ilford	A	0
 London Jesus Vision Church	London	A	1,10
+London Jewish Forum	London	A	0
 Lordchem Ltd T/A J Lord Chemist	London	A	0
 Louiza Jewellery Ltd	London	A	0
 LOVE BOX JEWELLERY LTD	London	A	0
@@ -3501,7 +3514,7 @@ Saint John Southworth Catholic Academy Trust	London	A	0
 Saint John's School Foundation	Leatherhead	A	0
 Samsi Japanese Restaurant	Manchester	A	0
 SAN JOHN LTD	Hove	A	0
-SAN JOSE CONSTRUCTION UK LTD.,	London	A	0
+SAN JOSE CONSTRUCTION UK LTD.,	Chester	A	0
 SANAM JEWELLERS LIMITED	Wembley	A	0
 Sandhu UK Investments Limited T/A Papa John's	Burton Upon trent	A	0
 Sandra & Josfina Jewellery Limited	Birmingham	A	0
@@ -3576,7 +3589,7 @@ SSS Group (UK) Ltd T/A Jet Stansted Londis	Stansted	A	0
 SSS Investments Ltd T/A JLT Gym	Derby	A	0
 ST 5 Limited T/A Papa Johns Pizza	Coventry	A	0
 St James and Emmanuel	Manchester	A	9
-St James Church Clerkenwell	London	A	1
+St James Church Clerkenwell	London	A	1,10
 St James Court Hotel Ltd	London	A	0,4
 St James Dental	Gloucester	A	0
 St James Exchange Hub Ltd	Nechells	A	0
@@ -3653,8 +3666,8 @@ STAR JET SERVICE LTD	Birmingham	A	0
 Stars N Jars (Haverhill) Ltd	Haverhill	A	0
 STEEL & JELLY LIMITED	Birmingham	A	0
 Stephen Joseph Theatre	Scarborough	A	0
-Stockport Ventures Pizza Ltd t/a Papa John's Pizza	Manchester Denton	A	0
 Stone Junction Limited	Stafford	A	0
+Stoneferry Post Office And Jackpot	Hull	A	0
 STOURBRIDGE 786 LTD TA PAPA JOHNS PIZZA	Stourbridge	A	0
 Strauss + Jordan Ltd, trading as High Timber Restaurant	London	A	0
 STREAMS OF JOY INTERNATIONAL MINISTRIES	Nottingham	A	1
@@ -3676,9 +3689,9 @@ T C & J2 Limited	Lisburn	A	0
 T G JARKYN LLP T/A JAYS PHARMACY	Southampton	A	0
 T J Hamilton & Co Ltd	Cookstown	A	0
 T J Morris Limited	Liverpool	A	0
+T J Retail Limited T/A Budgens	Thornley	A	0
 T J S Construction Leeds Ltd	Leeds	A	0
 T&L JINLI LTD	London	A	0
-T, C & J2 Ltd	Lisburn	A	0
 Taieb Ltd Trading as E & J Gents Barbers	Ruislip	A	0
 Taj Jewels	Southall	A	0
 Tandoori Street food by Jai Ho	Cheltenham	A	0
@@ -3700,7 +3713,7 @@ The Bureau of Investigative Journalism	London	A	0
 The Central Gurdwara (British Isles) London Khalsa Jatha	London	A	0,1,10
 The Centre for Justice Innovation UK	London	A	9
 The Chabad Jewish Community of Central London	London	A	1
-The charity of the congregation of the Ursulines of Jesus	Swansea	A	0,1,10
+The charity of the congregation of the Ursulines of Jesus	Swansea	B	0,1,10
 The Chelsea Houseware Co Ltd T/A Farmer Brothers and J.D Beardmore	London	A	0
 The Church of Jesus Christ of Latter-day Saints (Great Britain)	High Wycombe	A	0,1,4,10
 The Congregation of the Adorers of the Sacred Heart of Jesus of Montmartre OSB (Tyburn Nuns)	London	A	1,10
@@ -3722,7 +3735,7 @@ The Japan Ship Owners' Mutual Protection and Indemnity Association	London	A	0,4
 The Japanese School Limited	London	A	0,4
 The Japanese Shipowners' Association(Office for Europe)	London	A	0,4
 The Javan Coker Foundation	London	A	9
-The Jerk Chicken Man Ltd	Hertford	A	0
+The Jerk chicken Man LTD	Hertford	A	0
 The Jerk Valley of London Limited	London	A	0
 The Jessop Medical Practice	Alfreton	A	0
 The Jet Business (International) Limited	Weybridge	A	0
@@ -3737,6 +3750,7 @@ The John Innes Centre	Norwich	A	0,12
 The John Lyon School	Harrow on the Hill	A	0
 The John Muir Trust	Pitlochry	A	0
 The John Wallis Church of England Academy	Ashford	A	0
+The Johnson Partnership	Nottingham	A	0
 The Joint Arab-British Chamber of Commerce	London	A	0
 The Jolly Baker Enterprises Ltd	Ashford	A	0
 The Jolly Coopers	Hampton	A	0
@@ -3867,6 +3881,7 @@ WELCOME JEWELLERY LTD	London	A	0
 Well Grounded Jobs CIC	London	A	0
 West Dean College - The Edward James Foundation Ltd	Chichester	A	0,3,9
 WEST MIDLANDS JAPAN MOTORS LTD	Birmingham	A	0
+West Oak Joinery Ltd	Letchworth Garden City	A	0
 WEST OAK JOINERY LTD.	Letchworth Garden City	A	0
 Western Jewellers	Tooting Broadway	A	0
 will jones agri services	Carmarthen	A	0

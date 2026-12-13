@@ -68,7 +68,7 @@ abbey wood dental practice	London	A	0
 Abbotshill Food & Wine LTD	Ealing	A	0
 ABC CAFE WEST LONDON LIMITED	Southall	A	0
 ABC WORLDWIDE LTD	Belfast	A	0
-Abdul Wahab	Manchester	A	0
+Abdul Wahab	Oldham	A	0
 Abi Steel Works Ltd	Manchester	A	0
 Abingdon and Witney College	Abingdon	A	0
 Ablegrange (Wembley) Limited	Wembley	A	0
@@ -181,7 +181,7 @@ ALIZ WORLD LTD	Luton	A	0
 ALKAS SUPERMARKET LTD T/A RODING FOOD & WINE	Essex	A	0
 All about Care (South West) Limited	Dorchester	A	0
 All Care (South Wales)	Barry	A	0
-All Greens Wholesale Limited	London	A	0
+ALL GREENS WHOLESALE LIMITED	London	A	0
 All Saints News & Wines Ltd	Newmarket	A	0
 All Sports Whispers Ltd	Milton Keynes	A	0
 All Time Food and Wine Limited	London	A	0
@@ -248,6 +248,7 @@ Any waste management Ltd	Peterborough	A	0
 AO World PLC	Bolton	A	0
 APCO Worldwide	London	A	0,4
 Apex Insulation (North West) Ltd	Manchester	A	0
+APEX WELLNESS SOLUTIONS LTD	London	A	0
 Apex Windows Ltd	Bolton	A	0
 Apple & Way Limited	London	A	0
 Apple Web Task Ltd	Manchester	A	0
@@ -328,7 +329,6 @@ Atkins Walters and Webster Limited	Bristol	A	0
 ATKINS WAY STORE	Hinckey	A	0
 Atlas Workplace Services Limited	Milton Keynes	A	0
 Atomic Wire Technology Limited	London	A	0
-Atrium Workforce Solutions UK Ltd	London	A	0
 ATS Carpets & Furniture world	Edgware	A	0
 Attraction World Limited	Birmingham	A	0
 AUBERGINE WITH FLOWER LTD	London	A	0
@@ -453,7 +453,6 @@ Berkmann Wine Cellars Ltd	London	A	0
 Best & Fast Body Work Limited	London	A	0
 BEST BUILDING WORK LTD	Dartford	A	0
 Best Quality Watches Limited	Radlett	A	0
-Best View Windows Ltd	Manchester	A	0
 BEST WAY LONDON LTD	London	A	0
 Best Wines London Ltd	Walton-On-Thames	A	0
 Bestone Whitburn Ltd	Whitburn	A	0
@@ -477,7 +476,6 @@ Big Brother Watch Limited	London	A	0
 Big Wave Media Ltd	Exeter	A	0
 Big Win Philanthropy	London	A	0
 Bignall End Cricket Club & Miners Welfare Institute	Stoke-on-Trent	A	11
-BILSTON BALTI (WM) LTD (Trading as Bilston Balti)	Wolverhampton	A	0
 BILTON FOOD & WINE LTD T/A Londis	Perivale	A	0
 Bims Walthamstow Ltd	London	A	0
 BINLEY WOODS SERVICE CENTRES LIMITED	Coventry	A	0
@@ -566,6 +564,7 @@ Brasil Warrant UK Limited	London	A	0
 Bremont Watch Company Limited	Henley-on-Thames	A	0
 Brett Wilson LLP	London	A	0
 BREW WISE LTD	Preston	A	0
+Bricket Wood Care Limited	Bricketwood	A	0
 BRICKET WOOD CARE LTD	Hertfordshire	A	0
 Bricks and Wood Limited	Mitcham	A	0
 Brid Walsh Ltd Trading as Alba Physiotherapy	Nairn	A	0
@@ -668,7 +667,6 @@ Care with Pride Ltd	Luton	A	0
 CARE WITHIN LTD	Halifax,	A	0
 CARE WORLD AGENCY LTD	Croydon	A	0
 Care World Wide Limited	London	A	0
-Care+ Medicines Limited T/ A Wilmslow Road Pharmacy - Chemists & Health Clinic	Manchester	A	0
 Care4U WE Ltd	Winnersh, Wokingham	A	0
 Carebase (Hemel) Limited t/a Water Mill House Care Home	Hertfordshire	A	0
 Caremark Warwick	Leamington Spa	A	0
@@ -762,7 +760,6 @@ Church Road News and Wine	Harold wood, Romford	A	0
 CHURCH WALK SURGERY	Metheringham	A	0
 Churchill Windows	Hayes	A	0
 CIELO WINDOWS & DOORS LTD	London	A	0
-CIELO WINDOWS AND DOORS LTD	London	A	0
 Circus World Entertainment Ltd	Wickham	A	3
 City of Wolverhampton Council	Wolverhampton	A	0
 City Walls Medical Centre	Chester	A	0
@@ -773,7 +770,6 @@ CJV Dining Ltd t/a Mr Wang Hot Pot	Cambridge	A	0
 CK Wine Store Ltd	Leighton Buzzard	A	0
 Clapham Discount Food and Wine	Bedford	A	0
 Clapham Wholefoods Limited	London	A	0
-Clarence Food and Wine	Newport	A	0
 Clarendon Wellbeing House	London	A	0
 Clarity Wealth Management LLP	Totnes	A	0
 CLARK AND WATSON LTD t/a Clark & Watson Dental Practice	Falkirk	A	0
@@ -897,6 +893,7 @@ D & S Food and Wine	Bedfordshire	A	0
 D K Windows Limited	Birmingham	A	0
 D Morgan Welding Ltd	Whitstable	A	0
 D&D Porter Limited T/A Caremark (Guildford & Woking)	Woking	A	0
+D&M Doors and Windows Ltd	Shefford	A	0
 D&N Convenience Store Limited T/A Premier Willow Road Store	Castleford	A	0
 D.R. Wakefield & Company Limited	London	A	0
 D18 Works Limited	London	A	0
@@ -1138,7 +1135,7 @@ Ericsson Enterprise Wireless Solutions UK Ltd	Reading	A	0
 Erith & Woolwich Kabaddi Club Ltd	Chelsfield	A	11
 ERP Ware Ltd	London	A	0
 ESSEX WINES (HORNCHURCH) LTD	Romford	A	0
-Esso Wholesale Ltd	Oldham	A	0
+ESSO WHOLESALE LTD	Manchester	A	0
 Ether Worldwide Ltd	Dunstable	A	0
 Eton West Construction Ltd	London	A	0
 EURO FOOD & WINE 219 LTD	London	A	0
@@ -1234,7 +1231,6 @@ FIRST TRENITALIA WEST COAST RAIL LIMITED (T/A AVANTI WEST COAST)	London	A	0
 First Water Ramsbury Limited	Malborough	A	0
 FIRST WEALTH MANAGEMENT LIMITED	London	A	0
 FIRST WITHIN LIMITED	Croydon	A	0
-FISCAL WISE SOLUTIONS LIMITED	Ilford	A	0
 Fish White Ltd T/A White Fish	London	A	0
 Fitness Regime Ltd T/A Sparta Warrior	Oldham	A	0
 Fitted Wardrobes Ltd	Hayes	A	0
@@ -1268,7 +1264,6 @@ FOOTBALL ASSOCIATION OF WALES LIMITED	Hensol	A	0,11
 Forest Whole Foods Ltd	Christchurch	A	0
 FOREST WIDE LIMITED	London	A	0
 Foresthill Food & Wine	London	A	0
-FOREVER WARM HOMES LIMITED	Newtownhamilton	A	0
 Forsta Worldwide Ltd	London	A	0,4
 Fort Veritas Wealth Ltd	Tewkesbury	A	0
 Forty Willows Surgery	London	A	0
@@ -1369,7 +1364,6 @@ Gig Wholesale Ltd	Denton	A	0
 Gigs U.K. Ltd (WeWork Building)	London	A	0
 Giuliano Wilmslow LTD	Wilmslow	A	0
 Giving What We Can UK	London	A	0
-GJ FOOD & WINE	Leeds	A	0
 GJ'S FOOD AND WINE LTD	London	A	0
 GK Wealth ltd	London	A	0
 Glasgow Mena Cultural and Welfare Trust	Glasgow	A	0,9
@@ -1504,6 +1498,7 @@ Hambledon Wineries Ltd	Hambledon	A	0
 Hamilton Waste & Recycling Ltd	Musselburgh	A	0
 Hamilton West Medical Practice	Hamilton	A	0
 Hamlyn Williams Ltd	Cardiff	A	0
+Hammersmith Preschool Willows Limited	London	A	0
 Hampshire & Isle of Wight Fire and Rescue Service	Eastleigh	A	0
 Hampshire and Isle of Wight Healthcare NHS Foundation Trust	Southampton	A	0
 HAMPTON FOOD & WINE LTD	Wolverhampton	A	0
@@ -1632,6 +1627,7 @@ Human Rights Watch, London Branch	London	A	0,4
 Hutchinson's Wholesale Fruit & Veg	Sunderland	A	0
 Hutchison Whampoa (Europe) Limited	London	A	0,4
 HYDERABADI NAWAAB LIMITED T/A HYDERABAD WALA	Luton	A	0
+Hyfire Wireless Fire Solutions Limited	Kenilworth	A	0
 I & H Sumra Ltd t/a West End Tandoori	Southampton	A	0
 I Teach Wales Limited	Cardiff	A	0
 I WISER SOLUTION LTD	London	A	0
@@ -1669,7 +1665,6 @@ Incell World UK Ltd	Southall	A	0
 Incred Global Wealth Limited	London	A	0
 Independence Way Ltd	Sidcup	A	0
 Indian Ocean Westcliff Trading Limited	Bournemouth	A	0
-INDIANSPOON WROXHAM LIMITED	Norwich	A	0
 Inductotherm Heating & Welding Ltd	Basingstoke	A	0
 Industrial Welding Services Ltd	Chester	A	0,4
 Infinity Worx LTD	Weston-Super-Mare	A	0
@@ -1910,10 +1905,8 @@ Kilburns Wine Mart	London	A	0
 Kilsby & Williams LLP	Newport	A	0
 Kinaxia Transport and Warehousing	Macclesfield	A	0
 Kinder World Day Nursery Group Limited	Manchester	A	0
-Kindred Hearts Ltd t/a My Homecare West Kent	Tonbridge	A	0
 King Edward's School Witley	Godalming	A	0
 King Kong Climbing Walls	Keswick	A	0
-King William St Limited	London	A	4
 Kings Wines Limited	Middlesex	A	0
 Kingsbridge Private Hospital North West Limited	Limavady	A	0
 Kingsland Road Workspace Ltd	London	A	0
@@ -2050,7 +2043,7 @@ Live Wire Event Solutions Limited	Banbury	A	0
 Liverpool Wholesale fruit and veg market ltd	Liverpool	A	0
 Liverpool Women's FC Limited	Liverpool	A	0,11
 Liverpool Womens NHS FT Trust	Liverpool	A	0
-LIVING WATER ARABIC CHURCH	London	A	0
+LIVING WATER ARABIC CHURCH	London	A	0,1
 Living Water Baptist Mission London	London	A	0,1
 LIVING WATERS HEALTHCARE SERVICES LIMITED	Birmingham	A	0
 Living Well Homecare Ltd	Stevenage	A	0
@@ -2104,7 +2097,7 @@ Lucy Watson Productions	Lambourn	A	3
 Luke Wade Electrical	London	A	0
 Lumin Wealth Limited	St Albans	A	4
 Luton Food & Wine	South Luton	A	0
-Luvata Welwyn Garden Limited	Hertfordshire	A	0
+Luvata Welwyn Garden Limited	Hertfordshire	A	0,4
 Luxi Food and Wine Limited	London	A	0
 Luxury Wedding Accessories Ltd	London	A	0
 Luxury Wedding Photography	Nottingham	A	3
@@ -2249,7 +2242,6 @@ Metsa Wood UK Limited	Boston	A	0,4
 Mezo Burton Limited t/a Bluebird Care (Oxford, South Oxfordshire & West Oxfordshire)	Oxford	A	0
 MG MAGNA WHOLESALE AND RETAIL LIMITED	Wigston	A	0
 MH Private Wealth Ltd	Twickenham	A	0
-Mi Amor Walsall Ltd	Walsall	A	0
 Miah's Woodcock Ltd t/a Miah's castle	Castle Cary	A	0
 MIBSONS (WEST BROMWICH) LIMITED	West Bromwich	A	0
 Michael Hall Waldorf School	Forest Row	A	0
@@ -2267,7 +2259,6 @@ Mind in the City, Hackney and Waltham Forest	London	A	0
 Ming Wah Group	Weymouth	A	0
 MINHAJ-UL-QURAN WELFARE FOUNDATION	Manchester	A	0,9
 MINISTRIES WITHOUT BORDERS INTERNATIONAL	Cardiff	A	1,9,10
-Minor, Weir and Willis	Birmingham	A	0
 Minster Food & Wine	Ramsgate	A	0
 Miss M Eagland & Mr D Williams	Littlehampton	A	0
 Mitro Limited T/A Westfield Convenience Store	Leicestershire	A	0
@@ -2303,7 +2294,6 @@ Moose Hall Wellness Chippenham Limited	Chippenham	A	0
 Moran's Wood Components	Warrington	A	0
 MorGen WWH Ltd	London	A	0
 Morrells Woodfinishes Limited	Stockport	A	0,4
-Mortimer West End Chapel CIO	Reading	A	1
 MOSAIC WORLD LTD	Erith	A	0
 mots we do ltd	Nottingham	A	0
 Mount Olive Wellbeing Training Limited	Bracknell	A	0
@@ -2335,7 +2325,6 @@ MR T BALARAJAH T/A RISE PARK FOOD & WINE	Essex	A	0
 Mr Tharmalingam Rajakanthan and Mrs Sumathy Rajakanthan TA Sumathy Food And Wine	Gravesend	A	0
 Mr Thinesan Thanigasalam T/A Prime Food and Wine	Bedford	A	0
 Mr Thipakaran Krishnasamy & MrsThusiyanthy Thipakaran TA Neath Food & Wine	Neath	A	0
-MR WANG EDINBURGH LTD T/A CASSEROLE WANG	Edinburgh	A	0
 Mr Wasim Abbas T/A Best One Newsagents	Colwyn Bay	A	0
 Mr Yogeswaran Sandiyapillai TA ASR Food and Wine	Grays	A	0
 Mr. GURMUKH SINGH T/A WEST END CONVENIENCE STORE	Oakham	A	0
@@ -2443,7 +2432,6 @@ NEW CARE OPCO (WOODFORD) LIMITED T/A Bramhall Manor Care Centre	Bramhall	A	0
 NEW COLES & WALL LTD	London	A	0
 New Earth Solutions (West) Ltd t/a Mid UK Recycling	Grantham	A	0
 New Heights Wellness Ltd	Huntingdon	A	0
-New Shapla Watford Ltd	Watford	A	0
 NEW TYRE WAREHOUSE LTD	Rainham	A	0
 New Ventures Worldwide CIO	Ryde	A	9
 NEW WAKEFIELD SUSHI LIMITED	Doncaster	A	0
@@ -2477,6 +2465,7 @@ NEXT WAVE PARTNERS LLP	London	A	0
 Next Wheels and Tyres Ltd	Gloucester	A	0
 Next World Limited	Brentwood	A	0
 Nexus (Tyne and Wear Passenger Transport Executive)	Newcastle	A	0
+NGHTINGALE CARE LIMITED T/A WOODLANDS RIDGE NURSING HOME	Southampton	A	0
 NHS North West London Integrated Care Board	London	A	0
 NHS Wales Shared Services Partnership	Cardiff	A	0
 NHS West and North London Integrated Care Board	London	A	0
@@ -2525,7 +2514,7 @@ North Wind Capital Ltd	London	A	0
 North Wind Digital Limited	East Cowes	A	0
 North Woolwich Practice Limited	London	A	0
 Northampton Free School Trust t/a Wootton Park School	Northampton	A	0
-Northern Wolf Trading Company Limited	Liverpool	A	0
+Northern Wolf Trading Company Limited	Birkenhead	A	0
 NorthPoint Wellbeing	Leeds	A	0,9
 Northumbrian Water Limited	Durham	A	0
 Norton Way Motors Ltd	Letchworth	A	0
@@ -2590,6 +2579,7 @@ OMS SIVAS S CREST OF THE WAVE	Heanor	A	0
 ON TIME WATCHES LTD T/A WILLESDEN JEWELLERS	London	A	0
 ONE BIG BITE WALSALL LIMITED T/A ONE BIG BITE	West Midlands	A	0
 One Dot World Ltd	Surrey	A	0
+One Pool And Spa Wellness Manufacturing Trade Ltd	Beverley	A	0
 One Step Beyond Flooring Wholesale Ltd	Mitcham	A	0
 One Westminster	London	A	0
 One Works S.P.A	London	A	0
@@ -2676,6 +2666,7 @@ Perri Watch Repairs ltd	London	A	0
 Peter Webb t/as Saxelbye Polo	Melton Mowbray	A	11
 Pets Wonderland Limited	Harrow	A	0
 Petts Wood Mandarin-English Preschool	Bromley	A	0
+PETTY, WOOD & CO. LIMITED	Andover	A	0
 PH Chefs Wear Ltd	London	A	0
 PH Water Technologies	Farnborough	A	0
 PHARMACY WORLD LTD t/a LANCEWISE CHEMIST	Manchester	A	0
@@ -2768,6 +2759,7 @@ Pro Weee Ltd	Huddersfield	A	0
 Procare Wales Limited	Rhyl	A	0
 Procon Wind Energy Limited	Warwick	A	0,4
 Professional Carers Wirral Ltd	Wallasey	A	0
+Professional Carers Wirral Ltd	Wirral	A	0
 Progeny Wealth Limited	Leeds	A	0
 Promos World Limited	London	A	0
 PROSPERA CAPITAL PARTNERS (WEST) LTD	London	A	0
@@ -2789,7 +2781,7 @@ Pure Science Ltd t/a Sense Worldwide	London	A	0
 Pure Wellness Centre Limited	Bournemouth	A	0
 Purely Scottish Natural Mineral Water LTD	East Lothian	A	0
 PURLEY WAY SERVICE STN LIMITED	London	A	0
-Purple Willows Ltd	Welling	A	0
+Purus Wind Fleet Management Ltd	Swansea	A	0
 Putney Local Ltd T/A Putney Food & Wine	London	A	0
 PWA Parker Wilson Limited	Manchester	A	0
 Qin's Health Wellness Ltd	London	A	0,4
@@ -3067,7 +3059,6 @@ scuff wheels	Hertfordshire	A	0
 SD FOOD & WINE LTD	London	A	0
 SD FOOD AND WINE	Lewisham	A	0
 SD Worx UK Limited	Salford	A	0,4
-SEA BIRDS WOMBWELL LIMITED T/A SEA BIRDS FISH AND CHIPS	Barnsley	A	0
 SEA WORLD RESTAURANT MCR LTD	Manchester	A	0
 SEAH WIND LTD	Middlesbrough,	A	0,4,8
 Secret World Wildlife Rescue	Highbridge	A	0
@@ -3138,7 +3129,7 @@ Shri Durga Bhawan Hindu Welfare Society	Bilston	A	1,10
 Signatory Vintage Scotch Whisky Co Ltd	Pitlochry	A	0
 SIKKA PHARMA LTD T/A WINNERSH PHARMACY AND CLINIC	Winnersh	A	0
 Silverend Food & Wine Limited	Witham	A	0
-Sim Trava (North West) Limited	Altrincham	A	0
+Sim Trava (North West) Limited	Hale	A	0
 SIMI COLLECTIONS LTD T/A WELFORD SUPERSTORE	Leicester	A	0
 SIMIA WALL LLP	Stanmore	A	0
 Simon Astridge Architecture Workshop Limited	London	A	0
@@ -3199,6 +3190,7 @@ Smart Witness EMEA Limited	Newtownabbey	A	0
 Smart Women CIC	Birmingham	A	0,9
 Smart Wooden Stairs Ltd	Hayes	A	0
 Smart Working Solutions Limited	London	A	0
+SMART WORKS PRIVATE LIMITED	London	A	0
 Smashing Wings Ltd t/a Boo Moseley	Birmingham	A	0
 Smethwick Bangladeshi Muslim Welfare Association	Smethwick	A	1
 Smith and Wallwork	Cambridge	A	0
@@ -3232,10 +3224,12 @@ SOMERVILLE GLASS & WINDOWS LTD	Reading	A	0
 Sophia Webster Ltd	London	A	0
 Sophisa Ltd T/A Wallace White Accountants	Glasgow	A	0
 Soul Water Sauna	Edinburgh	A	0
+Sound Wave Imaging & Diagnostic Imaging	South Littleton	A	0
 South & West Motors Ltd	Bath	A	0
 South East Water Limited	Snodland	A	0
 SOUTH LEGACY LIMITED T/A EAST IN THE WEST	Paignton	A	0
 South Wales Education Centre Limited	Cardiff	A	0
+South Wales Electrical Training Ltd	Port Talbot	A	0
 South Wales Industrial Equipment Limited	Port Talbot	A	0
 South Wales Industrial Valves Services Limited	Swansea	A	0
 South Warwickshire General Hospitals NHS Trust	Warwick	A	0
@@ -3332,7 +3326,6 @@ St Mark's West Essex Catholic School	Harlow	A	0
 St Nicholas Food & Wine	Abbeywood	A	0
 St Stephen's Church, Westbourne Park	London	A	10
 St Vincent de Paul Society (England & Wales)	London	A	0
-St Werburgh's Derby Ltd	Derby	A	0,10
 St Werburghs Food & Wine	Bristol	A	0
 St Wilfrid's Hospice	Eastbourne	A	0
 St Wulfstan Surgery	Southam	A	0
@@ -3498,6 +3491,7 @@ The Boutique Workplace Company	Leeds	A	0
 The British Wrestling Association Ltd	Salford	A	11
 The Brooke Weston Trust	Kettering	A	0
 The Bull & Willow Limited	Great Totham	A	0
+THE CAR DOCTOR (WOLVERHAMPTON) LTD	Willenhall	A	0
 The Cat & Wickets Pub Co Ltd t/a The Tap & Run	Melton Mowbray	A	0
 The Cave (Woodford) LTD	Essex	A	0
 The Changing Workplace Ltd	Haywards Heath	A	0
@@ -3513,7 +3507,7 @@ The Complete Works Alternative Education	Aldgate East	A	0
 The Coventry & Warwhickshire Centre For Advanced Dentistry	Coventry	A	0
 The Covered Wagon	Birmingham	A	0
 The Croft Care Home (Whalley) Limited	Lancashire	A	0
-The Crown Hotel (Wetheral) Limited	Carlisle	A	0
+The Crown Hotel (Wetheral) Limited	Carlisle	B	0
 The Deeside Water Company Limited	Ballater	A	0
 The Dental Wellness Centre	Leicester	A	0
 The Desk Warehouse Ltd	Belfast	A	0
@@ -3566,6 +3560,7 @@ The New Group of World Servers Trust Fund	Glastonbury	A	9
 The New Wolsey Theatre Company Limited	Ipswich	A	3
 The Old Watch House Limited	London	A	0
 The Orange Tree ( Wolverhampton) Ltd	Wolverhampton	A	0
+The Orthotic Works Ltd	York	A	0
 THE OUDS WAREHOUSE LTD	Cardiff, Wales,	A	0
 The Palace Theatre Watford Limited	Watford	A	3
 The Palm Group Winchester Ltd	WInchester	A	0
@@ -3596,8 +3591,8 @@ The Redeemed Christian Church of God (RCCG) City of David Wolverhampton	Wolverha
 The Redeemed Christian Church of God (RCCG) Wisdom Centre	Manchester	A	1,10
 The Redeemed Christian Church of God - Winners' Way Loughton	Erith	A	0,1,9
 THE REDEEMED CHRISTIAN CHURCH OF GOD LIVING WORD WORTHING	Worthing	A	1,9
+THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE EMBASSY ETON WICK	Windsor	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD, WINNERS WORLD PARISH	Nechells	A	1
-The Representative Body of the Church in Wales	Cardiff	A	1,10
 The Rolex Watch Company Limited	West Malling	A	0
 THE ROYAL OAK WORLESTON LTD	Nantwich	A	0
 The Royal Wolverhampton NHS Trust	Wolverhampton	A	0
@@ -3610,6 +3605,7 @@ The Smile Works Ltd	Telford	A	0
 The Society of The Work	Littlemore Oxford	A	1,10
 The Society of Writers to His Majesty's Signet	Edinburgh	A	0
 The Specialist Works Ltd	Kent	A	0
+The Sports Council for Wales - trading as Sport Wales	Cardiff	A	0
 THE STILL WATERS CHURCH	Wakefield	A	10
 The Story Works (South)	Lymington	A	9
 the surgery@wheatbridge	Chesterfield	A	0
@@ -3649,6 +3645,7 @@ The Water Monopoly (2003) Limited	London	A	0
 The Waterfield Practice	Bracknell	A	0
 The Waterman's Arms	London	A	0
 The Watford Association Football Club Limited	Watford	A	0,11
+THE WATLING INN LIMITED	Nuneaton	A	0
 THE WAVERLEY HOTEL (GREAT YARMOUTH) LIMITED	Great Yarmouth	A	0
 The Way International UK Limited	London	A	0,4
 The Weather Company UK Limited	Birmingham	A	0
@@ -3743,7 +3740,6 @@ The Wings of Hope	London	A	0
 THE WINNOCK HOTEL (DRYMEN) LIMITED	Drymen	A	0
 The Wisdom Experience Ltd T/a Charm Thai Dining	Teddington	A	0
 The Wisley Golf Club plc	Ripley	A	0
-The Wok Restaurant Ltd t/a Bombay Wok	Hounslow	A	0
 The Wolseley Hospitality Group Limited	London	A	0,3,4
 The Women's Budget Group	London	A	0
 The Women'sTec (Training, Enterprise & Childcare Centre)	Belfast	A	0
@@ -3851,7 +3847,7 @@ Trafford Windows Manchester Ltd	Manchester	A	0
 Transatlantique Private Wealth (UK) Limited	London	A	0,4
 TRANSFIT WELLNESS LIMITED	Manchester	A	0
 Transforming Training with Technology Limited	Hurn	A	0
-Transitions care (West Midlands) limited	Wolverhampton	A	0
+Transitions care (West Midlands) limited	Rowley Regis	A	0
 Transport for Wales	Pontypridd	A	0
 Transylvania Wine LTD	Halifax	A	0
 TRAVEL LINK WORLDWIDE LIMITED	London	A	0
@@ -3999,6 +3995,7 @@ Vet Well Soon Limited	Chesterfield	A	0
 VIANU LIMITED company T/A Wendys Newsagents	Burton upon Trent	A	0
 VIASAT WORLD LIMITED	London	A	0
 VIBRANT WORLD LOGISTICS LTD	Brentford	A	0
+VICTORIA HOUSE (WALLASEY) LTD T/A VICTORIA HOUSE RESIDENTIAL CARE HOME	Merseyside	A	0
 Victoria Westlake Ltd	Windermere	A	0
 VICTORY WINE OFF LICENSE LTD	Hornchurch	A	0
 Vida1 Ltd /t/a Piggs Spanish Wine Bar & Cafe	Edinburgh	A	0
@@ -4118,7 +4115,6 @@ WA CORPORATE AND EVENTS LTD T/A WILDABOUT FLOWERS STUDIO	London	A	0
 WA HEATING SERVICES LTD	Southall	A	0
 WA Properties Ltd	Manchester	A	0
 WA SPICEATION ABERDEEN LIMITED	Aberdeen	A	0
-Waa Construction Ltd	Enfiled	A	0
 WAA INVESTMENTS LTD	Dunfermline	A	0
 WAAM3D Limited	Milton Keynes	A	0
 Waash Group Chesterfield Ltd t/a Hazeldene House Residential Home	Chesterfield	A	0
@@ -4468,7 +4464,6 @@ Warriors Basketball Club	Leicester	A	11
 Warriors TMA Academy Limited	Coventry	A	0
 Warsi Halal Meat Limited	Queensbury	A	0
 Wartsila Defence Solutions Ltd	Havant	A	0,4
-Wartsila Energy Storage UK Ltd	Fareham	A	0,4
 Wartsila UK Ltd	Fareham	A	0,4
 Wartsila Voyage UK Limited	Portsmouth	A	0,4
 Wartsila Water Systems Limited	Poole	A	0
@@ -4641,6 +4636,7 @@ Watling Street Practice	Stony stratford	A	0
 Watling View School	St. Albans	A	0
 Watmos Community Homes	Walsall	A	0
 WATNEY COLLEGE LIMITED	London	A	0
+WATNEY SUPERMARKET LIMITED t/a Priyo Bazzar	London	A	0
 Watney Supermarket Ltd T/A Priyo Bazzar	London	A	0
 WATNEY WIMPY LTD	London	A	0
 Watra Care Limited	Birmingham	A	0
@@ -4661,6 +4657,7 @@ Wattstor Ltd	London	A	0
 WATZ LTD	Nottingham	A	0
 Waugh Thistleton Architects Ltd.	London	A	0
 Waukesha Bearings Ltd	Glasgow	A	0,4
+Wave Active Limited	Seaford	A	0
 Wave Creators Limited	Gerrards Cross	A	0
 Wave Direct Limited	Newcastle Upon Tyne	A	0
 Wave Fashion Limited T/a Krisp London	Willesden, London	A	0
@@ -5146,7 +5143,6 @@ Welltek Ltd	London	A	0
 Welltin Limited	Addlestone	A	0
 WELLWISE HEALTH LIMITED	Essex	A	0
 Wellwise Health Limited	Leigh-on-sea	A	0
-Wellworth Halal Meat	Birmingham	A	0
 WELO CURTAINS LTD	London	A	0
 WELS Church	Staines-Upon-Thames	A	1,10
 Welsh Ambulance Services Trust	Cwmbran	A	0
@@ -5226,6 +5222,7 @@ Werit UK Limited	Manchester	A	0
 Werkfolio Limited	London	A	0,3
 Wern Vets Ltd	Ruthin	A	0
 Werneth Lodge Limited	London	A	0
+Wernick Buildings Ltd	Margam	A	0
 WEROAD UK LTD	London	A	0
 Werrington Cricket Club	Launceston	A	11
 WERY GAMES LIMITED	London	A	0
@@ -5264,7 +5261,6 @@ West Acton Superstores Limited	Chipping Norton	A	0
 West African Development	Ashton Under Lyne	A	0,9
 WEST AND HUNTER LIMITED	London	A	0
 West Ardnamurchan Community Development Company	Acharacle	A	9
-West Atlantic UK Limited	Castle Donington	A	0
 West Atlantic UK Ltd	Castle Donington	A	0
 West Bars Tandoori	Chesterfield	A	0
 West Base Electronics Ltd	Ruislip	A	0
@@ -5276,6 +5272,7 @@ West Bromwich Albion FC	West Bromwich	A	0,11
 West Bromwich Building Society	West Bromwich	A	0
 West Buckland Bloodstock Ltd	Somerset	A	0
 West Buckland School	Barnstaple	A	9
+WEST BYFLEET HOSPITALITY LIMITED	West Byfleet	A	0
 West Chiltington and Thakeham Cricket Club	West Chiltington	A	11
 West Chiropractic (Addlestone) Ltd	Addlestone	A	0
 West Chiropractic Limited	West Byfleet	A	0
@@ -5366,6 +5363,7 @@ West Nine Construction Ltd	London	A	0
 West Norfolk Academies Trust	Kings Lynn	A	0
 West Northamptonshire Council	Northampton	A	0
 West Nottinghamshire College	Mansfield	A	0
+West Oak Joinery Ltd	Letchworth Garden City	A	0
 WEST OAK JOINERY LTD.	Letchworth Garden City	A	0
 West of England Insurance Services (Lux) SA	London	A	0
 West of Scotland Cricket Club	Glasgow	A	11
@@ -5788,7 +5786,6 @@ White Bird Logistics and Warehousing Ltd	Wollaston	A	0
 White Box Financial Limited	Norwich	A	0
 White bridge mortgages ltd	Hamilton	A	0
 White Bullet Solutions Limited	Cheam	A	0
-WHITE CHILLI LTD TA INDIAN VILLA	Motherwell	A	0
 White Cliffs Medical Centre	Dover	A	0
 White Cloud Capital Advisors Limited	London	A	0
 White Coat Productions Ltd	London	A	0
@@ -5851,7 +5848,6 @@ WHITE ROSE GATLEY LIMITED T/A gatley tandoori takeaway	Cheadle	A	0
 WHITE ROSE HOUSE CARE HOME LIMITED	Holmfirth	A	0
 White Rose Pharmacy Services Ltd	Dewsbury	A	0
 White Rose Restaurant Ltd	London	A	0
-White Skye Limited	Portadown	A	0
 WHITE SNOW ADS LTD.	London	A	0
 White Spider Media Ltd	London	A	0
 White Star Capital United Kingdom Limited	London	A	0,4
@@ -6119,6 +6115,7 @@ Will Powder Ltd	Clitheroe	A	0
 Will Rudd Davidson (Edinburgh) Ltd	Edinburgh	A	0
 Will Rudd Davidson (Glasgow) Limited	Glasgow	A	0
 Willan House (Stainfield) Limited	Lincoln	A	0
+Willan House (Stainfield) Limited	Market Rasen	A	0
 WILLAND SERVICES LIMITED	Exeter	A	0
 Willaston Physiotherapy Ltd	Bromborough	A	0
 Willbern Care Limited T/a Courtlands Care Home	Penzance	A	0
@@ -6222,7 +6219,6 @@ Willow Tree Support Limited	Oldham	A	0
 Willow View Care Home	Stockton-on-Tees	A	0
 Willow View Care LTD	Stockton	A	0
 Willowbank Care Ltd	Bristol	A	0
-Willowbank Rest Home	Clayton Le Woods	A	0
 Willowbrook Healthcare Limited	Northampton	A	0
 Willowbrook house	Cardiff	A	0
 Willowbrook Medical Practice	Sutton-in-Ashfield	A	0
@@ -6279,6 +6275,7 @@ Wilson Tool International (Europe) Ltd	Swindon	A	0,4
 Wilson Vale Catering Management Limited	Ashby de la Zouch	A	0
 Wilson's School	Wallington	A	0
 WILSONS SOLICITORS (UK) LIMITED	Barking	A	0
+Wilstead Pharmacy	Wilstead	A	0
 Wilton Bradley Ltd	Newton Abbot	A	0
 WILTON GREEN LIMITED	London	A	0
 Wilton Group Limited	London	A	0,4
@@ -6308,6 +6305,7 @@ Wimbledon Cricket Club	London	A	11
 Wimbledon Dental Practice	London	A	0
 Wimbledon High School	London	A	0
 Wimbledon Park Montessori School	London	A	0
+Wimbledon Preschool Willows Limited	London	A	0
 Wimbledon Solicitors	London	A	0
 Wimbledon Village Surgery	London	A	0
 Wimblington Convenience Store Ltd T/A Premier & Post Office	March	A	0
@@ -6331,6 +6329,7 @@ Winchester House Dental Practice	Narberth	A	0
 Winchester House School Trust Ltd	Brackley	A	9
 Winchester Procurement Limited	Basingstoke	A	0,4
 Winchester Steaks Ltd	Winchester,	A	0
+Winchmore Care Services Ltd	London	A	0
 WInchmore Hill Practice	London	A	0
 Winchmore School	London	A	0
 Winckworth Sherwood LLP	London	A	0
@@ -6565,6 +6564,7 @@ Wise Computer Ltd	Leicester	A	0
 Wise Financial Services Ltd	Bristol	A	0
 WISE HAULIER	London	A	0
 Wise Home Care Limited	Derby	A	0
+Wise Immigration Ltd	Portsmouth	A	0
 WISE K9 LTD	Frimley	A	0
 Wise Legal Limited	London	A	0
 WISE LIFE COUNSELING LTD	London	A	0
@@ -6597,7 +6597,6 @@ WISESupport Ltd	New Malden	A	0
 Wisetax Accountants	Slough	A	0
 WiseTech Global UK Limited	London	A	0,4
 Wisfy Ltd	Danbury	A	0
-Wish Max Commodities Ltd	Harrow	A	0
 Wish Oriental Cooperation Ltd	London	A	0
 Wish Tours Ltd	Manchester	A	0
 WISH4EVR1 Ltd	London	A	0
@@ -6712,6 +6711,7 @@ WMK HAULAGE LTD	Hounslow	A	0
 WMS GLOBAL LTD	Edgware	A	0
 WMS Group (UK) Ltd	Thame	A	0
 WMS Recruitment	Wisbech	A	0
+WMT ENERGY SOLUTIONS LIMITED	Dudley	A	0
 WN VTech Ltd	Bolton	A	0
 WNA Gems and Jewels Ltd	London	A	0
 WNC UK Limited	Slough	A	0,4
@@ -6822,6 +6822,7 @@ WONDER FOUNDATION	London	A	0,9
 Wonder Glass Ltd	London	A	0
 Wonder Kids Nursery	West Drayton	A	0
 Wonder London Limited	London	A	0
+Wonder Travel Limited	London	A	0
 Wonder Works Limited	London	A	0
 Wonderberry House Ltd	Farringdon	A	0
 Wondercraft Tech Ltd	London	A	0
@@ -6923,7 +6924,7 @@ Woodland Business Services Ltd	London	A	0
 WOODLAND FURNITURE GROUP LTD	Ballymoney	A	0
 Woodland Initiative	Fitling	A	0
 Woodland Kitchen and Bedroom Limited	Hounslow	A	0
-WOODLAND PROPERTIES MANAGEMENT LTD	London	A	0
+WOODLAND PROPERTIES MANAGEMENT LTD	Leyton	A	0
 Woodland residential care home	Oswestry	A	0
 Woodland Road Surgery	Birmingham	A	0
 Woodland Rothbury Jessel Solicitors	Leamington Spa	A	0
@@ -6932,6 +6933,7 @@ Woodland Surgery (Blackheath PMS)	London	A	0
 Woodland Wanderers Ltd	London	A	0
 Woodlands & Hillbrow Ltd	Farnham	A	0
 WOODLANDS (WORCESTERSHIRE) LIMITED	Evesham	A	0
+Woodlands Arch Ltd	London	A	0
 Woodlands Caravan Site (Trimingham) Ltd	Trimingham	A	0
 Woodlands Care Centre	Macclesfield	A	0
 Woodlands Community College	Southampton	A	0
@@ -7007,7 +7009,7 @@ Woodvale Cricket Club	Belfast	A	11
 Woodview Care Home	Lincoln	A	0
 Woodview Medical Centre	Northampton	A	0
 Woodward International, Inc (t/a Woodward Aircraft Engine Systems Prestwick)	Prestwick	A	0
-Woodway House Residential Care Home	Leicester	B	0
+Woodway House Residential Care Home	Leicester	A	0
 Woodway Medical Centre	Coventry	A	0
 WOODWILL LIMITED	Coventry	A	0
 WOODWILL LIMITED	West Midlands	A	0
@@ -7064,6 +7066,7 @@ Words First Limited	Kenley	A	0
 Wordsearch Communications Ltd	London	A	0
 Wordsley Spice Ltd	Stourbridge	A	0
 Wordsmith AI Ltd	London	A	0
+Wordsmith Awards/ Young Identity	Manchester	A	0
 WORDSWORTH HEALTH CENTRE	London	A	0
 Wordwatch Limited	London	A	0
 Worfield Cricket Club	Bridgnorth	A	11
@@ -7250,6 +7253,7 @@ WORLTA HEALTH CARE LTD	Sutton	A	0
 Wormald Burrows Partnership Limited	Biggleswade	A	0
 WORMLY NEWS	Wormly	A	0
 Worn Again Technologies Limited	Nottingham	A	0
+WORQCOMPANY UK LTD	Harrow	A	0
 Worry+Peace Technology Limited	High Wycombe	A	0
 Worsley Golf Club	Manchester	A	0
 Worsley Plant Ltd	Middlewich	A	0
@@ -7289,7 +7293,7 @@ WPP Media UK Limited	London	A	0,4
 WPP Production Limited	London	A	0,4
 WPPC LLP	London	A	0
 WPS Compliance Consulting Ltd	Northamptonshire	A	0
-WPS United Kingdom Ltd	Swindon	A	0
+WPS United Kingdom Ltd	Cirencester	A	0
 WPWA Limited	London	A	0
 WQ Sub Limited	Southampton	A	0
 WR Andal Ltd T/A Rathiga Restaurant	Luton	A	0
@@ -7449,6 +7453,7 @@ Wyld Networks Limited	Cambridge	A	0
 Wymeswold Pharmacy Limited	Wymeswold	A	0
 Wymondham CP LIMITED T/A Caprinos Pizza	Wymondham	A	0
 Wymondham Medical Partnership	Wymondham	A	0
+Wymondham Medical Services Ltd	Wymondham	A	0
 Wyncourt Nursing Home LTD	Altrincham	A	0
 Wyncroft Care Ltd t/as Wyncroft House	Kingswinford	A	0
 Wynden Stark Limited	London	A	0,4

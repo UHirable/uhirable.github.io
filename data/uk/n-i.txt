@@ -23,7 +23,6 @@
 3i Infotech (UK) Limited	London	A	0
 4 Seasons Inn Limited	Manchester	A	0
 5 Health Northwest Ltd T/ A iPharmacy Princess Road	Manchester	A	0
-5 INDUSTRIAL LIMITED	Redditch	A	0
 500k International	Cambridge	A	0
 528 International Limited T/A MBM LIMITED	Liverpool	A	0
 550 Interiors Ltd	Birmingham	A	0
@@ -207,7 +206,6 @@ Agile and IT Digital Services Limited	Brentford	A	0
 Agile Info Solutions Limited	Milton Keynes	A	0
 Agilia Infrastructure Partners Limited	London	A	0
 Agnes Foods International Ltd	Leicester	A	0
-Agnew Investments Ltd	Dorset	A	0
 AGODA INTERNATIONAL PTE LTD	London	A	0,4
 Agracare Limited Trading as Home Instead Romford	Romford	A	0
 Agri- Food and Biosciences Institute	Belfast	A	0
@@ -285,6 +283,7 @@ Alan Imports Ltd	London	A	0
 Alantra Corporate Portfolio Advisors International Limited	London	A	0,4
 Alantra Partners International Limited	London	A	0,4
 ALAOMA INT'L FOODS, DRINKS AND SPICES LTD	Sheffield	A	0
+Albany International Ltd	Bury	A	0
 Alberta Investment Management Corporation	London	A	0,4
 ALBYTECH IT SERVICES LTD	Orpington	A	0
 Aldeia Impact Advisory Ltd.	London	A	0
@@ -323,6 +322,7 @@ ALMARKAZ UL ISLAMI LTD	Bradford	A	10
 Almis International Limited	Edinburgh	A	0
 ALMUNEER ISLAMIC STORE LTD	Birmingham	A	0
 ALON ILAI LTD	London	A	0
+Alora Innovations UK Ltd.	Norwich	A	0
 ALPHA BOILER PLUMBING AND HOME IMPROVEMENT LTD	Luton	A	0
 Alpha Initiatives Ltd	London	A	0
 Alpha International	London	A	0,9,10
@@ -485,7 +485,6 @@ Argon Innovations Limited	Newport Pagnell	A	0
 Argos Industries Limited	Bradford	A	0
 Argti Software & IT Solutions UK Ltd	Preston	A	0
 Argyle IT & Education Limited	Edinburgh	A	0
-ARHZ IT Services Ltd	Brentford	A	0
 ARIA INTELLIGENCE LTD	London	A	0
 Aria Intelligent Solutions Limited	Oldham	A	0,4
 Aria International Services Ltd	Suffolk	A	0
@@ -532,6 +531,7 @@ ASA UK & Ireland Limited	Liverpool	A	0
 Asahi Europe & International Ltd	Woking	A	0,4
 Asahi Group International UK Limited	London	A	0
 ASAR BUSINESS LTD T/A Moza Indian Restaurant	Derby	A	0
+AsBuilt IQ UK Limited	London	A	0
 ASCOT INTERNATIONAL (1996) LIMITED	Cheshire	A	0
 ASEL Integrated Security Solutions Ltd	London	A	0
 ASG Integrated Systems Ltd	Southport	A	0
@@ -581,7 +581,7 @@ Asterion Industrial Partners	London	A	0
 Aston Ingham Cricket Club	Newent	A	11
 ASTON INTERNATIONAL MANAGEMENT LTD	Wadebridge	A	0
 ASV (UK) Limited T/A Feast India	Leicester	A	0
-AT&T ISTEL	London	A	0,4
+AT&T ISTEL	Studley	A	0,4
 ATA International Trade & Consultancy	Somerset	A	0
 ATC Trading Int Ltd	Greenford	A	0
 ATFGROUP LIMITED T/A IT House UK	London	A	0
@@ -597,6 +597,7 @@ Atlas Air, Inc	Farnborough	A	0
 Atlas Copco IAS UK Limited	Deeside	A	0,4
 Atlas ICS Limited	London	A	0
 Atlas Impact Limited	London	A	0
+ATLAS IMPORTS SOLUTIONS LTD	Sheffield	A	0
 Atlas Infrastructure Partners (UK) Limited	London	A	0
 Atlas Interactive Management Ltd	London	A	0
 ATMOS INTERNATIONAL	Manchester	A	0
@@ -748,7 +749,7 @@ Beanibazar Limited T/A Sylhet Royal Indian Cuisine	Felixstowe	A	0
 BEAR IN STUDIO LIMITED	Coventry	A	0
 Bear Inns Ltd	Cheshire	A	0
 BearBox International Ltd	Hampton	A	0
-Beautology Laser & IPL Services Ltd	St. Neots	A	0
+Beautology Laser & IPL Services Ltd	Bedford	A	0
 BEAUTY INBOX LTD	Birmingham,	A	0
 Beauty Triangle International Ltd	London	A	0
 Beaver Visitec International Sales Limited	Bidford-On-Avon	A	0
@@ -802,13 +803,11 @@ BERKS INVESTMENT LIMITED	Chesham	A	0
 Bermar International Ltd.	Ipswich	A	0
 Bernard Leach (St. Ives) Trust Ltd	St. Ives	A	0,3,9
 BERRYS GLOBAL INNOVATIONS LIMITED	Birmingham	A	0
-Bespoke Hotels (ISIS) 2 Limited	Warrington	A	0
 Bespoke Inns 2020 Limited	Derby	A	0
 Best & Best International Ltd	London	A	0
 BEST CHEF CUISINE LTD T/A Heera Indian Restaurant	Renfrew	A	0
 Best Curry In Kent Ltd t/a Al Amin Tandoori	London	A	0
 Best in Care Ltd T/A Clarity Homecare Bradford	Leeds	A	0
-BEST IN CITY LTD	London	A	0
 BEST IN SCOTLAND LIMITED	Edinburgh	A	0
 Best Services International Freight UK Limited	Hemel Hempstead	A	0
 BESTASIA INTERNATIONAL PVT LIMITED	Mitcham	A	0
@@ -821,6 +820,7 @@ Beulah-Deetee International Limited	Sunderland	A	0
 BEXHILL ISLAMIC ASSOCIATION	Bexhill On Sea	A	1
 BEXHILL SPICE LIMITED t/a Mowgli Indian Bistro & Bar	Bexhill-On-Sea	A	0
 Bexley Independent Living Services Ltd	Bexley	A	0
+Bexley Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 Bexleyheath Limited T/A Masala Inn	Kent	A	0
 Beyond Blue Insight Limited	Manchester	A	0
 BF INTERNATIONAL BEST FIELDS BEST FOOD LIMITED	London	A	0,4
@@ -859,7 +859,8 @@ BIRDLIFE INTERNATIONAL	Cambridge	A	0,4,9
 BIRDS VIEW PROPERTY INVESTMENTS LTD	London	A	0
 Birmingham Chamber of Commerce & Industry	Birmingham	A	0
 Birmingham Industrial Therapy Association Limited	Birmingham	A	0
-Birmingham Jami Masjid & Islamic Centre	Birmingham	A	1
+Birmingham Jami Masjid & Islamic Centre	Birmingham	A	0,1,10
+Birmingham Open Media Community Interest Company	Birmingham	A	0
 Birmingham Periodontal & Implant Centre	Birmingham	A	0
 Birtley House Specialist Independent School	Sevenoaks	A	0
 Biryani in a Box Limited	Milton Keynes	A	0
@@ -867,7 +868,6 @@ Biscuit International UK.	Gateshead	A	0,4
 Bite Investments (UK) Limited	London	A	0
 BITES OF INDIA LIMITED	Southampton	A	0
 BITS IN GLASS UK LTD	Tunbridge Wells	A	0,4
-Bixely Independent Living Services Ltd T/A Mountview Care Home	Kent	A	0
 BK BUSINESS INVESTMENTS LTD	Oldham	A	0
 BK IT Solutions Ltd	Dagenham	A	0
 BKW Instruments Ltd	Manchester	A	0
@@ -922,7 +922,6 @@ Bold Investment Limited	London	A	0
 Bolero International Limited	Walton-on-Thames	A	0,4
 Bolt Insight Limited	London	A	0
 Bombay Indian Takeaway	Nottinghamshire	A	0
-BOMBAYWALLA LTD T/A BOMBAYWALLA INDIAN STREET KITCHEN	Glasgow	A	0
 Bonanza International Limited	Glasgow	A	0
 Bone Idol Ltd	Brighton	A	0
 BONNIE ISLE FISHING COMPANY LIMITED	Lerwick	A	0
@@ -1146,7 +1145,6 @@ CASS INTERNATIONAL EDUCATION & CONSULTING LTD	London	A	0
 Cast Iron Games Limited	Wakefield	A	0
 CAST ME IF YOU CAN LTD	London	A	0
 Castell Safety International Ltd	London	A	0
-Castle Harbour Investments Limited	London	A	0
 Castle Inventories	London	A	0
 Castle Island UK	London	A	0
 Castlegate Investments (Edinburgh) Limited	Edinburgh	A	0
@@ -1218,8 +1216,7 @@ Chartered Institute of Internal Auditors	London	A	0
 Chartered Institute of Personnel and Development	Wimbledon	A	0
 Chartered Institute of Public Finance and Accountancy (CIPFA)	London	A	0
 Chartered Institution of Highways and Transportation	London	A	0
-Chartered Management Institute	Corby	A	0
-CHASKA IN GRILL LTD	Leicester	A	0
+Chartered Management Institute	London	A	0
 Chaudhry Investments Limited	Cardiff	A	0
 Chawton Global Investors LLP	Shere	A	0
 Chef in the UK Limited	Reading	A	0
@@ -1322,11 +1319,13 @@ Claxtons Home Improvements	Dereham	A	0
 CLC International (UK)	Sandycroft	A	1,9,10
 Clean Growth Investment Management	London	A	0
 Clear Ideas Consultancy LLP	London	A	0,4
+Clear Insurance Management Limited	London	A	0
 Clear View Imaging Ltd	Thame	A	0
 CLEARCO INSURE LIMITED	Denton	A	0
 Clearvue Investments Limited	Helensburgh	A	0
 Clearwood International Ltd	Cambridge	A	0
 Clement Clarke International	Harlow	A	0
+Clenergy International (UK) Ltd	Birmingham	A	0
 Cleveland-Northern Ireland International Basketball Academy	Downpatrick	A	11
 Clevertronics International UK Limited	London	A	0
 Clientsinfocus LTD trading as Home Instead Aylesbury Vale	Aylesbury	A	0
@@ -1366,6 +1365,7 @@ Co-Mission Initiative Trust	London	A	1,10
 Co-operation Ireland	Belfast	A	0
 Coalition for Epidemic Preparedness Innovations UK Limited	London	A	0,4
 Coates Way Junior Mixed Infants and Nursery School	Watford	A	0
+COBA International Ltd	Fleckey	A	0
 COCO INTERNATIONAL RETAIL LIMITED	London	A	0
 COCONUT ISLAND LTD	Havant	A	0
 CODALB INTERNATIONAL LTD	Essex	A	0
@@ -1578,7 +1578,6 @@ D & V Property & Investment Limited	Slough	A	0
 D C I & E FOOD LTD	London	A	0
 D O I Construction Limited	Manchester	A	0
 D R INVESTMENT GROUP LIMITED	Welshpool	A	0
-D&G Property and Investment Ltd	Slough	A	0
 D&H BROTHERS LTD TRADING AS ICKLEFORD STORE	Hitchin	A	0
 D'auria Brothers Ice Cream & Catering Ltd	London	A	0
 D. I . Design & Development Consultants (UK) Limited	London	A	0
@@ -1794,6 +1793,7 @@ Donald Insall Associates	London	A	0
 DONG HWA IND UK LIMITED	Kingston upon Thames	A	0,2
 Donostia Interiors Ltd	London	A	0
 Donot Name It Ltd	London	A	0
+Dooh It Global Limited	Leicester	A	0
 DOOSAN DIGITAL INNOVATION EUROPE LIMITED	Paisley	A	0,4
 Doridge Limited T/A Daawat India And Beyond	Solihull	A	0
 Dorset Home Care Limited (Trading as Home Instead Dorchester)	Dorchester	A	0
@@ -1814,7 +1814,7 @@ Dr Al-Kaisy & Dr Islam Practice	Dagenham	A	0
 Dr I Ismail & Partners	Marston Moretaine	A	0
 DR SCENT INTERNATIONAL LTD	London	A	0
 Dr. Izza Saqib t/a Grace Dental Care Skinnergate	Darlington	A	0
-Dragon Information Systems Limited	Strixton	A	0
+Dragon Information Systems Limited	Buckinghamshire	A	0
 DRAGON INN (LONDON) LTD	London	A	0
 DragonPass International	Cheshire	A	0
 Drallim Industries Limited	St Leonards On Sea	A	0
@@ -1826,8 +1826,6 @@ DREAMLINE INTERIORS LIMITED	Hayes	A	0
 Dreams Fitted Home Interiors Ltd	Hayes	A	0
 Dress Trimmings Investments Limited	London	A	0
 Drilling Information Ltd	Stonehouse	A	0,4
-DRISHTI INTERNATIONAL LTD T/A CHOKHAT	Slough	A	0
-Driven International Ltd	Hook	A	0
 Driven International LTD.	Hook	A	0
 DriWay International Technologies Limited	London	A	0
 DROID IT SYSTEMS LTD	Stevenage	A	0
@@ -2032,6 +2030,7 @@ Encom International Ltd	Glasgow	A	0
 Encora Innovations UK Limited	London	A	0,4
 Energetika Industries LTD	London	P	2
 ENERGETIKA INDUSTRY SOLUTIONS LIMITED	West Yorkshire	A	0
+ENERGY INSPECT LTD	London	A	0
 Energy Institute	London	A	0
 Energy Intelligence Group	London	A	0,4
 Energy Trading Ireland Limited	Belfast	A	0
@@ -2265,7 +2264,6 @@ Flamelily Independent Living Ltd	Andover	A	0
 Flamingo Horticulture Investments Ltd	Stevenage	A	0,4
 Flanders Investment & Trade	London	A	0
 Flash Bug Intelligence Ltd	Chatham	A	0
-FLASH TECH IT SOLUTIONS LTD	Coventry	A	0
 Flavors of India Ltd	Hounslow	A	0
 Fleet Maintenance Ireland Ltd	Craigavon	A	0
 Fleuve Investments Limited	London	A	0
@@ -2309,6 +2307,7 @@ FORT INVESTMENTS LONDON LTD	Waltham Cross	A	0
 Fortem International Ltd.	Bristol	A	0
 Forthglen Investments Ltd T/A Zerodegrees	London	A	0
 Forthspring Inter Community Group	Belfast	A	9
+Fortitude Equip Gym Installations and Servicing Ltd	Worsley	A	0
 Fortra International Ltd	Altrincham,	A	0
 Fortress Investment Group (UK) Limited	London	A	0,4
 FORTUNE INTERIORS LIMITED	Coventry	A	0
@@ -2333,6 +2332,7 @@ Free Believers in Christ Fellowship Trust	London	A	1,10
 Free Methodist Church in the UK	Kingswood, Bristol	A	1,10
 Freedman International Ltd	London	A	0,4
 FREIGHT INVESTOR SERVICES LIMITED	London	A	0
+Freight Investor Services LTD.	London	A	0
 Fresh Cake Inn Ltd	Wednesbury	A	0
 Fresh Design (International) Ltd	Hull	A	0
 FRESH IDEAS (UK) LTD	Luton	A	0
@@ -2394,7 +2394,6 @@ Gallagher Bassett International Limited	Tamworth	A	0,4
 Gaming International Ltd	Swindon	A	0
 GAN Integrity Solutions Ltd.	London	A	0,4
 Ganap IT Ltd	Hounslow	A	0
-Gandhi Indian Cuisine	Exeter	A	0
 Ganesha Indian Restaurant Private Ltd t/a Ganesha	Bristol	A	0
 Ganghong International Group (UK) Limited	Tunbridge Wells	P	2
 Garbhadhana Ltd t/a Imaginatal Oxford	Oxford	A	0
@@ -2629,7 +2628,6 @@ GUNTER & CO INTERIORS LIMITED	London	A	0
 Gurdwara Sachkhand Isher Darbar Society	West Bromwich	A	1,10
 GURKHA INN 17 LTD	Winchester	A	0
 Guru Nanak Gurdwara Irvine	Irvine	A	1,10
-Gusto Restaurants Limited T/A Gusto Italian	Knutsford	A	0
 Guyson International Ltd	Skipton	A	0
 GWD International Ltd	Moreton In Marsh	A	0
 H & J Merchants Ltd, T/A Teddington Glazing & Home Improvement	Teddington	A	0
@@ -2796,6 +2794,7 @@ Hodimo Info Tech Ltd	London	A	0
 Hoesh International Ltd	Leicester	A	0
 Hogan Lovells Cadwalader International LLP	London	A	0,4,7
 HOK International Limited	London	A	0,4
+Holiday Inn London Luton North	Luton	A	0
 HOLLY POINT LTD T/A INDIA VILLAGE TANDOORI	Sandwich	A	0
 Holovis International Limited	Hinckley	A	0
 Holt Lloyd International Ltd	Manchester	A	0,4
@@ -2814,7 +2813,6 @@ Home Instead UK Ltd	Warrington	A	0
 Honest Ideas Ltd	Cambridge	A	0
 Honey Mountain IT Solutions LTD	Slough	A	0
 Hope In Care Services	Rotherham	A	0
-Hope Inns LLP	Horsham	A	0
 HOPPER UK INC. LTD	London	A	0,4
 Horatio Investments Limited	Glastonbury	A	0
 Horizon Industries International Ltd	London	A	0,4
@@ -2959,7 +2957,7 @@ I-Connect Utilities & Renewables Limited	Tipton	A	0
 I-Cost Ltd	Hatfield	A	0
 I-DEEP LIMITED	London	A	0
 i-Flow Autotec Ltd	Birmingham	A	0
-I-Link Solutions UK Limited	Bolton	A	0
+I-Link Solutions UK Limited	Bury	A	0
 i-media advertising Limited	London	A	0
 I-Net Software Solutions	Hounslow	A	0,6
 i-Pharm Consulting Limited	London	A	0
@@ -3001,7 +2999,7 @@ i5 Solutions Global Holdings UK Limited	Manchester	A	0
 I6 Media LTD	Sunderland	A	0
 i6 Systems Limited	Farnborough	A	0,4
 IA Accountancy Limited	Beckenham	A	0
-IA Aesthetics UK	Wolverhampton	A	0
+IA Aesthetics UK	London	A	0
 IA COMPUTERS & SERVICES LIMITED	Dagenham	A	0
 IA Consultancy Services Ltd	Slough	A	0
 IA CONSULTANT SERVICES LTD	Barking	A	0
@@ -3027,7 +3025,6 @@ IAM Technology Group Limited	Sheffield	A	0
 IAME Ltd	London	A	0
 IAMPHD LIMITED	Nottingham	A	0
 IAN BARRETT ROOFING LTD	Fife	A	0
-Ian Forbes Architect Limited	South Queensferry	A	0
 IAN FRASER SPV LIMITED	Ossett	A	0
 Ian Howard Schoolwear (2015)	London	A	0
 Ian Morton Ltd	West Hill	A	0
@@ -3039,7 +3036,7 @@ IAS GROUP HOLDINGS LIMITED	Coventry	A	0
 iAspire Care Services	Harrow	A	0
 IASSIST NI	Belfast	B	0,9
 IB & S Ltd T/A Ravello	Bradford on Avon	A	0
-IB BARBER COULSDON LTD	Mitcham,	A	0
+IB BARBER COULSDON LTD	Coulsdon	A	0
 IB PROPERTY COMMERCIAL INVESTMENT UK LTD	Hertfordshire	A	0
 ib vogt UK Ltd	London	A	0,4
 IBA ADVERTISING UK LIMITED	Manchester	A	0
@@ -3149,6 +3146,7 @@ ICBC Standard Bank PLC	London	A	0,4
 ICBS Synergy Private Limited	London	A	0
 ICC Missions	Buckhurst Hill	A	1,9,10
 ICC RETAIL INVESTMENT LTD	London	A	0
+ICDS Constructors (UK) Limited	Harrow	A	0,4
 ICE & SPICE SKELMANTHORPE LTD	Mansfield	A	0
 ICE ACCESSORIES LIMITED	London	A	0
 ICE BERRY LIMITED	Manchester	A	0
@@ -3257,6 +3255,7 @@ ICS.AI Limited	Basingstoke	A	0
 ICSS LTD	Aberdeen	A	0
 ICT Revolutions Ltd	Oswestry	A	0
 ICTI Care (Europe) Limited	London	A	0
+ICTN Limited	Stoke On Trent	A	0
 ICTS Europe Systems Limited	London	A	0
 ICTS UK Ltd	London	A	0
 ICU Medical International Limited	Ashford	A	0,4
@@ -3336,7 +3335,7 @@ Ideaworks (London) Ltd	Faversham	A	0
 IDEE Ltd	London	A	0
 Idemia Identity & Security UK Limited	Wokingham	A	0
 IDEMIA UK Ltd	Tewkesbury	A	0,4
-Idemitsu Europe Ltd	Bexley	P	2
+Idemitsu Europe Ltd	London	A	2
 IDEMS International Community Interest Company	Reading,	A	0
 Idenfo Limited	Norwich	A	0
 Idenna Ltd	Newquay	A	0
@@ -3387,7 +3386,7 @@ Idverde Limited	Coventry	A	0,4,7
 Idx Corporation London Ltd	Swindon	A	4
 IDX Technology Europe Ltd	Slough	A	0
 IE EVENTING LTD	Godalming	A	11
-IE SERVICES LTD	Norbury	A	0
+IE SERVICES LTD	Morden	A	0
 IEA Environmental Projects Ltd	Cheltenham	A	0
 IEC LIMITED	Poole	A	0
 iEducation Limited	London	A	0
@@ -3413,6 +3412,7 @@ IFFASH AND CO LTD	Inchinnan	A	0
 IFFI CUTS LTD	London	A	0
 IFFIS Direct Limited	London	A	0
 IFG Food Ltd t/a Instanbul Food Gate	London	A	0
+IFG Pensions Ltd	Liverpool	A	0,4
 Ifield Cricket Club	London	A	11
 IFILM B LTD	London	A	0
 IFIMI Limited	London	A	0,4
@@ -3477,7 +3477,6 @@ Ignite Health & Home care Services Ltd	Wednesbury	A	0
 Ignite Health Care Ltd	Manchester	A	0
 IGNITE LONDON LIMITED T/A Indigo Indian Dining	Saffron Walden,England	A	0
 Ignite Marketing UK Limited	London	A	0
-Ignite Nursing	Stoke on Trent	A	0
 IGNITE TECHNOLOGIES INTERNATIONAL LIMITED	London	A	0
 Ignitec ltd	Bristol	A	0
 IGNITER100 UK LTD	London	A	0
@@ -3551,6 +3550,7 @@ IK Investment Partners	London	A	0
 IK Trading Ltd	London	A	0
 IK Welfare Trust	Harbour Exchange	A	9
 IKA England Ltd	Oxford	A	0
+iKAD Architects Limited	Edinburgh	A	0
 IKAM Subs Limited T/A Subway	West Bromwich	A	0
 Ikaro Group Ltd	Barnsley	A	0
 Ikarus Capital Advisory	Richmond	A	0
@@ -3653,7 +3653,7 @@ Illuminate Financial Management Ltd	London	A	0
 ILLUMINATE MINDS TRUST	Kent	A	0
 Illuminate Tech Ltd	London	A	0
 Illumination Consulting Limited	Ilford	A	0
-Illuminet Solutions Limited	Poole	A	0
+Illuminet Solutions Limited	London	A	0
 Illumio UK Limited	Reading	A	0,4
 ILLUSION DESIGN & PRINT LTD	Birmingham	A	0
 Illusion Design and Construct	London	A	0
@@ -3827,6 +3827,7 @@ IMO Precision Controls Ltd	Hatfield	A	0
 iMobile Connect Ltd	Uxbridge	A	0
 iMobile Stratford ltd	London	A	0
 Imobisoft Limited	Coventry	A	0
+Imola Labs Ltd	Felixstowe	A	0
 IMON TANDOORI LTD, T/A, IMON TANDOORI	Carlisle	A	0
 IMONE BBQ LTD	New Malden	A	0
 Imone Korean Restaurant Ltd	New Malden	A	0
@@ -3892,6 +3893,7 @@ IMPERIAL BREEZE HEALTHCARE SOUTH EAST	Slough	A	0
 Imperial Capital (International) LLP	London	A	0,4
 IMPERIAL CARE CONSORTIUM LTD	Nottingham	A	0
 IMPERIAL CARE HCS LTD	Cumbernauld	A	0
+Imperial Care UK Ltd	London	A	0
 Imperial Cash and Carry	London	A	0
 Imperial Centre Limited	Harrogate	A	0
 Imperial Chambers Management Limited	London	A	0
@@ -3991,6 +3993,7 @@ Improbable Worlds Ltd	London	A	0,4
 Improvability AI	London	A	0
 Improved Corporate Finance UK Ltd.	London	A	0
 Improvenergy Solutions Ltd	Oldham	A	0
+IMPULSE DEALS LTD	Blackpool	A	0
 Impulse Innovations Limited	London	A	0
 IMPULSE STORES LTD	Bury	A	0
 Impulsebuy UK-SL Limited	Ramsgate	A	0
@@ -4128,7 +4131,7 @@ Incredible Technologies Limited	London	A	0
 Incremental Solutions	York	A	0
 InCrowd Sports	London	A	0
 INCRYSTALS LIMITED T/A TAPORI CURRY BAR	Harrow	A	0
-INCTURE TECHNOLOGY LIMITED	Harrow	A	0,4
+INCTURE TECHNOLOGY LIMITED	London	A	0,4
 Incubatorc Limited	London	A	0
 Incubeta UK Ltd	London	A	0
 IncubEx Limited	London	A	0,4
@@ -4157,7 +4160,6 @@ Independent Dance	London	A	3
 Independent Design House Ltd	Maidstone	A	0
 Independent Digital News and Media Limited	London	A	0
 Independent Educational Association Ltd	London	A	0,9
-Independent European Certification Limited	Spalding	A	0
 INDEPENDENT FLEET CARE LTD	Barking	A	0
 Independent Food Market Ltd	London	A	0
 Independent Forgings and Alloys LTD	Sheffield	A	0
@@ -4205,7 +4207,6 @@ India Legal Services Limited	London	A	0
 India Restaurant (Sudbury) Ltd	Sudbury	A	0
 INDIA ZONES	Gloucester, Gloucestershire	A	0
 IndiaCast UK Ltd	Harrow	A	0,3,4
-Indian Affair Limited	Birmingham	A	0
 INDIAN ARK KENILWORTH LTD TA Indian Ark	Kenilworth	A	0
 Indian Basmati Lmited	Edinburgh	A	0
 Indian Brasserie NE Ltd	Seahouses	A	0
@@ -4268,7 +4269,6 @@ Indian Zing Ltd	London	A	0
 INDIANA CUISINE LIMITED	Pannel	A	0
 Indiana Healthcare Services Ltd	Plymouth	A	0
 INDIANA TANDOORI LIMITED.T/A The SPICE	Virginia Water	A	0
-INDIANSPOON WROXHAM LIMITED	Norwich	A	0
 INDIASIDE LTD T/A Cafe India Burnside	Glasgow	A	0
 Indicatrix Crystallography Ltd	Newcastle	A	0
 Indices AI Limited	Washington	A	0
@@ -4301,6 +4301,7 @@ Individual Restaurants (IRC) Ltd	Flint	A	0
 Individual specialist cars ltd	Birmingham	A	0
 Individualised care Ltd	Haringey	A	0
 Indivior UK Limited	Slough	A	0,4
+INDIYA FOOD LIMITED	Orpington	A	0
 Indiya Food Limited T/A Indiya Bar & Restaurant	Orpington	A	0
 INDKONCISE TEK LIMITED	London	A	0
 Indo Asian Foods Ltd	Chelmsford	A	0
@@ -4329,6 +4330,7 @@ Indran POOPALAPILLAI	Bedford	A	0
 Indrish Limited	Dungiven	A	0
 Induction Healthcare (UK) Limited	London	A	0,4
 Inductotherm Europe Limited	Droitwich	A	0
+Inductotherm Europe Ltd	Droitwich	A	0
 Inductotherm Heating & Welding Ltd	Basingstoke	A	0
 INDUK CONSULTANTS LIMITED	Southall	A	0
 INDULGE DESSERTS COVENTRY LTD	Coventry	A	0
@@ -4343,6 +4345,7 @@ Indus Health Network UK	London	A	0
 INDUS LONDON LIMITED	Ilford	A	0
 Indus Motors Limited	Milton Keynes,	A	0
 INDUS PRINT LTD	Rochdale	A	0
+Indus Services Limited	Hounslow	A	0
 INDUS TEXTILES LTD	Oldham	A	0
 Indus Valley Business & Financial Services Ltd	Ilford	A	0
 Indus Valley Partners Tech Solutions UK Ltd	London	A	0
@@ -4630,6 +4633,7 @@ InHaus.ai Limited	London	A	0
 InHealth Ltd	Beaconsfield	A	0
 Inhealthcare Ltd	Harrogate	A	0
 Inherent Laboratories Ltd	London	A	0
+Inheritec Ltd	Wymondham	A	0
 Inheriting Earth Limited	Bristol	A	0
 INHUS Limited	Leeds	A	0,4
 Inicio Educational Trust	Chislehurst	A	0
@@ -4928,6 +4932,7 @@ Inspire Dental Southall Ltd	Southall	A	0
 Inspire Education Group	Peterborough	A	0
 Inspire Education Trust	Coventry	A	0
 INSPIRE INVESTMENTS GROUP LTD	Middlesbrough	A	0
+Inspire Lives Care Services Ltd	Leicester	A	0
 Inspire London Church	London	A	1,9,10
 Inspire London College Limited	London	A	0
 INSPIRE MANAGEMENT GROUP LTD	Surbiton	A	0
@@ -4965,7 +4970,6 @@ Inspired Life Care Ltd	Crewe	A	0
 Inspired Lighting Ltd	Heywood	A	0
 Inspired Limited	Kirkham	A	0
 Inspired Pet Nutrition Ltd	Topcliffe	A	0
-Inspired PLC	Preston	A	0
 Inspired Project Developments Limited	Manchester	A	0
 INSPIRED SECURITY SOLUTIONS (MANCHESTER) LTD	Crewe	A	0
 Inspired Testing Limited	London	A	0
@@ -4984,7 +4988,6 @@ INSPIZER LTD	London	A	0
 INSTA MEDI CARE SOLUTIONS LIMITED	Luton	A	0
 Insta Rice Ltd	London	A	0
 Instabase UK Ltd	London	A	0
-Instabook Ltd	London	A	0
 INSTADEEP LTD	London	A	0
 INSTAGRID UK LTD	Crawley	A	0
 Installation Maintenance And Controls Ltd	Coventry	A	0
@@ -5010,7 +5013,7 @@ InstantonIT Limited	London	A	0
 INSTATECH GLOBAL LTD	Brentford	A	0
 Instem Ltd	Stone	A	0,4
 Instil Bio (UK) Limited	Manchester	A	0,4
-Instinct Studios Limited	London	A	0
+Instinct Digital Limited	London	A	0
 Instinet Global Services Limited	London	A	0,4
 Institut francais du Royaume-Uni	London	A	0,3
 Institute for Employment Studies	Hove	A	0
@@ -5020,7 +5023,7 @@ Institute for Strategic Dialogue	London	A	0,9
 Institute for the Future of Work	London	A	0
 Institute for Voluntary Action Research	London	A	0
 Institute of Advanced Motorists	Welwyn Garden City	A	0
-Institute of Art and Law Limited	Builth Wells	A	0
+Institute of Art and Law Limited	Brecon	A	0
 Institute of Art London Limited	London	A	0
 INSTITUTE OF CHARITY(The Rosminians)	Mansfield	A	1
 Institute of Chartered Shipbrokers	London	A	0
@@ -5126,6 +5129,7 @@ Integrated Dentalcare Ltd.	Edinburgh	A	0
 Integrated Designs and Associate's	Birmingham	A	0
 Integrated Digital Solutions Limited	Buckinghamshire	A	0
 Integrated Doorset Solutions Limited	Mansfield	A	0
+Integrated Ecological Solutions Ltd	Bristol	A	0
 Integrated Environmental Solutions Limited	Glasgow	A	0
 Integrated Family Support Limited	Enfield	A	0
 INTEGRATED FAMILY SUPPORT LIMITED	Forest Hill	A	0
@@ -5136,6 +5140,7 @@ Integrated Graphene Ltd T/A iGii	Stirling	A	0
 Integrated IT Solutions Ltd	Southall	A	0
 Integrated Marketing Solutions Ltd	London	A	0
 Integrated Media Solutions LTD	Sheffield	A	0
+Integrated Nursing Home Ltd	Leighton Buzzard	A	0
 Integrated Pathology Partnerships	London	A	0
 Integrated Payment Solutions Ltd	London	A	0
 INTEGRATED RESEARCH UK LTD	Marlow	A	0,4
@@ -5277,7 +5282,6 @@ INTERCITY HIRE LTD	London	A	0
 Intercom Software UK Limited	London	A	0
 Interconnect IT Ltd	Liverpool	A	0
 Interconnector Limited	London	A	0,4
-Intercontinental Foods (Scotland) Ltd Trading as Tuk Tuk Restaurant	Edinburgh	A	0
 InterContinental Hotels Group PLC	Windsor	A	0,4
 Intercorp International Ltd	London	A	0,4
 InterDigital Europe Ltd	London	A	0,4
@@ -5448,7 +5452,7 @@ International Professional Risks Europe - UK Branch	London	A	0
 INTERNATIONAL QUALIFICATIONS AND CERTIFICATIONS ASSESSMENT BOARD LTD	Kensington, London	A	0
 INTERNATIONAL QUALIFICATIONS BOARD LTD	London	A	0
 INTERNATIONAL REAL ESTATE INVESTMENT SOLUTIONS LTD	London	A	0
-INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED	London	A	0
+INTERNATIONAL RECRUITMENT SOLUTIONS LIMITED	Cardiff	A	0
 International Registries (UK) Ltd	London	A	0
 International Rescue Committee UK	London	A	0
 International Residential Media Limited	London	A	0
@@ -5802,6 +5806,7 @@ IP Group plc	London	A	0
 IP Integration Limited	Reading	A	0
 IP Solicitors	Ilford	A	0
 IP-PERFORMANCE LTD	Bristol	A	0
+IPA Develop Together Limited	Chelmsford	A	0
 IPAF	Crooklands	A	0
 Ipandi UK Limited	London	A	0
 iPayLinks UK LLP	London	A	0
@@ -6045,7 +6050,6 @@ ISHA FOUNDATION	Slough	A	9
 ISHA GROUP UK PVT LTD T/a The Souvlaki	London	A	0
 ISHA RETAILERS LIMITED	Gloucester	A	0
 Ishaaq and Tahseen Ltd	London	A	0
-Ishaaq and Tahseen Ltd T/A German Doner Kebab	London	A	0
 ISHAAS INDIAN EATERY LIMITED	Ambleside	A	0
 Ishak Practices Ltd	Nottingham	A	0
 Ishan Ltd T/A Essential Express Food & Wine	London	A	0
@@ -6171,6 +6175,7 @@ Isomorphic Labs Limited	London	A	0,4
 ISON XPERIENCES UK LIMITED	London	A	0
 Isonets limited	Gatley	A	0
 Isopol Consulting Limited	St Albans. Herts	A	0
+ISOSCELES DM 123 LIMITED	London	A	0,4
 Isotest Limited	Daventry	A	0
 iSource Ltd	Watford	A	0
 ISP Global Advisory	London	A	0
@@ -6190,6 +6195,7 @@ ISSO RESTAURANTS UK LTD	London	A	0
 ISSOS	Glasgow	A	0
 ist power ltd	Leicester	A	0
 ISTA ENERGY SOLUTIONS LIMITED	Duxford	A	0
+ISTANBUL CATERING (FROZEN FOOD) LIMITED	Leeds	A	0
 ISTANBUL FILMMAKERS LTD	London	A	0
 Istanbul Pizza House Ltd T/A Roosters Grill	Maidenhead	A	0
 iStar Limited	Bromsgrove	A	0
@@ -6628,7 +6634,6 @@ Judeesan Ignasious	Sheffield	A	0
 Juice Moving Images Ltd	Faringdon	A	0
 JULIA INTERIOR ARCHITECTURE AND DESIGN LTD	Coventry	A	0
 Julius Baer International Limited	London	A	0,4,7
-Julius Oshafi T/A IL Pellegrino	Watrord	A	0
 Jump 2 Independence Ltd	Stoke-on-Trent	A	0
 Jump Trading International Limited	London	A	0,4
 Junior Interiors (UK) Ltd	London	A	0
@@ -6776,6 +6781,7 @@ Kite Insights Limited	London	A	0
 Klar Investments Ltd	Edinburgh	A	0
 KLD IMPORTS LIMITED	Preston	A	0
 KLG GROUP INTL LTD	Lopndon	A	0
+Kliklok International Limited	Bristol	A	0
 KMD INVESTMENTS LTD	Manchester	A	0
 Kmine Info Solutions Limited	Amersham	A	0
 KNAUF INSULATION LIMITED	St Helens	A	0,4,7
@@ -6795,6 +6801,7 @@ Kofax Northern Ireland Ltd	Londonderry	A	0,4
 Kohler International Holdings Limited	Gloucester	A	0,4
 Kohn Pedersen Fox Associates International PA	London	A	0,4
 Koinonia John the Baptist Ireland Ltd	Ballymena	A	1,9,10
+Kolay IK Limited	London	A	0
 Kome express Ilford	Ilford	A	0
 KONARK INSTRUMENTS & CONTROL SYSTEM LTD	Barnet	A	0
 Kong International (UK) Limited	Cheltenham	A	0
@@ -6909,7 +6916,6 @@ Leighton Carter Insulation Co Ltd	Newport	A	0
 LEMAN International Transport Limited	Normanton	A	0,4
 LEMON GRASS GORING LTD T/A SPICE I AM	Worthing	A	0
 Lending Hands In Care Ltd	Cornwall	A	0
-LEOMINSTER SPICE LIMITED, T/A TASTE OF INDIA	Herefordshire	A	0
 Leonard Brinton Interiors Limited	Witham	A	0
 LEONIDE INTERIORS LTD	Wingerworth	A	0
 Leos AL Ltd T/A Leo's Italian Restaurant	Bolton	A	0
@@ -6953,6 +6959,7 @@ Lin Group Investements Ltd T/A Noodle Nation	Aylesbury	A	0
 Lincoln International LLP	London	A	0,4
 Lincolnshire Integrated Voluntary Emergency Service	Horncastle	A	0
 Lincom Investments UK Ltd	West Malling	A	0
+Linear Building Innovations Ltd	Milton Keynes	A	0
 Linear Investments Limited	London	A	0
 Lingotto Investment Management LLP	London	A	0,4
 Link Integrated Security Solutions Ltd	Mansfield	A	0
@@ -7059,7 +7066,7 @@ Lucky168 Ltd T/A Fortune Inn Chinese Restaurant	Taunton	A	0
 Lucozade Ribena Suntory Limited t/as Suntory Beverage & Food Great Britain and Ireland	Uxbridge	A	0,4
 Ludgate Investments Ltd	London	A	0
 Lumina Innovations Limited	London	A	0
-LUMMUS CONSULTANTS INTERNATIONAL LT	Milton Keynes	A	0
+LUMMUS CONSULTANTS INTERNATIONAL LT	Maidenhead	A	0
 Lumyna Investments Limited	London	A	0
 Lune Inc Ltd T/A Monday Muse	Canvey Island	A	0
 Lutheran Church in Great Britain Limited	London	A	9,10
@@ -7080,6 +7087,7 @@ Lyra International Tech Limited	London	A	0
 Lyttle IT Limited	Swindon	A	0
 M & I Off License Ltd	London	A	0
 M & M GENERAL INSURANCE SERVICES LIMITED	Harrow	A	0
+M A Trading International UK Ltd	Basildon	P	2
 M I Chaudhry T/A OLD TOWN FRYER	Beaconfield	A	0
 M I PHARMACY LTD	Peterborough	A	0
 M Iftikhar trading as Tabis	Burnley	A	0
@@ -7132,6 +7140,7 @@ MAJOR TRADING INTERNATIONAL LTD	London	A	0
 MAK INTEGRATED SERVICES LIMITED	Manchester	A	0
 Make Believe Ideas	Berkhamsted	A	0
 Make it Matter Limited	Winchester	A	0
+MAKK LOW CARBON INSTALLATIONS LTD	High Wycombe	A	0
 Makkah International Foods Ltd	27-29 Hull Road York	A	0
 MAKTAB TARIGHAT OVEYSSI SHAHMAGHSOUDI (SCHOOL OF ISLAMIC SUFISM)	London	A	0
 Makutu dot IO Limited	Derby	A	0
@@ -7161,6 +7170,7 @@ MAQSAD GROUP T/A IB-NE-MAQSAD LIMITED	Birmingham	A	0
 Mara Invest Limited	London	A	0
 Maranatha Healthcare Limited t/a Home Instead Birmingham	Birmingham	A	0
 MARBLE ARCH INN	Marble Arch	A	0
+Marblearch Inn LLP	London	A	0
 Marc Jacobs International (UK) Limited	London	A	0
 Marco investments Limited	Manchester	A	0
 Marco Italian Restaurant Ltd T/A Made in Italy	Chester	A	0
@@ -7293,6 +7303,7 @@ Meketa Investments London Ltd.	London	A	0,4
 Melrose Immigration Lawyers Ltd	London	A	0
 MELTEMI INVESTMENT MANAGEMENT LIMITED	London	A	0
 Memories of India NE Ltd	Chester Le Street	A	0
+Memsspice Limited t/a Spice of India	Twickenham	A	0
 MEMSSPICE LTD T/A SPICE OF INDIA WHITTON	Twickenham	A	0
 Mentor IMC Ltd	London	A	0,4
 MEPS International Ltd	Sheffield	A	0
@@ -7380,7 +7391,7 @@ Mirchi Indian Restaurant Ltd	Stoke on Trent	A	0
 MIRCHI INDIAN TAKEAWAY NEWPORT LTD	Newport	A	0
 Mirion Technologies (IST) Limited	Farnborough	A	0,4
 Miroma International Limited	London	A	0,4
-MIRPUR OVERSEAS IT LTD	London	A	0
+MIRPUR OVERSEAS IT LTD	Woking	A	0
 Misnak International UK Ltd	London	A	0
 Mission Aviation Fellowship International	Ashford	A	0,4
 Missionary Sisters of the Immaculate	London	A	1,10
@@ -7625,7 +7636,7 @@ New Simply Indian ltd	Rhymney	A	0
 New Test of India (t/a Memories of India)	Gorebridge	A	0
 New Testament Christian Mission International	Chattam	A	1
 NEW TOUCH INT. LTD	Bradford	A	0
-New Vogue International Ltd	Staines-Upon-Thames	A	0
+New Vogue International Ltd	Staines-Upon-Thames	A	0,3
 NEW WAY INTERNATIONAL LTD	Feltham	A	0
 New-Food Innovation Limited	Sheffield	A	0
 NewAfrica Impact Ltd	London	A	0
@@ -7739,7 +7750,6 @@ Nova Innovation Ltd	Edinburgh	A	0
 Nova Systems (International )Ltd	Bournemouth	A	0,4,7
 Novastar Infotech Limited	Milton Keynes	A	0
 NOVO Integration LTD	Wigan	A	0
-Novotek Solutions UK & Ireland Ltd	Rugeley	A	0
 Novus Care Limited (Destia UK) - Live In	Canvey Island	A	0
 Novus Incorporated Limited	London	A	0
 Novus Integration Ltd	Hook	A	0
@@ -8007,6 +8017,7 @@ PepsiCo International Ltd	Reading	A	0,4
 Perceptive Informatics UK Ltd	Nottingham	A	0,4
 Perfect Integration Ltd	London	A	0
 PERFECT LINK INTERNATIONAL LTD	London	A	0
+PERFORMANCE CONSULTANTS (INTERNATIONAL) LTD	London	A	0
 Performance Improvement Ltd	Newtown	A	0
 Perinatal Institute	Birmingham	A	0
 Peritus International Ltd	Woking	A	0,4
@@ -8051,6 +8062,7 @@ PICKLES INDIAN AND GRILL CUISINE LTD	Coventry	A	0
 Pico In-Creative (UK) Limited	London	A	0,4
 PICS Telecom International Limited	Severnside	A	0
 Pilgrims Hospices in East Kent	Canterbury	A	0
+Pillarhouse International Limited	Chelmsford	A	0
 PILOT IMPORTS (UK) LIMITED	Manchester	A	0
 Pilot Properties And IT Services Ltd	London	A	0
 Pimientos Stirling Ltd t/a Om's Indian Delight	Stirling	A	0
@@ -8162,7 +8174,6 @@ Premiere Care Internatonal Ltd	Leyburn	A	0
 PREMIERS INN LIMITED	Romford	A	0
 PREMIUM EDUCATION INTERNATIONAL LTD	London	A	0
 Premium Information Services Ltd	Brentford	A	0
-Premium Property Investment and Management Limited	London	A	0
 Presbyterian Church in Ireland	Belfast	A	0,1,10
 PRESTBURY INVESTMENT HOLDINGS LIMITED	London	A	0
 Prestige Constructions International Ltd	London	A	0,2
@@ -8257,6 +8268,7 @@ Pure Fine Indian Food Limited T/A Pure Indian Cooking	London	A	0
 PURE IP Limited	London	A	0
 Purley Islamic Community Centre	Purley	A	1
 Purple Pepper Ltd T/as Spice Indian Cuisine	East Kilbride	A	0
+PURSER INDUSTRIES LIMITED	Camberley	A	0
 PVS INFOTECH LTD	Coventry	A	0
 PYC INTERNATIONAL COMPANY LIMITED	London	A	0
 PYRALINK INNOVATION LTD	Gateshead	A	0
@@ -8279,6 +8291,7 @@ Qualcomm Technologies International Ltd	Cambridge	A	0
 QUALITECH INTEGRATED SERVICES LTD	Thrapton	A	0
 QUALITY BARGAINS INTL LTD.	London	A	0
 QUALITY BUTCHERS AND INTERCONTINENTAL FOODS LTD	Harlow	A	0
+QUALITY FOOD INGREDIENTS COMPANY LIMITED	Middlesex	A	0
 QUALITY INDIAN FOODS LTD T/A KOH-I-NOOR	Sheerness	A	0
 QUALITY INSPECTION SERVICES INC JAP	Waltham Abbey	A	0
 Quant Insight Ltd	London	A	0
@@ -8335,7 +8348,6 @@ Rakuten Insight UK Limited	London	A	0,4
 Ralph Appelbaum Associates Inc	London	A	0
 Ralph Coleman International Limited	Coventry	A	0
 RAMIN ZACKS LTD T/A LATIF INDIAN RESTAURANT	Newcastle Upon Tyne	A	0
-Ramla Investments Ltd trading as Ela and Dhani	Barnes	A	0
 Ramon International Insurance Brokers Limited	London	A	0
 Ramya Infotech Limited	St.Albans	A	0
 RAND Europe Community Interest Company	Cambridge	A	0
@@ -8403,6 +8415,7 @@ Redspeed International Ltd	Nr Kidderminster	A	0
 Redstone Insurance Brokers Ltd	Crawley	A	0
 Reed in Partnership	London	A	0
 Reflex Interiors Construction Limited	London	A	0
+REHOBOTH INTERNATIONAL MINISTRIES	London	A	1,9
 Rehoboth Property International Limited	London	A	0
 Relative Insight	Lancaster	A	0
 Relevance International Ltd	Burnham	A	0
@@ -8427,6 +8440,7 @@ Respira International	London	A	0
 Respirex International Limited	Redhill	A	0
 Response IT Services Ltd	Guildford	A	0
 Responsible Leadership Foundation Limited t/a Forward Institute	London	A	0
+REST IN HORLEY LTD	Harrow	A	0
 RESTORATION CHAPEL INTERNATIONAL	London	A	1,9,10
 Restorative Justice For All International Institute CIC	London	A	0
 Restronauts Inc. Limited	London	A	0
@@ -8484,6 +8498,7 @@ RJ Corp International (UK) Pvt Ltd	London	A	0,4
 RJ Inc LTD	Coventry	A	0
 RJM INSULATION LIMITED	Hayes	A	0
 RJP INNOVATIONS LTD	London	A	0
+RK Dunblane Ltd t/a Mr Singhs India Gate	Dunblane	A	0
 RK INVENTURE LTD	London	A	0
 RK IT Services Ltd	Newcastle Upon Tyne	A	0
 RLE International Product Development	Essex	A	4
@@ -8524,6 +8539,7 @@ Rouse International Limited	London	A	0,4
 Roux Waterside Inn Ltd	Bray	A	0
 ROVER BROTHERS IMPORT & EXPORT UK LIMITED (14895041)	Salford	A	2
 Rowan International Limited	Basildon	A	0
+Rowland Brothers International Ltd	London	A	0
 Rox Interiors Limited	Harrow	A	0
 Roya International Ltd T/A Roya International Estate Agents	Salford	A	0
 ROYAAL SPICE INDIAN TAKEAWAY LIMITED	Cambridge	A	0
@@ -8651,7 +8667,6 @@ San Infosystems Ltd	Reading	A	0
 San IT Consultancy Ltd	Cambridge	A	0
 Sanarus Investment Management LLP	London	A	0
 Sancroft International Limited	London	A	0
-Sand In Your Eye LTD	Hebden Bridge	A	3
 Sanden International (Europe) GmbH - UK Branch	Basingstoke	A	0,4
 Sandhu UK Investments Limited T/A Papa John's	Burton Upon trent	A	0
 Sandown Dental & Implant Clinic	Belfast	A	0
@@ -8675,7 +8690,6 @@ SARRF INTERIOR LTD	Crawley	A	0
 SAS Info Tech Ltd	Bedford	A	0
 SAS International Ltd	Reading	A	0
 Satcom Direct International Limited	Farnborough	A	0,4
-Satcom Direct International Limited	Hampshire	A	0,4
 SATHIYAMOORTHY SINNATHURAI T/A OVIYA EXPRESS - IRCHESTER PARK STORE PREMIER	Northampton	A	0
 Satori Consulting International Ltd	London	A	0,4
 SATURN SECURITY INSTALLATIONS LTD	Liverpool	A	0
@@ -8710,6 +8724,7 @@ Scope Inspection Limited	London	A	0,4
 Scottish Islamic & Cultural Centre	Dundee	A	1
 Screen Burn Interactive Ltd	Glasgow	A	0
 Scrum Inc UK Limited	London	A	0,4
+Scrums.com Inc.Limited	London	A	0
 SD Guthrie International Liverpool Refinery Limited	Liverpool	A	0
 SDF RESTAURANT LTD T/A The Iskele Restaurant and Bar	London	A	0
 Sea Fresh Ltd t/s Monsoon Indian Restaurant	Seaton	A	0
@@ -8893,7 +8908,7 @@ Sinomax International Ltd	London	A	0
 Sinopec Century Bright Capital Investment (UK) Limited	London	A	0,4
 SIP (INDUSTRIAL PRODUCTS) LIMITED	Loughborough	A	0
 SiriusPoint International Insurance Corporation	London	A	0,4
-SISL INFOTECH UK LTD	Watford	A	0,4,7
+SISL INFOTECH UK LTD	Uxbridge	A	0,4,7
 SITA Information Networking Computing UK Ltd	Hayes	A	0,4
 Site Safe International Ltd	Harrow	A	0
 SITTINGBOURNE ISLAMIC CULTURAL CENTRE	Kent	A	1
@@ -8946,7 +8961,7 @@ Smile and Implant Centre LTD	Leicester	A	0
 Smile Identity UK, Limited	London	A	0,4
 Smile Implant Centre Ltd	London	A	0
 SMILE IN TURKEY LTD	Twickenham	A	0
-Smile IT Solutions Limited	London	A	0
+Smile IT Solutions Limited	Borehamwood	A	0
 SMITH'S ENGINEERING WORKS (NORTHERN IRELAND) LIMITED	Ballymena	A	0
 Smith,Gambrell & Russell International LLP	London	A	0,4
 Smithers Information Ltd	Leatherhead	A	0
@@ -8994,7 +9009,8 @@ Sony Interactive Entertainment Europe Limited	London	A	0,4
 SOP INTERNATIONAL LIMITED	Harlow	A	0
 Sophie Paterson Interiors Ltd	Esher	A	0
 SORT INSURE LIMITED	Northampton	A	0
-Source Group International Limited	Addlestone	A	0,4
+Sound Wave Imaging & Diagnostic Imaging	South Littleton	A	0
+Source Group International Limited	London	A	0,4
 Source Information Services Limited	London	A	0
 SourceBio International Limited	Nottingham	A	0
 South American Mission Society Ireland	Lurgan	A	9
@@ -9059,6 +9075,7 @@ Splash Business Intelligence UK Ltd	Brighton	A	0,4
 SPM Plastics Limited t/a UPG International	Mid Glamorgan	A	0
 Spooner Industries Limited	Ilkley	A	0
 Sporting Index Ltd	London	A	0,4
+Sports Fan Outreach International	Birmingham	A	1
 Sports Information Services	Salford	A	0
 SPORTS INVEST UK LIMITED	London	A	0
 Spring Impact	Southwark	A	0
@@ -9097,7 +9114,7 @@ St Martins in the Fields High School For Girls	Lambeth	A	0
 St Peters Italian Catholic Church Little Saffron Hill	London	A	1
 St Thomas Evangelical Church of India - UK Parish	Watford	A	1
 St. Gregorios Indian (Malankara) Orthodox Church	London	A	1
-STACK Infrastructure EMEA Limited	London	A	0,4
+STACK Infrastructure Management EMEA Limited	London	A	0,4
 Staffgroup International Limited	London	A	0,4
 Stagyes International Limited	Nottingham	A	0
 Standard Information Services Limited	London	A	0
@@ -9150,7 +9167,7 @@ Stobbs IP Ltd	Cambridge	A	0
 Stockport Implant Centre	Stockport	A	0
 Stop&Shop Ipswich Ltd T/A Stop & Shop	Ipswich	A	0
 Stopford Information Systems	Chester	A	0
-Storage Systems Installation Ltd	Hinckley	A	0,4
+Storage Systems Installation Ltd	Hinckley	A	0,4,7
 Storm ID	Edinburgh	A	0
 Storm ID Ltd	Edinburgh	A	0
 Storm Ideas Ltd	Edinburgh	A	0
@@ -9175,6 +9192,7 @@ Study in Colchester Ltd	Essex	A	0
 STUDY IN ENGLAND LTD	Harrow	A	0
 Study in Europe	London	A	0
 Subhida UK Limited T/A IME London	South Harrow	A	0
+Subsea Insight Ltd	Wigan	A	0
 Suburban Inns People Limited	Tamworth	A	0
 Suburban Inns People Ltd	Sutton Coldfiled	A	0
 Success Gate C&S Christs Church International	Essex	A	1
@@ -9422,6 +9440,7 @@ THE CHURCHES OF GOD IN UK	London	A	1
 The City & Guilds of London Institute	London	A	0,4
 The City Talking Inc	Leeds	A	0
 The Citywall Project Community Interest Company	Salford	A	0
+The Cock Inn Mugginton Limited T/A The Cock Inn Mugginton	Ashbourne	A	0
 The Collaborate I CIC	Birmingham	A	0
 The Community Church in the North West of England	Southport	A	10
 THE COMPANY OF CUTLERS IN HALLAMSHIRE	Sheffield	A	0
@@ -9554,7 +9573,6 @@ The Lake Isle	Leicestershire	A	0
 The Langham Partnership (UK & Ireland)	Carlisle	A	0
 THE LEAF INDIA LTD T/A THE LEAF SOUTH INDIAN RESTAURANT	Newark On Trent	A	0
 The Learning and Performance Institute Limited	Coventry	A	0
-The Legends Indian Restaurant	Alloa	A	0
 The Leprosy Mission International	Brentford	A	0
 THE LIFE GODDESS INVESTMENTS LTD	London	A	0
 THE LIGHTHOUSE CHAPEL INTERNATIONAL	London	A	10
@@ -9576,7 +9594,6 @@ The Mosque of the Custodian of the two Holy Mosques and Islamic Centre of Edinbu
 The Muslim Shia Ithna Asheri Jamaat of Essex	Chelmsford	A	1,10
 The National Association for People Abused in Childhood	London	A	0
 The National Development Team for Inclusion	Bath	A	0
-The National Hotel Inn Ltd	Dingwall	A	0
 The Nautical Institute	London	A	9
 THE NAZ 2020 LIMITED TA The Naz Indian Cuisine	Belfast	A	0
 The Needham Research Institute	Cambridge	A	0
@@ -9617,7 +9634,6 @@ The Real Italian Pizza Company Limited	Bath	A	0
 THE REALITY OF GRACE MINISTRIES INTERNATIONAL	London	A	1,10
 THE REDEEMED CHRISTIAN CHURCH OF GOD (ROCK OF REDEMPTION (APATA IRAPADA) CHADWELL HEATH)	Romford	A	1,10
 The Religious Of Christian Instruction	Sherborne	A	1,10
-The Representative Body of the Church in Wales	Cardiff	A	1,10
 The Representative Office of Shanghai Clearing House in London	London	A	0,4
 The Representative Office of Turkmenistan Airlines OJSC in UK of Great Britain and Northern Ireland	Harlow	A	0
 THE RICE N SPICE INTERNATIONAL LTD	Redbridge	A	0
@@ -9658,6 +9674,7 @@ The Urban Chocolatier Ilford Limited	Essex	A	0
 The Vine Inter Church School	Cambourne	A	0
 THE VISION IT DEVELOPMENT LIMITED	London	A	0
 The Water Industry Commission for Scotland	Stirling	A	0
+THE WATLING INN LIMITED	Nuneaton	A	0
 The Way International UK Limited	London	A	0,4
 The Wedding Boutique Italy	Stonham Aspal	A	0
 The Wesleyan Holiness Church - British Isles District	Birmingham	A	1
@@ -9783,7 +9800,7 @@ Tresidor Investment Management (UK) Ltd	London	A	0
 Trevor Sorbie International Limited	London	A	0
 Tribe Impact Capital LLP	London	A	0
 Tribe Infrastructure (UK) Ltd	London	A	0,4
-Tricon Infotech UK Limited	Reading	A	0,4
+Tricon Infotech UK Limited	London	A	0,4
 Trimiri Investments Ltd	Morden	A	0
 TRINETRA INVESTMENT MANAGEMENT LLP	London	A	0
 Trinity Grand Investment Management Limited	London	A	0
@@ -9878,7 +9895,7 @@ UK ORANGE MAGIC CUBE INFORMATION TECHNOLOGY CO., LTD	Milton Keynes	A	0
 UK PROPERTY AND INVESTMENT WEEKLY LTD	London	A	0
 UK Research and Innovation	Swindon	A	0,12
 UK Sequoia International Import and Export Limited	Ilford	A	0
-UK Sports Institute	Manchester	A	0,11
+UK Sports Institute	Marlow	A	0,11
 UK Spray Insulation Limited	Hayes	A	0
 UK WS IMPORT LTD	Milton Keynes	A	0
 UKEC International Ltd	Crowthorne	A	0
@@ -9917,7 +9934,6 @@ United Diesel Fuel Injection Services Limited	Shrewsbury	A	0
 United Food Ingredients Ltd	Bury St. Edmunds	A	0
 United Infrastructure Management Limited	Warrington	A	0
 United Insurance Brokers Limited	London	A	0,4
-United International Piping UK Limited	Coventry	A	0
 United Jewish Israel Appeal	London	A	0,3
 United Kingdom Sotheby's International Realty Limited	London	A	0
 United Pentecostal Church of Great Britain & Ireland	London	A	1,10
@@ -10027,6 +10043,7 @@ VICHEM INVESTMENT LIMITED	Hove	A	0
 VICTORIA POINT HOTEL LTD T/as Hampton by Hilton Ashford International	Kent	A	0
 Victory International Church UK The Overcomers	London	A	1
 Victory Investment & Development Ltd	Kingston Upon Thames	A	0
+Vidrala UK & Ireland Ltd	Cheshire	A	0,4
 Vie International Financial Services Limited	London	A	0
 Viewforth Investment Partners LLP	London	A	0
 Viking Global Investors Europe LLP	London	A	0,4
@@ -10162,7 +10179,6 @@ WH Ireland Ltd	London	A	0
 When in Rome Wine Ltd	Stroud, Glos	A	0
 WHICH INDEPENDENT SCHOOLS LTD	London	A	0
 Whitby Passage to India Limited	Whitby	A	0
-WHITE CHILLI LTD TA INDIAN VILLA	Motherwell	A	0
 White Rabbit Ink Ltd	Bromley	A	0
 Whitecroft Indian Restaurant Ltd T/A The Whitecroft	Accrington	A	0
 Whiteley Medical Instruments Limited	Guildford	A	0
@@ -10197,6 +10213,7 @@ Winsor International Limited	London	A	0
 Winston Taylor International LLP	London	A	0,4
 Wintech International	Aldermaston	A	0
 WISDOMTREE IRELAND LIMITED	Soho, London	A	0,4
+Wise Immigration Ltd	Portsmouth	A	0
 Wisebros Industrial Solutions Limited	London	A	0
 WISEGATE INVESTMENT PARTNERS LTD	London	A	0
 With Intelligence Limited	London	A	0
@@ -10219,6 +10236,7 @@ Woodleigh Impact	Leeds	A	0
 Woodward International, Inc (t/a Woodward Aircraft Engine Systems Prestwick)	Prestwick	A	0
 Woolmark International Pty Ltd	Surrey	A	0,4
 WORD OF LIGHT INTERNATIONAL MINISTRIES LTD	Newport Pagnell	A	1,10
+Wordsmith Awards/ Young Identity	Manchester	A	0
 Work It Group Ltd	Old Hatfield	A	0
 Workplace Interiors Company Cheltenham Limited	Cheltenham	A	0
 Works International Design Ltd	Leeds	A	0

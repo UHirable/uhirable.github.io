@@ -257,7 +257,6 @@ BSSG Foods Ltd	Tipton	A	0
 Burbeck Interiors Ltd	Twickenham	A	0
 Busbys Solicitors Limited	Totned	A	0
 Busch (UK) LTD	Telford	A	0
-Bush House Pembroke Holding Limited t/a Glanenig Carehome	Talgarth	A	0
 Butler Traditional Wooden Boats Ltd	Truro	A	0
 Butterworth Laboratories Ltd	Teddington	A	0
 C & J Raymond & Partners	Templecombe	A	0
@@ -290,7 +289,6 @@ CareYourWay Homecare Ltd	Totnes	A	0
 Caring Partners Healthcare Ltd	Trowbridge	A	0
 Caring with Dignity Limited	Tipton	A	0
 Caringsmart Ltd	Taunton	A	0
-Caritas Support Ltd	Trowbridge	A	0
 Carl Court Residential Home	Torquay	A	0
 Carmichael Engineering & Consulting Limited	Thame	A	0
 Carmichael Site Services Limited T/A Carmichael UK	Thame	A	0
@@ -466,7 +464,7 @@ Dr Kunal Sahni T/A Park Lane Dental Practice	Telford	A	0
 Draftspotting Limited	Tonbridge	A	0
 Drake Primary School	Thetford	A	0
 Drapers Bakery Ltd	Tewkesbury	A	0
-Dream Care Norwich Ltd TA Fuchsia Homecare Norwich	Taverham	A	0
+Dream Care Norwich Ltd	Taverham	A	0
 Drink Junction Ltd	Twickenham	A	0
 Drs Burton, Sells, Edwards and Shackleton	Taunton	A	0
 DRYTEC SPRAY DRYING LTD	Tonbridge	A	0
@@ -547,6 +545,7 @@ Fact Worldwide Limited	Twickenham	A	0
 Falcon Garage Limited	Tadley	A	0
 Falmouth Estates Management Company Ltd	Truro	A	0
 FAMILY STORE LTD.	Tilney St. Lawrence	A	0
+FARADAY PREDICTIVE LIMITED	Tunbridge Wells	A	0
 Farmhouse Care Home Ltd	Totton	A	0
 FAST VIEW LTD T/A NAWAB	Thatcham	A	0
 Feelmyflo	Twickenham	A	0
@@ -556,6 +555,7 @@ FG Pryor & Son Ltd	Truro	A	0
 Fidelia Care Ltd	Trowbridge	A	0
 Filipino Care Givers	Twickenham	A	0
 Fin-Tek Corporation	Torquay	A	0
+FINANCE SOLUTIONS & ADVISORS LTD	Tunbridge Wells	A	0
 Fish & Chicken Bar Limited t/a Fist & Chicken Bar & Curry Club	Tain	A	0
 Fishveg Ltd	Taplow	A	0
 Fleetwood Wanderers Limited	Thornton-Cleveleys	A	0,11
@@ -607,19 +607,18 @@ GHD CONTRACTING LTD	Twickenham	A	0
 Gilder Hire Limited	Tewkesbury	A	0
 GILL AUTOS & MOT CENTRE LIMITED	Twickenham	A	0
 Gill Birmingham Transport Ltd	Tipton	A	0
+Glanenig Ltd t/a Glanenig Carehome	Talgarth	A	0
 GLANENIG RESIDENTIAL HOME	Talgarth	A	0
 GLASSTORM Limited	Tain	A	0
 Glendale Court (Teignmouth) Limited	Teignmouth	A	0
 Glendale Court (Teignmouth) Limited	Torquay	A	0
 Glennon Brothers (UK) Ltd	Troon	A	0
 Global Food (Ashton) Ltd	Tameside	A	0
-Global Minds Limited	Telford	A	0
 Global Pacific UK Limited	Towcester	A	0,4
 GLOBAL REACH TRANSPORT LTD	Tipton Dudley	A	0
 Global Scientific Business Solutions UK Ltd	Twickenham	A	0
 Global Substation Solutions Limited	Tyne and Wear	A	0,4
 Globexpert Ltd	Towcester	A	0
-GLORYLILLY Care Limited	Truro	A	0
 GLOW DRY CLEANERS LIMITED	Tonbridge	A	0
 GNTK LTD	Tiverton	A	0
 GOLDEN CIVIL ENGINEERING LTD	Tyldesley, Manchester	A	0
@@ -633,7 +632,6 @@ GraceStreams Church	Tipton	A	1,9
 GRAFISE LIMITED	Tonbridge	A	0
 Grainmill Limited	Thornton Heath	A	0
 Grampound Road Cricket Club	Truro	A	11
-GRAND UNION PUB CO LTD	Towcester	A	0
 Grange Fencing Ltd	Telford	A	0,4
 Great bridge dental practice	Tipton	A	0
 Great Britain Wheelchair Rugby Limited	Twickenham	A	11
@@ -766,7 +764,6 @@ JAISON SINGH LIMITED	Twickenham	A	0
 JAM Care	Telford	A	0
 Jamadia Limited	Tilbury	A	0
 Janus International Europe Limited	Twickenham	A	0
-Japan Auto Sales Ltd	Tipton	A	0
 JAY&J LTD	Telford	A	0
 Jaya Shiva Ltd	Torquay	A	0
 JBCTA LTD	Torquay	A	0
@@ -784,6 +781,7 @@ JJ and S (Chippenam)Ltd	Trowbridge	B	0
 JK HEALTHCARE SERVICES LTD	Tipton	A	0
 JK Patel Ltd	Tidworth	A	0
 JMG STORE LTD T/A CROWN MEAD STORES	Thatcham	A	0
+JMTechnical Manufacturing LTD	Thetford	A	0
 JMW Vicary Limited	Teddington	A	0
 John Newton & Company limited	Tonbridge	A	0
 Journeyman Pictures Ltd	Thames Ditton	A	0
@@ -827,8 +825,6 @@ Kimberly-Clark Europe Ltd	Tadworth	A	0
 Kimberly-Clark European Services Ltd	Tadworth	A	0,4
 Kimberly-Clark Ltd	Tadworth	A	0,4
 Kinder Kinds Limited	Thamesmead	A	0
-Kindred Hearts Ltd	Tonbridge	A	0
-Kindred Hearts Ltd t/a My Homecare West Kent	Tonbridge	A	0
 Kings Church Kingston	Thames Ditton	A	1,10
 Kingsbridge Risk Solutions Limited	Tewkesbury	A	0
 Kingsbridge Risk Solutions t/a Kingsbridge	Tewkesbury	A	0
@@ -868,6 +864,7 @@ Laku Retail UK Ltd	Trowbridge	A	0
 LALITA FOODS LIMITED	Thrapston	A	0
 Lamiya Limited T/A Subway	Tyseley	A	0
 Landell-Mills Ltd.	Trowbridge	A	0,4
+Landmark Retail Limited	Tolworth	A	0
 Lara Nursery Group Limited	Thirsk	A	0
 Larchfield Group Limited	Tonbridge	A	0,4
 LAYAA LIMITED	Tiverton	A	0
@@ -913,7 +910,6 @@ Longview Care Home Cornwall Ltd	Truro	A	0
 Lorfords Limited	Tetbury	A	0
 LOTHIAN SHELF (731) LIMITED	Turriff	A	0,4
 Loughview Templepatrick Hotel Ltd	Templepatrick	A	0
-Louisa Homecare ltd	Trowbridge	A	0
 Lovemead Group Practice	Trowbridge	A	0
 LOVING HANDS INTERNATIONAL NURSERY SCHOOL LIMITED	Thornton Heath	A	0
 LOWLU LTD	Teddington	A	0
@@ -944,6 +940,7 @@ Manor Homes Poulton Ltd. T/A Cleveleys Nursing Home	Thornton Cleveleys	A	0
 MANUEL Cornwall Ltd	Truro	A	0
 Marden Medical Centre	Tonbridge	A	0
 Margaret Rose Care Ltd T/As Warberries Nursing Home	Torquay	A	0
+Margery Hall Stud	Tadworth	A	0
 Marine Fabrication and Engineering Limited	Truro	A	0
 Mark Taylor Support Ltd	Telford	A	0
 Marketplace Ministries Limited	Totnes	A	9
@@ -967,6 +964,7 @@ Medinox (London) Ltd	Tonbridge	A	0
 Mei's You Someset Ltd	Taunton	A	0
 Meiyume (UK) Limited t/a Meiyume	Trowbridge	A	0,4
 Melitta Uk Ltd	Telford	A	7
+Memsspice Limited t/a Spice of India	Twickenham	A	0
 MEMSSPICE LTD T/A SPICE OF INDIA WHITTON	Twickenham	A	0
 MENTOR ENGINEERING LTD	Teddington	A	0
 Merchanting Ltd	Tilbury	A	0
@@ -981,7 +979,6 @@ MICHEAL FISH BAR LIMITED	Twickenham	A	0
 Mid Devon District Council	Tiverton	A	0
 MIGHTY TRADING LTD	Tipton	A	0
 Mikes Poultry Limited	Tipton	A	0
-MILLREED LODGE CARE LIMITED	Todmorden	A	0
 Milvus Advanced	Thame	A	0
 Mind in Somerset	Taunton	A	0
 mitchell partners	Taunton	A	0
@@ -1111,6 +1108,7 @@ P Chapman Construction Ltd	Truro	A	0
 P McVey Building Systems	Toomebridge	A	0
 P S (SWINDON) LOGISTICS LIMITED	Tipton	A	0
 PACE SPORTS MANAGEMENT LLP	Teddington,	A	0
+Pacific Produce Limited	Thame	A	0
 Paddock Promotions Ltd	Tamworth	A	0
 Palmer Automotive Limited	Towester	A	0,4
 Panesar Foods Limited	Tipton	A	0,4
@@ -1202,6 +1200,7 @@ Quantock vale surgery	Taunton	A	0
 Quarry House Vets	Torquay	A	0
 QUATRO BUILDING CONTRACTING UK LIMITED	Twickenham	A	0
 Queen's College, Taunton	Taunton	A	9
+Quianto Polo Limited	Taplow	A	11
 Quick and Sons Farm Limited	Taunton	A	0
 Quil Care Group Limited	Telford	A	0
 Quintech Business Management Solutions Ltd	Tewkesbury	A	0
@@ -1263,7 +1262,7 @@ RoofPro London Ltd	Teddington	A	0
 Roop Boutique Ltd	Tipton	A	0
 ROOTLI LTD	Tonbridge	A	0
 rosehill cafe ltd	Twickenham	A	0
-Rotala Plc	Tividale	A	0
+Rotala Limited	Tividale	A	0
 Rotherwood Healthcare (Roden Hall) Ltd	Telford	A	0
 Rotherwood Healthcare (St Georges Park) Limited	Telford	A	0
 Rothschild House Group	Tring	A	0
@@ -1328,6 +1327,7 @@ SF Express (Europe) Co. Ltd	Twickenham, London	A	0
 SFB Ventures Ltd	Tewkesbury	A	0
 SGZ Cononish Ltd	Tyndrum	A	0,8
 SH Professional Services Limited	Tewkesbury	A	0
+Shagun Holdings Ltd	Tunbridge Wells	A	0
 SHAH JALAL ISLAMIC CULTURAL CENTRE	Tyne And Wear	A	1
 SHAHAB SPICES LIMITED T/A ASHUKAA	Telford	A	0
 Shakuntla Devi Prithi Chand Limited T/A Subway	Trowbridge	A	0
@@ -1380,6 +1380,7 @@ SKT BUILDERS LTD	Thornton Heath	A	0
 SL Precision Engineers Ltd T/A SL Plastics	Thetford	A	0
 SLC Turnberry Ltd - Trump Turnberry	Turnberry	A	0,4
 SLICES WELLINGTON LTD	Telford	A	0
+SLOAN SQUARED LTD	Tonbridge	A	0
 SMACKS HAMBURGERS LIMITED	Thornton Heath	A	0
 smart-medic ltd	Taplow	A	0
 Smartsurvey Ltd	Tewkesbury	A	0
@@ -1477,6 +1478,7 @@ Sycle Logistics	Telford	A	0
 T AND P MINIMARKET LIMITED T/A CHARLIES FRIENDLY STORE	Tameside	A	0
 T F Dining Ltd	Telford	A	0
 T I A (GB) Limited	Telford	A	0
+T J Retail Limited T/A Budgens	Thornley	A	0
 T S Stores Limited	Tredegar	A	0
 T&T Private Ltd	Tunbridge Wells	A	0
 T/A Lifestyle newsagents	Tyne and Wear	A	0
@@ -1536,7 +1538,6 @@ Tenuta Marmorelle Limited	Thatcham	A	0
 Ternary Technology Ltd	Thames Valley Park	A	0
 TerraBlu Ltd	Tunbridge Wells	A	0
 Testvale Surgery	Totton	A	0
-Tetbury Dental Practice	Tetbury	A	0
 Tewkesbury Cricket Club	Tewkesbury	A	11
 Tewkesbury Park Ltd	Tewkesbury	A	0
 TFC 2020 Limited	Towyn	A	0

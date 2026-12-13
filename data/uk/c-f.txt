@@ -37,7 +37,6 @@ Adex International Technologies Ltd	Folkestone	A	0
 Adveco (AWP) Limited	Farnborough	A	0
 Advinia Care Homes	Finchley	A	0
 Aerofin IT Solutions and Consulting Services Limited	Feltham	A	0
-AeroTex UK LLP	Farnborough	A	0
 AES Limited	Forres	A	0
 Afghanistan and Central Asian Association (ACAA)	Feltham	A	0,9
 Afton Fitness Limited, trading as Anytime Fitness	Feltham	A	0
@@ -233,6 +232,7 @@ Clinical Outcomes Solutions Limited	Folkstone	A	0,4
 CMAP Services Ltd	Feltham	A	0
 CMJ UK	Farnsfield	A	0
 COBA Holdings Limited	Fleckney	A	0
+COBA International Ltd	Fleckey	A	0
 Code Experts Ltd.	Farnborough	A	0
 Cognitive Media Limited	Folkestone	A	0
 Community Windpower Ltd	Frodsham	A	0
@@ -271,6 +271,7 @@ DASATVA LTD	Farnborough	A	0
 Dassault Aviation Business Services UK Limited	Farnborough	A	0
 DAV & SON CO LTD	Feltham	A	0
 David Ritchie (Implements) Ltd	Forfar	A	0
+DCR Systems Limited	Fareham	A	0
 DEEPSEED INSIGHTS LTD	Farnborough	A	0
 Delicious Indian Cuisine Ltd	Fleckney	A	0
 Delish Fried Chicken	Folkestone	A	0
@@ -419,7 +420,6 @@ Forest Hall Mini Market	Forest Hall	A	0
 Forest Research	Farnham	A	0
 Forfar Athletic Football Club Limited	Forfar	A	11
 Forfar Hardware Ltd (Trading as David Irons - DIY Homeware & Department Store)	Forfar	A	0
-Forfar Supermarkets Ltd	Forfar	A	0
 Forfar Visionplus Limited	Forfar	A	0
 FORMATECH LABS LTD	Feltham	A	0
 Forres Dental Care	Forres	A	0
@@ -538,6 +538,7 @@ ICECUK Ltd	Freshwater	A	0
 IDEALISTIC MORTGAGE SERVICES LTD	Fulbourn	A	0
 Ideaworks (London) Ltd	Faversham	A	0
 Ignitho Technologies UK Ltd	Falmer	A	0
+Imola Labs Ltd	Felixstowe	A	0
 IMS Care Group Limited T/A Winchester House	Frinton-on-Sea	A	0
 Inchnacardoch Lodge Ltd	Fort Agustus	A	0
 Individual Restaurants (IRC) Ltd	Flint	A	0
@@ -746,7 +747,6 @@ Namaste Kitchen Restaurant Ltd T/A Namaste Kitchen	Falmouth	A	0
 National Youth Arts Trust	Farnborough	A	0
 NATS Limited	Fareham	A	0,4
 Natta Building Company Limited	Farnham	A	0
-nDreams Limited	Farnborough	A	0
 Nepalese Food Zone Ltd	Feltham	A	0
 NET ESSENCE LIMITED	Feltham	A	0
 Nether Street Dental Practice	Finchley	A	0
@@ -763,7 +763,6 @@ Nexus original ltd	Feltham	A	0
 NGS Security Ltd	Faversham	A	0
 NHS Forth Valley	Falkirk	A	0
 NIC Instruments LTD	Folkestone	A	0
-Nightingale Home Care (Scotland) Ltd	Falkirk	A	0
 Nightingale Home Care Scotland Ltd	Falkirk	A	0
 Nithy Convenience Limited t/as Dean Bank Convenience Store	Ferryhill	A	0
 Niva Retails Ltd	Fareham	A	0
@@ -772,6 +771,7 @@ NNR Global Logistics UK Ltd	Feltham	A	0,4
 NNTG Ltd	Feltham	A	0
 NodeWeave Technologies Limited	Faversham	A	0
 Nolan Business Solutions PLC	Fleet	A	0
+North Hants Golf Club Limited	Fleet	A	0
 North Tarwathie Farm LTD	Fraserburgh	A	0
 Nova Aerospace Ltd	Filton	A	0,4
 NOVA NEST OVERSIGHT LTD	Ferryhill	A	0
@@ -819,7 +819,6 @@ PARADICE DESSERTS LIMITED	Feltham	A	0
 Parking Enforcement & Security Services Limited	Feltham	A	0
 Partnering Health Limited	Fareham	A	0
 Party Buz Ltd	Farnborough	A	0
-Paterson Dental Care Limited	Falmouth	A	0
 Patrick Mann & Associates Ltd	Frodsham	A	0
 PBP SERVICES	Fraserburgh	A	0,4,7
 PBShop.co.uk Limited	Fairford	A	0
@@ -914,7 +913,6 @@ RRIZS LIMITED	Feltham	A	0
 Ruddy Joinery Limited	Flitwick	A	0
 Rushmoor Borough Council	Farnborough	A	0
 Russell Finex Ltd	Feltham	A	0
-S & S CARE (UK) LTD	Flintshire,	A	0
 S and B Hospitality Limited	Fife	A	0
 S GEACH T/A ENGLISH OAK CARE HOMES	Fareham	A	0
 S&N Stores Ltd T/A Hawkinge Convenience Store	Folkstone	A	0
@@ -997,6 +995,7 @@ SSRR Technology Ltd	Frimley	A	0
 St Barr Fishing Ltd	Fraserburgh	A	0
 St Claire's Care Home	Folkestone	A	0
 ST MICHAEL'S ABBEY CHARITABLE TRUST	Farnborough	A	1,10
+St Michaels Falmouth	Falmouth	A	0
 ST NICHOLAS' SCHOOL	Fleet	A	0
 Stackwiser Limited	Fareham	A	0
 Star Beauty Nails Limited T/A Star Beauty Lounge	Fareham	A	0
@@ -1040,7 +1039,6 @@ Talo Elements Limited	Farnborough	A	0
 Tanpopo Japanese Food Ltd	Feltham	A	0
 TANVI BUILDERS LIMITED	Feltham	A	0
 Tanzo Technologies Ltd	Farnborough	A	0
-TASTY TREATS TASTY LTD	Forest Gate	A	0
 TASVALLEY MUSHROOMS LTD.	Flordon	A	0
 Taylor Care Norfolk Ltd	Fakenham	A	0
 Taylor Money Ltd	Falmouth	A	0
@@ -1056,7 +1054,7 @@ The Collective Agency London Limited	Folkestone	A	0
 The Congregation of the Franciscan Sisters of St. Mary of the Angels	Fareham	A	1
 The Dental Surgery(The Erfans)	Fareham	A	0
 The Establishment Hairdressing Ltd	Farnham	A	0
-THE FALKIRK MUSLIM EDUCATIONAL AND CULTURAL COMMUNITY CENTRE	Falkirk	A	1
+THE FALKIRK MUSLIM EDUCATIONAL AND CULTURAL COMMUNITY CENTRE	Falkirk	A	1,10
 The Farnborough (War Memorial) Housing Society Limited T/A Knellwood Residential Care Home	Farnborough	A	0
 THE FAT RAJ LTD	Folkestone	A	0
 The Felixstowe Dock & Railway Company trading as Port of Felixstowe	Felixstowe	A	0,4,8
@@ -1089,6 +1087,7 @@ Third Hand Healthcare Ltd	Farnham	A	0
 THIRUTHANATHIL LTD T/A SUNNY SPICE	Fowey	A	0
 THISHA SUPER STORES LTD	Fleetwood	A	0
 Thistle Foods Ltd	Falkirk	A	0
+Thorn Security Limited	Feltham	A	0,4,7
 Three Horseshoes Limited	Feltham	A	0
 Three Ings Food & Wine Ltd	Foresthill	A	0
 Thursford Collection	Fakenham	A	3
@@ -1151,7 +1150,6 @@ W.M.LONDON LTD	Feltham	A	0
 Wakeful FR261 LLP	Fraserburgh	A	0
 WALIMKIN TRADING LTD	Finsbury Park	A	0
 Wanner International Ltd	Fleet	A	0,4
-Wartsila Energy Storage UK Ltd	Fareham	A	0,4
 Wartsila UK Ltd	Fareham	A	0,4
 Watan Builders Ltd	Failsworth, Manchester	A	0
 Watchdog Fire & Security Ltd	Finchley	A	0

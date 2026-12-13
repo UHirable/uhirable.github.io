@@ -20,6 +20,7 @@
 2H Offshore Engineering Ltd	Woking	A	0,4
 3 EM Limited	Luton	A	0
 3 Ess Ltd	Manchester	A	0
+3 K's Engineering Company Limited	Llanelli	A	0
 3 Spirit Enterprise UK Limited	Birmingham	A	0
 360 energy	Craigavon	A	0
 360 Energy (N.I) Limited	Craigavon	A	0
@@ -224,6 +225,7 @@ Adil Electronics Ltd	Bolton	A	0
 Adipro UK & Europe Limited	London	A	0
 ADK ENTERPRISE LIMITED	Manchester	A	0
 ADMC ENGINEERING LTD	London	A	0
+Admin By Request EMEA Ltd	Woking	A	0
 Adobe Systems Europe Limited	Reading	A	0,4
 ADP Consulting & Engineering Ltd	London	A	0,4
 Adreamz Events Limited	Southall	A	0
@@ -355,6 +357,7 @@ Al-Falah Islamic Education Centre	West Drayton	A	1
 Al-Farooq Education & Community Centre	Glasgow	A	0
 AL-IKHLAS CULTURE AND EDUCATION CENTRE	Cardiff	A	9
 AL-JANNAT FOOD LTD t/a EASTERN SPICE	Lochee, Dundee	A	0
+AL-MAKKAH EXPORTS UK LIMITED	London	P	2
 Al-Maktoum College of Higher Education	Dundee	A	0
 Al-zahra Education Ltd T/a Step Institution	London	A	0
 ALA Enterprising Ltd	Dundee	A	0
@@ -502,7 +505,6 @@ Andretti Formula E Ltd	Banbury	A	0
 ANDREW & EDYTA CATERING LTD	Wisbech	A	0
 Andrew Bunt t/as Ta Moko Espresso	Salisbury	A	0
 ANDREW WOMMACK MINISTRIES - EUROPE	Walsall	A	1
-Andrews Associates Engineers Ltd	Croydon	A	0
 Andun Engineering Consultants Ltd	Nottingham	A	0
 Anerley Estate Ltd	London	A	0
 Angel Catering & Event Limited	Erith	A	0
@@ -596,6 +598,7 @@ Arctos Europe LLP	London	A	0,4
 ARD-LIFT ELEVATOR (UK) LTD	Manchester	A	0
 Ardfin Estate Limited	Isle of Jura	A	0
 Arena Event Services Group Ltd	St Ives	A	0
+ARENA PROJECTS SPORT AND ENTERTAINMENT MANAGEMENT LTD	Cardiff	A	0
 Argent Energy Ltd	Ellesmere Port	A	0
 ARGHYA ENTERPRISES LTD	Rickmansworth	A	0
 Argon Electronics UK Ltd	Luton	A	0
@@ -736,7 +739,6 @@ Autel Europe UK Limited	Borehamwood	A	0,4
 Authentic Education Group	Poole	A	0
 Autism East Midlands	Worksop	A	0
 Auto Ease ltd	Chesterfield	A	0
-Auto Easy Network Limited	Rugby	A	0
 Auto Expert Servicing Limited	Southall	A	0
 Autoflame Engineering Limited	Kent	A	0
 AUTOLINK EXPERTS LTD	Leicester	A	0
@@ -800,7 +802,7 @@ B.S. Catering and Events Limited	Coventry	A	0
 B2B Educators UK Limited	Romford	A	0
 B2B Exhibitions Ltd	Waltham Abbey	A	0
 BA EDUCATIONAL CONSULTANCY LTD	London	A	0
-BA Express Limited	Stone	A	0
+BA Express Limited	Longfield	A	0
 BABA BUDHA JI EDUCATIONAL TRUST	Peterborough	A	1,9,10
 Babama Enterprise Limited T/A Subway	Brackley	A	0
 Babylon Park UK Play & Entertainment Ltd	London	A	0,4
@@ -988,6 +990,7 @@ Birmingham Chinese Evangelical Church (BCEC)	Birmingham	A	1,10
 Bishop Chadwick Catholic Education Trust	Houghton Le Spring	A	0
 BISMILLAH ENTERPRISE LTD	Bradford	A	0
 BISTRO ENTERPRISE LTD T/A Bombay Bistro	Baldock	A	0
+BISTRO EXE LIMITED T/A ANTALYA BY KASAIE	Exeter	A	0
 BITE N EAT LTD T/A Bite N Eat Peri Peri Ltd	Leigh-On-Sea	A	0
 Bitpanda GmbH UK Establishment	London	A	0,4
 Bitwise Europe Management Ltd	London	A	0
@@ -1027,7 +1030,6 @@ Blanc Events Ltd	Newton Mearns	A	0
 Blast Esports Limited	London	A	0,3,4
 Blitz Enterprises Limited	Romford	A	0
 Bloom Energy UK	London	A	0,4
-Blossom Educare Ltd	Hull	A	0
 Blossom Educational Limited	Northwood	A	0
 BLOSSOM ENTERPRISES LTD T/A NISA LOCAL	Christchurch	A	0
 Blue 7 Enterprises Limited	Newport Pagnell	A	0
@@ -1289,7 +1291,6 @@ Capital Economics Ltd	London	A	0,4
 Capital Energy Group Ltd	Barking	A	0
 Capital Enterprise (UK) Limited	London	A	0
 Capital Enterprise Investments Limited	London	A	0
-Capital Markets Elite Group (UK) Limited	London	A	0,4
 CAPITAL NEWS ENTERPRISE LTD	St Albans	A	0
 CAPITAL ONE (EUROPE) PLC	Nottingham	A	0,4
 CAPITAL RENOVATIONS & EXTENSIONS LTD	Slough	A	0
@@ -1496,7 +1497,6 @@ CHI-LI (EUR) LTD	London	A	0
 Chicago Mercantile Exchange (CME)	London	A	0,4
 CHICKEN & PIZZA EXPRESS (LEIC) LTD	Leicester	A	0
 Chicken Cottage Express Ltd	Mitcham	A	0
-Chicken Express Pizza Ltd	Ilford	A	0
 CHICKEN SPOT E17 LTD	Walthamstow,	A	0
 Child Evangelism Fellowship of Britain	Poole	A	1,10
 Child Evangelism Fellowship of Ireland	Belfast	A	10
@@ -1581,6 +1581,7 @@ CKREATIVE EVENTS LIMITED	Harrow	A	0
 Clarendon International Education Limited	Oxford	A	0
 Clarion Events Ltd	London	A	0,4,11
 Clarion Partners Europe (U.K.) Limited	London	A	0
+Clarity Environmental	Brighton	A	0
 Clarke Banks (Fire Engineering) Limited	Wakefield	A	0
 Clarke Energy Ltd	Liverpool	A	0,4
 Classical Events Ltd	London	A	3
@@ -1716,6 +1717,7 @@ Convenience First Express Limited	Orpington	A	0
 Convery Engineering Ltd	Kilrea	A	0
 Convex Energy Limited	London	A	0
 Convoy Education Ltd	London	A	0
+Cooper Energy Engineering Limited	Peterborough	A	0
 Coote Engineering Ltd	Ballygawley	A	0
 COPPERMILL ESTATES LIMITED	Harefield	A	0
 Copy Equipment Limited	Coventry	A	0
@@ -1913,7 +1915,7 @@ Delstron Process Engineers	Burton upon Trent	A	0
 Delsys Europe Ltd	Sale	A	0
 Delta Electrical Repairs Ltd	Nelson	A	0
 Delta Electronics (UK) Ltd	Hemel Hempstead	A	0,4
-Delta Energy Systems (UK) Ltd	East Klibride	A	0
+Delta Energy Systems (UK) Ltd	Rutherglen	A	0
 DELTA ENGINEERS LTD	London	A	0
 Delta Executive Search Ltd	London	A	0
 Delta Fire Engineering Ltd	Preston	A	0
@@ -1930,6 +1932,7 @@ Dental Express (Edinburgh) Ltd	Edinburgh	A	0
 DENTIST NOW LIMITED T/A Epping Dental	Epping	A	0
 Dentons Europe LLP	London	A	0,4
 Dentons UK and Middle East Legal Services	London	A	0,4,7
+Dentons UK and Middle East LLP	London	A	0,4,7
 Dentsu Sports Europe Limited	London	A	0,4
 Deol and Deol Sons Ltd T/A Eastender/ABS Grocers	Leicester	A	0
 Department for Business, Energy & Industrial Strategy	London	A	0
@@ -1962,7 +1965,7 @@ Dhaliwal Enterprises Ltd T/As Pauls Bakery	Slough	A	0
 DHAMMA NIKETHANAYA INTERNATIONAL COMMUNITY CENTRE FOR EDUCATION MEDITATION PSYCHOTHERAPY AND COUNSELLING	Letchworth Garden City	A	1,10
 DHI Water Environments UK Ltd	Southampton	A	0
 DHIMAN ENTERPRISES LIMITED	Southall	A	0
-DHL eCommerce UK Limited	Coventry	A	0
+DHL eCommerce UK Limited	Leeds	A	0
 DHL Express UK LTD	Colnbrook	A	0
 Diagnostics for the Real World (Europe) Ltd	Essex	A	0
 Dialogue Earth	London	A	0
@@ -2251,6 +2254,7 @@ E.H.L. LTD.	Reddish, Stockport	A	0
 E.L.F Zhou London Limited	London	A	0
 e.l.f. Beauty UK Limited	Reading	A	0,4
 E.M Vehicle Solutions LTD	Manchester	A	0
+E.N.E. Limited	Banbridge	A	0
 E.ON Control Solutions Ltd	Bury	A	0
 E.ON UK plc	Nottingham	A	0,4,7
 E.S.A. ENGINEERING UK LIMITED	London	A	0
@@ -2294,6 +2298,7 @@ EA (UK) LLP	London	A	0
 EA Global AI Limited	Newport	A	0
 EA Spaces Limited	Stoke On Trent	A	0
 EA Technology Limited	Chester	A	0
+EAA RETAIL SERVICES LTD T/AS GREGGS	Plymouth	A	0
 EABA EXPRESS LTD	Oldham	A	0
 EAC Global Services Ltd	Worcester	A	0
 EAC MANAGEMENT LTD T/A FROM HERE ON	London	A	0
@@ -2714,7 +2719,6 @@ EasyA Ltd	London	A	0
 Easyadmin Group Ltd	London	A	0
 Easycare Limited	Bury	A	0
 EASYCHAIR LIMITED	Stockport	A	0
-EasyExpat UK Limited	Gerrards Cross	A	0
 Easyfairs UK Ltd	Twickenham	A	0
 Easyfetch Ltd	London	A	0
 EASYFLY TRAVEL LIMITED	Wembley	A	0
@@ -2757,7 +2761,6 @@ Eatalia Ltd	London	A	0
 Eataly Retail UK Limited	London	A	0,4
 Eatao Limited T/A Eatao Asian Fusion	Craigavon	A	0
 EATATE LIMITED	Bradford	A	0
-EatBigFish LLP	London	A	0
 Eatbrit Enterprises Limited	London	A	0
 Eaten Alive Ltd	London	A	0
 EATFAN LTD.	London	A	0
@@ -2849,6 +2852,7 @@ EC English Cambridge Limited	Cambridge	A	0
 EC Horsham Limited TA Esquires Coffee	Horsham	A	0
 EC Learning Solutions Limited	Bathgate	A	0
 Ec Markets Group Limited	London	A	0
+EC MK (GLEBE FARM) LTD	Milton Keynes	A	0
 EC SHIRLEY SOLIHULL LIMITED	Solihull	A	0
 EC Sports Physiotherapy Limited	Welwyn	A	0
 EC-Council Global Limited	London	A	0
@@ -2973,7 +2977,6 @@ ECO GREEN UPGRADES LTD	Luton	A	0
 ECO HEATING WM LTD	Birmingham	A	0
 ECO HOME PLANS LTD	Birmingham	A	0
 Eco Homes Direct Ltd	Cardiff	A	0
-ECO HOMEZ LIMITED	London	A	0
 ECO HORIZON LTD	Slough	A	0
 ECO IL LIMITED	London	A	0
 ECO LEAF PRODUCTS LIMITED	Hemel Hempstead	A	0
@@ -2986,7 +2989,6 @@ ECO RESTAURANTS & INVESTMENT GROUP LIMITED	London	A	0
 ECO RETROFIT SOLUTIONS LTD	Birmingham	A	0
 ECO Simplified Limited	Richmond	A	0
 Eco Sourcing Hub LTD	Sale	A	0
-Eco Sports Limited	London	A	0
 ECO SUBS LIMITED	Luton	A	0
 Eco Systems Group Ltd	Kent	A	0
 ECO TARGET LTD	Essex	A	0
@@ -3269,7 +3271,6 @@ Edinbane Lodge Limited	Edinbane	A	0
 Edinbarnet Estates Ltd.	Clydebank	A	0
 Edinburgh Airport Limited	Edinburgh	A	0
 Edinburgh Alternative Finance Limited	Edinburgh	A	0
-Edinburgh Care Limited	Edinburgh	A	0
 Edinburgh Chinese Christian Church	Edinburgh	A	1,9
 Edinburgh City Mission SCIO	Edinburgh	A	1
 Edinburgh Community Food	Edinburgh	A	9
@@ -3424,7 +3425,6 @@ EDWARD TAYLOR TEXTILES LTD	Blackburn	A	0
 Edward Thomas Interiors Limited	Redditch	A	0
 Edward Vinson Ltd	Faversham	A	0
 Edward Williams Architects	London	A	0
-Edwardian Group Limited	London	A	0
 EDWARDS & ROSS PALLETS LTD	Bargoed	A	0
 Edwards Commercial Cleaning Services Limited	Newcastle	A	0
 Edwards Lifesciences Ltd	Newbury	A	0
@@ -3531,6 +3531,7 @@ EFROC LIMITED	Potters Bar	A	0
 EFS CATERING EQUIPMENT LTD	London	A	0
 EFS Facilities Services UK Limited	London	A	0
 EFSO LTD T/A ANYTIME FITNESS CHELSEA	Chelsea	A	0
+EFT Group Limited	Southport	A	0
 Eftec Aero Limited	Barnet	A	0
 EG BUSINESS SOLUTION LTD	London	A	0
 EG Finco Limited	Middlebrook	A	0
@@ -3644,7 +3645,7 @@ Eidosmedia Limited	London	A	0
 Eidyn Care Limited	Edinburgh	A	0
 Eidyn Medical Ltd	Edinburgh	A	0
 EIFA International School	London	A	0
-Eiffage Genie Civil UK	Milton Keynes	A	0,4,7
+Eiffage Genie Civil UK	London	A	0,4,7
 EIG Global Energy (Europe) Limited	London	A	0,4
 Eigen Software Limited	Birmingham	A	0
 Eigen Technologies Ltd	London	A	0
@@ -3687,7 +3688,6 @@ EisnerAmper (UK) LLP	London	A	0,4
 EITHAD DEVELOPERS LTD	Illford	A	0
 EIVA HR Solutions Limited	London	A	0
 EIX CONSULTING LTD	London	A	0
-EIZAH TRADING LTD	Dumbarton	A	0
 EJ Interiors Ltd	London	A	0,4
 EJ Lazenby Contracts Ltd	Yeovil	A	0
 EJ NAILS LIMITED	Bourne	A	0
@@ -3700,7 +3700,6 @@ Ejaz Ahmad T/A Brixton Grocers	Brixton	A	0
 Ejaz Ul Hassan Ltd	London	A	0
 EJC Group Limited	Corby	A	0
 EJF Capital Limited	London	A	0
-EJG BUILDERS LTD	Mansfield	A	0
 EJL Retail Ltd	Emneth	A	0
 Ejoy Asian Foods Ltd	Liverpool	A	0
 EJW HOLDINGS LIMITED	Chester	A	0
@@ -3892,7 +3891,6 @@ ELECTRICIANS 4 U LTD	London	A	0
 Electricity North West (CONSTRUCTION & MAINTENANCE) LTD	Blackburn	A	0
 Electricity North West Limited	Stockport	A	0
 Electricom Limited	Manchester	A	0
-Electrification Solutions Limited	Manchester	A	0
 Electrified Automation	Bridgwater	A	0
 Electrix Direct LTD	Halifax	A	0
 ELECTRO DRAGON LTD T/A COSMO WORLD BUFFET RESTAURANT MANCHESTER	Manchester	A	0
@@ -3916,7 +3914,6 @@ Electronic Information Directline Ltd	London	A	0
 Electronic Temperature Instruments Ltd	Worthing	A	0
 Electronics for Imaging UK Limted	Dronfiled	A	0
 Electronix World Ltd	Dudley	A	0
-Electropages Media Limited	Poole	A	0,4
 Electroroute Energy Limited	London	A	0
 Electrosafe Limited T/A Veriserv	Cannock	A	0
 Electrosoft Engineering Limited	Hertfordshire	A	0
@@ -3940,7 +3937,6 @@ Elegance of Earlsfield	London	A	0
 Elegancia (UK) Limited T/A Angel Forever	Sunbury on Thames	A	0
 Elegant Bathrooms (Scot) Ltd	Glasgow	A	0
 ELEGANT CARE SERVICES LTD	Windsor	A	0
-ELEGANT DEVELOPERS LIMITED	Ilford	A	0
 Elegant Event Essentials Ltd	Manchester	A	0
 Elegant Glow Limited	Slough	A	0
 Elegant Interwood Designs Limited	Manchester	A	0
@@ -4068,6 +4064,7 @@ ELIEZERTZ	York	A	0,9
 Eligarf Technologies (UK) Limited	Harrow	A	0,4
 Eligasht UK Ltd	London	A	0
 Eligible Limited	London	A	0
+Eliko Food Distributors Limited Ltd T/A Eliko Food Distributors	Enfield	A	0
 Elim Foursquare Gospel Alliance	West Malvern	A	0,1,9,10
 Elim Foursquare Gospel Alliance (Nursing Homes Group)	Armagh	A	0
 ELIM TAMIL MINISTRIES	Harlow	A	0,1,9,10
@@ -4144,6 +4141,7 @@ ELITE GADGETS REPAIR LTD T/A PHONES DOCTOR	Bradford	A	0
 Elite Granite Ltd	Birmingham	A	0
 Elite Groupe Recruitment Limited	London	A	0
 ELITE GUARDS 247 LTD	Kent	A	0
+ELITE HIMALAYAN ADVENTURES PRIVATE LIMITED	Basingstoke	A	0
 Elite Home Care Services Ltd	Hartlepool	A	0
 Elite Hotels (Rotherwick) Ltd	Forest Row	A	0
 Elite Housewares(UK) Ltd	Luton	A	0
@@ -4160,6 +4158,7 @@ Elite Kitchen & Bedroom Designs Limited	Northampton	A	0
 Elite Law Solicitors Limited	Buckinghamshire	A	0
 Elite Live In Care Limited	Eastleigh	A	0
 Elite Ltd	Portsmouth	A	0
+ELITE MANAGEMENT CONSULTANCIES LTD	London	A	0
 Elite Metalcraft Co Limited	Perivale	A	0
 ELITE MODEL MANAGEMENT LONDON LTD	London	A	0,3
 Elite Motorsport Ltd	Shipdham	A	0
@@ -4220,7 +4219,7 @@ Elizabeth Jane Hartle /Trading as Aycliffe Dentistry	Tonbridge	A	0
 Elizabeth Palms Ltd	London	A	0
 Elizabeth Peters Care Homes Ltd	Catford	A	0
 Elizabeth Peters Care Homes Ltd	London	A	0
-Elizabeth Scarlett Ltd	Potters Bar	A	0
+Elizabeth Scarlett Ltd	Brookmans Park, Hatfield	A	0
 ELIZABETH SCHOOL OF LONDON LIMITED	London	A	0
 Elizabeth Taylor, Charles Taylor, Louise Hudman t/a Collyhurst	Bedworth	A	0
 ELIZABETHAN COTTAGE LIMITED	Brighton	A	0
@@ -4515,6 +4514,7 @@ Emece Solutions Limited	Livingston	A	0
 Emelda and Fredrica Limited	London	A	0,4
 Emerald Airlines UK Limited	Newry	A	0
 EMERALD BEAUTY PALACE LTD	Swindon	A	0
+EMERALD CARE HOME LTD	Bournemouth	A	0
 Emerald Care Ltd	Coventry	A	0
 EMERALD CARE PROVIDERS LTD	Lymington	A	0
 EMERALD CARE SOLUTIONS LTD	Solihull	A	0
@@ -4525,6 +4525,7 @@ EMERALD GREEN ENERGY LTD	Solihull	A	0
 EMERALD GREEN LONDON LTD	London	A	0
 EMERALD HOUSE LETTINGS LTD	London	A	0
 Emerald Investment Partners Ltd	London	A	0
+Emerald Labs Ltd	London	A	0
 Emerald Operating Partners Ltd	London	A	0
 Emerald Power	Cheshire East	A	0
 Emerald Publishing Limited	Bingley	A	0
@@ -4540,7 +4541,6 @@ emerchantpay UK Services Limited	North Shields	A	0
 Emerge Infinite Limited	London	A	0
 Emerge Management & Communications Limited	London	A	0
 EMERGE PROTOCOL LTD	London	A	0
-EMERGEIQ LIMITED	London	A	0
 Emergency Nutrition Network	Kidlington	A	0
 Emergency One	Cumnock	A	0
 Emergency Service 247 Ltd	London	A	0
@@ -4626,7 +4626,6 @@ Emmes Biopharma UK Ltd	Atterbury	A	0,4
 EMMETT SHIRTSLTD	London	A	0
 Emmi UK Ltd	Putney, London	A	0,4,7
 EMMY CONSTRUCTION LTD	London	A	0
-Emmy Shop Ltd	Sheffield	A	0
 Emoi Supply Limited	London	A	0
 Emory Hotel Ltd	London	A	0
 Emotech Ltd.	London	A	0
@@ -4698,7 +4697,6 @@ EMpower	London	A	0,4
 Empower Global T/A Family Church	Portsmouth	A	1,9,10
 Empower Learning Academy Trust	Upminster	A	0
 Empower Recruitment Ltd	Ipswich	A	0
-EMPOWER SECURITY SERVICES LTD	Birmingham	A	0
 Empower Translate (Global) Limited	Chepstow	A	0
 Empower-U Services Limited	Hazlemere Buckinghamshire	A	0
 Empower3d Limited T/A Youth & Earth	London	A	0
@@ -4713,9 +4711,11 @@ Empresa Limited	Norwich	A	0
 Empresa London Limited	London	A	0
 Empresaria Group plc	Crawley Down	A	0
 Empresly London Ltd	London	A	0
+Empress Quilts & Textiles Ltd	Rochdale	A	0
 Empress Social Care Ltd	Hitchin	A	0
 Empress Sony Retail Ltd	Southampton	A	0
 EMPRESS STORES LIMITED	Loughborough	A	0
+Empyrean Digital Limited	Swansea	A	0
 Empyrean Enterprise Ltd	Rugby	A	0
 Empyrean Therapeutics Ltd	Cambridge	A	0
 EMR & CO LTD	Ilford	A	0
@@ -4802,7 +4802,6 @@ Enchanted Dwellings Ltd	London	A	0
 ENCHANTED LANDS DAY NURSERY LIMITED	London	A	0
 Enchanted Nursery Ltd	Alton	A	0
 Enchanting Care Limited	Waterlooville	A	0
-Encirc Limited	Cheshire	A	0,4
 Encocam Limited	Huntingdon	A	0
 Encoen Consulting Ltd	Corby	A	0
 ENCOM Energy Compliance Consultancy Limited	Milton Keynes	A	0
@@ -4913,6 +4912,7 @@ ENERGY FIX LIMITED	Luton	A	0
 Energy Gardens Limited	City of Westminster, London	A	0
 Energy Growth Momentum LLP	London	A	0
 Energy Help Limited	Birmingham	A	0
+ENERGY INSPECT LTD	London	A	0
 Energy Institute	London	A	0
 Energy Intelligence Group	London	A	0,4
 ENERGY LIGHT BULBS LTD	Uxbridge	A	0
@@ -5008,7 +5008,6 @@ Engineered Arts Limited	Falmouth	A	0
 Engineered Fabrication Solutions Limited	Highbridge	A	0
 Engineered Performance Coatings Ltd	Cardiff	A	0
 ENGINEERED REINFORCING STEEL INDUSTRIES UK LIMITED	Loughborough	A	0,4
-Engineered Solutions (Projects) Ltd	Newcastle Upon Tyne	A	0
 Engineered Vibration Solutions Ltd	Bristol	A	0
 Engineeria Ltd	London	A	0
 ENGINEERING AND CONSULTANCY GROUP LTD	Newcastle upon Tyne	A	0
@@ -5100,7 +5099,7 @@ Enko Capital Management LLP	London	A	0
 Enlight Group Limited	London	A	0
 ENLIGHT10 LIMITED	London	A	0
 Enlighten Learning Trust	Esher	A	0
-ENLIGHTEN SMILES LTD	London	A	0
+ENLIGHTEN SMILES LTD	Acton, London	A	0
 Enlighten Software Limited	London	A	0,4
 ENLIGHTENED CARE GENERATION LTD	Leicester	A	0
 Enlim Excavations Ltd	Bellaghy	A	0
@@ -5110,7 +5109,6 @@ Enmarq Technologies Limited	Reading	A	0,4
 ENMEI Knightsbridge Limited	London	A	0
 ENN LIVING INTERIORS LTD	Middlesex	A	0
 Ennea Capital Partners UK Ltd	London	A	0
-Ennis Enterprises Ltd	Holywood	A	0
 ENNIS FOODS LTD	Cardiff	A	0
 Ennismore Fund Management Limited	London	A	0
 Ennismore Hotel Management UK Limited	London	A	0
@@ -5165,7 +5163,7 @@ Ensign Site Services	Meltham	A	0
 EnSilica	Abingdon	A	0,4,7
 ENSMART POWER LTD	Rayne	A	0
 ENSO BRICK LANE LTD T/A ENSO	London	A	0
-ENSOAURA LTD T/A FUSION CLAN	Warwick	A	0
+ENSOAURA LTD T/A FUSION CLAN	Warwick	B	0
 ENSOCELL LTD	Cambridge	A	0
 Ensono Limited	London	A	0,4
 ENSPEC Power Ltd	St. Helens	A	0
@@ -5374,7 +5372,6 @@ Epic Caterers	Cardiff	A	0
 Epic Elite Ltd	London	A	0
 Epic Equip Ltd	Luton	A	0
 EPIC FOOS LIMITED	Luton	A	0
-Epic Games UK ltd	Guildford	A	0,4
 Epic Games UK Ltd	London	A	0,4
 Epic IT Limited	Potters Bar	A	0
 Epic Management Limited	London	A	0
@@ -5577,7 +5574,6 @@ ERDAL LEGAL SOLUTIONS LTD	London	A	0
 Erdem Moralioglu Ltd dba ERDEM	London	A	0
 ERDENE LTD	London	A	0
 Erdington Accident Repair Centre Ltd	Birmingham	A	0
-Erdington Medical Ltd	Watford	A	0
 Erdis Nigeria UK Limited	London	A	0
 ERE LTD	Dorchester	A	0
 ERE OKO FOODS UK LTD	Romford	A	0
@@ -5667,7 +5663,6 @@ ES Training Limited	London	A	0
 ES&P IT SOLUTIONS LIMITED	Solihull	A	0
 ES-KO (UK) Limited	Wimbledon	A	0,4
 ES11 LTD	Beckenham	A	0
-ESA BUILD LTD	London	A	0
 ESA HEALTHCARE LTD	Oldham	A	0
 Esa Trading Ltd T/A German Doner Kebab	Great Yarmouth	A	0
 ESAB Group UK Ltd	Waltham Cross	A	0
@@ -5876,7 +5871,7 @@ ESSO ONLINE LTD	Glasgow	A	0
 ESSO Petroleum Company Ltd	Leatherhead	A	0,4,7
 ESSO RONTEC LEEDS ROAD	Tadcatser	A	0
 Esso Service Station Ardwick	Manchester	A	0
-Esso Wholesale Ltd	Oldham	A	0
+ESSO WHOLESALE LTD	Manchester	A	0
 Est Horeca Ltd	Glasgow	A	0
 EST-HEALTH LIMITED	Glasgow	A	0
 EST1987 LTD	London	A	0
@@ -5920,7 +5915,7 @@ Estrid Studios UK Ltd	London	A	0,4
 ESTS GB Ltd	Daventry	A	0
 ESTU Global Ltd	London	A	0
 eSubstance Limited t/a INK	London	A	0,4
-esure Services Limited	Reigate	A	0
+esure Services Limited	Eastleigh	A	0
 ESV Brands Ltd	London	A	0
 ESV International Ltd	London	A	0,4
 ESVAGT UK Limited	Aberdeen	A	0,4
@@ -5935,6 +5930,7 @@ ET London	London	A	0
 ET Planning Ltd	Crowthorne	A	0
 ET2C International (UK) Ltd	London	A	0
 ETA COURIERS LTD	Walsall	A	0
+Eta Delta Ltd	Glasgow	A	0
 ETA GREEN POWER LTD	Hethel	A	0
 ETA Logistics (UK) Limited	Camberley	A	0
 ETA Sports LLP	Lancashire	A	0
@@ -5950,6 +5946,7 @@ Etchea Energy Partners LLP	London	A	0
 Etci Mehmet Manchester Ltd	Manchester	A	0
 Etech Repair Limited T/A Cotswold Phones	Tewkesbury	A	0
 Etek Global Ltd	London	A	0
+ETEO Ltd	London	A	0
 Eterna Partners Limited	London	A	0
 ETERNA SOLUTIONS LIMITED	Southall	A	0
 ETERNAL COVENANT MINISTRIES OUTREACH	Barking	A	9
@@ -6013,6 +6010,7 @@ EthosEnergy GBR Ltd	Aberdeen	A	0,4,7
 Ethus Ltd	London	A	0
 Ethypharm UK Ltd	Wooburn Green	A	0,4
 ETI HITIT UK LTD	London	A	0,4
+etiCloud Limited	Sheffield	A	0
 Etihad Airways	London	A	4
 Etihad Construction LTD.	Manchester	A	0
 ETIHAD MOBILE & ELECTRONICS LTD	Luton	A	0
@@ -6319,7 +6317,7 @@ EV Private Equity Ltd	Aberdeen	A	0,4
 Ev Restaurant. Cafe. Bar	London	A	0
 EV Sea Foods LTD	Bedfordshire	A	0
 EV Service Hub Ltd	London	A	0
-EVA AIRWAYS CORPORATION - UK BRANCH	London	A	4
+EVA AIRWAYS CORPORATION - UK BRANCH	Euston	A	4
 Eva Hospitality Limited	Newmarket	A	0
 Eva M Porter Services Limited	Southam	A	0
 EVA'S DREAM LTD T/A ESSO	East Sussex	A	0
@@ -6422,7 +6420,6 @@ Everest Mart UK Ltd	Aldershot	A	0
 Everest Pharmacy Chorlton	Manchester	A	0
 Everest Pharmacy Darwen	Lancashire	A	0
 Everest Pharmacy Ltd	Manchester	A	0
-Everest Production LTD	Smethwick	A	0,3
 Everest Recruitment and Services Ltd	Preston	A	0
 Everest Restaurant Ltd T/A Everest Inn	London	A	0
 EVEREST RETAILERS LTD	Mountain Ash	A	0,6
@@ -6600,6 +6597,7 @@ EVOLU GROUP LIMITED	Hove	A	0
 Evolusion Innovation UK Ltd	Birmingham	A	0
 Evolutio Care Innovations LTD	Reading	A	0
 Evolution (Radlett) Ltd	Radlett	A	0
+Evolution Exotics Referrals	Cleobury Mortimer	A	0
 EVOLUTION FARMING LIMITED	Dewsbury	A	0
 EVOLUTION GLAZING LTD	Slough	A	0
 Evolution Infrastructure Ltd	London	A	0
@@ -7150,6 +7148,7 @@ Facial Clinic Ltd t/a Eastfield Dental Care	Leicester	A	0
 Facial Enhancement Suite Ltd	Eccles	A	0
 FactSet Europe Limited	London	A	0,4
 FAIR EVER HOUSING LTD	London	A	0
+FAIR MOVE ESTATE AGENT LIMITED	Bolton	A	0
 Fairbanks Environmental Limited	Skelmersdale	A	0,4
 Fairdeal Electrical Services Limited	London	A	0
 Fairfield Engineering Ltd	Petersfield	A	0
@@ -7273,6 +7272,7 @@ Fold Consulting Engineers Limited	Bath	A	0
 Food and Wine Express	Newbiggin by the Sea	A	0
 FOOD ELEMENTS LIMITED	London	A	0
 FOOD EXTRAORDINAIRE LIMITED	Enfield	A	0
+Food Strategy Associates Europe LLP	London	A	0
 FOOD TAB LIMITED T/A PFC EXPRESS	London	A	0
 Football Escapes Limited	Fleet	A	0
 For Everybody Limited	Wolverhampton	A	0
@@ -7291,6 +7291,7 @@ Formula E Operations Ltd	London	A	0
 Forsa Energy Gas Holdings Ltd	Greenock	A	0
 Fort Vale Engineering Ltd.	Burnley	A	0
 Fortegra Europe Limited	London	A	0,4
+Fortitude Equip Gym Installations and Servicing Ltd	Worsley	A	0
 Fortress Technology (Europe) Limited	Banbury	A	0
 Fortuna Enterprises Ltd T/A Brunswick Moviebowl	Londonderry	A	0
 Forty Eight Point One Ltd	London	A	0
@@ -7665,7 +7666,6 @@ Grocery Delivery E-services UK Ltd	London	A	0,4,7
 GROPATH EDUCATION CONSULTING LTD	Birmingham	A	0
 Grosvenor Estate Management Ltd	London	A	0,4
 Groundline Engineering Limited	Annesley	A	0
-GROUP ENTERTAINER LTD T/A SUMMER HOUSE BAR & GRILL	Birmingham	A	0
 Grove Park Express Ltd	Chiswick	A	0
 Grovewell Estates Limited	Letchworth Garden City	A	0
 GROW ENGINEERING LTD	Lisburn	A	0
@@ -7714,7 +7714,7 @@ H & M Express Ltd	Feltham	A	0
 H &E Marketing LTD	Bean	A	0
 H and H Global Education Limited	London	A	0
 H AND M ENTERPRISE LIMITED	Bolton	A	0
-H E DIRECT LTD	London, England,	B	0
+H E DIRECT LTD	London, England,	A	0
 H Equestrian Limited	Newent	A	0
 H S INTERNAIONAL ENTERPRISE LTD	London	A	0
 H&B Enterprise Ltd	Coventry	A	0
@@ -7775,6 +7775,7 @@ Happy Science Europe	London	A	1,10
 HAPPYHOME PLUMBING AND ELECTRICAL (UK) LTD	Hayes	A	0
 Harada Industries (Europe) Limited	Birmingham	A	0,4
 Harbert Management Corporation (Europe) LLC	London	A	0,4
+Harbor Lights Entertainment (UK) Limited	Nottingham	A	0
 Harbour Energy Plc	London	A	0,4
 Harbour Energy Services Limited	London	A	0,4
 Hard Rock Cafe Edinburgh	London	A	0
@@ -7903,7 +7904,6 @@ Hillview Park Estates Limited	Bickley	A	0
 Hilton Grand Vacations (Europe) Limited	Lancaster	A	0,4
 Hilton House (Essex) Limited	Colchester	A	0
 HIMA ENT LTD	London	A	0
-HIMALAYAN G4 LIMITED t/a The Everest	Edinburgh	A	0
 HIMALAYAN LTD t/a EVEREST CASH & CARRY	Folkestone	A	0
 HIMALAYAN NEPALESE CHULO LTD T/A EVEREST GURKHA	York	A	0
 Himani Enterprise Limited	St Austell	A	0
@@ -8075,7 +8075,7 @@ Icon Environmental Limited	London	A	0
 ICTI Care (Europe) Limited	London	A	0
 ICTS Europe Systems Limited	London	A	0
 IDEAL ENERGY SOLUTIONS PRIVATE LTD	Birmingham	A	0
-Idemitsu Europe Ltd	Bexley	P	2
+Idemitsu Europe Ltd	London	A	2
 IDIS EUROPE LTD	Brentford	A	4
 IDM ENGINEERING (CHESTER) LIMITED	Ellesemere Port	A	0
 IDRE ESIA FOOD STORE LTD	Glasgow	A	0
@@ -8132,7 +8132,6 @@ INCHWISE EDTECH LTD	London	A	0
 Inclusive Education Trust	Guildford	A	0
 INCO FOODS LTD T/A Slough Food Emporium	Slough	A	0
 Independent Educational Association Ltd	London	A	0,9
-Independent European Certification Limited	Spalding	A	0
 Independently Supporting People In a Respectful Environment Ltd	Shrewton	A	0
 Inder Empire Ltd TA One Stop	Bridgend	A	0
 Index Enclosures Limited	Ashford	A	0
@@ -8149,6 +8148,7 @@ Indo European Foods Ltd	Felixstowe	A	0
 Indo Fuji Europe Ltd	Slough	A	0
 Indonesian Embassy	London	A	5
 Inductotherm Europe Limited	Droitwich	A	0
+Inductotherm Europe Ltd	Droitwich	A	0
 INDUS EDUCATION FOUNDATION INTERNATIONAL	London	A	0,9
 Industrial Logic Europe LTD	London	A	4
 Ineco Energy Limited	Kenilworth	A	0
@@ -8207,6 +8207,7 @@ INTEGRA (E-QUIP) LIMITED	Stafford	A	0
 Integral Development Corporation (Europe) Limited	London	A	0,4
 Integrate (Europe) Ltd.	Brixton	A	0
 Integrated Control Engineering Ltd	Malpas	A	0
+Integrated Ecological Solutions Ltd	Bristol	A	0
 Integrated Environmental Solutions Limited	Glasgow	A	0
 Integro Design Engineering Associates Ltd	Glasgow	A	0
 Integrum Power Engineering Ltd	Stockport	A	0
@@ -8377,6 +8378,7 @@ Japan Food Express Limited	Croydon	A	0
 JAS EXPRESS LIMITED	Birmingham	A	0
 JASMINE CARE (SOUTH EAST) LIMITED	Cranbrook	A	0
 Jaspa Enfield Ltd T/A Fireaway Pizza	Kingswood	A	0
+Jasper Education & Support Services Limited t/a Jess Care	Ardleigh	A	0
 Jasper Education and Support Services Limited t/a Jess Care	Colchester	A	0
 JAY ESS CONSTRUCTION PVT LIMITED	West Drayton	A	0
 Jay Two En Three Ltd T/a Gareth Rees Newsagents	Aberdare	A	0
@@ -8485,6 +8487,7 @@ JTEKT Automotive England Ltd	Barnsley	A	0,4,7
 Jubb Consulting Engineers Limited	Plymouth	A	0
 Jubnaj Enterprise Ltd	Enfield	A	0
 Julia Charles Event Management	Milton Keynes	A	0
+Jumbley Ltd t/a Energie Fitness	London	A	0
 JUMO Europe Limited	London	A	0,4
 Jung Wang Ltd t/a The British English Academy	Oxford	A	0
 Juniper Education Limited	Chelmsford	A	0
@@ -8835,7 +8838,6 @@ Leger Education Trust	Doncaster	A	0
 Legrand Electric Limited	Birmingham	A	0,4
 Leicester Electricity Sports Cricket Club	Leicester	A	11
 Leila Express	London	A	0
-Leisure Employment Services	Hemel Hempstead	A	0,3
 Lemas Real Estate UK Ltd 15362523	England	A	2
 LendLease Europe Holdings Limited	London	A	0,4
 Lennox Evangelical Church	Dumbarton	A	1
@@ -9072,7 +9074,7 @@ M&M PLUMBING EXPERT LTD	London	A	0
 M&P Electrician and Construction Ltd	Sutton	A	0
 M&Y Engineering Limited	Bromley	A	0
 M-E Engineers	London	A	0
-M-Tec Engineering Projects Ltd	Coventry	A	0
+M-Tec Engineering Projects Ltd	Birmingham	A	0
 M. EPOCH LIMITED	Harrogate	A	0
 M.A. BEGUM ENTERPRISE LTD T/A The Pavilion	Bolton	A	0
 M.G. Electric (Colchester) Ltd	Colchester	A	0
@@ -9081,7 +9083,7 @@ M.N & SONS ENTERPRISES LTD T/A Muffin Break	Chatham	A	0
 M10 Edge Ltd	Stevenage	A	0,4
 M2A ESTATES LIMITED	Oldham	A	0
 M3 (EU) Limited	London	A	0,4
-M7 REAL ESTATE LTD	London	A	0,4
+M7 Real Estate Ltd	London	A	0
 Ma Boyle's Alehouse & Eatery	Liverpool	A	0
 MA ESTATES MANAGEMENT LIMITED	London	A	0
 MA GLOBAL EXPRESS LTD	Birmingham	A	0
@@ -9114,6 +9116,7 @@ Magna Exteriors (Banbury) Limited	Banbury	A	0
 Magna Exteriors (Liverpool) Limited	Liverpool	A	0,4
 Magnasoft Europe Ltd	London	A	0,4
 MAGNESIUM ELEKTRON LIMITED	Swinton	A	0
+Maguire Earthworks Ltd	Omagh	A	0
 Mahadevan Vikneswaran T/A Easebourne Village Store	Midhurst	A	0
 Maharaja Drinks Emporium Limited	Oxford	A	0
 Mahesh Pharmaceutical Ltd TAs Elstree Pharmacy	Elstree	A	0
@@ -9173,11 +9176,10 @@ Maple Tree Entertainment Ltd	Malvern	A	3
 Maplin Engineering Limited	Stratford	A	0
 MAPLITE ENTERPRISES LTD	Harrow	A	0
 MAR EXPRESS LONDON LTD	Greater London	A	0
-Maral Enterprises Limited	London	A	0
 MARBLE ARCH EXPRESS LTD	London	A	0
 Marcia Edwards t/a ME Dance Company	Stourbrudge	A	3
 Marcus Care Homes Ltd T/A Enstone House	Chipping Norton	A	0
-Marelli Automotive Systems Europe plc	Llanelli	A	0,4
+Marelli Automotive Systems Europe Ltd	Llanelli	A	0,4
 Maria Residential Home EMI Ltd	High Wycombe	A	0
 Marian Engineering Ltd	Birtley	A	0
 Marick Real Estate Ltd	London	A	0
@@ -9239,7 +9241,7 @@ MAYEN SPICE LIMITED T/A EASTERN TASTE	Woking	A	0
 Mayfair Equity Partners LLP	London	A	0
 MAYFORDS ESTATE AGENTS LTD	Harrow	A	0
 Maylands Enterprises Limited	Hornchurch	A	0
-Mayo Engineering Ltd	March	A	0
+Mayo Engineering Ltd	Mansfield	A	0
 Maypole Therapeutic Education Ltd	Streatham	A	0
 MB Embroidery London Ltd	London	A	0
 McCallion Engineering Limited	Portglenone	A	0
@@ -9295,7 +9297,6 @@ Meiji Yasuda Europe Ltd	London	A	4,7
 Melin Energy Consultants Limited	Swansea	A	0
 Mellish Engineering Services Limited	Loughborough	A	0
 Meltdown Events Ltd	London	A	0
-Memon & Co Enterprise Limited	Bradford	A	0
 MENTOR ENGINEERING LTD	Teddington	A	0
 Mepani Electrical Limited	Harrow	A	0
 Merc Education UK LTD	London	A	0
@@ -9337,7 +9338,6 @@ MGM UK ENTERPRISES LTD	Walsall	A	0
 MHG Enterprises ltd	Lincoln	A	0
 MHT Europe a trading division of The Marmon Group Limited	Wellingborough	A	0
 MI ELECTRICAL & HEATING SERVICES LTD	Birmingham	A	0
-MIA Ecgoing Travel Limited	Reading	A	0
 Michael Bailey Estate Agent	Preston	A	0
 MICHAEL ELLIOTT LLP	London	A	0
 Michael Evans & Associates Limited	Alfreton	A	0
@@ -9431,7 +9431,6 @@ Mizuho EMEA Corporate Services Limited	London	A	0,4
 MJ ENERGY SERVICES LTD	Dewsbury	A	0
 MJES MEC. Y PTAS. EN MARCHA UK, LIMITED	Edinburgh	A	0,4
 MJI Enterprise Ltd	London	A	0
-MJM Energy & Safety Services	Stockport	A	0
 MK E1 FOOD LTD T/A OODLES CHINESE	Ilford	A	0
 MK ENGINEERING AND SURVEYS LTD	Liverpool	A	0
 MK ENGINEERING EXPERT LIMITED	London	A	0
@@ -9483,6 +9482,7 @@ Monarch Alternative Capital (Europe) Ltd	London	A	0,4
 MONASH ENTERPRISES LIMITED	Ilford	A	0
 Monex Europe Limited	London	A	0,4
 MONICA TIMPU CUNA T/A LIFESTYLE EXPRESS	Birmingham,	A	0
+MONSTER EDUCATION LIMITED	London	P	2
 Monster Energy Europe Limited	Greenford	A	0,4
 Montad Limited t/a Cargo Express	Birmingham	A	0
 MONTAGU EVANS LLP	London	A	0
@@ -9504,7 +9504,6 @@ Moreton Hall Education Limited	Oswestry	A	0
 Morgan Travel Ltd t/a First Event	Leeds	A	0
 Morgan-Evans Equestrian LTD	Newmarket	A	0
 Morningstar Europe Ltd	London	A	0,4
-Mortimer West End Chapel CIO	Reading	A	1
 Moss Europe Limited	Feltham	A	0
 Motec Europe Limited	Adderbury	A	0
 Motion Europe Ltd	Barking	A	0
@@ -9542,7 +9541,6 @@ Mr Sathiaseelan Easwarakumar T/A Kenton Local Plus Convenience Store & Post Offi
 Mr Sebastian Sebastianpillai TA Horton Park Express	Epsom	A	0
 Mr Shiuakumar Nawarathinam t/a E-Shop	Surrey	A	0
 Mr Sivarajah Senthuran TA West End Londis	Southampton	A	0
-MR WANG EDINBURGH LTD T/A CASSEROLE WANG	Edinburgh	A	0
 MR. ARUNASALAM VIGNESWARAN T/A EVERY DAYS (PREMIER )	Kent	A	0
 Mr. Balvinder Singh T/A Bally's Local - Go Local Extra	West Yorkshire	A	0
 Mr. GURMUKH SINGH T/A WEST END CONVENIENCE STORE	Oakham	A	0
@@ -9783,7 +9781,7 @@ Nikken Kosakusho Europe Ltd	Rotherham	A	4
 Nikon Precision Europe GmbH	Dunfermline	A	0,4
 NILA ESTATES LTD	Harrow	A	0
 NILKANTH EXPRESS SUPERSTORE LTD	London	A	0
-NILKANTH RETAIL ENTERPRISE LTD	Rochdale	A	0
+Nilkanth Retail Enterprise Ltd	Rochdale	A	0
 Nilu Enterprise Ltd T/A Modis Newsagents & Off Licence	Twickenham	A	0
 Nimble Elearning Ltd	Stonehouse	A	0
 Ninety Percent Of Everything Limited	London	A	0
@@ -10566,7 +10564,6 @@ Rakuten Marketing Europe Limited	London	A	0,4
 Raleigh Education Trust	Nottingham	A	0
 RAM ENTERPRISE LIMITED	Weybridge	A	0
 RAM'S Express LTD	Surrey	A	0
-Ramla Investments Ltd trading as Ela and Dhani	Barnes	A	0
 Ramsbury Estates Ltd	Marlborough	A	0
 Rancho Express Portsmouth Limited	Portsmouth	A	0
 RAND Europe Community Interest Company	Cambridge	A	0
@@ -10594,7 +10591,6 @@ RB ECLIPSE LTD	Woburn	A	0
 RBB Economics LLP	London	A	0,4
 RBP & SONS ENTERPRISES LIMITED	London	A	0
 RCCG EDINBURGH TABERNACLE	Edinburgh	A	1
-RCCG Praise Embassy, Slough.	Slough	A	1
 RCI Europe	Kettering	A	0,4
 RDG ELECTRICAL SERVICES LTD	Harrow	A	0
 RDG Engineering (Temporary Works) Ltd	London	A	0
@@ -10722,6 +10718,7 @@ Risedale Estates Limited	Barrow in Furness	A	0
 Rishmil Limited T/A Ellis and Co.	London	A	0
 Rising Star Entertainment Limited	Solihull	A	0
 RIV UK Engineering Limited	London	A	0,4
+Rivendale Lodge EMI Care Home	East Sussex	A	0
 RIVER EXE HEALTH CARE LTD	Exmouth	A	0
 RiverRock European Capital Partners LLP	London	A	0,4
 Riverside Education Ltd	Birmingham	A	0
@@ -10932,7 +10929,6 @@ SAMZ AUTOMATIC DRIVING SCHOOL EDINBURGH LTD	Broxburn, Scotland,	A	0
 SAN EXPRESS LTD	Essex	A	0
 Sanai Enterprises Limited	Coventry	A	0
 SANANDINI ENTERPRISES LIMITED	Newcastle	A	0
-Sand In Your Eye LTD	Hebden Bridge	A	3
 Sanden International (Europe) GmbH - UK Branch	Basingstoke	A	0,4
 Sandford Electrical Services Ltd	Slough	A	0
 Sandon Global Engraving Technology Ltd	Runcorn	A	0
@@ -10966,7 +10962,7 @@ Sathy Estates (Lettings) LTD	Middlesex	A	0
 SATHY ESTATES (LONDON) LTD	Wembley	A	0
 Sathyam Enterprise Ltd	Ilford	A	0
 Sathyam Enterprise Ltd t/a Sathyam Supermarket	Ilford	A	0
-Satkohis Empire Ltd	Morden	A	0
+Satkohis Empire Ltd	Sutton	A	0
 Satyam Venture Engineering Services Pvt Ltd	Warwick	A	0,4
 SAUKI ENTERPRISE LTD	London	A	0
 Savannah Energy PLC	London	A	0,4
@@ -11067,7 +11063,6 @@ Sera Global Europe Holdings Limited	London	A	0,4
 SERAPH ESTATES (CARDIFF) LTD	Cardiff	A	0
 SERENA EURO LTD	Ruislip	A	0
 Serena Investments Limited T/A Holiday Inn Express London Heathrow T5	Slough	A	0
-Serenity Education Group	Eltham	A	0
 SERGIO ENTERPRISES LIMITED	Swindon	A	0
 Serica Energy PLC	Aberdeen	A	0
 SERS Energy Solutions Ltd	Caerphilly	A	0
@@ -11182,6 +11177,7 @@ Sidemen Entertainment Limited	Hoxton	A	0,3
 Siemens eMobility Charging Ltd	Hampshire	A	0,4
 Siemens Energy Limited	Newcastle Upon Tyne	A	0,4
 Siemens Gamesa Renewable Energy Limited	Hull	A	0,4
+Sierra CP Engineering Ltd	Worcester	A	0
 Sifted (EU) Ltd	London	A	0
 Sigma Engineering Product Design Ltd	Irvine	A	0
 SigmaTEK Europe	Tamworth	A	0
@@ -11247,7 +11243,6 @@ Skills and Education Group	Nottingham	A	0
 Skills and Education Ltd	Ilford	A	0
 Skolar Education UK Limited	Newcastle Upon Tyne	A	0
 SKOLAZ EDUCATIONAL SERVICES LTD	Birmingham	A	0
-Sky British Enterprises Ltd	London	A	0
 SKY EAST UK LTD	Inverness	A	0
 Sky Star Eight Limited	London	A	0
 SKYLINE EXPRESS LIMITED	Ipswich	A	0
@@ -11274,6 +11269,7 @@ Smart Education Wales	Bridgend	A	0
 SMART EDUCATORS LTD	London	A	0
 Smart Electronics LTD	Wantage	A	0
 Smart Energie Ltd	Greenford	A	0
+Smart Energy Services Ltd	Warwick	A	0
 Smart ENG LTD	London	A	0
 SMART ETECH LTD	Bolton	A	0
 SMART EVENT MANAGEMENT1 LTD T/A SMART EVENT MANAGEMENT	Southall	A	0,3
@@ -11326,6 +11322,7 @@ Solcare (Broxtowe & Erewash) Limited T/A Caremark (Broxtowe & Erewash)	Nottingha
 SOLER ENERGY LTD	High Wycombe	A	0
 Solera Engineering Limited	Towcester	A	0
 Solis Marine Engineering Limited	Penryn	A	0
+Solo Home Energy ltd	Birmingham	A	0
 Solstar Enterprises Ltd	Leicester	A	0
 Solstice Enterprises Limited T/A Ashoka Restaurant	Sheffield	A	0
 Soltherm External Insulations LTD	Milton Keynes	A	0
@@ -11356,6 +11353,7 @@ South East Focus Care ltd	Southampton	A	0
 SOUTH EAST FOODS LTD	Bordon	A	0
 South East London Catholic Academy Trust	Croydon	A	0
 South East London Mind	Orpington	A	0
+SOUTH EAST PHARMA LIMITED	Orpington	A	0
 South East Surrey Schools Education Trust	Dorking	A	0
 South East Water Limited	Snodland	A	0
 South Eastern Health and Social Care Trust	Lisburn	A	0
@@ -11367,6 +11365,7 @@ South Farnham Educational Trust	Farnham	A	0
 SOUTH LEGACY LIMITED T/A EAST IN THE WEST	Paignton	A	0
 South Lynch Estate Poultry	Winchester	A	0
 South Wales Education Centre Limited	Cardiff	A	0
+South Wales Electrical Training Ltd	Port Talbot	A	0
 South Wales Industrial Equipment Limited	Port Talbot	A	0
 South West Engineering Ltd	Castle Douglas	A	0
 South West Environmental Parks Ltd	Paignton	A	0
@@ -11522,7 +11521,7 @@ ST. ERMIN'S OPERATING (UK) LIMITED	London	A	0
 St. Stephen Charismatic Episcopal Church	Plaistow	A	1
 St.Peter's Mar Thoma Church East Area,London-UK	Romford	A	1
 STAASH ENTERPRISES LTD t/a Papa John's Pizza	High Wycombe	A	0
-STACK Infrastructure EMEA Limited	London	A	0,4
+STACK Infrastructure Management EMEA Limited	London	A	0,4
 Stafford Lifestyle Express Limited	Walsall	A	0
 Stage Enterprises Limited	London	A	0
 Stage Entertainment UK Limited	London	A	0
@@ -11569,7 +11568,6 @@ STEPSTONE GROUP EUROPE LLP	London	A	0,4
 STERLING (EMEA) LTD	Nottingham	A	0,4
 Sterling Currency Exchange Limited	Hemel Hempstead	A	0
 STERLING ENTERPRISES LIMITED	London	A	0
-STERLING ESSENCE CARE LTD	Benfleet	A	0
 Sterling Estates Management Limited	Stanmore	A	0
 Stern Energy UK Limited	London	A	0
 Steve Edge Design Limited	Epsom	A	0
@@ -11880,6 +11878,7 @@ TGLE HOLDINGS LIMITED T/A THE GOOD LIFE EATERY	London	A	0
 Thai Emerald Limited	Evesham	A	0
 THAI ORCHID ELTHAM LTD	London	A	0
 THAI STAR ENTERPRISE LIMITED	St Albans	A	0
+THAMES ENGINE LTD	West Bromwich	A	0
 Thames Import Export Ltd	Rainham	A	0
 Thames Valley Construction & Civil Engineering Ltd	Newport	A	0
 Thamesmead Eye Care Ltd	London	A	0
@@ -11893,6 +11892,7 @@ Thayalan Thurairajah T/A TKT Express	Tunstall	A	0
 THAYANI LTD T/A Esso	London	A	0
 The Abbeyfield East London Extra Care Society Limited	Dagenham	A	0
 The Abbeyfield Lancashire Extra Care Society	Clitheroe	A	0
+The Acorn EBS Free School Ltd	Lincoln	A	0
 The Active Network (EU) Limited	London	A	0,4
 The African Methodist Episcopal Zion Church	Battersea	A	1
 The All Star Property Company Limited t/a Ellis & Co (Islington)	London	A	0
@@ -11951,6 +11951,7 @@ The East Wing Studios Ltd	Newcastle	A	0
 The Eazy Lounge	Kidderminster	A	0
 The EB Partnership	London	A	0
 The Ecology Co-operation Ltd	Lodsworth	A	0
+The Economic Competitiveness Project Limited	Axbridge	A	0
 The Economist Newspaper Limited	London	A	0,4
 The Eden Academy	Eastcote	A	0
 The Edge Picture Co Ltd	London	A	0
@@ -12031,13 +12032,14 @@ The Events Company.co.uk Ltd	Redditch	A	0
 The Everest Tandoori Restaurant	Reading	A	0
 The Evergreen Inn	Banbury	A	0
 The Evewell (Harley Street) Limited	London	A	0
+The Evolution Education Trust	Cambridge	A	0
 The Exams Office Limited	Leamington Spa	A	0
 The Exceptional Education Trust	London	A	0
 The ExCo Group EMEA Limited	London	A	0
 THE EXTREME STUNT SHOW LIMITED	Malmesbury	A	3
 The F.A. Bartlett Tree Expert Company Limited	St Albans	A	0,4
 The Fair Education Alliance	London	A	0
-THE FALKIRK MUSLIM EDUCATIONAL AND CULTURAL COMMUNITY CENTRE	Falkirk	A	1
+THE FALKIRK MUSLIM EDUCATIONAL AND CULTURAL COMMUNITY CENTRE	Falkirk	A	1,10
 The Federation of European Biochemical Societies	Cambridge	A	0
 The Forensic Institute (Edinburgh) Ltd	Glasgow	A	0
 THE FOUNDATION FOR SOCIAL ENTREPRENEURS	London	A	0
@@ -12158,6 +12160,7 @@ THE RAJDOOT ENTERPRISES LIMITED	Bradford	A	0
 The Ready To Eat (Scot) Ltd	Glasgow	A	0
 The Real Good Dental Company Ltd. T/A Essential Dental Care	Edinburgh	A	0
 The Redeemed Christian Church of God Praise Embassy Basingstoke	Basingstoke	A	0
+THE REDEEMED CHRISTIAN CHURCH OF GOD PRAISE EMBASSY ETON WICK	Windsor	A	1
 THE REDEEMED CHRISTIAN CHURCH OF GOD, GLORY OF GOD PARISH EXETER	Exeter	A	1
 The Redeemed Evangelical Mission	Marks Gate	A	1
 The Renewable Exchange Limited	Bristol	A	0
@@ -12237,7 +12240,6 @@ Tiger european uk ltd	Nottingham	A	0
 Tiger International Education Limited	Middlesex	A	0
 TIGI International Limited (Trading As Elida Beauty)	London	A	0,4
 Tikehau Capital Europe Limited	London	A	0,4,7
-Tilbury Education & Cultural Association	Essex	A	0,1,9,10
 TILT Engineering & Design Ltd	Port Solent	A	0
 Timeless Expeditions Limited	Hampshire	A	0
 Timera Energy Limited	London	A	0
@@ -12352,7 +12354,6 @@ Transportation & Logistics Experts Ltd	Livingston	A	0
 Transporter Engineering Ltd	Gosfield	A	0
 Transworld Engineering Ltd	Cradley Heath	A	0
 TRANT ENGINEERING LTD	Southampton	A	0
-TRAV EXPERT LIMITED	Hounslow	A	0
 Travel Express 247 Ltd	Stoke on Trent	A	0
 TRAVEL GUARD EMEA LIMITED	Brighton	A	0
 Travelzoo (Europe) Limited	London	A	0,4
@@ -12389,7 +12390,6 @@ Triple A Entertainment Group Ltd	London	A	3
 Triple A Express Ltd	Hayes	A	0
 Triple J Aviation Engineering	Oxford	A	0
 Triquetra Enterprise Limited	London	A	0
-TRISHI ENTERPRISE LIMITED	Oxford	A	0
 Tristan James Enterprises LTD	Mayfair	A	0
 Trium Environmental Consulting LLP	London	A	0
 TRMP LTD T/A ESSO GATTON POINT SERVICE STATION	Redhill	A	0
@@ -12434,7 +12434,7 @@ Turner Broadcasting System Europe Limited	London	A	0,4
 Turtle Wax Europe Limited	Liverpool	A	0,4
 Tutis Estates	Coventry	A	0
 Tutors and Exams Limited	Coventry	A	0
-TVA Technology Ltd t/a Electricshop	Welwyn Garden City	A	0
+TVA Technology Ltd t/a Electricshop	Herts	A	0
 TVISHA ENTERPRISE LIMITED T/A AMORE DESSERT CAFE	Pinner	A	0
 Twenty One Engineering	Great Dunmow	A	0
 TwentyTwo Real Estate Partners Ltd	London	A	0
@@ -12613,6 +12613,7 @@ VALIANT ENGINEERING CONSULTING SERVICES LTD	Huntingdon	A	0
 VALIMEX ( IMPORT & EXPORT ) LTD	London	A	0
 Valley End Cricket Club	Chobham	A	11
 Valley Farm Equestrian Centre Limited	Banbury	A	0
+VALO ENERGY UK, LTD	London	A	0,4
 Valor Hospitality Europe Limited	Ardrossan	A	0
 Valor Real Estate Partners LLP	London	A	0
 VALUE MART ENTERPRISES LIMITED	Bury	A	0
@@ -12780,7 +12781,6 @@ Warehouse Express Ltd	Norwich	A	0
 WARIS ENTERPRISES LIMITED T/A Sheesh Mahal	Middlesex	A	0
 Warner Bros. Entertainment UK Limited	London	A	0,4
 WARP DIGITAL ENTERTAINMENT LIMITED	London	A	0
-Wartsila Energy Storage UK Ltd	Fareham	A	0,4
 Warwick Engineering (NI) Ltd	Ballymena	A	0
 WASSERMAN EMEA LLP	London	A	0,4
 WATER ENGINEERING INDUSTRIAL EQUIPMENT (UK) LTD (16652955)	England	A	2
@@ -12923,6 +12923,7 @@ WMAS ENGINEERING LTD.	London	A	0
 WMG Academy for Young Engineers	Coventry	A	0
 WMGS Europe Limited	London	A	0,4
 WMH Systems Engineering Limited	Hayes	A	0
+WMT ENERGY SOLUTIONS LIMITED	Dudley	A	0
 WNGZ E3 LTD t/a WNGZ	London	A	0
 WNGZ E5 LTD	London	A	0
 Wok Express Wycombe Uk Ltd t/a Wok Express	High Wycombe	A	0
@@ -12986,10 +12987,9 @@ Y & S ENTERPRISE LTD	Heywood	A	0
 Y&Z Enterprise Limited	London	A	0
 Y. S. Services Limited t/a Embracing Care	Durham	A	0
 Yall Express Retail Ltd	Burwash	A	0
-Yamada & Partners Europe Limited	London	P	2
+Yamada & Partners Europe Limited	London	A	2
 Yamaha Music Europe GmbH (UK)	Milton Keynes	A	0,3,4
 Yamato Transport Europe B.V.	Hounslow,	A	0,4
-Yaojiang Construction Engineering Ltd	London	A	0
 YARA ENTERPRISES LTD	Harrow	A	0
 Yash Technologies Europe Ltd	London	A	0,4
 Yaskawa Electric UK Ltd	Cumbernauld	A	0
@@ -13069,6 +13069,7 @@ Zenobe Energy Limited	London	A	0
 Zero Carbon Emissions Ltd	Leicester	A	0
 ZERONE EDUCATION&TRAINING LIMITED	London	A	0
 Zerya Elya Ltd	Poole	A	0
+ZETTA ELITE U.K. LIMITED	Dundee	A	0
 Zeus Electrical Constructions Ltd	London	A	0
 Zhuzhou CRRC Times Electric UK Innovation Center	Birmingham	A	0,4
 ZIBA COLLECTIONS NORTH EAST LTD	Newcastle Upon Tyne	A	0

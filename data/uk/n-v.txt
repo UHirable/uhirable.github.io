@@ -227,7 +227,6 @@ Berjaya Vacation Club (UK) Limited	London	A	0
 Berwick House Ventures Ltd	Shrewsbury	A	0
 Best Value Home-Wear Limited	Brentwood	A	0
 Best Vapes 2020 Ltd	Salford	A	0
-Best View Windows Ltd	Manchester	A	0
 Bethnal Green Visionplus Limited (T/A Specsavers)	London	A	0
 Better Vision Care Ltd	Sheffield	A	0
 Bexleyheath Vision Plus	Bexleyheath	A	0
@@ -470,6 +469,7 @@ DAARRE PRIVATE LTD T/A VRISH Authentic Indian Restaurant	Benfleet	A	0
 Dacre House Limited trading as Dacre House Veterinary Clinic	Tunbridge Wells	A	0
 Dale Ventures Limited	London	A	0
 Daleside Vets	Wrexham	A	0
+Dame Vera Lynn Childrens Charity	North Chailey	A	0
 DATA ANALYTICS & VISUALISATION LIMITED	Rickmansworth	A	0
 DATA VISION SERVICES LTD	London	A	0
 Data Vity Innovations T/A The Data City	Ilkely	A	0
@@ -652,6 +652,7 @@ First Choice Fruit & Vegetable Market	London	A	0
 FIRST CHOICE VEHICLE MANAGEMENT LTD	Barking	A	0
 FIRST TRUCK & VAN SERVICES LIMITED	Glasgow	A	0
 Fishguard Veterinary Services Ltd	Fishguard	A	0
+Fiskars UK (Vita) Limited	Stoke on Trent	A	0,4
 Flawless UK Vape Distribution Ltd	Leicester	A	0
 Fleet Valley Care Home	Gatehouse of Fleet	A	0
 Florian Leonhard Fine Violins Limited	London	A	0
@@ -690,7 +691,6 @@ FURNITURE VALLEY HOME LTD	Luton	A	0
 Furniture Village	Slough	A	0
 Fusion Vibes Ltd	Stanmore	A	0
 Future Planet Capital (Ventures) Limited	Manchester	A	0
-FUTURE VISION (BD) LIMITED	London	A	0
 Future Vision 1 Limited	Peterborough	A	0
 Future Vision Business ltd	Manchester	A	0
 G2 Digital Video Limited	Alton	A	0
@@ -805,6 +805,7 @@ Harley Health Village Limited	London	A	0
 Harmonia Care Village Limited	Walton-On-Thames	A	0
 Harrison Health Clinics Limited t/a Harrison Family Vets	Harrogate	A	0
 Harrison Varma Projects Limited	London	A	0
+Harrow Hospitality Ltd -T/A- Spice Village	Harrow	A	0
 Harrow Visionplus Limited t/a Specsavers	Harrow	A	0
 Harsha Raja & Vijay Chandra Raja T/A Centro Convenience Store	London	A	0
 HARSIDDHI LIMITED T/A WALTHAMCAHSE VILLAGE STORE	Walthamchase	A	0
@@ -1118,7 +1119,6 @@ Longridge Pound Plus Ltd T/A Pound Plus Mobile and Vape	Preston	A	0
 Loudoun Veterinary Clinic Ltd	Darvel	A	0
 Louis Vuitton UK Limited	London	A	0,4
 LOVE VAPING LTD	Bolton	A	0
-LOVE VIEW LTD	Kilmarnock	A	0
 Lowestoft Visionplus Limited T/A Specsavers Opticians	Lowestoft	A	0
 Lucky7 Ventures Limited	London	A	0
 Lumina Video Ltd	London	A	0,4
@@ -1131,7 +1131,7 @@ M&A SCOT LTD t/a Kings Candy & Vapes	Kilmarnock	A	0
 M&A Vegetable Ltd.	Southall	A	0
 M&R VEG (WHOLESALE)	New Spitalfield Market	A	0
 M5K Ventures Limited	London	A	0
-Maahi Fast Food Limited T/A Vrindavan Vatika	Wembley	A	0
+Maahi Fast Food Limited T/A Vrindavan Vatika	Croydon	A	0
 Machines with Vision Limited	Edinburgh	A	0
 Maesteg Visionplus Ltd t/a Specsavers,	Maesteg	A	0
 Magic Valeting Centre (City MK) Limited	Milton Keynes	A	0
@@ -1198,7 +1198,6 @@ MMC Ventures Limited	London	A	0
 Mobile And Vape Hub Ltd	London	A	0
 Modern Ventures Limited	Cardiff	A	0
 Mojo Vehicle Solutions LTD	Ilford	A	0
-Molesey Vape Ltd	Slough	A	0
 Molten Ventures Plc	London	A	0
 Mona Ventures Limited	Bedworth	A	0
 MONTGOMERY WHOLESALE FRUIT AND VEG LIMITED	London	A	0
@@ -1325,7 +1324,7 @@ NEW VISION COFFEE LIMITED	Suffolk	A	0
 New Vision Real Estate Ltd	London	A	0
 NEW VISION TRUST	London	A	0
 New Vison Coffee Europe Limited	Milton Keynes	A	0
-New Vogue International Ltd	Staines-Upon-Thames	A	0
+New Vogue International Ltd	Staines-Upon-Thames	A	0,3
 NEWA BROTHERS LTD T/A VINTUNA	Aldershot	A	0
 Newark Visionplus Limited t/a Specsavers	Newark	A	0
 Newcastle Visionplus Ltd t/a Specsavers	Newcastle Upon Tyne	A	0
@@ -1469,6 +1468,7 @@ PEILI VISION UK LIMITED	Leeds	A	0,4
 Pendle View Medical Centre	Nelson	A	0
 Perfect Vets	Stafford	A	0
 Perfetti Van Melle - PVM UK	Berkshire	A	0,4
+Perfetti Van Melle - PVM UK Limited	Berkshire	A	0,4
 PERRY VALE CONVENIENCE	London	A	0
 Perry Vale Dental	London	A	0
 Perry Vale Limited	Forest hill	A	0
@@ -1489,7 +1489,6 @@ Picnic Ventures Ltd	London	A	0
 Pina Vida (UK) Limited	London	A	0
 PINK HOUSE VN LTD	Greenwich	A	0
 Pinnacle Vehicle Management Ltd	Bolton	A	0
-PINNACLE VISION UK LTD	Hounslow	A	0
 Pitshanger Village Bakery Ltd	London	A	0
 Pivot VR Limited	London	A	0
 PIZZA VILLAGE	London	A	0
@@ -1708,6 +1707,7 @@ Sant Sai Ltd T/A Vicarage Wines	Birmingham	A	0
 Santi Vanaram Buddhist Association	Gillingham	A	1,9,10
 SAPORE VERO HITHER GREEN LTD	Hither Green	A	0
 Sapphire Ventures (International) UK Ltd	London	A	0,4
+SAR VEN LIMITED	London	A	0
 SARTHI VENTURES LTD	Bath	A	0
 Sarum Farm Vets Ltd	Salisbury	A	0
 SASANA RAMSI VIHARA	London	A	1,10
@@ -1793,7 +1793,7 @@ Sky Vigil Care Ltd.	Gloucester	A	0
 SL Venture Investments Ltd t/a Mughal-e-Azam Restaurant & Banqueting	Birmingham	A	0
 SM Voice Advocacy Limited	Basingstoke	A	0
 Small World Vet Centre	Liphook	A	0
-Smart Home Visits Ltd	Rotherham	A	0
+Smart Home Visits Ltd	Harrogate	A	0
 SMART VAT AND TAX SERVICES LTD	Preston	A	0
 Smart Vet Ltd T/A Pet People Vets	London	A	0
 SMART Veterinary Clinic Ltd	Carmarthen	A	0
@@ -1888,7 +1888,6 @@ Sterling Ventures (UK) Ltd	Birmingham	A	0
 Sterlite Technologies UK Ventures Ltd	Krikby in Ashfield	A	0,4
 Steve Vick International Ltd	Braford on Avon	A	0
 Stockbridge Village Health Centre	Liverpool	A	0
-Stockport Ventures Pizza Ltd t/a Papa John's Pizza	Manchester Denton	A	0
 Stort Valley Healthcare Ltd	London	A	0
 Stour Vale Academy Trust	Halesowen	A	9
 Stour Valley Care Group	Mistley	A	0
@@ -1962,7 +1961,6 @@ Tees Valley Community Church	Stockton on Tees	A	10
 Tees Valley Youth For Christ	Stockton-on-Tees	A	1,9,10
 TEES, ESK & WEAR VALLEYS NHS TRUST	Middlesbrough	A	0
 Teignview Veterinary Practice Ltd	Dawlish	A	0
-TENLITE VENTURES LTD	Oldbury	A	0
 TERRA VIRTUA LIMITED	London	A	0
 Thai Village Spa Limited	Surrey	A	0
 Thamayanthi varunatheepan t/as Best One	Carshalton	A	0
@@ -2198,6 +2196,7 @@ V & B Enterprises Ltd T/As Nisa Local	Leeds	A	0
 V & E PROPERTY INVESTMENT LTD	London	A	0
 V & H Limited	London	A	0
 V & J Holdings Limited	Smethwick	A	0
+V & L CORPORATION LTD	Melton Mowbray	A	0
 V & M BROTHERS LTD T/A SHELL	London	A	0
 V & M CLAPHAM LTD	London	A	0
 V & M RETAIL LTD	Coventry	A	0
@@ -2295,6 +2294,7 @@ V3 HOSPITALITY SERVICES	Sidcup	A	0
 V4 Architects Ltd	Milton Keynes	A	0
 V4VoIP Ltd	London	A	0
 V6 AUTO PARTS LTD	Birmingham	A	0
+V7 AM Limited	London	A	0
 V7 LOCAL STORE	London	A	0
 V7 Ltd	London	A	0
 V8 Car Mart Ltd t/a V8 Car	Bradford	A	0
@@ -2375,6 +2375,7 @@ VALE STORE	Chesterfield	A	0
 VALE TRAVEL LTD	Aylesbury	A	0
 Vale Veterinary Centre Ltd	Barry	A	0
 Vale View Consulting Limited	Edinburgh,	A	0
+VALECTRIX LTD	Harrow	A	0
 Valefresco Limited	Worcestershire	A	0
 Valemex Limited	Southsea	A	0
 Valen Power Engineering Ltd	Middleton	A	0
@@ -2438,7 +2439,7 @@ Valley News	Caterham	A	0
 VALLEY VALLEY LTD T/A BALLINGDON VALLEY	Sudbury	A	0
 VALLEYS SPORTS LTD	Pontypridd	A	0
 VALLEYSPICE 24 LIMITED	Corwen, Wales	A	0
-VALLI FORECOURTS LTD	Dewsbury	A	0
+VALLI FORECOURTS LTD	Wakefield	A	0
 VALLIANCE LTD	Newcastle Upon Tyne	A	0
 Vallorii Limited	Oxford	A	0
 Vallourec Oil & Gas UK Ltd	Bellshill	A	0,4
@@ -2449,7 +2450,8 @@ Valmiera Glass UK Limited	Sherborne	A	0,4
 Valmind(UK) Limited	Cambridge	A	0
 Valnet UK Ltd	Manchester	A	0,4
 Valneva Scotland Limited	Livingston	A	0
-Valohai Limited	London	A	0
+VALO ENERGY UK, LTD	London	A	0,4
+Valohai Limited	Warwick	A	0
 Valona Intelligence Limited	Reading	A	0,4
 Valor Automotives Limited	Uxbridge	A	0
 VALOR CARBON LIMITED	London	A	0
@@ -2488,6 +2490,7 @@ Value Match Services Ltd	Chester	A	0
 Value Retail Plc	London	A	0,4
 Value Rich Care Pathways Limited	Birmingham	A	0
 Value Stream Machinery Ltd	Belfast	A	0
+VALUE TECH LABS LIMITED	Coventry	A	0
 VALUE TRADERS LTD	London	A	0
 Valued Home Care Ltd	Harrow	A	0
 ValueLabs (UK) Ltd	Harrow	A	0,4
@@ -2542,7 +2545,6 @@ Vaneal Ltd t/a Swimbridge House Nursing Home	Barnstaple	A	0
 Vaneli LTD	Harrogate	A	0
 Vanellus Technologies Ltd	Cambridge	A	0
 Vangardening Limited	Abingdon	A	0
-VANGMAYI LTD	Washington	A	0
 Vangoo Ltd	Bristol	A	0
 VANGUARD BUILDING COMPLIANCE LIMITED	Solihull	A	0
 Vanguard Dental Holdings LTD	Glasgow	A	0
@@ -2592,7 +2594,7 @@ Vantage Premier UK Limited	Upminster	A	0
 Vantage Professional Services Limited	Harlow	A	0
 Vantage RE Ltd	London	A	0,4
 Vantage Resourcing Solutions Ltd t/a VRS Ltd	Sale	A	0
-VANTAGE TRADING LTD	Bradford	A	0
+Vantage Trading Ltd	Bradford	A	0
 Vantage Wealth Management Limited	London	A	0
 VantagePoint	London	A	0
 Vantech Global Solutions Limited	Dartford	A	0
@@ -2644,7 +2646,6 @@ Vargronn Service Co Limited	London	A	0,4
 Varian Medical Systems UK Limited	Crawley	A	0,4
 Varian Stable Ltd	Newmarket	A	0,11
 Variant Perception	London	A	0
-Variant Perception Limited	London	A	0
 Varicent UK OpCo Limited	Woking	A	0,4
 Varietea Limited	London	A	0
 Variety Capital Limited	London	A	0
@@ -2716,7 +2717,6 @@ Vatech Dental Manufacturing Ltd	New Malden	A	0,4
 Vaticle Ltd	London	A	0
 VATIT STREAM UK LIMITED	London	A	0
 VATIt UK Limited	London	A	0
-VATit UK Ltd	London	A	0
 Vatix Limited	London	A	0
 Vatorama Ltd	Birmingham	A	0
 Vattenfall Wind Power Ltd	London	A	0,4,7
@@ -2767,7 +2767,7 @@ VCT LTD	Addlestone	A	0
 VCUK Financial Services Limited	London	A	0
 VD Brothers Ltd t/a Speedy Bites	Newtownabbey	A	0
 VD Food & Wine Limited	Dudley	A	0
-VD Shops Ltd TAs Barneys	Inverness	A	0
+VD Shops Ltd TAs Barneys	Invergordon	A	0
 VDA UK Ltd	Watford	A	0,4
 VDC Trading Ltd	London	A	0
 vdg trading ltd t/a cafe roma	St.Albans	A	0
@@ -2854,7 +2854,6 @@ VEF GENERAL HEALTH TRADING LTD	Essex	A	0
 VEF UK Ltd	London	A	0
 VEFIVE LTD	Milton Keynes	A	0
 Veg Chennai Srilaitha Restaurant	London	A	0
-VEG CHENNAI SRILALITHA RESTAURANT	London	A	0
 Veg Express Wholesale Ltd	Birmingham	A	0
 VEG N MORE LTD TA VEG N MORE	Kent	A	0
 Veg Station Limited	London	A	0
@@ -2956,6 +2955,7 @@ Venesta Washroom Systems Limited	Stoke-On-Trent	A	0
 venetian healthcare limited	Bakewell	A	0
 Venezia Hartlepool Ltd	Hartlepool	A	0
 Venezia Saxondale Ltd	Nottingham	A	0
+VENEZIAA BAR & RESTAURANT LTD	Burton-On-Trent	A	0
 VenGreen Solutions (UK) Ltd.	Slough	A	0
 VENICE INVESTMENT LIMITED	London	A	0
 VENIENCE LTD	Northolt	A	0
@@ -2966,6 +2966,7 @@ Venkatasai Solutions ltd	Bristol	A	0
 Venkatesh Ankam T/A Church Street Dental Practice	Wigan	A	0
 Venmark Holdings Limited	London	A	0
 Venn Apps Ltd	London	A	0
+Venn Care Ltd	Devon	A	0
 VENN FARM RACING LTD	Sherborne	A	0
 Venn Partners LLP	London	A	0
 Vennegaard Capital Ltd	Bristol	A	0
@@ -3072,7 +3073,7 @@ Verdier & Co. Limited	London	A	0
 Verdigris Management	London	A	0
 Verdigris Strategic Limited	Calne	A	0
 Verdion Group Ltd	London	A	0
-Verdiva Bio Limited	Guildford	A	0
+Verdiva Bio Limited	London	A	0
 VERELEY HOMES	Bournemouth	A	0
 Veremark Ltd	London	A	0,4
 Verge Labs LTD	Bradford	A	0
@@ -3128,6 +3129,7 @@ Vernacare International Limited	Buckshaw Village	A	0,4
 Vernalis (R&D) Ltd	Cambridge	A	0
 Verne Global Ltd	London	A	0
 Verne Premier	Hampshire	A	0
+Verner Trading Ltd c/o Kingdom of Sweets	Bury	A	0
 Verner Vinicius Oliveira da Silva	Birmingham	A	0
 Vernon Carus Cricket Club	Preston	A	11
 Vernsa Healthcare Limited	Telford	A	0
@@ -3203,8 +3205,9 @@ Very Clever Locums Ltd	Plymouth	A	0
 VERY FINE FOOD LTD T/A SAFFRON COTTAGE	Shrewsbury	A	0
 Very Peri Chicken Ltd t/a chick'n box	Croydon	A	0
 VeryConnect Limited	Glasgow	A	0
-Verysell Technologies (UK) Ltd	London	A	0
+Verysell AI Limited	London	A	0
 VERYTALY LTD	London	A	0
+Vesalic Limited	London	A	0
 Vesco Express	South Croydon	A	0
 Veseli Construction Ltd	Oldbury	A	0
 VESOFT SERVICES LIMITED	Bradford	A	0
@@ -3280,7 +3283,6 @@ VG SUPPORT LTD	London	A	0
 VG Tech Solutions LTD	Swindon	A	0
 VGALAXY LIMITED	Harrow	A	0
 VGC Operations LLC	London	A	0
-VGGN Limited	Nutley	A	0
 VGO Capital Partners LLP	London	A	0
 VGP Developments UK Ltd	Bristol	A	0,4
 VGP SECURITY LTD	Aberdeen	A	0
@@ -3355,7 +3357,7 @@ Vicarage Nurseries Ltd	Evesham	A	0
 Vicarage Nursing Home	Shrewsbury	A	0
 VICARAGE RESIDENTIAL CARE HOME LTD	Kent	A	0
 VicAsset Advisors UK Limited	London	A	0
-Vice UK Limited	London	A	0,3,4
+VICE Studios Limited	London	A	0,3,4
 Vicente & Partners Ltd	London	A	0,4
 Viceroy Cars Limited	Epsom	A	0
 Viceroy Takeaway	Carlisle	A	0
@@ -3392,6 +3394,7 @@ Victoria Fish bar Limited	Cardiff	A	0
 Victoria Gardens Development Limited	London	A	0
 Victoria Gardens Surgery	Neath	A	0
 Victoria Guardianship Ltd	Nottingham	A	0
+VICTORIA HOUSE (WALLASEY) LTD T/A VICTORIA HOUSE RESIDENTIAL CARE HOME	Merseyside	A	0
 Victoria Kitchen	Luton	A	0
 Victoria Lodge Care Home Ltd	Worthing	A	0
 Victoria Medical Centre	Barnsley	A	0
@@ -3473,6 +3476,7 @@ VIDHYA LTD	Manchester	A	0
 Vidi Corp Ltd	London	A	0
 VIDIONICS SECURITY SYSTEMS LTD	High Wycombe	A	0
 Vidit Technologies (UK) Limited	Birmingham	A	0
+Vidrala UK & Ireland Ltd	Cheshire	A	0,4
 VIDYA GLOBAL LIMITED	London	A	0
 Vidya Global Ltd	London	A	0
 Vidya Holdings Limited	London	A	0
@@ -3544,6 +3548,7 @@ Viking Global Investors Europe LLP	London	A	0,4
 Viking Maritime Group	Dover	A	0
 Viking Office UK Ltd	Leicester	A	0
 Viking Optical Ltd	Halesworth	A	0
+Viking SupplyNet Ltd.	Epworth	A	0
 Vikram Foods Edinburgh Limited t/a Rishis Indian Aroma	Edinburgh	A	0
 Vikram Foods Glasgow Limited t/a Rishi's Indian Aroma	Glasgow	A	0,4
 Vikram Foods Glasgow Ltd	Dundee	A	0
@@ -3818,7 +3823,7 @@ Vishalkumar Patel Ltd T/A VS Wines	Rainham	A	0
 Vishay Ltd	Sunderland	A	0,4
 Vishay Newport Limited	Newport	A	0
 Vishnuvy Services Ltd	London	A	0
-Vishomil Limited	Oldham	B	0
+Vishomil Limited	Oldham	A	0
 Vishram Nautam Patel	Manchester	A	0
 Vishwa Hindu Kendra	Southall	A	1,10
 Vishwa Hindu Parishad (UK)	Bolton	A	10
@@ -3827,7 +3832,6 @@ Visiativ Solutions UK Limited	Histon	A	0
 Visiba UK Limited	London	A	4
 VISIBILITY ASSET MANAGEMENT LIMITED	Rugby	A	0
 Visible Alpha Limited	London	A	0,4
-Visible Analytics Limited	Witney	A	0
 Visible Health UK Ltd	London	A	0
 Visibly Tech Limited	Norwich	A	0
 VISICON LIMITED	Hereford	A	0
@@ -3838,7 +3842,7 @@ Vision Care at Home Ltd	Glassgow	A	0
 Vision Care Services (UK) Limited	Bradford	B	0
 Vision Consultancy Services Ltd	Cheam	A	0
 Vision Consulting Accountants Limited	Ilford	A	0
-VISION CORE SOLUTIONS LTD	London	A	0
+VISION CORE SOLUTIONS LTD	Slough	A	0
 Vision Dental Laboratory Limited	Kelso	A	0
 VISION DESIGN AND PRINT LTD	Birmingham	A	0
 Vision Design Ltd (Ready 4 Racing Vision Team)	Reading	A	11
@@ -3856,12 +3860,12 @@ VISION MARKETING AND DISPLAYS LTD	Glasgow	A	0
 VISION MODULAR SYSTEMS UK LIMITED	Bedford	A	0
 Vision Norfolk	Norwich	A	0
 Vision Old Field Equipment Limited	Morden	A	0
+Vision One Safety Solutions Ltd	Crewe	A	0
 VISION PACK LTD	Sheffield	A	0
 Vision Photography Uk Ltd	Oldham	A	0
 VISION PLUSREAL ESTATE & HOUSING LTD	Birmingham	A	0
 Vision Pro Software Limited	Nottingham	A	0
 VISION RIDGE PARTNERS UK LLP	London	A	0,4
-Vision Right Ltd	Monifieth	A	0
 Vision RT Ltd	London	A	0,4
 Vision SS Limited	Milton Keynes	A	0
 Vision Survey Ltd	Manchester	A	0
@@ -3948,6 +3952,7 @@ Visualise Info Limited	Watford	A	0
 Visualising Software Limited	Henfield	A	0
 Visualist Technologies Ltd	London	A	0
 Visualsoft Limited	Thornaby	A	0
+Visualwind	Sheffield	A	0
 VISUN TECHNOLOGIES LTD	London	A	0,4
 Viswa Lab UK Limited	Wynyard	A	0,4
 VIT - TECH LTD	Harrow	A	0
@@ -4025,6 +4030,7 @@ Vittoria and Partners LLP	London	A	0
 VIVA CITY TECHNOLOGIES LIMITED	London	A	0
 VIVA DIASPORA LIMITED TA CURRY CUT	Redditch	A	0
 Viva Enterprises Ltd	London	A	0
+VIVA HEALTH LABORATORIES LIMITED	Windsor	A	0
 VIVA IMPORT/EXPORT LIMITED	London	A	0
 Viva instruments UK LTD	Watford	A	0
 Viva La Visa Limited	Stowmarket	A	3
@@ -4039,6 +4045,7 @@ Vivah Fashion Ltd	Leicester	A	0
 Vivaldi Partners Ltd	Hitchin	A	0,4
 VIVAMAYR London Ltd.	London	A	0,4
 VIVANTI LTD	London	A	0
+Vivanti Tech Limited	London	A	0
 Vivat Music Foundation	Alpheton	A	3
 Vivaticket Ticketing Ltd	London	A	0
 Vivatinell Ltd	Wigan	A	0
@@ -4390,8 +4397,9 @@ VRAJ PHARM LTD T/A ACORN PHARMACY LTD	Coventry	A	0
 Vraj RCH Ltd T/A What Britain Buys	Bedford	A	0
 VRANKEN POMMERY UK LTD.	London	A	0
 VRD Consultancy Ltd	Rickmansworth	A	0
-VRD Networkers Limited	Rickmansworth	A	0
+VRD Networkers Limited	Amersham	A	0
 VRD Store Ltd	Newport	A	0
+VRDDHI RESTAURANTS Limited T/a The Souvlaki	Margate	A	0
 VREMIT LTD	London	A	0
 VRI Composites Uk Ltd	Bradford	A	0,4
 Vridh Snacks & Foods Private Limited	Southall	A	0
@@ -4563,7 +4571,6 @@ Weybridge Veterinary Centre	London	A	0
 Weymouth Visionplus Limited	Weymouth	A	0
 WH Investments T/A Victoria house care home	Warrington	A	0
 Whiskey Villa Ltd	Manchester	A	0
-WHITE CHILLI LTD TA INDIAN VILLA	Motherwell	A	0
 Whiteley Village Vet Centre Ltd	Fareham	A	0
 whitepill ltd t/a Victoria chemist	Middlesbrough	A	0
 Whitmore Vale Housing Association	Hindhead	A	0

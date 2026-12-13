@@ -6,6 +6,7 @@
 1986 The Kebab Kafe (just halal Kebabs)	Sheffield	A	0
 201 ASIAN KITCHEN	London	A	0
 2R1 Limited T/A German Doner Kebab	Ruislip	A	0
+3 K's Engineering Company Limited	Llanelli	A	0
 3 KAURS LIMITED	Coventry	A	0
 3 KILNS Pub	Leicester	A	0
 3M United Kingdom PLC	Bracknell	A	0,4
@@ -20,7 +21,7 @@ a and k home care services ltd	Daventry	A	0
 A CLASS KITCHEN & BEDROOM LTD	Hayes	A	0
 A I & Y ENTERPRISE LIMITED T/A Kamran Sweet Centre	Rochdale	A	0
 A K B Group Limited	Birmingham	A	0
-A K Green Ltd	Cheadle	A	0
+A K Green Ltd	Stockport	A	0
 A K GROCER & HALAL MEAT LIMITED	London	A	0
 A K Grocers & Halal Meat	Sheffield	A	0
 A K HARDWARE & PLUMBING LIMITED	Walsall	A	0
@@ -76,7 +77,6 @@ ABERDEEN GRILL & KEBAB HOUSE LTD T/A BELMONT KEBAB AND PIZZA	Aberdeen	A	0
 Abhishek Vijaya Kumar T/A Blantyre Family Dental Care	Glasgow	A	0
 ABI & KISHOR LTD	Wirral	A	0
 Abida Khan T/A Lee Street Post Office	Oldham	A	0
-ABIKE'S KITCHEN LIMITED	Nottingham	A	0
 Able Taxi Kettering LTD	Kettering	A	0
 ABO Energy United Kingdom Ltd	Falkirk	A	0
 ABP Kingswinford	Kingswinford	A	0
@@ -217,7 +217,6 @@ Authentic Kerala Cuisine limited	London	A	0
 AUTISM AT KINGWOOD	Didcot	A	0
 AVI KINDS LTD T/A ALLSORT NEWS FOOD AND WINE PREMIER	Greater London	A	0
 AVL United Kingdom Limited	Kidderminster	A	0
-AVMI Kinly Ltd	Sunbury on Thames	A	0,4
 Avondalecare (Kent) Ltd	Kent	A	0
 AVR K2U SANDHU'S LIMITED	Leighton Buzzard	A	0
 Avtar Sigh Kenth T/A Yeading Meat Store	Hayes	A	0
@@ -297,6 +296,7 @@ BINGI'S KITCHEN LTD	Belfast	A	0
 Birmingham Karma Ling	Birmingham	A	10
 BIRMINGHAM KOREAN CHURCH	Birmingham	A	1
 BISMILLAH KITCHEN LTD	Oldham	A	0
+BISTRO EXE LIMITED T/A ANTALYA BY KASAIE	Exeter	A	0
 Bitterne Care Homes Ltd T/A St Katherine Care Home	Southampton	A	0
 BKE ANGEL LTD T/A BURSA KEBAB EVI	London	A	0
 BKW Foodstores Ltd T/A KW foodstores	Bolton	A	0
@@ -313,7 +313,6 @@ Bodhisattva Kadampa Meditation Centre	Hove	A	1,9,10
 Boeing United Kingdom Limited	London	A	0,4,7
 Bolt Burdon Kemp LLP	London	A	0
 Bombay Kilburn Ltd	London	A	0
-BOMBAYWALLA LTD T/A BOMBAYWALLA INDIAN STREET KITCHEN	Glasgow	A	0
 Booth King Partnership Ltd	Ramsbottom	A	0
 Borough Kitchen Limited	London	A	0
 Bowmer & Kirkland Ltd	Belper	A	0
@@ -327,7 +326,7 @@ BRECHIN KEBAB HOUSE LTD	Brechin	A	0
 Brian Currie (Milton Keynes) Ltd	Milton Keynes	A	0
 Bright Kids Day Nursery Ltd	Leyton	A	0
 Brindisa Tapas Kitchens Limited	London	A	0
-Bristol Bawarchi Limited t/a King of Biryani	Bristol	A	0
+Bristol Bawarchi Limited t/a King of Biryani	Cardiff	A	0
 BRIT ASIAN KITCHEN LIMITED	Manchester	A	0
 Broadway Keystore Ltd	Edinburgh	A	0
 BS KITCHEN & BEDROOM LTD	Hayes	A	0
@@ -859,6 +858,7 @@ Hottinger Bruel & Kjaer UK Ltd	Rotherham	A	0,4
 Hounslow Lahori Kadahi Ltd	Middlesex	A	0
 House of A&N Ltd T/A Kandy Collection	Leicester	A	0
 House of Kaila's Ltd	Sutton	A	0
+House of Kelly Consulting Ltd	Lutterworth	A	0
 House of Spices Kitchen Ltd T/A House of Spice Bar and Grill	Oldbury	A	0
 Howard Kennedy Services Limited	London	A	0
 Howard Kitchen Ltd	Glasgow	A	0
@@ -910,7 +910,6 @@ Inventure Kensington Ltd T/A Dhaliwal Supermarket	Coventry	A	0
 Inverclyde Kitchen Limited	Greenock	A	0
 Investments Key Limited	London	A	0
 Irish and King Dental Practice	Exeter	A	0
-Ishaaq and Tahseen Ltd T/A German Doner Kebab	London	A	0
 Ishtiaq Mehmood TA King Currys	Brighouse	A	0
 ISRK LIMITED t/as MARIA'S FISH & KEBABS	London	A	0
 Italian Kitchen (Dorset) Ltd	Wareham	A	0
@@ -1160,7 +1159,6 @@ K.A.D. LIMITED	London	A	0
 K.A.S.H RETAILING LIMITED	Thornton Heath	A	0
 K.Bala Ltd	Stevenage	A	0
 K.G GLASGOW LTD T/A Kelvingrove Store Londis	Glasgow	A	0
-K.H. Potatoes Ltd	Walsall	A	0
 K.K. MINI MART LTD	Reading	A	0
 K.K.L MOTORS AND NG8 AUTO SERVICE LTD	Nottingham	A	0
 K.K.Rani Limited	London	A	0
@@ -1624,7 +1622,6 @@ Karachi Foods Ltd	London	A	0
 KARACHIST'S FOODS AND SERVICES LIMITED	Bolton	A	0
 KARAGEORGIOU LTD	Manchester	A	0
 Karahi Junction	Hayes, Greater London	A	0
-KARAHI KINGH LTD	Birmingham	A	0
 KARAHI KINS VILLAGE LTD	Birmingham	A	0
 Karahi One Limited T/A Karahi Express	Hounslow	A	0
 Karahi13 Ltd T/A The Karahi	Hounslow	A	0
@@ -1646,7 +1643,6 @@ Kardel Health Ltd	Harrow	A	0
 KARDESLER FOOD LTD	Wales	A	0
 Kardinal Healthcare Ltd	Worthing	A	0
 Kare for you Surrey Ltd	Epsom	A	0
-Kare Recruitment Limited	London	A	0
 KAREEM FORMBY LTD	Liverpool, Merseyside,	A	0
 Karelink Ltd	Wolverhampton	B	0
 KAREN ANNE JAMIESON LTD	Livingston	A	0
@@ -1836,7 +1832,7 @@ KATARTIZO LIMITED	Lincoln	A	0
 Katch Investment Management Limited	London	A	0
 Kate Gould Gardens Ltd	Radlett	A	0
 Kate Moross Limited	London	A	0,3
-Kate Moss Agency	London	A	3
+Kate Moss Agency ltd	London	A	3
 Kateg Limited	Newry	A	0
 KATEY'S HOUSE LIMITED	Kingston,	A	0
 Kathaka Advisers Limited	London	A	0
@@ -1915,7 +1911,6 @@ Kay's Kitchen (International) Ltd	Mitcham	A	0
 KAY-VIVA LTD	London	A	0
 KAY3 SERVICES NE LTD	Gateshead	A	0
 Kaya Advisory Ltd	London	A	0
-Kaya Builders Limited	Harrow	A	0
 Kaya Intelligence Limited	London	A	0
 KAYA TRADERS	London	A	0
 Kayak Software (UK) Limited	London	A	0,4
@@ -2014,7 +2009,6 @@ KCD London Limited	London	A	0
 KCDENT LTD	Halifax	A	0
 KCH EXPORTS (UK) LTD	Southall	A	0
 KCH Interventional Facilities Management LLP	London	A	0
-KChicken Ltd T/A Slim Chickens	Norwich	A	0
 KCI Medical Limited	Loughborough	A	0,4
 KCL CARE LIMITED	Nottingham	A	0
 KCL Partners Ltd T/A Kings Court Law	Northampton	A	0
@@ -2026,6 +2020,7 @@ KCS CLEANING SOLUTIONS LIMITED	Hampshire	A	0
 KCS Traders Limited	Derby	A	0
 KCSNOW Solutions Ltd (Trading Address)	Manchester	A	0
 KCuisine LLP	Colton	A	0
+KD ACCESSORIES LTD	London	A	0
 KD ACCESSORRIES LTD	Hull	A	0
 KD BROS. LIMITED	Leeds	A	0
 KD BUILDS LTD	Birmingham	A	0
@@ -2364,6 +2359,7 @@ Kent Invicta Chamber of Commerce, Industry & Enterprise Ltd	Ashford	A	0
 KENT KERALA GROCERIES LTD	Royal Tunbridge Wells	A	0
 KENT LEISURE AND HOSPITALITY LTD t/a The King Hotel Tenterden	Tenterden	A	0
 KENT MOBILE TYRES SERVICES LIMITED	Maidstone	A	0
+Kent Neuro Therapy Centre	Canterbury	A	0
 Kent Othodox Monastery	Canterbury	A	9
 Kent Pharma UK Limited	Ashford	A	0
 KENT QUALITY BUTCHER LTD	Gravesend	A	0
@@ -2371,7 +2367,7 @@ Kent Residential Services Limited	Ashford	A	0
 Kent Retail Ltd	Sidcup	A	0
 KENT SECURITY SERVICES LTD	Southend-On-Sea	A	0
 Kent Senior Care Ltd t/a Home Instead Folkestone,Hythe and Ashford	Folkestone	A	0
-KENT SRI LANKAN BUDDHIST CULTURAL CENTRE	Sevenoaks	A	1,9,10
+KENT SRI LANKAN BUDDHIST CULTURAL CENTRE	Sidcup	A	1,9,10
 KENT ST WINES UK LTD	Hayes	A	0
 Kent Trader Limited	Dartford	A	0
 Kent Ultrasound Studio Ltd T/A Window to the Womb Maidstone Ltd	Maidstone	A	0
@@ -2907,6 +2903,7 @@ Kilmorey Care Ltd	Newry	A	0
 Kiln Technologies Limited	London	A	0,4
 Kiln Theatre Ltd	London	A	0,3
 Kilnbridge Construction Services Ltd	London	A	0
+Kilnbridge Group Limited	London	A	0
 Kiloh Associates Limited	Dunfermline	A	0
 Kilostate	London	A	0
 kilsannagh Mushrooms Ltd	Dungannon	A	0
@@ -2957,6 +2954,7 @@ Kinas Solicitors Limited	London	A	0
 Kinase Ltd	London	A	0
 Kinaxia Transport and Warehousing	Macclesfield	A	0
 Kinaxis UK Limited	Bristol	A	0,4
+KINBADE LTD	Oldham	A	0
 Kincare health SOLUTIONS	Edinburgh	A	0
 kincorth dental practice	Aberdeen	A	0
 Kind Care UK	Redhill	A	0
@@ -2984,8 +2982,6 @@ Kindred (London) Limited	London	A	0,4
 Kindred Care Limited	Bridgwater	A	0
 Kindred Concepts Europe Limited	London	A	0
 Kindred Concepts Limited	London	A	0
-Kindred Hearts Ltd	Tonbridge	A	0
-Kindred Hearts Ltd t/a My Homecare West Kent	Tonbridge	A	0
 Kindred LCR CIC	Liverpool	A	0
 KINDRED UNITED OCEAN DEVELOPMENT CULTURE LTD	Hampshire	A	0
 Kindt Clinics Ltd	London	A	4
@@ -3035,7 +3031,6 @@ King Steet Surgery	Bedford	A	0
 King Street (Europe) LLP	London	A	0,4
 King Street Dental Surgery	Blackpool	A	0
 King Street Medical Centre	Chesire	A	0
-King William St Limited	London	A	4
 King's Arms Trust (Bedford)	Bedford	A	1,9,10
 King's Church Chessington	Chessington	A	1,10
 King's Church International	Windsor	A	0,1,9
@@ -3055,10 +3050,10 @@ KING'S REVIVAL CHURCH (INTL) MINISTRIES	Surrey	A	1,10
 King's School Bruton	Bruton	A	0,9
 King's School, Rochester	Rochester	A	0,9
 Kingdom Advance Network	Burton on Trent	A	9
-KINGDOM BROKERAGE RE (UK) LTD	London	A	0
 KINGDOM CARE CHILDREN HOME LTD	Woodford Green	A	0
 Kingdom Citizens International Church and Ministries	Manchester	A	1
 Kingdom College Limited	London	A	0
+KINGDOM DENTAL GLENROTHES LTD	Glenrothes	A	0
 Kingdom Education And Child Care Services Ltd for (Treasured Kids preschool and Afterschool Club)	London	A	0
 Kingdom Elite Group Ltd T/A Kingdom Elite Group	London	A	0
 Kingdom Empowerment Ministries International Fellowship	Manchester	A	1,9,10
@@ -3066,7 +3061,6 @@ Kingdom Energy Limited	Crewe	A	0
 KINGDOM FAITH MINISTRIES INTERNATIONAL	Milton Keynes	A	1,10
 KINGDOM FELLOWSHIP	Bolton	A	9
 Kingdom Health Limited	Manchester	A	0
-Kingdom Health Limited	Shrewsbury	A	0
 Kingdom Healthcare Ltd	Downpatrick	A	0
 Kingdom Heritage Christian Fellowship	Croydon	A	1,9,10
 Kingdom Hotel Investments (UK) Ltd	London	A	0,4
@@ -3222,6 +3216,7 @@ KINGSWAY PARTNERS LIMITED	Ilford	A	0
 Kingsway Stores	Hertfordshire	A	0
 Kingsway Stores	West Wickham	A	0
 KINGSWAY SUPER STORE (LUTON) LIMITED	Luton	A	0
+Kingsway Surgery	Leicester	A	0
 KINGSWAY TRADERS LIMITED	Manchester	A	0
 Kingsway Tyres Ltd	Burnley	A	0
 KINGSWAY WINDOWS LTD	Manchester	A	0
@@ -3247,6 +3242,7 @@ KINITA LIMITED	Chislehurst	A	0
 KINJ LTD	Hayes	A	0
 Kinloch Lodge Ltd	Sleat	A	0
 Kinlochewe Hotel	By Achnasheen	A	0
+Kinly UK Ltd	Sunbury on Thames	A	0,4
 Kinmel Lodge Ltd	Bromsgrove	A	0
 Kinnair Associates Limited	Newcastle Upon Tyne	A	0
 Kinneir Dufort Design Limited	Bristol	A	0
@@ -3314,7 +3310,6 @@ Kirkby dental practice	Kikrby in ashfield, Nottingham	A	0
 KIRKBY HEALTH CENTRE	Kirkby In Ashfield	A	0
 Kirkcaldy Central Mosque	Kirkcaldy	A	1,10
 Kirkcaldy House Spice Limited t/a Amritsar Tandoori Restaurant	Kirkcaldy	A	0
-Kirkcaldy House Spice ltd	Kirkcaldy	A	0
 Kirkcaldy Islamic Centre	Kirkcaldy	A	1
 Kirkcaldy Specsavers Limited	Kirkcaldy	A	0
 Kirkdale Studios Ltd	London	A	0
@@ -3376,7 +3371,6 @@ KIT-AR Limited	London	A	0
 Kita Earth Limited	London	A	0
 Kita Fast Food Ltd T/A Morley's Holloway Road	London	A	0
 Kitagawa Europe Limited	Salisbury	A	0,4
-KITALL LTD	London	A	0
 Kitch & Honey Limited	London	A	0
 KITCHEN & COMPANY LONDON LIMITED	London	A	0
 Kitchen & Tap Co Ltd	Bowdon	A	0
@@ -3396,7 +3390,6 @@ Kitchens International Retail Ltd	Edinburgh	A	0
 KITCHENS OF KERALA LTD	Newcastle Upon Tyne	A	0
 Kitchenware Ltd	Luton	A	0
 Kitchies Ltd	Newcastle Upon Tyne	A	0
-KITE COURIER LIMITED	West Bromwich	A	0
 Kite Insights Limited	London	A	0
 Kite Lake Capital Management (UK) LLP	London	A	0
 Kitec Healthcare Services Limited	Bedford	A	0
@@ -3522,6 +3515,7 @@ KLH UK LIMITED	London	A	0
 Klick Health UK Private Limited	London	A	0,4
 Klient Software Solutions Limited	Crook	A	0
 Klik2learn Limited	Glasgow	A	0
+Kliklok International Limited	Bristol	A	0
 Klimato ltd	London	A	0
 Kline Consulting Europe Ltd	London	A	0
 KLINE HILL PARTNERS (UK) LIMITED	London	A	4
@@ -3533,6 +3527,7 @@ KLM Royal Dutch Airlines	Bedfont	A	0
 KLM UK Engineering Limited	Norwich	A	0,4,7
 KLN BARBECUE AND LOCAL LIMITED	Leicester	A	0
 KLN Freight (UK) Limited	Manchester	A	0,4
+KLO Scouting Ltd	London	A	0
 Kloay's Care Ltd	Pontefract	A	0
 KLOCKNER PENTAPLAST LIMITED	Newport	A	0,4
 Klohn Crippen Berger (UK) Limited	Heworth Green	A	0,4
@@ -3851,6 +3846,7 @@ KOLA DESIGN LTD	Upminster	A	0
 KOLAK SERVICES LTD	Barking	A	0
 KOLAK SNACK FOODS LTD	London	A	0,4
 KOLAMBA CARNABY LTD T/A KOLAMBA LTD	London	A	0
+Kolay IK Limited	London	A	0
 KOLEEY FRIED CHICKEN LTD T/A KOLEEY	Wallington	A	0
 KOLI PERI PERI LTD	Ashford	A	0
 Kolina Limited	Harrogate	A	0
@@ -3899,7 +3895,6 @@ KONDAS TRADE LTD	Urmston	A	0
 KONE Plc	Woking	A	0,4
 Konecranes Demag UK Ltd	Ashby De La Zouch	A	0,4
 Konecta UK Limited	Ringwood	A	0
-Konero Group Limited	Leeds	A	0
 KONESH & CO LTD	Gloucester	A	0
 KONEXUS RESOURCES GROUP LIMITED	London	A	0
 Konfloor Ltd	Armagh	A	0,4
@@ -4002,6 +3997,7 @@ Korus Health Ltd	Truro	A	0
 KORUTEK ENGINEERING LTD	Norwich	A	0
 Korutek Engineering Ltd	Norwich,	A	0
 Koryu Limited	Colchester	A	0
+Korza UK Limited	3rd Floor 1 Ashley Road	A	0
 KOSANJO CARE LIMITED	London	A	0
 KOSE CORPORATION UK BRANCH	London	A	0,4
 KOSHARI STREET LIMITED	London	A	0
@@ -4069,7 +4065,6 @@ KPFA LIMITED	Luton	A	0
 KPG Global Education Ltd	Coventry	A	0
 KPH DE-CONSTRUCTION SERVICES LTD	Caterham	A	0
 KPH Global Limited	Birmingham	A	0
-KPH Paradise Ltd T/A One Stop	Birmingham	A	0
 KPH Supermarkets Ltd	Birmingham	A	0
 KPH UNIVERSE LTD	Coventry	A	0
 KPI OCEANCONNECT UK LTD	London	A	0
@@ -4285,7 +4280,6 @@ KS E-COMMERCE LTD	Milton Keynes	A	0
 KS EDUCATION ASSOCIATES LIMITED	London	A	0
 KS Emporium Limited	Uxbridge	A	0
 KS Engineering Services Private Ltd	London	A	0
-KS Fast Foods Ltd	Aberdeen	A	0
 KS Logico Ltd	Telford	A	0
 KS MOTORS LONDON LTD	Brentwood	A	0
 KS RETAIL CONNECT LTD	Bedford	A	0
@@ -4311,7 +4305,6 @@ KSFIA LTD	Carlisle	A	0
 KSG Britain Ltd	Hounslow	A	0
 KSH Farmers Ltd	Kelso	A	0
 KSHA TRADING LTD T/A SEAMILLS LONDIS POST OFFICE	Bristol	A	0
-KSI FOOD LTD	London	A	0
 KSIMC OF LEEDS	Leeds	A	1,9,10
 KSIMC of London	Stanmore	A	1,10
 KSIT Solutions Ltd	50 Salisbury Road	A	0
@@ -4526,6 +4519,7 @@ KVG SERVICES LIMITED T/A BUCANEER SERVICE STATION -JET	Cleethorpes	A	0
 KVH Shuttering	Omagh	A	0
 Kvika Securities Ltd	London	A	0,4
 KVJ FOOD AND WINE LTD T/A BEST ONE	Bedford	A	0
+KVP Medicare Limited T/A Birch Pharmacy	Letchworth Garden City	A	0
 KVR Enterprises Limited	Broadclyst	A	0
 KVS Property Management Limited	Morden	A	0
 KVS Softwares Limited	Hove	A	0
@@ -4666,6 +4660,7 @@ Locum Seek Ltd T/A Kings Pharmacy	London	A	0
 LOCUS MILKSHAKE CORNER LTD T/A KASPAS DESSERTS ILFORD	Ilford	A	0
 London Kensington Hotel Limited T/A 100 Queen's Gate Hotel London, Curio Collection by Hilton	London	A	0
 London Key Real Estate Limited T/A ISTHomes	London	A	0
+London Kitchens Design LTD	London	A	0
 LONDON KNIGHTSBRIDGE COSMETIC CLINIC LIMITED	Barnsley,	A	0
 London Network Church (Previously Known as East Acton Baptist Church)	London	A	10
 London Plus Services Ltd Trading as Brixton Kebab	London	A	0
@@ -4973,14 +4968,13 @@ NARUTER LIMITED T/A Korean Restaurant London Naru	London	A	0
 National Bank of Kuwait International PLC	London	A	0,4
 National Union of Students (United Kingdom)	Stockport	A	0
 NATURAL KITCHEN BY DEVI LIMITED	Leicester	A	0
-NAWABS KITCHEN LONDON LTD	Romford	A	0
+NAWABS KITCHEN LONDON LTD	Ilford	A	0
 NEFERTITI PIZZA & KEBAB HOUSE LTD	Stoke-On-Trent	A	0
 NEILSTON KEBABS LTD	Neilston, Glasgow	A	0
 Nelson carpets & kitchens Ltd	Nelson	A	0
 Neo Knitting & Trims Co Ltd T/A The Neo Knitting & Trims Co Ltd	Oadby, Leicester	A	0
 NEPALESE KITCHEN (LONDON) LIMITED	West Ealing,London	A	0
 Nepalese Kitchen Limited	Edinburgh	A	0
-Nepalese Kitchen Southend Limited	Southend-on-Sea	A	0
 Nepalese Kitchen Southend Limited T/A Yak and Yeti	Leigh on Sea	A	0
 Nepali Kitchen Ltd	Esher	A	0
 Net Ministries United Kingdom Limited	Derry	A	9
@@ -4991,7 +4985,7 @@ New Kadampa Tradition - International Kadampa Buddhist Union	Ulverston	A	1,10
 NEW KAKORI LTD	London	A	0
 New Karens Unicorn	Edinburgh	A	0
 NEW KASHMIR HALAL MEAT	Birmingham	A	0
-NEW KENYA HALAL BUTCHERS LIMITED	Leytonstone	A	0
+NEW KENYA HALAL BUTCHERS LIMITED	Romford	A	0
 NEW KERALAM LTD	Southend-On-Sea	A	0
 NEW KEY MECHANICAL LTD	London	A	0
 NEW LEUNG KEE LTD	Darlington	A	0
@@ -5152,6 +5146,7 @@ Pretty Knitwear Ltd	Oldham	A	0
 Prime Education and Training Ltd t/a Kings Education	Hove	A	0
 Prity & Sristy Food Ltd. T/A Piri-Siri Mexican Kitchen	Moreton	A	0
 PROBASHI KOLLAN FOUNDATION PKF	London	A	9
+Protea Care Homes (Kent) Ltd	Watford	A	0
 PUBHOUSE & KITCHEN LIMITED	Horsham	A	0
 PUMA UNITED KINGDOM LIMITED	Castleford	A	0,4
 Punjab Jewellers Kapurthala Wale Ltd	Leicester	A	0
@@ -5489,7 +5484,6 @@ Survey Supplies Ltd. t/a KOREC	Liverpool	A	0
 Susanne Kaufmann Limited	London	A	0
 SUSHI KATANA LIMITED	London,	A	0
 Suum Vietnamese Kitchen Ltd	Marlow	A	0
-SVA MADRAS KITCHEN GB LIMITED	London	A	0
 SVR Fast Food Ltd T/A Kaspa's Desserts	Lancaster	A	0
 SVW Group Ltd t/a Kiyoto Sushi	Borehamwood	A	0
 Swami Krupa Enterprise Ltd T/A Westend Mini Mart - Holborn Mini Mart	London	A	0
@@ -5512,7 +5506,7 @@ T/A. Seven King MSPO	Ilford	A	0
 TA &SJ Kempthorne	Delabole	A	0
 TAANVI LIMITED T/AS KING EDWARD FOOD AND WINE	Deal	A	0
 Taj Bar & Kitchen Ltd	Prestwick	A	0
-TAJ KITCHENS & BEDROOMS	Southall	A	0
+TAJ KITCHENS & BEDROOMS	High Wycombe	A	0
 Taj Trade Limited T/A Kohinoor Restaurant and Takeaway	Northamptonshire	A	0
 Talay Thai Kitchen	St Ives	A	0
 TALBOT FU LUN KWOK UHKpuragent	London	A	0
@@ -5535,7 +5529,7 @@ TEAM ITZ 2 LTD T/A Fireaway Pizza Kettering	Kettering	A	0
 Team Solent Kestrels	Southampton	A	11
 TEC House LTD t/a Khalifeh Exchange	London	A	0
 TECH DIGITAL FUNNEL LIMITED trading as Kebab King	Bristol	A	0
-Tecozam United Kingdom Limited	Cardiff	A	0,4
+Tecozam United Kingdom Limited	Edinburgh	A	0,4
 Tee Kay Enterprises Limited	Watford	A	0
 Tel Kitchens Limited	Hayes	A	0
 Teltonika United Kingdom Ltd	Manchester	A	0
@@ -5656,6 +5650,7 @@ THE MOVEABLE FEAST LTD T/A Kastner & Ovens	London	A	0
 THE NEW KWIKIMART	Portsmouth	A	0
 The Norwegian Kindergarten in London	London	A	0
 THE OLD HALL HOTEL( COVENTRY) KALIA EMPIRE LTD	Coventry	A	0
+The Park Tower Knightsbridge	London	A	0
 The Parochial Church Council of the Ecclesiastical Parish of Christ Church, Kensington	London	A	1,10
 THE PAROCHIAL CHURCH COUNCIL OF THE ECCLESIASTICAL PARISH OF ST EDMUND THE KING, ST MARY WOOLNOTH AND ST CLEMENT EASTCHEAP	London	A	0,9,10
 The Parochial Church Council of the Ecclesiastical Parish of St John the Divine with St James the Apostle Kennington	London	A	9
@@ -5779,6 +5774,7 @@ VC KITCHENS INSTALLATIONS LTD	Royton	A	0
 VEERAKATHY KANDIAH THAYAKARAN	Hertfordshire	A	0
 Vellando Ltd T/A KENSINGTON Finest Properties International	London	A	0
 Verafrank AJI LTD T/A Bluebird Care Newmarket, Fenland, Kings Lynn & West Norfolk	Ely	A	0
+Verner Trading Ltd c/o Kingdom of Sweets	Bury	A	0
 Versatil Limited T/A Kings Dry Cleaners	Croydon	A	0
 ViaCon (United Kingdom) Limited	St. Helens	A	4
 VIBEESHANAN KANESHALINGAM T/AS THOROUGOODS CONVENIENCE STORE	Sheffield	A	0
@@ -5838,7 +5834,7 @@ Wonder Kids Nursery	West Drayton	A	0
 Woodland Kitchen and Bedroom Limited	Hounslow	A	0
 Woodley Hotels (Dorset) Ltd T/A Kelstone Court Nursing Home	Morden	A	0
 Working Kitchens Limited	London	A	0
-WPS United Kingdom Ltd	Swindon	A	0
+WPS United Kingdom Ltd	Cirencester	A	0
 WR York Limited/TA York Estates Knightsbridge	London	A	0
 Wren Kitchens Limited	Barton-Upon-Humber	A	0,4
 WU KONG LTD	Oxfordshire	A	0

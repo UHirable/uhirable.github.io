@@ -121,7 +121,6 @@ A&B Traders (NW) Ltd	Bolton	A	0
 A&C Global Traders Ltd	London	A	0
 A&F TRANSPORT NW LTD	Bolton	A	0
 A&F Tutors	Croydon	A	0
-A&J Big Tops Ltd	Peterborough	A	0
 A&J TRANSIT LTD	Derby	A	0
 A&K TRADERS (MCR) LTD	Manchester	A	0
 A&KI Traders Ltd	Manchester	A	0
@@ -144,7 +143,6 @@ A1 Care Services Ty Ceirios Nursing Home	Pontypool	A	0
 A1 Crown Takeaway Ltd	Spennymoor	A	0
 A1 Executive Travel Group LTD T/A A1 Executive Cars	Watford	A	0
 A1 STEPHENS TAXIS LTD	Tidworth	A	0
-A1 Sushi Limited trading as Miso Hungry	Slough	A	0
 A1 Taxi Service	Barnstaple	A	0
 A1 Taxis Sheffield Ltd	Sheffield	A	0
 A1 Telecommunication Services Ltd	Reading	A	0
@@ -211,6 +209,7 @@ ABACUS TAX ADVISORS LTD	Leeds	A	0
 Abbey (UK) Travel Limited (Trading as Abbey Ireland & UK	Edinburgh	A	0
 Abbey Multi Academy Trust	Leeds	A	0
 Abbey Tyres And Mechanic Limited	London	A	0
+Abbeywood (Tottington) Limited	Bury	A	0
 ABBOTSFORD RESIDENTIAL CARE HOME LIMITED T/ AS Abbotsford Residential Care Home	Pinner	A	0
 ABC TAXIS 247 LIMITED	Aylesbury	A	0
 ABC Travel	Reading	A	0
@@ -462,12 +461,11 @@ Ak Earls Takeaway Ltd T/A CheatMeals	London	A	0
 AK FOOD & DRINKS LTD. T/As SPAR	Swansea	A	0
 AK Traders 2019 LTD	Manchester	A	0
 AK& M Traders Ltd	Clydebank	A	0
-Akaal Transport Ltd	Leicester, Leicestershire	B	0
+Akaal Transport Ltd	Leicester, Leicestershire	A	0
 Akamai Technologies Limited	London	A	0,4
 Akari Trading Limited	London	A	0
 Akash Tandoori Blackpool Limited	Blackpool	A	0
 AKASH TANDOORI RESTAURANT	Birmingham	A	0
-AKDENIZ RESTAURANT TRADING LIMITED	London	A	0
 AKE TRADE CONSULTANCY LTD	London	A	0
 AKG TRADING (UK) LIMITED T/A CIMSTONE	Northampton	A	0
 Akhil Tech Limited	Tunbridge Wells	A	0
@@ -673,7 +671,7 @@ AMK COOPERATE LIMITED(Trading as Tamil Squre Reastaurant &Bar)	Sutton,	A	0
 AMM Spice Ltd T/A Chutney Tandoori	Essex	A	0
 AMMA CURRY LTD T/As Swadisht Indo-Chinese	Edgware	A	0
 Amman Traders Ltd	Selby	A	0
-AMN Business Solutions Limited T/a TaxAssist Accountants	Hounslow	A	0
+AMN Business Solutions Limited T/a TaxAssist Accountants	Uxbridge	A	0
 Amorim Top Series Scotland Limited	Dundee	A	4
 Amos Trust	London	A	0
 Amphenol Thermometrics (UK) Limited	Taunton	A	0
@@ -976,7 +974,6 @@ ATSC TYRES & SERVICE CENTRE LTD	Ardwick	A	0
 ATTAR TECHNOLOGIES LIMITED	Hayes	A	0
 Attest Technologies Limited	London	A	0
 Attraction Tickets Direct T/A Attraction Tickets Ltd	London	A	0
-Attraction Tickets Ltd	London	A	0
 Audi Motorsport Technology Centre UK Limited	Bicester	A	0
 Audtax Accountants & Tax Consultants Limited	London	A	0
 AUGER TORQUE EUROPE LIMITED	Cheltenham	A	0
@@ -1239,7 +1236,6 @@ BeMo Tunnelling UK Ltd	London	A	0,4
 Ben Nevis Bar Trading Company Ltd	Fort William	A	0
 Benchers Ltd T/A Rose Tandoori	Hanworth	A	0
 Benchmark International CSS Transactions Limited	Manchester	A	0
-Benedetto Accounts & Tax LTD.	Southend on Sea	A	0
 BENEVOLENCE TECHNOLOGIES PRIVATE LIMITED	London	A	0
 BENFORD TECHNOLOGIES LIMITED	London	A	0
 Bengal 91 Ltd T/A Bayleaf Indian Takeaway	Newport	A	0
@@ -1312,6 +1308,7 @@ BHM TRADER LTD	Manchester	A	0
 BHS-JADE LIMITED T/A Day Today	Coatbridge	A	0
 BHULLAR TRANSPORT (UK) LTD	Smethwick	A	0
 BICYCLE TOWN LIMITED t/a BUBBLEOLOGY	Kingston Upon Thames	A	0
+Biddick Breaking and Pre Training Ltd	Yeovil	A	0
 BIEA TRADING LTD	Brierfield	A	0
 Big Bus Tours Limited	London	A	0
 Big Creative Training Ltd	London	A	0
@@ -1328,12 +1325,10 @@ Bigland Grocers and Meat Ltd T/A Surma Town	London	A	0
 Bigminds Technology Solutions Limited	Bromley	A	0
 BigSmall TV	London	A	0
 Bijaya Ltd t/a Munal Tandoori	London	A	0
-BILASH RESTAURANT & TAKEAWAY LIMITED	Lichfield	A	0
 BILBERRY TECHNOLOGIES LTD T/A ADCLEAR	London	A	0
 Bilfinger Piping Technologies UK Ltd	Bristol	A	0,4,7
 Bilingual Primary School Trust Limited	Hove	A	0
 Billu Traders Ltd	Essex	A	0
-BILSTON BALTI (WM) LTD (Trading as Bilston Balti)	Wolverhampton	A	0
 Bilwani Trading Company Limited	Stone	A	0
 Bilz Tool Ltd.	Coventry	A	0,4
 BIM Technologies (Europe) Limited	Newcastle upon Tyne	A	0
@@ -1425,7 +1420,7 @@ Blue Tiger Coffee Ltd	London	A	0
 Blue Tomato Accounting Ltd	East Malling	A	0
 Blue Tool Box Limited	Bradford	A	0
 BLUE TYRES LIMITED	Reading	A	0
-Blue Yonder Technology Solutions (UK) Limited	Bracknell	A	0,4
+Blue Yonder Technology Solutions (UK) Limited	London	A	0,4
 Blue Yonder Technology Solutions UK Limited	Bracknell	A	0,4
 Blueberry Transitional Care Limited	Birmingham	A	0
 BLUEBERRY TRAVELS LTD	Uxbridge	A	0
@@ -1682,6 +1677,7 @@ BURNTWOOD TRUST	London	A	0
 BURRAQ TRADERS LTD	Bury	A	0
 Burton Latimer Town Cricket Club	Burton Latimer	A	11
 Burton on Trent Visionplus Ltd t/a Specsavers	Burton on Trent	A	0
+Business Savings Team Ltd t/a RVA Surveyors	Denton	A	0
 Business Talent Group Europe Ltd	London	A	0,4
 Business Together Limited	Watford	A	0
 Business tools and solutions limited	Nottingham	A	0
@@ -1720,7 +1716,6 @@ CAERNARFON TANDOORI T/A Caernarfon Tandoori	Caernarfon	A	0
 Caesars Trading and Technology Services Limited	Leeds	A	0,4
 CAFE DANIEL LTD (Trading as Abu Daniel Shisha Cafe)	Leicester	A	0
 CAFE DE TRIV LTD	Leicester	A	0
-CAFE SWEET LTD T/D as CAFE SWEET	London	A	0
 CAFE TAJ WIGTON DELI LIMITED	Maryport	A	0
 CAFFRELLO LTD Trading as Caffrello Vietnam House	Newark	A	0
 Cairn technology Ltd	Sheffield	A	0
@@ -1754,7 +1749,6 @@ Camden Town Specsavers Limited	London	A	0
 Camel Thorn Films Limited	Bristol	A	0
 Camellia Trading Ltd	Reading	A	0
 Cameron Flow Control Technology (UK) Limited	Crawley	A	0,4
-Camertown Timber Merchants Limited	Hillingdon	A	0
 Camlin Technologies Limited	Lisburn	A	0
 Campana Ltd T/A Taco Bell	Bideford	A	0
 Campbell Charles Associates (2000) Limited, Trading as Atlantic Research Group	Leatherhead	A	0
@@ -1783,7 +1777,6 @@ Capital Talks LLP	Loughton	A	0
 Capital Tax Accountants	Borehamwood	A	0
 Capital Tech Limited	Fleet	A	0
 Capital Theatres	Edinburgh	A	3
-CAPITAL TRAINING AND DEVELOPMENT NETWORK	London	A	9
 CAPITOL TAXIS LIMITED	Newport	A	0
 CAPRICE CLOUD TECHNOLOGIES LTD	London	A	0
 CAPTAIN TRANSPORT LTD	Dagenham	A	0
@@ -1801,7 +1794,6 @@ Care And Trust Limited	Nottingham	A	0
 CARE EMBASSY CONSULTANCY AND TRAINING LTD	Hatfield	A	0
 Care First (UK) Limited T/As Offmore Residential Home	Worcestershire	A	0
 Care Precious Limited t/as Caremark {East Riding }	East Riding of Yorkshire	A	0
-Care Provision Healthcare Limited t/as Philia Lodge Rest Home	Peterborough	A	0
 care solutions st helens limited T-A	St.Helens	A	0
 CARE TIME UK LTD	Oxford	A	0
 Care Times services Ltd	Birmingham	A	0
@@ -1809,7 +1801,6 @@ Care To You Healthcare Limited	Eastbourne	A	0
 Care Together Limited	New Milton	A	0
 Care Total Ltd	Manchester	A	0
 Care Trusters Limited	London	A	0
-Care+ Medicines Limited T/ A Wilmslow Road Pharmacy - Chemists & Health Clinic	Manchester	A	0
 CARE-AWAY LIMITED trading as CARE SUPPORT	London	A	0
 CARE2 TRAINING LIMITED	London	A	0
 CARE4U TWENTYFOUR LTD	London	A	0
@@ -1819,6 +1810,7 @@ Career Tutors Limited	London	A	0
 Careplex Limited (t/a Tudor Rose Rest Home)	Birmingham	A	0
 Carers to You Ltd	Wolverhampton	A	0
 Carers Trust Heart of England	Coventry	A	0
+CARGONEST TRANSPORT LTD	Sunderland	A	0
 Cargostore Worldwide Trading Ltd	London	A	0
 CARING ARMS TOGETHER LTD	Ilford	A	0
 Caring Holding Topco LTD	Manchester	A	0
@@ -1951,6 +1943,7 @@ CHANDU TAILOR & SON LIMITED	London	A	0
 Changepond Technologies Private Limited	Harrow	A	0,4
 Changing Lives Learning Trust	Egremont	A	0
 CHANNEL 4 TELEVISION CORPORATION	London	A	0
+Chantry Tax & Advisory Ltd	London	A	0
 Chapman Taylor LLP	London	A	0
 Chapter 5 Thai Restaurant	Camberley	A	0
 Chapter Eight Traffic Solutions Ltd.	Swindon	A	0
@@ -1976,7 +1969,6 @@ CHE SERVICES LIMITED trading as Zeytin Mediterranean Restaurant	Warrington	A	0
 Cheam School Educational Trust	Thatcham	A	0,9
 CHEAP TICKETING LIMITED	London	A	0
 CHECKPOINT GG LTD/ trading as GEEIQ	London	A	0
-Cheek by Jowl Theatre Company Limited	London	A	3
 CHEEKY TEEKY LTD	Glasgow	A	0
 Chelmsford Srinivasa Perumal Temple	Chelmsford	A	1,10
 Chelsea & Westminster NHS Foundation Trust	London	A	0
@@ -1986,6 +1978,7 @@ Cheq Technologies (UK) Limited	London	A	0
 Cherry Equity Three Ltd T/A Gusto Italian	London	A	0
 Cherry Lane Therapeutic Homes	Eastbourne	A	0
 Cherry Private Ltd T/a New Trawlers Catch	Sheffield	A	0
+Cherry Tree Cricket Club	Blackburn	A	11
 Cherry Tree Lodge Private Residential Care Home	Rossendale	A	0
 Cherry Tree Vets	Harleston	A	0
 Cherry Two Ltd T/A Bistrot Pierre	London	A	0
@@ -2130,6 +2123,7 @@ ClearSpace Today Ltd	London	A	0,4
 Click N Fly Travel Ltd	,Reading	A	0
 Click N Fly Travel Ltd	Reading	A	0
 Click To Go Limited T/A Ledsa Mart	Notttingham	A	0
+Clicks Technology Ltd	London	A	0
 Clientserver Technology Solutions Ltd	Rugby	A	0
 Clientsinfocus LTD trading as Home Instead Aylesbury Vale	Aylesbury	A	0
 Clifton Trade Bathrooms	Bolton	A	0
@@ -2322,7 +2316,6 @@ COUNTY TOWN ESTATES LIMITED	Deeside	A	0
 County Turf Limited	Scunthorpe	A	0
 Court Thorn Surgery	Carlisle	A	0
 Cov Tech Ltd	Coventry	A	0
-Covenant Players (UK) Trust	Cwmbran	A	1,10
 Covent Garden Dragon Hall Trust	London	A	9
 Coventry and Warwickshire Partnership Trust	Coventry	A	0
 Coventry Taxis and Coaches	Coventry	A	0
@@ -2504,6 +2497,7 @@ DATA TRANS TECHNOLOGIES LIMITED	Hounslow	A	0
 Data Trek Technologies Ltd	London	A	0
 DATA TRIALS SOLUTIONS LTD	Milton Keynes	A	0
 DataArt Technologies UK Ltd	London	A	0
+Datalink Technology Limited	Wirral	A	0
 Datamato Technologies Limited	Greater London	A	0,4
 Datashrubs Technologies Ltd	Ilford	A	0
 DATAZONE TECHNOLOGIES LIMITED	London	A	0
@@ -2548,6 +2542,7 @@ DECOR TRADER LIMITED	Uxbridge	A	0
 Decypher Technologies UK Limited	Cardiff	A	0
 Deejees Ltd t/a Tiara Organic Hair and Beauty	London	A	0
 DEEN TRUST INTERNATIONAL LIMITED	Nottingham	A	0,9
+Deep Green Technologies LTD	North Shields	A	0
 Deepdale Trees Limited	Sandy	A	0
 Deepdale Tyres & Auto Centre Limited	Preston	A	0
 Deepmay Technologies Limited	Birmingham	A	0
@@ -2704,7 +2699,7 @@ DM Dehgani Ltd Trading as SMiles by the River	Cheshire	A	0
 DMAC TRUCK AND TRAILER REPAIR LTD	Kilrea	A	0
 DNB Trading Ltd	Scotland	A	0
 DNL TRANSPORT LTD	Banbury	A	0
-Docky Tech Limited	Coventry	A	0
+Docky Tech Limited	Warwick	A	0
 DOCME TECHNOLOGIES LTD	Cambridge	A	0
 Doctor Clare Orrom Swan, Doctor Thanh Mai Nguyen, T/A Fitzrovia Medical Centre	London	A	0
 Doddington Care Limited (trading as Just Be Care)	Cleobury Mortimer	A	0
@@ -2742,6 +2737,7 @@ Downforce Technologies Limited	London	A	0
 DP Trading (UK) Limited	Bedmond	A	0
 DPA TRADING (UK) LIMITED	Greater Manchester	A	0
 DPPS TRADING LIMITED	Harrow	A	0
+Dr Aisha Ahmed trading as Sale Dental Care (trading as Sale Dental Spa)	Sale	A	0
 DR Alia Faki trading as AF Dental Hackney	London	A	0
 Dr B Sanghera t/a Green Tree Dental	Peterborough	A	0
 Dr Holloway & Partners T/as Macklin Street Surgery	Derby	A	0
@@ -2797,6 +2793,7 @@ Dundee Rep and Scottish Dance Theatre Limited	Dundee	A	0,3
 Dunlop Aircraft Tyres Limited	Birmingham	A	0,4
 Dunraven Educational Trust	London	A	0
 DURACHEM LTD TRADING AS JACKMANS PHARMACY	Herts	A	0
+Durban Super Transport Limited	Whotton	A	0
 Durga Traders Limited t/a Lordship News Food and Wine	London	A	0
 Durham Tech Ltd	Durham	A	0
 DURJA RETAIL LIMITED T/A Day Today	Tranent	A	0
@@ -2832,6 +2829,7 @@ E1 TYRES LIMITED	London	A	0
 E12 TYRES & SERVICES LTD	London	A	0
 E4 Law Limited (trading as Lextox)	Cardiff	A	0
 EA Technology Limited	Chester	A	0
+EAA RETAIL SERVICES LTD T/AS GREGGS	Plymouth	A	0
 Eagle Taxi Ltd	Oxford	A	0
 EAGLE TRADE UK LTD	London	A	0
 EAGLE TREE CARE LIMITED	Godstone	A	0
@@ -2953,7 +2951,6 @@ Eigen Technologies Ltd	London	A	0
 Eiger Trading Advisors Limited	Leatherhead	A	0
 Eikon Peters Technology Consulting Ltd	Preston	A	0
 Einride Technologies UK Limited	Hindhead	A	0,4
-EIZAH TRADING LTD	Dumbarton	A	0
 EJ Peak Technology Solutions Limited	Daresbury	A	0
 EKAM DHANJAL LIMITED T/A TOWN FISH AND CHIPS	Burgess Hill	A	0
 EKAM TRANSPORT LTD	Housnlow	A	0
@@ -3027,6 +3024,7 @@ Empower Learning Academy Trust	Upminster	A	0
 Empower Translate (Global) Limited	Chepstow	A	0
 Empowering Technologies Ltd	Lowestoft	A	0
 EMPOWERING THERAPY LTD	London	A	0
+Empress Quilts & Textiles Ltd	Rochdale	A	0
 Empyrean Therapeutics Ltd	Cambridge	A	0
 EMSC (UK) Limited (Trading as Powerstar)	Sheffield	A	0
 Enable Today LTD	West Moors	A	0
@@ -3315,7 +3313,6 @@ Fire Suppression Technology Ltd	Woking	A	0
 FireAngel Safety Technology Limited	Coventry	A	0
 Firebrand Training Ltd	London	A	0
 FIREWOOD INVESTMENT (UK) LTD t/a TOKIA SQUARE	London	A	0
-Firmer Terrain Ltd.	Milton Keynes	A	0
 FIRST CASTILLA LTD T/A LOBOS MEAT & TAPAS	London	A	0
 FIRST CHOICE SAFETY TRAINING LTD	London	A	0
 First Choice Transportation Ltd	London	A	0
@@ -3343,7 +3340,6 @@ Flagship Technologies ltd	Heathrow	A	0
 Flame Tree Publishing Ltd	Fulham	A	0
 Flanders Investment & Trade	London	A	0
 Flash Pack Travel Ltd	London	A	0
-FLASH TECH IT SOLUTIONS LTD	Coventry	A	0
 Flatbread Turkish Bakery House Limited	Edinburgh	A	0
 FlexEnable Technology Ltd	Cambridge	A	0
 Flexible Technology Solutions UK Ltd	Beaconsfield	A	0
@@ -3434,7 +3430,6 @@ Fraser Brookes Limited T/A TherapyMatters	Pulford, Chester	A	0
 FRED250 trading as Cipriani London	London	A	0,4
 FREE 2 TALK COMMUNITY INTEREST COMPANY	Northampton	A	0
 Free Believers in Christ Fellowship Trust	London	A	1,10
-Free Trade Agency	London	A	3
 Free Trade Beers and Minerals Limited	Romford	A	0
 Free Trade Organisation	London	A	3
 FREEBURN TRANSPORT LIMITED	Ballycullen Road	A	0
@@ -3471,7 +3466,6 @@ Fuji Trading Co Ltd	London	A	4
 Fulcrum Global Technologies UK Limited	London	A	0,4
 Fulham Palace Trust	London	A	0
 FULKRUM TECHNICAL RESOURCES LIMITED	London	A	0
-Fuller Smith & Turner PLC	Chiswick	A	0
 Fuller Thomson Heritable Ltd	Dundee	A	0
 Fulston Manor Academies Trust	Sittingbourne	A	0
 Fundamental Textiles Ltd	Manchester	A	0
@@ -3645,6 +3639,7 @@ Gigaton Technologies Ltd	London	A	0
 GILBRALTAR Technologies limited	Reading	A	0
 Gill Birmingham Transport Ltd	Tipton	A	0
 Gill's Transport Heathrow Ltd	Hemel Hempstead	A	0
+GILLS TRANSPORT HEATHROW LTD	Hemel Hempstead	A	0
 Gingko Tree Investment Ltd	London	A	0,4
 Ginza Technologies Ltd	Solihull	A	0
 GIOS Technology Limited	Harrow	A	0
@@ -4041,6 +4036,7 @@ Harrogate & District NHS Foundation Trust	Harrogate	A	0
 HARROGATE TOWN AFC LTD	Harrogate	A	11
 HARROW ACCOUNTANTS AND TAX ADVISORS LTD	Stanmore	A	0
 Harrow Cafe Ltd. T/As Treat	Harrow	A	0
+Harrow Hospitality Ltd -T/A- Spice Village	Harrow	A	0
 Harrow Multiple Sclerosis Therapy Centre	Harrow	A	0
 Harshad R Kawa t/a Day to Day	Glasgow	A	0
 HARSHAL TRADING LIMITED	Leicester	A	0
@@ -4053,7 +4049,6 @@ Hasienda Limited t/as Casa De Moor	Chorlton	A	0
 Hassean Health Limited (Trading As Added Health)	Oxford	A	0
 Hasty Tasty Foods Ltd	London	A	0
 Hat Trick Productions Ltd	London	A	3
-HATCH & ROCKET LTD T/A TRIBEZ STEAK & GRILL	Rochdale	A	0
 Hatton Traffic Management Limited	Newcastle upon Tyne	A	0
 Haulmont Technology Limited	London	A	0
 Haute Tailoring LTD	London	A	0
@@ -4281,7 +4276,6 @@ Hotelflex Limited trading as Officely	London	A	0
 Hounslow Arts Trust Ltd	Brentford	A	0,3
 Hounslow Enforcement Ltd trading as Parking Control	London	A	0
 Hounslow Tyres Ltd	Hounslow Middlesex	A	0
-Housden & Sjoholm Ltd - trading as Outpost	London	A	0
 House of Praise Trust	London	A	1
 HOUSE TARGARYEN LTD T/A Old Infirmary	Worcester	A	0
 HOUSE THEORY LTD	Richmond	A	0
@@ -4290,11 +4284,11 @@ How To Academy Limited	London	A	0
 HOWARD STREET LIMITED T/A ORA WINE AND TAPAS	Belfast	A	0
 Howling Hops Tank Bar	London	A	0
 HP Tuners Europe	Letchworth Garden City	A	0
+HRM TRADE LIMITED	Bolton	A	0
 HRN Tractors Ltd	Insch	A	0
 HRQ Brothers Ltd. T/As Pentre Convenience Stores	Pentre	A	0
 HRS Electrical Team Limited	Romford	A	0
 HS 24/7 RECOVERY & MOBILE TYRES LTD	London,	A	0
-HS Traders Ltd	Halifax	A	0
 HSS Trading Ltd	Mitcham	A	0
 HT TRADING LTD	London	A	0
 Hua Hsia Chinese Tuition Limited	London	A	0
@@ -4452,7 +4446,7 @@ Inclusive Education Trust	Guildford	A	0
 Incode Technology UK Limited	Nottingham	A	0
 Incredible Technologies Limited	London	A	0
 INCRYSTALS LIMITED T/A TAPORI CURRY BAR	Harrow	A	0
-INCTURE TECHNOLOGY LIMITED	Harrow	A	0,4
+INCTURE TECHNOLOGY LIMITED	London	A	0,4
 Independent Technology Systems Limited	Bristol	A	0,4
 Independent Television News Limited	London	A	0
 INDI TOUR & TRAVEL LTD.	Hayes	A	0
@@ -4543,7 +4537,6 @@ INTER TECHNOLOGIES CORPORATION LIMITED	London	A	2
 Inter Trading Leicester Limited	Leicester	A	0
 Interactive Technology Corporation Ltd	Manchester	A	0
 Interactive Transaction Solutions Limited	Whiteley	A	0
-Intercontinental Foods (Scotland) Ltd Trading as Tuk Tuk Restaurant	Edinburgh	A	0
 InterGlobe Air Transport Limited	London	A	0
 Interim Direct Limited t/a Thames Care	Reading	A	0
 Intermedia Technologies Company Ltd	Bristol	A	0,4
@@ -4586,6 +4579,7 @@ IOPEX TECHNOLOGIES LTD	London	A	0,4
 IOS RECRUITMENT AND TRAINING SERVICES LTD	Cardiff	A	0
 IOT TRADING LTD	Salford	A	0
 IoT Tribe Ltd	London	A	0
+IPA Develop Together Limited	Chelmsford	A	0
 IPEARL TECH SOLUTIONS LTD	Abergavenny	A	0
 Ipek Mobilya (Ilford) Ltd trading as Ipek Furnishing	Ilford	A	0
 iPlay 'N' Talk Limited	London	A	0
@@ -4609,7 +4603,6 @@ ISB TECH SOLUTIONS LIMITED	Harrow	A	0
 Iscar Tools Limited	Birmingham	A	0
 Ischebeck Titan Limited	Burton upon Trent	A	0
 Ishaaq and Tahseen Ltd	London	A	0
-Ishaaq and Tahseen Ltd T/A German Doner Kebab	London	A	0
 ISHFAQ ARIF W. SHOPS TOOLS TR UK LTD 14678705	England	A	0,2
 ISHIV MANSFIELD LTD T/A TEXACO	Mansfield	A	0
 ISLA TRADING LIMITED	Edinburgh	A	0
@@ -4722,6 +4715,7 @@ JANYALVI TRADE LIMITED	West Bromwich	A	0
 Jaoyeh Trading Ltd	Swansea	A	0
 Japan National Tourism Organization	London	A	0,4,5
 Japanese kitchen SORA -Cafe & Izakaya Tapas-	Nottingham	A	0
+Jar Tracking Limited	London	A	0
 Jara Trading Limited	London	A	0
 Jasdev Singh Thind	Birmingham	A	0
 Jash (BV) Limted T/As One Stop	Birmingham	A	0
@@ -4813,6 +4807,7 @@ JNJ TWO LIMITED T/A Sanjugo Victoria	London	A	0
 JO SHOWA TRADING LTD	London	A	0
 JOA&IMA LIMITED Trading as Two Chefs Indian Restaurant	Weston-Super-Mare	A	0
 Joan Technologies Ltd	Milton Keynes	A	0
+Joana Technologies Limited	St Albans	A	0
 Joann Kerr T/A New Dawn Tattoo	Belfast	A	0
 Joanna Trading Limited	London	A	0
 Jobs That Sponsor Limited	London	A	0
@@ -5009,6 +5004,7 @@ Kent & Medway Mental Health NHS Trust	Maidstone	A	0
 Kent Community Health NHS Foundation Trust	Ashford	A	0
 KENT LEISURE AND HOSPITALITY LTD t/a The King Hotel Tenterden	Tenterden	A	0
 KENT MOBILE TYRES SERVICES LIMITED	Maidstone	A	0
+Kent Neuro Therapy Centre	Canterbury	A	0
 Kent Trader Limited	Dartford	A	0
 Kent Ultrasound Studio Ltd T/A Window to the Womb Maidstone Ltd	Maidstone	A	0
 Kenth Shop Trading Ltd	Glasgow	A	0
@@ -5299,7 +5295,6 @@ Lawton Tube Company Limited (The)	Coventry	A	0
 LAXPERMIT LIMITED T/A INDIAN TIMES	Stonehouse	A	0
 Layka Travel World Limited	Leicester	A	0
 Lazy Hill Tavern Ltd	Walsall	A	0
-LCC Community Trust	Lisburn	A	1,9,10
 LCC Technologies Limited	Runcorn	A	0
 LCL TRADE LTD - Trading Address	New Malden	A	0
 LCMB Therahealth Homecare Ltd	Bourne	A	0
@@ -5358,7 +5353,6 @@ Lenore Specialist Care Ltd Trading as Siena Court	North Shields	A	0
 Lenovo Technology (United Kingdom) Limited	Farnborough	A	0,4
 LEO Multi Academy Trust	Worcester Park	A	0
 LEO TRIPPI (UK) LIMITED	Cirencester	A	0
-LEOMINSTER SPICE LIMITED, T/A TASTE OF INDIA	Herefordshire	A	0
 LEOPARD TECHNOLOGY LTD	Redhill	A	0
 LEPORIS TRADING LTD	Rochdale	A	0
 Lester and Hamilton trading as Pandora	London	A	0
@@ -5541,7 +5535,7 @@ London Tools Limited	Tooting	A	0
 LONDON TRADITION LTD	London	A	0
 LONDON TRADITIONAL WINDOWS LTD	London	A	0
 LONDON TRAINING COLLEGE LTD	London	A	0
-London Training Group Limited	Hounslow	A	0
+LONDON TRAINING GROUP LIMITED	Hounslow	A	0
 London Travel In Limited	London	A	0
 London Treasury Limited	London	A	0
 London Trimmings Wholesale Ltd	Tottenham Hale	A	0
@@ -5626,6 +5620,7 @@ Lyra International Tech Limited	London	A	0
 Lyric Theatre Hammersmith Limited	London	A	0,3
 M & R Tool Hire Ltd T/A ME Hire Ltd	Beckton	A	0
 M & T Healthcare Limited t/a Caremark (Chelmsford & Uttlesford)	Great Dunmow	A	0
+M A Trading International UK Ltd	Basildon	P	2
 M B TECHNICAL SERVICES LIMITED	Worcester	A	0
 M D J French & Co Ltd t/as Caremark (Weymouth & West Dorset)	Weymouth	A	0
 M G TRANSPORT SOLUTIONS LTD	Walsall	A	0
@@ -5946,6 +5941,7 @@ Mega Transfers Ltd	London	A	0
 MEGA TYRE STORE LIMITED	Banbury	A	0
 Mega Unique Touch Limited	Liverpool	A	0
 Megalathan Arulampalam T/As Sheena stores	Gwynedd	A	0
+Megastone Technology Consulting Limited	Birmingham	A	0
 MEGRON TECH LIMITED	Swindon	A	0
 Mehr Tutoring Services Limited	Birmingham	A	0
 MEI THEATRICAL LTD	London	A	3
@@ -5959,7 +5955,6 @@ MEM TRADING (UK) LTD	London	A	0
 Memon Services Limited T/A Naan Staap Tooting	London	A	0
 Memonz Trading Ltd t/a Pack & Send	Birmingham	A	0
 Memory Tree Retail Solutions Limited	Cardiff	A	0
-Menakan Transport Ltd	Ilford	A	0
 Menpani Ltd t/as Loome Store	Winterton-On-Sea	A	0
 Mentat Technology Limited	Byfield	A	0
 Meopham Tandoori Balti Ltd	Gravesend	A	0
@@ -6018,7 +6013,6 @@ MHT Technology Limited	Richmond	A	0
 MHZ TECHNOLOGIES LTD	Wilton, Salisbury	A	0
 MI & SON TRADERS LTD	Hayes	A	0
 Mi Boon Thai Massage	Kents	A	0
-MIA Ecgoing Travel Limited	Reading	A	0
 MIAH CATERING LTD T/A TAJ MAHAL RESTAURANT	Chippenham	A	0
 MIAH TANDOORI LTD	Sunderland	A	0
 MIAN TRADING LTD	Dumbarton	A	0
@@ -6125,6 +6119,7 @@ MK TYRES 4 U LTD	Milton Keynes	A	0
 MK UK Enterprises Ltd trading as Rutland Point	Leicestershire	A	0
 MKA SMART TRADING LTD T/A AMAAN'S	Ruislip	A	0
 ML TRANSPORT U.K LTD	Ilford	A	0
+MLK Transport Ltd	Walsall	A	0
 MLL Telecom Limited	Marlow	A	0
 MMA Traders Limited	Manchester	A	0
 MMH K NORTH LTD, T/A, SPICE TANDOORI	Thurso	A	0
@@ -6334,6 +6329,7 @@ MSV Trading Ltd TA Brookside Convenience Store	Rugby	A	0
 MSWIPE TECHNOLOGIES (UK) PRIVATE LIMITED	Edgware	A	0
 MT HIGH TECH LTD	Warrington	A	0
 MT TELECOMS LTD	London	A	0
+MTD Technology Limited	Brockenhurst	A	0
 MTI Welding Technologies Limited	Dudley	A	0
 MTQ TRADING LTD	London	A	0
 MUBBASHER NABI t/a Peppers Takeaway	Alfreton	A	0
@@ -6470,6 +6466,7 @@ Nazarene Theological College	Manchester	A	0,1,9
 Nazareth Care Charitable Trust	London	A	0
 NBC Trading Limited	Canvey Island	A	0
 NCH MARKETING SERVICES LIMITED TRADING AS SAVI	Corby	A	0
+NCL TRADERS LTD	London	A	0
 NCL Trading Ltd T/A Phone Hub	Newcastle upon Tyne	A	0
 NDD TRADING LTD	Ilford	A	0
 NDT TRADER LTD	Greater Manchester	A	0
@@ -6723,10 +6720,11 @@ Northern Leaders Trust	Newcastle Upon Tyne	A	0
 Northern Lincolnshire & Goole NHS Foundation Trust	Grimsby	A	0
 Northern Schools Trust	Liverpool	A	0
 Northern Star Academies Trust	Skipton	A	0
+Northern Star Trading Ltd	Glasgow	A	0
 Northern Star Trading Ltd t/a COSMO ST Enoch	Glasgow	A	0
 Northern Touch Ltd T/A Hazlewood Castle Hotel	Tadcaster	A	0
 Northern Trust Management Services Limited	London	A	0,4
-Northern Wolf Trading Company Limited	Liverpool	A	0
+Northern Wolf Trading Company Limited	Birkenhead	A	0
 Northey Tech ltd	Poole	A	0
 Northfleet Technology College	Northfleet	A	0
 Northgate School Academy Trust	Northampton	A	0
@@ -6886,6 +6884,7 @@ OMRAJ CHILDCARE LTD T/A Monkey Puzzle Day Nursery Walton On Thames	Walton-On-Tha
 OMV Supply & Trading Limited	London	A	0,4
 On Fleek Tech Ltd	London	A	0
 On time care	Basingstoke	A	0
+ON TIME CARE LTD	Basingstoke	A	0
 ON TIME WATCHES LTD T/A WILLESDEN JEWELLERS	London	A	0
 On Track Education Services	Bedford	A	0
 ON TRAVELS LIMITED	Bury	A	0
@@ -6894,6 +6893,7 @@ Once Upon A Time Marketing Limited	London	A	0
 ONE Academy Trust	Derbyshire	A	0
 One Day At A Time Home Care Ltd	Woodley	A	0
 One Good Thing Ltd.	Hitchin	A	0
+One Pool And Spa Wellness Manufacturing Trade Ltd	Beverley	A	0
 One Stop Kph Traders	Telford	A	0
 One Stop Phone Solution Ltd T/AS Sunny Phones and Computers	Sheffield	A	0
 ONE STOP TRAVEL LTD	Bolton	A	0
@@ -7021,6 +7021,7 @@ Oxford Kilburn Youth Trust	London	A	9
 Oxford Nanopore Technologies plc.	Oxford	A	0
 Oxford Robotics Ltd trading as Dynium Robot	Reading	A	0
 Oxford Semantic Technologies Limited	Oxford	A	0
+Oxford Technical Solutions Limited	Bicester	A	0
 Oxford Terrace & Rawling Road Medical Group	Newcastle Upon Tyne	A	0
 Oxford Tiles Limited	Oxford	A	0
 Oxford University Hospitals NHS Trust	Oxford	A	0
@@ -7111,11 +7112,11 @@ PASSAGE TO INDIA LTD	Cheshire	A	0
 Passenger Transport Software Limited	London	A	0
 PASSION TECHNOLOGIES LTD	Chigwell	A	0
 Passion Transport Limited	Colchester	A	0
-Passion Tree Care Service Ltd	Chelmsford	A	0
 PASSION TREE CARE SERVICES LTD	Chelmsford,	A	0
 Passtech Machine Tools Limited	Warwick	A	0
 Patel Taylor Architects Ltd	London	A	0
 Patel's Food and Chaat Limited T/As Patel's Food and Chaat	Leicester	A	0
+Patel's General Store Ltd T/as Grange Store	Gillingham	A	0
 PATH TO LEADERS LTD	London	A	0
 Pathfinder Multi Academy Trust	York	A	0
 PATHFINDER TECHNOLOGY LIMITED	Chesham	A	0
@@ -7368,14 +7369,15 @@ PRABH KIRPA TRANSPORT LTD	Smethwick	A	0
 PraChi Tech Ltd	London	A	0
 Praise Tabernacle	Wembley	A	0,1,9,10
 Pramas Trading Limited	London	A	0
-Pramukh Trading Limited	St. Georges	A	0
+Pramukh Trading Limited	St. Georges	B	0
 Pranava Technologies UK Limited	Reading	A	0
 PRANAVI LIMITED T/AS BEST ONE	Liverpool	A	0
 Pratheep Tharmaretnam	Rhyl	A	0
+Pravas Sustainable Technologies LTD	Worcester	A	0
 Pravin kumar kalai mani T/A Farin Trading	Mottram	A	0
 Precious Thoughts Cards & Gifts Limited	London	A	0
 PRECISE TRADE ALUMINIUM LIMITED	Leicester	A	0
-Precision Ortho Labs Ltd (T/AS -Precision Full Service Dental / @pfsdental	Cardiff	A	0
+Precision Ortho Labs Ltd (T/AS -PFSDental)	Cardiff	A	0
 Precision Technologies Group (PTG) Ltd	Rochdale	A	0
 Precision Timber Ltd	Rotherham	A	0
 Preclizz Limited t/as Tasty African Food	London	A	0
@@ -7520,6 +7522,7 @@ PureView Scans Ltd (trading as Pulse and Clarity Clinic)	Bradford	A	0
 Purify Technology Ltd	Beverley	A	0
 PURNIMA TAKEAWAYS LTD	Hastings	A	0
 PURPLE ACADEMY LIMITED t/aThe Teachers Training	London	A	0
+Purple Dots Technologies Limited	London	A	0
 Purple Panda LTD T/a Tamarind	Pontardawe	A	0
 Purple Pepper Ltd T/as Spice Indian Cuisine	East Kilbride	A	0
 Purple Transform Ltd	Kingston Bagpuize	A	0
@@ -7626,6 +7629,7 @@ R2S Technologies Ltd	Manchester	A	0
 R4G TECH LIMITED	Coventry	A	0
 R983 Test V2	R983 Test V2	A	0
 RA Accountants & Tax Advisors Limited	Harrow	A	0
+RA Accountants & Tax Advisors Limited	Middlesex	A	0
 RAA TECHNOLOGY SOLUTIONS LTD	Bamber Bridge	A	0
 Rab Nawaz Raja trading	Rawtenstall	A	0
 Rabbie's Trail Burners Ltd	Edinburgh	A	0
@@ -7683,7 +7687,6 @@ Ramgarhia Sabha(Sikh Temple)	Southall	A	1,10
 Ramgarhia Sikh Association Gurdwara Sahib, Sikh Temple	London	A	0,1,10
 Ramgarhia Sikh Temple	Birmingham	A	1,10
 RAMKRISHNA GENERAL TRADING LIMITED	Southend-on-sea	A	0
-Ramla Investments Ltd trading as Ela and Dhani	Barnes	A	0
 Ramp Technologies Ltd	East Ham	A	0
 Rana Technologies Limited	London	A	0
 Rana Traders 1 Ltd t/a Nafees Bakers & Sweets	Derby	A	0
@@ -7728,7 +7731,7 @@ Rayd Technologies Limited	London	A	0
 RAYNAYA LAW LTD trading as FELIX LEGAL	Bolton	A	0
 Rayyan Traders Ltd T/A Quickpickdeals	Glasgow	A	0
 RB TECH SOLUTIONS LTD	Tamworth	A	0
-RB TRAVELS LTD	Ashton-Under-Lyne	A	0
+RB TRAVELS LTD	Manchester	A	0
 RC Technology Limited	Croydon	A	0,4
 RCC TRADING LTD	Romford	A	0
 RCCG CROYDON TABERNACLE	Croydon	A	0,9,10
@@ -7975,7 +7978,6 @@ Rock Townsend Architects LLP	London	A	0
 Rockford Trading Company Limited	Lincoln	A	0
 Rogo Technologies Ltd	London	A	0,4
 Rohan Tattoo Studio Ltd T/a Rohan Tattoo Studio	Leicester	A	0
-Rohan's Pub Company Ltd T/As The Blue Ball	Oakham	A	0
 ROHINI CATERING LIMITED T/A FISHPONDS TAP	Fishponds	A	0
 ROJOBE LTD TA Dalchini Tewkesbury	Tewkesbury	A	0
 ROKIB ALI T/A ALISHAN TANDOORI	Camberley	A	0
@@ -8246,7 +8248,6 @@ Sandstone Technology (Europe) Ltd	Leeds	A	0,4
 SANDWELL AND WEST BIRMINGHAM HOSPITALS NHS TRUST	West Bromwich	A	0
 Sandwich Technology School	Sandwich	A	0
 Sandwich Town Cricket Club	Sandwich	A	11
-SANG THAI (DORKING)	Dorking	A	0
 SANGAM TWO LTD	Birmingham	A	0
 SANGAT TV LIMITED	Birmingham	A	0
 SANGERWAL MONEY TRANSFER SERVICES LTD	Edgware	A	0
@@ -8334,7 +8335,7 @@ Science Based Targets Initiative	London	A	0
 Scientific Age Research and Testing Lab Ltd	Ilford	A	0
 SCJ Picnic to Korea LTD	London	A	0
 SCL Education & Training Limited	Sandhurst	A	0
-SCN Trading Ltd	Ilford	A	0
+SCN Trading Ltd	Basildon	A	0
 Score Genius Technology Ltd	London	A	0
 ScotRail Trains Ltd	Glasgow	A	0
 Scottish Civic Trust	Glasgow	A	0
@@ -8360,6 +8361,7 @@ SECURE TECHNOLOGIES LTD	St Neots	A	0
 Secure Technology Solutions Limited	Gravesend	A	0
 Secure Town Limited	Birmingham	A	0
 SECURE TRADE LIMITED	Wembley	A	0
+Secure Trust Bank Public Limited Company	Solihull	A	0
 SECUREWAY TRAINING LTD	Birmingham	A	0
 Securitas Technology Limited	Milton Keynes	A	0
 See-Ability Ltd t/aThe Royal School For The Bllind	Leatherhead	A	0
@@ -8415,7 +8417,6 @@ Servzon Technologies Limited	Stockport	A	0
 Setfords Technology Solutions Ltd	Guildford	A	0
 Seth Homes Ltd T/as Stoneacre Lodge Care Home	Doncaster	A	0
 Seva Tech Limited	London	A	0
-SEVCAN HEALTH TOURISM CONSULTANCY LTD	Liverpool	A	0
 SEVEN SEAS TRADING LIMITED	Bradford	A	0
 Severn Sea Ltd T/As	Lynmouth	A	0
 Severn Trent	Coventry	A	0
@@ -8611,7 +8612,7 @@ Silverstone Academy Trust	Silverstone	A	0
 SILVERSTONE CARE LTD T/A TUDOR COTTAGE	Devon	A	0
 Silverstream Technologies (UK) Limited	London	A	0,4
 Silverstripe Credit and Technologies Limited	London	A	0
-Sim Trava (North West) Limited	Altrincham	A	0
+Sim Trava (North West) Limited	Hale	A	0
 SIMCLICK FLOORS TRADE CENTRE LIMITED	Wolverhampton	A	0
 Simmonds Trading Limited	London	A	0
 Simple Sanitaryware and Plumbing Trading as Simple Sanitaryware LTD	Hounslow	A	0
@@ -8858,6 +8859,7 @@ South Thames Colleges Group	Kingston upon Thames	A	0
 South Thames Colleges Group	Kingston-Upon Thames	A	0
 South Tyneside and Sunderland NHS Foundation Trust	Sunderland	A	0
 South Tyneside Council	South Shields	A	0
+South Wales Electrical Training Ltd	Port Talbot	A	0
 South Warwickshire General Hospitals NHS Trust	Warwick	A	0
 South West Essex Community Education Trust Limited	Grays	A	0
 South West London & St George's Mental Health NHS Trust	London	A	0
@@ -8912,7 +8914,6 @@ Spice Business Ltd T/A Radhuni Indian Takeaway	Kent	A	0
 SPICE ISLAND TAKEAWAY DARLINGTON LTD	Darlington	A	0
 SPICE OF INDIA (BRIDGEWATER) LTD T/A Cinnamon Takeaway	Bridgewater	A	0
 SPICE RESTAURANT & TAKEAWAY(WEDNESBURY) LTD	Wednesbury	A	0
-Spice Tavern	Dorking	A	0
 Spices (Aber) Limited T/A Cinnamon Tree	Abergavenny	A	0
 Spicy Knights 2 Ltd T/A Doi Intanon Thai Restaurant	Ambleside	A	0
 Spicy Taste LTD	London	A	0
@@ -9005,6 +9006,7 @@ St Bede's School Trust Sussex	Hailsham	A	0,9
 St Benedict Catholic Academy Trust	Croydon	A	0
 St Clare Catholic Multi Academy Trust	Sheffield	A	0
 St David;s Poultry Team Ltd	Exmouth	A	0
+St Francis Of Assisi Catholic Academy Trust	Hertfordshire	A	0
 St George's School Ascot Trust Limited	Ascot	A	0
 St James Hotel Trading (Stratford) Limited	Leamington	A	0
 St James Mar Thoma Church	New Eltham	A	1
@@ -9265,7 +9267,6 @@ Swan Test and Calibration Limited	Bolton	A	0
 Swaraj Technologies Limited	Greater Manchester	A	0
 Swarna Ponnambalam T/A Tongbarn Convenience Store	Lancashire	A	0
 SWEENEY TOM LTD	Cheltenham	A	0
-Sweepr Technologies UK Branch	Aberdeen	A	0
 Sweet Haven of Tranent Ltd	Tranent	A	0
 SWEET N TREATS LIMITED	Glasgow	A	0
 SWEET POTATO TEC LTD	Chelmsford	A	0
@@ -9364,6 +9365,7 @@ T HEMMING DENTAL LABORATORIES LIMITED	Northampton	A	0
 T I A (GB) Limited	Telford	A	0
 T J Hamilton & Co Ltd	Cookstown	A	0
 T J Morris Limited	Liverpool	A	0
+T J Retail Limited T/A Budgens	Thornley	A	0
 T J S Construction Leeds Ltd	Leeds	A	0
 T K PREMIER LIMITED	London	A	0
 T K TAKEAWAY LTD	Lurne	A	0
@@ -9402,7 +9404,6 @@ T&A Property Development Ltd	London	A	0
 T&D Media Group Ltd	Surrey	A	0
 T&G Engineering Co Ltd	West Byfleet	A	0
 T&J Farnell LTD	Cambridge	A	0
-T&J Legacy Group Limited	Seaford	A	0
 T&K EURO TRADING LIMITED	London	A	0,4
 T&K Stevenson Ltd	Leicester	A	0
 T&L Fuel Ltd	Wembley	A	0
@@ -9431,7 +9432,6 @@ T&Y Fair Trade Coffee Ltd T/A Esquires Coffee	Walton-on-Thames	A	0
 T&Z FINANCE LTD t/a Finology Finance Brokers	Romford	A	0
 T'N'G ELECTRICAL SERVICES LTD	Birmingham	A	0
 T's Hire, Recovery & Storage	Oldham	A	0
-T, C & J2 Ltd	Lisburn	A	0
 T-A-X.ONLINE LTD	London	A	0
 T-Art Culture Ltd	London	A	0
 T-Cypher Bio Limited	Abingdon	A	0
@@ -9649,7 +9649,7 @@ Taj Daar-E-Madina Organisation CIO	London	A	0,1,9,10
 Taj Grocers Ltd T/A Family Shopper Shieldhill	Shieldhill	A	0
 TAJ HAIR AND BEAUTY LIMITED	London	A	0
 Taj Jewels	Southall	A	0
-TAJ KITCHENS & BEDROOMS	Southall	A	0
+TAJ KITCHENS & BEDROOMS	High Wycombe	A	0
 TAJ MAHAL SA LIMITED	Bexhill-On-Sea	A	0
 TAJ MERTHYR TYDFIL LTD	Wales	A	0
 TAJ MUGHAL LIMITED T/A TAJ MUGHAL SOLICITORS	Stoke-On-Trent	A	0
@@ -9699,7 +9699,6 @@ TAKLA LIMITED	London	A	0
 Takram Ltd	London	A	0,4
 TAKREEM LIMITED T/A MAHARANI INDIAN TAKEAWAY	Cambridge	A	0
 Taks Fish and Chips Ltd	Rowley Regis	A	0
-Taks Healthcare LTD	Stevenage	A	0
 Takt Solutions Ltd	London	A	0
 TAKUMI SUSHI& NOODLE BAR LIMITED	Swansea	A	0
 TAL Marketing Group Limited	Manchester	A	0
@@ -9799,7 +9798,6 @@ TAM Gofal Ltd t/a Caremark Swansea	Swansea	A	0
 Tam International North Sea Limited	Aberdeen	A	0
 Tam Stores Limited	Trafford	A	0
 Tam United Logistic Ltd	Nottingham	A	0
-Tama Agency Ltd	London	A	0
 Tama U.K. Limited	Alton	A	0,4
 Tamak Cafe Ltd	Orpington	A	0
 Tamaki Control Ltd	Belfast	A	0
@@ -9809,7 +9807,6 @@ Tamang Tree Services Ltd	Widermere	A	0
 TAMANNAS HAIR & BEAUTY LTD	London	A	0
 Tamar Capital Management UK Limited	London	A	0
 Tamar Care (London) Limited	Harrow	A	0
-Tamar Care Services Southwest Ltd	Plymouth	A	0
 Tamar Healthcare Ltd	Cromer	A	0
 Tamar Labour Agency Ltd	Landrake	A	0
 Tamar Support Services Limited	Sittingbourne	A	0
@@ -9922,6 +9919,7 @@ TANISA LIMITED (15911965)	England	P	2
 TANISH CONVENIENCE STORES	London	A	0
 Tanisha Beds Ltd	Bedfordshire	A	0
 TANISHKAA11 LTD	New Milton	A	0
+TANISHQ LTD, TA Muffin Break	Sheffield	A	0
 Tanit Projects Ltd	London	A	0
 Tanium UK Limited	Reading	A	0,4
 Tanjeema Childcare Ltd	London	A	0
@@ -10096,7 +10094,6 @@ Tasmiyah Healthcare Limited	Newcastle Upon Tyne	A	0
 TASNEEM (SY) LIMITED	Sheffield	A	0
 Tassen Limited	London	A	0
 Tassomai Ltd	London	A	0
-Taste Africana Ltd	Leigh	A	0
 TASTE AND FLAVOURS LTD	London	A	0
 TASTE AND TWIST LTD	Hemel Hempstead	A	0
 Taste Bakery Limited	Bolton	A	0
@@ -10163,7 +10160,6 @@ Tasty Plaice	Dudley	A	0
 Tasty Plaice Sedgley Ltd	Dudley	A	0
 Tasty PLC	London	A	0
 TASTY QUALITY FOODS LTD	Bolton	A	0
-TASTY TREATS TASTY LTD	Forest Gate	A	0
 Tasty's Fresh Fruits and Vegetables Ltd	London	A	0
 Tasva Limited T/A Subway	Potters Bar	A	0
 TASVALLEY MUSHROOMS LTD.	Flordon	A	0
@@ -10256,7 +10252,7 @@ Tax Innovations Limited	Winchester	A	0
 Tax Link (CTA) Limited	London	A	0
 Tax Maths Ltd	Ilford	A	0
 TAX NEST ACCOUNTANTS LTD	London	A	0
-Tax On Time Limited	Hayes	A	0
+Tax On Time Limited	Slough	A	0
 Tax Partners Limited	London	A	0
 Tax Savers Accounting Ltd	London	A	0
 Tax Shop Global Limited	Bolton	A	0
@@ -10311,6 +10307,7 @@ Taylah Nails Limited	London	A	0
 Taylex Displays Limited	Halsowen	A	0
 Taylor & Brown Furniture Ltd	Bradford	A	0
 Taylor & Hart Limited	London	A	0
+Taylor and Taylor Care Ltd.	Banbury	A	0
 Taylor Care Norfolk Ltd	Fakenham	A	0
 TAYLOR FOOD STORE	Halifax	A	0
 TAYLOR FORDCYE LIMITED	Winchester	A	0
@@ -10523,7 +10520,6 @@ Teapot Forest Hill Ltd T/A The Teapot	London	A	0
 Tearfund	Teddington	A	0,4
 Tearle & Carver Ltd	Buckingham	A	0
 Teasdale Healthcare Ltd	Stoke-on-Trent	A	0
-Teatimetrendsetter Marketing Ltd	London	A	0
 TeaTone Ltd	Richmond	A	0
 Teavaro Limited	London	A	0
 TEBI HEALTH LIMITED	Blackburn	A	0
@@ -10776,7 +10772,7 @@ TECOCRAFT LTD	Ilford	A	0
 Teconnex Limited	Keighley	A	0
 TECOSIM Ltd	Basildon	A	0
 Tecosim Technical Simulation Ltd.	Basildon	A	0
-Tecozam United Kingdom Limited	Cardiff	A	0,4
+Tecozam United Kingdom Limited	Edinburgh	A	0,4
 TecQuipment Ltd	Nottingham	A	0
 Tecrea Ltd	London	A	0
 Tectum Roofing and Maintenance Ltd	Birmingham	A	0
@@ -11042,7 +11038,6 @@ Tender Hands LTD	Milford	A	0
 TENDER HEARTS SUPPORT SERVICES LIMITED	London	A	0
 Tender Loving Care Ltd	Rhos on Sea	A	0
 Tender Sleep Beds Ltd	Birmingham	A	0
-Tender Touch Hair Studio Limited	Milton Keynes	A	0
 Tender Touch UK Ltd	Camberley	A	0
 Tender-hearted Care	East Dorset Trade Park, Wimborne	A	0
 Tender-Hearted Limited	Bournemouth	A	0
@@ -11067,7 +11062,6 @@ TenFifty Capital Management Limited	London	A	0,4
 TENGFEI INTERNATIONAL LTD	London	A	0,4
 TenIntelligence Ltd	Kings Hill	A	0
 Tenkaichi (SW) Limited TA Tenkaichi Sushi and Noodle Bar	Cardiff	A	0
-TENLITE VENTURES LTD	Oldbury	A	0
 Tennant Artists	London	A	3
 Tennant Rubber Limited	Nottingham	A	0
 Tennant Street Medical Practice	Stockton on Tees	A	0
@@ -11173,7 +11167,7 @@ Terranova.network Limited t/a GetGround	London	A	0
 Terrapinn Holdings Ltd	London	A	0
 TerraQuest Solutions Limited	Birmingham	A	0
 TERRAS FORESTRY COMPANY LIMITED	Inverness	A	0
-TERRAVERDE TRADING CO. LTD	Bedford	A	0
+TERRAVERDE TRADING CO. LTD	London	A	0
 TERRENUS LAND & WATER LIMITED	Hamilton	A	0
 TERRIFIC TRAVEL LTD	Birmingham	A	0
 Terrington Pharmacy	Wisbech	A	0
@@ -11240,7 +11234,7 @@ TESU HEALTH LTD	Cambridge	A	0
 TESUUM LTD	London	A	0
 Tetano Global Enterprise UK Limited	London	A	0
 Tetaro Limited	Newcastle Upon Tyne	A	0
-Tetbury Dental Practice	Tetbury	A	0
+Teton.ai Ltd	London	A	0
 Tetra Building Contractors Limited	London	A	0
 Tetra Care Ltd	London	A	0
 Tetra Consulting	London	A	0
@@ -11342,7 +11336,6 @@ TGA Industries Limited	Brighton	A	0,4
 TGA Plumbing and Construction Ltd	London	A	0
 TGE Gas Engineering GmbH	Manchester	A	0,4
 TGH CONSTRUCTION LTD	Enfield	A	0
-TGI Life Sciences Limited	Crawley	A	0
 TGI SPORT MARKETING (UK) LIMITED	London	A	0
 TGK Foods Ltd	Craigavon	A	0
 TGK Retail Ltd	Chelmsford	A	0
@@ -11431,7 +11424,6 @@ Thakur-Chabert Limited	Uxbridge	A	0
 THAKURS LOGISTICS LIMITED	Bury St. Edmunds	A	0
 Thaleron Limited	Woking	A	0
 Thales UK Limited	Reading	A	0,4,7
-Thali Tray	Newcastle	A	0
 THALIA WASTE MANAGEMENT LIMITED	London	A	0,4
 Thallo Limited	Basildon	A	0
 Thaman Khadka t/a The Bank Restaurant	Norfolk	A	0
@@ -11450,6 +11442,7 @@ Thames City Property Development Ltd	London	A	0,4
 THAMES COMPOSITES LTD	Reading	A	0
 Thames Distillers Limited	Crawley	A	0
 Thames Ditton Retail Limited	Thames Ditton	A	0
+THAMES ENGINE LTD	West Bromwich	A	0
 Thames Freeport Limited	London	A	0
 THAMES FRESH FRUIT AND VEGETABLES LIMITED T/A Daily Needs	Ashford	A	0
 THAMES HIGHTECH LTD	London	A	0
@@ -11596,7 +11589,7 @@ The Brooke Weston Trust	Kettering	A	0
 THE BUDDHAPADIPA TEMPLE TRUST	Wimbledon	A	1,9,10
 The Businocrats Limited T/As The Golden Peacock	Brighton	A	0
 The Cafe+ Hull Ltd trading as The Cafe+	Hull	A	0
-The CAM Academy Trust	Cambourne	A	0
+The CAM Academy Trust	Comberton	A	0
 The Camphill Village Trust	Malton	A	0,9
 THE CAPTAIN TABLE BELFAST LTD./ THE CAPTAIN	Newtownabbey	A	0
 The Caramel Tart Company Ltd	London	A	0
@@ -11662,6 +11655,7 @@ The Environment Partnership (TEP)	Warrington	A	0
 The Epaphras Trust	Glasgow	A	9,10
 The Epiphany Trust	Astley	A	0,1,3,9
 The Everest Tandoori Restaurant	Reading	A	0
+The Evolution Education Trust	Cambridge	A	0
 The Exceptional Education Trust	London	A	0
 The F.A. Bartlett Tree Expert Company Limited	St Albans	A	0,4
 The Family Tree Day Nursery Limited	Sidcup	A	0
@@ -11680,7 +11674,6 @@ The Forward Trust	London	A	0
 The Foundations Trust	Cambridge	A	0,1,9,10
 The French Table Limited	Surbiton	A	0
 The Fresh Olive Company Ltd, trading as Belazu Ingredient Company	Greenford	A	0
-The Fruit Tree Day Nursery	Camberwell	A	0
 The Fusion Restaurant & Takeout Ltd	Burntisland, Fife	A	0
 The Futures Trust	Coventry	A	0
 The Garden And Home Trading Company Limited	Preston	A	0
@@ -11708,10 +11701,9 @@ The Grill London Ltd T/A T-bone Steakhouse	London	A	0
 The Grimsby Town Football Club Limited	Cleethorpes	A	0,11
 The Grocery Express Ltd T/as Spar	London	A	0
 The Gurukula Trust	Watford	A	0
-THE HAIR DR - HAIR TRANSPLANT CLINICS LTD	Leeds	A	0
 The HALO Trust	Thornhill	A	0,4
 THE HEADLAND HOTEL TORQUAY LIMITED	Torquay	A	0
-The Healthcare Management Trust	Durham	A	0
+The Healthcare Management Trust	Swansea	A	0
 The Heath Inn Ltd T/As The Heath Inn	Heath And Reach	A	0
 The Heralds Trust	Livingston	A	1,9,10
 The Herbal tree ltd	Norwich	A	0
@@ -11809,12 +11801,12 @@ The Owls Trust	Llandudno	A	9
 The Oxford Group (trading as Initiatives of Change UK)	London	A	0,10
 The Oxford Literary and Debating Union Charitable Trust	Oxford	A	9
 The Oxfordshire Taxi Company Limited	Weston-Super-Mare	A	0
-THE PALACE TAKEWAY LTD	Llanstffraid	A	0
 The Palace Theatre Watford Limited	Watford	A	3
 The Papworth Trust	Huntingdon	A	0
 The Parasakthy Hindu (Saiva) Temple Trust UK T/A Sri Raja Rajeswary Amman Temple	Stoneleigh	A	1,10
 The Park Academies Trust	Swindon	A	0
 The Park Federation Academy Trust	Slough	A	0
+The Park Tower Knightsbridge	London	A	0
 The Parochial Church Council of Christ Church Turnham Green	Chiswick	A	0,10
 The Parochial Church Council of the Ecclesiastical Benefice of Totton	Southampton	A	0,10
 THE PAROCHIAL CHURCH COUNCIL OF THE ECCLESIASTICAL PARISH OF HOLY TRINITY	Cambridge	A	0,1,10
@@ -11890,6 +11882,7 @@ The South Asian Decorative Arts and Crafts Collection Trust CIO	Norwich	A	0
 The Speedwell Trust Limited	Dungannon	A	9
 The Spice Tree Ltd T/A De Baga	Leeds	A	0
 THE SPICE TREE SHARNBROOK LTD	Sharnbrook	A	0
+The Sports Council for Wales - trading as Sport Wales	Cardiff	A	0
 The Stable Family Home Trust	Ringwood	A	0
 The Stables Theatre Ltd	Milton Keynes	A	3
 THE STAR AND GARTER (THAME) LTD	Oxon	A	0
@@ -11905,6 +11898,7 @@ The Tall Ostrich Ltd	Swansea	A	0
 The Talland School of EQuitation LLP	Cirencester	A	0,11
 The Tamasha Group U.K. Ltd	Canterbury	A	0
 THE TANDOORI HUT TN LTD	Romney Marsh	A	0
+The Tanera Project	Achiltibuie, Ullapool	A	0
 The Tank Museum	Bovington	A	9
 The Tapscott Learning Trust	London	A	0
 The Tardebigge	Redditch	A	0
@@ -11954,6 +11948,7 @@ THE TOWN PHYSIO Ltd	Kingston Upon Thames	A	0
 The Townscape Consultancy	London	A	0
 The Trade Tribe Investments Ltd	Hitchin	A	0
 The Traditional Company (Ironworks)	Melton Mowbray	A	0
+The Traditional Congregation of the Most Holy Redeemer	Orkney	A	1
 The Training Brokers Limited	Swinton	A	0
 The Training School Ltd	London	A	0
 The Translation People Ltd	Cheadle Hulme	A	0
@@ -12166,7 +12161,7 @@ THINKING CULTURAL COMMUNICATION LTD	London	A	0
 Thinking Fish Ltd	London	A	0
 Thinking Hat Media Limited	Sutton Coldfield	A	0
 Thinking Machine Systems Limited	London	A	0
-THINKINVEST GLOBAL LTD	Brentwood	A	0
+THINKINVEST GLOBAL LTD	Blackpool	A	0
 THINKLOUD LIMITED	Cardiff	A	0
 ThinkObject Limited	Birmingham	A	0
 Thinkproject UK Limited	Reading	A	0
@@ -12175,7 +12170,6 @@ ThinkTank Maths Ltd	Edinburgh	A	0
 THINKWISE SOFTWARE LTD	Watford	A	0
 THINNAIUK LIMITED T/A Krunk	Croydon	A	0
 ThioTech Ltd	Liverpool	A	0
-Thira Restaurant Ltd	Blackburn	A	0
 THIRAVIYANATHAN MURALITHARAN T/A ALLENBY LATE SHOP	Ramsgate	A	0
 Third Bridge Group Limited	London	A	0,4
 Third City Limited	London	A	0
@@ -12313,7 +12307,7 @@ THOR Photomedicine Ltd	Amersham	A	0
 Thoresby colliery cricket club	Edwinstowe	A	11
 Thorlabs Limited	Ely	A	0,4
 Thorn Lighting Ltd	Spennymoor	A	0,4,7
-Thorn Security Limited	Sunbury On Thames	A	0,4,7
+Thorn Security Limited	Feltham	A	0,4,7
 Thornaby & Barwick Medical Group	Stockton On Tees	A	0
 THORNABY CRICKET CLUB	Thornaby	A	11
 Thornacre Engineering Ltd	London	A	0
@@ -12373,7 +12367,6 @@ Thought Machine Group Limited	London	A	0
 THOUGHTBOT LIMITED	London	A	0
 ThoughtClan Technologies (UK) LTD	Evesham	A	0,4
 Thoughtful Consultancy Limited	Hove	A	0
-Thoughtful Consultancy limited t/a Roundhay Digital	Hove	A	0
 THOUGHTIN LTD	London	A	0
 ThoughtLDR Limited	London	A	0
 ThoughtRiver Ltd	London	A	0
@@ -12421,7 +12414,6 @@ Three Parks Development Limited	New Malen	A	0
 THREE PARTNERS DESTINY LTD	Oldbury	A	0
 THREE PILLARS VENTURE LTD	London	A	0
 THREE PIONEERS LIMITED	London	A	0
-Three Plus Consulting Ltd	London	A	0
 THREE ROCKS LTD	Thame	A	0
 Three Roses Ltd	Bristol	A	0
 THREE S WEYMOUTH LIMITED	Weymouth	A	0
@@ -12445,6 +12437,7 @@ Threen House (Medicare) Ltd T/A Three House Nursing Home	Ealing	A	0
 Threeoaks Properties Limited	Reading	A	0
 Threepwood Consulting Limited	Manchester	A	0
 Threeways Nursing Home	Seaford	A	0
+Threeways Petrol Station Limited	Sutton	A	0
 Threeways Petrol Station Ltd	Sutton	A	0
 Threeways Surgery	Stoke Poges	A	0
 Threshold Services	Belfast	A	0
@@ -12604,6 +12597,7 @@ Tiger Aspect Holdings Ltd	London	A	0,3
 TIGER BELLY LTD	Preston	A	0
 Tiger Brokers (UK) Limited	London	A	0
 TIGER CUISINE LTD	Chorley	A	0
+Tiger Developments Limited	London	A	0
 Tiger european uk ltd	Nottingham	A	0
 TIGER FOOD COURT LIMITED	London	A	0
 Tiger Hill Ventures Limited	London	A	0
@@ -12650,7 +12644,6 @@ TikTok Information Technologies UK Limited	London	A	0,4
 TILA London Limited T/A COCOCHINE	London	A	0
 Tilak Hina Dental Limited	Harrow	A	0
 Tilbury Avr Ltd	Tilbury	A	0
-Tilbury Education & Cultural Association	Essex	A	0,1,9,10
 TILDA LIMITED	Essex,	A	0
 TILDESLEY OFF LICENCE LTD	London	A	0
 TILE ABODE LTD	Rochdale	A	0
@@ -13393,6 +13386,7 @@ Topps Europe Limited	Milton Keynes	A	0,4
 TOPRAK MAYA LTD TA DELUNA CAFE	Cambridge	A	0
 TOPRAK RS LTD	London	A	0
 Toprak UK	London	A	0
+TOPRAK UK LIMITED	London	A	0
 Tops Day Nursery Limited	Bournemouth	A	0
 TOPS PIZZA	Luton	A	0
 Tops Pizza (Hemel Hempstead) Ltd	Hemel Hempstead	A	0
@@ -13451,6 +13445,7 @@ Toros Restaurant LTD T/A Hatay Brasserie	Kingston	A	0
 TORQ COMMODITIES (UK) LTD	London	A	0,4
 Torquay Cricket Club	Torquay	A	11
 Torquemeters Limited	Northampton	A	0
+Torr Civils & Building Ltd	Isle of Raasay	A	0
 Torr Fishing Ltd	Newtownards	A	0
 Torrance Farms Ltd	Stranraer	A	0
 Torrance Healthcare LTD	Glasgow	A	0
@@ -13500,6 +13495,7 @@ Total Cards LTD	Newton Aycliffe Business Park	A	0
 Total Care and Compliance Services Ltd	Welwyn Garden City	A	0
 Total Care and Support	Simonstone	A	0
 TOTAL CARE NORFOLK LIMITED	Norfolk	A	0
+TOTAL CARE RESOURCES LTD	Peterborough	A	0
 Total Commodities Ltd	Stanmore	A	0
 Total Computer Networks Ltd	Kettering	A	0
 Total Conflict Management Limited t/a The TCM Group	London	A	0
@@ -13558,7 +13554,7 @@ Total Waste Management Alliance Limited	Aberdeen	A	4
 TotalEnergies E&P UK Limited	Westhill	A	0,4
 TotalEnergies Gas and Power Limited	Tadworth	A	0,4,7
 TotalEnergies Marketing UK Ltd	London	A	0,4
-TotalEnergies Renewables UK Ltd	Redhill	A	0,4
+TotalEnergies Renewables UK Ltd	Westhill	A	0,4
 Totalfit Personal Training	Burgess Hill	A	0
 TOTALL VENTURES LTD	Liverpool	A	0
 Totally Living Care Limited	Salisbury	A	0
@@ -13671,7 +13667,6 @@ Town Head Farm Products Limited	Skipton	A	0
 Town Legal LLP	London	A	0
 TOWN SHOP RETAIL LTD	Ilford	A	0
 Town St Ltd	Derby	A	0
-Town Tea Cafe Ltd	Hayes	A	0
 Town Thorns Care Limited	Shrewsbury	A	0
 Town Vets Limited	Southport	A	0
 Townfield Pharmacy Ltd	St Helens	A	0
@@ -13729,8 +13724,8 @@ TPL Vision UK Ltd	Perth	A	0
 TPM INSULATION LTD	Croughton	A	0
 TPM Landscape Limited	Manchester	A	0
 TPM Studio	London	A	0
-TPPC Ltd	Crawley	A	0
 TPS BUSINESS LTD	Gravesend	A	0
+TPS GLOBAL LOGISTICS LIMITED	Larkfield,	A	0
 TPT Fire Maintenance Ltd	Basingstoke	A	0
 TPXimpact Limited	London	A	0
 TPZ Group Ltd.	Witney	A	0
@@ -13739,6 +13734,7 @@ TQ TRADERS LTD	Manchester	A	0
 TQC Ltd	Nottingham	A	0
 TQES Limited	London	A	0
 Tquila Automation Ltd.	London	A	0
+Tquila Fund of Founders Limited	London	A	0
 TR FORENSIC ACCOUNTANTS LTD	Manchester	A	0
 TR GRANTS LIMITED	Romford	A	0
 TR NUTRITION AND FOOD SERVICES LTD	London	A	0
@@ -13765,7 +13761,7 @@ Track Civil Engineering Solutions	Kilmarnock	A	0
 Track Consulting Limited	Cardiff	A	0
 Track Demons Racing	Truro	A	11
 Track Engineering Construction Services Limited	Chelmsford	A	0
-Track Record Global Ltd	London	A	0
+Track Record Global Ltd	Bicester	A	0
 Track24 Limited	London	A	0
 Trackars Limited	Belfast	A	0
 Tracker Group Limited	London	A	0
@@ -13823,7 +13819,6 @@ TRADEQO UK LIMITED	Southall	A	2
 TRADER STOP LIMITED	London	A	0
 TRADER Wembley Ltd	Wembley	A	0
 Traders Digital Marketing Ltd	Croydon	A	0
-Trades Union Congress	London	A	0
 Tradeshift Network Limited	London	A	0,4
 TRADEST LTD T/A CARLTON COURT HOTEL	Eastbourne	A	0
 TRADESTONE HEATING LTD	Bristol	A	0
@@ -13867,6 +13862,7 @@ TraffiSafe Limited	Alton	A	0,4
 Trafford Domestic Abuse Services	Trafford	A	0,9
 Trafford Glass Ltd	Manchester	A	0
 Trafford Joinery Limited	Manchester	A	0
+Trafford Leisure CIC	Manchester	A	0
 Trafford Windows Manchester Ltd	Manchester	A	0
 Trafigura	London	A	0,4
 TRAFILA Limited	Sutton	A	0
@@ -13929,6 +13925,7 @@ Transcend Global LTD T/A KITCHEN PLAZA	London	A	0
 Transcend Healthcare LTD	Luton	A	0
 Transcend Packaging Ltd	Ystrad Mynach	A	0,4
 Transcend Street Solutions UK Limited	London	A	0,4
+Transcover Systems Limited	Kent	A	0
 Transcrip Ltd	Wokingham	A	0
 Transdermal Diagnostics Ltd	Bristol	A	0
 TRANSDEV PLC	Keighley	A	0,4
@@ -13979,7 +13976,7 @@ Transition Bio Limited	Cambridge	A	0,4
 Transition Care Services Ltd	Enfield	A	0
 Transition Global Management Limited	London	A	0
 Transitional Care Ltd	Wimbledon	A	0
-Transitions care (West Midlands) limited	Wolverhampton	A	0
+Transitions care (West Midlands) limited	Rowley Regis	A	0
 TransitionZero	London	A	0
 Transladiem Ltd	Liverpool	A	0
 Transladiem Ltd	London, England	A	0
@@ -14039,7 +14036,6 @@ TRAPEZIUS HEALTHCARE SERVICES LIMITED	Solihull	A	0
 Traqcheck Limited	London	A	0,2
 TraQs Consulting Limited	Ascot	A	0
 Tratos Ltd	London	A	0
-TRAV EXPERT LIMITED	Hounslow	A	0
 Travancore Blakeney Limited	Gloucester	A	0
 Travcorp Management Services Limited	London	A	0
 TRAVEL 24 LIMITED T/A 24-7 CARS BEDFORD	Bedford	A	0
@@ -14134,7 +14130,6 @@ Treatz Franchising Ltd	Slough	A	0
 Treatz Highwycombe Ltd	High Wycombe	A	0
 Treatz Hounslow Ltd	Hounslow	A	0
 Treatz Sheff Ltd	Sheffield	A	0
-Treatz Xpress London Ltd t/a Treatz	London	A	0
 Trebovir Hotel	London	A	0
 Tredence UK Limited	London	A	0,4
 TREDERWEN SPRINGS 2008 LTD	Llansantffraid	A	0
@@ -14176,6 +14171,7 @@ Tregwilym Lodge Limited	Newport	A	0
 Tregynon Post office stores	Newtown	A	0
 Treis Partners Advisory Limited	London	A	0,4
 Trek Bicycle Corporation	Milton Keynes	A	0,4
+TREK COURIER LTD	Birmingham	A	0
 Trek Logistics	Clacton on Sea	A	0
 Trekhops Limited	Cheltenham	A	0
 Trelawny SPT Limited	Leamington Road	A	0
@@ -14277,7 +14273,6 @@ Tribe Group Digital Limited	London	A	0,4
 Tribe Impact Capital LLP	London	A	0
 Tribe Infrastructure (UK) Ltd	London	A	0,4
 Tribelike Ltd	Wembley	A	0
-Tribez Ltd t/a Tribez Steak and Grill	Blackburn	A	0
 Tribhuvan Limited T/a Vatavaran	London	A	0
 TRIBHUVAN LTD	London	A	0
 Tribosonics Ltd	Sheffield	A	0
@@ -14290,7 +14285,7 @@ Triclover Limited	Romford	A	0
 Tricolour Events Ltd	Stalybridge	A	3
 Tricon Energy UK Ltd	London	A	0
 Tricon Foodservice Consultants Limited	Romford	A	0
-Tricon Infotech UK Limited	Reading	A	0,4
+Tricon Infotech UK Limited	London	A	0,4
 Tricon Private Ltd	Farnborough	A	0
 TRICORDER CARE SERVICES LIMITED	Thame	A	0
 Tricore Technical Services Ltd	Stockton-On-Tees	A	0
@@ -14423,6 +14418,7 @@ Trinity Respite Services Limited	Sutton Coldfield	A	0
 Trinity Sakthi Private Ltd	Newcastle upon Tyne	A	0
 TRINITY SECURITY GUARDS LTD	London	A	0
 Trinity Solutions (East Anglia) Ltd	Norwich	A	0
+Trinity Support & Care Services Limited	Armagh	A	0
 Trinity Surgery	Wisbech	A	0
 TRINITY TOWERS LIMITED	Loughborough	A	0
 Trinity Trading and Consulting Limited	Huddersfield	A	0
@@ -14497,7 +14493,6 @@ Triptik Management Ltd	London	A	0,3
 Tripwire International, Inc.	Maidenhead	A	4
 Triquetra Enterprise Limited	London	A	0
 Triratna Sarana	Powys	A	1,10
-TRISHI ENTERPRISE LIMITED	Oxford	A	0
 Trishla Foods Limited T/A Natraj	Harrow	A	0
 TRISHOOL CONVENIENCE LTD	Essex	A	0
 Trishool Limited T/A Pizza 1889 Cambridge	Cambridge	A	0
@@ -14648,7 +14643,6 @@ TrueNorth Engineering Ltd.	Manchester	A	0
 Truespeed Communications Limited	Bath	A	0
 Truestone Construction Ltd	Croydon	A	0
 Truestone Glenapp Castle	Ballantrae	A	0
-TRUETEA LTD T/A CUPP HARROW	London	A	0
 Truevale Care Ltd	Portsmouth	A	0
 Truevo Payments UK Limited	London	A	0
 Truffle Bateman LTD	London	A	0
@@ -14746,8 +14740,6 @@ TS Bath Sushi Ltd	Bath	A	0
 TS Designs Ltd	High Wycombe	A	0
 TS EATS LTD - T/A - Spice Village	London	A	0
 TS Enterprises Group Limited T/As The Real Pizza Company Wigston	Wigston	A	0
-TS Feast Limited	Dartmouth	A	0
-TS FIVE STARS GROUP LTD	London	A	0
 TS Food & Wine Limited T/A TS Food & Wine	London	A	0
 TS Food and Wine	Leeds	A	0
 TS Group (PVT) Ltd TA Esquires Coffee	Guildford	A	0
@@ -14972,7 +14964,6 @@ Tunnel Engineering Limited	Tonbridge	A	0
 Tunnel Travel Limited	Huddersfield	A	0
 Tunnelcraft Limited	Basildon	A	0
 Tunstall Healthcare (UK) Limited	Whitley	A	0,4
-Tunstall Primary Care	Stoke on Trent	A	0
 TUPEL LTD	Oxford	A	0
 Tupras Trading Ltd	London	A	0,4
 TUPSLEY POS LIMITED T/A Tupsley Post Office & Store	Hereford	A	0
@@ -15006,7 +14997,7 @@ Turkish BBQ Kitchen Ltd	Christchurch	A	0
 TURKISH DIAMOND BABRBER	Birmingham	A	0
 TURKISH EATERY LTD	Bolton	A	0
 TURKISH FLAMES LIMITED	Manchester	A	0
-TURKISH HOUSEHOLD (UK) LIMITED	London	A	0
+TURKISH HOUSEHOLD (UK) LIMITED	Waltham Abbey	A	0
 TURKISH SHAWARMA LTD	Walsall	A	0
 Turkish Table Limited T/A Uni Kebab	Southampton	A	0
 TURKIYE HALK BANKASI A.S. (LONDON REPRESENTATIVE OFFICE)	London	A	0
@@ -15073,6 +15064,7 @@ Tuspark Holdings (UK) Limited	Cambridge	A	0,4
 Tutelage Care Hatley Ltd	Ilford	A	0
 Tutelage Care Redbridge Ltd	Redbridge	A	0
 Tutis Estates	Coventry	A	0
+Tutman Fund Solutions Limited	Glasgow	A	0
 TUTOR HUB ONLINE LIMITED	Bradford	A	0
 Tutor The Nation	London	A	0
 TutorChase Ltd	London	A	0
@@ -15090,7 +15082,7 @@ TV Asahi London Bureau	London	A	4
 TV CONTROL LTD	London	A	0
 TV Tokyo Corporation London Bureau	London	A	0,4
 TVA INTERNATIONAL LTD	R	A	0
-TVA Technology Ltd t/a Electricshop	Welwyn Garden City	A	0
+TVA Technology Ltd t/a Electricshop	Herts	A	0
 TVDROM LIMITED	London	A	0
 TVF Limited	London	A	0
 TVG (Angus) Ltd	Kirriemuir	A	0
@@ -15115,6 +15107,7 @@ TW FOOD COURT LTD - TRADING AS MENARA LOUNGE	Hounslow	A	0
 TW INTERNATIONAL LTD	Ilfracombe	A	0
 TW Metals Ltd	Southampton	A	0
 TW Scott & Sons (fuels) Limited	Omagh	A	0
+TW TEA SOUTHAMPTON LIMITED	Southampton	A	0
 TW12Pub Limited T/a The Duke of Clarence	Hampton	A	0
 TW141 Ltd trading as Top Wok	Dorset	A	0
 Twaraa Technology and Services Limited	Stanmore	A	0
@@ -15130,6 +15123,7 @@ Tweenhills Farm and Stud Limited	Glouceser	A	0
 Twelfth Man Limited	London	A	0
 Twelve Architects Ltd	London	A	0
 Twelve Grains Ltd	Grays	A	0
+Twelve Oaks (RFE) LLP	Windlesham	A	11
 Twelve Oaks Software Ltd	York	A	0
 TWELVE SERVICES LTD	Slough	A	0
 Twelve Wings Limited t/a Wingers	Derby	A	0
@@ -15182,6 +15176,7 @@ Twin Wholesale Limited	London	A	0
 Twinfix Limited	Warrington	A	0
 Twinglobe Care Ltd	Enfield	A	0
 Twinic Ltd	Grantham	A	0
+Twinkl Ltd	Sheffield	A	0
 Twinkle Star Trading Ltd	Oxford	A	0
 Twinkle Stars Nursery School Ltd	Wembley	A	0
 TWINKLE STUDIO LIMITED	Sheffield	A	0
@@ -15285,6 +15280,7 @@ TYLI Ltd	Chelmsford	A	0
 Tylorstown Convenience Store	Fernsdale	A	0
 Tylos Logistics Limited	Milton Keynes	A	0
 TYM Traders Ltd	Manningtree	A	0
+Tymit Limited	London	A	0
 Tymit LTD.	London	A	0
 Tymphany Acoustic Technology (UK) Limited	Bridgend	A	0,4
 TYMZ FOOD LTD	Guildford	A	0
@@ -15307,7 +15303,7 @@ Typeform UK Limited	London	A	0,4
 TYPING'S COOL LTD	Kingston Upon Thames	A	0
 TYPSA Limited	London	A	0,4
 TYRE BUDDY LIMITED	Reading	A	0
-Tyre Centre Direct Ltd	Sutton Coldfield	A	0
+Tyre Centre Direct Ltd	Coventry	A	0
 TYRE CENTRE PLUS LTD	Ruislip	A	0
 Tyre Place Limited	Uxbridge	A	0
 Tyre Safety Centre (Co.Tyrone) Limited	Cookstown	A	0
@@ -15407,6 +15403,7 @@ Umer Travels Ltd	Newcastle upon Tyne	A	0
 Umers Wallyford Ltd t/a Day Today	Wallyford	A	0
 UMF TECHNOLOGY CONSULTING LTD	Staines-Upon Thames	A	0
 Umi Oriental Food Limited Trading as Umi Japanese Bar & Restaurants	Middlesbrough	A	0
+Umika Trading Ltd	Canvey Island	A	0
 UMY Technic Ltd	Essex	A	0
 UMY TRADING UK LTD	London	A	0
 UN Global Trading Ltd	Hounslow	A	0
@@ -15519,6 +15516,7 @@ VALLEY BLINDS AND TILES LIMITED	Uxbridge	A	0
 Valley Invicta Academies Trust	Maidstone	A	0
 Valoris Trading Limited	Watford	P	2
 Valt Tech Limited	Bletchley	A	0
+VALUE TECH LABS LIMITED	Coventry	A	0
 VALUE TRADERS LTD	London	A	0
 Vandana Technologies Pvt Ltd	Staines upon Thames	A	0
 Vanellus Technologies Ltd	Cambridge	A	0
@@ -15527,7 +15525,7 @@ VANGUARD UK TRADING LIMITED	Birmingham	A	0
 Vanishing Point Theatre Company	Glasgow	A	3
 Vanquish Technologies Ltd	London	A	0
 Vanta Technology UK Limited	London	A	0,4
-VANTAGE TRADING LTD	Bradford	A	0
+Vantage Trading Ltd	Bradford	A	0
 Vantor Technologies UK Ltd	London	A	0,4
 Vape Tech Plus Ltd. T/A Vape Tech Plus	Bolton	A	0
 vapegen tech london ltd	Chelmsford	A	0
@@ -15544,7 +15542,7 @@ VB VINYHO TRADES LTD	Trowbridge	A	0
 VC Technosys Limited	Coventry	A	0
 VCA Technology Ltd	Chepstow	A	0
 VCG Technology Services Limited	Stockport	A	0
-VD Shops Ltd TAs Barneys	Inverness	A	0
+VD Shops Ltd TAs Barneys	Invergordon	A	0
 VDC Trading Ltd	London	A	0
 vdg trading ltd t/a cafe roma	St.Albans	A	0
 Veba Waterloo Ltd. T/As Black Sheep Coffee	London	A	0
@@ -15570,12 +15568,12 @@ Venus by Maria Tash Limited	London	A	0,4
 VENUS TRAINING LTD	Barking	A	0
 VEOLIA WATER TECHNOLOGIES & SOLUTIONS (UK) LIMITED PARTNERSHIP	Peterborough	A	0,4
 Vera Chilly Consultancy Services Limited trading as Vera Chilly Social Care	Dunstable	A	0
+Verner Trading Ltd c/o Kingdom of Sweets	Bury	A	0
 VERONA TRADING LTD	Hertfordshire	A	0
 Version 1 Technology Limited	Belfast	A	0
 Vertice Technology Ltd	London	A	0,4
 Vertigo Television Limited	London	A	0
 Verwater Tank & Industrial Services Ltd	Brough	A	0,4
-Verysell Technologies (UK) Ltd	London	A	0
 Vestas Technology UK Limited	Newport	A	0,4,7
 VG Tech Solutions LTD	Swindon	A	0
 VHL Technical Solutions Limited	Woodford Green	A	0
@@ -15647,6 +15645,7 @@ VITALITY TRADING LIMITED	London	A	0
 VitalSource Technologies Ltd	Milton Keynes	A	0
 Vitesco Technologies UK Ltd.	Basildon	A	0
 VIVA CITY TECHNOLOGIES LIMITED	London	A	0
+Vivanti Tech Limited	London	A	0
 Vivaticket Ticketing Ltd	London	A	0
 VIVE TECH SOLUTIONS	Birmingham	A	0
 Vivek Thuraisingam T/A St Andrews News and Orion News	Burgess Hill	A	0
@@ -15922,6 +15921,7 @@ Wombourne Cricket Tennis And Bowling Club	Wolverhampton	A	11
 Women in Film and TV (UK)	London	A	0
 Women in Tech SEO Ltd	London	A	0
 Wonder Chicken Ltd. T/As Chicken Wonder	London	A	0
+Wonder Travel Limited	London	A	0
 Wondercraft Tech Ltd	London	A	0
 Wong Lee Takeaway Ltd	Chesterfield	A	0
 Wood Thilsted Partners Ltd	London	A	0
@@ -16040,6 +16040,7 @@ YANSH TECHNOLOGIES LTD	Amersham	A	0
 Yash Technologies Europe Ltd	London	A	0,4
 YASO DONCASTER LTD T/As WEST END NEWS & MINI MART-PREMIER	Doncaster	A	0
 Yasree Works and Trades Limited	Wickford	A	0
+Yaya's Grill Ltd t/as Yaya's Restaurant	Manchester	A	0
 YB Holding Ltd trading as Bridge of Don Dental & Aesthetic Clinic	Aberdeen	A	0
 Ye Corner Tyres Limited	Watford	A	0
 Yelkubs Table Limited	Stockport	A	0
@@ -16178,6 +16179,7 @@ ZM IT TECHNOLOGIES LTD	Harrow	A	0
 ZNOX TECHNOLOGIES LTD	Belfast	A	0
 Znz Pizza Ltd trading as the Fat Pizza	Altrincham	A	0
 ZOJA TECHNOLOGIES LIMITED	Pudsey	A	0
+ZOLPO LTD T/A Tapuach Ltd	London	A	0
 Zomato Drinks Limited T/A Mooboo Bubble Tea	Luton	A	0
 ZONIC TECHNOLOGIES UK LTD	Hayes	A	0
 ZOOP TRADING LTD	Manchester	A	0

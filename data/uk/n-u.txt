@@ -165,6 +165,7 @@ Brahma Kumaris World Spiritual University (UK)	London	A	1,9,10
 Brand Up Consulting Limited	London	A	0
 Brent Shrine Credit Union Limited t/a My Community Bank	London	A	0
 Brigham Young University Limited	London	A	0,4
+Brightside 21 Limited T/A Unico	Newmarket	A	0
 Bristol Uniforms	Yate	A	0,4
 British Union Conference of Seventh-Day Adventists	Watford	A	0,1,9,10
 Brunel University London	Uxbridge	A	0,12
@@ -429,7 +430,6 @@ Goodbody Stockbrokers UC	London	A	0
 GOSHEN CARE U.K LTD	Chatham	A	0
 Grade 1966 Ltd ta UMC Architects	Newark	A	0
 Grand Union Farm Ltd	Rickmansworth	A	0
-GRAND UNION PUB CO LTD	Towcester	A	0
 Grant Up Limited	Dorking	A	0
 Gravity Media (UK.) Ltd	Watford	A	0,3,4
 Great Western Credit Union	Bristol	A	0
@@ -1038,7 +1038,7 @@ Tama U.K. Limited	Alton	A	0,4
 Tech11 Limited T/a UBreakWeFix	Newbury	A	0
 Technogym U.K. Limited	Bracknell	A	0,4
 Techrete U.K. Limited	Brigg	A	0
-Tecozam United Kingdom Limited	Cardiff	A	0,4
+Tecozam United Kingdom Limited	Edinburgh	A	0,4
 TEIKYO UNIVERSITY OF JAPAN IN DURHAM	Durham	A	0,4
 Tell Us North CIC	Newcastle upon Tyne	A	0
 Teltonika United Kingdom Ltd	Manchester	A	0
@@ -1049,7 +1049,7 @@ Thames Water Utilities Limited	Reading	A	0
 The Aga Khan University (International) in the United Kingdom	London	A	0,12
 THE BE COMPANY OF UNITED KINGDOM LIMITED	London	A	0
 The Betsi Cadwaladr University Health Board	Wrexham	A	0
-The charity of the congregation of the Ursulines of Jesus	Swansea	A	0,1,10
+The charity of the congregation of the Ursulines of Jesus	Swansea	B	0,1,10
 The Conservative and Unionist Party	London	A	0
 The Dundee United Football Company Limited	Dundee	A	11
 The Embassy of the Kyrgyz Republic to the United Kingdom of Great Britain and Northern Ireland	London	A	5
@@ -1145,7 +1145,6 @@ Toshiba Global Commerce Solutions (U.K.) Limited	Chertsey	A	0,4
 TowerBrook Capital Partners (U.K.) LLP	London	A	0,4
 TP Vision United Kingdom Ltd	Windsor	A	0
 TRADE MARK UNION LIMITED	Hove	A	0
-Trades Union Congress	London	A	0
 Traffic Tech U.K Ltd	Surrey	A	0
 Tramontina United Kingdom Limited	London	A	0,4
 Transave Credit Union Limited	Sheffield	A	0
@@ -1341,6 +1340,7 @@ Uhlmann U.K. Limited	Camberley	A	0,4
 Uhmaar Limited	Sutton	A	0
 UHOMES.COM UK CO., LTD.	London	A	0
 UHS Estates Limited	Southampton	A	0
+UHUB LTD	Woking	A	0
 UHY Calvert Smith LLP	York	A	0
 UHY Hacker Young	Hove	A	0
 UHY Hacker Young LLP	London	A	0
@@ -1437,6 +1437,7 @@ Ulster Carpets	Craigavon	A	0
 Ulster Engineering Limited	Magherafelt	A	0
 Ulster Orchestra Society Ltd	Belfast	A	0,3
 Ulster Rugby	Belfast	A	11
+Ultasound-Care Scanning Services Ltd	Birmingham	A	0
 Ultima Development Ltd	London	A	0
 Ultima Forma	Romsey	A	0
 ULTIMA HOSPITALITY LIMITED	Derby	A	0
@@ -1481,7 +1482,6 @@ ULTRA INTELLECT TECHNOLOGIES LIMITED	London	A	0
 Ultra International UK Limited	Chertsey	A	0
 Ultra Marble Ltd T/A Ultra Marble	Oldbury	A	0
 ULTRA MOBILE LTD	Glasgow	A	0
-Ultra PCS Limited	Cheltenham	A	0
 Ultra Sonar Systems Limited	High Wycombe	A	0
 Ultra Sports Clinic Limited	London	A	0
 ULTRA SPORTS MEDICAL LTD	London	A	0
@@ -1547,6 +1547,7 @@ UMi Commercial Limited	Durham	A	0
 Umi Digital Solutions Ltd	London	A	0
 Umi Oriental Food Limited Trading as Umi Japanese Bar & Restaurants	Middlesbrough	A	0
 Umicore Marketing Services UK Ltd	Hertford	A	0,4
+Umika Trading Ltd	Canvey Island	A	0
 UMIT (NW) LTD	Liverpool	A	0
 Umiya Limited T/a Eggfree Cake Box	London	A	0
 Umka Limited	London	A	0
@@ -1683,7 +1684,6 @@ Unified Financial Limited	Edinburgh	A	0
 Unified FX Limited	Glasgow	A	0
 Unified Haulier Ltd	Feltham	A	0
 Unified Home Care Limited	Cambridge	A	0
-Unified Home Care Limited	Waterbeach	A	0
 Unified Marketing Agency LTD	Leicester	A	0
 Unified Retail Services Ltd	Huntingdon	A	0
 Uniform Communications Limited	Liverpool	A	0
@@ -1913,7 +1913,6 @@ UNITED HEALTHCARE GROUP LTD	Leicester	A	0
 United Help Limited	Leicester	A	0
 United Infrastructure Management Limited	Warrington	A	0
 United Insurance Brokers Limited	London	A	0,4
-United International Piping UK Limited	Coventry	A	0
 United Jewish Israel Appeal	London	A	0,3
 UNITED KARS LTD	London	A	0
 UNITED KINGDOM & EUROPE WORLD LITERACY FOUNDATION	London	A	0
@@ -1950,6 +1949,7 @@ United Performance Metals Ltd	Newtownards	A	0
 UNITED PETFOOD UK LIMITED	Llangadog	A	0,4
 United Reformed Church	London	A	1,10
 United Registrar Of Systems	Bournemouth	A	0
+United Rental Group	Chesterfield	A	0
 United Repairs Ltd	Feltham	A	0
 United Response	Croydon	A	0
 UNITED RESTAURANT SW19 LTD	London	A	0
@@ -2365,7 +2365,7 @@ Upwind Security UK Ltd	Belfast	A	0
 UR BUILDERS LIMITED	London	A	0
 Ur Choice Care Limited	Norwich	A	0
 UR FAST FOOD LTD	Dagenham	A	0
-Ur Hands Care Ltd	Luton	A	0
+Ur Hands Care Ltd	Luton	B	0
 ur star choice ltd	Manchester	A	0
 UR Unified IT Solutions Limited	Reading	A	0
 UR-PLACE.COM LIMITED	Bolton	A	0
@@ -2577,6 +2577,7 @@ UV PHOTOGRAPHY LTD	Maidstone	A	0
 UV Software Limited	Cambridge	A	0
 UV-TECHNIK INTERNATIONAL LIMITED	Caddington	A	0
 UVD LTD	West Bromwich	A	0
+UVD Ltd	West Browmich	A	0
 UVeye UK LIMITED	London	A	0
 UVK TRADING LTD	Leicester	A	0
 UVS Law Limited	Burton-upon-Trent	A	0
@@ -2638,7 +2639,7 @@ WING TIAN U.K. INVESTMENT LTD.	Loughborough	A	0
 Wirral University Teaching Hospitals NHS Trust	Bebington	A	0
 Woman United	London	A	0
 WORLD COUNCIL OF HINDUS U.K.	Ilford	A	1
-WPS United Kingdom Ltd	Swindon	A	0
+WPS United Kingdom Ltd	Cirencester	A	0
 Wrexham University	Wrexham	A	0,12
 WSM Ultrasound Ltd t/a Window to the Womb	Weston-super-Mare	A	0
 WSRW t/a U-Dox	London	A	0
@@ -2649,6 +2650,7 @@ YELLOW CARS U.K. LIMITED	Bristol	A	0
 York St John University	York	A	0,12
 Yorkshire Education Society T/A Upper Soothill Islamic Centre	Dewsbury	A	0,1,10
 ZA Utilities Limited	London	A	0
+ZETTA ELITE U.K. LIMITED	Dundee	A	0
 ZIA UL ULOOM	Wembley	A	1,10
 ZIVELLA U.K. & IRELAND LTD	Watford	A	0
 ZOZO U.K. LIMITED	London	A	2

@@ -13,7 +13,6 @@
 3K TRANSPORT LIMITED	Rainsworth	A	0
 4BREEZE LTD	Reading	A	0
 4S UK CONSULTING LIMITED	Reading	A	0
-5 INDUSTRIAL LIMITED	Redditch	A	0
 515 Capital Limited	Radlett	A	0
 51Folds.AI Limited	Rochester	A	0
 53 North Aviation Ltd	Rochdale	A	0
@@ -67,6 +66,7 @@ ABIHA FOODS LIMITED T/A EXOTICA ASIAN CUISINE	Rugby	A	0
 ABILITY RECRUITMENT GROUP LIMITED	Romford	A	0
 AbilityNet	Reading	A	0
 ABL1 Touch Ltd	Reigate	A	0
+ABLE HANDS HEALTHCARE LTD	Rochester	A	0
 Abs Advisors Ltd	Romford	A	0
 ABS AUTOMATION SYSTEMS LIMITED	Reading	A	0
 Absolutdata Ltd	Romford	A	0
@@ -270,7 +270,6 @@ ARGO-HYTOS Ltd	Rotherham	A	0,4
 ARIA CASH AND CARRY LTD	Rochdale	A	0
 ARIHANT FOODS LTD	Rugby	A	0
 ARK HOSPITALITY LIMITED T/A PEPE'S PERI PERI	Rickmonsworth	A	0
-ARK MAINTENANCE LTD	Retford	A	0
 Arkivum Ltd	Reading	A	0
 Armadillo Engineering (UK)Ltd	Radstock	A	0
 Arnold Murati Technical Services LTD	Rotherham	A	0
@@ -292,6 +291,7 @@ ASHWIN CONVENIENCE STORE LIMITED	Rhyl	A	0
 Ashworth Street Surgery	Rochdale	A	0
 ASIAN SPICE LIMITED T/A ASIAN SPICE	Reading	A	0
 AskRevill.com Ltd	Ringwood	A	0
+ASKSENTI LTD T/A Sentisum	Rayleigh	A	0
 ASP Technologies Limited	Reading	A	0
 AspenTech Ltd	Reading	A	0,4
 Aspire Care and Wellbeing Ltd	Reading	A	0
@@ -320,7 +320,6 @@ AUM LOGISTICS LIMITED	Radlett	A	0
 Aura Works	Redditch	A	0
 Aurum Solutions Ltd	Reading	A	0
 Authentic Italian Ltd T/A Tarantino Hornchurch	Romford	A	0
-Auto Easy Network Limited	Rugby	A	0
 Autotrust Ltd	Rainham	A	0
 Avani Solutions Limited	Riddlesworth	A	0
 Avantis Hardware Limited	Rugeley	A	0
@@ -372,6 +371,7 @@ Barnsdale in Rutland Group Ownership Management Co Ltd	Rutland	A	0
 Bartlett Mitchell Ltd	Reading	A	0
 BARTON HUXLEY MANAGEMENT LTD	Rotherham	A	0
 BAS 1 Embroidery & Printing Limited	Rainham	A	0
+BAS 1 Group Ltd	Rainham	A	0
 BASELINE AIRCONDITIONING UK LTD	Redhill	A	0
 Basic Healthcare Ltd	Redhill	A	0
 Bassna Investments Group Limited	Reading	A	0
@@ -397,6 +397,7 @@ BEAUTY BAR(CALCOT)LIMITED T/A BEAUTY LOUNGE CALCOT	Reading	A	0
 BEAUTYBYVICKKY LOUNGE LIMITED	Rochester	A	0
 Beckland Care Ltd	Reading	A	0
 Bedding Home UK Limited	Rochdale	A	0
+BEE LIGHTING LTD	Redditch,	A	0
 BEE MANCHESTER LIMITED	Reddish, Stockport	A	0
 Beech Cliffe Limited	Rotherham	A	0
 Beech House School	Rochdale	A	0
@@ -594,7 +595,6 @@ Care AT Home Newbury Ltd	Reading	A	0
 Care Homes of Distinction Limited	Reigate	A	0
 Care Infinity Solutions Limited	Rochester	A	0
 CARE LABEL LTD	Reading	A	0
-Care Pharma (Romford) Ltd T/A Clockhouse Pharmacy	Romford	A	0
 CARE4UWE LTD	Reading	A	0
 Carebase (Redhill) Limited trading as Acorn Court Care Home	Redhill	A	0
 CarePoint365 Ltd	Rickmansworth	A	0
@@ -699,7 +699,6 @@ CloudFactory International Limited	Reading	A	0,4
 CloudIt Solutions Limited	Romford	A	0
 CLOUDTECH COMMUNICATIONS LTD	Reading	A	0
 CLS Money Limited	Rayleigh	A	0
-Clubsuperior Limited t/a Cicchetti	Radyr	A	0
 CLYDEVIEW MEDICAL PRACTICE	Renfrew	A	0
 COBNUT TREE LIMITED/ THE QUILLS	Rochester	A	0
 CoCo Nails Bar	Rayleigh	A	0
@@ -787,7 +786,6 @@ Crest Aerospace Limited	Reading	A	0
 CRESTOVAL LIMITED	Radlett	A	0
 CRG Retail Ltd	Rochford	A	0
 CRISPY DOSA KITCHEN LIMITED	Reading	A	0
-Crispy Dosa Rea Limited	Reading	A	0
 Crosfield House Ltd	Rhayader	A	0
 Cross Lane Stores	Richmond	A	0
 Crossjab Limited	Rochdale	A	0
@@ -858,6 +856,7 @@ Delga Press Limited	Rochester	A	0
 DELHI LIVE LTD	Romford	A	0
 DELICEUK LIMITED	Romford	A	0
 DELLMOOR LTD	Romford	A	0
+Delta Energy Systems (UK) Ltd	Rutherglen	A	0
 DELTA FORCE GROUP LTD	Rainham	A	0
 Delta Obstruction Lighting Ltd	Rochdale	A	0
 deltaflare Ltd	Richmond	A	0
@@ -1039,6 +1038,7 @@ Embrace Community Care Service Ltd.	Reading	A	0
 Embross UK Ltd	Ringwood	A	0
 Emerson Climate Technologies Limited	Reading	A	0,4
 Empire Logistics Transportation Ltd	Reading	A	0
+Empress Quilts & Textiles Ltd	Rochdale	A	0
 Empyrean Enterprise Ltd	Rugby	A	0
 EMS & K LIMITED	Romford	A	0
 Emtelle UK Ltd	Roxburghshire	A	0
@@ -1078,7 +1078,6 @@ Essex Services Group Ltd	Romford	A	0
 ESSEX SHISH LTD T/A SHISH LEGENDS	Romford	A	0
 ESSEX WINES (HORNCHURCH) LTD	Romford	A	0
 Estice Limited	Romford	A	0
-esure Services Limited	Reigate	A	0
 EURO DELI READING LTD T/A EURO DELI	Reading	A	0
 European Asian Metal Ltd	Rotherham	A	0
 Euroside Construction Limited	Rochester	A	0
@@ -1145,7 +1144,6 @@ Ficom Networks Ltd	Ringwood	A	0
 Field Seymour Parkes	Reading	A	0
 Field View Care Home Ltd	Redditch	A	0
 Fiery Tandoor Ltd	Reading	A	0
-FINANCE SOLUTIONS & ADVISORS LTD	Rainham	A	0
 FINTHESIS LTD t/a PAIO	Romford	A	0
 FIRST CALL MEDWAY LTD	Rainham	A	0
 FIRST CARS READING LTD	Reading	A	0
@@ -1275,6 +1273,7 @@ GLO Investments Limited	Ruislip	A	0
 Global Actuarial Services Limited	Redhill	A	0
 Global Education Explore Ltd	Rivermead Drive	A	0
 Global Marketing Company (Reading) Ltd	Reading	A	0
+Global Minds Limited	Rickmansworth	A	0
 Global Recruitment Kent	Ramsgate	A	0
 GLOBAL STAFFING SOLUTIONS LTD T/A YOUTILITIES	Rainham	A	0
 Globe Life Sciences	Richmond	A	0
@@ -1286,6 +1285,7 @@ GMTEX LIMITED	Rochdale	A	0
 GN Wellsprings Care Services	Rugby	A	0
 GNG BUSINESS LTD	Reading	A	0
 GNV JOINERY LTD	Romford	A	0
+Goddiva Limited	Romford	A	0
 GOGAANDCO LTD	Romford	A	0
 GOLD BRINK INC LTD	Romford	A	0
 GOLDCARZ LIMITED	Reading	A	0
@@ -1395,7 +1395,6 @@ Hartnell Brede Motors Limited	Rye	A	0
 Hase Fusion Limited	Reading	A	0
 Haslingden Discount Store Limited	Rossebdale	A	0
 Hassan Halwani T/A Subway Stores	Rochdale	A	0
-HATCH & ROCKET LTD T/A TRIBEZ STEAK & GRILL	Rochdale	A	0
 Hatigen Consulting Services Limited	Rainham	A	0
 Havilah Endeavours Ltd	Rotherham	A	0
 Havilah Prospects Limited	Romford	A	0
@@ -1482,7 +1481,7 @@ HOUSE THEORY LTD	Richmond	A	0
 HOUSECLIQUE PROPERTY DEVELOPERS LIMITED	Reading	A	0
 Howden Group Ltd	Renfrew	A	0,4
 HP Inc UK Limited	Reading	A	0,4
-HR Path UK Ltd	Rickmansworth	A	0
+HR PATH LEGACY LIMITED	Rickmansworth	A	0
 HRS Electrical Team Limited	Romford	A	0
 HRV ENTERPRISES LIMITED	Richmond	A	0
 HS Subs1 Ltd	Redditch	A	0
@@ -1632,7 +1631,6 @@ JJR ASSOCIATES	Redditch	A	0
 JK1 Developments Ltd	Romford	A	0
 JLA Limited	Ripponden	A	0,5,8
 JM CLARK LTD	Rettendon	A	0
-Jmazra Ltd T/A Johnnos Pizza	Reading	A	0
 JML Accountancy Services Ltd	Rochdale	A	0
 JMN Scotland Ltd	Rosyth	A	0
 JMS Janitorial Suppliers	Redhill	A	0
@@ -1819,11 +1817,13 @@ Lex Children Clothing Ltd	Rochdale	A	0
 Lex Motor Ltd	Rochdale	A	0
 Lexon UK Ltd	Redditch	A	0
 Leyden Kirby Associates Limited	Radcliffe	A	0
+LGFL Ltd	Reading	A	0
 Liberty Church	Rotherham	A	1,9,10
 Life Education Trust	Romford	A	0
 Lifeline Protect Ltd.	Rugby	A	0
 LIFESTYLE COMFORT LTD	Rochdale	A	0
 LIFESTYLE WINDOWS LIMITED	Romford	A	0
+LIFT ME OFF LTD	Reading	A	0
 LIGHT HOUSE SECURITY LIMITED	Rubery Birmingham	A	0
 Lighting Consultants Limited	Redditch	A	0
 LILIA HEALTHCARE LIMITED	Ruislip	A	0
@@ -1880,6 +1880,7 @@ Low Grange Quarry Ltd	Richmond	A	0
 LOWER RICHMOND PROPERTIES LIMITED	Richmond- London	A	0
 LOXDON FASHIONS LTD	Rochdale	A	0
 LTI TECHNOLOGY SOLUTIONS LIMITED	Reading	A	0,4
+Lubricants UK Limited	Reading	A	0
 Lubz Telecom Ltd	Reading	A	0
 Lucidworks UK Ltd	Reading	A	0,4
 Lumina Learning Limited	Reading	A	0
@@ -1920,6 +1921,7 @@ Mainway Insurance and Miica Services	Rochdale	A	0
 MAJD PETRO LTD	Reading	A	0
 Majeed Properties Limited	Rochdale	A	0
 Majestic Care Management Ltd	Romford	A	0
+Majestic Grounds Maintenance Ltd	Royston	A	0
 Major Travel Limited	Richmond	A	0
 Make-up Your Mind Ltd	Reading	A	0
 Makin Metal Powders (UK) Ltd	Rochdale	A	0,4
@@ -1967,6 +1969,7 @@ Maypree Healthcare Limited	Rotherham	A	0
 MAZ786 LTD	Romford	A	0
 MBT CONSULTANCY UK LTD	Reading	A	0
 Mcallister Olivarius	Reading	A	0
+MCD CARE LIMITED	Romsey	A	0
 McDev Healthcare Ltd	Rotherham	A	0
 McHale Komatsu Limited	Redditch	A	0
 McKeown Fine Foods Ltd	Rasharkin	A	0
@@ -1987,6 +1990,7 @@ MENG & WING LTD	Ringwood	A	0
 Mercer & Hole	Rickmansworth	A	0
 Merchants News Ltd. Sponsor Licence	Redland	A	0
 Mercury Computer Systems Limited	Reading	A	0,4
+Meridianis Global Ltd	Rochdale	A	0
 Meridiansoft Limited	Reading	A	0
 Merit HealthCare Ltd	Royal Wooton Basset	A	0
 MERLO UK LTD	Ringwood	A	0
@@ -2004,7 +2008,6 @@ MFG TON PENTRE SEERVICE STATION	Rhondda	A	0
 MHP Consulting UK Limited	Reading	A	0,4
 MHT Technology Limited	Richmond	A	0
 MIA DESIGN LIMITED	Richmond	A	0
-MIA Ecgoing Travel Limited	Reading	A	0
 MIAH'S LIMITED	Reading	A	0
 MiCiM Ltd	Reading	A	0
 MICKI'S NEWS	Raynerspark	A	0
@@ -2079,7 +2082,6 @@ Morleys	Rochester	A	0
 MORLISS FAST FOOD LTD	Ramsgate	A	0
 Morrell Capital Limited	Richmond	A	0
 Morrisons Core Services Limited	Redhill	A	0
-Mortimer West End Chapel CIO	Reading	A	1
 Mosdorfer CCL Systems Limited	Rutland	A	0
 MOTOR MAGIC LIMITED	Romford	A	0
 MOTORBIKES 4 YOU LIMITED	Rochdale	A	0
@@ -2142,7 +2144,6 @@ NASH CORPORATE SERVICES LIMITED	Rhyl	A	0
 National Instruments Corporation (UK) Ltd	Reading	A	0,4
 Natural Nails RD LTD T/A Natural Nails	Redditch	A	0
 NAVARA LODGE RESIDENTIAL CARE HOME	Reading	A	0
-NAWABS KITCHEN LONDON LTD	Romford	A	0
 Nayee and Sons Limited t/a The Chocolate Box	Radlett	A	0
 NAZ ENTERPRISES (RICHMOND) LTD	Richmond	A	0
 NAZ'S RASOI LIMITED	Rochester	A	0
@@ -2151,6 +2152,7 @@ Neara Software Ltd	Reading	A	0
 Ned Hine	Reading	A	11
 NeoKare Nutrition Ltd	Redditch	A	0
 Neom Engineering Limited	Redditch	A	0
+Nerdio UK Limited	Reading	A	0
 Ness M Care Services	Radlett	A	0
 Netelz Limited	Rochdale	A	0
 NETS International Limited	Redhill	A	0,4,7
@@ -2158,6 +2160,7 @@ NETTO ROMFORD LIMITED	Romford	A	0
 New Beginnings 16 plus	Romford	A	0
 New City Limits Ltd	Romford	A	0,3
 New Era Tex Ltd	Rainham	A	0
+NEW KENYA HALAL BUTCHERS LIMITED	Romford	A	0
 New Simply Indian ltd	Rhymney	A	0
 NEW TYRE WAREHOUSE LTD	Rainham	A	0
 New Ventures Worldwide CIO	Ryde	A	9
@@ -2186,7 +2189,7 @@ Nightingale Residential Care Home Ltd	Romford	A	0
 NIKILAN FOODS LTD	Redditch	A	0
 Nikken Kosakusho Europe Ltd	Rotherham	A	4
 NILKANTH LIMITED	Rainham	A	0
-NILKANTH RETAIL ENTERPRISE LTD	Rochdale	A	0
+Nilkanth Retail Enterprise Ltd	Rochdale	A	0
 NIMAL & SONS LTD t/a BP	Reading	A	0
 Nimrah Tradering Company Limited	Rochdale	A	0
 NINE BLESSINGS LIMITED	Romford	A	0
@@ -2214,7 +2217,6 @@ Northcourt Lodge Nursing Home	Reading	A	0
 Northwood Investors International Limited	Reading	A	0,4
 Nova Pangaea Technologies (UK) Limited	Redcar	A	0
 Novai Limited	Reading	A	0
-Novotek Solutions UK & Ireland Ltd	Rugeley	A	0
 NPS Trading Limited T/a Premier	Rayleigh	A	0
 NR FOODS LTD	Rainham	A	0
 NS Group of Industries LTD	Romford	A	0
@@ -2404,7 +2406,6 @@ Platinum Stud Ltd	Reading	A	0
 PLAZA SERVICES LIMITED	Rugby	A	0
 Plus 39 Limited	Rochester	A	4
 POE Pastry LTD	Rugeley	A	0
-Pookie Richmond Ltd	Richmond	A	0
 Poplar Developments Limited	Rotherham	A	0
 Poplars Care Home t/as APPCOURT LIMITED	Ruislip	A	0
 Porsche Cars GB Ltd.	Reading	A	0,4
@@ -2449,7 +2450,6 @@ Prime Events International Limited	Rochdale	A	3
 Prime Healthcare UK Ltd	Rainhill	A	0
 PRIME LATE SHOP LTD	Rochdale	A	0
 Primrose Community Healthcare Limited	Rochester	A	0
-Priority Choice Health Care Limited	Rotherham	A	0
 Priory Veterinary Surgeons Ltd	Reigate	A	0
 PRISMPARADOX LIMITED	Reading	A	0
 Pristine Linen Ltd	Rochester	A	0
@@ -2515,7 +2515,6 @@ Queen Anne's School	Reading	A	0
 Questo Technologies Ltd	Reading	A	0
 QUICK LINK CONSULTANCY LIMITED	Rainham	A	0,4
 Quick Solz Limited	Romford	A	0
-QUICK STOP AUTOS LTD	Romford	A	0
 Quick Up Limited	Rochdale	A	0
 QUMIN TAKEAWAY LTD T/A Qumin	Reading	A	0
 R & S Benning Limited T/A Your Local Convenience Store	Reading	A	0
@@ -2567,7 +2566,6 @@ Raven Housing Trust	Redhill	A	0
 Rawtenstall Cricket Club	Rawtenstall	A	11
 Rayleigh Visionplus Ltd t/a Specsavers	Rayleigh	A	0
 RAYNET RECRUITMENT AGENCY LTD	Romford	A	0
-RBA PAYROLL SERVICES LTD	Romford	A	0
 RBS HOTEL	Rochester	A	0
 RCC TRADING LTD	Romford	A	0
 RCCG King's Tower Assembly	Redhill	A	1
@@ -2807,7 +2805,6 @@ S & B STORES LTD	Reading	A	0
 S & D Components Ltd TA RAF Group	Rainham	A	0
 S & M CONVENIENCE LIMITED	Redditch	A	0
 S & S Globetrotter Limited	Royal Wootton Bassett	A	0
-S & S Group Ltd TA Pepes Piri Piri	Reading	A	0
 S Felts Limited	Rochdale	A	0
 S K Motors Reading Limited	Reading	A	0
 S&T SIDHU LTD	Reading	A	0
@@ -2990,7 +2987,6 @@ Slimstock Ltd	Redditch	A	0
 Slipshoe Street Dental Surgery	Reigate	A	0
 Small Steps SFP	Richmond	A	0
 SMART DEVICE SOLUTIONS LIMITED	Reading	A	0
-Smart Home Visits Ltd	Rotherham	A	0
 SMART SAP LOGISTICS LIMITED	Redhill	A	0
 Smart Vision IT Solution Limited	Reading	A	0
 SMARTBISERVICES LTD	Rochdale	A	0
@@ -3066,6 +3062,7 @@ St. Edwards C of E Primary School	Romford	A	0
 St. Elmo Care Ltd	Ringwood	A	0
 St. Jude Care Homes Ltd	Raunds	A	0
 St.Peter's Mar Thoma Church East Area,London-UK	Romford	A	1
+STAPE ONLINE LTD	Richmond	A	0
 STAR LITE SUPPORT SERVICES LIMITED	Rainham	A	0
 Star Marketing & Distribution Limited	Ruislip	A	0
 Starfish Technologies Limited	Reading	A	0
@@ -3346,7 +3343,6 @@ Total Extraction Solutions Ltd	Rotherham	A	0
 Total Health Care Solutions Pvt Ltd Limited	Retford	A	0
 Total Health Support and Training Services Ltd	Reading	A	0
 Total Therapy London LTD	Ruislip	A	0
-TotalEnergies Renewables UK Ltd	Redhill	A	0,4
 TOURHERO LTD	Rugeley	A	0
 Tower House Dental Clinic	Ryde	A	0
 Tower House Practice	Runcorn	A	0
@@ -3357,6 +3353,7 @@ TR GRANTS LIMITED	Romford	A	0
 Traackr	Richmond	A	0
 Trade Remedies Authority	Reading	A	0
 Transforming Lives Educational Trust	Rugby	A	0
+Transitions care (West Midlands) limited	Rowley Regis	A	0
 Transmec UK Ltd	Redditch	A	0
 TRANSMIT SECURITY UK LTD	Reading	A	0,4
 Travel Basket Limited	Reading	A	0
@@ -3367,7 +3364,6 @@ Treeton Grange LTD	Rotherham	A	0
 TRIBAL CONSULTING LTD	Royston	A	0
 Triclover Limited	Romford	A	0
 Tricon Foodservice Consultants Limited	Romford	A	0
-Tricon Infotech UK Limited	Reading	A	0,4
 Trident Engineering Consultants	Renfrew	A	0
 Trigon Fire Safety	Richmond	A	0
 Trinity 365 Care Ltd	Richmond upon Thames	A	0
@@ -3509,7 +3505,6 @@ Vocera Communications UK Ltd	Reading,	A	0,4
 Volac Milk Replacers Limited	Royston	A	0,4
 VOLUNTARY ACTION ROTHERHAM LIMITED	Rotherham	A	0
 VRD Consultancy Ltd	Rickmansworth	A	0
-VRD Networkers Limited	Rickmansworth	A	0
 VVL Construction Ltd	Reading	A	0
 VVVS 2 LTD	Reading	A	0
 Vyakti Vkas Limited	Reading	A	0

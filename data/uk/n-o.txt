@@ -15,7 +15,6 @@
 3AK (Online) Limited	Bradford	A	0
 3AK Online Limited	Bradford	A	0
 3D Coffee (Oadby) Limited T/A Costa Coffee	Dartford	A	0
-45 Gleneagles Close , South Oxhey	Watford	A	0
 7 ES OUTSOURCE LTD	London	A	0
 7 Oaks News & Wine Store	Sevenoaks	A	0
 A & A CORPORATION LTD T/A HOLYBOURNE SHOP & POST OFFICE	Alton	A	0
@@ -231,6 +230,7 @@ BAO YAN T/A OSCAR	London	A	0
 Baraka Oil & Gas Ltd	Barking	A	0
 Barber Osgerby Limited	London	A	0
 Barefoot OXford Ltd	Oxford	A	0
+BARFIA ONLINE LTD	Wolverhampton	A	0
 Bargain Online Ltd	Hounslow	A	0
 BARNES OFFSHORE LIMITED	Sittingbourne	A	0
 Barnsdale in Rutland Group Ownership Management Co Ltd	Rutland	A	0
@@ -292,6 +292,7 @@ Bioren Ltd trading as Planet Organic	London	A	0
 Birchgrove Mini Market & Post Office	Swansea	A	0
 Bird On The Wire Events	London	A	3
 Bird Overseas Holdings Limited	London	A	0,4
+Birmingham Open Media Community Interest Company	Birmingham	A	0
 Birmingham Opera Company	Birmingham	A	3
 Bishop Cleeve Post Office	Cheltenham	A	0
 BISLEY POST OFFICE	Surrey	A	0
@@ -839,6 +840,7 @@ Gameup Online Ltd	London	A	0
 Gandhi Oriental Foods Limited	London	A	0
 Gansam London Office	London	A	4
 Garbhadhana Ltd t/a Imaginatal Oxford	Oxford	A	0
+Garden Studios Operations Limited	London	A	0
 GARDNER AEROSPACE OPERATIONS UK LIMITED	Derby	A	0
 Garsington Opera Ltd	Stokenchurch	A	0,3
 GCH Operations Holdings LTD	Uxbridge	A	0
@@ -1023,7 +1025,6 @@ Hope Church Orpington	Orpington,	A	1,9,10
 Hope Vineyard Church Oxford	Oxford	A	0,1,10
 Horsham Visionplus Ltd T/A Specsavers Opticians	Horsham	A	0
 Hotelflex Limited trading as Officely	London	A	0
-Housden & Sjoholm Ltd - trading as Outpost	London	A	0
 House of the Open Door	Broadway	A	9
 HOUSE ON THE ROCK	London	A	0,1,10
 House On The Rock Christian Ministry	Welwyn Garden City	A	0,1
@@ -1168,12 +1169,11 @@ JR PADGATE STORES LIMITED T/A PADGATE LANE POST OFFICE	Warrington	A	0
 JRI Orthopaedics Limited	Sheffield	A	0
 JSR Opticians	Manchester	A	0
 Juergen Matthes Student Organisation	Eastbourne	A	0
-Julius Oshafi T/A IL Pellegrino	Watrord	A	0
 Juro Online Limited	London	A	0
 Jury O'Shea LLP	London	A	0
 Just Go Out Ltd	Birmingham	A	0
 JUST ONE HEALTH & SOCIAL CARE LIMITED	Liverpool	A	0
-JUST ORDER ONLINE LIMITED	London	A	0
+JUST ORDER ONLINE LIMITED	Corby	A	0
 Just Orthodontics Ltd	London	A	0
 JWM Law Offices Limited	London	A	0,2
 K F ORIENTAL LIMITED	Lancaster	A	0
@@ -1227,7 +1227,6 @@ Korea Tourism Organization	London	A	0,4,5
 KOREA VENTURE INVESTMENT CORPORATION EUROPE OFFICE	London	A	0,2,4
 KP O2 LTD	London	A	0
 KP O2 LTD t/a Kitchen Pizzeria	London	A	0
-KPH Paradise Ltd T/A One Stop	Birmingham	A	0
 KPI OCEANCONNECT UK LTD	London	A	0
 Krishnaswamy Ramkumar T/A Manorbier Stores & Post Office	Tenby	A	0
 KSHA TRADING LTD T/A SEAMILLS LONDIS POST OFFICE	Bristol	A	0
@@ -1286,7 +1285,7 @@ Liana I Budurin T/A Optident Dental Clinic	Colchester	A	0
 Liberty Optimum Care Ltd	Preston	A	0
 Lifealike Limited (T/A onefinestay)	London	A	0,4
 LIFESTYLE CARE (NORTH EAST) OPCO LTD	Newcastle upon Tyne	A	0
-LIFT ME OFF Ltd	London	A	0
+LIFT ME OFF LTD	Reading	A	0
 Lighthouse One UK Limited	London	A	0,4
 Lightsky Group Operations Limited	Bristol	A	0
 LILY (OXFORD) LTD	Oxford	A	0
@@ -1444,11 +1443,12 @@ Mini Mart One Limited T/A Mini Mart	London	A	0
 Minuteman Press Oxford Ltd	Oxford	A	0
 Miranda Limited T/A Om Double Glazing	London	A	0
 Mirchi Original Limited	Cardiff	A	0
-MIRPUR OVERSEAS IT LTD	London	A	0
+MIRPUR OVERSEAS IT LTD	Woking	A	0
 MISS ONE LTD	Cheetham Hill	A	0
 Mission Ghana Prayer Outreach Ministry Ltd	London	A	0,1
 Mitsubishi Electric Corporation - UK office	London	A	2,4
 Mitsubishi Materials Corporation, London Office	London	A	4
+Mitti Operations (UK) Limited	Manchester	A	0,4
 MK E1 FOOD LTD T/A OODLES CHINESE	Ilford	A	0
 MKP PRESTON LTD T/A GOOSNARGH STORES & POST OFFICE	Preston	A	0
 MKV Omega Limited	Cheadle	A	0
@@ -1880,7 +1880,7 @@ Obcon Solutions Ltd	Crewe	A	0
 OBD GLOBAL LTD	London	A	0
 OBE London Limited	London	A	0,4
 Obee Ltd T/A Bliss Care Home	Southend-On-Sea	A	0
-Obelisk Legal Support Solutions Limited	Aylesbury	A	0
+Obelisk Legal Support Solutions Limited	London	A	0
 Obelisk Networks (UK) Ltd	Fareham	A	0
 Oberix Group Ltd	London	A	0,4
 Oberlanders Architects LLP	Edinburgh	A	0
@@ -1914,7 +1914,7 @@ OBS Hotel Limited	London	A	0
 OBS Medical	Cirencester	A	0
 Observational and Pragmatic Research International Ltd	Sankence	A	0
 OBSERVATORY NEWS SLOUGH LIMITED	Slough	A	0
-Observe Care Limited	Eastleigh	A	0
+Observe Care Limited	Southampton	A	0
 Obsidian Archernar	London	A	0
 Obsidian Healthcare Group	Milton Keynes	A	0
 OBSIDIANOS LIMITED	London	A	0
@@ -2006,6 +2006,7 @@ OCEANWAY CARE LTD	Birmingham	A	0
 OceanWise Limited	Alton	A	0
 Oceonix Services Limited	London	A	0
 OCF SOLUTIONS LTD	Omagh	A	0
+OCG Software Ltd	Lincoln	A	0
 Ochil Tower School	Auchterarder	A	0,9
 OCHILTREE STORES LTD	Scotland	A	0
 Ochre Bio	Oxford	A	0
@@ -2081,7 +2082,7 @@ Odfjell Drilling Ltd	Aberdeen	A	0,4
 Odfjell Technology (UK) Ltd	Aberdeen	A	0,4
 Odfjell Technology Ltd	Aberdeen	A	0,4
 ODG Construction, Ltd.	Petts Wood	A	0
-Odhin limited	London	A	0
+Odhin Limited	London	A	0
 ODI Global	London	A	0
 Odicci Limited	London	A	0
 Odin Medical Ltd	London	A	0,12
@@ -2326,6 +2327,7 @@ Old School Barbers	London	A	0
 OLD SCHOOL HOUSE	Longwick	A	0
 Old School House Surgery	Great Bedwyn	A	0
 Old Silhillians Hockey Club, The Old Silhillians Associaton Limited	Solihull	A	0
+Old Spike Roastery CIC	London	A	0
 Old Square Dental Practice Partnership (Ravi Panesar)	Warwick	A	0
 Old Stone Ltd T/A Old Stone Vets	Alston	A	0
 Old Swan Health Centre Group Practice	Liverpool	A	0
@@ -2365,6 +2367,7 @@ Oldham Food Store Limited	Oldham	A	0
 Oldham GHCSRC	Oldham	A	0
 Oldham Groceries UK Ltd t/a Oldham Superstore	Oldham	A	0
 OLDHAM KEBAB, PERI PERI LIMITED	Oldham	A	0
+Oldham Rugby League Football Club 1876 Limited	Lees	A	11
 Oldham Rugby League Football Club 1876 Limited	Oldham	A	11
 Oldham service centre	Oldham	A	0
 Oldhams of Westcliff Ltd	Westcliff	A	0
@@ -2420,7 +2423,6 @@ Oliver James Homes Ltd	Guildford	A	0
 Oliver Law Security Ltd	Doncaster	A	0
 Oliver Marketing	London	A	0,3,4
 OLIVER ROBERTS LTD	London	A	0
-OLIVER SERVICES LTD	Willenhall	A	0
 Oliver Sweeney UK Limited	London	A	0
 Oliver Townend Eventing Ltd	Ellesmere	A	0
 Oliver Walton Ltd	London	A	0
@@ -2463,7 +2465,6 @@ OLYMPIA FOODS T/A KRYSTALS	London	A	0
 OLYMPIAA LTD	Leicester	A	0,3
 Olympus Automation Limited	Peterborough	A	0
 Olympus Dairy UK Ltd	Wolverhampton	A	0
-Olympus Opco Ltd	Colchester	A	0
 Olyvon Limited	London	A	0
 OM Beers & Minerals Ltd T/A M G Beers & Minerals	Iver	A	0
 Om Bikes Limited	Wembley	A	0
@@ -2558,7 +2559,6 @@ Omer Tiroche gallery ltd	London	A	0
 OMERS Europe Limited	London	A	0
 OMERS Infrastructure Europe Limited	London	A	0,4
 OMERS Private Equity Europe Limited	London	A	0,4
-Ometis Ltd	Market Harborough	A	0
 OMEX Agriculture Ltd.	Lincoln	A	0
 Omex Environmental Limited	King's Lynn	A	0
 Omex Property Services Ltd	Luton	A	0
@@ -2582,10 +2582,12 @@ Omkar Traders Ltd	Wembley	A	0
 OML Belfast Limited	Belfast	A	11
 Omlet Ltd	Banbury	A	0
 OMM & KHUSHI HOSPITALITY LTD	Bath	A	0
+Omma Ltd	London	A	0
 OMMAX GMBH	London	A	0,4
 Omnam Investment Group UK LTD	London	A	0
 Omnam UK Limited	London	A	0
 Omnav Limited T/A Chris's Motel	High Wycombe	A	0
+Omne Capital Limited	London	A	0
 Omnea Limited	London	A	0
 Omnes Europe Limited	London	A	0
 Omnes Healthcare Limited	London	A	0
@@ -2674,6 +2676,7 @@ On the Morrow Limited	Stratford, London	A	0
 ON THE MUNCHIES LTD	Redditch	A	0
 On The Point marketing Limited T/A Point Marketing	London	A	0
 On time care	Basingstoke	A	0
+ON TIME CARE LTD	Basingstoke	A	0
 ON TIME WATCHES LTD T/A WILLESDEN JEWELLERS	London	A	0
 On Track Education Services	Bedford	A	0
 ON TRAVELS LIMITED	Bury	A	0
@@ -2723,10 +2726,8 @@ ONE CAR PLANET LTD	Ilford	A	0
 ONE CARDS & STATIONERY LTD	Ilford	A	0
 ONE CHECHI LTD	London	A	0
 One Church Brighton	Brighton	A	0,10
-One Church Leicester	Leicester	A	9
 One Circle Events Ltd	London	A	0
 One City Global Ltd	London	A	0
-One Click Crazy Deals Limited	Leicester	A	0
 One Clinic Ltd T/A MCR Implant Centre	Manchester	A	0
 One Community Hampshire And Dorset ltd	Southampton	A	0
 One Community Link	Stockton on tees	A	0,9
@@ -2777,13 +2778,14 @@ One Peak Partners LLP	London	A	0
 One Plus Restaurant Limited	Manchester	A	0
 One Point Consulting Ltd	London	A	0
 One Polo Limited	Maidstone	A	0
+One Pool And Spa Wellness Manufacturing Trade Ltd	Beverley	A	0
 One Rebel Ltd	London	A	0
 One Represents Ltd	London	A	0,3
 One Retail Group Limited	London	A	0
 One Risk Africa Ltd	London	A	0
 One School Group Limited	London	A	0
 One Scientific Ltd	Bristol	A	0
-One Search Ltd	Mayfair	A	0
+One Search Ltd	London	A	0
 One Sightsolutions LTD	Eastleigh	A	0
 One Sixty Fundraising Limited	Leeds	A	0
 ONE SOURCE ACCOUNTANCY SERVICES LTD	Glasgow	A	0
@@ -3167,7 +3169,6 @@ OPTIFARM LTD	Chesterfield	A	0
 Optigenomics Limited	Oxford	A	0
 Optility Limited	Birmingham	A	0
 Optilogic UK Ltd	Birmingham	A	0
-OPTIM SYSTEM LTD	Baldock	A	0
 Optima Accountants Ltd	Cardiff	A	0
 OPTIMA CARE GROUP LLP	West On Supermare	A	0
 Optima Consulting Partners Limited	London	A	0
@@ -3308,7 +3309,6 @@ ORACLE CONSTRUCTION PROJECTS LTD	Bolton	A	0
 Oracle Corporation UK Limited	Reading	A	0,4
 Oracle Dental Group	Colchester	A	0
 Oracle Financial Services Software B.V.	London	A	0,4
-ORACLE FOOD BELFAST LTD	Belfast	A	0
 Oracle Solicitors and Consultants Ltd (Trading as Oracle Law Global)	London	A	7
 OracleBio Ltd	Motherwell	A	0
 ORAL CREATIONS DENTAL LABORATORY LTD	Weybridge	A	0
@@ -3460,6 +3460,7 @@ ORDERSYS LIMITED	London	A	0
 Ordevo Limited	Ilford	A	0
 Ordinary Lifestyles	Failsworth	A	0
 Ordnance Survey Ltd	Southampton	A	0
+Ordoclub Ltd	Altrincham	A	0
 Ordtek Ltd	Colchester	A	0
 Ordu Consultancy Ltd	London	A	0
 ORDU LIMITED	Southampton Hampshire	A	0
@@ -3793,7 +3794,6 @@ OTC Direct Services LTD	Sheffield	A	0
 OTC Europe LLP	London	A	0,4
 OTDC LIMITED	Aberdeen	A	0
 OTDS LTD	Redhill	A	0
-OTE PLC	London	A	0
 OTEL SOLUTIONS LTD	London	A	0
 OTERRA UK LIMITED	Holbeach	A	0
 Other People's Sculpture Limited	London	A	0
@@ -3822,7 +3822,6 @@ Ottery St Mary Station	Ottery St. Mary	A	0
 Ottewill Silversmiths & Jewellers Limited	Ashford	A	0
 Otto Bock Healthcare PLC	Egham	A	0,4
 Otto Car Limited	London	A	0,6
-Otto Parade Limited	Chislehurst	A	0
 OTTO UHA LTD	Chorley,	A	0
 OTTO&BEK LTD	Kent	A	0
 Otto's Garage Limited	Bristol	A	0
@@ -3840,7 +3839,6 @@ Oujla Group Ltd	Glasgow	A	0
 Ouka London Ltd	London	A	0
 Oundle School	Peterborough	A	0,3,9
 Oundle Town Cricket Club	Peterborough	A	11
-Ounje Adun Ltd (Africfood)	Cambridge	A	0
 Ouno Creative	Farnborough	A	0
 Our Care Your Way Ltd	Liverpool	A	0
 our Daily Bread Ministries Trust	Carnforth	A	0
@@ -4140,6 +4138,7 @@ Oxford Semantic Technologies Limited	Oxford	A	0
 Oxford Sigma Limited	Oxford	A	0
 Oxford Space Systems Ltd	Harwell Oxford	A	0
 Oxford Specsavers Limited	Oxford	A	0
+Oxford Technical Solutions Limited	Bicester	A	0
 Oxford Terrace & Rawling Road Medical Group	Newcastle Upon Tyne	A	0
 Oxford Tiles Limited	Oxford	A	0
 Oxford United Football Club Limited	Oxford	A	0,11
@@ -4313,7 +4312,7 @@ Power On Connections Ltd	Coventry	A	0
 PPRR LTD T/A GURKHA OVEN	Spalding	A	0
 PRANAVI LIMITED T/AS BEST ONE	Liverpool	A	0
 Prasanna 81 Limited T/A Penwerris Post Office	Falmouth	A	0
-Precision Ortho Labs Ltd (T/AS -Precision Full Service Dental / @pfsdental	Cardiff	A	0
+Precision Ortho Labs Ltd (T/AS -PFSDental)	Cardiff	A	0
 Predator Nutrition Online	Leeds	A	0
 Premier Heyside Ltd T/A Heyside Mini Market, Premier and Post Office	Oldham	A	0
 Premium Taste Ltd t/a Peri Peri Original	Watford	A	0
@@ -4627,6 +4626,7 @@ Spencer Ogden Ltd.	London	A	0
 SPENCER ROAD LLP T/A THE OMERTA GROUP	London	A	0
 Spice Garden (Ocean Road) Ltd T/A Spice Garden	Tyne and Wear	A	0
 SPICE OCEAN LTD	Sunderland	A	0
+Sports Fan Outreach International	Birmingham	A	1
 SPORTS LOUNGE OADBY LIMITED	Leicester	A	0
 Spot On Accountants Ltd	Watford	A	0
 Spot on computers Limited	Rochdale	A	0
@@ -4648,7 +4648,6 @@ St Olave's and St Saviour's Schools Foundation CIO	Orpington	A	0
 St Olave's Prep School	London	A	0
 ST OLAVES LIMITED	London	A	0
 St Oswald's Hospice	Newcastle upon Tyne	A	0
-St Oswalds Care Home	Warrington	A	0
 St Saviour's & St Olave's Church of England School	London	A	0
 St Stephens Visionplus Limited T/A Specsavers Opticians	Norwich	A	0
 ST. ERMIN'S OPERATING (UK) LIMITED	London	A	0
@@ -4661,6 +4660,7 @@ Stalwart Odrit Achievers Ltd	Wolverhampton	A	0
 Stamp Out Poverty	London	A	0
 Standard Oxford 03 Limited	Oxford	A	0
 Standing on Giants Ltd.	Brighton	A	0
+STAPE ONLINE LTD	Richmond	A	0
 Star 5 in One	Glasgow	A	0
 STAR ORIENTAL TRADING LTD	Southampton	A	0
 Star Projections Limited T/As Walfinch Oxfordshire	Wantage	A	0
@@ -4679,6 +4679,7 @@ Stepping Out Inns LTD T/A The Hare & Hounds	Biggleswade	A	0
 STERLING OAK UK LTD	Peterborough	A	0
 Stichting Oxfam International	Oxford	A	0,4,9
 Stockton on Tees Borough Council	Stockton on Tees	A	0,3
+Stoneferry Post Office And Jackpot	Hull	A	0
 Stow News and Post Office	Stow on the Wold	A	0
 Streatham Hill Off Licence Ltd	London	A	0
 Strongarm Operations Limited t/a The London Reign	London	A	0
@@ -4739,7 +4740,7 @@ Talon Outdoor Limited	London	A	0,4
 Tandoori Oven Ltd	Watford	A	0
 Taste Of Its Own Restaurants Ltd T/A Koinonia South Indian Restaurant	Newark On Trent	A	0
 Tata International West Asia DMCC Rep Office	London	A	0,4
-Tax On Time Limited	Hayes	A	0
+Tax On Time Limited	Slough	A	0
 TB Resort Operations Limited	Sutton Coldfield	A	0
 TCCW Operating 2 Ltd	London	A	0
 Tea on the Green	Exeter	A	0
@@ -4922,6 +4923,7 @@ The Ormsby Group Ltd	Denmead	A	0
 The Orpheus Center	Godstone	A	0
 The Orthodontic Centre (Reading) Ltd	Reading	A	0
 The Orthodox Monastery of all Celtic Saints	Isle of Mull	A	1
+The Orthotic Works Ltd	York	A	0
 The OT Practice	Hook	A	0
 The Other House Opco Holdings Limited	London	A	0
 The Other Media Limited	London	A	0
@@ -5037,6 +5039,7 @@ TUPSLEY POS LIMITED T/A Tupsley Post Office & Store	Hereford	A	0
 TURKIYE HALK BANKASI A.S. (LONDON REPRESENTATIVE OFFICE)	London	A	0
 Turret Orthodontics Limited	Sale	A	0
 TUTOR HUB ONLINE LIMITED	Bradford	A	0
+Twelve Oaks (RFE) LLP	Windlesham	A	11
 Twelve Oaks Software Ltd	York	A	0
 Twenty One Engineering	Great Dunmow	A	0
 Two Oceans Limited T/A Cafe Zen	Burton on Trent	A	0
@@ -5113,6 +5116,7 @@ Village Convenience Store ltd & Post Office	Much Hadham	A	0
 Virtual Operations UK	London	A	0
 VISAGE ORTHODONTICS ABERDEEN LTD	Aberdeen	A	0
 Vision Old Field Equipment Limited	Morden	A	0
+Vision One Safety Solutions Ltd	Crewe	A	0
 Visionplus (Cornwall) Limited T/A Specsavers Opticians	Camborne	A	0
 Visionplus (Salisbury) Ltd T/A Specsavers Opticians	Salisbury	A	0
 Vito's Osteria Ltd. T/A Vito's Osteria	Sunderland	A	0
@@ -5152,6 +5156,7 @@ Welsh National Opera Limited	Cardiff	A	0,3
 WEST DRAYTON POST OFFICE	West Drayton	A	0
 West End Osteopathy	London	A	0
 West Green House Opera Ltd	Alton	A	3
+West Oak Joinery Ltd	Letchworth Garden City	A	0
 WEST OAK JOINERY LTD.	Letchworth Garden City	A	0
 West One Manor Hotel Ltd	Northampton	A	0
 WESTBROOK RETAIL LTD T/A FLAMSTEAD VILLAGE STORE & POST OFFICE	St Albans	A	0
