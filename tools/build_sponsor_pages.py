@@ -931,6 +931,7 @@ def build_us(sitemap):
                      [("Home", ""), ("US H-1B sponsors", HUB), ("%s, %s" % (c, st), fname)], mod)
         open(fname, "w", encoding="utf-8", newline="\n").write(out); sitemap[fname] = mod; n_pages += 1
     # jobs
+    US_TECH = re.compile(r"Software|^Computer|Data Scientist|Database|Network and Computer|Information Security|Information Technology")
     for j, fname, pos, n_emp, sts in job_pages:
         rows = by_job[j]
         low = j[0].lower() + j[1:]
@@ -949,6 +950,8 @@ def build_us(sitemap):
         out = render(sh, fname, f"H-1B Sponsors for {j}: Top {min(US_CAP, n_emp)} Employers", f"{num(n_emp)} employers filed for H-1B {low}. See the top sponsors, where the jobs are and median salaries, from US Department of Labor data.",
                      "US Department of Labor data", f"H-1B sponsors for {low}", f"Employers with certified H-1B filings in this job category, {period}.", body, faq,
                      [("Home", ""), ("US H-1B sponsors", HUB), (j, fname)], mod)
+        if US_TECH.search(j):  # tech occupations: the tech partner strip (techstrip.js) above the live jobs
+            out = out.replace('<script src="cvjobs.js', '<script src="techstrip.js?v=1"></script>\n  <script src="cvjobs.js', 1)
         open(fname, "w", encoding="utf-8", newline="\n").write(out); sitemap[fname] = mod; n_pages += 1
     # hub with the search
     opts = "".join(f'<option value="{s}">{esc(names[s])}</option>' for s in sorted(names, key=lambda s: names[s]))
