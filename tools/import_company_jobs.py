@@ -369,11 +369,15 @@ def shell():
 
 
 def versions():
+    # The newest version of each script is the one the homepage loads (the old source page was removed in December 2026,
+    # and the job pages then kept loading old copies of these scripts).
     v = {}
-    src = open(os.path.join(ROOT, "talk-to-someone-living-in-canada.html"), encoding="utf-8").read() if os.path.exists(os.path.join(ROOT, "talk-to-someone-living-in-canada.html")) else ""
-    for f, d in (("next-step.js", "10"), ("wjfeed.js", "7"), ("cvjobs.js", "17")):
+    src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    for f in ("next-step.js", "wjfeed.js", "cvjobs.js"):
         m = re.search(re.escape(f) + r"\?v=(\d+)", src)
-        v[f] = m.group(1) if m else d
+        if not m:
+            raise RuntimeError("index.html no longer loads %s: take its version from another page" % f)
+        v[f] = m.group(1)
     return v
 
 

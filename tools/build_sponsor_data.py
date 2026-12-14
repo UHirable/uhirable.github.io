@@ -54,6 +54,8 @@ def build_uk():
         if len(r) < 5:
             continue
         name, city, rating, route = clean(r[0]), nice_place(r[1]), clean(r[3]), clean(r[4])
+        if city.lower() in ("none", "n/a", "na", "null", "-"):  # the register has a few sponsors with no real town
+            city = ""
         if not name:
             continue
         if route not in routes:
