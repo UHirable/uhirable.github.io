@@ -1008,9 +1008,18 @@ def pay_range(a):
 
 
 def pay_job_name(soc):
-    n = re.split(r"/|,| and ", soc)[0].strip()
+    """Short singular name of a job category for titles and sentences. Every category must get its own name:
+    "Computer and Information Research Scientists" keeps its whole name (cutting at "and" left just "computer",
+    the same as another category), and the R&D / Non R&D versions of one job say so in front."""
+    base, _, tail = soc.partition(",")
+    variant = {"r&d": "R&D ", "non r&d": "non-R&D "}.get(tail.strip().lower(), "")
+    n = base.split("/")[0].strip()
+    head, sep, _ = n.partition(" and ")
+    if sep and len(head.split()) > 1:  # "Software Quality Assurance Analysts and Testers" -> the first role
+        n = head
     n = n[:-1] if n.endswith("s") and not n.endswith("ss") else n
-    return n[0].lower() + n[1:] if not n.startswith(("Information", "Computer", "Software", "Data", "Network")) else n.lower()
+    n = n[0].lower() + n[1:] if not n.startswith(("Information", "Computer", "Software", "Data", "Network")) else n.lower()
+    return variant + n
 
 
 def build_us_pay(sitemap):

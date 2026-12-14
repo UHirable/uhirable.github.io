@@ -126,8 +126,57 @@ def main():
         if len(fs) > 1:
             for f in fs:
                 s, m0, t, d, nt2, _ = plan[f]
-                if d != nd2 and not f.startswith("careers-"):
-                    plan[f] = (s, m0, t, d, nt2, cut_words(d, DMAX))
+                pg = re.search(r"-(\d+)$", f[:-5])  # page 2 of a list starts with the same words as page 1
+                if f.startswith("careers-") or (d == nd2 and not pg) or d.startswith("Page "):
+                    continue
+                plan[f] = (s, m0, t, d, nt2, cut_words(("Page %s. " % pg.group(1) if pg else "") + d, DMAX))
+    # Two job pages must not end up with one title. When shortening made them the same (the part in brackets or the
+    # place was what told them apart), the full job name is kept and cut at a word instead. When the company itself lists
+    # one job twice under two references, each page shows its reference.
+    by_title = {}
+    for f, v in plan.items():
+        by_title.setdefault(v[4], []).append(f)
+    for nt2, fs in by_title.items():
+        if len(fs) < 2 or not all(f.startswith(("careers-", "job-")) for f in fs):
+            continue
+        fulls = set()
+        for f in fs:
+            og = re.search(r'<meta property="og:title" content="([^"]*)"', plan[f][0])
+            fulls.add(html.unescape(og.group(1)) if og and f.startswith("careers-") else plan[f][2])
+        if len(fulls) == 1:
+            # The company lists this one job under two references. The newest page is the main one and the
+            # others point to it with a canonical link, so Google keeps one of them.
+            main = max(fs, key=lambda f: (int(re.search(r"-(\d+)$", f[:-5]).group(1)) if re.search(r"-(\d+)$", f[:-5]) else 0, f))
+            for f in fs:
+                if f != main:
+                    s0, m0, t, d, a, b = plan[f]
+                    s1 = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + "https://uhirable.com/" + main[:-5] + m.group(2), s0, count=1)
+                    if s1 != s0:
+                        open(f, "w", encoding="utf-8", newline="\n").write(s1)
+                        plan[f] = (s1, m0, t, d, a, b)
+            continue
+        used = set()
+        for f in fs:
+            s, m0, t, d, _, nd2 = plan[f]
+            og = re.search(r'<meta property="og:title" content="([^"]*)"', s)
+            full = html.unescape(og.group(1)) if og and f.startswith("careers-") else t
+            m = re.match(r"(.+?) at (.+?)(?: – (.+))?$", full)
+            cands = []
+            if m:
+                job, co, loc = m.group(1), m.group(2), m.group(3)
+                loc1 = loc.split(",")[0].split(" or ")[0].strip() if loc else ""
+                tails = [f" at {co} – {loc1}"] if loc1 else []
+                tails.append(f" at {co}")
+                cands = [cut_words(job, TMAX - len(x)) + x for x in tails if TMAX - len(x) >= 20]
+            ref = re.search(r"-([0-9a-f]{6,})$", f[:-5])
+            if ref:
+                tag = " #" + ref.group(1)[-7:]
+                cands += [cut_words(c, TMAX - len(tag)) + tag for c in ([nt2] + cands)]
+            pick = next((c for c in cands if c not in used and len(by_title.get(c, [])) == 0), nt2)
+            used.add(pick)
+            if pick != nt2:
+                tagged = ref and pick.endswith("#" + ref.group(1)[-7:])
+                plan[f] = (s, m0, t, d, pick, (nd2.rstrip() + " Job reference " + ref.group(1) + ".") if tagged and "Job reference" not in nd2 else nd2)
     esc = lambda x: html.escape(x, quote=True)
     for f, (s, m0, t, d, nt2, nd2) in plan.items():
         o, slug = s, f[:-5]
