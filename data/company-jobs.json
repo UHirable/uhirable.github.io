@@ -412,13 +412,6 @@
 "file": "careers-synthesia-senior-brand-designer-web-e08b2b7cf5c8.html",
 "title": "Senior Brand Designer, Web"
 },
-"ashby:synthesia:621e1d72-ed10-437a-8906-2d42d3776eaf": {
-"company": "Synthesia",
-"country": "GB",
-"date": "2026-11-06",
-"file": "careers-synthesia-lead-brand-designer-experiential-2d42d3776eaf.html",
-"title": "Lead Brand Designer, Experiential"
-},
 "ashby:synthesia:750a84e6-aeeb-417c-8757-8e5b8905d853": {
 "company": "Synthesia",
 "country": "GB",
@@ -489,12 +482,12 @@
 "file": "careers-adyen-senior-payments-partnerships-manager-mastercard-8447135.html",
 "title": "Senior Payments Partnerships Manager - Mastercard"
 },
-"greenhouse:adyen:8456758": {
+"greenhouse:adyen:8469297": {
 "company": "Adyen",
-"country": "NL",
-"date": "2026-12-11",
-"file": "careers-adyen-associate-payment-risk-operations-analyst-8456758.html",
-"title": "Associate Payment Risk Operations Analyst"
+"country": "GB",
+"date": "2026-12-14",
+"file": "careers-adyen-business-development-representative-8469297.html",
+"title": "Business Development Representative"
 },
 "greenhouse:affirm:8199163003": {
 "company": "Affirm",
@@ -951,6 +944,13 @@
 "file": "careers-coinbase-senior-sam-analyst-8375692.html",
 "title": "Senior SAM Analyst"
 },
+"greenhouse:coinbase:8375696": {
+"company": "Coinbase",
+"country": "GB",
+"date": "2026-11-10",
+"file": "careers-coinbase-senior-sam-analyst-8375696.html",
+"title": "Senior SAM Analyst"
+},
 "greenhouse:coinbase:8382718": {
 "company": "Coinbase",
 "country": "IE",
@@ -1070,6 +1070,13 @@
 "file": "careers-databricks-named-enterprise-account-executive-8968292002.html",
 "title": "Named Enterprise Account Executive"
 },
+"greenhouse:databricks:8969769002": {
+"company": "Databricks",
+"country": "GB",
+"date": "2026-12-14",
+"file": "careers-databricks-forward-deployed-engineer-8969769002.html",
+"title": "Forward Deployed Engineer"
+},
 "greenhouse:databricks:8973050002": {
 "company": "Databricks",
 "country": "AU",
@@ -1097,6 +1104,13 @@
 "date": "2026-12-02",
 "file": "careers-datadog-principal-partner-manager-channels-gsi-8404440.html",
 "title": "Principal Partner Manager - Channels (GSI)"
+},
+"greenhouse:datadog:8405546": {
+"company": "Datadog",
+"country": "DE",
+"date": "2026-12-11",
+"file": "careers-datadog-director-enterprise-sales-germany-8405546.html",
+"title": "Director, Enterprise Sales (Germany)"
 },
 "greenhouse:datadog:8411119": {
 "company": "Datadog",
@@ -1209,13 +1223,6 @@
 "date": "2026-12-02",
 "file": "careers-discord-director-global-legal-response-operations-8966200002.html",
 "title": "Director, Global Legal Response Operations"
-},
-"greenhouse:discord:8979792002": {
-"company": "Discord",
-"country": "AU",
-"date": "2026-12-10",
-"file": "careers-discord-apac-law-enforcement-outreach-manager-8979792002.html",
-"title": "APAC Law Enforcement Outreach Manager"
 },
 "greenhouse:dropbox:8328492": {
 "company": "Dropbox",
@@ -1544,7 +1551,7 @@
 "country": "DE",
 "date": "2026-11-25",
 "file": "careers-intercom-senior-product-manager-customer-agent-team-berlin-8416997.html",
-"title": "Senior Product Manager (Customer Agent Team) Berlin"
+"title": "Staff Product Manager (Customer Agent Team) Berlin"
 },
 "greenhouse:intercom:8417658": {
 "company": "Intercom",
@@ -1572,7 +1579,7 @@
 "country": "GB",
 "date": "2026-12-02",
 "file": "careers-intercom-senior-forward-deployed-product-manager-8437863.html",
-"title": "Senior Forward Deployed Product Manager"
+"title": "Staff Forward Deployed Product Manager"
 },
 "greenhouse:lyft:8957800002": {
 "company": "Lyft",
@@ -1700,13 +1707,6 @@
 "file": "careers-pinterest-sr-client-account-manager-home-retail-nordics-english-speaki-8334144.html",
 "title": "Sr. Client Account Manager, Home Retail - Nordics (English Speaking)"
 },
-"greenhouse:pinterest:8395884": {
-"company": "Pinterest",
-"country": "GB",
-"date": "2026-11-17",
-"file": "careers-pinterest-sr-manager-ads-product-marketing-8395884.html",
-"title": "Sr. Manager, Ads Product Marketing"
-},
 "greenhouse:reddit:8398820": {
 "company": "Reddit",
 "country": "DE",
@@ -1768,7 +1768,7 @@
 "country": "GB",
 "date": "2026-11-19",
 "file": "careers-robinhood-software-engineer-prime-8383140.html",
-"title": "Software Engineer, Prime"
+"title": "Software Engineer, Trust & Safety"
 },
 "greenhouse:samsara:8392962": {
 "company": "Samsara",
