@@ -477,7 +477,7 @@ def job_page(j, sh, v):
 %(foot)s  <script src="next-step.js?v=%(vn)s"></script>
   <script src="wjfeed.js?v=%(vw)s"></script>
   <script src="cvjobs.js?v=%(vc)s"></script>
-  <script src="techstrip.js?v=1"></script>
+  <script src="techstrip.js?v=2"></script>
   <script src="script.js?v=%(sv)s"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/track.js?v=5" defer></script>

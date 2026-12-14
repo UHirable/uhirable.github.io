@@ -788,7 +788,7 @@ def build_ca(sitemap):
                      "Official Government of Canada list", f"LMIA employers hiring {lab} in Canada", f"Employers approved to hire foreign {lab}.", body, faq,
                      [("Home", ""), ("Canada LMIA employers", "canada-lmia-employers.html"), (lab.capitalize(), fname)], meta["published"])
         if CA_TECH.search(fname):  # tech jobs: the tech partner strip (techstrip.js) above the live jobs
-            out = out.replace('<script src="cvjobs.js', '<script src="techstrip.js?v=1"></script>\n  <script src="cvjobs.js', 1)
+            out = out.replace('<script src="cvjobs.js', '<script src="techstrip.js?v=2"></script>\n  <script src="cvjobs.js', 1)
         open(fname, "w", encoding="utf-8", newline="\n").write(out)
         sitemap[fname] = max(meta["published"], "2026-11-12")
         n_job += 1
@@ -823,7 +823,7 @@ def build_ca(sitemap):
                      "Official Government of Canada list", f"LMIA employers hiring {lab} in {pn}", f"Employers in {pn} approved to hire foreign {lab}.", body, faq,
                      [("Home", ""), ("Canada LMIA employers", "canada-lmia-employers.html"), (lab.capitalize(), jf), (pn, fname)], meta["published"])
         if CA_TECH.search(fname):  # tech jobs: the tech partner strip (techstrip.js) above the live jobs
-            out = out.replace('<script src="cvjobs.js', '<script src="techstrip.js?v=1"></script>\n  <script src="cvjobs.js', 1)
+            out = out.replace('<script src="cvjobs.js', '<script src="techstrip.js?v=2"></script>\n  <script src="cvjobs.js', 1)
         open(fname, "w", encoding="utf-8", newline="\n").write(out)
         sitemap[fname] = max(meta["published"], "2026-11-17")
         n_combo += 1
@@ -959,7 +959,7 @@ def build_us(sitemap):
                      "US Department of Labor data", f"H-1B sponsors for {low}", f"Employers with certified H-1B filings in this job category, {period}.", body, faq,
                      [("Home", ""), ("US H-1B sponsors", HUB), (j, fname)], mod)
         if US_TECH.search(j):  # tech occupations: the tech partner strip (techstrip.js) above the live jobs
-            out = out.replace('<script src="cvjobs.js', '<script src="techstrip.js?v=1"></script>\n  <script src="cvjobs.js', 1)
+            out = out.replace('<script src="cvjobs.js', '<script src="techstrip.js?v=2"></script>\n  <script src="cvjobs.js', 1)
         open(fname, "w", encoding="utf-8", newline="\n").write(out); sitemap[fname] = mod; n_pages += 1
     # hub with the search
     opts = "".join(f'<option value="{s}">{esc(names[s])}</option>' for s in sorted(names, key=lambda s: names[s]))
@@ -1035,7 +1035,7 @@ def build_us_pay(sitemap):
             f, i = "us-h1b-salaries-at-%s-%d.html" % (base, i), i + 1
         used.add(f); emp_file[e["name"]] = f
     sponsors_page = lambda j: "us-h1b-sponsors-%s.html" % slug(j)
-    TS = '<script src="techstrip.js?v=1"></script>\n  <script src="cvjobs.js'
+    TS = '<script src="techstrip.js?v=2"></script>\n  <script src="cvjobs.js'
     # the tech strip goes in; the sponsor-list note and visa-jobs box (visajobs.js) do not belong on salary pages
     finish = lambda o: re.sub(r'\s*<script src="visajobs\.js[^"]*"[^>]*></script>', "", o.replace('<script src="cvjobs.js', TS, 1))
     switch = (f'          <p class="sp-switch"><a href="{PAY_HUB}">All H-1B tech salaries</a><a href="us-h1b-sponsors.html">Search H-1B sponsors</a></p>\n')

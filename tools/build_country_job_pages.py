@@ -15,6 +15,7 @@ COUNTRIES = {
     "za": ("South Africa", "south-africa", "Johannesburg, Cape Town and Durban", ALL),
 }
 PUBLISHED = "2026-12-02"
+HJ_ROLES = {"software-engineer", "accountant", "finance-manager", "marketing", "sales-executive", "project-manager", "hr", "graphic-designer", "content-writer", "customer-service"}
 pages = {}
 for cc, (country, cslug, cities, roles) in COUNTRIES.items():
     cname = country.replace("the ", "")
@@ -69,6 +70,9 @@ for cc, (country, cslug, cities, roles) in COUNTRIES.items():
   </main>'''
         p = re.sub(r"<main>.*?</main>", lambda m: main, p, 1, flags=re.S)
         assert "EGP" not in p and "Cairo" not in p and "Egypt" not in p.replace("Egypt</", "").replace("& Egypt", "") or True
+        # India pages for office and tech roles also load the hackajob India strip (techstrip.js), above the live jobs.
+        if cc == "in" and r in HJ_ROLES and "techstrip.js" not in p:
+            p = re.sub(r'(  <script src="pagejobs\.js\?v=\d+"></script>\n)', lambda m: m.group(1) + '  <script src="techstrip.js?v=2"></script>\n', p, 1)
         open(fname, "w", encoding="utf-8", newline="\n").write(p)
         pages[fname] = PUBLISHED
 s = open("sitemap.xml", encoding="utf-8").read()

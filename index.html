@@ -198,7 +198,11 @@ function stop(){if(t){clearInterval(t);t=null}if(cur)cur.style.display="none"}
 tabs.forEach(function(b){b.addEventListener("click",function(){stop();show(b)})});
 s.querySelectorAll(".hj-row").forEach(function(r){["pointerdown","wheel","touchstart"].forEach(function(e){r.addEventListener(e,stop,{passive:true})})});
 function go(){var b=tabs[i%tabs.length];cur.style.transform="translate("+(b.offsetLeft+b.offsetWidth*0.72)+"px,"+(b.offsetTop+b.offsetHeight/2+8)+"px)";setTimeout(function(){if(t)show(b)},1000);i++}
-if(cur&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)){go();t=setInterval(go,3500)}else if(cur){cur.style.display="none"}})();</script>
+var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+var mine=/^Asia\/(Kolkata|Calcutta)$/.test(tz)?"in":/^Europe\/(London|Belfast)$/.test(tz)?"uk":/^(America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Indiana\/|Kentucky\/|North_Dakota\/)|Pacific\/Honolulu|US\/)/.test(tz)?"us":"";
+var own=mine&&tabs.filter(function(b){return b.dataset.g===mine})[0];
+if(own){show(own);if(cur)cur.style.display="none"}
+else if(cur&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches)){go();t=setInterval(go,3500)}else if(cur){cur.style.display="none"}})();</script>
       </section>
       </div>
     </section>
@@ -232,7 +236,7 @@ if(cur&&!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matc
 
 
 
-  <script src="script.js?v=107"></script>
+  <script src="script.js?v=108"></script>
   <script src="next-step.js?v=13"></script>
   <script src="wjfeed.js?v=10"></script>
   <script src="cvjobs.js?v=28"></script>

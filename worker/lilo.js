@@ -141,6 +141,7 @@ const PAGES = [
   ["H-1B tech salaries: real base pay for software engineers, developers and data scientists at US companies (Google, Amazon, Microsoft, Meta and 200 more), by job, wage level and state, from US Department of Labor filings", "/us-h1b-salaries"],
   ["US H-1B visa sponsors: search US employers that file for H-1B workers", "/us-h1b-sponsors"],
   ["VanHack: tech jobs abroad and Move to Canada (keep your remote job, relocate to Canada)", "/vanhack"],
+  ["Software engineers in India: hackajob India (companies apply to you, salary shown first), VanHack jobs abroad with visa and relocation, hackajob UK and US", "/software-engineers"],
   ["New UK visa sponsors this month (companies newly licensed)", "/uk-visa-sponsors-new"],
   ["Canada LMIA employers", "/canada-lmia-employers"],
   ["Fresher jobs in India (The free NCS portal, the PM Internship Scheme, and live jobs)", "/fresher-jobs-india"],
