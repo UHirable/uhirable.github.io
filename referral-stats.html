@@ -51,7 +51,7 @@
 <body>
 <div class="wrap">
   <h1>Referral clicks</h1>
-  <p class="sub">Who pressed which partner link on uhirable.com, day by day. <a href="/site-stats">Site stats</a> · <a href="/job-stats">Job post clicks</a> · <a href="/ask-stats">Found what you need?</a></p>
+  <p class="sub">Who pressed which partner link on uhirable.com, day by day. <a href="/whatjobs-stats">WhatJobs clicks</a> · <a href="/site-stats">Site stats</a> · <a href="/job-stats">Job post clicks</a> · <a href="/ask-stats">Found what you need?</a></p>
   <div class="box" id="login">
     <label for="pw"><b>Review password</b></label>
     <input type="password" id="pw" autocomplete="current-password">
@@ -73,7 +73,7 @@
     <div class="box"><h2>Day by day</h2><div id="days"></div></div>
     <div class="box"><h2>Partners with no clicks in this period</h2><p class="note" id="none"></p></div>
     <div class="box"><h2>Other outside links (no commission)</h2><p class="note" style="margin-bottom:8px">Links to other sites that are not in the partner list. If one of these pays a commission, it needs adding to the list.</p><div class="tw" id="others"></div></div>
-    <div class="box"><p class="note">Days follow Cairo time. A click counts once per visitor per partner per day, so the number is how many visitors pressed, not how many times. Search engines, link previews and your own browser are not counted. Counting started on 30 November 2026. Google Workspace has no link: its button opens an email, so it is counted from email clicks on the Partners and Post a Job pages. The partner's own dashboard is the final number for commission.</p></div>
+    <div class="box"><p class="note">Days follow Cairo time. A click counts once per visitor per partner per day, so the number is how many visitors pressed, not how many times. Search engines, link previews and your own browser are not counted. Counting started on 30 November 2026. Google Workspace has no link: its button opens an email, so it is counted from email clicks on the Partners and Post a Job pages. WhatJobs is not here: it has its own page. The partner's own dashboard is the final number for commission.</p></div>
   </div>
 </div>
 <script>
@@ -89,7 +89,6 @@
   // Every link on the site that pays a commission: [name, who it is for, what pays, pattern for the click label].
   // The click label is the partner's name or the link's host (track.js). Add a line here when a new partner link goes on the site.
   const PARTNERS = [
-    ["WhatJobs", "js", "Per valid job click", /whatjobs/],
     ["Careerjet", "js", "Per job click", /careerjet/],
     ["Paraform", "js", "Per hire", /paraform/],
     ["hackajob", "js", "Per hire", /hackajob/],
@@ -119,8 +118,8 @@
     ["Google Workspace", "co", "Per sign-up (code by email)", null],
   ];
   const WHO = { js: "Job seekers", co: "Companies" };
-  // Things the site counts as clicks that are not links to another site.
-  const INSIDE = /^(post a job|visa strip|visa next step|tip shown|download:|xp |email link|phone link|whatsapp|linkedin)/;
+  // Things the site counts as clicks that are not partner links here. WhatJobs has its own page (/whatjobs-stats).
+  const INSIDE = /^(whatjobs|post a job|visa strip|visa next step|tip shown|download:|xp |email link|phone link|whatsapp|linkedin)/;
   const partnerOf = (label, page) => {
     const l = label.replace(/^apply → /i, "").toLowerCase();
     if (l === "email link") return page === "/partners" || page === "/post-a-job" ? "Google Workspace" : "";

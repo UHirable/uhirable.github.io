@@ -8,7 +8,7 @@
 //   POST /api/site/qstats  -> those answers for a range of days, for /ask-stats (needs the review password),
 //                             plus the "talk to a local" requests of the same days
 //   POST /api/site/want    -> "I want to talk to someone who lives in <city>" (locals.js): {cc, city}; counted once per visitor per city per day
-//   POST /api/site/refstats -> clicks per day with page and country, for referral-stats.html (the page picks out the partner links)
+//   POST /api/site/refstats -> clicks per day with page and country, for referral-stats.html and whatjobs-stats.html (each page picks out its own links)
 //   POST /api/site/xpstats -> the Experts section alone, for experts-stats.html: its pages, visitors, clicks and applications
 //   POST /api/site/demand  -> public: the cities asked for in the last 7 days with at least DEMAND_MIN requests (/ask-someone-living-there)
 //
@@ -293,7 +293,7 @@ export async function siteStatsApi(request, env, url, ctx) {
     }
     await env.DB.prepare(STATS).run();
     const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
-    const { results: rows } = await env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('click', 'clickpage', 'clickcountry') ORDER BY day DESC LIMIT 20000").bind(from, to).all();
+    const { results: rows } = await env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('click', 'clickpage', 'clickcountry', 'clickpc') ORDER BY day DESC LIMIT 20000").bind(from, to).all();
     return json({ today, from, to, rows });
   }
 
