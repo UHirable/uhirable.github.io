@@ -28,6 +28,7 @@ jobs:
           python3 tools/clean_links.py  # page links without .html, and a 301 line in _redirects for each page
           python3 tools/add_related_links.py  # every page linked from five pages like it
           python3 tools/seo_meta.py  # titles and descriptions that fit a Google result
+          python3 tools/static_details.py  # job and event content in the page HTML; past events out of Google
       - name: Commit the pages
         id: commit
         run: |

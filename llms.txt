@@ -52,6 +52,16 @@ U Hirable is a directory for these sessions: clients book and pay the consultant
 - [Canada LMIA employers list](https://uhirable.com/canada-lmia-employers): searchable list of employers in Canada issued a positive LMIA in the last four quarters, by job, city or province, from the official Open Canada dataset
 - [US H-1B visa sponsors list](https://uhirable.com/us-h1b-sponsors): searchable list of US employers with certified H-1B Labor Condition Applications in the last 12 months, with job categories and median salaries, plus pages by state, city and job, from US Department of Labor data
 
+## Official visa sponsor lists and salary data
+- [Care homes with visa sponsorship in the UK](https://uhirable.com/care-homes-with-visa-sponsorship-uk): care providers on the Home Office register of licensed sponsors, with a page for each town
+- [Australia labour agreement sponsors](https://uhirable.com/australia-labour-agreement-sponsors): employers with a current labour agreement, by industry and DAMA region, from the Department of Home Affairs list
+- [New Zealand accredited employers](https://uhirable.com/new-zealand-accredited-employers): employers accredited to hire from overseas on the AEWV, by industry and A to Z
+- [Netherlands recognised sponsors](https://uhirable.com/netherlands-recognised-sponsors): the IND public register of recognised sponsors, searchable
+- [Ireland work permit companies](https://uhirable.com/ireland-work-permit-companies): employers that received employment permits for non-EEA workers, from the DETE file
+- [H-1B salaries at US tech employers](https://uhirable.com/us-h1b-salaries): median H-1B base pay by company, job, wage level and state, from US Department of Labor filings
+- [Software engineers in India: 4 free ways to get hired](https://uhirable.com/software-engineers): interview requests from companies in India with the salary shown first (hackajob), engineering roles abroad with visa and relocation (VanHack), and moving to Canada with a remote job
+- [VanHack: tech jobs abroad and Move to Canada](https://uhirable.com/vanhack): who each VanHack option is for, the steps and the costs
+
 ## Career guides
 - [UK CV format](https://uhirable.com/uk-cv-format): what UK employers expect on a CV, what to leave out, free template, live UK jobs
 - [UK nursing jobs with visa sponsorship](https://uhirable.com/uk-nurse-visa-sponsorship-jobs): Health and Care Worker visa, NMC registration steps and costs, NHS starting pay, live nursing jobs
