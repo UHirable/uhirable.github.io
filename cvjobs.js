@@ -103,6 +103,8 @@
   const abroad = () => {
     const parts = [$("#cvj-form"), $("#cvj-qs"), $("#cvj-ls"), status, list, all.parentNode].filter(Boolean);
     parts.forEach((x) => { x.style.display = "none"; });
+    // The "Type your job title…" line belongs to the search form, which is hidden here: hide it too, and bring it back with the form.
+    const sub = box.querySelector(".cvj-head p"); if (sub) sub.style.display = "none";
     const occ = (D.q || "").trim(), jb = "https://www.jobbank.gc.ca/jobsearch/jobsearch?fglo=1&sort=M" + (occ ? "&searchstring=" + encodeURIComponent(occ) : "");
     const p = document.createElement("div"); p.className = "cvj-abroad";
     p.style.cssText = "background:#fff;border:1.5px solid #dde1ff;border-radius:18px;padding:18px 18px 16px;margin:6px 0 0;text-align:center";
@@ -112,7 +114,7 @@
       <p style="margin:0"><button type="button" id="cvj-open" style="font-family:inherit;background:none;border:0;padding:4px;color:#0112ff;font-weight:700;font-size:.92rem;cursor:pointer;text-decoration:underline">I am already in Canada: show the live jobs</button></p>`;
     box.querySelector(".cvj-head").after(p);
     p.querySelector("a").addEventListener("click", () => count("ca-abroad/jobbank", "Canada abroad: Job Bank"));
-    p.querySelector("#cvj-open").addEventListener("click", () => { p.remove(); parts.forEach((x) => { x.style.display = ""; }); count("ca-abroad/open", "Canada abroad: show live jobs"); if (!qEl.value) qEl.value = D.q || fromBuilder(); load(true); });
+    p.querySelector("#cvj-open").addEventListener("click", () => { p.remove(); parts.forEach((x) => { x.style.display = ""; }); if (sub) sub.style.display = ""; count("ca-abroad/open", "Canada abroad: show live jobs"); if (!qEl.value) qEl.value = D.q || fromBuilder(); load(true); });
     count("ca-abroad/shown", "Canada abroad: panel shown");
     tell(false, D.q || "");
   };
