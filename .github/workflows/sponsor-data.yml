@@ -37,6 +37,7 @@ jobs:
         run: |
           python3 tools/build_sponsor_pages.py
           python3 tools/clean_links.py  # page links without .html, and a 301 line in _redirects for each page
+          python3 tools/add_related_links.py  # every page linked from five pages like it
       - name: Commit data and its pages
         run: |
           git config user.name "github-actions[bot]"

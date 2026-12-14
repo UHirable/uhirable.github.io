@@ -26,6 +26,7 @@ jobs:
           cp data/company-jobs.json /tmp/before.json 2>/dev/null || echo '{}' > /tmp/before.json
           python3 tools/import_company_jobs.py
           python3 tools/clean_links.py  # page links without .html, and a 301 line in _redirects for each page
+          python3 tools/add_related_links.py  # every page linked from five pages like it
       - name: Commit the pages
         id: commit
         run: |
