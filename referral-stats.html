@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Referral clicks | U Hirable</title>
+  <link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6ff;color:#0d1240}
+    .wrap{max-width:980px;margin:0 auto;padding:22px 16px 60px}
+    h1{font-size:1.4rem;margin:0 0 4px}
+    .sub{margin:0 0 14px;color:#5b6290;font-size:.92rem}
+    .sub a{color:#0112ff;font-weight:700;margin-right:12px}
+    h2{font-size:1.05rem;margin:0 0 10px}
+    .box{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:18px;margin:0 0 14px}
+    input[type=password],input[type=date]{box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
+    input[type=password]{width:100%;margin:8px 0 12px}
+    button{font:inherit;font-weight:700;border:0;border-radius:12px;height:40px;padding:0 14px;cursor:pointer}
+    .p{background:#0112ff;color:#fff}.q{background:#eef0ff;color:#0112ff}
+    .ranges{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.ranges button.on{background:#0d1240;color:#fff}
+    .custom{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.9rem;color:#5b6290}
+    .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
+    .kpi{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:14px 16px}
+    .kpi b{display:block;font-size:1.8rem;line-height:1.1}
+    .kpi span{color:#5b6290;font-size:.85rem;font-weight:600}
+    .kpi.hl{background:#0112ff;border-color:#0112ff;color:#fff}.kpi.hl span{color:#cfd6ff}
+    .tw{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;font-size:.92rem}
+    th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #eef0ff;vertical-align:top}
+    th{font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;color:#5b6290}
+    td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+    td.a{font-weight:800;color:#0112ff}
+    td.pt{font-weight:700;white-space:nowrap}
+    td.sm{font-size:.84rem;color:#3a416f}td.pg{overflow-wrap:anywhere;min-width:110px}
+    .tag{display:inline-block;font-size:.72rem;font-weight:700;border-radius:99px;padding:2px 8px;background:#eef0ff;color:#0112ff;white-space:nowrap}
+    .tag.co{background:#0d1240;color:#fff}.tag.js{background:#ffc93c;color:#0d1240}
+    .day{margin:0 0 16px}.day:last-child{margin:0}
+    .day h3{font-size:.98rem;margin:0 0 6px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .day h3 span{color:#0112ff}
+    .zero{color:#5b6290;font-size:.88rem;margin:0}
+    .empty{color:#5b6290}
+    .note{font-size:.82rem;color:#5b6290;line-height:1.55;margin:0}
+    #err{color:#791f1f;font-weight:700}
+    @media (max-width:720px){.kpis{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.kpi b{font-size:1.4rem}.kpis{gap:8px}.kpi{padding:12px}th.hide,td.hide{display:none}td.pt{white-space:normal}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Referral clicks</h1>
+  <p class="sub">Who pressed which partner link on uhirable.com, day by day. <a href="/site-stats">Site stats</a> · <a href="/job-stats">Job post clicks</a> · <a href="/ask-stats">Found what you need?</a></p>
+  <div class="box" id="login">
+    <label for="pw"><b>Review password</b></label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <button class="p" id="go">Open</button>
+    <p id="err" hidden></p>
+  </div>
+  <div id="app" hidden>
+    <div class="box">
+      <div class="ranges" id="ranges"></div>
+      <div class="custom"><label>From <input type="date" id="from"></label><label>To <input type="date" id="to"></label><button class="q" id="apply-range">Show</button><button class="q" id="reload">Refresh</button></div>
+    </div>
+    <div class="kpis">
+      <div class="kpi hl"><b id="k-total">0</b><span>Referral clicks</span></div>
+      <div class="kpi"><b id="k-partners">0</b><span>Partners clicked</span></div>
+      <div class="kpi"><b id="k-js">0</b><span>From job seekers</span></div>
+      <div class="kpi"><b id="k-co">0</b><span>From companies</span></div>
+    </div>
+    <div class="box"><h2>By partner</h2><div class="tw" id="partners"></div></div>
+    <div class="box"><h2>Day by day</h2><div id="days"></div></div>
+    <div class="box"><h2>Partners with no clicks in this period</h2><p class="note" id="none"></p></div>
+    <div class="box"><h2>Other outside links (no commission)</h2><p class="note" style="margin-bottom:8px">Links to other sites that are not in the partner list. If one of these pays a commission, it needs adding to the list.</p><div class="tw" id="others"></div></div>
+    <div class="box"><p class="note">Days follow Cairo time. A click counts once per visitor per partner per day, so the number is how many visitors pressed, not how many times. Search engines, link previews and your own browser are not counted. Counting started on 30 November 2026. Google Workspace has no link: its button opens an email, so it is counted from email clicks on the Partners and Post a Job pages. The partner's own dashboard is the final number for commission.</p></div>
+  </div>
+</div>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // This browser belongs to the owner: the site stops counting its visits and clicks.
+  try { localStorage.setItem("uh_owner", "1"); } catch (e) {}
+  const names = (() => { try { return new Intl.DisplayNames(["en"], { type: "region" }); } catch (e) { return null; } })();
+  const cname = (c) => (c === "XX" || c === "T1" ? "Unknown" : (names && names.of(c)) || c);
+  const fmt = (n) => Number(n || 0).toLocaleString("en-US");
+
+  // Every link on the site that pays a commission: [name, who it is for, what pays, pattern for the click label].
+  // The click label is the partner's name or the link's host (track.js). Add a line here when a new partner link goes on the site.
+  const PARTNERS = [
+    ["WhatJobs", "js", "Per valid job click", /whatjobs/],
+    ["Careerjet", "js", "Per job click", /careerjet/],
+    ["Paraform", "js", "Per hire", /paraform/],
+    ["hackajob", "js", "Per hire", /hackajob/],
+    ["VanHack", "js", "Per hire", /vanhack/],
+    ["Remotive", "js", "Job source", /remotive/],
+    ["Jooble", "js", "Per job click (removed)", /jooble/],
+    ["Begun", "js", "20% of first project", /begun/],
+    ["micro1", "js", "Per referral", /micro1/],
+    ["Mercor", "js", "Per referral", /mercor/],
+    ["Terac", "js", "Per referral", /terac/],
+    ["Clickworker", "js", "Per referral", /clickworker/],
+    ["Contra", "js", "Per referral", /contra\.com/],
+    ["AIApply", "js", "Per sale", /aiapply/],
+    ["LoopCV", "js", "Per sale", /loopcv/],
+    ["SkillSyncer", "js", "Per sale", /skillsyncer/],
+    ["GotResumeBuilder", "js", "Per sale", /gotresumebuilder/],
+    ["Deel", "co", "Per client", /deel/],
+    ["Remote Leverage", "co", "Per client", /remoteleverage/],
+    ["Oyster", "co", "Per client", /oyster/],
+    ["RemotePass", "co", "Per client", /remotepass/],
+    ["Kinetic Staff", "co", "Per client", /kineticstaff/],
+    ["Cal.com", "co", "Per sale", /cal\.com/],
+    ["Recruit CRM", "co", "Per sale", /recruitcrm/],
+    ["Jobin.cloud", "co", "Per sale", /jobin\.cloud/],
+    ["Manatal", "co", "Per sale", /manatal/],
+    ["greytHR", "co", "Per sale", /greythr/],
+    ["Google Workspace", "co", "Per sign-up (code by email)", null],
+  ];
+  const WHO = { js: "Job seekers", co: "Companies" };
+  // Things the site counts as clicks that are not links to another site.
+  const INSIDE = /^(post a job|visa strip|visa next step|tip shown|download:|xp |email link|phone link|whatsapp|linkedin)/;
+  const partnerOf = (label, page) => {
+    const l = label.replace(/^apply → /i, "").toLowerCase();
+    if (l === "email link") return page === "/partners" || page === "/post-a-job" ? "Google Workspace" : "";
+    if (INSIDE.test(l)) return "";
+    for (const [name, , , re] of PARTNERS) if (re && re.test(l)) return name;
+    return "";
+  };
+
+  // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
+  let pw = "", today = "", range = "7", from = "", to = "";
+  const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+  const RANGES = [
+    ["7", "Last 7 days", () => [add(today, -6), today]],
+    ["month", "This month", () => [today.slice(0, 8) + "01", today]],
+    ["last", "Last month", () => { const end = add(today.slice(0, 8) + "01", -1); return [end.slice(0, 8) + "01", end]; }],
+    ["all", "Since counting started", () => ["2026-11-30", today]],
+  ];
+  const longDay = (d) => (d === today ? "Today, " : d === add(today, -1) ? "Yesterday, " : "") + new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
+  const dayName = (d, i) => (i === 0 ? "Today" : new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }));
+  const drawRanges = () => {
+    const days = [0, 1, 2, 3, 4, 5, 6].map((i) => { const d = add(today, -i); return `<button class="q ${range === "custom" && from === d && to === d ? "on" : ""}" data-d="${d}">${dayName(d, i)}</button>`; }).join("");
+    $("#ranges").innerHTML = RANGES.map(([k, l]) => `<button class="q ${range === k ? "on" : ""}" data-r="${k}">${l}</button>`).join("") + '<span style="flex-basis:100%;height:0"></span>' + days;
+  };
+  const load = async () => {
+    const r = await fetch("/api/site/refstats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, from, to }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || "Something went wrong.");
+    return d;
+  };
+  const show = async () => {
+    if (!today) { const d = await load(); today = d.today; }
+    if (range !== "custom") [from, to] = RANGES.find((x) => x[0] === range)[2]();
+    $("#from").value = from; $("#to").value = to;
+    drawRanges();
+    const d = await load();
+    today = d.today;
+    draw(d);
+  };
+
+  const table = (head, rows, empty) => rows.length ? `<table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>` : `<p class="empty">${empty}</p>`;
+  const bump = (o, k, n) => { o[k] = (o[k] || 0) + n; };
+  const top = (o, f, max) => { const e = Object.entries(o).sort((a, b) => b[1] - a[1]); return e.slice(0, max).map(([k, n]) => esc(f(k)) + (n > 1 ? " (" + n + ")" : "")).join(", ") + (e.length > max ? ", +" + (e.length - max) + " more" : ""); };
+  const split = (key) => { const i = key.lastIndexOf(" | "); return i < 0 ? [key, ""] : [key.slice(0, i), key.slice(i + 3)]; };
+
+  const draw = (d) => {
+    // per[day][partner] = { n, pages, countries }; clicks that are not partner links go to others.
+    const per = {}, others = {};
+    const cell = (day, name) => { per[day] = per[day] || {}; return (per[day][name] = per[day][name] || { n: 0, pages: {}, countries: {} }); };
+    for (const r of d.rows) {
+      if (r.dim === "clickpage") {
+        const [label, page] = split(r.key), name = partnerOf(label, page);
+        if (name) { const c = cell(r.day, name); bump(c.pages, page, r.n); if (name === "Google Workspace") c.n += r.n; }
+      } else if (r.dim === "clickcountry") {
+        const [label, cc] = split(r.key), name = partnerOf(label, "");
+        if (name) bump(cell(r.day, name).countries, cc, r.n);
+      } else {
+        const name = partnerOf(r.key, "");
+        if (name) cell(r.day, name).n += r.n;
+        else if (!INSIDE.test(r.key.replace(/^apply → /i, "").toLowerCase())) bump(others, r.key, r.n);
+      }
+    }
+    // Totals per partner over the period.
+    const tot = {};
+    for (const day of Object.keys(per)) for (const [name, c] of Object.entries(per[day])) {
+      if (!c.n) continue;
+      const t = (tot[name] = tot[name] || { n: 0, pages: {}, countries: {}, days: 0, last: "" });
+      t.n += c.n; t.days++; if (day > t.last) t.last = day;
+      for (const [k, n] of Object.entries(c.pages)) bump(t.pages, k, n);
+      for (const [k, n] of Object.entries(c.countries)) bump(t.countries, k, n);
+    }
+    const info = Object.fromEntries(PARTNERS.map((p) => [p[0], p]));
+    const tag = (name) => `<span class="tag ${info[name][1]}">${WHO[info[name][1]]}</span>`;
+    const list = Object.entries(tot).sort((a, b) => b[1].n - a[1].n);
+    const sum = (who) => list.filter(([n]) => !who || info[n][1] === who).reduce((s, [, t]) => s + t.n, 0);
+    $("#k-total").textContent = fmt(sum()); $("#k-partners").textContent = fmt(list.length);
+    $("#k-js").textContent = fmt(sum("js")); $("#k-co").textContent = fmt(sum("co"));
+
+    $("#partners").innerHTML = table('<th>Partner</th><th class="hide">For</th><th class="hide">Pays</th><th class="n">Clicks</th><th>Pages they clicked on</th><th>Visitor countries</th><th class="n hide">Last click</th>',
+      list.map(([name, t]) => `<tr><td class="pt">${esc(name)}</td><td class="hide">${tag(name)}</td><td class="sm hide">${esc(info[name][2])}</td><td class="n a">${fmt(t.n)}</td><td class="sm pg">${top(t.pages, (p) => p, 4)}</td><td class="sm">${top(t.countries, cname, 5)}</td><td class="n sm hide">${esc(t.last.slice(5))}</td></tr>`),
+      "No referral clicks in this period.");
+
+    // Every day of the period, newest first, also the days with nothing.
+    const days = []; for (let x = d.to; x >= d.from && days.length < 400; x = add(x, -1)) days.push(x);
+    $("#days").innerHTML = days.map((day) => {
+      const rows = Object.entries(per[day] || {}).filter(([, c]) => c.n).sort((a, b) => b[1].n - a[1].n);
+      const n = rows.reduce((s, [, c]) => s + c.n, 0);
+      return `<div class="day"><h3>${esc(longDay(day))}<span>${n} ${n === 1 ? "click" : "clicks"}</span></h3>` + (rows.length
+        ? `<div class="tw"><table><tbody>${rows.map(([name, c]) => `<tr><td class="pt">${esc(name)}</td><td class="n a">${fmt(c.n)}</td><td class="sm pg">${top(c.pages, (p) => p, 6) || "–"}</td><td class="sm">${top(c.countries, cname, 6) || "–"}</td></tr>`).join("")}</tbody></table></div>`
+        : '<p class="zero">No referral clicks.</p>') + "</div>";
+    }).join("");
+
+    const quiet = PARTNERS.map((p) => p[0]).filter((n) => !tot[n]);
+    $("#none").textContent = quiet.length ? quiet.join(", ") + "." : "Every partner had at least one click.";
+    $("#others").innerHTML = table('<th>Link</th><th class="n">Clicks</th>', Object.entries(others).sort((a, b) => b[1] - a[1]).slice(0, 60).map(([k, n]) => `<tr><td class="sm">${esc(k)}</td><td class="n">${fmt(n)}</td></tr>`), "None in this period.");
+  };
+
+  const fail = (e) => { const el = $("#err"); el.textContent = e.message || "Something went wrong."; el.hidden = false; $("#login").hidden = false; $("#app").hidden = true; };
+  const open = async () => {
+    pw = $("#pw").value; $("#err").hidden = true;
+    try { await show(); $("#login").hidden = true; $("#app").hidden = false; } catch (e) { fail(e); }
+  };
+  $("#go").addEventListener("click", open);
+  $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  $("#ranges").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.r) range = b.dataset.r; else { range = "custom"; from = to = b.dataset.d; }
+    show().catch(fail);
+  });
+  $("#apply-range").addEventListener("click", () => { const f = $("#from").value, t = $("#to").value; if (!f || !t || f > t) return; range = "custom"; from = f; to = t; show().catch(fail); });
+  $("#reload").addEventListener("click", () => show().catch(fail));
+})();
+</script>
+</body>
+</html>

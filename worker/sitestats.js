@@ -8,6 +8,7 @@
 //   POST /api/site/qstats  -> those answers for a range of days, for /ask-stats (needs the review password),
 //                             plus the "talk to a local" requests of the same days
 //   POST /api/site/want    -> "I want to talk to someone who lives in <city>" (locals.js): {cc, city}; counted once per visitor per city per day
+//   POST /api/site/refstats -> clicks per day with page and country, for referral-stats.html (the page picks out the partner links)
 //   POST /api/site/xpstats -> the Experts section alone, for experts-stats.html: its pages, visitors, clicks and applications
 //   POST /api/site/demand  -> public: the cities asked for in the last 7 days with at least DEMAND_MIN requests (/ask-someone-living-there)
 //
@@ -281,6 +282,19 @@ export async function siteStatsApi(request, env, url, ctx) {
       applied = (await env.DB.prepare("SELECT substr(created_at, 1, 10) AS day, kind, COUNT(*) AS n FROM experts WHERE substr(created_at, 1, 10) >= ? AND substr(created_at, 1, 10) <= ? GROUP BY day, kind").bind(from, to).all()).results;
     } catch (e) {}
     return json({ today, from, to, pages: pages.results, rows: others.results, wants: wants.results, status, applied });
+  }
+
+  // The referral clicks page (/referral-stats): every click, day by day, with the page it was on and the visitor's country.
+  if (url.pathname === "/api/site/refstats") {
+    if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
+    if (!(await statsAllowed(env, b))) {
+      await new Promise((r) => setTimeout(r, 800));
+      return json({ error: "Wrong password." }, 401);
+    }
+    await env.DB.prepare(STATS).run();
+    const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
+    const { results: rows } = await env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('click', 'clickpage', 'clickcountry') ORDER BY day DESC LIMIT 20000").bind(from, to).all();
+    return json({ today, from, to, rows });
   }
 
   if (url.pathname === "/api/site/stats") {
