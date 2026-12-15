@@ -24,6 +24,15 @@
     .pending{background:#fff3cf;color:#6b4a00}.expired{background:#eceef5;color:#4a4f6b}.approved{background:#e6f7ee;color:#0b5c36}.rejected{background:#fcebeb;color:#791f1f}
     .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
     #err{color:#791f1f;font-weight:700}
+    .ed{margin-top:12px;padding:14px;border-radius:14px;background:#f7f8ff;border:1.5px solid #cfd6ff}
+    .ed label{display:block;font-weight:700;font-size:.88rem;margin:10px 0 4px}.ed label:first-child{margin-top:0}
+    .ed input,.ed select,.ed textarea{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
+    .ed textarea{min-height:260px;line-height:1.5;resize:vertical}
+    .ed .two{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}@media (max-width:620px){.ed .two{grid-template-columns:1fr}}
+    .ed .msg{font-weight:700;margin:10px 0 0}.ed .msg.bad{color:#791f1f}.ed .msg.ok{color:#0b5c36}
+    .hist{margin-top:10px;border-top:1px solid #dde1ff;padding-top:8px}.hist summary{cursor:pointer;font-weight:700;color:#0112ff;font-size:.92rem}
+    .hist .h1{margin:10px 0 4px;font-weight:800;font-size:.88rem}.hist .ch{margin:0 0 8px;padding:8px 10px;border-radius:10px;background:#f7f8ff;font-size:.88rem;line-height:1.5;overflow-wrap:anywhere}
+    .hist .ch b{display:block}.hist .was{color:#791f1f;white-space:pre-line}.hist .now{color:#0b5c36;white-space:pre-line}
     .ck{margin:10px 0;padding:10px 12px;border-radius:12px;line-height:1.5;font-size:.92rem}.ck b{display:block;margin-bottom:3px}.ck ul{margin:4px 0 0 18px;padding:0}
     .ck-ok{background:#e6f7ee;color:#0b5c36;border:1px solid #b9e6cc}.ck-check{background:#fff3cf;color:#6b4a00;border:1px solid #f0d27a}.ck-risky{background:#fcebeb;color:#791f1f;border:1px solid #f3b6b6}.ck-none{background:#f3f5ff;color:#3a4270;border:1px solid #dde1ff}
   </style>
@@ -52,8 +61,9 @@
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
   let pw = "", all = [], tab = "pending";
-  const call = async (action, id) => {
-    const r = await fetch("/api/jobpost/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id }) });
+  let editing = "", saved = "";
+  const call = async (action, id, fields) => {
+    const r = await fetch("/api/jobpost/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id, fields }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.error || "Something went wrong.");
     all = d.jobs || []; claude = d.claude || null; draw();
@@ -85,12 +95,29 @@
     const LBL = { ok: "Looks OK", check: "Check before approving", risky: "Risky: likely fake" };
     const ck = (t) => !t.check ? `<div class="ck ck-none"><b>Not checked yet</b>Press "Check again" to run the automatic check.</div>`
       : `<div class="ck ck-${esc(t.check.level)}"><b>${esc(LBL[t.check.level] || t.check.level)} <small>(${t.check.by === "claude" ? "checked by Claude" : "automatic rules"})</small></b><ul>${(t.check.reasons || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`;
+    const opt = (list, v) => list.map((x) => `<option${x === v ? " selected" : ""}>${x}</option>`).join("");
+    const fld = (k, label, v, type) => `<div><label for="e-${k}">${label}</label><input id="e-${k}" data-f="${k}" type="${type || "text"}" value="${esc(v)}"></div>`;
+    // Every field of the post can be changed here. The address of the job page stays the same.
+    const form = (t) => `<div class="ed" data-form="${esc(t.id)}">
+      ${fld("title", "Job title", t.title)}
+      <div class="two">${fld("company", "Company", t.company)}${fld("website", "Company website", t.website)}</div>
+      <div class="two">${fld("country", "Country", t.country)}${fld("city", "City", t.city)}</div>
+      <div class="two"><div><label for="e-workplace">Workplace</label><select id="e-workplace" data-f="workplace">${opt(["On-site", "Hybrid", "Remote"], t.workplace)}</select></div>
+      <div><label for="e-type">Job type</label><select id="e-type" data-f="type">${opt(["Full-time", "Part-time", "Contract", "Internship"], t.type)}</select></div></div>
+      ${fld("salary", "Salary", t.salary)}
+      <div class="two">${fld("applyUrl", "Apply link", t.applyUrl)}${fld("applyEmail", "Apply email", t.applyEmail)}</div>
+      ${fld("contactEmail", "Sent by (contact email)", t.contactEmail)}
+      <label for="e-description">Description</label><textarea id="e-description" data-f="description">${esc(t.description)}</textarea>
+      <div class="acts"><button class="p" data-save="${esc(t.id)}">Save changes</button><button class="q" data-cancel="1">Cancel</button></div><p class="msg bad" hidden></p></div>`;
+    const when = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) + " (Cairo)"; } catch (e) { return iso; } };
+    const hist = (t) => !(t.edits || []).length ? "" : `<details class="hist"${saved === t.id ? " open" : ""}><summary>Edit history (${t.edits.length} ${t.edits.length === 1 ? "save" : "saves"})</summary>${t.edits.map((x) =>
+      `<p class="h1">${esc(when(x.at))}</p>${(x.changes || []).map((c) => `<div class="ch"><b>${esc(c.field)}</b><span class="was">Before: ${esc(c.from) || "(empty)"}</span><br><span class="now">After: ${esc(c.to) || "(empty)"}</span></div>`).join("")}`).join("")}</details>`;
     const rows = all.filter((t) => t.status === tab);
     $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div><p class="n">${esc(t.title)}</p><p class="m">${esc(t.company)}${t.website ? ` · <a href="${esc(t.website)}" target="_blank" rel="noopener noreferrer">${esc(t.website)}</a>` : ""}</p>
       <p class="m">${esc([t.city, t.country].filter(Boolean).join(", "))} · ${esc(t.workplace)} · ${esc(t.type)}${t.salary ? " · " + esc(t.salary) : ""}</p>
       <p class="m">Candidates apply by: ${t.applyUrl ? `<a href="${esc(t.applyUrl)}" target="_blank" rel="noopener noreferrer">${esc(t.applyUrl)}</a>` : esc(t.applyEmail)}</p>
       <p class="m">Sent by: ${esc(t.contactEmail)}</p>${t.status === "approved" ? `<p class="m"><a href="/job-post-${esc(t.id)}" target="_blank" rel="noopener">Open the live page</a></p>` : ""}</div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
-      ${ck(t)}<p class="s">${esc(t.description)}</p><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-act="screen" data-id="${esc(t.id)}">Check again</button><button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
+      ${ck(t)}<p class="s">${esc(t.description)}</p><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-edit="${esc(t.id)}">Edit</button><button class="q" data-act="screen" data-id="${esc(t.id)}">Check again</button><button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div>${saved === t.id ? `<p class="msg ok" style="font-weight:700;color:#0b5c36;margin:10px 0 0">Saved. The live page shows the change within about 5 minutes.</p>` : ""}${editing === t.id ? form(t) : ""}${hist(t)}</div>`).join("") : '<div class="box">Nothing here.</div>';
   };
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
     try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
@@ -98,7 +125,18 @@
   $("#go").addEventListener("click", open);
   $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
   document.addEventListener("click", async (e) => {
-    const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; return draw(); }
+    const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; editing = ""; saved = ""; return draw(); }
+    const ed = e.target.closest("[data-edit]"); if (ed) { editing = editing === ed.dataset.edit ? "" : ed.dataset.edit; saved = ""; return draw(); }
+    if (e.target.closest("[data-cancel]")) { editing = ""; return draw(); }
+    const sv = e.target.closest("[data-save]");
+    if (sv) {
+      const box = sv.closest("[data-form]"), fields = {}, msg = box.querySelector(".msg");
+      box.querySelectorAll("[data-f]").forEach((x) => { fields[x.dataset.f] = x.value; });
+      sv.disabled = true; msg.hidden = true;
+      try { const id = sv.dataset.save; editing = ""; saved = id; await call("edit", id, fields); }
+      catch (x) { editing = sv.dataset.save; saved = ""; sv.disabled = false; msg.hidden = false; msg.textContent = x.message; }
+      return;
+    }
     const a = e.target.closest("[data-act]"); if (!a) return;
     if (a.dataset.act === "delete" && a.dataset.sure !== "1") { a.dataset.sure = "1"; a.textContent = "Press again to delete"; return; }
     a.disabled = true;

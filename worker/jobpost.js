@@ -12,6 +12,7 @@ import { claudeUsage, hasClaude } from "./claude.js";
 //   GET  /sitemap-jobs.xml       -> the live job pages, for search engines
 //   POST /api/jobpost/hit        -> one view (job page opened) or one apply (Apply pressed) for a live post, counted per day and country
 //   POST /api/jobpost/admin      -> also { action: "stats", from, to }: the daily counts for the stats page (/job-stats)
+//   POST /api/jobpost/admin      -> also { action: "edit", id, fields }: the owner changes any field of a post (live or not); every change is kept in job_edits
 //
 // Uses the same settings as worker/talent.js: DB, TURNSTILE_SECRET, TALENT_ADMIN_PASSWORD, and MAIL + TALENT_NOTIFY_EMAIL for the notice.
 
@@ -158,6 +159,32 @@ async function notify(env, r, check) {
   try { await env.MAIL.send({ from: "talent@uhirable.com", to: env.TALENT_NOTIFY_EMAIL, subject: (check && check.level !== "ok" ? "[" + label + "] " : "") + "New job post: " + r.title + " at " + r.company, text: body }); } catch (e) {}
 }
 
+// The owner's edits. One row is one Save: when it was made and, for each changed field, the old and the new value.
+const EDITS = `CREATE TABLE IF NOT EXISTS job_edits (n INTEGER PRIMARY KEY AUTOINCREMENT, job_id TEXT NOT NULL, at TEXT NOT NULL, changes TEXT NOT NULL)`;
+// form name -> [column, label shown in the history]
+const EDIT_FIELDS = { title: ["title", "Job title"], company: ["company", "Company"], website: ["website", "Company website"], contactEmail: ["contact_email", "Sent by (contact email)"],
+  country: ["country", "Country"], city: ["city", "City"], workplace: ["workplace", "Workplace"], type: ["type", "Job type"], salary: ["salary", "Salary"],
+  description: ["description", "Description"], applyUrl: ["apply_url", "Apply link"], applyEmail: ["apply_email", "Apply email"] };
+// Reads the owner's edit form. The owner may change every field; only the shape of each value is checked. Returns { row } (column -> value) or { error }.
+function readEdit(f) {
+  const v = (k) => (f[k] == null ? "" : f[k]);
+  const site = String(v("website")).trim(), apply = String(v("applyUrl")).trim(), contact = String(v("contactEmail")).trim(), applyEmail = String(v("applyEmail")).trim();
+  const row = { title: line(v("title"), 100), company: line(v("company"), 80), website: site ? webLink(site) : "", contact_email: contact,
+    country: line(v("country"), 60), city: line(v("city"), 60), workplace: v("workplace"), type: v("type"), salary: line(v("salary"), 80),
+    description: text(v("description"), 6000), apply_url: apply ? webLink(apply) : "", apply_email: applyEmail };
+  if (row.title.length < 3) return { error: "The job title is too short." };
+  if (row.company.length < 2) return { error: "The company name is too short." };
+  if (site && !row.website) return { error: "The company website is not a valid link. Write it like https://company.com." };
+  if (apply && !row.apply_url) return { error: "The apply link is not a valid link. Write it like https://company.com/careers." };
+  if (contact && !isEmail(contact)) return { error: "The contact email is not a valid email." };
+  if (applyEmail && !isEmail(applyEmail)) return { error: "The apply email is not a valid email." };
+  if (!WORKPLACES.includes(row.workplace)) return { error: "Choose the workplace." };
+  if (!TYPES.includes(row.type)) return { error: "Choose the job type." };
+  if (row.description.length < 20) return { error: "The description is too short." };
+  if (!row.apply_url && !row.apply_email) return { error: "Give an apply link or an apply email, so candidates can apply." };
+  return { row };
+}
+
 export async function jobPostApi(request, env, url, ctx) {
   const path = url.pathname.replace(/\/+$/, "");
   if (!env.DB) return json({ error: "Not set up yet." }, 503);
@@ -214,11 +241,31 @@ export async function jobPostApi(request, env, url, ctx) {
       const { results: jobs } = await env.DB.prepare("SELECT id, title, company, country, status, decided_at FROM job_posts WHERE status = 'approved' OR id IN (SELECT DISTINCT job_id FROM job_hits WHERE day >= ? AND day <= ?)").bind(from, to).all();
       return json({ today, from, to, rows, jobs: jobs.map((r) => ({ id: r.id, title: r.title, company: r.company, country: r.country, status: r.status, posted: day(r.decided_at) })) });
     }
+    await env.DB.prepare(EDITS).run();
     const id = String(b.id || ""), now = new Date().toISOString();
     if (b.action === "approve") await env.DB.prepare("UPDATE job_posts SET status = 'approved', decided_at = ?, website_checked = 1 WHERE id = ?").bind(now, id).run();
     else if (b.action === "reject") await env.DB.prepare("UPDATE job_posts SET status = 'rejected', decided_at = ? WHERE id = ?").bind(now, id).run();
     else if (b.action === "check" || b.action === "uncheck") await env.DB.prepare("UPDATE job_posts SET website_checked = ? WHERE id = ?").bind(b.action === "check" ? 1 : 0, id).run();
     else if (b.action === "delete") await env.DB.prepare("DELETE FROM job_posts WHERE id = ?").bind(id).run();
+    else if (b.action === "edit") {
+      const cur = await env.DB.prepare("SELECT * FROM job_posts WHERE id = ?").bind(id).first();
+      if (!cur) return json({ error: "This job post was not found." }, 404);
+      const e = readEdit(b.fields && typeof b.fields === "object" ? b.fields : {});
+      if (e.error) return json({ error: e.error }, 400);
+      const changes = Object.values(EDIT_FIELDS).filter(([col]) => String(cur[col] == null ? "" : cur[col]) !== e.row[col])
+        .map(([col, label]) => ({ field: label, from: String(cur[col] == null ? "" : cur[col]), to: e.row[col] }));
+      if (changes.length) {
+        const cols = Object.keys(e.row);
+        await env.DB.batch([
+          env.DB.prepare("UPDATE job_posts SET " + cols.map((c) => c + " = ?").join(", ") + " WHERE id = ?").bind(...cols.map((c) => e.row[c]), id),
+          env.DB.prepare("INSERT INTO job_edits (job_id, at, changes) VALUES (?, ?, ?)").bind(id, now, JSON.stringify(changes)),
+        ]);
+        if (cur.status === "approved") { // a live job changed: tell Google and Bing
+          const job = announceJob(env, id, "URL_UPDATED");
+          if (ctx && ctx.waitUntil) ctx.waitUntil(job.catch(() => {})); else await job.catch(() => {});
+        }
+      }
+    }
     else if (b.action === "screen") {
       const one = await env.DB.prepare("SELECT * FROM job_posts WHERE id = ?").bind(id).first();
       if (one) await screenAndSave(env, id, one);
@@ -236,8 +283,11 @@ export async function jobPostApi(request, env, url, ctx) {
     }
     const { results } = await env.DB.prepare("SELECT * FROM job_posts ORDER BY created_at DESC LIMIT 1000").all();
     const note = (r) => { try { return JSON.parse(r.ai_note || "null"); } catch (e) { return null; } };
+    const { results: ed } = await env.DB.prepare("SELECT job_id, at, changes FROM job_edits ORDER BY n DESC LIMIT 3000").all();
+    const edits = {};
+    for (const x of ed) { let c = []; try { c = JSON.parse(x.changes) || []; } catch (e) {} (edits[x.job_id] = edits[x.job_id] || []).push({ at: x.at, changes: c }); }
     return json({ jobs: results.map((r) => ({ ...pub(r), contactEmail: r.contact_email, created: day(r.created_at),
-      status: r.status, check: r.ai_level ? { level: r.ai_level, ...(note(r) || {}) } : null })),
+      status: r.status, check: r.ai_level ? { level: r.ai_level, ...(note(r) || {}) } : null, edits: edits[r.id] || [] })),
       claude: { on: hasClaude(env), month: await claudeUsage(env) } });
   }
 
