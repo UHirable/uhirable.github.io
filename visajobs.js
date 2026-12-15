@@ -142,6 +142,28 @@
   if (box) (box.closest("section") || box).before(off); else next.before(off);
   off.addEventListener("click", (e) => { const a = e.target.closest("a"); if (a) count("sponsor-offer/" + (a.hostname === location.hostname ? "train-ai" : a.hostname), "Sponsor page offer: " + a.textContent.replace(/\s*\u2192\s*$/, "")); });
 
+  // Price test (15 Dec 2026): would visitors pay for the whole list as one Excel file? A button with the price on the UK care-home,
+  // Canada LMIA and Australia labour-agreement pages. Nothing is sold yet: a click is counted (as "Excel list: <country> $<price>")
+  // and the visitor is told the file is not ready. The owner's browser and automated browsers are not counted.
+  const XL = /^\/uk-visa-sponsors-care-homes|^\/care-homes-with-visa-sponsorship/.test(path) ? ["UK", 4, "UK care home sponsors"]
+    : /^\/australia-labour/.test(path) ? ["Australia", 3, "Australian labour agreement sponsors"]
+    : /^\/canada-lmia/.test(path) ? ["Canada", 2, "Canada LMIA employers"] : null;
+  const xlAt = body.querySelector(".gd.sp");
+  if (XL && xlAt) {
+    const x = document.createElement("section"); x.className = "vj-xl"; x.setAttribute("aria-label", "The list as an Excel file");
+    x.style.cssText = "max-width:1160px;margin:18px auto;padding:16px 20px;background:#fff;border:1.5px solid #ffc93c;border-radius:16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px";
+    x.innerHTML = `<div style="flex:1 1 300px;min-width:0"><b style="display:block;color:#050b3f;font-size:1.05rem">The whole list in one Excel file</b>
+<span style="color:#3a416f;font-size:.95rem;line-height:1.45">All ${XL[2]} from the official list in one sheet you can sort, filter and keep.</span></div>
+<button type="button" style="font-family:inherit;flex:0 0 auto;background:#0112ff;color:#fff;border:0;border-radius:10px;padding:12px 18px;font-weight:800;font-size:.98rem;cursor:pointer">Get the Excel file: $${XL[1]}</button>`;
+    xlAt.after(x);
+    x.querySelector("button").addEventListener("click", () => {
+      let skip = !!navigator.webdriver; try { if (localStorage.getItem("uh_owner") === "1") skip = true; } catch (e) {}
+      if (!skip) { try { const d = JSON.stringify({ e: "clk", p: path, k: "Excel list: " + XL[0] + " $" + XL[1] });
+        if (!(navigator.sendBeacon && navigator.sendBeacon("/api/site/t", d))) fetch("/api/site/t", { method: "POST", body: d, keepalive: true }).catch(() => {}); } catch (e) {} }
+      x.innerHTML = `<div style="flex:1 1 300px;color:#050b3f;line-height:1.5"><b>Thank you.</b> The Excel file is not ready yet. We are preparing it and it will be on this page soon. Nothing was charged.</div>`;
+    });
+  }
+
   // The live jobs.
   if (!SEARCH[cc] || !window.UHWJF || !UHWJF.has(cc)) return;
   const key = "uh_vj4:" + cc + ":" + occ;
