@@ -389,7 +389,7 @@ export async function jobPostPage(request, env, url, id) {
     .on('meta[property="og:url"]', attr("content", pageUrl))
     .on('meta[property="og:image"]', { element(e) { if (ogImage) e.setAttribute("content", ogImage); } })
     .on("#pj-ld", { element(e) { e.setInnerContent(inScript(jobPosting(j, pageUrl, r.description)), { html: true }); } })
-    .on("#pj-data", { element(e) { e.setInnerContent("window.POSTED_JOB=" + inScript(j) + ";window.POSTED_NOTE=" + inScript(NOTE) + ";", { html: true }); } })
+    .on("#pj-data", { element(e) { e.setInnerContent("window.POSTED_JOB=" + inScript({ ...j, overviewHtml: paragraphs(r.description) }) + ";window.POSTED_NOTE=" + inScript(NOTE) + ";", { html: true }); } })
     .on("#job-title", { element(e) { e.setInnerContent(j.title); } })
     .on("#job-meta", { element(e) { e.setInnerContent(j.company); } })
     .on("#job-content", { element(e) { e.setInnerContent("<h2>Role overview</h2>" + paragraphs(r.description), { html: true }); } })
