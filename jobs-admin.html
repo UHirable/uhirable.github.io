@@ -24,6 +24,8 @@
     .pending{background:#fff3cf;color:#6b4a00}.expired{background:#eceef5;color:#4a4f6b}.approved{background:#e6f7ee;color:#0b5c36}.rejected{background:#fcebeb;color:#791f1f}
     .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
     #err{color:#791f1f;font-weight:700}
+    .tb{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:0 0 6px}.tb button{height:36px;min-width:40px;padding:0 12px;background:#fff;border:1.5px solid #cfd6ff;color:#0d1240;border-radius:10px}
+    .tb span{font-size:.82rem;color:#5b6290}.pv{background:#fff;border:1.5px dashed #cfd6ff;border-radius:10px;padding:12px 14px;line-height:1.55;overflow-wrap:anywhere}.pv p{margin:0 0 10px}.pv p:last-child{margin:0}
     .flt{display:grid;grid-template-columns:1fr 190px 170px auto;gap:10px;align-items:center}.flt #f-n{grid-column:1/-1;margin:0}
     .flt input,.flt select{width:100%;box-sizing:border-box;height:42px;padding:0 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
     @media (max-width:700px){.flt{grid-template-columns:1fr 1fr}.flt input{grid-column:1/-1}.flt #f-clear{grid-column:1/-1}}
@@ -69,6 +71,19 @@
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
   let pw = "", all = [], tab = "pending";
   let editing = "", saved = "";
+  // The same formatting marks the job page understands: **bold**, *italic*, [big]…[/big], [small]…[/small]. The text is escaped first.
+  const FMT = [[/\[big\]([^\n]*?)\[\/big\]/g, '<span style="font-size:1.25em;font-weight:700;line-height:1.35">$1</span>'], [/\[small\]([^\n]*?)\[\/small\]/g, '<span style="font-size:.85em">$1</span>'],
+    [/\*\*(\S(?:[^\n]*?\S)?)\*\*/g, "<strong>$1</strong>"], [/(^|[^*\w])\*(\S(?:[^*\n]*?\S)?)\*(?![*\w])/g, "$1<em>$2</em>"]];
+  const show = (t) => String(t || "").split(/\n{2,}/).map((p) => "<p>" + FMT.reduce((x, [re, to]) => x.replace(re, to), esc(p)).replace(/\n/g, "<br>") + "</p>").join("");
+  const MARK = { b: ["**", "**"], i: ["*", "*"], big: ["[big]", "[/big]"], small: ["[small]", "[/small]"] };
+  const bare = (x) => x.replace(/\[\/?(?:big|small)\]/g, "").replace(/\*\*(\S(?:[^\n]*?\S)?)\*\*/g, "$1").replace(/(^|[^*\w])\*(\S(?:[^*\n]*?\S)?)\*(?![*\w])/g, "$1$2");
+  // Wraps the selected text in the marks, line by line (a mark never crosses a line break), keeping spaces at the ends outside the marks.
+  const format = (ta, kind) => {
+    const a = ta.selectionStart, z = ta.selectionEnd; if (a === z) return false;
+    const sel = ta.value.slice(a, z);
+    const out = kind === "clear" ? bare(sel) : sel.split("\n").map((ln) => { const m = ln.match(/^(\s*)([\s\S]*?)(\s*)$/); return m[2] ? m[1] + MARK[kind][0] + m[2] + MARK[kind][1] + m[3] : ln; }).join("\n");
+    ta.setRangeText(out, a, z, "select"); ta.focus(); return true;
+  };
   const call = async (action, id, fields) => {
     const r = await fetch("/api/jobpost/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id, fields }) });
     const d = await r.json().catch(() => ({}));
@@ -114,7 +129,10 @@
       ${fld("salary", "Salary", t.salary)}
       <div class="two">${fld("applyUrl", "Apply link", t.applyUrl)}${fld("applyEmail", "Apply email", t.applyEmail)}</div>
       ${fld("contactEmail", "Sent by (contact email)", t.contactEmail)}
-      <label for="e-description">Description</label><textarea id="e-description" data-f="description">${esc(t.description)}</textarea>
+      <label for="e-description">Description</label>
+      <div class="tb"><button type="button" data-fmt="b" title="Bold"><b>B</b></button><button type="button" data-fmt="i" title="Italic"><i>I</i></button><button type="button" data-fmt="big" title="Larger text">A+</button><button type="button" data-fmt="small" title="Smaller text">A-</button><button type="button" data-fmt="clear" title="Remove the formatting from the selected text">Clear format</button><span>Select the text first, then press a button.</span></div>
+      <textarea id="e-description" data-f="description">${esc(t.description)}</textarea>
+      <label>Preview (how it looks on the job page)</label><div class="pv" id="e-preview">${show(t.description)}</div>
       <div class="acts"><button class="p" data-save="${esc(t.id)}">Save changes</button><button class="q" data-cancel="1">Cancel</button></div><p class="msg bad" hidden></p></div>`;
     const when = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) + " (Cairo)"; } catch (e) { return iso; } };
     const hist = (t) => !(t.edits || []).length ? "" : `<details class="hist"${saved === t.id ? " open" : ""}><summary>Edit history (${t.edits.length} ${t.edits.length === 1 ? "save" : "saves"})</summary>${t.edits.map((x) =>
@@ -131,12 +149,13 @@
       <p class="m">${esc([t.city, t.country].filter(Boolean).join(", "))} · ${esc(t.workplace)} · ${esc(t.type)}${t.salary ? " · " + esc(t.salary) : ""}</p>
       <p class="m">Candidates apply by: ${t.applyUrl ? `<a href="${esc(t.applyUrl)}" target="_blank" rel="noopener noreferrer">${esc(t.applyUrl)}</a>` : esc(t.applyEmail)}</p>
       <p class="m">Sent by: ${esc(t.contactEmail)}</p>${t.status === "approved" ? `<p class="m"><a href="/job-post-${esc(t.id)}" target="_blank" rel="noopener">Open the live page</a></p>` : ""}</div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
-      ${ck(t)}<p class="s">${esc(t.description)}</p><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-edit="${esc(t.id)}">Edit</button><button class="q" data-act="screen" data-id="${esc(t.id)}">Check again</button><button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div>${saved === t.id ? `<p class="msg ok" style="font-weight:700;color:#0b5c36;margin:10px 0 0">Saved. The live page shows the change within about 5 minutes.</p>` : ""}${editing === t.id ? form(t) : ""}${hist(t)}</div>`).join("") : '<div class="box">Nothing here.</div>';
+      ${ck(t)}<div class="s pv" style="border:0;padding:0;background:none">${show(t.description)}</div><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-edit="${esc(t.id)}">Edit</button><button class="q" data-act="screen" data-id="${esc(t.id)}">Check again</button><button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div>${saved === t.id ? `<p class="msg ok" style="font-weight:700;color:#0b5c36;margin:10px 0 0">Saved. The live page shows the change within about 5 minutes.</p>` : ""}${editing === t.id ? form(t) : ""}${hist(t)}</div>`).join("") : '<div class="box">Nothing here.</div>';
   };
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
     try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
     catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
   $("#go").addEventListener("click", open);
+  document.addEventListener("input", (e) => { if (e.target.id === "e-description") $("#e-preview").innerHTML = show(e.target.value); });
   $("#f-q").addEventListener("input", () => { editing = ""; draw(); });
   $("#f-country").addEventListener("change", () => { editing = ""; draw(); });
   $("#f-wp").addEventListener("change", () => { editing = ""; draw(); });
@@ -144,6 +163,10 @@
   $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
   document.addEventListener("click", async (e) => {
     const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; editing = ""; saved = ""; return draw(); }
+    const fb = e.target.closest("[data-fmt]");
+    if (fb) { const ta = $("#e-description"), tip = fb.parentNode.querySelector("span");
+      if (format(ta, fb.dataset.fmt)) { $("#e-preview").innerHTML = show(ta.value); tip.style.color = ""; } else { tip.style.color = "#791f1f"; }
+      return; }
     const ed = e.target.closest("[data-edit]"); if (ed) { editing = editing === ed.dataset.edit ? "" : ed.dataset.edit; saved = ""; return draw(); }
     if (e.target.closest("[data-cancel]")) { editing = ""; return draw(); }
     const sv = e.target.closest("[data-save]");

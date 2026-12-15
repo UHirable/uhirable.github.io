@@ -85,7 +85,7 @@ const day = (iso) => String(iso || "").slice(0, 10);
 
 // What the public gets for one job. The employer's contact email stays in the database.
 const pub = (r) => ({ id: r.id, title: r.title, company: r.company, website: r.website, country: r.country, city: r.city, workplace: r.workplace, type: r.type,
-  description: r.description, salary: r.salary, applyUrl: r.apply_url, applyEmail: r.apply_email, posted: day(r.decided_at || r.created_at), websiteChecked: !!r.website }); // websiteChecked: every approved job with a website; Amel opens the company website before approving
+  description: plain(r.description), salary: r.salary, applyUrl: r.apply_url, applyEmail: r.apply_email, posted: day(r.decided_at || r.created_at), websiteChecked: !!r.website }); // websiteChecked: every approved job with a website; Amel opens the company website before approving
 
 // Reads and checks the form. Returns { row } or { error }.
 function readForm(b) {
@@ -286,7 +286,7 @@ export async function jobPostApi(request, env, url, ctx) {
     const { results: ed } = await env.DB.prepare("SELECT job_id, at, changes FROM job_edits ORDER BY n DESC LIMIT 3000").all();
     const edits = {};
     for (const x of ed) { let c = []; try { c = JSON.parse(x.changes) || []; } catch (e) {} (edits[x.job_id] = edits[x.job_id] || []).push({ at: x.at, changes: c }); }
-    return json({ jobs: results.map((r) => ({ ...pub(r), contactEmail: r.contact_email, created: day(r.created_at),
+    return json({ jobs: results.map((r) => ({ ...pub(r), description: r.description, contactEmail: r.contact_email, created: day(r.created_at),
       status: r.status, check: r.ai_level ? { level: r.ai_level, ...(note(r) || {}) } : null, edits: edits[r.id] || [] })),
       claude: { on: hasClaude(env), month: await claudeUsage(env) } });
   }
@@ -297,7 +297,16 @@ export async function jobPostApi(request, env, url, ctx) {
 // ---- The job's own page: /job-post-<id> ----
 // The page is the site's file /posted-job with this job written into it: the title and description for people and search engines,
 // the JobPosting data for Google, and the job itself for the page's script (script.js draws it like every other job page).
-const paragraphs = (t) => String(t).split(/\n{2,}/).map((p) => "<p>" + esc(p).replace(/\n/g, "<br>") + "</p>").join("");
+// Formatting the owner can add in the edit form (/jobs-admin): **bold**, *italic*, [big]larger[/big], [small]smaller[/small], each inside one line.
+// FMT turns the marks into HTML (the text is escaped first, so nothing else can become HTML); "simple" keeps only bold and italic (for Google's JobPosting).
+// plain() removes the marks, for every place that shows the description as plain text (job cards, search, Lilo, share text).
+const FMT = [[/\[big\]([^\n]*?)\[\/big\]/g, '<span style="font-size:1.25em;font-weight:700;line-height:1.35">$1</span>', "$1"],
+  [/\[small\]([^\n]*?)\[\/small\]/g, '<span style="font-size:.85em">$1</span>', "$1"],
+  [/\*\*(\S(?:[^\n]*?\S)?)\*\*/g, "<strong>$1</strong>", "$1"],
+  [/(^|[^*\w])\*(\S(?:[^*\n]*?\S)?)\*(?![*\w])/g, "$1<em>$2</em>", "$1$2"]];
+const fmt = (h, simple) => FMT.reduce((x, [re, html, bare], i) => x.replace(re, simple && i < 2 ? bare : html), h);
+export const plain = (t) => FMT.reduce((x, [re, , bare]) => x.replace(re, bare), String(t == null ? "" : t));
+const paragraphs = (t, simple) => String(t).split(/\n{2,}/).map((p) => "<p>" + fmt(esc(p), simple).replace(/\n/g, "<br>") + "</p>").join("");
 const inScript = (v) => JSON.stringify(v).replace(/</g, "\\u003c").replace(/\u2028/g, "\\u2028").replace(/\u2029/g, "\\u2029");
 const place = (j) => (j.workplace === "Remote" ? "Remote, " + j.country : [j.city, j.country].filter(Boolean).join(", "));
 
@@ -338,8 +347,8 @@ const applicantCountries = (raw) => {
   return [...new Set(list)];
 };
 
-function jobPosting(j, pageUrl) {
-  const ld = { "@context": "https://schema.org/", "@type": "JobPosting", title: j.title, description: paragraphs(j.description), datePosted: j.posted,
+function jobPosting(j, pageUrl, raw) {
+  const ld = { "@context": "https://schema.org/", "@type": "JobPosting", title: j.title, description: paragraphs(raw == null ? j.description : raw, true), datePosted: j.posted,
     validThrough: validThrough(),
     employmentType: LD_TYPE[j.type], hiringOrganization: { "@type": "Organization", name: j.company, ...(j.website ? { sameAs: j.website } : {}) }, url: pageUrl, directApply: false };
   const pay = baseSalary(j.salary);
@@ -379,11 +388,11 @@ export async function jobPostPage(request, env, url, id) {
     .on('meta[property="og:description"]', attr("content", desc))
     .on('meta[property="og:url"]', attr("content", pageUrl))
     .on('meta[property="og:image"]', { element(e) { if (ogImage) e.setAttribute("content", ogImage); } })
-    .on("#pj-ld", { element(e) { e.setInnerContent(inScript(jobPosting(j, pageUrl)), { html: true }); } })
+    .on("#pj-ld", { element(e) { e.setInnerContent(inScript(jobPosting(j, pageUrl, r.description)), { html: true }); } })
     .on("#pj-data", { element(e) { e.setInnerContent("window.POSTED_JOB=" + inScript(j) + ";window.POSTED_NOTE=" + inScript(NOTE) + ";", { html: true }); } })
     .on("#job-title", { element(e) { e.setInnerContent(j.title); } })
     .on("#job-meta", { element(e) { e.setInnerContent(j.company); } })
-    .on("#job-content", { element(e) { e.setInnerContent("<h2>Role overview</h2>" + paragraphs(j.description), { html: true }); } })
+    .on("#job-content", { element(e) { e.setInnerContent("<h2>Role overview</h2>" + paragraphs(r.description), { html: true }); } })
     .transform(page);
   const headers = new Headers(out.headers);
   headers.set("cache-control", "public, max-age=300");
