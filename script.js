@@ -181,7 +181,7 @@ const postedJob = (p, note) => {
   const flat = String(p.description || "").replace(/\s+/g, " ").trim();
   return { id: p.id, page: "job-post-" + p.id, posted: true, websiteChecked: !!(p.websiteChecked && p.website), website: p.website || "", title: p.title, company: p.company, countries: postCountries(p.country),
     location: p.workplace === "Remote" ? "" : [p.city, postCountries(p.country).join(", ")].filter(Boolean).join(", "), tags: [p.workplace, p.type].filter(Boolean),
-    brief: flat.slice(0, 170) + (flat.length > 170 ? "…" : ""), overview: p.description, overviewHtml: p.overviewHtml || "", compensation: p.salary || "", eligibility: note || "",
+    brief: flat.slice(0, 170) + (flat.length > 170 ? "…" : ""), overview: p.description, overviewHtml: p.overviewHtml || "", compensation: p.compensation || p.salary || "", eligibility: note || "",
     applyLink: p.applyUrl || ("mailto:" + p.applyEmail + "?subject=" + encodeURIComponent("Application: " + p.title) +
       "&body=" + encodeURIComponent("Hi,\n\nI would like to apply for the " + p.title + " role at " + p.company + ", which I found on U Hirable.\nMy CV is attached.\n\nBest regards,")) };
 };
@@ -431,7 +431,7 @@ if (jobContent && (POSTED || typeof JOBS !== "undefined")) {
     jobContent.innerHTML =
       eligHTML(j) + `<h2>Role overview</h2>` + (j.overviewHtml ? j.overviewHtml.replace(/<p>/g, '<p style="margin:0 0 14px">') /* made by the server from escaped text, with the owner's bold, italic and size marks */
         : `<p${j.posted ? ' style="white-space:pre-line"' : ""}>${escapeHTML(j.overview || j.brief || "")}</p>`) +
-      (j.compensation ? `<h2>Compensation</h2><p>${escapeHTML(j.compensation)}</p>` : "") +
+      (j.compensation ? `<h2>Compensation</h2><p style="white-space:pre-line">${escapeHTML(j.compensation)}</p>` : "") +
       list("Key responsibilities", j.responsibilities) +
       (arr(j.responsibilityGroups).length
         ? `<h2>Key responsibilities</h2>` + j.responsibilityGroups.map(([g, items]) =>

@@ -85,7 +85,7 @@ const day = (iso) => String(iso || "").slice(0, 10);
 
 // What the public gets for one job. The employer's contact email stays in the database.
 const pub = (r) => ({ id: r.id, title: r.title, company: r.company, website: r.website, country: r.country, city: r.city, workplace: r.workplace, type: r.type,
-  description: plain(r.description), salary: r.salary, applyUrl: r.apply_url, applyEmail: r.apply_email, posted: day(r.decided_at || r.created_at), websiteChecked: !!r.website }); // websiteChecked: every approved job with a website; Amel opens the company website before approving
+  description: plain(r.description), salary: String(r.salary || "").split("\n")[0].trim() /* first line only: cards, search, Lilo and Google get the short salary */, applyUrl: r.apply_url, applyEmail: r.apply_email, posted: day(r.decided_at || r.created_at), websiteChecked: !!r.website }); // websiteChecked: every approved job with a website; Amel opens the company website before approving
 
 // Reads and checks the form. Returns { row } or { error }.
 function readForm(b) {
@@ -170,7 +170,7 @@ function readEdit(f) {
   const v = (k) => (f[k] == null ? "" : f[k]);
   const site = String(v("website")).trim(), apply = String(v("applyUrl")).trim(), contact = String(v("contactEmail")).trim(), applyEmail = String(v("applyEmail")).trim();
   const row = { title: line(v("title"), 100), company: line(v("company"), 80), website: site ? webLink(site) : "", contact_email: contact,
-    country: line(v("country"), 60), city: line(v("city"), 60), workplace: v("workplace"), type: v("type"), salary: line(v("salary"), 80),
+    country: line(v("country"), 60), city: line(v("city"), 60), workplace: v("workplace"), type: v("type"), salary: text(v("salary"), 600) /* the owner may write more lines under the salary; employers get one line */,
     description: text(v("description"), 6000), apply_url: apply ? webLink(apply) : "", apply_email: applyEmail };
   if (row.title.length < 3) return { error: "The job title is too short." };
   if (row.company.length < 2) return { error: "The company name is too short." };
@@ -286,7 +286,7 @@ export async function jobPostApi(request, env, url, ctx) {
     const { results: ed } = await env.DB.prepare("SELECT job_id, at, changes FROM job_edits ORDER BY n DESC LIMIT 3000").all();
     const edits = {};
     for (const x of ed) { let c = []; try { c = JSON.parse(x.changes) || []; } catch (e) {} (edits[x.job_id] = edits[x.job_id] || []).push({ at: x.at, changes: c }); }
-    return json({ jobs: results.map((r) => ({ ...pub(r), description: r.description, contactEmail: r.contact_email, created: day(r.created_at),
+    return json({ jobs: results.map((r) => ({ ...pub(r), description: r.description, salary: r.salary, contactEmail: r.contact_email, created: day(r.created_at),
       status: r.status, check: r.ai_level ? { level: r.ai_level, ...(note(r) || {}) } : null, edits: edits[r.id] || [] })),
       claude: { on: hasClaude(env), month: await claudeUsage(env) } });
   }
@@ -389,7 +389,7 @@ export async function jobPostPage(request, env, url, id) {
     .on('meta[property="og:url"]', attr("content", pageUrl))
     .on('meta[property="og:image"]', { element(e) { if (ogImage) e.setAttribute("content", ogImage); } })
     .on("#pj-ld", { element(e) { e.setInnerContent(inScript(jobPosting(j, pageUrl, r.description)), { html: true }); } })
-    .on("#pj-data", { element(e) { e.setInnerContent("window.POSTED_JOB=" + inScript({ ...j, overviewHtml: paragraphs(r.description) }) + ";window.POSTED_NOTE=" + inScript(NOTE) + ";", { html: true }); } })
+    .on("#pj-data", { element(e) { e.setInnerContent("window.POSTED_JOB=" + inScript({ ...j, overviewHtml: paragraphs(r.description), compensation: r.salary }) + ";window.POSTED_NOTE=" + inScript(NOTE) + ";", { html: true }); } })
     .on("#job-title", { element(e) { e.setInnerContent(j.title); } })
     .on("#job-meta", { element(e) { e.setInnerContent(j.company); } })
     .on("#job-content", { element(e) { e.setInnerContent("<h2>Role overview</h2>" + paragraphs(r.description), { html: true }); } })

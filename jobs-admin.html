@@ -126,7 +126,7 @@
       <div class="two">${fld("country", "Country", t.country)}${fld("city", "City", t.city)}</div>
       <div class="two"><div><label for="e-workplace">Workplace</label><select id="e-workplace" data-f="workplace">${opt(["On-site", "Hybrid", "Remote"], t.workplace)}</select></div>
       <div><label for="e-type">Job type</label><select id="e-type" data-f="type">${opt(["Full-time", "Part-time", "Contract", "Internship"], t.type)}</select></div></div>
-      ${fld("salary", "Salary", t.salary)}
+      <div><label for="e-salary">Salary / compensation (press Enter for a new line. Job cards show the first line only, the job page shows every line)</label><textarea id="e-salary" data-f="salary" rows="3" style="min-height:76px;height:76px">${esc(t.salary)}</textarea></div>
       <div class="two">${fld("applyUrl", "Apply link", t.applyUrl)}${fld("applyEmail", "Apply email", t.applyEmail)}</div>
       ${fld("contactEmail", "Sent by (contact email)", t.contactEmail)}
       <label for="e-description">Description</label>
@@ -136,7 +136,7 @@
       <div class="acts"><button class="p" data-save="${esc(t.id)}">Save changes</button><button class="q" data-cancel="1">Cancel</button></div><p class="msg bad" hidden></p></div>`;
     const when = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) + " (Cairo)"; } catch (e) { return iso; } };
     const hist = (t) => !(t.edits || []).length ? "" : `<details class="hist"${saved === t.id ? " open" : ""}><summary>Edit history (${t.edits.length} ${t.edits.length === 1 ? "save" : "saves"})</summary>${t.edits.map((x) =>
-      `<p class="h1">${esc(when(x.at))}</p>${(x.changes || []).map((c) => `<div class="ch"><b>${esc(c.field)}</b><span class="was">Before: ${esc(c.from) || "(empty)"}</span><br><span class="now">After: ${esc(c.to) || "(empty)"}</span></div>`).join("")}`).join("")}</details>`;
+      `<p class="h1">${esc(when(x.at))}</p>${(x.changes || []).map((c) => `<div class="ch"><b>${esc(c.field)}</b><span class="was" style="white-space:pre-line">Before: ${esc(c.from) || "(empty)"}</span><br><span class="now" style="white-space:pre-line">After: ${esc(c.to) || "(empty)"}</span></div>`).join("")}`).join("")}</details>`;
     // Filters: any word (looked for in every field of the post), country and workplace. They apply inside the open tab.
     const inTab = all.filter((t) => t.status === tab);
     const cs = $("#f-country"), keep = cs.value, list = [...new Set(all.map((t) => t.country).filter(Boolean))].sort((x, y) => x.localeCompare(y));
@@ -146,7 +146,7 @@
     const rows = inTab.filter((t) => (!fc || t.country === fc) && (!fw || t.workplace === fw) && (!words.length || words.every((w) => hay(t).includes(w))));
     $("#f-n").textContent = words.length || fc || fw ? `Showing ${rows.length} of ${inTab.length} in this tab` : "";
     $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div><p class="n">${esc(t.title)}</p><p class="m">${esc(t.company)}${t.website ? ` · <a href="${esc(t.website)}" target="_blank" rel="noopener noreferrer">${esc(t.website)}</a>` : ""}</p>
-      <p class="m">${esc([t.city, t.country].filter(Boolean).join(", "))} · ${esc(t.workplace)} · ${esc(t.type)}${t.salary ? " · " + esc(t.salary) : ""}</p>
+      <p class="m">${esc([t.city, t.country].filter(Boolean).join(", "))} · ${esc(t.workplace)} · ${esc(t.type)}${t.salary ? " · " + esc(String(t.salary).split("\n").filter(Boolean).join(" / ")) : ""}</p>
       <p class="m">Candidates apply by: ${t.applyUrl ? `<a href="${esc(t.applyUrl)}" target="_blank" rel="noopener noreferrer">${esc(t.applyUrl)}</a>` : esc(t.applyEmail)}</p>
       <p class="m">Sent by: ${esc(t.contactEmail)}</p>${t.status === "approved" ? `<p class="m"><a href="/job-post-${esc(t.id)}" target="_blank" rel="noopener">Open the live page</a></p>` : ""}</div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
       ${ck(t)}<div class="s pv" style="border:0;padding:0;background:none">${show(t.description)}</div><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-edit="${esc(t.id)}">Edit</button><button class="q" data-act="screen" data-id="${esc(t.id)}">Check again</button><button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div>${saved === t.id ? `<p class="msg ok" style="font-weight:700;color:#0b5c36;margin:10px 0 0">Saved. The live page shows the change within about 5 minutes.</p>` : ""}${editing === t.id ? form(t) : ""}${hist(t)}</div>`).join("") : '<div class="box">Nothing here.</div>';
