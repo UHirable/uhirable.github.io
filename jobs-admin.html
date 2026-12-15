@@ -24,6 +24,9 @@
     .pending{background:#fff3cf;color:#6b4a00}.expired{background:#eceef5;color:#4a4f6b}.approved{background:#e6f7ee;color:#0b5c36}.rejected{background:#fcebeb;color:#791f1f}
     .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
     #err{color:#791f1f;font-weight:700}
+    .flt{display:grid;grid-template-columns:1fr 190px 170px auto;gap:10px;align-items:center}.flt #f-n{grid-column:1/-1;margin:0}
+    .flt input,.flt select{width:100%;box-sizing:border-box;height:42px;padding:0 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
+    @media (max-width:700px){.flt{grid-template-columns:1fr 1fr}.flt input{grid-column:1/-1}.flt #f-clear{grid-column:1/-1}}
     .ed{margin-top:12px;padding:14px;border-radius:14px;background:#f7f8ff;border:1.5px solid #cfd6ff}
     .ed label{display:block;font-weight:700;font-size:.88rem;margin:10px 0 4px}.ed label:first-child{margin-top:0}
     .ed input,.ed select,.ed textarea{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
@@ -50,6 +53,10 @@
   <div id="app" hidden>
     <div class="box" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><button class="g" id="reindex">Send all live jobs to Google and Bing</button><span id="rx" style="font-weight:700"></span></div>
     <div class="tabs" id="tabs"></div>
+    <div class="box flt"><input type="search" id="f-q" placeholder="Search any word: title, company, email, description…" aria-label="Search job posts">
+      <select id="f-country" aria-label="Country"><option value="">All countries</option></select>
+      <select id="f-wp" aria-label="Workplace"><option value="">All workplaces</option><option>On-site</option><option>Hybrid</option><option>Remote</option></select>
+      <button class="q" id="f-clear" type="button">Clear</button><span id="f-n" class="m"></span></div>
     <div id="rows"></div>
   </div>
 </div>
@@ -112,7 +119,14 @@
     const when = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) + " (Cairo)"; } catch (e) { return iso; } };
     const hist = (t) => !(t.edits || []).length ? "" : `<details class="hist"${saved === t.id ? " open" : ""}><summary>Edit history (${t.edits.length} ${t.edits.length === 1 ? "save" : "saves"})</summary>${t.edits.map((x) =>
       `<p class="h1">${esc(when(x.at))}</p>${(x.changes || []).map((c) => `<div class="ch"><b>${esc(c.field)}</b><span class="was">Before: ${esc(c.from) || "(empty)"}</span><br><span class="now">After: ${esc(c.to) || "(empty)"}</span></div>`).join("")}`).join("")}</details>`;
-    const rows = all.filter((t) => t.status === tab);
+    // Filters: any word (looked for in every field of the post), country and workplace. They apply inside the open tab.
+    const inTab = all.filter((t) => t.status === tab);
+    const cs = $("#f-country"), keep = cs.value, list = [...new Set(all.map((t) => t.country).filter(Boolean))].sort((x, y) => x.localeCompare(y));
+    cs.innerHTML = '<option value="">All countries</option>' + list.map((c) => `<option${c === keep ? " selected" : ""}>${esc(c)}</option>`).join("");
+    const words = $("#f-q").value.toLowerCase().split(/\s+/).filter(Boolean), fc = cs.value, fw = $("#f-wp").value;
+    const hay = (t) => [t.title, t.company, t.website, t.country, t.city, t.workplace, t.type, t.salary, t.description, t.applyUrl, t.applyEmail, t.contactEmail, t.id].join(" ").toLowerCase();
+    const rows = inTab.filter((t) => (!fc || t.country === fc) && (!fw || t.workplace === fw) && (!words.length || words.every((w) => hay(t).includes(w))));
+    $("#f-n").textContent = words.length || fc || fw ? `Showing ${rows.length} of ${inTab.length} in this tab` : "";
     $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div><p class="n">${esc(t.title)}</p><p class="m">${esc(t.company)}${t.website ? ` · <a href="${esc(t.website)}" target="_blank" rel="noopener noreferrer">${esc(t.website)}</a>` : ""}</p>
       <p class="m">${esc([t.city, t.country].filter(Boolean).join(", "))} · ${esc(t.workplace)} · ${esc(t.type)}${t.salary ? " · " + esc(t.salary) : ""}</p>
       <p class="m">Candidates apply by: ${t.applyUrl ? `<a href="${esc(t.applyUrl)}" target="_blank" rel="noopener noreferrer">${esc(t.applyUrl)}</a>` : esc(t.applyEmail)}</p>
@@ -123,6 +137,10 @@
     try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
     catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
   $("#go").addEventListener("click", open);
+  $("#f-q").addEventListener("input", () => { editing = ""; draw(); });
+  $("#f-country").addEventListener("change", () => { editing = ""; draw(); });
+  $("#f-wp").addEventListener("change", () => { editing = ""; draw(); });
+  $("#f-clear").addEventListener("click", () => { $("#f-q").value = ""; $("#f-country").value = ""; $("#f-wp").value = ""; editing = ""; draw(); });
   $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
   document.addEventListener("click", async (e) => {
     const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; editing = ""; saved = ""; return draw(); }
