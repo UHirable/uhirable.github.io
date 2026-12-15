@@ -29,6 +29,8 @@
     .flt{display:grid;grid-template-columns:1fr 190px 170px auto;gap:10px;align-items:center}.flt #f-n{grid-column:1/-1;margin:0}
     .flt input,.flt select{width:100%;box-sizing:border-box;height:42px;padding:0 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
     @media (max-width:700px){.flt{grid-template-columns:1fr 1fr}.flt input{grid-column:1/-1}.flt #f-clear{grid-column:1/-1}}
+    .tyr{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:6px 0;padding:8px 10px;background:#fff;border:1.5px solid #cfd6ff;border-radius:10px;overflow-wrap:anywhere}
+    .tyb{background:#eef2f8;border-radius:12px;padding:14px 8px;overflow-x:auto}.tyb>div{width:600px;margin:0 auto}
     .ed{margin-top:12px;padding:14px;border-radius:14px;background:#f7f8ff;border:1.5px solid #cfd6ff}
     .ed label{display:block;font-weight:700;font-size:.88rem;margin:10px 0 4px}.ed label:first-child{margin-top:0}
     .ed input,.ed select,.ed textarea{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
@@ -70,7 +72,7 @@
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
   let pw = "", all = [], tab = "pending";
-  let editing = "", saved = "";
+  let editing = "", saved = ""; let mailing = "";
   // The same formatting marks the job page understands: **bold**, *italic*, [big]…[/big], [small]…[/small]. The text is escaped first.
   const FMT = [[/\[big\]([^\n]*?)\[\/big\]/g, '<span style="font-size:1.25em;font-weight:700;line-height:1.35">$1</span>'], [/\[small\]([^\n]*?)\[\/small\]/g, '<span style="font-size:.85em">$1</span>'],
     [/\*\*(\S(?:[^\n]*?\S)?)\*\*/g, "<strong>$1</strong>"], [/(^|[^*\w])\*(\S(?:[^*\n]*?\S)?)\*(?![*\w])/g, "$1<em>$2</em>"]];
@@ -134,6 +136,43 @@
       <textarea id="e-description" data-f="description">${esc(t.description)}</textarea>
       <label>Preview (how it looks on the job page)</label><div class="pv" id="e-preview">${show(t.description)}</div>
       <div class="acts"><button class="p" data-save="${esc(t.id)}">Save changes</button><button class="q" data-cancel="1">Cancel</button></div><p class="msg bad" hidden></p></div>`;
+    // Thank-you email for a live post. Same design as the emails sent so far; the owner copies it and pastes it into Gmail.
+    const PARTNERS = [["Recruit CRM", "https://uhirable.com/logo-recruit-crm.png", "FREE TRIAL", "Recruiting CRM, free trial with no time limit", "https://recruitcrm.io?fpr=uhirable", "Get the offer"], ["Jobin.cloud", "https://uhirable.com/logo-jobin.png", "FREE PLAN", "Find and reach candidates. 5% off paid plans with code UHIRABLE", "https://www.jobin.cloud?a=uhirable", "Get the offer"], ["Cal.com", "https://uhirable.com/logo-cal-com.png", "20% OFF", "Interview scheduling, 20% off any paid plan for 12 months", "https://refer.cal.com/amel-moussa-tqcyvi-laz2", "Get the offer"], ["greytHR", "https://uhirable.com/logo-greythr.png", "10% OFF", "HR and payroll, 10% off annual plans plus a free account to start", "https://greythr.referralrock.com/l/AMELMOUSSA04/", "Get the offer"], ["Deel", "https://uhirable.com/logo-deel.png", "FREE CALL", "Contracts and pay in 150+ countries. Rated 4.8/5 on G2", "https://get.deel.com/srcec7c1khud", "Book a free call"], ["RemotePass", "https://uhirable.com/logo-remotepass.png", "1ST MONTH FREE", "Pay remote contractors, first month free", "https://www.remotepass.com/re?grsf=amel-91f9uz", "Get the offer"]];
+    const mailSubject = (t) => `Your ${t.title} role is live on U Hirable`;
+    const mailHTML = (t) => {
+      const again = all.some((x) => x.id !== t.id && x.status === "approved" && String(x.company).trim().toLowerCase() === String(t.company).trim().toLowerCase());
+      const where = [t.workplace, t.type, [t.city, t.country].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" &middot; ");
+      const card = (p) => `<td width="50%" style="padding:6px;vertical-align:top"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dbe2ef;border-radius:12px"><tr><td style="padding:16px">
+        <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right:10px"><img src="${p[1]}" width="40" height="40" alt="${p[0]}" style="display:block;border:0;border-radius:8px"></td><td style="font-size:15px;font-weight:bold;color:#0b1170">${p[0]}</td></tr></table>
+        <div style="margin-top:10px"><span style="display:inline-block;background:#ffc93c;color:#3d2c00;font-size:13px;font-weight:bold;padding:4px 10px;border-radius:6px">${p[2]}</span></div>
+        <div style="margin-top:8px;font-size:13px;line-height:1.45;color:#4a5368">${p[3]}</div>
+        <div style="margin-top:10px"><a href="${p[4]}" style="font-size:13px;font-weight:bold;color:#0112ff;text-decoration:none">${p[5]} &rarr;</a></div></td></tr></table></td>`;
+      const rows = [0, 2, 4].map((i) => `<tr>${card(PARTNERS[i])}${card(PARTNERS[i + 1])}</tr>`).join("");
+      return `<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#1a2233">
+<tr><td bgcolor="#0b3d91" style="background:#0b3d91;background-image:linear-gradient(135deg,#0b3d91 0%,#0112ff 100%);padding:28px 32px">
+  <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="vertical-align:middle;padding-right:12px"><img src="https://uhirable.com/favicon.png" width="44" height="44" alt="U Hirable" style="display:block;border:0;border-radius:10px"></td><td style="vertical-align:middle;font-size:18px;font-weight:bold;color:#ffffff">U Hirable</td></tr></table>
+  <div style="margin-top:22px;font-size:28px;line-height:1.2;font-weight:bold;color:#ffffff">Your ${esc(t.title)} role is live</div>
+  <div style="margin-top:8px;font-size:15px;color:#dbe4ff">Reviewed, published and open to candidates today</div></td></tr>
+<tr><td style="padding:28px 32px 8px;font-size:15px;line-height:1.6;color:#1a2233">Hi ${esc(t.company)} team,<br><br>${again ? "Thank you for posting with U Hirable again. Your new role is live now, and candidates apply directly to you." : "Thank you for posting with U Hirable. Your role is live now, and candidates apply directly to you. We are at the beginning of our journey, and we are grateful to have you as part of it."}</td></tr>
+<tr><td style="padding:12px 32px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dbe2ef;border-radius:12px"><tr><td style="padding:18px 20px">
+  <div style="font-size:17px;font-weight:bold;color:#0b1170">${esc(t.title)}</div>
+  <div style="margin-top:6px;font-size:13px;color:#5b6478">${where}</div>${t.websiteChecked ? `
+  <div style="margin-top:10px"><span style="display:inline-block;background:#e6f7ee;color:#11733f;font-size:12px;font-weight:bold;padding:4px 10px;border-radius:20px">&#10003; Website Checked</span></div>` : ""}</td>
+  <td align="right" style="padding:18px 20px;vertical-align:middle;white-space:nowrap"><a href="https://uhirable.com/job-post-${esc(t.id)}" style="display:inline-block;background:#0112ff;color:#ffffff;font-size:14px;font-weight:bold;text-decoration:none;padding:11px 18px;border-radius:8px">View job</a></td></tr></table></td></tr>
+<tr><td style="padding:12px 32px 4px;font-size:14px;line-height:1.6;color:#4a5368">Your post stays live until you ask us to remove it. If you would like anything changed or the post taken down, just reply to this email.</td></tr>
+<tr><td style="padding:24px 32px 6px"><div style="font-size:12px;font-weight:bold;letter-spacing:1.5px;color:#b07d00">FOR TEAMS HIRING WITH U HIRABLE</div><div style="margin-top:6px;font-size:21px;font-weight:bold;color:#0b1170">Tools with a discount or a free start</div></td></tr>
+<tr><td style="padding:8px 26px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${rows}</table></td></tr>
+<tr><td style="padding:18px 32px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f5ff" style="background:#f2f5ff;border-radius:12px"><tr>
+  <td style="padding:18px 20px;font-size:14px;line-height:1.5;color:#1a2233"><b style="color:#0b1170">More roles coming up?</b><br>Post them anytime, free.</td>
+  <td align="right" style="padding:18px 20px;white-space:nowrap"><a href="https://uhirable.com/post-a-job" style="display:inline-block;background:#0b1170;color:#ffffff;font-size:14px;font-weight:bold;text-decoration:none;padding:11px 18px;border-radius:8px">Post a job</a></td></tr></table></td></tr>
+<tr><td style="padding:22px 32px 30px;font-size:15px;line-height:1.6;color:#1a2233">Best of luck with the hiring,</td></tr></table>`;
+    };
+    const mail = (t) => `<div class="ed ty" data-mail="${esc(t.id)}"><p style="margin:0 0 10px;font-weight:800">Thank-you email for this post</p>
+      <div class="tyr"><span><b>To:</b> <span id="ty-to">${esc(t.contactEmail)}</span></span><button type="button" class="q" data-copy="ty-to">Copy</button></div>
+      <div class="tyr"><span><b>Subject:</b> <span id="ty-sub">${esc(mailSubject(t))}</span></span><button type="button" class="q" data-copy="ty-sub">Copy</button></div>
+      <div class="acts" style="margin:12px 0"><button type="button" class="p" data-copymail="1">Copy the email</button><button type="button" class="q" data-mailclose="1">Close</button><span id="ty-msg" style="font-weight:700;color:#0b5c36;align-self:center"></span></div>
+      <p class="m" style="margin:0 0 8px">Press "Copy the email", then paste it into a new Gmail email. Gmail adds your signature under it.</p>
+      <div class="tyb"><div id="ty-body">${mailHTML(t)}</div></div></div>`;
     const when = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) + " (Cairo)"; } catch (e) { return iso; } };
     const hist = (t) => !(t.edits || []).length ? "" : `<details class="hist"${saved === t.id ? " open" : ""}><summary>Edit history (${t.edits.length} ${t.edits.length === 1 ? "save" : "saves"})</summary>${t.edits.map((x) =>
       `<p class="h1">${esc(when(x.at))}</p>${(x.changes || []).map((c) => `<div class="ch"><b>${esc(c.field)}</b><span class="was" style="white-space:pre-line">Before: ${esc(c.from) || "(empty)"}</span><br><span class="now" style="white-space:pre-line">After: ${esc(c.to) || "(empty)"}</span></div>`).join("")}`).join("")}</details>`;
@@ -141,7 +180,7 @@
     const inTab = all.filter((t) => t.status === tab);
     const cs = $("#f-country"), keep = cs.value, list = [...new Set(all.map((t) => t.country).filter(Boolean))].sort((x, y) => x.localeCompare(y));
     cs.innerHTML = '<option value="">All countries</option>' + list.map((c) => `<option${c === keep ? " selected" : ""}>${esc(c)}</option>`).join("");
-    const words = $("#f-q").value.toLowerCase().split(/\s+/).filter(Boolean), fc = cs.value, fw = $("#f-wp").value;
+    const words = $("#f-q").value.toLowerCase().replace(/https?:\/\/\S*?\/job-post-/g, "").replace(/\.html\b/g, "").split(/\s+/).filter(Boolean), fc = cs.value, fw = $("#f-wp").value;
     const hay = (t) => [t.title, t.company, t.website, t.country, t.city, t.workplace, t.type, t.salary, t.description, t.applyUrl, t.applyEmail, t.contactEmail, t.id].join(" ").toLowerCase();
     const rows = inTab.filter((t) => (!fc || t.country === fc) && (!fw || t.workplace === fw) && (!words.length || words.every((w) => hay(t).includes(w))));
     $("#f-n").textContent = words.length || fc || fw ? `Showing ${rows.length} of ${inTab.length} in this tab` : "";
@@ -149,7 +188,7 @@
       <p class="m">${esc([t.city, t.country].filter(Boolean).join(", "))} · ${esc(t.workplace)} · ${esc(t.type)}${t.salary ? " · " + esc(String(t.salary).split("\n").filter(Boolean).join(" / ")) : ""}</p>
       <p class="m">Candidates apply by: ${t.applyUrl ? `<a href="${esc(t.applyUrl)}" target="_blank" rel="noopener noreferrer">${esc(t.applyUrl)}</a>` : esc(t.applyEmail)}</p>
       <p class="m">Sent by: ${esc(t.contactEmail)}</p>${t.status === "approved" ? `<p class="m"><a href="/job-post-${esc(t.id)}" target="_blank" rel="noopener">Open the live page</a></p>` : ""}</div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
-      ${ck(t)}<div class="s pv" style="border:0;padding:0;background:none">${show(t.description)}</div><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-edit="${esc(t.id)}">Edit</button><button class="q" data-act="screen" data-id="${esc(t.id)}">Check again</button><button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div>${saved === t.id ? `<p class="msg ok" style="font-weight:700;color:#0b5c36;margin:10px 0 0">Saved. The live page shows the change within about 5 minutes.</p>` : ""}${editing === t.id ? form(t) : ""}${hist(t)}</div>`).join("") : '<div class="box">Nothing here.</div>';
+      ${ck(t)}<div class="s pv" style="border:0;padding:0;background:none">${show(t.description)}</div><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-edit="${esc(t.id)}">Edit</button>${t.status === "approved" ? `<button class="q" data-mail="${esc(t.id)}">Thank-you email</button>` : ""}<button class="q" data-act="screen" data-id="${esc(t.id)}">Check again</button><button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div>${saved === t.id ? `<p class="msg ok" style="font-weight:700;color:#0b5c36;margin:10px 0 0">Saved. The live page shows the change within about 5 minutes.</p>` : ""}${mailing === t.id && t.status === "approved" ? mail(t) : ""}${editing === t.id ? form(t) : ""}${hist(t)}</div>`).join("") : '<div class="box">Nothing here.</div>';
   };
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
     try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
@@ -167,6 +206,15 @@
     if (fb) { const ta = $("#e-description"), tip = fb.parentNode.querySelector("span");
       if (format(ta, fb.dataset.fmt)) { $("#e-preview").innerHTML = show(ta.value); tip.style.color = ""; } else { tip.style.color = "#791f1f"; }
       return; }
+    const ml = e.target.closest("button[data-mail]"); if (ml) { mailing = mailing === ml.dataset.mail ? "" : ml.dataset.mail; editing = ""; draw(); const p = document.querySelector(".ty"); if (p) p.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
+    if (e.target.closest("[data-mailclose]")) { mailing = ""; return draw(); }
+    const cp = e.target.closest("[data-copy]");
+    if (cp) { const v = document.getElementById(cp.dataset.copy).textContent; try { await navigator.clipboard.writeText(v); } catch { const x = document.createElement("textarea"); x.value = v; document.body.appendChild(x); x.select(); document.execCommand("copy"); x.remove(); }
+      cp.textContent = "Copied"; setTimeout(() => { cp.textContent = "Copy"; }, 1500); return; }
+    if (e.target.closest("[data-copymail]")) { const node = $("#ty-body"), msg = $("#ty-msg");
+      try { await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([node.innerHTML], { type: "text/html" }), "text/plain": new Blob([node.innerText], { type: "text/plain" }) })]); }
+      catch { const r = document.createRange(); r.selectNodeContents(node); const s = getSelection(); s.removeAllRanges(); s.addRange(r); document.execCommand("copy"); s.removeAllRanges(); }
+      msg.textContent = "Copied. Paste it into Gmail."; setTimeout(() => { msg.textContent = ""; }, 4000); return; }
     const ed = e.target.closest("[data-edit]"); if (ed) { editing = editing === ed.dataset.edit ? "" : ed.dataset.edit; saved = ""; return draw(); }
     if (e.target.closest("[data-cancel]")) { editing = ""; return draw(); }
     const sv = e.target.closest("[data-save]");
@@ -181,7 +229,8 @@
     const a = e.target.closest("[data-act]"); if (!a) return;
     if (a.dataset.act === "delete" && a.dataset.sure !== "1") { a.dataset.sure = "1"; a.textContent = "Press again to delete"; return; }
     a.disabled = true;
-    try { await call(a.dataset.act, a.dataset.id); } catch (x) { a.disabled = false; a.textContent = x.message; }
+    const approving = a.dataset.act === "approve", jid = a.dataset.id;
+    try { await call(a.dataset.act, jid); if (approving && all.some((t) => t.id === jid && t.status === "approved")) { tab = "approved"; mailing = jid; editing = ""; $("#f-q").value = ""; $("#f-country").value = ""; $("#f-wp").value = ""; draw(); const p = document.querySelector(".ty"); if (p) p.scrollIntoView({ block: "start" }); } } catch (x) { a.disabled = false; a.textContent = x.message; }
   });
 })();
 </script>
