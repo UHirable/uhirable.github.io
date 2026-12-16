@@ -80,10 +80,10 @@
     const row = (k, v) => v ? `<b style="color:#0b1170">${k}:</b> ${esc(v)}<br>` : "";
     const firstC = t.firstFree ? "Free" : "Paid" + (t.priceText ? " (" + t.priceText + ")" : "");
     return `<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#1a2233">
-<tr><td bgcolor="#0b3d91" style="background:#0b3d91;background-image:linear-gradient(135deg,#0b3d91 0%,#0112ff 100%);padding:28px 32px">
-  <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="vertical-align:middle;padding-right:14px"><img src="https://uhirable.com/favicon.png" width="58" height="58" alt="U Hirable" style="display:block;border:0;border-radius:12px"></td><td style="vertical-align:middle;font-size:24px;font-weight:bold;color:#ffffff">U Hirable</td></tr></table>
-  <div style="margin-top:22px;font-size:28px;line-height:1.2;font-weight:bold;color:#ffffff">Your profile is live</div>
-  <div style="margin-top:8px;font-size:15px;color:#dbe4ff">Licence checked and listed for clients looking for help with ${esc(CN2[cc] ? (/^(Australia|Ireland)/.test(CN2[cc]) ? "an " : "a ") + CN2[cc] : "a")} Visa</div></td></tr>
+<tr><td bgcolor="#0b3d91" style="background:#0b3d91;background-image:linear-gradient(135deg,#0b3d91 0%,#0112ff 100%);padding:18px 32px 20px">
+  <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="vertical-align:middle;padding-right:14px"><img src="https://uhirable.com/favicon.png" width="72" height="72" alt="U Hirable" style="display:block;border:0;border-radius:14px"></td><td style="vertical-align:middle;font-size:30px;font-weight:bold;color:#ffffff">U Hirable</td></tr></table>
+  <div style="margin-top:12px;font-size:28px;line-height:1.2;font-weight:bold;color:#ffffff">Your profile is live</div>
+  <div style="margin-top:6px;font-size:14px;font-weight:bold;color:#dbe4ff">Licence checked and listed for clients looking for help with ${esc(CN2[cc] ? (/^(Australia|Ireland)/.test(CN2[cc]) ? "an " : "a ") + CN2[cc] : "a")} Visa</div></td></tr>
 <tr><td style="padding:28px 32px 8px;font-size:15px;line-height:1.6;color:#1a2233">Hi ${esc(first)},<br><br>Thank you for joining U Hirable. We checked your licence on the official register, and your profile is now live on our ${esc(CN2[cc] || "")} ${esc((ROLE[cc] || "immigration consultant") + "s")} page. We are at the beginning of our journey, and we are grateful to have you as part of it.</td></tr>
 <tr><td style="padding:12px 32px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dbe2ef;border-radius:12px"><tr><td style="padding:18px 20px">
   <div style="font-size:17px;font-weight:bold;color:#0b1170">${esc(t.name)}</div>
