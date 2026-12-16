@@ -25,7 +25,7 @@ from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://uhirable.com/"
-SHELL = "job-traba-product-engineer.html"
+SHELL = "tools/job-shell.html"
 STATE = "data/company-jobs.json"
 MAX_JOBS = 300
 PER_COMPANY = 8

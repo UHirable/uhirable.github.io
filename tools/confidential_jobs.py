@@ -4,7 +4,7 @@ Run from the repo root: python3 tools/confidential_jobs.py"""
 import re, json, html
 
 DATE = "2026-12-02"
-TEMPLATE = "job-traba-product-engineer.html"
+TEMPLATE = "tools/job-shell.html"  # the page shell; it was a live job page until that job was removed (Dec 2026)
 COMMON_NOTE = "The employer's name is shared with shortlisted candidates."
 COMP = "Shared with shortlisted candidates during screening."
 
@@ -487,7 +487,8 @@ s = open("jobs.js", encoding="utf-8").read()
 for j in JOBS:
     s = re.sub(r'  \{\n    id: "' + re.escape(j["id"]) + r'",.*?\n  \},\n', "", s, flags=re.S)
 m = re.search(r'\n  \{\n    id: "', s)
-s = s[:m.start() + 1] + "".join(entry(j) for j in JOBS) + s[m.start() + 1:]
+at = m.start() + 1 if m else s.index("const JOBS = [\n") + len("const JOBS = [\n")  # no other job left: straight after the list opens
+s = s[:at] + "".join(entry(j) for j in JOBS) + s[at:]
 open("jobs.js", "w", encoding="utf-8").write(s)
 
 # 2) job pages, from an existing job page.

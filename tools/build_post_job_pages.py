@@ -79,7 +79,7 @@ assert n == 1, n
 write("post-a-job.html", a)
 
 # ---------- posted-job.html ----------
-j = read("job-traba-product-engineer.html")
+j = read("tools/job-shell.html")
 j, n = re.subn(r'<link rel="canonical"[^>]*>', '<link rel="canonical" href="https://uhirable.com/jobs">', j, count=1); assert n == 1
 j, n = re.subn(r"<title>.*?</title>", "<title>Job | U Hirable</title>", j, count=1, flags=re.S); assert n == 1
 j, n = re.subn(r'<meta name="description"[^>]*>', '<meta name="description" content="A job posted on U Hirable.">\n  <meta name="robots" content="noindex, follow">', j, count=1); assert n == 1
