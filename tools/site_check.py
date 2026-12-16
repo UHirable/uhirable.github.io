@@ -192,7 +192,7 @@ for js in glob.glob("*.js"):
 # --- partner links: one address per partner everywhere
 PARTNER = {"refer.hackajob.com": "https://refer.hackajob.com/r/amel-54a2", "app.vanhack.com/referral": "https://app.vanhack.com/referral/welcome/552580a4-1aff-4545-9a70-f7bbd4ccca4b",
            "app.begun.com": "https://app.begun.com/refer/afxv40tnd21b", "get.deel.com": "https://get.deel.com/srcec7c1khud", "remoteleverage.com": "https://remoteleverage.com/?via=amel-moussa-tantawy-sx4d",
-           "paraform.com/connectors": "https://www.paraform.com/connectors/refer/cmvl2n90r001e0hjj7722k3jt", "aiapply.co": "https://www.aiapply.co/?via=uhirable", "loopcv.pro": "https://loopcv.pro/?via=uhirable"}
+           "aiapply.co": "https://www.aiapply.co/?via=uhirable", "loopcv.pro": "https://loopcv.pro/?via=uhirable"}
 everything = dict(src)
 for js in glob.glob("*.js"):
     everything[js] = open(js, encoding="utf-8", errors="replace").read()

@@ -60,6 +60,10 @@ const UK_REMOVED = new Set(["care-homes", "nhs-hospitals", "universities", "scho
 function removedPage(path) {
   // "Hire Talent" became the free "Post a Job" page.
   if (path === "/employer.html" || path === "/employer") return ["/post-a-job"];
+  // The "Top Talent" form page and the job cards that came from the Paraform programme were removed on 16 Dec 2026
+  // (the programme closed). Old links go to Open to Work and to the open jobs.
+  if (path === "/talent.html" || path === "/talent") return ["/open-to-work"];
+  if (/^\/job-(?!post-)[a-z0-9-]+(?:\.html)?$/.test(path)) return ["/jobs"];
   // Care home pages (the main one and one per city) are back since Dec 2026; this only catches a city page
   // that drops off in a monthly refresh, sending it to the guide that answers the same search.
   if (/^\/uk-visa-sponsors-care-homes(-[a-z0-9-]+)?(?:\.html)?$/.test(path)) return [UK_CARE, UK_HUB];

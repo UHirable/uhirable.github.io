@@ -480,7 +480,7 @@ document.addEventListener("click", () => document.querySelectorAll(".dd.open").f
   const q=document.getElementById("hs-q"),res=document.getElementById("hs-res");
   if(!q)return;
   let loading=null;
-  const load=()=>loading||(loading=new Promise(r=>{if(window.SEARCH_INDEX)return r();const s=document.createElement("script");s.src=UA_BASE+"search-index.js?v=57";s.onload=r;s.onerror=r;document.head.appendChild(s);}));
+  const load=()=>loading||(loading=new Promise(r=>{if(window.SEARCH_INDEX)return r();const s=document.createElement("script");s.src=UA_BASE+"search-index.js?v=58";s.onload=r;s.onerror=r;document.head.appendChild(s);}));
   const esc=(s="")=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const norm=s=>String(s).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g,"");
   const ORDER={"Page":0,"Job":1,"CV Tool":2,"Career Tool":3,"Hiring Partner":4,"Job Site":5,"Event":6};
@@ -538,7 +538,7 @@ document.addEventListener("click", () => document.querySelectorAll(".dd.open").f
   chips.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) ask(b.textContent); });
   const L = (t, u) => `<a href="${/^https?:/.test(u) ? u : UA_BASE + u}">${t}</a>`;
   let idx = null, loading = null;
-  const loadIdx = () => loading || (loading = new Promise((r) => { if (window.SEARCH_INDEX) { idx = window.SEARCH_INDEX; return r(); } const s = document.createElement("script"); s.src = UA_BASE + "search-index.js?v=57"; s.onload = () => { idx = window.SEARCH_INDEX || []; r(); }; s.onerror = r; document.head.appendChild(s); }));
+  const loadIdx = () => loading || (loading = new Promise((r) => { if (window.SEARCH_INDEX) { idx = window.SEARCH_INDEX; return r(); } const s = document.createElement("script"); s.src = UA_BASE + "search-index.js?v=58"; s.onload = () => { idx = window.SEARCH_INDEX || []; r(); }; s.onerror = r; document.head.appendChild(s); }));
   const find = (words, kinds, n) => (idx || []).filter((e) => (!kinds || kinds.includes(e.k)) && words.some((w) => (e.t + " " + e.d).toLowerCase().includes(w))).slice(0, n || 5);
   const list = (items) => items.length ? "<ul>" + items.map((e) => `<li>${L(escapeHTML(e.t), e.u)}${e.d ? " <small>· " + escapeHTML(e.d) + "</small>" : ""}</li>`).join("") + "</ul>" : "";
   const COUNTRIES = ["egypt", "uae", "dubai", "saudi", "riyadh", "qatar", "kuwait", "bahrain", "oman", "jordan", "morocco", "tunisia", "nigeria", "kenya", "south africa", "united states", "usa", "us", "canada", "uk", "united kingdom", "london", "ireland", "germany", "france", "netherlands", "spain", "portugal", "poland", "italy", "india", "pakistan", "singapore", "australia", "japan", "korea", "china", "philippines", "thailand", "indonesia", "brazil", "mexico", "europe", "gulf", "africa", "asia", "remote"];
@@ -577,7 +577,6 @@ document.addEventListener("click", () => document.querySelectorAll(".dd.open").f
       return { name, field, label, url: "/jobs?country=" + encodeURIComponent(name) + (field ? "&q=" + encodeURIComponent(field) : "") };
     })();
     if (has("salary", "pay", "مرتب", "راتب", "فلوس", "بيدفع", "الاجر")) return (ar ? "كل وظيفة في " : "Every role on ") + (liveJobs ? L(liveJobs.label, liveJobs.url) : L(ar ? "الوظايف المفتوحة" : "Search Jobs", "/jobs")) + (ar ? " مكتوب على الكارت بتاعها نطاق المرتب، فتقدر تفلتر قبل ما تقدّم." : " shows the salary range on its card, so you can filter before you apply.");
-    if (has("top talent", "experienced", "senior", "get matched", "paraform", "خبره كبيره", "سينيور")) return (ar ? "عندك 5 سنين خبرة أو أكتر؟ شارك بروفايلك مرة واحدة واتطابق مع شركات كبيرة: " : "5+ years of experience? Share your profile once and get matched with top companies: ") + L(ar ? "Top Talent" : "Top Talent", "/talent");
     if (has("free", "مجاني", "ببلاش", "مجانا", "بلاش")) return (ar ? "كل حاجة على U Hirable مجانية: الوظايف، وأنا، ومطابقة السي في. وفي أدوات مجانية بالكامل أو ليها خطة مجانية هنا: " : "Everything on U Hirable is free: the jobs, me, and the CV match. Tools that are 100% free or have a free plan are here: ") + L(ar ? "أدوات السي في" : "CV Tools", "/cv-tools") + " · " + L("Career Boost", "/career-boost");
     const wantsSites = has("job site", "job board", "where to search", "sites", "websites", "مواقع", "موقع", "ادور فين", "ابحث فين", "منين");
     // "accounting jobs in Egypt": the live job search for that country and field comes first; job sites only when they ask for sites.
