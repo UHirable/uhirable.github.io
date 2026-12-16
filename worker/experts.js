@@ -1,52 +1,41 @@
-// Experts: paid advice from licensed immigration consultants. A consultant pays U Hirable a monthly
-// subscription to be listed; clients book and pay the consultant directly (on the consultant's own Cal.com or
-// Calendly page). U Hirable holds no money.
-//   kind "consultant" -> licensed immigration consultants (license checked on the official register). Since 5 Dec 2026
-//                        they sign up in ONE form (/experts): name, email, country, licensing, licence number,
-//                        price per session, booking link (Cal.com / Calendly) and languages. No second step.
-//   kind "local"      -> people living in the destination country. Closed to new sign-ups on 5 Dec 2026; the
-//                        rows already saved stay in the database and are not shown publicly.
+// Experts: licensed immigration consultants, listed for free (since 16 Dec 2026; before that the listing was a PayPal
+// subscription). A consultant sends the form on /experts, the owner checks the licence on the official register and
+// approves on /experts-admin, and the profile is shown straight away. Clients contact, book and pay the consultant
+// directly on the consultant's own website. U Hirable takes no fee and holds no money.
+//   kind "consultant" -> licensed immigration consultants: name, email, licensing, licence number, the visas they help
+//                        with, whether they take clients outside the country, first consultation (free / paid), an
+//                        optional price line, the link where clients contact or book them, and languages.
+//   kind "local"      -> people living in the destination country. Closed on 5 Dec 2026; old rows stay in the database
+//                        and are not shown.
 //
-//   GET  /api/experts         -> live expert cards + how many founding slots are used
-//   POST /api/experts         -> an expert sends the join form (checked by Turnstile); saved as "pending".
-//                                Someone living there also attaches a CV (PDF): it is emailed to the owner with the
-//                                notification and is never written to the database or kept anywhere on the site.
-//                                with "short": true only the few sign-up fields are needed (/experts); the rest comes later
-//   POST /api/experts/profile -> { id } tells what that expert still has to fill in; with the fields it saves them
-//                                (price, booking link, languages, years, bio, and the role for locals)
-//   POST /api/experts/status  -> { email } -> where the application stands; when approved, the subscribe link
-//   POST /api/experts/admin   -> review page: list, approve, reject, live, delete, setplans (admin password)
-//   GET  /api/experts/start?id=<expert id> -> the link in the approval email and on the status check: starts that expert's
-//                                PayPal subscription (their own plan, tagged with their id) and sends them to PayPal
-//   POST /api/experts/reviewreq -> a client pressed "Book a session": { id, first, last, email }, all required before
-//                                the booking page opens. Two days later the daily run (expertsCron, from the Worker's cron trigger) emails
-//                                them one review link. The email is cleared 30 days after that.
+//   GET  /api/experts         -> the live consultant cards
+//   POST /api/experts         -> a consultant sends the form (checked by Turnstile); saved as "pending"
+//   POST /api/experts/status  -> { email } -> where the application stands
+//   POST /api/experts/admin   -> review page: list, approve (goes live), reject / take down, live, delete (admin password)
+//   POST /api/experts/reviewreq -> a client pressed the contact button: { id, first, last, email }, all required before
+//                                the consultant's page opens. Two days later the daily run (expertsCron) emails them one
+//                                review link. The email is cleared 30 days after that.
 //   POST /api/experts/review  -> { t } -> the consultant this review link is for; with { t, stars, comment, name, problem }
 //                                saves the review as "pending" (one review per link). Shown on the card once approved.
-//   POST /api/experts/paypal  -> PayPal's webhook: subscription activated -> the profile goes live by itself;
-//                                cancelled / suspended / expired -> the profile comes down (status back to "approved")
+//   GET  /api/experts/start, POST /api/experts/paypal -> left from the paid listing: they answer politely and do nothing.
 //
-// PayPal settings on the Worker (secrets): PAYPAL_CLIENT_ID, PAYPAL_SECRET, PAYPAL_WEBHOOK_ID. Without them the
-// start link falls back to the plain plan link and going live stays a manual press on the review page.
-//
-// Statuses: pending (sent) -> approved (verified; waiting for the subscription) -> live (subscribed, shown on the page).
-// The first FOUNDING_SLOTS approved experts of each kind get the founding price for good; assigned at approval.
-// The PayPal subscribe links live in the meta table (keys pp_cons_f, pp_cons_r, pp_local_f, pp_local_r),
-// so they can be set or changed without a deploy. Secrets reused from Open to Work:
-// TURNSTILE_SECRET, TALENT_ADMIN_PASSWORD, TALENT_NOTIFY_EMAIL (+ the MAIL binding).
+// Statuses: pending (sent) -> live (approved, shown on the page). "approved" is an old status (approved, not subscribed).
+// Secrets reused from Open to Work: TURNSTILE_SECRET, TALENT_ADMIN_PASSWORD, TALENT_NOTIFY_EMAIL (+ the MAIL binding).
 
 import { EmailMessage } from "cloudflare:email";
 
-const FOUNDING_SLOTS = 5;
-const PRICES = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } };
-const PLAN_KEYS = { consultant: { f: "pp_cons_f", r: "pp_cons_r" }, local: { f: "pp_local_f", r: "pp_local_r" } };
 const BODIES = ["CICC (Canada)", "OISC/IAA (UK)", "MARA (Australia)", "IAA (New Zealand)", "US attorney / DOJ accredited", "Rechtsanwalt (Germany)", "Solicitor (Ireland)", "Other official register"];
 // The only countries a consultant can sign up for, each with the licensing it accepts (same order as /experts).
 const LICENSING = { ca: ["CICC (Canada)"], gb: ["OISC/IAA (UK)"], au: ["MARA (Australia)"], nz: ["IAA (New Zealand)"],
   us: ["US attorney / DOJ accredited"], de: ["Rechtsanwalt (Germany)"], ie: ["Solicitor (Ireland)"] };
 const CNAME = { ca: "Canada", gb: "United Kingdom", au: "Australia", nz: "New Zealand", us: "United States", de: "Germany", ie: "Ireland" };
-// Clients book and pay on the consultant's own scheduling page: Cal.com or Calendly only (no meeting-room links).
-const okBooking = (v) => { try { const u = new URL(String(v || "").trim()); return u.protocol === "https:" && /(^|\.)(cal\.com|cal\.eu|calendly\.com)$/i.test(u.hostname) && u.pathname.length > 1; } catch (e) { return false; } };
+// The official register of each licensing. The card links to it, so a visitor can look the licence number up.
+const REGISTER = { ca: ["CICC register", "https://register.college-ic.ca/Public-Register-EN/RCIC_Search.aspx"], gb: ["official adviser register", "https://www.gov.uk/find-an-immigration-adviser"],
+  au: ["MARA register", "https://portal.mara.gov.au/search-the-register-of-migration-agents/"], nz: ["IAA register", "https://www.iaa.govt.nz/"],
+  us: ["US Department of Justice (EOIR)", "https://www.justice.gov/eoir"], de: ["German lawyer directory (BRAK)", "https://bravsearch.bea-brak.de/bravsearch/"],
+  ie: ["Law Society of Ireland", "https://www.lawsociety.ie/find-a-solicitor"] };
+// What a consultant can tick under "Visas you help with" (same wording as the form on /experts).
+const VISAS = ["Work visa with employer sponsorship", "Skilled migration", "Study visa", "Family and partner visa", "Permanent residence", "Visa refusals and appeals"];
 const MAX_PENDING = 200;
 const CV_MAX = 3 * 1024 * 1024; // the CV of someone living there: PDF, 3 MB at most
 
@@ -61,11 +50,13 @@ const okUrl = (v) => /^https:\/\/[^\s<>"']{6,300}$/i.test(String(v || "").trim()
 // What the public page gets for one card. The email stays in the database.
 const card = (r, rate) => ({ rating: rate && rate[r.id] ? rate[r.id] : null, id: r.id, kind: r.kind, name: r.name, countries: r.countries, cc: r.cc, role: r.role,
   license: r.kind === "consultant" ? (r.license_body || "") + (r.license_no ? " · " + r.license_no : "") : "",
+  licenseBody: r.license_body || "", licenseNo: r.license_no || "", register: REGISTER[String(r.cc || "").toLowerCase()] || null,
+  visas: String(r.visas || "").split("|").filter((v) => VISAS.includes(v)), offshore: r.offshore == null ? null : r.offshore === 1,
+  firstFree: r.first_free == null ? !r.price : r.first_free === 1, priceText: r.price_text || (r.price ? "$" + r.price : ""),
   linkedin: r.linkedin || "", years: r.years, languages: r.languages, price: r.price, booking: r.booking_url,
-  bio: r.bio, founding: r.founding === 1, since: (r.decided_at || r.created_at).slice(0, 10) });
+  bio: r.bio, since: (r.decided_at || r.created_at).slice(0, 10) });
 
-// A profile can be shown and subscribed to only when the part the client sees is filled in.
-// Consultant: a booking link and languages (the price is set in the same form; 0 means a free first session).
+// A profile can be shown only when the part the client sees is filled in: the contact link and the languages.
 const complete = (r) => !!(r && (r.kind === "consultant" ? r.booking_url && r.languages : r.booking_url && r.bio && r.price >= 5 && r.role));
 const finishUrl = (id) => "https://uhirable.com/experts?finish=" + id + "#finish";
 
@@ -102,11 +93,17 @@ function readForm(b) {
     if (!LICENSING[cc]) return { error: "Choose your licensing." };
     if (!LICENSING[cc].includes(licenseBody)) return { error: "Choose your licensing." };
     if (licenseNo.length < 3) return { error: "Enter your licence or registration number. It is checked on the official register." };
-    if (String(b.price == null ? "" : b.price).trim() === "" || Number.isNaN(price)) return { error: "Enter your price per session in US dollars (0 if the first session is free)." };
-    if (!okBooking(booking)) return { error: "Enter your booking link from Cal.com or Calendly, like https://cal.com/your-name. Clients book and pay you there." };
+    const visas = (Array.isArray(b.visas) ? b.visas : []).map((v) => String(v)).filter((v, i, a) => VISAS.includes(v) && a.indexOf(v) === i);
+    if (!visas.length) return { error: "Tick at least one kind of visa you help with." };
+    if (b.offshore !== "yes" && b.offshore !== "no") return { error: "Say whether you take clients who are still outside the country." };
+    if (b.first !== "free" && b.first !== "paid") return { error: "Choose whether your first consultation is free or paid." };
+    const priceText = line(b.priceText, 40);
+    if (/(https?:\/\/|www\.)/i.test(priceText)) return { error: "Write the price as plain text, such as NZD 150." };
+    if (!okUrl(booking)) return { error: "Enter the link where clients contact or book you. It must start with https://" };
     if (languages.length < 2) return { error: "Choose the languages you speak." };
-    if (b.consent !== true) return { error: "Tick the box to agree before you sign up." };
-    return { row: { kind, name, email, countries: CNAME[cc], cc, role: "", licenseNo, licenseBody, linkedin: "", years: 0, languages, price, booking, bio: "", video: "" } };
+    if (b.consent !== true) return { error: "Tick the box to agree before you send the form." };
+    return { row: { kind, name, email, countries: CNAME[cc], cc, role: "", licenseNo, licenseBody, linkedin: "", years: 0, languages, price: 0, booking, bio: "", video: "",
+      visas: visas.join("|"), offshore: b.offshore === "yes" ? 1 : 0, firstFree: b.first === "free" ? 1 : 0, priceText } };
   } else {
     if (b.short !== true && role.length < 2) return { error: "Enter what you do there (your job or role)." };
     if (!/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\/[^\s/?#]{2,100}\/?$/i.test(linkedin)) return { error: "Enter your LinkedIn profile link, like https://www.linkedin.com/in/your-name" };
@@ -145,7 +142,8 @@ async function notify(env, r, cv) {
     r.video ? "Intro video: " + r.video : "",
     cv ? "CV: attached to this email. It is not kept on the site, so save it from here." : "",
     ...(r.short ? ["", "Short sign-up: price, booking link and bio are filled in by the expert after you approve."]
-      : r.kind === "consultant" ? ["Languages: " + r.languages, "Price: " + (r.price ? "$" + r.price + " per session" : "free first session"), "Booking: " + r.booking]
+      : r.kind === "consultant" ? ["Visas: " + String(r.visas || "").split("|").join(", "), "Clients outside the country: " + (r.offshore ? "yes" : "no"), "Languages: " + r.languages,
+        "First consultation: " + (r.firstFree ? "free" : "paid") + (r.priceText ? " · price: " + r.priceText : ""), "Contact link: " + r.booking, "", "Check the licence on: " + ((REGISTER[r.cc] || [])[1] || "the official register")]
       : ["Experience: " + r.years + " years", "Languages: " + r.languages, "Price: $" + r.price + " per session", "Booking: " + r.booking, "", "Bio:", r.bio]), "",
     "Review it here: https://uhirable.com/experts-admin"].filter((l) => l !== "").join("\n");
   // The CV travels only as an attachment on this one email. If the attachment is refused, the note still goes out and says so.
@@ -174,113 +172,15 @@ async function same(a, b) {
   return diff === 0;
 }
 
-// Founding slots used for one kind: approved or live experts that hold one.
-const foundingUsed = (env, kind) =>
-  env.DB.prepare("SELECT COUNT(*) AS n FROM experts WHERE kind = ? AND founding = 1 AND status IN ('approved','live')").bind(kind).first().then((r) => (r ? r.n : 0));
-
-// The PayPal subscribe link for one expert, from the meta table. Null when not set yet.
-async function planUrl(env, kind, founding) {
-  const k = PLAN_KEYS[kind][founding ? "f" : "r"];
-  const row = await env.DB.prepare("SELECT v FROM meta WHERE k = ?").bind(k).first();
-  return row && okUrl(row.v) ? row.v : null;
-}
-
-// ---- PayPal ----
-const PP = "https://api-m.paypal.com";
-const ppReady = (env) => !!(env.PAYPAL_CLIENT_ID && env.PAYPAL_SECRET);
-async function ppToken(env) {
-  const r = await fetch(PP + "/v1/oauth2/token", { method: "POST",
-    headers: { authorization: "Basic " + btoa(env.PAYPAL_CLIENT_ID + ":" + env.PAYPAL_SECRET), "content-type": "application/x-www-form-urlencoded" },
-    body: "grant_type=client_credentials" });
-  const d = await r.json().catch(() => ({}));
-  return r.ok && d.access_token ? d.access_token : null;
-}
-// A short line to the owner about something PayPal did. Never blocks.
+// A short line to the owner. Never blocks.
 async function tell(env, subject, lines) {
   try { if (env.MAIL && env.TALENT_NOTIFY_EMAIL) await env.MAIL.send({ from: "talent@uhirable.com", to: env.TALENT_NOTIFY_EMAIL, subject, text: lines.join("\n") }); } catch (e) {}
 }
 const pageOf = () => "https://uhirable.com/experts";
 
-// The approved expert presses the link: make their subscription (tagged with their id, so the webhook knows whose it is) and go to PayPal.
-async function startSubscription(env, id) {
-  const html = (t) => new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>U Hirable</title><body style="font-family:system-ui,Arial;max-width:520px;margin:60px auto;padding:0 20px;line-height:1.6;color:#0b1240"><h2>U Hirable Experts</h2><p>${t}</p><p><a href="https://uhirable.com/experts">Back to U Hirable</a></p></body>`,
-    { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
-  const r = /^[0-9a-f-]{36}$/i.test(id) ? await env.DB.prepare("SELECT * FROM experts WHERE id = ?").bind(id).first() : null;
-  if (!r) return html("This link is not valid. Check your status on the page where you applied, or email hello@uhirable.com.");
-  if (r.status === "live") return html("Your subscription is already active and your profile is live. Thank you!");
-  if (r.status !== "approved") return html("Your application is not approved yet. We verify every profile within a day or two.");
-  if (!complete(r)) return r.kind === "consultant"
-    ? html("Your profile is missing your booking link or languages. Email hello@uhirable.com with them and we will add them, then this link takes you to PayPal.")
-    : Response.redirect(finishUrl(r.id), 302); // older local profiles: the card details first, then PayPal
-  // Counted for experts-stats.html: an approved expert opened their subscribe link.
-  try {
-    const day = new Intl.DateTimeFormat("en-CA", { timeZone: "Africa/Cairo", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
-    await env.DB.prepare("INSERT INTO site_stats (day, dim, key, n, secs) VALUES (?, 'xpev', ?, 1, 0) ON CONFLICT (day, dim, key) DO UPDATE SET n = n + 1").bind(day, "Opened the subscribe link (" + r.kind + ")").run();
-  } catch (e) {}
-  const plan = await planUrl(env, r.kind, r.founding === 1);
-  if (!plan) return html("The subscription link is being set up. Please try again within a day.");
-  const planId = (plan.match(/[?&]plan_id=([A-Z0-9-]+)/i) || [])[1];
-  if (ppReady(env) && planId) {
-    try {
-      const token = await ppToken(env);
-      if (token) {
-        const back = pageOf(r.kind);
-        const res = await fetch(PP + "/v1/billing/subscriptions", { method: "POST",
-          headers: { authorization: "Bearer " + token, "content-type": "application/json", "paypal-request-id": "uh-" + r.id + "-" + new Date().toISOString().slice(0, 13) },
-          body: JSON.stringify({ plan_id: planId, custom_id: r.id,
-            application_context: { brand_name: "U Hirable", user_action: "SUBSCRIBE_NOW", shipping_preference: "NO_SHIPPING",
-              return_url: back + "?subscribed=1#status", cancel_url: back + "#status" } }) });
-        const d = await res.json().catch(() => ({}));
-        const go = ((d.links || []).find((l) => l.rel === "approve") || {}).href;
-        if (res.ok && go) return Response.redirect(go, 302);
-      }
-    } catch (e) {}
-  }
-  return Response.redirect(plan, 302); // plain plan link: still works, but going live then needs the review page
-}
-
-// PayPal tells us what happened to a subscription. Only messages PayPal itself confirms are acted on.
-async function paypalHook(request, env) {
-  const raw = await request.text();
-  if (!ppReady(env) || !env.PAYPAL_WEBHOOK_ID) return json({ error: "not set up" }, 503);
-  let ev; try { ev = JSON.parse(raw); } catch (e) { return json({ error: "bad" }, 400); }
-  const h = (n) => request.headers.get(n) || "";
-  const token = await ppToken(env);
-  if (!token) return json({ error: "paypal unavailable" }, 503);
-  const vr = await fetch(PP + "/v1/notifications/verify-webhook-signature", { method: "POST",
-    headers: { authorization: "Bearer " + token, "content-type": "application/json" },
-    body: `{"auth_algo":${JSON.stringify(h("paypal-auth-algo"))},"cert_url":${JSON.stringify(h("paypal-cert-url"))},"transmission_id":${JSON.stringify(h("paypal-transmission-id"))},"transmission_sig":${JSON.stringify(h("paypal-transmission-sig"))},"transmission_time":${JSON.stringify(h("paypal-transmission-time"))},"webhook_id":${JSON.stringify(env.PAYPAL_WEBHOOK_ID)},"webhook_event":${raw}}` });
-  const vd = await vr.json().catch(() => ({}));
-  if (vd.verification_status !== "SUCCESS") return json({ error: "not verified" }, 400);
-
-  const type = String(ev.event_type || ""), res = ev.resource || {}, subId = String(res.id || "").slice(0, 40);
-  const payer = String((res.subscriber && res.subscriber.email_address) || "").toLowerCase();
-  await env.DB.prepare("ALTER TABLE experts ADD COLUMN sub_id TEXT").run().catch(() => {});
-  let x = null;
-  if (/^[0-9a-f-]{36}$/i.test(String(res.custom_id || ""))) x = await env.DB.prepare("SELECT * FROM experts WHERE id = ?").bind(res.custom_id).first();
-  if (!x && subId) x = await env.DB.prepare("SELECT * FROM experts WHERE sub_id = ?").bind(subId).first();
-  const now = new Date().toISOString();
-
-  if (type === "BILLING.SUBSCRIPTION.ACTIVATED" || type === "BILLING.SUBSCRIPTION.RE-ACTIVATED") {
-    // Started from the plain plan link (no tag): match the PayPal email to one approved application.
-    if (!x && payer) { const { results } = await env.DB.prepare("SELECT * FROM experts WHERE lower(email) = ? AND status = 'approved'").bind(payer).all(); if (results.length === 1) x = results[0]; }
-    if (x && (x.status === "approved" || x.status === "live")) {
-      await env.DB.prepare("UPDATE experts SET status = 'live', sub_id = ?, decided_at = ? WHERE id = ?").bind(subId, x.status === "live" ? x.decided_at : now, x.id).run();
-      await tell(env, "Expert subscribed and is now live: " + x.name, [x.name + " (" + x.email + ") started the PayPal subscription.", "The profile is live on " + pageOf(x.kind), "Subscription: " + subId, "", "Nothing for you to do."]);
-    } else {
-      await tell(env, "PayPal subscription started, but no matching expert", ["A subscription started in PayPal and could not be matched to an approved application.", "PayPal email: " + (payer || "unknown"), "Subscription: " + subId, "",
-        "If this is one of your approved experts, press \"Mark paid -> live\" on https://uhirable.com/experts-admin"]);
-    }
-  } else if (["BILLING.SUBSCRIPTION.CANCELLED", "BILLING.SUBSCRIPTION.SUSPENDED", "BILLING.SUBSCRIPTION.EXPIRED"].includes(type)) {
-    if (x && x.status === "live" && (!x.sub_id || x.sub_id === subId)) {
-      await env.DB.prepare("UPDATE experts SET status = 'approved', decided_at = ? WHERE id = ?").bind(now, x.id).run();
-      await tell(env, "Expert subscription ended, profile taken down: " + x.name, [x.name + " (" + x.email + "): " + type.split(".").pop().toLowerCase() + " in PayPal.", "The profile is no longer shown. It moved back to \"Approved, unpaid\"; they can subscribe again with the same link."]);
-    }
-  } else if (type === "BILLING.SUBSCRIPTION.PAYMENT.FAILED" && x) {
-    await tell(env, "Expert payment failed: " + x.name, [x.name + " (" + x.email + "): a subscription payment failed. PayPal retries by itself; the profile stays up unless PayPal suspends the subscription."]);
-  }
-  return json({ ok: true });
-}
+// Links left from the paid listing (old approval emails): the listing is free now, so there is nothing to start.
+const startSubscription = () => new Response(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>U Hirable</title><body style="font-family:system-ui,Arial;max-width:520px;margin:60px auto;padding:0 20px;line-height:1.6;color:#0d1240"><h1 style="font-size:1.3rem">U Hirable</h1><p>Listing on U Hirable is free now, so there is no subscription to start. Check where your application stands on <a href="${pageOf()}#status">the sign-up page</a>, or email hello@uhirable.com.</p></body>`,
+  { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store" } });
 
 // ---- reviews: the client leaves an email when booking; two days later one review link is emailed ----
 const REVIEW_AFTER_DAYS = 2;
@@ -315,6 +215,7 @@ export async function expertsCron(env) {
   }
 }
 
+let colsReady = false;
 export async function expertsApi(request, env, url, ctx) {
   const path = url.pathname.replace(/\/+$/, "");
   if (!env.DB) return json({ error: "Not set up yet." }, 503);
@@ -324,20 +225,22 @@ export async function expertsApi(request, env, url, ctx) {
     license_no TEXT, license_body TEXT, linkedin TEXT, years INTEGER, languages TEXT, price INTEGER,
     booking_url TEXT NOT NULL, bio TEXT NOT NULL, founding INTEGER DEFAULT 0, decided_at TEXT, consent_at TEXT, sub_id TEXT, video_url TEXT)`).run();
 
+  // Columns added on 16 Dec 2026 (free listing). Tried once per Worker start; "already there" is fine.
+  if (!colsReady) { for (const c of ["visas TEXT", "offshore INTEGER", "first_free INTEGER", "price_text TEXT"]) await env.DB.prepare("ALTER TABLE experts ADD COLUMN " + c).run().catch(() => {}); colsReady = true; }
+
   if (path === "/api/experts" && request.method === "GET") {
-    const { results } = await env.DB.prepare("SELECT * FROM experts WHERE status = 'live' ORDER BY founding DESC, decided_at ASC LIMIT 200").all();
-    const founding = { consultant: await foundingUsed(env, "consultant"), local: await foundingUsed(env, "local") };
+    const { results } = await env.DB.prepare("SELECT * FROM experts WHERE status = 'live' ORDER BY decided_at ASC LIMIT 200").all();
     await reviewTables(env);
     const rate = {};
     const rs = await env.DB.prepare("SELECT expert_id, AVG(stars) AS a, COUNT(*) AS n FROM xp_reviews WHERE status = 'approved' AND problem = 0 GROUP BY expert_id").all();
     for (const x of rs.results) rate[x.expert_id] = { avg: Math.round(x.a * 10) / 10, n: x.n };
-    return json({ experts: results.filter((r) => r.kind === "consultant" && complete(r)).map((r) => card(r, rate)), founding, slots: FOUNDING_SLOTS, prices: PRICES }, 200, { "cache-control": "public, max-age=60" });
+    return json({ experts: results.filter((r) => r.kind === "consultant" && complete(r)).map((r) => card(r, rate)) }, 200, { "cache-control": "public, max-age=60" });
   }
 
-  if (path === "/api/experts/start" && request.method === "GET") return startSubscription(env, String(url.searchParams.get("id") || ""));
+  if (path === "/api/experts/start" && request.method === "GET") return startSubscription();
 
   if (request.method !== "POST") return json({ error: "Not found." }, 404);
-  if (path === "/api/experts/paypal") return paypalHook(request, env);
+  if (path === "/api/experts/paypal") return json({ ok: true }); // PayPal may still call the old webhook: nothing to do
   const origin = request.headers.get("origin");
   if (origin && new URL(origin).host !== url.host) return json({ error: "Not allowed." }, 403);
   // The join form of someone living there comes as a form with a file (the CV); everything else is JSON.
@@ -374,9 +277,9 @@ export async function expertsApi(request, env, url, ctx) {
     const dup = await env.DB.prepare("SELECT id FROM experts WHERE lower(email) = ? AND status != 'rejected'").bind(f.row.email).first();
     if (dup) return json({ error: "An application with this email has already been sent. Check your status below on this page." }, 409);
     const r = f.row, now = new Date().toISOString();
-    await env.DB.prepare(`INSERT INTO experts (id, created_at, status, kind, name, email, countries, cc, role, license_no, license_body, linkedin, years, languages, price, booking_url, bio, consent_at, video_url)
-      VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
-      .bind(crypto.randomUUID(), now, r.kind, r.name, r.email, r.countries, r.cc, r.role, r.licenseNo, r.licenseBody, r.linkedin, r.years, r.languages, r.price, r.booking, r.bio, now, r.video || "").run();
+    await env.DB.prepare(`INSERT INTO experts (id, created_at, status, kind, name, email, countries, cc, role, license_no, license_body, linkedin, years, languages, price, booking_url, bio, consent_at, video_url, visas, offshore, first_free, price_text)
+      VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
+      .bind(crypto.randomUUID(), now, r.kind, r.name, r.email, r.countries, r.cc, r.role, r.licenseNo, r.licenseBody, r.linkedin, r.years, r.languages, r.price, r.booking, r.bio, now, r.video || "", r.visas || "", r.offshore == null ? null : r.offshore, r.firstFree == null ? null : r.firstFree, r.priceText || "").run();
     if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, r, cv)); else await notify(env, r, cv);
     return json({ ok: true });
   }
@@ -385,7 +288,7 @@ export async function expertsApi(request, env, url, ctx) {
     const id = String(b.id || "");
     const r = /^[0-9a-f-]{36}$/i.test(id) ? await env.DB.prepare("SELECT * FROM experts WHERE id = ?").bind(id).first() : null;
     if (!r || r.status === "rejected") return json({ error: "This link is not valid. Email hello@uhirable.com and we will help." }, 404);
-    const next = r.status === "approved" ? "https://uhirable.com/api/experts/start?id=" + r.id : null;
+    const next = null;
     if (b.save !== true) return json({ kind: r.kind, first: String(r.name).split(/\s+/)[0], status: r.status, complete: complete(r), next });
     if (r.status === "live" && complete(r)) return json({ error: "Your profile is already live. To change it, email hello@uhirable.com." }, 409);
     const f = readProfile(b, r.kind);
@@ -442,10 +345,8 @@ export async function expertsApi(request, env, url, ctx) {
     if (!r) return json({ status: "none" });
     if (r.status === "pending") return json({ status: "pending" });
     if (r.status === "rejected") return json({ status: "rejected" });
-    if (r.status === "live") return json({ status: "live", founding: r.founding === 1 });
-    const price = PRICES[r.kind][r.founding === 1 ? "f" : "r"];
-    const subscribe = (await planUrl(env, r.kind, r.founding === 1)) ? "https://uhirable.com/api/experts/start?id=" + r.id : null;
-    return json({ status: "approved", founding: r.founding === 1, price, subscribe });
+    if (r.status === "live") return json({ status: "live" });
+    return json({ status: "approved" });
   }
 
   if (path === "/api/experts/admin") {
@@ -455,44 +356,26 @@ export async function expertsApi(request, env, url, ctx) {
       return json({ error: "Wrong password." }, 401);
     }
     const id = String(b.id || ""), now = new Date().toISOString();
-    if (b.action === "approve") {
-      const r = await env.DB.prepare("SELECT kind FROM experts WHERE id = ?").bind(id).first();
-      const founding = r && (await foundingUsed(env, r.kind)) < FOUNDING_SLOTS ? 1 : 0;
-      await env.DB.prepare("UPDATE experts SET status = 'approved', founding = ?, decided_at = ? WHERE id = ?").bind(founding, now, id).run();
-    } else if (b.action === "live") {
+    if (b.action === "approve" || b.action === "live") {
+      // Free listing: approving shows the profile straight away.
       const r = await env.DB.prepare("SELECT * FROM experts WHERE id = ?").bind(id).first();
-      if (r && !complete(r)) return json({ error: "This profile is missing " + (r.kind === "consultant" ? (!r.booking_url ? "the booking link" : "the languages") : "the price, booking link or bio") + ", so it cannot go live. It would not show on the site." }, 400);
-      await env.DB.prepare("UPDATE experts SET status = 'live', decided_at = ? WHERE id = ?").bind(now, id).run();
+      if (!r) return json({ error: "This application is not there any more." }, 404);
+      if (r.kind !== "consultant") return json({ error: "Only licensed immigration consultants are listed." }, 400);
+      if (!complete(r)) return json({ error: "This profile is missing " + (!r.booking_url ? "the contact link" : "the languages") + ", so it cannot go live. It would not show on the site." }, 400);
+      await env.DB.prepare("UPDATE experts SET status = 'live', founding = 0, decided_at = ? WHERE id = ?").bind(now, id).run();
     }
     else if (b.action === "reject") await env.DB.prepare("UPDATE experts SET status = 'rejected', founding = 0, decided_at = ? WHERE id = ?").bind(now, id).run();
     else if (b.action === "delete") await env.DB.prepare("DELETE FROM experts WHERE id = ?").bind(id).run();
     else if (b.action === "review_ok" || b.action === "review_hide") { await reviewTables(env); await env.DB.prepare("UPDATE xp_reviews SET status = ? WHERE id = ?").bind(b.action === "review_ok" ? "approved" : "hidden", id).run(); }
     else if (b.action === "req_sent") { await reviewTables(env); await env.DB.prepare("UPDATE xp_reqs SET sent_at = ?, sent_how = 'gmail' WHERE token = ?").bind(now, id).run(); }
-    else if (b.action === "setplans") {
-      for (const kind of ["consultant", "local"]) for (const t of ["f", "r"]) {
-        const v = String((b.plans || {})[PLAN_KEYS[kind][t]] || "").trim();
-        if (okUrl(v)) await env.DB.prepare("INSERT INTO meta (k, v) VALUES (?, ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(PLAN_KEYS[kind][t], v).run();
-      }
-    } else if (!["list", "review_ok", "review_hide", "req_sent"].includes(b.action)) return json({ error: "Unknown action." }, 400);
+    else if (!["list", "review_ok", "review_hide", "req_sent"].includes(b.action)) return json({ error: "Unknown action." }, 400);
     const { results } = await env.DB.prepare("SELECT * FROM experts ORDER BY created_at DESC LIMIT 1000").all();
-    const plans = {};
-    for (const kind of ["consultant", "local"]) for (const t of ["f", "r"]) {
-      const k = PLAN_KEYS[kind][t];
-      const row = await env.DB.prepare("SELECT v FROM meta WHERE k = ?").bind(k).first();
-      plans[k] = row ? row.v : "";
-    }
-    let paypal;
-    if (b.action === "list") {
-      paypal = { keys: ppReady(env), webhook: !!env.PAYPAL_WEBHOOK_ID, ok: false };
-      if (paypal.keys) { try { paypal.ok = !!(await ppToken(env)); } catch (e) {} }
-    }
     await reviewTables(env);
     const reviews = (await env.DB.prepare("SELECT v.*, e.name AS ename FROM xp_reviews v LEFT JOIN experts e ON e.id = v.expert_id ORDER BY v.created_at DESC LIMIT 200").all()).results;
     const toSend = (await env.DB.prepare("SELECT q.token, q.email, q.first, q.last, q.due_at, q.sent_how, e.name AS ename FROM xp_reqs q LEFT JOIN experts e ON e.id = q.expert_id WHERE q.sent_at IS NULL AND q.due_at <= ? AND q.email != '' ORDER BY q.due_at LIMIT 100").bind(now).all()).results
       .map((q) => ({ ...q, link: reviewLink(q.token), subject: REVIEW_SUBJECT(q.ename), body: reviewBody(q.ename, q.token, q.first) }));
     const waitingReqs = (await env.DB.prepare("SELECT COUNT(*) AS n FROM xp_reqs WHERE sent_at IS NULL AND due_at > ?").bind(now).first()).n;
-    return json({ reviews, toSend, waitingReqs, experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, complete: complete(r), created: r.created_at.slice(0, 10), video: r.video_url || "" })), plans, paypal, prices: PRICES,
-      founding: { consultant: await foundingUsed(env, "consultant"), local: await foundingUsed(env, "local") } });
+    return json({ reviews, toSend, waitingReqs, experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, complete: complete(r), created: r.created_at.slice(0, 10), video: r.video_url || "" })) });
   }
 
   return json({ error: "Not found." }, 404);

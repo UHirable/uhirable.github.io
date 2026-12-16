@@ -85,7 +85,7 @@
       <div class="box"><h2>Interest from experts</h2><div class="tw" id="experts"></div></div>
     </div>
     <div class="box" style="margin-top:14px"><h2>Cities people asked for</h2><div class="tw" id="wants"></div></div>
-    <div class="box"><h2>Applications and subscriptions</h2><div class="tw" id="apps"></div></div>
+    <div class="box"><h2>Applications</h2><div class="tw" id="apps"></div></div>
     <div class="box"><h2>By day</h2><div class="tw" id="days"></div></div>
     <div class="box"><p class="note">Days follow Cairo time. Page views and time are counted since the pages went live. Countries, sources and the click counts on this page are counted from 4 December 2026, the day this page was added. A click counts once per visitor per button per day. Applications and experts are numbers only: names stay on the review page. Your own browser is not counted.</p></div>
   </div>
@@ -169,7 +169,7 @@
 
     const KINDS = [["consultant", "Immigration consultants"], ["local", "Someone living there"]];
     const inRange = (kind) => (d.applied || []).filter((r) => r.kind === kind).reduce((a, r) => a + r.n, 0);
-    $("#apps").innerHTML = table('<th>Kind</th><th class="n">Applied in this period</th><th class="n">Waiting for review</th><th class="n">Approved, not subscribed</th><th class="n">Live (subscribed)</th><th class="n">Rejected</th>',
+    $("#apps").innerHTML = table('<th>Kind</th><th class="n">Applied in this period</th><th class="n">Waiting for review</th><th class="n">Approved, not shown (old)</th><th class="n">Live</th><th class="n">Rejected</th>',
       KINDS.map(([k, l]) => `<tr><td>${l}</td><td class="n a">${fmt(inRange(k))}</td><td class="n">${fmt(st(k, "pending"))}</td><td class="n">${fmt(st(k, "approved"))}</td><td class="n">${fmt(st(k, "live"))}</td><td class="n">${fmt(st(k, "rejected"))}</td></tr>`), "") +
       '<p class="note">The last four columns show how things stand now, whatever period is chosen.</p>';
 

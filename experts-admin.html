@@ -39,17 +39,7 @@
     <p id="err" hidden></p>
   </div>
   <div id="app" hidden>
-    <details class="box plans" id="plansbox">
-      <summary>PayPal subscription plan links <span id="planstate" class="m"></span></summary>
-      <p class="m">The subscribe link each approved expert sees on the status check. Founding = the locked price for the first 5 of each kind.</p>
-      <label>Consultant — founding ($19/mo)</label><input type="url" id="pp_cons_f" placeholder="https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=...">
-      <label>Consultant — regular ($25/mo)</label><input type="url" id="pp_cons_r">
-      <label>Living there — founding ($7/mo)</label><input type="url" id="pp_local_f">
-      <label>Living there — regular ($10/mo)</label><input type="url" id="pp_local_r">
-      <button class="gold" id="saveplans">Save plan links</button>
-    </details>
-    <div class="m" id="ppstate"></div>
-    <div class="m" id="found"></div>
+    <p class="m">The listing is free. Check the licence number on the official register, then press "Approve and publish": the profile shows on the site straight away.</p>
     <div class="tabs" id="tabs"></div>
     <div id="rows"></div>
     <h2 style="margin:28px 0 6px">Review requests to send</h2>
@@ -64,44 +54,40 @@
 (() => {
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  let pw = "", all = [], reviews = [], toSend = [], waitingReqs = 0, plans = {}, founding = {}, prices = { consultant: { f: 19, r: 25 }, local: { f: 7, r: 10 } }, tab = "pending";
-  // The approval email, ready to send: "Email the subscribe link" opens it in Gmail (in the browser), "Copy link" copies only the link.
-  const mail = (t) => { const price = prices[t.kind][t.founding ? "f" : "r"], first = String(t.name).split(/\s+/)[0];
-    const link = "https://uhirable.com/api/experts/start?id=" + t.id;
-    const body = ["Hi " + first + ",", "", "Good news: your U Hirable profile is verified and approved.", "",
-      (t.founding ? "You got one of the 5 founding spots: your first month is free, then $" + price + " a month, locked for good." : "Your plan: your first month is free, then $" + price + " a month.") + " You can cancel anytime in PayPal, and you are not charged during the free month.", "",
-      "Start your free month here:", link, "", "Your profile goes live on U Hirable right after you subscribe. Clients book your calendar and pay you directly, and U Hirable takes no commission.", "",
-      "Best regards,"].join("\n");
-    return "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(t.email) + "&su=" + encodeURIComponent("Your U Hirable profile is approved") + "&body=" + encodeURIComponent(body); };
-  const startLink = (t) => "https://uhirable.com/api/experts/start?id=" + t.id;
+  let pw = "", all = [], reviews = [], toSend = [], waitingReqs = 0, tab = "pending";
+  const PAGES = { ca: "immigration-consultants-canada", gb: "immigration-consultants-uk", au: "immigration-consultants-australia", nz: "immigration-consultants-new-zealand", us: "immigration-consultants-usa", de: "immigration-lawyers-germany", ie: "immigration-solicitors-ireland" };
+  const pageOf = (t) => "https://uhirable.com/" + (PAGES[String(t.cc || "").toLowerCase()] || "immigration-experts");
+  // The "your profile is live" email, ready to send: the button opens it in Gmail (in the browser). The owner sends it herself.
+  const mail = (t) => { const first = String(t.name).split(/\s+/)[0];
+    const body = ["Hi " + first + ",", "", "Good news: your licence is checked and your U Hirable profile is live.", "", "You can see it here:", pageOf(t), "",
+      "The listing is free. Clients reach you through the link you gave, and they contact and pay you directly. U Hirable takes no fee and no commission.", "",
+      "If you want anything on the profile changed, or the profile taken down, just reply to this email.", "", "Best regards,"].join("\n");
+    return "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(t.email) + "&su=" + encodeURIComponent("Your U Hirable profile is live") + "&body=" + encodeURIComponent(body); };
   const call = async (action, id, extra) => {
     const r = await fetch("/api/experts/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id, ...(extra || {}) }) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.error || "Something went wrong.");
-    all = d.experts || []; reviews = d.reviews || []; toSend = d.toSend || []; waitingReqs = d.waitingReqs || 0; plans = d.plans || {}; founding = d.founding || {}; if (d.prices) prices = d.prices;
-    if (d.paypal) $("#ppstate").innerHTML = d.paypal.ok && d.paypal.webhook ? "<b style=\"color:#0b5c36\">PayPal connected:</b> an approved expert who subscribes goes live by itself, and comes down if the subscription ends."
-      : "<b style=\"color:#791f1f\">PayPal not connected</b> (" + (!d.paypal.keys ? "PAYPAL_CLIENT_ID / PAYPAL_SECRET missing" : !d.paypal.ok ? "PayPal did not accept the Client ID and Secret" : "PAYPAL_WEBHOOK_ID missing") + "). Going live needs the \"Mark paid\" button until this is fixed.";
+    all = d.experts || []; reviews = d.reviews || []; toSend = d.toSend || []; waitingReqs = d.waitingReqs || 0;
     draw();
   };
   const draw = () => {
     const n = (s) => all.filter((t) => t.status === s).length;
-    $("#tabs").innerHTML = [["pending", "Waiting"], ["approved", "Approved, unpaid"], ["live", "Live"], ["rejected", "Rejected"]].map(([k, l]) => `<button class="q ${tab === k ? "on" : ""}" data-tab="${k}">${l} (${n(k)})</button>`).join("");
-    $("#found").textContent = "Founding slots used: consultants " + (founding.consultant || 0) + "/5";
-    ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].forEach((k) => { if (document.activeElement !== $("#" + k)) $("#" + k).value = plans[k] || ""; });
-    $("#planstate").textContent = ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].every((k) => plans[k]) ? "— all set" : "— NOT set yet";
+    $("#tabs").innerHTML = [["pending", "Waiting"], ["live", "Live"], ["rejected", "Rejected"]].concat(n("approved") ? [["approved", "Approved, not shown (old)"]] : []).map(([k, l]) => `<button class="q ${tab === k ? "on" : ""}" data-tab="${k}">${l} (${n(k)})</button>`).join("");
     drawReviews();
     const rows = all.filter((t) => t.status === tab);
     $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div>
-      <p class="n">${esc(t.name)} ${t.founding ? '<span class="fnd">FOUNDING</span>' : ""}</p>
+      <p class="n">${esc(t.name)}</p>
       <p class="m">${t.kind === "consultant" ? "Licensed immigration consultant" : "Living there (closed service)"} · ${esc(t.countries)}${t.years ? " · " + t.years + " yrs" : ""} · ${esc(t.languages || "no languages")}</p>
-      ${t.kind === "consultant" ? `<p class="m"><b>License: ${esc(t.license)}</b> — check it on the official register before approving.</p>` : `<p class="m">Role: ${esc(t.role)}</p>`}
+      ${t.kind === "consultant" ? `<p class="m"><b>Licence: ${esc(t.license)}</b> · ${t.register ? `<a href="${esc(t.register[1])}" target="_blank" rel="noopener">Check it on the ${esc(t.register[0])}</a>` : "check it on the official register"} before approving.</p>
+      <p class="m">Visas: ${esc((t.visas || []).join(", ") || "not given")} · Clients outside the country: ${t.offshore === true ? "yes" : t.offshore === false ? "no" : "not given"}</p>` : `<p class="m">Role: ${esc(t.role)}</p>`}
       ${t.linkedin ? `<p class="m"><a href="${esc(t.linkedin)}" target="_blank" rel="noopener">${esc(t.linkedin)}</a></p>` : ""}
       ${t.kind === "local" ? `<p class="m"><b>CV:</b> attached to the "New expert application" email for this person (not kept on the site).${t.video ? ` · <a href="${esc(t.video)}" target="_blank" rel="noopener">Intro video</a>` : " · No intro video"}</p>` : ""}
-      <p class="m">Email: ${esc(t.email)} · ${t.complete ? `${t.price ? "$" + t.price + "/session" : "Free first session"} · <a href="${esc(t.booking)}" target="_blank" rel="noopener">booking link</a>` : `<b style="color:#791f1f">Missing ${t.kind === "consultant" ? (t.booking ? "languages" : "booking link") : "price, booking link or bio"}:</b> this profile cannot go live and would not show on the site.`}</p>
+      <p class="m">Email: ${esc(t.email)} · ${t.complete ? `${t.firstFree ? "Free first consultation" : "Paid first consultation"}${t.priceText ? " · " + esc(t.priceText) + " per session" : ""} · <a href="${esc(t.booking)}" target="_blank" rel="noopener">contact link</a>` : `<b style="color:#791f1f">Missing ${t.kind === "consultant" ? (t.booking ? "languages" : "contact link") : "price, booking link or bio"}:</b> this profile cannot go live and would not show on the site.`}</p>
       </div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
       <p class="s">${esc(t.bio)}</p><div class="acts">
-      ${t.status === "pending" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve (verified)</button>` : ""}
-      ${t.status === "approved" ? `<a class="g" style="display:inline-block;text-decoration:none;padding:9px 14px;border-radius:9px" href="${esc(mail(t))}" target="_blank" rel="noopener">Email the subscribe link (Gmail)</a><button class="q" data-copy="${esc(startLink(t))}">Copy link</button><button class="q" data-act="live" data-id="${esc(t.id)}">Mark paid → live (manual)</button>` : ""}
+      ${t.status === "pending" && t.kind === "consultant" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve and publish</button>` : ""}
+      ${t.status === "live" ? `<a class="g" style="display:inline-block;text-decoration:none;padding:9px 14px;border-radius:9px" href="${esc(mail(t))}" target="_blank" rel="noopener">Email them: profile is live (Gmail)</a><a class="q" style="display:inline-block;text-decoration:none;padding:9px 14px;border-radius:9px" href="${esc(pageOf(t))}" target="_blank" rel="noopener">See the page</a>` : ""}
+      ${t.status === "approved" && t.kind === "consultant" ? `<button class="g" data-act="live" data-id="${esc(t.id)}">Publish</button>` : ""}
       ${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "live" ? "Take down" : "Reject"}</button>` : ""}
       <button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
   };
@@ -121,11 +107,6 @@
     catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
   $("#go").addEventListener("click", open);
   $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
-  $("#saveplans").addEventListener("click", async () => {
-    const p = {}; ["pp_cons_f", "pp_cons_r", "pp_local_f", "pp_local_r"].forEach((k) => { p[k] = $("#" + k).value.trim(); });
-    try { await call("setplans", "", { plans: p }); $("#saveplans").textContent = "Saved"; setTimeout(() => { $("#saveplans").textContent = "Save plan links"; }, 1500); }
-    catch (e) { alert(e.message); }
-  });
   document.addEventListener("click", async (e) => {
     const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; return draw(); }
     const c = e.target.closest("[data-copy]");
@@ -133,7 +114,7 @@
     const a = e.target.closest("[data-act]"); if (!a) return;
     if (a.dataset.act === "delete" && a.dataset.sure !== "1") { a.dataset.sure = "1"; a.textContent = "Press again to delete"; return; }
     a.disabled = true;
-    try { if (a.dataset.act === "approve") tab = "approved"; await call(a.dataset.act, a.dataset.id); } catch (x) { a.disabled = false; a.textContent = x.message; }
+    const was = tab; try { if (a.dataset.act === "approve" || a.dataset.act === "live") tab = "live"; await call(a.dataset.act, a.dataset.id); } catch (x) { tab = was; a.disabled = false; a.textContent = x.message; }
   });
 })();
 </script>
