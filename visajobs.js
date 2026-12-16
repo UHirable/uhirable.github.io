@@ -3,12 +3,12 @@
 //    Adverts that say "no sponsorship", "must already have the right to work" and the like are left out. Jobs for the page's own
 //    occupation come first. The box is not shown when no advert passes.
 // 2. A short note: the companies on the page are an official list, not job adverts, and nobody genuine asks you to pay for a visa.
-// 3. "Your next step" links at the end of the page.
+// 3. ("Your next step" links at the end of the page: removed 16 Dec 2026 at the owner's request.)
 // 4. Two offer cards before the live jobs: AI auto-apply tools, and paid remote expert work (added 13 Dec 2026).
 // Nothing about the visitor is sent anywhere; the jobs are kept in this browser tab for 30 minutes so other pages open faster.
 (() => {
   const body = document.querySelector(".page-body .container");
-  if (!body || document.querySelector(".vj, .vj-next")) return;
+  if (!body || document.querySelector(".vj, .vj-off")) return;
   const path = location.pathname;
   const box = document.getElementById("cv-jobs");
   const PREFIX = [[/^\/uk-visa-sponsors|^\/care-homes/, "uk"], [/^\/canada-lmia/, "ca"], [/^\/us-h1b/, "us"], [/^\/australia-labour/, "au"],
@@ -101,33 +101,7 @@
     window.__uhhLoad.then(uhh);
   }
 
-  // "Your next step": another country's list (care pages lead to care pages), CV templates and Open to Work.
-  const care = /care|caregiver|aged|nurse|health/.test(occ + " " + path);
-  const OTHER = care
-    ? { uk: ["/australia-labour-agreements-aged-care", "Aged care sponsors in Australia", "Employers with an aged care labour agreement."],
-        au: ["/uk-nurse-visa-sponsorship-jobs", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."],
-        ca: ["/uk-nurse-visa-sponsorship-jobs", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."],
-        nz: ["/canada-lmia-employers-caregivers", "Canada caregiver employers", "Employers approved to hire foreign caregivers."],
-        us: ["/uk-nurse-visa-sponsorship-jobs", "UK nursing jobs with visa sponsorship", "Nurses and midwives can still be sponsored from abroad."] }
-    : {};
-  const BASE = { uk: ["/canada-lmia-employers", "Canada LMIA employers", "Employers approved to hire foreign workers."],
-    ca: ["/uk-visa-sponsors", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
-    us: ["/uk-visa-sponsors", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
-    au: ["/new-zealand-accredited-employers", "New Zealand accredited employers", "Employers that can hire from overseas."],
-    nz: ["/australia-labour-agreement-sponsors", "Australia labour agreements", "Employers with a labour agreement."],
-    ie: ["/uk-visa-sponsors", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
-    nl: ["/uk-visa-sponsors", "UK visa sponsors", "Search the Home Office register of licensed sponsors."],
-    ae: ["/visa-sponsorship-jobs", "Visa sponsorship in other countries", "UK, US, Australia, New Zealand and more."] };
-  const o = OTHER[cc] || BASE[cc];
-  const links = [o, ["/immigration-experts", "Talk to a licensed visa expert", "Immigration consultants checked on the official register. Paid advice — never pay for a job or a visa."],
-    ["/cv-templates", "Free CV templates", "A clear CV that employers abroad can read fast."],
-    ["/open-to-work#join", "Let employers find you", "Add your profile to Open to Work. It's free."]];
-  const next = document.createElement("section"); next.className = "vj-next"; next.setAttribute("aria-label", "Your next step");
-  next.innerHTML = `<h2>Your next step</h2><div class="vj-g">${links.map(([h, t, s]) => `<a href="${h}"><b>${esc(t)} →</b><span>${esc(s)}</span></a>`).join("")}</div>`;
-  body.appendChild(next);
-  next.addEventListener("click", (e) => { const a = e.target.closest("a"); if (a) count("next-step/" + a.getAttribute("href"), "Next step: " + a.textContent); });
-
-  // Two things a visitor can do today, before the live jobs block (or before "Your next step" when the page has none):
+  // Two things a visitor can do today, before the live jobs block (or at the end of the page when it has none):
   // tools that apply to jobs for them, and paid remote expert work while they look for a sponsor. The second card takes the
   // place of the small remote-work line at the end of the page (homejobs.js skips its line when #uhh-remote is already there).
   const off = document.createElement("section"); off.className = "vj-off"; off.setAttribute("aria-label", "While you look for a sponsor");
@@ -139,7 +113,7 @@
 <p>Remote expert and AI training work, paid in US dollars and open in many countries. Begun, Mercor and micro1 match people with experience in a field to paid projects.</p>
 <div class="vj-ob"><a href="/get-paid-to-train-ai">See who it is open to &rarr;</a></div>
 <span class="vj-of">Best with several years of experience. No visa needed.</span></div>`;
-  if (box) (box.closest("section") || box).before(off); else next.before(off);
+  if (box) (box.closest("section") || box).before(off); else body.appendChild(off);
   off.addEventListener("click", (e) => { const a = e.target.closest("a"); if (a) count("sponsor-offer/" + (a.hostname === location.hostname ? "train-ai" : a.hostname), "Sponsor page offer: " + a.textContent.replace(/\s*\u2192\s*$/, "")); });
 
   // The live jobs.

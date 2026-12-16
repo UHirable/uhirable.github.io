@@ -62,22 +62,32 @@
     list.insertAdjacentHTML("beforeend", next.map(card).join(""));
     shown += next.length;
     if (!PAID) { more.hidden = shown >= results.length; return; }
-    // UK and Canada: the first 30 are free, the whole list is the paid Excel file (worker/excel.js).
+    // UK and Canada: the first 30 are free, the rest are in the paid Excel file (worker/excel.js).
+    // In place of "Show more": a yellow Download button with the real number left (changed 16 Dec 2026).
     more.hidden = true;
-    var left = results.length - shown;
-    paid.querySelector("p").textContent = left > 0
-      ? "Showing the first " + shown + " of " + num(results.length) + " matches. The whole list is in one Excel file you can filter and keep."
-      : "Want the whole list? Every " + PAID.what + " is in one Excel file you can filter and keep.";
-    paid.querySelector("a").setAttribute("data-xl", left > 0 ? "more" : "bar"); // counted apart on /excel-stats
+    var left = results.length - shown, a = paid.querySelector("a");
+    paid.querySelector("p").textContent = left > 0 ? "Showing the first " + shown + " of " + num(results.length) + " matches." : "";
+    paid.querySelector("p").hidden = !(left > 0);
+    a.innerHTML = left > 0
+      ? 'Download <span class="sp-n">' + num(left) + "</span> more results in Excel&nbsp;\u00b7&nbsp;" + PAID.price
+      : 'Download all <span class="sp-n">' + PAID.total + "</span> " + PAID.what + " in Excel&nbsp;\u00b7&nbsp;" + PAID.price;
+    a.setAttribute("data-xl", left > 0 ? "more" : "bar"); // counted apart on /excel-stats
     paid.hidden = false;
   };
-  var PAID = { uk: { href: "/uk-visa-sponsors-excel", price: "$5", what: "licensed UK sponsor" }, ca: { href: "/canada-lmia-employers-excel", price: "$4", what: "Canada LMIA employer" } }[SET] || null;
+  var PAID = { uk: { href: "/uk-visa-sponsors-excel", price: "$5", total: "127,355", what: "UK sponsors" }, ca: { href: "/canada-lmia-employers-excel", price: "$4", total: "26,428", what: "LMIA employers" } }[SET] || null;
   var paid = null;
   if (PAID) {
+    if (!document.getElementById("sp-paid-css")) {
+      var st = document.createElement("style"); st.id = "sp-paid-css";
+      st.textContent = ".sp-paid{text-align:center;margin:22px 0 4px}.sp-paid p{margin:0 0 10px;font-size:.92rem;color:#4a4f80}" +
+        ".sp-paid a{display:inline-block;max-width:100%;background:#ffc93c;color:#050b3f;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:14px;line-height:1.6;box-shadow:0 5px 0 #c99400;transition:transform .12s,box-shadow .12s}" +
+        ".sp-paid a:hover{transform:translateY(-2px);box-shadow:0 7px 0 #c99400}.sp-paid a:active{transform:translateY(3px);box-shadow:0 2px 0 #c99400}" +
+        ".sp-paid .sp-n{display:inline-block;background:#050b3f;color:#ffc93c;padding:1px 6px;border-radius:5px;font-size:.92em;margin:0 2px}.sp-paid[hidden]{display:none}";
+      document.head.appendChild(st);
+    }
     paid = document.createElement("div"); paid.className = "sp-paid"; paid.hidden = true;
-    paid.style.cssText = "margin:18px 0 0;padding:18px 20px;border-radius:16px;background:#050b3f;color:#fff;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between";
-    paid.innerHTML = '<p style="margin:0;flex:1 1 260px;line-height:1.5;color:#fff"></p><a href="' + PAID.href + '" style="display:inline-block;background:#ffc93c;color:#050b3f;font-weight:800;text-decoration:none;padding:13px 20px;border-radius:12px;white-space:nowrap">Get the full list in Excel · ' + PAID.price + "</a>";
-    more.parentNode.insertBefore(paid, more.nextSibling);
+    paid.innerHTML = '<p></p><a href="' + PAID.href + '"></a>';
+    more.parentNode.parentNode.insertBefore(paid, more.parentNode.nextSibling);
     paid.querySelector("a").addEventListener("click", function () { count("excel-cta/" + SET, "Excel list: opened from the search"); });
   }
   var say = function (t) { status.textContent = t; };

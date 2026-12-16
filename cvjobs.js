@@ -127,6 +127,5 @@
   // Careerjet job box at the end of the page, on guide pages that fix a country. cjbox.js decides which countries it is switched on for.
   // (The Careerjet box that used to follow this block was removed on 5 December 2026: one list of job cards per page.)
 
-  // "Talk to a licensed immigration consultant" box under the jobs, on pages that fix a country (locals.js).
-  if (D.cc && !document.querySelector('script[src^="locals.js"]')) { const s = document.createElement("script"); s.src = "locals.js?v=5"; document.head.appendChild(s); }
+  // (The "Book a session with a licensed immigration adviser" box from locals.js was removed on 16 Dec 2026 at the owner's request.)
 })();
