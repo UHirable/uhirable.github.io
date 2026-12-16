@@ -5,6 +5,9 @@
                                                 for that country (people living abroad are no longer listed)
 Each page lists the live consultants by itself (xpcountry.js) and is added to the sitemap and the site search.
 Run from the repo root: python3 tools/build_expert_country_pages.py"""
+# NOTE (16 Dec 2026): the built pages were edited by hand after this script last ran (free listing on 16 Dec; the
+# Australia page title, description and the lawyer step for "registered migration agent" searches). Running this
+# script again would undo those edits: copy them into it first.
 import re, json, html
 
 DATE = "2026-12-04"

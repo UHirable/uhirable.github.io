@@ -127,3 +127,7 @@ for u in sorted(pages):
 open("sitemap.xml", "w", encoding="utf-8", newline="\n").write(s)
 json.dump({u: list(v) for u, v in pages.items()}, open("tools/city_job_pages_built.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print(len(pages), "pages")
+
+# "Questions people ask" on every page (added 16 Dec 2026).
+import subprocess
+subprocess.run(["python3", "tools/city_faq.py"], check=False)
