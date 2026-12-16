@@ -141,7 +141,9 @@
     const PARTNERS = [["Oyster", "logo-oyster.png", "30 DAYS FREE", "Global hiring & EOR", "https://oyster.partnerlinks.io/iqgrt27whv78"], ["Deel", "logo-deel.png", "FREE CALL", "Global hiring & EOR", "https://get.deel.com/srcec7c1khud"], ["Google Workspace", "logo-google-workspace.png", "10% OFF", "Business email & tools", "https://uhirable.com/partners"], ["Cal.com", "logo-cal-com.png", "20% OFF", "Interview scheduling", "https://refer.cal.com/amel-moussa-tqcyvi-laz2"],
       ["Kinetic Staff", "logo-kinetic.png", "SAVE UP TO 65%", "Offshore staffing", "https://www.kineticstaff.com/share/v1/?ref=6ecA3tl&linkId=1"], ["Recruit CRM", "logo-recruit-crm.png", "FREE TRIAL", "Recruiting software", "https://recruitcrm.io?fpr=uhirable"], ["Jobin.cloud", "logo-jobin.png", "FREE PLAN", "AI sourcing & CRM", "https://www.jobin.cloud?a=uhirable"], ["Manatal", "logo-manatal.png", "14-DAY FREE TRIAL", "AI recruitment software", "https://www.manatal.com/?via=uhirable"],
       ["RemotePass", "logo-remotepass.png", "1ST MONTH FREE", "Global payroll & EOR", "https://www.remotepass.com/re?grsf=amel-91f9uz"], ["greytHR", "logo-greythr.png", "10% OFF", "HR & payroll software", "https://greythr.referralrock.com/l/AMELMOUSSA04/"], ["Remote Leverage", "logo-remote-leverage.png", "$500 OFF", "Remote staffing", "https://remoteleverage.com/?via=amel-moussa-tantawy-sx4d"]];
-    const mailSubject = (t) => `Your ${t.title} role is live on U Hirable`;
+    // "Your" is not written twice when the job title already starts with it ("Your Online Tutor ...").
+    const yourTitle = (t) => /^your\b/i.test(String(t.title).trim()) ? String(t.title).trim() : "Your " + t.title;
+    const mailSubject = (t) => `${yourTitle(t)} role is live on U Hirable`;
     const mailHTML = (t) => {
       const again = all.some((x) => x.id !== t.id && x.status === "approved" && String(x.company).trim().toLowerCase() === String(t.company).trim().toLowerCase());
       const where = [t.workplace, t.type, [t.city, t.country].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" &middot; ");
@@ -154,7 +156,7 @@
       return `<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#1a2233">
 <tr><td bgcolor="#0b3d91" style="background:#0b3d91;background-image:linear-gradient(135deg,#0b3d91 0%,#0112ff 100%);padding:18px 32px 20px">
   <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="vertical-align:middle;padding-right:14px"><img src="https://uhirable.com/favicon.png" width="72" height="72" alt="U Hirable" style="display:block;border:0;border-radius:14px"></td><td style="vertical-align:middle;font-size:30px;font-weight:bold;color:#ffffff">U Hirable</td></tr></table>
-  <div style="margin-top:12px;font-size:22px;line-height:1.25;font-weight:bold;color:#ffffff">Your ${esc(t.title)} role is live</div>
+  <div style="margin-top:12px;font-size:22px;line-height:1.25;font-weight:bold;color:#ffffff">${esc(yourTitle(t))} role is live</div>
   <div style="margin-top:6px;font-size:14px;font-weight:bold;color:#dbe4ff">Reviewed, published and open to candidates today</div></td></tr>
 <tr><td style="padding:28px 32px 8px;font-size:15px;line-height:1.6;color:#1a2233">Hi ${esc(t.company)} team,<br><br>${again ? "Thank you for posting with U Hirable again. Your new role is live now, and candidates apply directly to you." : "Thank you for posting with U Hirable. Your role is live now, and candidates apply directly to you. We are at the beginning of our journey, and we are grateful to have you as part of it."}</td></tr>
 <tr><td style="padding:12px 32px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dbe2ef;border-radius:12px"><tr><td style="padding:18px 20px">
