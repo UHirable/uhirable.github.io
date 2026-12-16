@@ -23,7 +23,7 @@ Each "jobs in city" page shows live openings from job-search partners (updated d
 - [Jobs in the United States](https://uhirable.com/usa): US jobs by title, salaries in USD
 - [Jobs in London](https://uhirable.com/london): London jobs by title, salaries in GBP and visa sponsorship notes
 
-Example title pages follow the pattern https://uhirable.com/{title}-jobs-in-{city}.html, for example [Accountant jobs in Dubai](https://uhirable.com/accountant-jobs-in-dubai), [Nurse jobs in London](https://uhirable.com/nurse-jobs-in-london) and [Software engineer jobs in Cairo](https://uhirable.com/software-engineer-jobs-in-cairo).
+Example title pages follow the pattern https://uhirable.com/{title}-jobs-in-{city}, for example [Accountant jobs in Dubai](https://uhirable.com/accountant-jobs-in-dubai), [Nurse jobs in London](https://uhirable.com/nurse-jobs-in-london) and [Software engineer jobs in Cairo](https://uhirable.com/software-engineer-jobs-in-cairo).
 
 ## Cost of living for newcomers (official figures)
 - [Cost of living in Canada for newcomers](https://uhirable.com/cost-of-living-canada-newcomers): Toronto, Vancouver, Calgary and Montreal side by side, from official figures; average 2-bedroom rent from CMHC, transit pass price from the transit agency, provincial minimum wage, each with source and date

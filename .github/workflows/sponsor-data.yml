@@ -37,6 +37,8 @@ jobs:
         run: |
           python3 tools/build_sponsor_pages.py
           python3 tools/hub_dates.py  # the search pages say when they were updated and from which official data
+          python3 tools/key_findings.py  # the Key findings box on the UK, Canada and H-1B salary pages, from the new data
+          python3 tools/entity_schema.py  # Amel Moussa as author and the square logo on every page
           python3 tools/clean_links.py  # page links without .html, and a 301 line in _redirects for each page
           python3 tools/add_related_links.py  # every page linked from five pages like it
           python3 tools/seo_meta.py  # titles and descriptions that fit a Google result

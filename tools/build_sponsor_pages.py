@@ -56,8 +56,8 @@ def render(sh, fname, title, desc, eyebrow, h1, sub, body, faq, crumbs, modified
     url = SITE + fname
     graph = [
         {"@type": "Article", "headline": h1, "description": desc, "url": url, "datePublished": published, "dateModified": max(modified, published),
-         "author": {"@type": "Organization", "name": "U Hirable", "url": SITE},
-         "publisher": {"@type": "Organization", "name": "U Hirable", "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "favicon.png"}},
+         "author": {"@type": "Person", "@id": SITE + "about#amel-moussa", "name": "Amel Moussa", "url": SITE + "about"},  # one owner for every page, see tools/entity_schema.py
+         "publisher": {"@type": "Organization", "name": "U Hirable", "url": SITE, "logo": {"@type": "ImageObject", "url": SITE + "uhirable-logo.png"}},
          "mainEntityOfPage": url, "inLanguage": "en"},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(crumbs)]},
         {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},
