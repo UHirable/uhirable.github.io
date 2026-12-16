@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin | U Hirable</title>
+  <link rel="icon" href="/favicon.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    html,body{margin:0;height:100%}
+    body{font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6ff;color:#0d1240;display:flex;flex-direction:column}
+    .login{max-width:420px;margin:60px auto;padding:0 16px;width:100%;box-sizing:border-box}
+    .box{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:20px}
+    h1{font-size:1.4rem;margin:0 0 14px}
+    input[type=password]{box-sizing:border-box;width:100%;margin:8px 0 12px;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit}
+    button{font:inherit;font-weight:700;border:0;border-radius:12px;height:40px;padding:0 16px;cursor:pointer;background:#0112ff;color:#fff}
+    #err{color:#791f1f;font-weight:700;margin:12px 0 0}
+    .top{background:#050b3f;color:#fff;display:flex;align-items:center;gap:14px;padding:10px 14px;flex:0 0 auto}
+    .top b{white-space:nowrap;font-size:1rem}
+    .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding:2px 0}
+    .tabs a{flex:0 0 auto;color:#cfd6ff;text-decoration:none;font-weight:700;font-size:.9rem;padding:7px 12px;border-radius:999px;white-space:nowrap}
+    .tabs a:hover{background:rgba(255,255,255,.1);color:#fff}
+    .tabs a.on{background:#ffc93c;color:#050b3f}
+    @media (min-width:900px){.tabs{flex-wrap:wrap;overflow:visible}}
+    @media (max-width:600px){.top b{display:none}.top{padding:8px 10px}}
+    #frame{flex:1 1 auto;width:100%;border:0;display:block;background:#f4f6ff}
+    [hidden]{display:none!important}
+  </style>
+</head>
+<body>
+  <div class="login" id="login">
+    <div class="box">
+      <h1>U Hirable admin</h1>
+      <label for="pw"><b>Review password</b></label>
+      <input type="password" id="pw" autocomplete="current-password">
+      <button id="go" type="button">Open</button>
+      <p id="err" hidden></p>
+    </div>
+  </div>
+  <nav class="top" id="top" hidden aria-label="Admin pages"><b>U Hirable admin</b><div class="tabs" id="tabs"></div></nav>
+  <iframe id="frame" title="Admin page" hidden></iframe>
+<script>
+(() => {
+  // One page for every owner page: the password is typed once here and handed to the page in the frame (owner-embed.js).
+  // The password stays in this tab's memory only.
+  try { localStorage.setItem("uh_owner", "1"); } catch (e) {} // the owner's own visits are left out of the site counts
+  const TABS = [["site", "Site stats", "/site-stats"], ["jobs", "Job posts", "/jobs-admin"], ["jobclicks", "Job clicks", "/job-stats"],
+    ["whatjobs", "WhatJobs", "/whatjobs-stats"], ["referrals", "Referrals", "/referral-stats"], ["excelstats", "Excel stats", "/excel-stats"],
+    ["excelfiles", "Excel files", "/excel-admin"], ["expertsstats", "Experts stats", "/experts-stats"], ["expertsreview", "Experts review", "/experts-admin"],
+    ["found", "Found what you need", "/ask-stats"], ["backup", "Backup", "/backup"]];
+  const $ = (s) => document.querySelector(s);
+  const frame = $("#frame");
+  let pw = "", cur = "", first = true;
+  $("#tabs").innerHTML = TABS.map(([k, t, h]) => `<a href="#${k}" data-k="${k}">${t}</a>`).join("");
+  const mark = (k) => { cur = k; document.querySelectorAll("#tabs a").forEach((a) => a.classList.toggle("on", a.dataset.k === k));
+    const on = document.querySelector("#tabs a.on"); if (on) on.scrollIntoView({ block: "nearest", inline: "nearest" });
+    const t = TABS.find((x) => x[0] === k); document.title = (t ? t[1] + " | " : "") + "U Hirable admin"; };
+  const fromHash = () => { const h = location.hash.slice(1), k = h.split("-")[0], t = TABS.find((x) => x[0] === k) || TABS[0];
+    const sub = h.indexOf("-") > 0 ? "#" + h.slice(h.indexOf("-") + 1) : ""; return [t, sub]; };
+  const load = () => { const [t, sub] = fromHash(); mark(t[0]); frame.src = t[2] + sub; };
+  window.addEventListener("hashchange", () => { if (pw) load(); });
+  window.addEventListener("message", (e) => {
+    if (e.origin !== location.origin || !e.data || !e.data.uhAdmin || e.source !== frame.contentWindow) return;
+    const d = e.data;
+    if (d.ready) { if (d.tab && d.tab !== cur) { mark(d.tab); history.replaceState(null, "", "#" + d.tab); } frame.contentWindow.postMessage({ uhAdminPw: pw }, location.origin); return; }
+    if (first) {
+      first = false;
+      if (d.ok === false) { pw = ""; frame.hidden = true; frame.removeAttribute("src"); $("#top").hidden = true; $("#login").hidden = false; $("#err").hidden = false; $("#err").textContent = d.error || "Wrong password."; first = true; return; }
+      $("#login").hidden = true; $("#top").hidden = false; frame.hidden = false;
+    }
+  });
+  const open = () => { pw = $("#pw").value; if (!pw) return; $("#pw").value = ""; $("#err").hidden = true; first = true; load(); };
+  $("#go").addEventListener("click", open);
+  $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+})();
+</script>
+</body>
+</html>
