@@ -36,12 +36,15 @@ const card = (r) => ({ id: r.id, name: shortName(r.name), title: r.title, linked
 function readForm(b) {
   const name = line(b.name, 60), title = line(b.title, 80), industry = line(b.industry, 60), country = line(b.country, 60);
   const cc = String(b.cc || "").toLowerCase(), linkedin = String(b.linkedin || "").trim().slice(0, 200), summary = text(b.summary, 700);
+  // The email is only for U Hirable (to say the card is live); it is never shown on the public page (added 16 Dec 2026).
+  const email = String(b.email || "").trim().toLowerCase().slice(0, 120);
   const yearsCorp = whole(b.yearsCorp), yearsProj = b.yearsProj === "" || b.yearsProj == null ? null : whole(b.yearsProj);
   const openFor = OPEN_FOR.filter((o) => Array.isArray(b.openFor) && b.openFor.includes(o));
   const skills = [...new Set((Array.isArray(b.skills) ? b.skills : []).map((s) => line(s, 25)).filter(Boolean))].slice(0, 8);
   if (name.length < 2) return { error: "Enter your name." };
   if (title.length < 2) return { error: "Enter your job title." };
   if (!/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\/[^\s/?#]{2,100}\/?$/i.test(linkedin)) return { error: "Enter your LinkedIn profile link, like https://www.linkedin.com/in/your-name" };
+  if (!/^[^\s@<>]+@[^\s@<>]+\.[a-z]{2,}$/i.test(email)) return { error: "Enter your email, like name@example.com" };
   if (industry.length < 2) return { error: "Enter your industry or domain." };
   if (Number.isNaN(yearsCorp) || yearsCorp > 60) return { error: "Enter your years of corporate experience as a number." };
   if (yearsProj !== null && (Number.isNaN(yearsProj) || yearsProj > 60)) return { error: "Enter your years of project experience as a number, or leave it empty." };
@@ -51,7 +54,7 @@ function readForm(b) {
   if (summary.length < 80) return { error: "Write a professional summary of at least 80 characters." };
   if (/(https?:\/\/|www\.)/i.test(summary)) return { error: "Links are not allowed in the summary. Your LinkedIn link has its own field." };
   if (b.consent !== true) return { error: "Tick the consent box to continue." };
-  return { row: { name, title, linkedin: linkedin.replace(/\/$/, ""), industry, yearsCorp, yearsProj, country, cc, openFor, skills, summary } };
+  return { row: { name, title, email, linkedin: linkedin.replace(/\/$/, ""), industry, yearsCorp, yearsProj, country, cc, openFor, skills, summary } };
 }
 
 async function human(env, token, ip) {
@@ -69,7 +72,7 @@ async function notify(env, r) {
   if (!env.MAIL || !env.TALENT_NOTIFY_EMAIL) return note("skipped: " + (!env.MAIL ? "no MAIL binding" : "no TALENT_NOTIFY_EMAIL"));
   const from = "talent@uhirable.com", to = env.TALENT_NOTIFY_EMAIL, subject = "New Open to Work profile: " + r.name + ", " + r.title;
   const text = ["A new profile is waiting for your review.", "", "Name: " + r.name, "Title: " + r.title, "Industry: " + r.industry, "Country: " + r.country,
-    "Experience: " + r.yearsCorp + " years corporate" + (r.yearsProj ? ", " + r.yearsProj + " years projects" : ""), "Open for: " + r.openFor.join(", "), "Skills: " + r.skills.join(", "), "LinkedIn: " + r.linkedin,
+    "Experience: " + r.yearsCorp + " years corporate" + (r.yearsProj ? ", " + r.yearsProj + " years projects" : ""), "Open for: " + r.openFor.join(", "), "Skills: " + r.skills.join(", "), "LinkedIn: " + r.linkedin, "Email: " + r.email,
     "", "Summary:", r.summary, "", "Approve or reject it here: https://uhirable.com/talent-admin"].join("\n");
   try { await env.MAIL.send({ from, to, subject, text }); await note("sent"); }
   catch (e) {
@@ -120,8 +123,8 @@ export async function talentApi(request, env, url, ctx) {
     const dup = await env.DB.prepare("SELECT id FROM talent WHERE lower(linkedin) = lower(?) AND status != 'rejected'").bind(f.row.linkedin).first();
     if (dup) return json({ error: "A profile with this LinkedIn link has already been sent." }, 409);
     const r = f.row, now = new Date().toISOString();
-    await env.DB.prepare("INSERT INTO talent (id, created_at, status, name, title, linkedin, industry, years_corp, years_proj, country, cc, open_for, skills, summary, consent_at) VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
-      .bind(crypto.randomUUID(), now, r.name, r.title, r.linkedin, r.industry, r.yearsCorp, r.yearsProj, r.country, r.cc, JSON.stringify(r.openFor), JSON.stringify(r.skills), r.summary, now).run();
+    await env.DB.prepare("INSERT INTO talent (id, created_at, status, name, title, linkedin, industry, years_corp, years_proj, country, cc, open_for, skills, summary, consent_at, email) VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
+      .bind(crypto.randomUUID(), now, r.name, r.title, r.linkedin, r.industry, r.yearsCorp, r.yearsProj, r.country, r.cc, JSON.stringify(r.openFor), JSON.stringify(r.skills), r.summary, now, r.email).run();
     if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, r)); else await notify(env, r);
     return json({ ok: true });
   }
@@ -138,7 +141,7 @@ export async function talentApi(request, env, url, ctx) {
     else if (b.action === "delete") await env.DB.prepare("DELETE FROM talent WHERE id = ?").bind(id).run();
     else if (b.action !== "list") return json({ error: "Unknown action." }, 400);
     const { results } = await env.DB.prepare("SELECT * FROM talent ORDER BY created_at DESC LIMIT 1000").all();
-    return json({ talent: results.map((r) => ({ ...card(r), fullName: r.name, status: r.status, created: r.created_at.slice(0, 10) })) });
+    return json({ talent: results.map((r) => ({ ...card(r), fullName: r.name, email: r.email || "", status: r.status, created: r.created_at.slice(0, 10) })) });
   }
 
   return json({ error: "Not found." }, 404);
@@ -150,7 +153,7 @@ const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&":
 const yearsText = (t) => t.yearsCorp + (t.yearsCorp === 1 ? " year" : " years") + " corporate" + (t.yearsProj ? " · " + t.yearsProj + (t.yearsProj === 1 ? " year" : " years") + " projects" : "");
 const initials = (n) => String(n).split(/\s+/).filter(Boolean).slice(0, 2).map((w) => (w.match(/[\p{L}\p{N}]/u) || [""])[0].toUpperCase()).join("");
 const dateText = (d) => { const t = new Date(d + "T00:00:00Z"); return isNaN(t) ? "" : t.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }); };
-const cardHtml = (t) => `<article class="ow-card" data-id="${esc(t.id)}"><div class="ow-head"><div class="ow-av" aria-hidden="true">${esc(initials(t.name))}</div><div><p class="ow-name">${esc(t.name)}</p><p class="ow-title">${esc(t.title)}</p><p class="ow-exp">${esc(yearsText(t))}</p></div></div>`
+const cardHtml = (t) => `<article class="ow-card" id="p-${esc(t.id)}" data-id="${esc(t.id)}"><div class="ow-head"><div class="ow-av" aria-hidden="true">${esc(initials(t.name))}</div><div><p class="ow-name">${esc(t.name)}</p><p class="ow-title">${esc(t.title)}</p><p class="ow-exp">${esc(yearsText(t))}</p></div></div>`
   + `<div class="ow-chips"><span class="ow-chip ow-country">${esc(t.country)}</span><span class="ow-chip">${esc(t.industry)}</span>${t.openFor.map((o) => `<span class="ow-chip">${esc(o)}</span>`).join("")}</div>`
   + `<div class="ow-chips">${t.skills.map((s) => `<span class="ow-chip ow-skill">${esc(s)}</span>`).join("")}</div>`
   + `<p class="ow-joined">Joined ${esc(dateText(t.joined))}</p></article>`;

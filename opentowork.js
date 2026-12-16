@@ -43,7 +43,7 @@
   const EXAMPLE = { id: "example", example: true, name: "Sara M.", title: "Senior Backend Engineer", linkedin: "", industry: "Fintech", yearsCorp: 7, yearsProj: 2, country: "Egypt", cc: "eg",
     openFor: ["Full-time", "Remote"], skills: ["Python", "AWS", "Docker", "PostgreSQL", "Kafka", "Java"], joined: new Date().toISOString().slice(0, 10),
     summary: "This is an example of a professional summary. Describe what you do, your strongest results and the kind of role you want, then say how companies can reach you, for example by email." };
-  const cardHtml = (t) => `<article class="ow-card${t.example ? " ow-example" : ""}" data-id="${esc(t.id)}">${t.example ? '<span class="ow-tag">Example</span>' : ""}${head(t)}
+  const cardHtml = (t) => `<article class="ow-card${t.example ? " ow-example" : ""}"${t.example ? "" : ` id="p-${esc(t.id)}"`} data-id="${esc(t.id)}">${t.example ? '<span class="ow-tag">Example</span>' : ""}${head(t)}
     <div class="ow-chips"><span class="ow-chip ow-country">${flag(t.cc)}${esc(t.country)}</span><span class="ow-chip">${esc(t.industry)}</span>${t.openFor.map((o) => `<span class="ow-chip">${esc(o)}</span>`).join("")}</div>
     <div class="ow-chips">${t.skills.slice(0, 5).map(skillChip).join("")}${t.skills.length > 5 ? `<button type="button" class="ow-chip ow-skill ow-more" data-open="${esc(t.id)}">+${t.skills.length - 5}</button>` : ""}</div>
     <div class="ow-btns">${t.example ? `<span class="ow-btn ow-li ow-off">${LI}LinkedIn</span>` : `<a class="ow-btn ow-li" href="${esc(t.linkedin)}" target="_blank" rel="noopener nofollow ugc" data-li>${LI}LinkedIn</a>`}<button type="button" class="ow-btn ow-sum" data-open="${esc(t.id)}">View summary</button></div>
@@ -59,7 +59,9 @@
     status.textContent = shown.length || early ? "" : "No profiles match this search. Try another skill, job title or country.";
   };
   search.addEventListener("input", draw);
-  fetch("/api/talent").then((r) => (r.ok ? r.json() : Promise.reject())).then((d) => { all = d.talent || []; draw(); })
+  // A link like /open-to-work#p-<id> (sent in the "your card is live" email) opens on that person's card and marks it.
+  const goToCard = () => { const id = decodeURIComponent(location.hash.slice(1)); if (!/^p-[\w-]+$/.test(id)) return; const c = document.getElementById(id); if (!c) return; c.classList.add("ow-hit"); c.scrollIntoView({ block: "center" }); };
+  fetch("/api/talent").then((r) => (r.ok ? r.json() : Promise.reject())).then((d) => { all = d.talent || []; draw(); goToCard(); })
     .catch(() => { $("#ow-first").hidden = true; $("#ow-joinbtn").hidden = false; $("#ow-bar").classList.remove("one"); status.hidden = false; status.textContent = "Couldn't load the profiles right now. Please try again in a moment."; });
 
   // ---- Summary window ----
@@ -115,7 +117,7 @@
   form.addEventListener("submit", async (e) => {
     e.preventDefault(); addSkill();
     const f = new FormData(form), cc = cSel.value;
-    const data = { name: f.get("name"), title: f.get("title"), linkedin: f.get("linkedin"), industry: f.get("industry"), yearsCorp: f.get("yearsCorp"), yearsProj: f.get("yearsProj"),
+    const data = { name: f.get("name"), title: f.get("title"), linkedin: f.get("linkedin"), email: f.get("email"), industry: f.get("industry"), yearsCorp: f.get("yearsCorp"), yearsProj: f.get("yearsProj"),
       cc, country: cc ? cSel.options[cSel.selectedIndex].textContent : "", openFor: f.getAll("openFor"), skills, summary: f.get("summary"), consent: f.get("consent") === "on", website: f.get("website"),
       token: window.turnstile && widget !== null ? turnstile.getResponse(widget) : "" };
     if (!data.openFor.length) return say("Choose what you are open for.");

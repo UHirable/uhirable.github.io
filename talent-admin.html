@@ -24,6 +24,10 @@
     .pending{background:#fff3cf;color:#6b4a00}.approved{background:#e6f7ee;color:#0b5c36}.rejected{background:#fcebeb;color:#791f1f}
     .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
     #err{color:#791f1f;font-weight:700}
+    .ty{margin-top:12px;padding:14px;border:2px solid #cfd6ff;border-radius:14px;background:#f8f9ff}
+    .tyr{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:6px 0;padding:8px 10px;background:#fff;border:1.5px solid #cfd6ff;border-radius:10px;overflow-wrap:anywhere}
+    .tyb{background:#eef2f8;border-radius:12px;padding:14px 8px;overflow-x:auto}.tyb>div{width:600px;margin:0 auto}
+    .lim{white-space:pre-wrap;background:#fff;border:1.5px solid #cfd6ff;border-radius:10px;padding:10px 12px;margin:6px 0;overflow-wrap:anywhere}
   </style>
 </head>
 <body>
@@ -45,7 +49,38 @@
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
-  let pw = "", all = [], tab = "pending";
+  let pw = "", all = [], tab = "pending", mailing = "";
+  // "Your card is live" message (16 Dec 2026). After Approve it opens by itself: an email to copy into Gmail when the person
+  // gave an email, and a short LinkedIn message for older profiles sent before the form asked for one. The owner sends it herself.
+  const cardLink = (t) => "https://uhirable.com/open-to-work#p-" + t.id;
+  const first = (t) => String(t.fullName || t.name).split(/\s+/)[0];
+  const SUBJECT = "Your Open to Work card is live on U Hirable";
+  const mailHTML = (t) => `<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#1a2233">
+<tr><td bgcolor="#0b3d91" style="background:#0b3d91;background-image:linear-gradient(135deg,#0b3d91 0%,#0112ff 100%);padding:18px 32px 20px">
+  <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="vertical-align:middle;padding-right:14px"><img src="https://uhirable.com/favicon.png" width="72" height="72" alt="U Hirable" style="display:block;border:0;border-radius:14px"></td><td style="vertical-align:middle;font-size:30px;font-weight:bold;color:#ffffff">U Hirable</td></tr></table>
+  <div style="margin-top:12px;font-size:28px;line-height:1.2;font-weight:bold;color:#ffffff">Your card is live</div>
+  <div style="margin-top:6px;font-size:14px;font-weight:bold;color:#dbe4ff">Companies that are hiring can now find you on Open to Work</div></td></tr>
+<tr><td style="padding:28px 32px 8px;font-size:15px;line-height:1.6;color:#1a2233">Hi ${esc(first(t))},<br><br>Good news: we reviewed your profile, and your Open to Work card is now live on U Hirable, so companies that are hiring can find you.</td></tr>
+<tr><td style="padding:12px 32px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dbe2ef;border-radius:12px"><tr><td style="padding:18px 20px">
+  <div style="font-size:17px;font-weight:bold;color:#0b1170">${esc(t.name)}</div>
+  <div style="margin-top:6px;font-size:13px;color:#1a2233">${esc(t.title)} &middot; ${esc(t.industry)} &middot; ${esc(t.country)}</div>
+  <div style="margin-top:8px;font-size:13px;line-height:1.5;color:#1a2233"><b style="color:#0b1170">Skills:</b> ${esc(t.skills.join(", "))}</div></td>
+  <td align="right" style="padding:18px 20px;vertical-align:middle;white-space:nowrap"><a href="${esc(cardLink(t))}" style="display:inline-block;background:#0112ff;color:#ffffff;font-size:14px;font-weight:bold;text-decoration:none;padding:11px 18px;border-radius:8px">See your card</a></td></tr></table></td></tr>
+<tr><td style="padding:12px 32px 4px;font-size:14px;line-height:1.6;color:#1a2233">Companies contact you through your LinkedIn profile, so keep it up to date. The listing is free, and U Hirable takes no fee from you or from the company.</td></tr>
+<tr><td style="padding:18px 32px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f5ff" style="background:#f2f5ff;border-radius:12px"><tr>
+  <td style="padding:18px 20px;font-size:14px;line-height:1.5;color:#1a2233"><b style="color:#0b1170">Want anything changed?</b><br>Reply to this email and we will update your card or take it down.</td></tr></table></td></tr>
+<tr><td style="padding:22px 32px 30px;font-size:15px;line-height:1.6;color:#1a2233">Best of luck,</td></tr></table>`;
+  const liText = (t) => `Hi ${first(t)}, your Open to Work card is now live on U Hirable, so hiring companies can find you: ${cardLink(t)}. Best of luck!`;
+  const mailBox = (t) => t.email ? `<div class="ty"><p style="margin:0 0 10px;font-weight:800">"Your card is live" email</p>
+      <div class="tyr"><span><b>To:</b> <span id="ty-to">${esc(t.email)}</span></span><button type="button" class="q" data-copyid="ty-to">Copy</button></div>
+      <div class="tyr"><span><b>Subject:</b> <span id="ty-sub">${esc(SUBJECT)}</span></span><button type="button" class="q" data-copyid="ty-sub">Copy</button></div>
+      <div class="acts" style="margin:12px 0"><button type="button" class="p" data-copymail="1">Copy the email</button><button type="button" class="q" data-mailclose="1">Close</button><span id="ty-msg" style="font-weight:700;color:#0b5c36;align-self:center"></span></div>
+      <p class="m" style="margin:0 0 8px">Press "Copy the email", then paste it into a new Gmail email. Gmail adds your signature under it.</p>
+      <div class="tyb"><div id="ty-body">${mailHTML(t)}</div></div></div>`
+    : `<div class="ty"><p style="margin:0 0 6px;font-weight:800">No email on this profile (sent before the form asked for one)</p>
+      <p class="m" style="margin:0 0 6px">Send this on LinkedIn instead: open their profile, press Message, paste.</p>
+      <div class="lim" id="ty-li">${esc(liText(t))}</div>
+      <div class="acts"><button type="button" class="p" data-copyid="ty-li">Copy</button><a class="q" style="display:inline-flex;align-items:center;padding:0 16px;border-radius:12px;font-weight:700;text-decoration:none;height:42px" href="${esc(t.linkedin)}" target="_blank" rel="noopener">Open LinkedIn</a><button type="button" class="q" data-mailclose="1">Close</button></div></div>`;
   const call = async (action, id) => {
     const r = await fetch("/api/talent/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, id }) });
     const d = await r.json().catch(() => ({}));
@@ -58,8 +93,8 @@
     const rows = all.filter((t) => t.status === tab);
     $("#rows").innerHTML = rows.length ? rows.map((t) => `<div class="box"><div class="row"><div><p class="n">${esc(t.fullName)} <span class="m">(shown as ${esc(t.name)})</span></p><p class="m">${esc(t.title)} · ${esc(t.industry)} · ${esc(t.country)}</p>
       <p class="m">${t.yearsCorp} years corporate${t.yearsProj ? " · " + t.yearsProj + " years projects" : ""} · ${esc(t.openFor.join(", "))}</p><p class="m">Skills: ${esc(t.skills.join(", "))}</p>
-      <p class="m"><a href="${esc(t.linkedin)}" target="_blank" rel="noopener">${esc(t.linkedin)}</a></p></div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
-      <p class="s">${esc(t.summary)}</p><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}<button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div></div>`).join("") : '<div class="box">Nothing here.</div>';
+      <p class="m"><a href="${esc(t.linkedin)}" target="_blank" rel="noopener">${esc(t.linkedin)}</a></p><p class="m">Email: ${t.email ? esc(t.email) : "none (sent before the form asked for one)"}</p></div><div><span class="st ${t.status}">${t.status}</span><p class="m">Sent ${esc(t.created)}</p></div></div>
+      <p class="s">${esc(t.summary)}</p><div class="acts">${t.status !== "approved" ? `<button class="g" data-act="approve" data-id="${esc(t.id)}">Approve</button>` : ""}${t.status !== "rejected" ? `<button class="r" data-act="reject" data-id="${esc(t.id)}">${t.status === "approved" ? "Take down" : "Reject"}</button>` : ""}${t.status === "approved" ? `<button class="q" data-mail="${esc(t.id)}">"Card is live" message</button>` : ""}<button class="q" data-act="delete" data-id="${esc(t.id)}">Delete for good</button></div>${mailing === t.id ? mailBox(t) : ""}</div>`).join("") : '<div class="box">Nothing here.</div>';
   };
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
     try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
@@ -68,10 +103,21 @@
   $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
   document.addEventListener("click", async (e) => {
     const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; return draw(); }
+    const cp = e.target.closest("[data-copyid]");
+    if (cp) { const v = document.getElementById(cp.dataset.copyid).textContent; try { await navigator.clipboard.writeText(v); } catch (x) { prompt("Copy:", v); } const was = cp.textContent; cp.textContent = "Copied"; setTimeout(() => { cp.textContent = was; }, 1500); return; }
+    if (e.target.closest("[data-copymail]")) { const node = $("#ty-body"), msg = $("#ty-msg");
+      try { await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([node.innerHTML], { type: "text/html" }), "text/plain": new Blob([node.innerText], { type: "text/plain" }) })]); }
+      catch (x) { const r = document.createRange(); r.selectNodeContents(node); const sl = getSelection(); sl.removeAllRanges(); sl.addRange(r); document.execCommand("copy"); sl.removeAllRanges(); }
+      msg.textContent = "Copied. Paste it into Gmail."; setTimeout(() => { msg.textContent = ""; }, 4000); return; }
+    const ml = e.target.closest("[data-mail]"); if (ml) { mailing = mailing === ml.dataset.mail ? "" : ml.dataset.mail; draw(); const p = document.querySelector(".ty"); if (p) p.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
+    if (e.target.closest("[data-mailclose]")) { mailing = ""; return draw(); }
     const a = e.target.closest("[data-act]"); if (!a) return;
     if (a.dataset.act === "delete" && a.dataset.sure !== "1") { a.dataset.sure = "1"; a.textContent = "Press again to delete"; return; }
     a.disabled = true;
-    try { await call(a.dataset.act, a.dataset.id); } catch (x) { a.disabled = false; a.textContent = x.message; }
+    const act = a.dataset.act, id = a.dataset.id;
+    // After Approve, the page moves to the Live tab and opens the "card is live" message for that person.
+    if (act === "approve") { mailing = id; tab = "approved"; } else if (mailing === id) mailing = "";
+    try { await call(act, id); if (act === "approve") { const p = document.querySelector(".ty"); if (p) p.scrollIntoView({ block: "start" }); } } catch (x) { a.disabled = false; a.textContent = x.message; }
   });
 })();
 </script>
