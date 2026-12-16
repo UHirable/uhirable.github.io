@@ -31,7 +31,7 @@
 <body>
 <div class="wrap">
   <h1>Excel lists: files and sales</h1>
-  <p class="sub">The paid lists: <a href="/uk-visa-sponsors-excel">UK visa sponsors ($5)</a> and <a href="/canada-lmia-employers-excel">Canada LMIA employers ($4)</a>. Buyers pay on PayPal and the money goes to your PayPal account.</p>
+  <p class="sub">The paid lists: <a href="/uk-visa-sponsors-excel">UK visa sponsors ($5)</a> and <a href="/canada-lmia-employers-excel">Canada LMIA employers ($4)</a>. Buyers pay on PayPal and the money goes to your PayPal account. <a href="/excel-stats">Visits and sales, step by step</a></p>
   <div class="box" id="login">
     <label for="pw"><b>Review password</b></label>
     <input type="password" id="pw" autocomplete="current-password">
@@ -48,6 +48,7 @@
 </div>
 <script>
 (() => {
+  try { localStorage.setItem("uh_owner", "1"); } catch (e) {} // the owner's browser is left out of the site counts
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   let pw = "", d = null;
@@ -93,6 +94,6 @@
   });
 })();
 </script>
-<script src="/track.js?v=5" defer></script>
+<script src="/track.js?v=6" defer></script>
 </body>
 </html>

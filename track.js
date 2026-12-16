@@ -79,11 +79,21 @@
       else if ((/immigration-experts/.test(u.pathname) && u.hash === "#join") || (/\/experts(\.html)?$/.test(u.pathname) && u.hash === "#consultant")) label = "XP Get listed (consultants)";
       else if (/talk-to-someone-living-in-/.test(u.pathname)) label = "XP See locals for a country";
       else if (/immigration-(consultants|lawyers|solicitors)-/.test(u.pathname)) label = "XP See consultants for a country";
+      // The paid Excel lists (/excel-stats): which button led to the Excel page, and the download after payment.
+      else if (/\/(uk-visa-sponsors|canada-lmia-employers)-excel(\.html)?$/.test(u.pathname)) label = "XL " + (a.dataset.xl === "more" ? "Show more" : a.closest(".sp-paid") ? "Search page bar" : a.closest(".xl-bar") ? "List page bar" : "Other link") + " (" + (/canada/.test(u.pathname) ? "Canada" : "UK") + ")";
+      else if (u.pathname === "/api/excel/file") label = "XL Download the file";
       else return;
     }
     if (a.classList.contains("xp-book")) label = "XP Book a session with an expert";
     if (a.classList.contains("apply-btn")) label = "Apply → " + label;
     send({ e: "clk", p: page, k: label.slice(0, 80) });
+  }, true);
+  // "Pay and download" on a paid Excel list page (a form button, not a link).
+  document.addEventListener("submit", (ev) => {
+    const f = ev.target;
+    if (!f || !f.getAttribute || f.getAttribute("action") !== "/api/excel/buy") return;
+    const p = (f.querySelector('[name="p"]') || {}).value;
+    send({ e: "clk", p: page, k: "XL Pay and download (" + (p === "ca" ? "Canada" : "UK") + ")" });
   }, true);
   // Starting to fill in the join form of the Experts section.
   document.addEventListener("focusin", (ev) => {

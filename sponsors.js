@@ -68,6 +68,7 @@
     paid.querySelector("p").textContent = left > 0
       ? "Showing the first " + shown + " of " + num(results.length) + " matches. The whole list is in one Excel file you can filter and keep."
       : "Want the whole list? Every " + PAID.what + " is in one Excel file you can filter and keep.";
+    paid.querySelector("a").setAttribute("data-xl", left > 0 ? "more" : "bar"); // counted apart on /excel-stats
     paid.hidden = false;
   };
   var PAID = { uk: { href: "/uk-visa-sponsors-excel", price: "$5", what: "licensed UK sponsor" }, ca: { href: "/canada-lmia-employers-excel", price: "$4", what: "Canada LMIA employer" } }[SET] || null;

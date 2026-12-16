@@ -9,6 +9,7 @@
 //                             plus the "talk to a local" requests of the same days
 //   POST /api/site/want    -> "I want to talk to someone who lives in <city>" (locals.js): {cc, city}; counted once per visitor per city per day
 //   POST /api/site/refstats -> clicks per day with page and country, for /referral-stats and /whatjobs-stats (each page picks out its own links)
+//   POST /api/site/xlstats -> the paid Excel lists, for /excel-stats: page views, the buttons that lead to the pages, PayPal orders
 //   POST /api/site/xpstats -> the Experts section alone, for experts-stats.html: its pages, visitors, clicks and applications
 //   POST /api/site/demand  -> public: the cities asked for in the last 7 days with at least DEMAND_MIN requests (/ask-someone-living-there)
 //
@@ -295,6 +296,27 @@ export async function siteStatsApi(request, env, url, ctx) {
     const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
     const { results: rows } = await env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('click', 'clickpage', 'clickcountry', 'clickpc') ORDER BY day DESC LIMIT 20000").bind(from, to).all();
     return json({ today, from, to, rows });
+  }
+
+  // The paid Excel lists, for /excel-stats: views of the two pages, the buttons that lead to them, and the PayPal orders.
+  if (url.pathname === "/api/site/xlstats") {
+    if (!env.TALENT_ADMIN_PASSWORD) return json({ error: "The review page has no password yet." }, 503);
+    if (!(await statsAllowed(env, b))) {
+      await new Promise((r) => setTimeout(r, 800));
+      return json({ error: "Wrong password." }, 401);
+    }
+    await env.DB.prepare(STATS).run();
+    const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
+    const PAGES = ["/uk-visa-sponsors-excel", "/canada-lmia-employers-excel", "/uk-visa-sponsors", "/canada-lmia-employers", "/excel-thanks"];
+    const [{ results: pages }, { results: clicks }] = await Promise.all([
+      env.DB.prepare(`SELECT day, key, n FROM site_stats WHERE day >= ? AND day <= ? AND dim = 'page' AND key IN (${PAGES.map(() => "?").join(",")})`).bind(from, to, ...PAGES).all(),
+      env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('click', 'clickpage', 'clickcountry') AND key LIKE 'XL %'").bind(from, to).all(),
+    ]);
+    // Orders: the table is made by worker/excel.js on the first payment step, so it may not exist yet.
+    let orders = [];
+    try { orders = (await env.DB.prepare("SELECT product, amount, status, created_at, paid_at, downloads, payer_country FROM xl_orders WHERE test = 0 AND created_at >= ? ORDER BY created_at DESC LIMIT 5000").bind(from + "T00:00:00Z").all()).results
+      .map((o) => ({ ...o, day: cairoDay(new Date(o.created_at)), paid_day: o.paid_at ? cairoDay(new Date(o.paid_at)) : "" })).filter((o) => o.day >= from && o.day <= to); } catch (e) {}
+    return json({ today, from, to, pages, clicks, orders });
   }
 
   if (url.pathname === "/api/site/stats") {

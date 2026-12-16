@@ -51,7 +51,7 @@
 <body>
 <div class="wrap">
   <h1>Referral clicks</h1>
-  <p class="sub">Who pressed which partner link on uhirable.com, day by day. <a href="/whatjobs-stats">WhatJobs clicks</a> · <a href="/site-stats">Site stats</a> · <a href="/job-stats">Job post clicks</a> · <a href="/ask-stats">Found what you need?</a></p>
+  <p class="sub">Who pressed which partner link on uhirable.com, day by day. <a href="/whatjobs-stats">WhatJobs clicks</a> · <a href="/excel-stats">Excel lists</a> · <a href="/site-stats">Site stats</a> · <a href="/job-stats">Job post clicks</a> · <a href="/ask-stats">Found what you need?</a></p>
   <div class="box" id="login">
     <label for="pw"><b>Review password</b></label>
     <input type="password" id="pw" autocomplete="current-password">
@@ -119,7 +119,7 @@
   ];
   const WHO = { js: "Job seekers", co: "Companies" };
   // Things the site counts as clicks that are not partner links here. WhatJobs has its own page (/whatjobs-stats).
-  const INSIDE = /^(whatjobs|post a job|visa strip|visa next step|tip shown|download:|xp |email link|phone link|whatsapp|linkedin)/;
+  const INSIDE = /^(whatjobs|post a job|visa strip|visa next step|tip shown|download:|xp |xl |email link|phone link|whatsapp|linkedin)/;
   const partnerOf = (label, page) => {
     const l = label.replace(/^apply → /i, "").toLowerCase();
     if (l === "email link") return page === "/partners" || page === "/post-a-job" ? "Google Workspace" : "";

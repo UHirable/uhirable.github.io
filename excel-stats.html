@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Excel lists: visits and sales | U Hirable</title>
+  <link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6ff;color:#0d1240}
+    .wrap{max-width:980px;margin:0 auto;padding:22px 16px 60px}
+    h1{font-size:1.4rem;margin:0 0 4px}
+    .sub{margin:0 0 14px;color:#5b6290;font-size:.92rem}
+    .sub a{color:#0112ff;font-weight:700;margin-right:12px}
+    h2{font-size:1.05rem;margin:0 0 10px}
+    .box{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:18px;margin:0 0 14px}
+    input[type=password],input[type=date]{box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
+    input[type=password]{width:100%;margin:8px 0 12px}
+    button{font:inherit;font-weight:700;border:0;border-radius:12px;height:40px;padding:0 14px;cursor:pointer}
+    .p{background:#0112ff;color:#fff}.q{background:#eef0ff;color:#0112ff}
+    .ranges{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.ranges button.on{background:#0d1240;color:#fff}
+    .custom{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:.9rem;color:#5b6290}
+    .kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:0 0 14px}
+    .kpi{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:14px 16px}
+    .kpi b{display:block;font-size:1.8rem;line-height:1.1}
+    .kpi span{color:#5b6290;font-size:.85rem;font-weight:600}
+    .kpi.hl{background:#0112ff;border-color:#0112ff;color:#fff}.kpi.hl span{color:#cfd6ff}
+    .tw{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;font-size:.92rem}
+    th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #eef0ff;vertical-align:top}
+    th{font-size:.78rem;text-transform:uppercase;letter-spacing:.03em;color:#5b6290}
+    td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+    td.a{font-weight:800;color:#0112ff}
+    td.pt{font-weight:700;white-space:nowrap}
+    td.sm{font-size:.84rem;color:#3a416f}td.pg{overflow-wrap:anywhere;min-width:110px}
+    .tag{display:inline-block;font-size:.72rem;font-weight:700;border-radius:99px;padding:2px 8px;background:#eef0ff;color:#0112ff;white-space:nowrap}
+    .tag.co{background:#0d1240;color:#fff}.tag.js{background:#ffc93c;color:#0d1240}
+    .day{margin:0 0 16px}.day:last-child{margin:0}
+    .day h3{font-size:.98rem;margin:0 0 6px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .day h3 span{color:#0112ff}
+    .zero{color:#5b6290;font-size:.88rem;margin:0}
+    .empty{color:#5b6290}
+    .note{font-size:.82rem;color:#5b6290;line-height:1.55;margin:0}
+    #err{color:#791f1f;font-weight:700}
+    @media (max-width:900px){.kpis{grid-template-columns:repeat(3,1fr)}}@media (max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:560px){.kpi b{font-size:1.4rem}.kpis{gap:8px}.kpi{padding:12px}th.hide,td.hide{display:none}td.pt{white-space:normal}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Excel lists: visits and sales</h1>
+  <p class="sub">From the first 30 results to a payment, step by step. <a href="/excel-admin">Files and orders</a> · <a href="/referral-stats">Referral clicks</a> · <a href="/whatjobs-stats">WhatJobs clicks</a> · <a href="/site-stats">Site stats</a></p>
+  <div class="box" id="login">
+    <label for="pw"><b>Review password</b></label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <button class="p" id="go">Open</button>
+    <p id="err" hidden></p>
+  </div>
+  <div id="app" hidden>
+    <div class="box">
+      <div class="ranges" id="ranges"></div>
+      <div class="custom">From <input type="date" id="from"> to <input type="date" id="to"> <button class="q" id="apply">Show</button></div>
+      <p id="err2" style="color:#791f1f;font-weight:700;margin:8px 0 0" hidden></p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="box"><h2>Step by step, for each list</h2><div class="tw" id="funnel"></div>
+      <p class="note" style="margin-top:10px">Read it left to right. "Pressed Show more" is the bar that takes the place of Show more after the first 30 results on the search page. "Opened PayPal" counts every time PayPal's payment page was opened. "Left without paying" is opened PayPal minus paid.</p></div>
+    <div class="box"><h2>Day by day</h2><div class="tw" id="days"></div></div>
+    <div class="box"><h2>Where the presses came from</h2><div class="tw" id="from-pages"></div></div>
+    <div class="box"><h2>Countries of the people who pressed</h2><div class="tw" id="countries"></div></div>
+    <div class="box"><p class="note">Counting of these buttons started on 16 December 2026. Your own browser is not counted in the visits and presses (the same as on the other stats pages), but an order you open on PayPal is counted. Test orders from the Files and orders page are left out. Money is before PayPal's fee.</p></div>
+  </div>
+</div>
+<script>
+(() => {
+  try { localStorage.setItem("uh_owner", "1"); } catch (e) {} // the owner's browser is left out of the site counts
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  let pw = "", today = "", range = "7", from = "", to = "";
+  const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+  const RANGES = [
+    ["7", "Last 7 days", () => [add(today, -6), today]],
+    ["month", "This month", () => [today.slice(0, 8) + "01", today]],
+    ["last", "Last month", () => { const end = add(today.slice(0, 8) + "01", -1); return [end.slice(0, 8) + "01", end]; }],
+    ["all", "Since the lists opened", () => ["2026-12-16", today]],
+  ];
+  const dayName = (d, i) => (i === 0 ? "Today" : new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }));
+  const longDay = (d) => (d === today ? "Today, " : d === add(today, -1) ? "Yesterday, " : "") + new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+  const drawRanges = () => {
+    const days = [0, 1, 2, 3, 4, 5, 6].map((i) => { const d = add(today, -i); return `<button class="q ${range === "custom" && from === d && to === d ? "on" : ""}" data-d="${d}">${dayName(d, i)}</button>`; }).join("");
+    $("#ranges").innerHTML = RANGES.map(([k, l]) => `<button class="q ${range === k ? "on" : ""}" data-r="${k}">${l}</button>`).join("") + '<span style="flex-basis:100%;height:0"></span>' + days;
+  };
+  const load = async () => {
+    const r = await fetch("/api/site/xlstats", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, from, to }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || "Something went wrong.");
+    return d;
+  };
+  const show = async () => {
+    if (!today) { const d = await load(); today = d.today; }
+    if (range !== "custom") [from, to] = RANGES.find((x) => x[0] === range)[2]();
+    if (from < "2026-11-30") from = "2026-11-30";
+    $("#from").value = from; $("#to").value = to;
+    drawRanges();
+    const d = await load(); today = d.today; $("#err2").hidden = true; draw(d);
+  };
+  const table = (head, rows, empty) => rows.length ? `<table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>` : `<p class="empty">${empty}</p>`;
+  const split = (key) => { const i = key.lastIndexOf(" | "); return i < 0 ? [key, ""] : [key.slice(0, i), key.slice(i + 3)]; };
+  const LISTS = { uk: { name: "UK visa sponsors ($5)", tag: "UK", page: "/uk-visa-sponsors-excel", search: "/uk-visa-sponsors" }, ca: { name: "Canada LMIA employers ($4)", tag: "Canada", page: "/canada-lmia-employers-excel", search: "/canada-lmia-employers" } };
+  const STEPS = [["search", "Opened the search page"], ["more", "Pressed Show more"], ["bar", "Pressed another Excel bar"], ["page", "Opened the Excel page"], ["pay", "Pressed Pay and download"], ["paypal", "Opened PayPal"], ["left", "Left without paying"], ["paid", "Paid"], ["money", "Money"]];
+  const zero = () => ({ search: 0, more: 0, bar: 0, page: 0, pay: 0, paypal: 0, left: 0, paid: 0, money: 0 });
+  // Which list a click label belongs to, and which step it is.
+  const which = (label) => { const p = /\(Canada\)$/.test(label) ? "ca" : /\(UK\)$/.test(label) ? "uk" : ""; const step = /^XL Show more/.test(label) ? "more" : /^XL Pay and download/.test(label) ? "pay" : /^XL (Search page bar|List page bar|Other link)/.test(label) ? "bar" : ""; return [p, step]; };
+  const draw = (d) => {
+    const tot = { uk: zero(), ca: zero() }, per = {};
+    const day = (x) => (per[x] = per[x] || { uk: zero(), ca: zero() });
+    for (const r of d.pages) for (const p of ["uk", "ca"]) {
+      if (r.key === LISTS[p].page) { tot[p].page += r.n; day(r.day)[p].page += r.n; }
+      if (r.key === LISTS[p].search) { tot[p].search += r.n; day(r.day)[p].search += r.n; }
+    }
+    const fromPages = {}, countries = {};
+    for (const r of d.clicks) {
+      if (r.dim === "click") { const [p, step] = which(r.key); if (p && step) { tot[p][step] += r.n; day(r.day)[p][step] += r.n; } }
+      else { const [label, where] = split(r.key); const [p, step] = which(label); if (!p || step === "pay" || !step) continue;
+        const o = r.dim === "clickpage" ? fromPages : countries, k = LISTS[p].tag + " | " + (step === "more" ? "Show more" : label.replace(/^XL /, "").replace(/ \((UK|Canada)\)$/, "")) + " | " + where; o[k] = (o[k] || 0) + r.n; }
+    }
+    for (const o of d.orders) { const p = o.product; if (!tot[p]) continue; const a = [tot[p], day(o.day)[p]];
+      a.forEach((x) => { x.paypal += 1; if (o.status === "paid") { x.paid += 1; x.money += Number(o.amount) || 0; } else x.left += 1; }); }
+    const all = zero(); for (const p of ["uk", "ca"]) for (const k in all) all[k] += tot[p][k];
+    const money = (n) => "$" + n.toFixed(2);
+    $("#kpis").innerHTML = [["page", "opened an Excel page"], ["more", "pressed Show more"], ["pay", "pressed Pay and download"], ["paypal", "opened PayPal"], ["left", "left without paying"], ["paid", "paid", 1]].map(([k, l, hl]) => `<div class="kpi${hl ? " hl" : ""}"><b>${all[k]}</b><span>${l}${k === "paid" ? " · " + money(all.money) : ""}</span></div>`).join("");
+    const cells = (x) => STEPS.map(([k]) => `<td class="n${k === "paid" && x.paid ? " a" : ""}">${k === "money" ? money(x.money) : x[k]}</td>`).join("");
+    const head = "<th>List</th>" + STEPS.map(([, l]) => `<th class="n">${l}</th>`).join("");
+    $("#funnel").innerHTML = table(head, ["uk", "ca"].map((p) => `<tr><td class="pt">${esc(LISTS[p].name)}</td>${cells(tot[p])}</tr>`).concat(`<tr><td class="pt">Both lists</td>${cells(all)}</tr>`), "");
+    const days = Object.keys(per).sort().reverse();
+    $("#days").innerHTML = table("<th>Day</th>" + head, days.flatMap((x) => ["uk", "ca"].filter((p) => Object.values(per[x][p]).some((v) => v)).map((p) => `<tr><td class="pt">${esc(longDay(x))}</td><td><span class="tag${p === "ca" ? " js" : " co"}">${LISTS[p].tag}</span></td>${cells(per[x][p])}</tr>`)), "Nothing counted in this period yet.");
+    const list = (o, col) => table(`<th>List</th><th>Button</th><th>${col}</th><th class="n">Presses</th>`, Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 60).map(([k, n]) => { const [a, b, c] = k.split(" | "); return `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td class="pg">${esc(c)}</td><td class="n">${n}</td></tr>`; }), "No presses in this period yet.");
+    $("#from-pages").innerHTML = list(fromPages, "Page"); $("#countries").innerHTML = list(countries, "Country");
+  };
+  const fail = (e) => { const x = $("#err2"); x.hidden = false; x.textContent = e.message; };
+  const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
+    try { await show(); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
+    catch (e) { today = ""; $("#err").hidden = false; $("#err").textContent = e.message; } };
+  $("#go").addEventListener("click", open);
+  $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  $("#apply").addEventListener("click", () => { if ($("#from").value && $("#to").value) { from = $("#from").value; to = $("#to").value; range = "custom"; show().catch(fail); } });
+  document.addEventListener("click", (e) => {
+    const r = e.target.closest("[data-r]"); if (r) { range = r.dataset.r; return show().catch(fail); }
+    const d = e.target.closest("[data-d]"); if (d) { from = to = d.dataset.d; range = "custom"; return show().catch(fail); }
+  });
+})();
+</script>
+</body>
+</html>
