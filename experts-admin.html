@@ -32,6 +32,9 @@
     .ed textarea{min-height:90px;resize:vertical}
     .ed .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
     .ed .ck{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.9rem}.ed .ck label{display:flex;gap:6px;align-items:center;font-weight:600;margin:0}
+    .regs b{display:block;margin:0 0 10px}.regl{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+    .regl a{display:block;text-decoration:none;color:#0112ff;font-weight:700;font-size:.88rem;padding:9px 12px;border:1.5px solid #cfd6ff;border-radius:12px;background:#f7f8ff}
+    .regl a:hover{border-color:#0112ff}.regl span{display:block;color:#0d1240;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.03em}
     .msg.bad{color:#791f1f;font-weight:700}
     .hist{margin-top:10px;font-size:.85rem;color:#5b6290}.hist summary{cursor:pointer;font-weight:700;color:#0112ff}.hist li{margin:4px 0;overflow-wrap:anywhere}
     .tyr{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:6px 0;padding:8px 10px;background:#fff;border:1.5px solid #cfd6ff;border-radius:10px;overflow-wrap:anywhere}
@@ -51,6 +54,16 @@
   </div>
   <div id="app" hidden>
     <p class="m">The listing is free. Check the licence number on the official register, then press "Approve and publish": the profile shows on the site straight away.</p>
+    <div class="box regs"><b>Check a licence on the official register</b>
+      <div class="regl">
+        <a href="https://register.college-ic.ca/Public-Register-EN/RCIC_Search.aspx" target="_blank" rel="noopener"><span>Canada</span>CICC register</a>
+        <a href="https://www.gov.uk/find-an-immigration-adviser" target="_blank" rel="noopener"><span>UK</span>Immigration adviser register (IAA)</a>
+        <a href="https://portal.mara.gov.au/search-the-register-of-migration-agents/" target="_blank" rel="noopener"><span>Australia</span>MARA register</a>
+        <a href="https://app.mbieregisters.govt.nz/iaa/ui/start/searchForAnOccupationalRegistration" target="_blank" rel="noopener"><span>New Zealand</span>IAA register</a>
+        <a href="https://www.justice.gov/eoir/recognition-accreditation-roster-reports" target="_blank" rel="noopener"><span>USA</span>DOJ accredited representatives</a>
+        <a href="https://bravsearch.bea-brak.de/bravsearch/" target="_blank" rel="noopener"><span>Germany</span>Lawyer directory (BRAK)</a>
+        <a href="https://www.lawsociety.ie/find-a-solicitor" target="_blank" rel="noopener"><span>Ireland</span>Law Society of Ireland</a>
+      </div><p class="m" style="margin:10px 0 0">USA: the DOJ list has accredited representatives only. An attorney is checked on the bar website of the state where they are licensed.</p></div>
     <div class="tabs" id="tabs"></div>
     <div id="rows"></div>
     <h2 style="margin:28px 0 6px">Review requests to send</h2>
