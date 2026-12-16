@@ -11,7 +11,7 @@
 //   GET  /api/experts         -> the live consultant cards
 //   POST /api/experts         -> a consultant sends the form (checked by Turnstile); saved as "pending"
 //   POST /api/experts/status  -> { email } -> where the application stands
-//   POST /api/experts/admin   -> review page: list, approve (goes live), reject / take down, live, delete (admin password)
+//   POST /api/experts/admin   -> review page: list, approve (goes live), edit (every field, kept in xp_edits), reject / take down, live, delete (admin password)
 //   POST /api/experts/reviewreq -> a client pressed the contact button: { id, first, last, email }, all required before
 //                                the consultant's page opens. Two days later the daily run (expertsCron) emails them one
 //                                review link. The email is cleared 30 days after that.
@@ -121,6 +121,33 @@ function readForm(b) {
   return { row: { kind, name, email, countries, cc, role, licenseNo, licenseBody, linkedin: linkedin.replace(/\/$/, ""), years, languages, price, booking, bio, video: kind === "local" ? video : "" } };
 }
 
+// The owner's edit of an application on /experts-admin (added 16 Dec 2026). Same checks as the form, without the consent box.
+// Returns { set } (the database columns and their new values) or { error }.
+function readEdit(b) {
+  const name = line(b.name, 60), email = line(b.email, 120).toLowerCase(), cc = String(b.cc || "").toLowerCase();
+  const licenseBody = line(b.licenseBody, 60), licenseNo = line(b.licenseNo, 40), languages = line(b.languages, 200);
+  const booking = String(b.booking || "").trim().slice(0, 300), priceText = line(b.priceText, 40), bio = text(b.bio, 700);
+  if (name.length < 2) return { error: "Enter the name." };
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return { error: "Enter a valid email." };
+  if (!LICENSING[cc]) return { error: "Choose the country." };
+  if (!LICENSING[cc].includes(licenseBody)) return { error: "The licensing does not match the country. " + CNAME[cc] + " takes " + LICENSING[cc].join(" or ") + "." };
+  if (licenseNo.length < 3) return { error: "Enter the licence or registration number." };
+  const visas = (Array.isArray(b.visas) ? b.visas : []).map((v) => String(v)).filter((v, i, a) => VISAS.includes(v) && a.indexOf(v) === i);
+  if (!visas.length) return { error: "Tick at least one kind of visa." };
+  if (b.offshore !== "yes" && b.offshore !== "no") return { error: "Choose whether they take clients outside the country." };
+  if (b.first !== "free" && b.first !== "paid") return { error: "Choose whether the first consultation is free or paid." };
+  if (/(https?:\/\/|www\.)/i.test(priceText)) return { error: "Write the price as plain text, such as NZD 150." };
+  if (!okUrl(booking)) return { error: "The contact link must start with https://" };
+  if (languages.length < 2) return { error: "Enter the languages." };
+  if (/(https?:\/\/|www\.)/i.test(bio)) return { error: "Links are not allowed in the bio." };
+  return { set: { name, email, cc, countries: CNAME[cc], license_body: licenseBody, license_no: licenseNo, visas: visas.join("|"), offshore: b.offshore === "yes" ? 1 : 0,
+    first_free: b.first === "free" ? 1 : 0, price_text: priceText, booking_url: booking, languages, bio } };
+}
+// What each column is called in the edit history.
+const EDIT_LABEL = { name: "Name", email: "Email", cc: "Country", countries: "", license_body: "Licensing", license_no: "Licence number", visas: "Visas", offshore: "Clients outside the country",
+  first_free: "First consultation", price_text: "Price", booking_url: "Contact link", languages: "Languages", bio: "About" };
+const editShow = (k, v) => k === "offshore" ? (v === 1 ? "yes" : v === 0 ? "no" : "") : k === "first_free" ? (v === 1 ? "free" : v === 0 ? "paid" : "") : k === "visas" ? String(v || "").split("|").join(", ") : k === "cc" ? CNAME[v] || String(v || "") : String(v == null ? "" : v);
+
 async function human(env, token, ip) {
   const body = new URLSearchParams({ secret: env.TURNSTILE_SECRET, response: String(token || "") });
   if (ip) body.set("remoteip", ip);
@@ -216,6 +243,8 @@ export async function expertsCron(env) {
 }
 
 let colsReady = false;
+// Edit history of the owner's changes on /experts-admin (one row per save).
+const editTable = (env) => env.DB.prepare("CREATE TABLE IF NOT EXISTS xp_edits (id TEXT PRIMARY KEY, expert_id TEXT NOT NULL, at TEXT NOT NULL, changes TEXT NOT NULL)").run();
 export async function expertsApi(request, env, url, ctx) {
   const path = url.pathname.replace(/\/+$/, "");
   if (!env.DB) return json({ error: "Not set up yet." }, 503);
@@ -364,18 +393,38 @@ export async function expertsApi(request, env, url, ctx) {
       if (!complete(r)) return json({ error: "This profile is missing " + (!r.booking_url ? "the contact link" : "the languages") + ", so it cannot go live. It would not show on the site." }, 400);
       await env.DB.prepare("UPDATE experts SET status = 'live', founding = 0, decided_at = ? WHERE id = ?").bind(now, id).run();
     }
+    else if (b.action === "edit") {
+      const r = await env.DB.prepare("SELECT * FROM experts WHERE id = ?").bind(id).first();
+      if (!r) return json({ error: "This application is not there any more." }, 404);
+      if (r.kind !== "consultant") return json({ error: "Only consultant applications can be edited." }, 400);
+      const f = readEdit(b.fields || {});
+      if (f.error) return json({ error: f.error }, 400);
+      const changes = Object.keys(f.set).filter((k) => EDIT_LABEL[k] && String(r[k] == null ? "" : r[k]) !== String(f.set[k])).map((k) => ({ f: EDIT_LABEL[k], from: editShow(k, r[k]), to: editShow(k, f.set[k]) }));
+      if (changes.length) {
+        const keys = Object.keys(f.set);
+        await env.DB.prepare("UPDATE experts SET " + keys.map((k) => k + " = ?").join(", ") + " WHERE id = ?").bind(...keys.map((k) => f.set[k]), id).run();
+        await editTable(env);
+        await env.DB.prepare("INSERT INTO xp_edits (id, expert_id, at, changes) VALUES (?, ?, ?, ?)").bind(crypto.randomUUID(), id, now, JSON.stringify(changes)).run();
+      }
+    }
     else if (b.action === "reject") await env.DB.prepare("UPDATE experts SET status = 'rejected', founding = 0, decided_at = ? WHERE id = ?").bind(now, id).run();
     else if (b.action === "delete") await env.DB.prepare("DELETE FROM experts WHERE id = ?").bind(id).run();
     else if (b.action === "review_ok" || b.action === "review_hide") { await reviewTables(env); await env.DB.prepare("UPDATE xp_reviews SET status = ? WHERE id = ?").bind(b.action === "review_ok" ? "approved" : "hidden", id).run(); }
     else if (b.action === "req_sent") { await reviewTables(env); await env.DB.prepare("UPDATE xp_reqs SET sent_at = ?, sent_how = 'gmail' WHERE token = ?").bind(now, id).run(); }
-    else if (!["list", "review_ok", "review_hide", "req_sent"].includes(b.action)) return json({ error: "Unknown action." }, 400);
+    else if (!["list", "review_ok", "review_hide", "req_sent", "edit"].includes(b.action)) return json({ error: "Unknown action." }, 400);
     const { results } = await env.DB.prepare("SELECT * FROM experts ORDER BY created_at DESC LIMIT 1000").all();
     await reviewTables(env);
     const reviews = (await env.DB.prepare("SELECT v.*, e.name AS ename FROM xp_reviews v LEFT JOIN experts e ON e.id = v.expert_id ORDER BY v.created_at DESC LIMIT 200").all()).results;
     const toSend = (await env.DB.prepare("SELECT q.token, q.email, q.first, q.last, q.due_at, q.sent_how, e.name AS ename FROM xp_reqs q LEFT JOIN experts e ON e.id = q.expert_id WHERE q.sent_at IS NULL AND q.due_at <= ? AND q.email != '' ORDER BY q.due_at LIMIT 100").bind(now).all()).results
       .map((q) => ({ ...q, link: reviewLink(q.token), subject: REVIEW_SUBJECT(q.ename), body: reviewBody(q.ename, q.token, q.first) }));
     const waitingReqs = (await env.DB.prepare("SELECT COUNT(*) AS n FROM xp_reqs WHERE sent_at IS NULL AND due_at > ?").bind(now).first()).n;
-    return json({ reviews, toSend, waitingReqs, experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, complete: complete(r), created: r.created_at.slice(0, 10), video: r.video_url || "" })) });
+    await editTable(env);
+    const hist = {};
+    for (const h of (await env.DB.prepare("SELECT * FROM xp_edits ORDER BY at DESC LIMIT 2000").all()).results) {
+      let c = []; try { c = JSON.parse(h.changes); } catch (e) {}
+      (hist[h.expert_id] = hist[h.expert_id] || []).push({ at: h.at, changes: c });
+    }
+    return json({ reviews, toSend, waitingReqs, experts: results.map((r) => ({ ...card(r), email: r.email, status: r.status, complete: complete(r), created: r.created_at.slice(0, 10), video: r.video_url || "", history: hist[r.id] || [] })) });
   }
 
   return json({ error: "Not found." }, 404);
