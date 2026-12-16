@@ -70,6 +70,7 @@
     <div class="box"><h2>Day by day</h2><div class="tw" id="days"></div></div>
     <div class="box"><h2>Where the presses came from</h2><div class="tw" id="from-pages"></div></div>
     <div class="box"><h2>Countries of the people who pressed</h2><div class="tw" id="countries"></div></div>
+    <div class="box"><h2>PayPal orders and their country</h2><div class="tw" id="orders"></div></div>
     <div class="box"><p class="note">Counting of these buttons started on 16 December 2026. Your own browser is not counted in the visits and presses (the same as on the other stats pages), but an order you open on PayPal is counted. Test orders from the Files and orders page are left out. Money is before PayPal's fee.</p></div>
   </div>
 </div>
@@ -78,7 +79,7 @@
   try { localStorage.setItem("uh_owner", "1"); } catch (e) {} // the owner's browser is left out of the site counts
   const $ = (s) => document.querySelector(s);
   const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  let pw = "", today = "", range = "7", from = "", to = "";
+  let pw = "", today = "", range = "today", from = "", to = ""; // opens on Today (16 Dec 2026)
   const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
   const RANGES = [
     ["7", "Last 7 days", () => [add(today, -6), today]],
@@ -100,6 +101,7 @@
   };
   const show = async () => {
     if (!today) { const d = await load(); today = d.today; }
+    if (range === "today") { range = "custom"; from = to = today; }
     if (range !== "custom") [from, to] = RANGES.find((x) => x[0] === range)[2]();
     if (from < "2026-11-30") from = "2026-11-30";
     $("#from").value = from; $("#to").value = to;
@@ -138,6 +140,9 @@
     $("#days").innerHTML = table("<th>Day</th>" + head, days.flatMap((x) => ["uk", "ca"].filter((p) => Object.values(per[x][p]).some((v) => v)).map((p) => `<tr><td class="pt">${esc(longDay(x))}</td><td><span class="tag${p === "ca" ? " js" : " co"}">${LISTS[p].tag}</span></td>${cells(per[x][p])}</tr>`)), "Nothing counted in this period yet.");
     const list = (o, col) => table(`<th>List</th><th>Button</th><th>${col}</th><th class="n">Presses</th>`, Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 60).map(([k, n]) => { const [a, b, c] = k.split(" | "); return `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td class="pg">${esc(c)}</td><td class="n">${n}</td></tr>`; }), "No presses in this period yet.");
     $("#from-pages").innerHTML = list(fromPages, "Page"); $("#countries").innerHTML = list(countries, "Country");
+    const cn = (c) => { c = String(c || "").toUpperCase(); if (!/^[A-Z]{2}$/.test(c) || c === "XX") return "Not known"; try { return new Intl.DisplayNames(["en"], { type: "region" }).of(c) || c; } catch (e) { return c; } };
+    const tm = (x) => new Date(x).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+    $("#orders").innerHTML = table("<th>When (Cairo)</th><th>List</th><th>Status</th><th>Country</th>", d.orders.map((o) => `<tr><td>${esc(tm(o.created_at))}</td><td>${esc(LISTS[o.product] ? LISTS[o.product].tag : o.product)}</td><td>${o.status === "paid" ? "<b>Paid</b>" : o.status === "created" ? "Left without paying" : esc(o.status)}</td><td>${esc(cn(o.payer_country || o.visitor_country))}</td></tr>`), "No PayPal orders in this period.");
   };
   const fail = (e) => { const x = $("#err2"); x.hidden = false; x.textContent = e.message; };
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;

@@ -82,7 +82,7 @@
   const cname = (c) => (c === "XX" || c === "T1" ? "Unknown" : (names && names.of(c)) || c);
   const flag = () => ""; // no flag emoji: on some screens they show as two letters, and the country name is written anyway
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
-  let pw = "", today = "", range = "7", from = "", to = "";
+  let pw = "", today = "", range = "today", from = "", to = ""; // opens on Today (16 Dec 2026)
   const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
   const RANGES = [
     ["7", "Last 7 days", () => [add(today, -6), today]],
@@ -105,8 +105,9 @@
   const show = async () => {
     if (!today || range !== "custom") {
       if (!today) { const d = await load(); today = d.today; }
+      if (range === "today") { range = "custom"; from = to = today; }
       const rg = RANGES.find((x) => x[0] === range);
-      [from, to] = rg[2]();
+      if (rg) [from, to] = rg[2]();
     }
     $("#from").value = from; $("#to").value = to;
     drawRanges();

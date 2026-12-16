@@ -92,7 +92,7 @@
   const KIND = { ok: "Same country", no: "Other country", un: "No fixed country" };
 
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
-  let pw = "", today = "", range = "7", from = "", to = "";
+  let pw = "", today = "", range = "today", from = "", to = ""; // opens on Today (16 Dec 2026)
   const add = (d, n) => { const t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
   const RANGES = [
     ["7", "Last 7 days", () => [add(today, -6), today]],
@@ -114,6 +114,7 @@
   };
   const show = async () => {
     if (!today) { const d = await load(); today = d.today; }
+    if (range === "today") { range = "custom"; from = to = today; }
     if (range !== "custom") [from, to] = RANGES.find((x) => x[0] === range)[2]();
     $("#from").value = from; $("#to").value = to;
     drawRanges();

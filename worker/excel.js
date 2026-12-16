@@ -52,7 +52,11 @@ async function ppToken(env) {
 async function tables(env) {
   await env.DB.prepare(`CREATE TABLE IF NOT EXISTS xl_orders (id TEXT PRIMARY KEY, product TEXT NOT NULL, amount TEXT NOT NULL, status TEXT NOT NULL,
     created_at TEXT NOT NULL, paid_at TEXT, token TEXT, downloads INTEGER DEFAULT 0, payer_email TEXT, payer_name TEXT, payer_country TEXT, capture_id TEXT, test INTEGER DEFAULT 0)`).run();
+  // The country of the visitor who pressed Pay and download (Cloudflare's guess from the connection), added 16 Dec 2026.
+  // payer_country is the one PayPal gives once someone pays.
+  if (!visitorCol) { await env.DB.prepare("ALTER TABLE xl_orders ADD COLUMN visitor_country TEXT").run().catch(() => {}); visitorCol = true; }
 }
+let visitorCol = false;
 const fileInfo = async (env, p) => { const r = await env.DB.prepare("SELECT v FROM meta WHERE k = ?").bind("xl_file_" + p).first(); try { return r ? JSON.parse(r.v) : null; } catch (e) { return null; } };
 const newToken = () => crypto.randomUUID().replace(/-/g, "") + crypto.randomUUID().replace(/-/g, "");
 const linkOf = (token) => SITE + "/api/excel/file?t=" + token;
@@ -162,7 +166,8 @@ export async function excelApi(request, env, url, ctx) {
         await env.DB.prepare("INSERT INTO meta (k, v) VALUES ('xl_last_error', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(new Date().toISOString() + " create " + res.status + " " + JSON.stringify(d).slice(0, 600)).run().catch(() => {});
         return sorry("paypal");
       }
-      await env.DB.prepare("INSERT INTO xl_orders (id, product, amount, status, created_at) VALUES (?, ?, ?, 'created', ?)").bind(String(d.id).slice(0, 40), p, P.price, new Date().toISOString()).run();
+      const vc = String((request.cf && request.cf.country) || "").toUpperCase().slice(0, 2);
+      await env.DB.prepare("INSERT INTO xl_orders (id, product, amount, status, created_at, visitor_country) VALUES (?, ?, ?, 'created', ?, ?)").bind(String(d.id).slice(0, 40), p, P.price, new Date().toISOString(), vc).run();
       return go(to);
     } catch (e) { return sorry("paypal"); }
   }
@@ -219,7 +224,7 @@ export async function excelApi(request, env, url, ctx) {
     for (const p of Object.keys(PRODUCTS)) files[p] = { ...PRODUCTS[p], uploaded: await fileInfo(env, p) };
     let paypal = { keys: ppReady(env), ok: false };
     if (paypal.keys) { try { paypal.ok = !!(await ppToken(env)); } catch (e) {} }
-    const { results } = await env.DB.prepare("SELECT id, product, amount, status, created_at, paid_at, downloads, payer_email, payer_name, payer_country, test FROM xl_orders ORDER BY created_at DESC LIMIT 300").all();
+    const { results } = await env.DB.prepare("SELECT id, product, amount, status, created_at, paid_at, downloads, payer_email, payer_name, payer_country, visitor_country, test FROM xl_orders ORDER BY created_at DESC LIMIT 300").all();
     const err = await env.DB.prepare("SELECT v FROM meta WHERE k = 'xl_last_error'").first();
     return json({ files, paypal, store: !!env.XL, orders: results, test, lastError: err ? err.v : "", days: DAYS, max: MAX_DOWNLOADS });
   }

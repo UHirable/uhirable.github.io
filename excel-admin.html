@@ -72,9 +72,11 @@
       <div class="acts"><input type="file" accept=".xlsx" id="f-${p}"><button data-up="${p}">Upload</button><span class="m" id="m-${p}"></span></div></div>`).join("");
     const real = d.orders.filter((o) => !o.test), paid = real.filter((o) => o.status === "paid");
     $("#sum").textContent = paid.length + " paid " + (paid.length === 1 ? "sale" : "sales") + ", $" + paid.reduce((s, o) => s + Number(o.amount), 0).toFixed(2) + " before PayPal's fee. " + real.filter((o) => o.status === "created").length + " opened PayPal and did not pay. Download links work for " + d.days + " days and " + d.max + " downloads.";
-    $("#orders").innerHTML = d.orders.length ? `<table><tr><th>When</th><th>List</th><th>Status</th><th>Buyer</th><th>Downloads</th><th>PayPal order</th></tr>` + d.orders.map((o) => `<tr><td>${esc(when(o.paid_at || o.created_at))}</td><td>${o.product === "uk" ? "UK" : "Canada"} $${esc(o.amount)}</td>
-      <td><span class="st ${esc(o.status)}">${o.test ? "TEST" : o.status === "created" ? "not paid" : esc(o.status)}</span></td><td>${esc(o.payer_name || "")}${o.payer_email ? "<br>" + esc(o.payer_email) : ""}${o.payer_country ? " · " + esc(o.payer_country) : ""}</td><td>${o.downloads || 0}</td><td>${esc(o.id)}</td></tr>`).join("") + "</table>" : '<p class="m">No orders yet.</p>';
+    $("#orders").innerHTML = d.orders.length ? `<table><tr><th>When</th><th>List</th><th>Status</th><th>Country</th><th>Buyer</th><th>Downloads</th><th>PayPal order</th></tr>` + d.orders.map((o) => `<tr><td>${esc(when(o.paid_at || o.created_at))}</td><td>${o.product === "uk" ? "UK" : "Canada"} $${esc(o.amount)}</td>
+      <td><span class="st ${esc(o.status)}">${o.test ? "TEST" : o.status === "created" ? "not paid" : esc(o.status)}</span></td><td>${esc(cname(o.payer_country || o.visitor_country))}</td><td>${esc(o.payer_name || "")}${o.payer_email ? "<br>" + esc(o.payer_email) : ""}</td><td>${o.downloads || 0}</td><td>${esc(o.id)}</td></tr>`).join("") + "</table>" : '<p class="m">No orders yet.</p>';
   };
+  // Country name from the two-letter code: the buyer's PayPal country once paid, otherwise where the visitor was (Cloudflare).
+  const cname = (c) => { c = String(c || "").toUpperCase(); if (!/^[A-Z]{2}$/.test(c) || c === "XX") return "Not known"; try { return new Intl.DisplayNames(["en"], { type: "region" }).of(c) || c; } catch (e) { return c; } };
   const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
     try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
     catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };

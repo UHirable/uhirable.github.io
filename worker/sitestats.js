@@ -314,7 +314,8 @@ export async function siteStatsApi(request, env, url, ctx) {
     ]);
     // Orders: the table is made by worker/excel.js on the first payment step, so it may not exist yet.
     let orders = [];
-    try { orders = (await env.DB.prepare("SELECT product, amount, status, created_at, paid_at, downloads, payer_country FROM xl_orders WHERE test = 0 AND created_at >= ? ORDER BY created_at DESC LIMIT 5000").bind(from + "T00:00:00Z").all()).results
+    try { await env.DB.prepare("ALTER TABLE xl_orders ADD COLUMN visitor_country TEXT").run().catch(() => {});
+      orders = (await env.DB.prepare("SELECT product, amount, status, created_at, paid_at, downloads, payer_country, visitor_country FROM xl_orders WHERE test = 0 AND created_at >= ? ORDER BY created_at DESC LIMIT 5000").bind(from + "T00:00:00Z").all()).results
       .map((o) => ({ ...o, day: cairoDay(new Date(o.created_at)), paid_day: o.paid_at ? cairoDay(new Date(o.paid_at)) : "" })).filter((o) => o.day >= from && o.day <= to); } catch (e) {}
     return json({ today, from, to, pages, clicks, orders });
   }
