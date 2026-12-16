@@ -30,14 +30,14 @@ const shortName = (name) => { const p = name.split(" ").filter(Boolean); return 
 
 // What the public page gets for one card. The full name stays in the database.
 const card = (r) => ({ id: r.id, name: shortName(r.name), title: r.title, linkedin: r.linkedin, industry: r.industry, yearsCorp: r.years_corp, yearsProj: r.years_proj,
-  country: r.country, cc: r.cc, openFor: JSON.parse(r.open_for), skills: JSON.parse(r.skills), summary: r.summary, joined: (r.decided_at || r.created_at).slice(0, 10) });
+  country: r.country, cc: r.cc, hasEmail: !!(r.show_email && r.email), openFor: JSON.parse(r.open_for), skills: JSON.parse(r.skills), summary: r.summary, joined: (r.decided_at || r.created_at).slice(0, 10) });
 
 // Reads and checks the form. Returns { row } or { error }.
 function readForm(b) {
   const name = line(b.name, 60), title = line(b.title, 80), industry = line(b.industry, 60), country = line(b.country, 60);
   const cc = String(b.cc || "").toLowerCase(), linkedin = String(b.linkedin || "").trim().slice(0, 200), summary = text(b.summary, 700);
   // The email is only for U Hirable (to say the card is live); it is never shown on the public page (added 16 Dec 2026).
-  const email = String(b.email || "").trim().toLowerCase().slice(0, 120);
+  const email = String(b.email || "").trim().toLowerCase().slice(0, 120), showEmail = b.showEmail === true; // showEmail: the candidate chose to make the email public
   const yearsCorp = whole(b.yearsCorp), yearsProj = b.yearsProj === "" || b.yearsProj == null ? null : whole(b.yearsProj);
   const openFor = OPEN_FOR.filter((o) => Array.isArray(b.openFor) && b.openFor.includes(o));
   const skills = [...new Set((Array.isArray(b.skills) ? b.skills : []).map((s) => line(s, 25)).filter(Boolean))].slice(0, 8);
@@ -54,7 +54,7 @@ function readForm(b) {
   if (summary.length < 80) return { error: "Write a professional summary of at least 80 characters." };
   if (/(https?:\/\/|www\.)/i.test(summary)) return { error: "Links are not allowed in the summary. Your LinkedIn link has its own field." };
   if (b.consent !== true) return { error: "Tick the consent box to continue." };
-  return { row: { name, title, email, linkedin: linkedin.replace(/\/$/, ""), industry, yearsCorp, yearsProj, country, cc, openFor, skills, summary } };
+  return { row: { name, title, email, showEmail, linkedin: linkedin.replace(/\/$/, ""), industry, yearsCorp, yearsProj, country, cc, openFor, skills, summary } };
 }
 
 async function human(env, token, ip) {
@@ -72,7 +72,7 @@ async function notify(env, r) {
   if (!env.MAIL || !env.TALENT_NOTIFY_EMAIL) return note("skipped: " + (!env.MAIL ? "no MAIL binding" : "no TALENT_NOTIFY_EMAIL"));
   const from = "talent@uhirable.com", to = env.TALENT_NOTIFY_EMAIL, subject = "New Open to Work profile: " + r.name + ", " + r.title;
   const text = ["A new profile is waiting for your review.", "", "Name: " + r.name, "Title: " + r.title, "Industry: " + r.industry, "Country: " + r.country,
-    "Experience: " + r.yearsCorp + " years corporate" + (r.yearsProj ? ", " + r.yearsProj + " years projects" : ""), "Open for: " + r.openFor.join(", "), "Skills: " + r.skills.join(", "), "LinkedIn: " + r.linkedin, "Email: " + r.email,
+    "Experience: " + r.yearsCorp + " years corporate" + (r.yearsProj ? ", " + r.yearsProj + " years projects" : ""), "Open for: " + r.openFor.join(", "), "Skills: " + r.skills.join(", "), "LinkedIn: " + r.linkedin, "Email: " + r.email + (r.showEmail ? " (shown on the card)" : " (private)"),
     "", "Summary:", r.summary, "", "Approve or reject it here: https://uhirable.com/talent-admin"].join("\n");
   try { await env.MAIL.send({ from, to, subject, text }); await note("sent"); }
   catch (e) {
@@ -105,6 +105,14 @@ export async function talentApi(request, env, url, ctx) {
     return json({ talent: results.map(card) }, 200, { "cache-control": "public, max-age=60" });
   }
 
+  // The email of one approved card, only when its owner chose to show it. It is not in the page or the card list,
+  // so it is only sent when a visitor presses the card's Email button (harder for robots that collect addresses).
+  if (path === "/api/talent/email" && request.method === "GET") {
+    const r = await env.DB.prepare("SELECT email FROM talent WHERE id = ? AND status = 'approved' AND show_email = 1").bind(String(url.searchParams.get("id") || "")).first();
+    if (!r || !r.email) return json({ error: "Not found." }, 404);
+    return json({ email: r.email }, 200, { "x-robots-tag": "noindex" });
+  }
+
   if (request.method !== "POST") return json({ error: "Not found." }, 404);
   // Only the site's own pages may post here.
   const origin = request.headers.get("origin");
@@ -123,8 +131,8 @@ export async function talentApi(request, env, url, ctx) {
     const dup = await env.DB.prepare("SELECT id FROM talent WHERE lower(linkedin) = lower(?) AND status != 'rejected'").bind(f.row.linkedin).first();
     if (dup) return json({ error: "A profile with this LinkedIn link has already been sent." }, 409);
     const r = f.row, now = new Date().toISOString();
-    await env.DB.prepare("INSERT INTO talent (id, created_at, status, name, title, linkedin, industry, years_corp, years_proj, country, cc, open_for, skills, summary, consent_at, email) VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
-      .bind(crypto.randomUUID(), now, r.name, r.title, r.linkedin, r.industry, r.yearsCorp, r.yearsProj, r.country, r.cc, JSON.stringify(r.openFor), JSON.stringify(r.skills), r.summary, now, r.email).run();
+    await env.DB.prepare("INSERT INTO talent (id, created_at, status, name, title, linkedin, industry, years_corp, years_proj, country, cc, open_for, skills, summary, consent_at, email, show_email) VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
+      .bind(crypto.randomUUID(), now, r.name, r.title, r.linkedin, r.industry, r.yearsCorp, r.yearsProj, r.country, r.cc, JSON.stringify(r.openFor), JSON.stringify(r.skills), r.summary, now, r.email, r.showEmail ? 1 : 0).run();
     if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, r)); else await notify(env, r);
     return json({ ok: true });
   }
@@ -141,7 +149,7 @@ export async function talentApi(request, env, url, ctx) {
     else if (b.action === "delete") await env.DB.prepare("DELETE FROM talent WHERE id = ?").bind(id).run();
     else if (b.action !== "list") return json({ error: "Unknown action." }, 400);
     const { results } = await env.DB.prepare("SELECT * FROM talent ORDER BY created_at DESC LIMIT 1000").all();
-    return json({ talent: results.map((r) => ({ ...card(r), fullName: r.name, email: r.email || "", status: r.status, created: r.created_at.slice(0, 10) })) });
+    return json({ talent: results.map((r) => ({ ...card(r), fullName: r.name, email: r.email || "", showEmail: !!r.show_email, status: r.status, created: r.created_at.slice(0, 10) })) });
   }
 
   return json({ error: "Not found." }, 404);

@@ -46,7 +46,7 @@
   const cardHtml = (t) => `<article class="ow-card${t.example ? " ow-example" : ""}"${t.example ? "" : ` id="p-${esc(t.id)}"`} data-id="${esc(t.id)}">${t.example ? '<span class="ow-tag">Example</span>' : ""}${head(t)}
     <div class="ow-chips"><span class="ow-chip ow-country">${flag(t.cc)}${esc(t.country)}</span><span class="ow-chip">${esc(t.industry)}</span>${t.openFor.map((o) => `<span class="ow-chip">${esc(o)}</span>`).join("")}</div>
     <div class="ow-chips">${t.skills.slice(0, 5).map(skillChip).join("")}${t.skills.length > 5 ? `<button type="button" class="ow-chip ow-skill ow-more" data-open="${esc(t.id)}">+${t.skills.length - 5}</button>` : ""}</div>
-    <div class="ow-btns">${t.example ? `<span class="ow-btn ow-li ow-off">${LI}LinkedIn</span>` : `<a class="ow-btn ow-li" href="${esc(t.linkedin)}" target="_blank" rel="noopener nofollow ugc" data-li>${LI}LinkedIn</a>`}<button type="button" class="ow-btn ow-sum" data-open="${esc(t.id)}">View summary</button></div>
+    <div class="ow-btns">${t.example ? `<span class="ow-btn ow-li ow-off">${LI}LinkedIn</span>` : `<a class="ow-btn ow-li" href="${esc(t.linkedin)}" target="_blank" rel="noopener nofollow ugc" data-li>${LI}LinkedIn</a>`}${t.hasEmail ? `<button type="button" class="ow-btn ow-mail" data-mail="${esc(t.id)}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</button>` : ""}<button type="button" class="ow-btn ow-sum" data-open="${esc(t.id)}">View summary</button></div><div class="ow-mailline" hidden></div>
     <p class="ow-joined">${t.example ? "This is how your card will look" : "Joined " + esc(date(t.joined))}</p></article>`;
   const draw = () => {
     const q = (search.value || "").toLowerCase().replace(/\s+/g, " ").trim();
@@ -59,10 +59,23 @@
     status.textContent = shown.length || early ? "" : "No profiles match this search. Try another skill, job title or country.";
   };
   search.addEventListener("input", draw);
+  document.addEventListener("change", (e) => { if (e.target.id === "ow-pubmail") $("#ow-pubwarn").hidden = !e.target.checked; }); // the "your email will be public" warning
   // A link like /open-to-work#p-<id> (sent in the "your card is live" email) opens on that person's card and marks it.
   const goToCard = () => { const id = decodeURIComponent(location.hash.slice(1)); if (!/^p-[\w-]+$/.test(id)) return; const c = document.getElementById(id); if (!c) return; c.classList.add("ow-hit"); c.scrollIntoView({ block: "center" }); };
   fetch("/api/talent").then((r) => (r.ok ? r.json() : Promise.reject())).then((d) => { all = d.talent || []; draw(); goToCard(); })
     .catch(() => { $("#ow-first").hidden = true; $("#ow-joinbtn").hidden = false; $("#ow-bar").classList.remove("one"); status.hidden = false; status.textContent = "Couldn't load the profiles right now. Please try again in a moment."; });
+
+  // ---- Email button (16 Dec 2026): only on cards whose owner chose to show the email. The address is fetched when the
+  // button is pressed, then the visitor's email app opens and the address shows under the buttons with a Copy button.
+  const showMail = async (btn) => {
+    const line = btn.closest(".ow-card").querySelector(".ow-mailline");
+    try {
+      const r = await fetch("/api/talent/email?id=" + encodeURIComponent(btn.dataset.mail)); const d = await r.json();
+      if (!r.ok || !d.email) throw 0;
+      line.innerHTML = `<a href="mailto:${esc(d.email)}">${esc(d.email)}</a><button type="button" class="ow-copy" data-copymail="${esc(d.email)}">Copy</button>`;
+      line.hidden = false; count("open-to-work/email", "Open to Work: email opened"); location.href = "mailto:" + d.email;
+    } catch (x) { line.textContent = "Couldn't load the email. Try LinkedIn instead."; line.hidden = false; }
+  };
 
   // ---- Summary window ----
   const win = $("#ow-win"), body = $("#ow-win-body");
@@ -75,6 +88,9 @@
   document.addEventListener("click", (e) => {
     const o = e.target.closest && e.target.closest("[data-open]"); if (o) return openWin(o.dataset.open);
     if (e.target.closest && e.target.closest("[data-li]")) return count("open-to-work/linkedin", "Open to Work: LinkedIn opened");
+    const m = e.target.closest && e.target.closest("[data-mail]"); if (m) return showMail(m);
+    const cp = e.target.closest && e.target.closest("[data-copymail]");
+    if (cp) { const v = cp.dataset.copymail; (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(() => { cp.textContent = "Copied"; setTimeout(() => { cp.textContent = "Copy"; }, 1500); }).catch(() => prompt("Copy:", v)); return; }
     if (e.target === win || (e.target.closest && e.target.closest("#ow-win-x"))) closeWin();
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !win.hidden) closeWin(); });
@@ -117,7 +133,7 @@
   form.addEventListener("submit", async (e) => {
     e.preventDefault(); addSkill();
     const f = new FormData(form), cc = cSel.value;
-    const data = { name: f.get("name"), title: f.get("title"), linkedin: f.get("linkedin"), email: f.get("email"), industry: f.get("industry"), yearsCorp: f.get("yearsCorp"), yearsProj: f.get("yearsProj"),
+    const data = { name: f.get("name"), title: f.get("title"), linkedin: f.get("linkedin"), email: f.get("email"), showEmail: f.get("showEmail") === "on", industry: f.get("industry"), yearsCorp: f.get("yearsCorp"), yearsProj: f.get("yearsProj"),
       cc, country: cc ? cSel.options[cSel.selectedIndex].textContent : "", openFor: f.getAll("openFor"), skills, summary: f.get("summary"), consent: f.get("consent") === "on", website: f.get("website"),
       token: window.turnstile && widget !== null ? turnstile.getResponse(widget) : "" };
     if (!data.openFor.length) return say("Choose what you are open for.");
