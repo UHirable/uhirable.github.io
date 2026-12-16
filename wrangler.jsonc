@@ -20,6 +20,10 @@
   "d1_databases": [
     { "binding": "DB", "database_name": "uhirable-talent", "database_id": "82f84bc9-9bc4-429c-8942-e718d909242e" }
   ],
+  // The paid Excel files (worker/excel.js). They are uploaded on /excel-admin and are not part of this repository.
+  "kv_namespaces": [
+    { "binding": "XL", "id": "951d1e16301d43d78d5f8aecf0a4e81f" }
+  ],
   // Lets worker/talent.js email the owner when a new profile is waiting (through the domain's Email Routing).
   "send_email": [{ "name": "MAIL" }],
   // Workers AI writes Lilo's answers (worker/lilo.js). It runs on the free daily allowance.

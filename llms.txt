@@ -50,6 +50,8 @@ U Hirable is a directory for these sessions: clients contact and pay the consult
 - [Walk-in interviews around the world](https://uhirable.com/walk-in-interviews): confirmed hiring events and job fairs for the current month by country, each linked to the organiser, updated monthly
 - [UK visa sponsorship companies](https://uhirable.com/uk-visa-sponsors): searchable copy of the Home Office register of employers licensed to sponsor UK work visas, by company name or town, refreshed monthly from GOV.UK
 - [Canada LMIA employers list](https://uhirable.com/canada-lmia-employers): searchable list of employers in Canada issued a positive LMIA in the last four quarters, by job, city or province, from the official Open Canada dataset
+- [UK visa sponsors list in Excel](https://uhirable.com/uk-visa-sponsors-excel): the full register of 127,355 licensed UK sponsors as one Excel file to download; paid, $5, one payment by PayPal
+- [Canada LMIA employers list in Excel](https://uhirable.com/canada-lmia-employers-excel): all 26,428 employers with a positive LMIA in the last four published quarters as one Excel file; paid, $4, one payment by PayPal
 - [US H-1B visa sponsors list](https://uhirable.com/us-h1b-sponsors): searchable list of US employers with certified H-1B Labor Condition Applications in the last 12 months, with job categories and median salaries, plus pages by state, city and job, from US Department of Labor data
 
 ## Official visa sponsor lists and salary data

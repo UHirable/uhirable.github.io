@@ -61,8 +61,24 @@
     var next = results.slice(shown, shown + PAGE);
     list.insertAdjacentHTML("beforeend", next.map(card).join(""));
     shown += next.length;
-    more.hidden = shown >= results.length;
+    if (!PAID) { more.hidden = shown >= results.length; return; }
+    // UK and Canada: the first 30 are free, the whole list is the paid Excel file (worker/excel.js).
+    more.hidden = true;
+    var left = results.length - shown;
+    paid.querySelector("p").textContent = left > 0
+      ? "Showing the first " + shown + " of " + num(results.length) + " matches. The whole list is in one Excel file you can filter and keep."
+      : "Want the whole list? Every " + PAID.what + " is in one Excel file you can filter and keep.";
+    paid.hidden = false;
   };
+  var PAID = { uk: { href: "/uk-visa-sponsors-excel", price: "$5", what: "licensed UK sponsor" }, ca: { href: "/canada-lmia-employers-excel", price: "$4", what: "Canada LMIA employer" } }[SET] || null;
+  var paid = null;
+  if (PAID) {
+    paid = document.createElement("div"); paid.className = "sp-paid"; paid.hidden = true;
+    paid.style.cssText = "margin:18px 0 0;padding:18px 20px;border-radius:16px;background:#050b3f;color:#fff;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between";
+    paid.innerHTML = '<p style="margin:0;flex:1 1 260px;line-height:1.5;color:#fff"></p><a href="' + PAID.href + '" style="display:inline-block;background:#ffc93c;color:#050b3f;font-weight:800;text-decoration:none;padding:13px 20px;border-radius:12px;white-space:nowrap">Get the full list in Excel · ' + PAID.price + "</a>";
+    more.parentNode.insertBefore(paid, more.nextSibling);
+    paid.querySelector("a").addEventListener("click", function () { count("excel-cta/" + SET, "Excel list: opened from the search"); });
+  }
   var say = function (t) { status.textContent = t; };
 
   var HINT = SET === "nz" ? "30 well-known accredited employers. Type an employer's name, or a sector such as construction or aged care, to search all of them." : SET === "us" ? "The 30 employers with the most certified H-1B applications. Type a company name to search all of them." : SET === "uk" ? "30 London employers licensed for several visa routes, A to Z. Type a company name or a town to search all of them." : "The 30 employers with the most approved positions. Type a job, a city or an employer to search all of them.";

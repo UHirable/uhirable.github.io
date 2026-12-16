@@ -29,6 +29,7 @@ import { expertsApi, expertsCron } from "./experts.js";
 import { indexJobPagesApi } from "./indexing.js";
 import { backupApi } from "./backup.js";
 import { subscribeApi } from "./subscribe.js";
+import { excelApi } from "./excel.js";
 
 // Same address as the request, with another path and no query string.
 function at(url, path) {
@@ -166,6 +167,11 @@ export default {
           .bind(name, part, body, new Date().toISOString()).run();
         return new Response(JSON.stringify({ ok: true, name, part, bytes: body.length }), { headers: { "content-type": "application/json", ...cors } });
       } catch (e) { return new Response("err", { status: 500, headers: cors }); }
+    }
+    // Paid Excel lists (worker/excel.js): PayPal payment, then the download.
+    if (path === "/api/excel" || path.startsWith("/api/excel/")) {
+      try { return await excelApi(request, env, url, ctx); }
+      catch (e) { return new Response(JSON.stringify({ error: "Something went wrong. Please try again." }), { status: 500, headers: { "content-type": "application/json" } }); }
     }
     if (path === "/api/lilo") {
       try { return await liloApi(request, env, url, ctx); }

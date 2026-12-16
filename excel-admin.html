@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Excel lists: files and sales | U Hirable</title>
+  <link rel="icon" href="favicon.png" sizes="192x192" type="image/png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <style>
+    body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif;background:#f4f6ff;color:#0d1240}
+    .wrap{max-width:860px;margin:0 auto;padding:22px 16px 60px}
+    h1{font-size:1.4rem;margin:0 0 4px}h2{font-size:1.1rem;margin:0 0 8px}
+    .sub{margin:0 0 14px;color:#5b6290;font-size:.92rem;line-height:1.5}
+    .sub a,.box a{color:#0112ff;font-weight:700}
+    .box{background:#fff;border:1px solid #dde1ff;border-radius:18px;padding:18px;margin:0 0 14px}
+    input[type=password]{box-sizing:border-box;width:100%;margin:8px 0 12px;padding:10px 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit}
+    button{font:inherit;font-weight:700;border:0;border-radius:12px;min-height:42px;padding:8px 16px;cursor:pointer;background:#0112ff;color:#fff}
+    button.q{background:#eef1ff;color:#0112ff}
+    button[disabled]{opacity:.6;cursor:wait}
+    .acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+    .tw{overflow-x:auto}
+    table{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:8px}
+    th,td{text-align:left;padding:8px;border-bottom:1px solid #eef0ff;vertical-align:top}
+    th{font-size:.76rem;text-transform:uppercase;letter-spacing:.03em;color:#5b6290}
+    .ok{color:#0b5c36;font-weight:800}.bad{color:#a32d2d;font-weight:800}.m{color:#5b6290;font-size:.88rem;line-height:1.5;margin:4px 0}
+    #err{color:#a32d2d;font-weight:700}
+    .st{font-size:.74rem;font-weight:800;padding:3px 9px;border-radius:999px;background:#eef1ff;color:#1b3a8f}.st.paid{background:#e6f7ee;color:#0b5c36}.st.pending{background:#fff3cf;color:#6b4a00}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Excel lists: files and sales</h1>
+  <p class="sub">The paid lists: <a href="/uk-visa-sponsors-excel">UK visa sponsors ($5)</a> and <a href="/canada-lmia-employers-excel">Canada LMIA employers ($4)</a>. Buyers pay on PayPal and the money goes to your PayPal account.</p>
+  <div class="box" id="login">
+    <label for="pw"><b>Review password</b></label>
+    <input type="password" id="pw" autocomplete="current-password">
+    <button id="go">Open</button>
+    <p id="err" hidden></p>
+  </div>
+  <div id="app" hidden>
+    <div class="box"><h2>Is everything ready?</h2><div id="state"></div></div>
+    <div class="box"><h2>The two files</h2><p class="m">Choose the Excel file and press Upload. A new upload replaces the old file. The files are kept in a private store, not on the public site.</p><div id="files"></div></div>
+    <div class="box"><h2>Try the download step without paying</h2><p class="m">Makes a free test order and opens the same "thank you" page a buyer sees. Test orders are marked TEST in the table and are not sales.</p>
+      <div class="acts"><button class="q" data-test="uk">Test the UK file</button><button class="q" data-test="ca">Test the Canada file</button></div></div>
+    <div class="box"><h2>Sales and orders</h2><p class="m" id="sum"></p><div class="tw" id="orders"></div></div>
+  </div>
+</div>
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t == null ? "" : t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  let pw = "", d = null;
+  const when = (iso) => iso ? new Intl.DateTimeFormat("en-GB", { timeZone: "Africa/Cairo", day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }).format(new Date(iso)) : "";
+  const mb = (n) => (n / 1048576).toFixed(1) + " MB";
+  const call = async (action, extra) => {
+    const r = await fetch("/api/excel/admin", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ password: pw, action, ...(extra || {}) }) });
+    const x = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(x.error || "Something went wrong.");
+    d = x; draw(); return x;
+  };
+  const draw = () => {
+    const allUp = Object.values(d.files).every((f) => f.uploaded);
+    $("#state").innerHTML = [
+      [d.paypal.ok, d.paypal.ok ? "PayPal is connected." : d.paypal.keys ? "PayPal did not accept the keys saved in Cloudflare." : "The PayPal keys are missing in Cloudflare."],
+      [d.store, d.store ? "The private file store is connected." : "The private file store is not connected to the site."],
+      [allUp, allUp ? "Both files are uploaded." : "A file is still missing. Buyers see \"payment opens very soon\" for a list whose file is missing."],
+    ].map(([ok, t]) => `<p class="${ok ? "ok" : "bad"}">${ok ? "✓" : "✗"} ${esc(t)}</p>`).join("") + (d.lastError ? `<p class="m">Last PayPal error: ${esc(d.lastError)}</p>` : "");
+    $("#files").innerHTML = Object.entries(d.files).map(([p, f]) => `<div style="padding:12px 0;border-top:1px solid #eef0ff"><p style="margin:0;font-weight:800">${esc(f.name)} · $${esc(f.price)}</p>
+      <p class="m">${f.uploaded ? `<span class="ok">Uploaded</span> ${esc(mb(f.uploaded.size))} on ${esc(when(f.uploaded.at))} (Cairo time)` : '<span class="bad">Not uploaded yet</span>'} · expected file: ${esc(f.file)}</p>
+      <div class="acts"><input type="file" accept=".xlsx" id="f-${p}"><button data-up="${p}">Upload</button><span class="m" id="m-${p}"></span></div></div>`).join("");
+    const real = d.orders.filter((o) => !o.test), paid = real.filter((o) => o.status === "paid");
+    $("#sum").textContent = paid.length + " paid " + (paid.length === 1 ? "sale" : "sales") + ", $" + paid.reduce((s, o) => s + Number(o.amount), 0).toFixed(2) + " before PayPal's fee. " + real.filter((o) => o.status === "created").length + " opened PayPal and did not pay. Download links work for " + d.days + " days and " + d.max + " downloads.";
+    $("#orders").innerHTML = d.orders.length ? `<table><tr><th>When</th><th>List</th><th>Status</th><th>Buyer</th><th>Downloads</th><th>PayPal order</th></tr>` + d.orders.map((o) => `<tr><td>${esc(when(o.paid_at || o.created_at))}</td><td>${o.product === "uk" ? "UK" : "Canada"} $${esc(o.amount)}</td>
+      <td><span class="st ${esc(o.status)}">${o.test ? "TEST" : o.status === "created" ? "not paid" : esc(o.status)}</span></td><td>${esc(o.payer_name || "")}${o.payer_email ? "<br>" + esc(o.payer_email) : ""}${o.payer_country ? " · " + esc(o.payer_country) : ""}</td><td>${o.downloads || 0}</td><td>${esc(o.id)}</td></tr>`).join("") + "</table>" : '<p class="m">No orders yet.</p>';
+  };
+  const open = async () => { pw = $("#pw").value; $("#err").hidden = true;
+    try { await call("list"); $("#login").hidden = true; $("#app").hidden = false; $("#pw").value = ""; }
+    catch (e) { $("#err").hidden = false; $("#err").textContent = e.message; } };
+  $("#go").addEventListener("click", open);
+  $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  document.addEventListener("click", async (e) => {
+    const up = e.target.closest("[data-up]");
+    if (up) { const p = up.dataset.up, f = $("#f-" + p).files[0], m = $("#m-" + p);
+      if (!f) { m.textContent = "Choose the file first."; return; }
+      up.disabled = true; m.textContent = "Uploading " + mb(f.size) + "…";
+      try { const r = await fetch("/api/excel/upload?p=" + p + "&name=" + encodeURIComponent(f.name), { method: "PUT", headers: { "x-admin-password": pw, "content-type": "application/octet-stream" }, body: f });
+        const x = await r.json().catch(() => ({})); if (!r.ok) throw new Error(x.error || "The upload failed."); await call("list"); $("#m-" + p).textContent = "Uploaded."; }
+      catch (x) { m.textContent = x.message; up.disabled = false; }
+      return; }
+    const t = e.target.closest("[data-test]");
+    if (t) { t.disabled = true; try { const x = await call("test", { p: t.dataset.test }); if (x.test) window.open(x.test.thanks, "_blank", "noopener"); } catch (x) { t.textContent = x.message; } t.disabled = false; }
+  });
+})();
+</script>
+<script src="/track.js?v=5" defer></script>
+</body>
+</html>

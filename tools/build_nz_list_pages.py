@@ -215,7 +215,7 @@ def build(sitemap):
     out = render((HEAD_TOP, TOP, BOTTOM), HUB, f"New Zealand Accredited Employers List ({YEAR}): Search {num(len(rows))} AEWV Employers", f"Search the official Immigration New Zealand list of {num(len(rows))} employers accredited to hire from overseas on the Accredited Employer Work Visa, by name or sector, with each accreditation's expiry date. Free.",
                  "Official Immigration New Zealand list", "New Zealand accredited employers", "Search the official list of employers approved to hire workers from overseas on the Accredited Employer Work Visa.", body, faq,
                  [("Home", ""), ("New Zealand accredited employers", HUB)], AS_AT, "2026-11-20")
-    out = out.replace("</main>", '</main>\n  <script src="sponsors.js?v=7"></script>', 1) if "sponsors.js" not in out else out
+    out = out.replace("</main>", '</main>\n  <script src="sponsors.js?v=8"></script>', 1) if "sponsors.js" not in out else out
     open(HUB, "w", encoding="utf-8", newline="\n").write(out)
     sitemap[HUB] = PUBLISHED
     print("sectors", len(sector_links), "subsectors", len(sub_links), "az", len(letters), "files", len(glob.glob(PRE + "*.html")))
