@@ -128,9 +128,8 @@ for c in CONS:
            ("How do I book and pay?", f"Each profile has the {S}'s own booking link and price. You book their calendar and pay them directly. U Hirable takes no commission and holds no money."),
            (f"I am a licensed {S}. How do I get listed?", "Apply on the page for immigration consultants. Your license is checked on the official register, your first month is free, and clients book and pay you directly.")]
     rel = "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in (loc["links"] if loc else []))
-    body = f'''        <div class="gd">
-          <p class="gd-note"><b>Last checked: December 2026.</b> This page is general information, not legal or immigration advice. Confirm who may advise you on the official site: <a href="{c["reg"][1]}" target="_blank" rel="noopener">{e(c["reg"][0])}</a></p>
-          <p class="gd-answer">{e(c["who"])} <b>Never pay for a visa or a job offer.</b> You pay for advice and for preparing your application. Only the government decides and issues the visa.</p>
+    who_b = re.sub(r"^(In [^,]+,)", r"<b>\1</b>", e(c["who"]))  # the country rule, first words in bold, in the red box (17 Dec 2026)
+    body = f'''        <div class="gd" style="padding-top:64px">
           <h2>{N.capitalize()} for {e(c["name"])} you can book</h2>
           <div id="xpc" data-kind="consultant" data-cc="{c["cc"]}" data-xcc="{c["xcc"]}" data-name="{e(c["name"])}">
             <div class="xp-list" id="xpc-list"></div>
@@ -143,7 +142,7 @@ for c in CONS:
             <li>Which documents to prepare, and in what order</li>
             <li>What the process and the government fees look like</li>
           </ul>
-          <p class="gd-warn"><b>Only governments issue visas.</b> U Hirable is a directory: sessions and payments are between you and the {S}, and listed {N} agree never to charge anyone for a job or a visa.</p>
+          <p class="gd-warn"><b>Only governments issue visas.</b> U Hirable is a directory: sessions and payments are between you and the {S}, and listed {N} agree never to charge anyone for a job or a visa.<br><br>{who_b} <b>Never pay for a visa or a job offer.</b> You pay for advice and for preparing your application. Only the government decides and issues the visa.</p>
         </div>
         <section id="cv-jobs" aria-label="Live jobs" data-cc="{c["cc"]}" data-q="" data-title="Live jobs in {e(c["name"])}" data-sub="Current openings from our job-search partners. Type your job title to narrow the list." data-page="{slug}"></section>
         <div class="gd">
