@@ -51,6 +51,9 @@ def shell(hub):
     return head_top, top, bottom
 
 
+CTR_TEST = {"Manchester", "Birmingham", "Leeds", "Northampton"}
+
+
 def render(sh, fname, title, desc, eyebrow, h1, sub, body, faq, crumbs, modified, published="2026-11-12"):
     head_top, top, bottom = sh
     url = SITE + fname
@@ -502,8 +505,12 @@ def build_uk(sitemap):
             (f"Does a company on this list have jobs in {short} right now?", "Not necessarily. The register shows who is allowed to sponsor workers. It does not show vacancies, and a licensed employer can advertise jobs that do not come with sponsorship."),
             ("Why can I not find a company I know?", "The register uses legal names, not brand names, and the town is the one the organisation registered with, often its head office. Search the full register by name to check."),
         ]
-        out = render(sh, fname, f"{num(n)} Visa Sponsorship Companies in {short} ({YEAR}): Official List",
-                     f"Want a sponsored job in {short}? See all {num(n)} employers licensed to sponsor UK work visas ({num(n_sw)} for Skilled Worker), plus live {short} jobs. Home Office list, {date}.",
+        title = f"{num(n)} Visa Sponsorship Companies in {short} ({YEAR}): Official List"
+        desc = f"Want a sponsored job in {short}? See all {num(n)} employers licensed to sponsor UK work visas ({num(n_sw)} for Skilled Worker), plus live {short} jobs. Home Office list, {date}."
+        if short in CTR_TEST:  # 17 Dec 2026 title test: page-one cities with no clicks
+            title = f"Visa Sponsorship Jobs {short}: {num(n)} Licensed Employers"
+            desc = f"Official Home Office list of {num(n)} {short} employers that can sponsor a UK work visa, updated monthly. See the companies and live {short} jobs. Free."
+        out = render(sh, fname, title, desc,
                      "Official Home Office register", f"Visa sponsorship companies in {short}", f"Employers in {short} licensed to sponsor a UK work visa.", body, faq,
                      [("Home", ""), ("UK visa sponsorship companies", "uk-visa-sponsors.html"), (short, fname)], meta["updated"])
         open(fname, "w", encoding="utf-8", newline="\n").write(out)
