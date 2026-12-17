@@ -1946,3 +1946,6 @@ main .btn{max-width:100%;white-space:normal;text-align:center}
 
 /* Home: room above the Lilo box, so its robot and man do not cover the hackajob jobs above it */
 @media (min-width:861px){.ask-home{padding-top:175px}}
+
+/* Header logo: the homepage 3D logo on every page (17 Dec 2026), a little lower so its circle clears the top edge */
+@media(min-width:561px){.topbar .container{min-height:86px}.logo img.logo3d{height:102px;width:auto;margin:-4px 0 -12px}}@media(max-width:560px){.logo img.logo3d{height:72px!important;width:auto!important;margin:-3px 0 -9px}}
