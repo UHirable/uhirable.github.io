@@ -110,15 +110,16 @@
   };
   const table = (head, rows, empty) => rows.length ? `<table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>` : `<p class="empty">${empty}</p>`;
   const split = (key) => { const i = key.lastIndexOf(" | "); return i < 0 ? [key, ""] : [key.slice(0, i), key.slice(i + 3)]; };
-  const LISTS = { uk: { name: "UK visa sponsors ($5)", tag: "UK", page: "/uk-visa-sponsors-excel", search: "/uk-visa-sponsors" }, ca: { name: "Canada LMIA employers ($4)", tag: "Canada", page: "/canada-lmia-employers-excel", search: "/canada-lmia-employers" } };
+  const LISTS = { uk: { name: "UK visa sponsors ($5)", tag: "UK", page: "/uk-visa-sponsors-excel", search: "/uk-visa-sponsors" }, ca: { name: "Canada LMIA employers ($4)", tag: "Canada", page: "/canada-lmia-employers-excel", search: "/canada-lmia-employers" }, us: { name: "US H-1B sponsors ($5)", tag: "US", page: "/us-h1b-sponsors-excel", search: "/us-h1b-sponsors" }, au: { name: "Australia labour agreements ($3)", tag: "Australia", page: "/australia-labour-agreements-excel", search: "/australia-labour-agreement-sponsors" } };
+  const KEYS = Object.keys(LISTS);
   const STEPS = [["search", "Opened the search page"], ["more", "Pressed Show more"], ["bar", "Pressed another Excel bar"], ["page", "Opened the Excel page"], ["pay", "Pressed Pay and download"], ["paypal", "Opened PayPal"], ["left", "Left without paying"], ["paid", "Paid"], ["money", "Money"]];
   const zero = () => ({ search: 0, more: 0, bar: 0, page: 0, pay: 0, paypal: 0, left: 0, paid: 0, money: 0 });
   // Which list a click label belongs to, and which step it is.
-  const which = (label) => { const p = /\(Canada\)$/.test(label) ? "ca" : /\(UK\)$/.test(label) ? "uk" : ""; const step = /^XL Show more/.test(label) ? "more" : /^XL Pay and download/.test(label) ? "pay" : /^XL (Search page bar|List page bar|Other link)/.test(label) ? "bar" : ""; return [p, step]; };
+  const which = (label) => { const p = /\(Canada\)$/.test(label) ? "ca" : /\(US\)$/.test(label) ? "us" : /\(Australia\)$/.test(label) ? "au" : /\(UK\)$/.test(label) ? "uk" : ""; const step = /^XL Show more/.test(label) ? "more" : /^XL Pay and download/.test(label) ? "pay" : /^XL (Search page bar|List page bar|Other link)/.test(label) ? "bar" : ""; return [p, step]; };
   const draw = (d) => {
-    const tot = { uk: zero(), ca: zero() }, per = {};
-    const day = (x) => (per[x] = per[x] || { uk: zero(), ca: zero() });
-    for (const r of d.pages) for (const p of ["uk", "ca"]) {
+    const tot = Object.fromEntries(KEYS.map((p) => [p, zero()])), per = {};
+    const day = (x) => (per[x] = per[x] || Object.fromEntries(KEYS.map((p) => [p, zero()])));
+    for (const r of d.pages) for (const p of KEYS) {
       if (r.key === LISTS[p].page) { tot[p].page += r.n; day(r.day)[p].page += r.n; }
       if (r.key === LISTS[p].search) { tot[p].search += r.n; day(r.day)[p].search += r.n; }
     }
@@ -126,18 +127,18 @@
     for (const r of d.clicks) {
       if (r.dim === "click") { const [p, step] = which(r.key); if (p && step) { tot[p][step] += r.n; day(r.day)[p][step] += r.n; } }
       else { const [label, where] = split(r.key); const [p, step] = which(label); if (!p || step === "pay" || !step) continue;
-        const o = r.dim === "clickpage" ? fromPages : countries, k = LISTS[p].tag + " | " + (step === "more" ? "Show more" : label.replace(/^XL /, "").replace(/ \((UK|Canada)\)$/, "")) + " | " + where; o[k] = (o[k] || 0) + r.n; }
+        const o = r.dim === "clickpage" ? fromPages : countries, k = LISTS[p].tag + " | " + (step === "more" ? "Show more" : label.replace(/^XL /, "").replace(/ \((UK|Canada|US|Australia)\)$/, "")) + " | " + where; o[k] = (o[k] || 0) + r.n; }
     }
     for (const o of d.orders) { const p = o.product; if (!tot[p]) continue; const a = [tot[p], day(o.day)[p]];
       a.forEach((x) => { x.paypal += 1; if (o.status === "paid") { x.paid += 1; x.money += Number(o.amount) || 0; } else x.left += 1; }); }
-    const all = zero(); for (const p of ["uk", "ca"]) for (const k in all) all[k] += tot[p][k];
+    const all = zero(); for (const p of KEYS) for (const k in all) all[k] += tot[p][k];
     const money = (n) => "$" + n.toFixed(2);
     $("#kpis").innerHTML = [["page", "opened an Excel page"], ["more", "pressed Show more"], ["pay", "pressed Pay and download"], ["paypal", "opened PayPal"], ["left", "left without paying"], ["paid", "paid", 1]].map(([k, l, hl]) => `<div class="kpi${hl ? " hl" : ""}"><b>${all[k]}</b><span>${l}${k === "paid" ? " · " + money(all.money) : ""}</span></div>`).join("");
     const cells = (x) => STEPS.map(([k]) => `<td class="n${k === "paid" && x.paid ? " a" : ""}">${k === "money" ? money(x.money) : x[k]}</td>`).join("");
     const head = "<th>List</th>" + STEPS.map(([, l]) => `<th class="n">${l}</th>`).join("");
-    $("#funnel").innerHTML = table(head, ["uk", "ca"].map((p) => `<tr><td class="pt">${esc(LISTS[p].name)}</td>${cells(tot[p])}</tr>`).concat(`<tr><td class="pt">Both lists</td>${cells(all)}</tr>`), "");
+    $("#funnel").innerHTML = table(head, KEYS.map((p) => `<tr><td class="pt">${esc(LISTS[p].name)}</td>${cells(tot[p])}</tr>`).concat(`<tr><td class="pt">All lists</td>${cells(all)}</tr>`), "");
     const days = Object.keys(per).sort().reverse();
-    $("#days").innerHTML = table("<th>Day</th>" + head, days.flatMap((x) => ["uk", "ca"].filter((p) => Object.values(per[x][p]).some((v) => v)).map((p) => `<tr><td class="pt">${esc(longDay(x))}</td><td><span class="tag${p === "ca" ? " js" : " co"}">${LISTS[p].tag}</span></td>${cells(per[x][p])}</tr>`)), "Nothing counted in this period yet.");
+    $("#days").innerHTML = table("<th>Day</th>" + head, days.flatMap((x) => KEYS.filter((p) => Object.values(per[x][p]).some((v) => v)).map((p) => `<tr><td class="pt">${esc(longDay(x))}</td><td><span class="tag${p === "ca" ? " js" : " co"}">${LISTS[p].tag}</span></td>${cells(per[x][p])}</tr>`)), "Nothing counted in this period yet.");
     const list = (o, col) => table(`<th>List</th><th>Button</th><th>${col}</th><th class="n">Presses</th>`, Object.entries(o).sort((a, b) => b[1] - a[1]).slice(0, 60).map(([k, n]) => { const [a, b, c] = k.split(" | "); return `<tr><td>${esc(a)}</td><td>${esc(b)}</td><td class="pg">${esc(c)}</td><td class="n">${n}</td></tr>`; }), "No presses in this period yet.");
     $("#from-pages").innerHTML = list(fromPages, "Page"); $("#countries").innerHTML = list(countries, "Country");
     const cn = (c) => { c = String(c || "").toUpperCase(); if (!/^[A-Z]{2}$/.test(c) || c === "XX") return "Not known"; try { return new Intl.DisplayNames(["en"], { type: "region" }).of(c) || c; } catch (e) { return c; } };

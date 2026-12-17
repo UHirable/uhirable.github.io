@@ -74,7 +74,7 @@
     a.setAttribute("data-xl", left > 0 ? "more" : "bar"); // counted apart on /excel-stats
     paid.hidden = false;
   };
-  var PAID = { uk: { href: "/uk-visa-sponsors-excel", price: "$5", total: "127,355", what: "UK sponsors" }, ca: { href: "/canada-lmia-employers-excel", price: "$4", total: "26,428", what: "LMIA employers" } }[SET] || null;
+  var PAID = { uk: { href: "/uk-visa-sponsors-excel", price: "$5", total: "127,355", what: "UK sponsors" }, ca: { href: "/canada-lmia-employers-excel", price: "$4", total: "26,428", what: "LMIA employers" }, us: { href: "/us-h1b-sponsors-excel", price: "$5", total: "57,820", what: "H-1B sponsors" } }[SET] || null;
   var paid = null;
   if (PAID) {
     if (!document.getElementById("sp-paid-css")) {

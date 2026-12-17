@@ -1,9 +1,10 @@
-// Paid Excel lists: the full UK visa sponsors list and the full Canada LMIA employers list, sold as one file each.
+// Paid Excel lists: the full UK visa sponsors list, the Canada LMIA employers list, the US H-1B sponsors list and the
+// Australia labour agreements list (US and Australia added 17 Dec 2026), sold as one file each.
 // The buyer pays on PayPal (one payment), comes back to /excel-thanks, the Worker asks PayPal itself whether the money
 // was taken, and only then gives a download link. The files are never in the public repository: they live in the KV
 // namespace "uhirable-paid-files" (binding XL) and are uploaded on /excel-admin with the review password.
 //
-//   POST /api/excel/buy      -> form or JSON { p: "uk" | "ca" }: makes a PayPal order and sends the buyer to PayPal
+//   POST /api/excel/buy      -> form or JSON { p: "uk" | "ca" | "us" | "au" }: makes a PayPal order and sends the buyer to PayPal
 //   POST /api/excel/confirm  -> { order } (the id PayPal adds to the return address): captures the payment; when PayPal
 //                               says COMPLETED, returns the download link. Safe to call again: a paid order answers the same.
 //   GET  /api/excel/file?t=  -> the file, for a paid order: DAYS days after payment, MAX_DOWNLOADS times at most
@@ -19,6 +20,8 @@ const DAYS = 7, MAX_DOWNLOADS = 5, MAX_FILE = 24 * 1024 * 1024, MAX_OPEN_ORDERS_
 export const PRODUCTS = {
   uk: { price: "5.00", name: "UK visa sponsors list (Excel)", file: "U-Hirable-UK-Visa-Sponsors.xlsx", page: "/uk-visa-sponsors-excel" },
   ca: { price: "4.00", name: "Canada LMIA employers list (Excel)", file: "U-Hirable-Canada-LMIA-Employers.xlsx", page: "/canada-lmia-employers-excel" },
+  us: { price: "5.00", name: "US H-1B visa sponsors list (Excel)", file: "U-Hirable-US-H1B-Sponsors.xlsx", page: "/us-h1b-sponsors-excel" },
+  au: { price: "3.00", name: "Australia labour agreements list (Excel)", file: "U-Hirable-Australia-Labour-Agreements.xlsx", page: "/australia-labour-agreements-excel" },
 };
 
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });

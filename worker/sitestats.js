@@ -307,7 +307,7 @@ export async function siteStatsApi(request, env, url, ctx) {
     }
     await env.DB.prepare(STATS).run();
     const today = cairoDay(), from = isDay(b.from) ? b.from : today, to = isDay(b.to) ? b.to : today;
-    const PAGES = ["/uk-visa-sponsors-excel", "/canada-lmia-employers-excel", "/uk-visa-sponsors", "/canada-lmia-employers", "/excel-thanks"];
+    const PAGES = ["/uk-visa-sponsors-excel", "/canada-lmia-employers-excel", "/us-h1b-sponsors-excel", "/australia-labour-agreements-excel", "/uk-visa-sponsors", "/canada-lmia-employers", "/us-h1b-sponsors", "/australia-labour-agreement-sponsors", "/excel-thanks"];
     const [{ results: pages }, { results: clicks }] = await Promise.all([
       env.DB.prepare(`SELECT day, key, n FROM site_stats WHERE day >= ? AND day <= ? AND dim = 'page' AND key IN (${PAGES.map(() => "?").join(",")})`).bind(from, to, ...PAGES).all(),
       env.DB.prepare("SELECT day, dim, key, n FROM site_stats WHERE day >= ? AND day <= ? AND dim IN ('click', 'clickpage', 'clickcountry') AND key LIKE 'XL %'").bind(from, to).all(),

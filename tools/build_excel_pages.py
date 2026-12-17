@@ -132,7 +132,7 @@ PAGES = {
               "The register is free on GOV.UK as a raw spreadsheet. You pay for the cleaned, filtered file with city sheets and one-click links.",
               "Your download link works for 7 days after you pay."],
         end=("The full UK list: $5", "127,355 companies. One file. One payment."),
-        product="UK visa sponsors list (Excel)"),
+        product="UK visa sponsors list (Excel)", unit="company"),
     "ca": dict(
         path="canada-lmia-employers-excel", price="4", crumb="Canada LMIA employers in Excel", back=("/canada-lmia-employers", "Back to the Canada LMIA employers search"),
         title="Canada LMIA Employers List in Excel: 26,428 Employers | U Hirable",
@@ -159,6 +159,57 @@ PAGES = {
               "Your download link works for 7 days after you pay."],
         end=("The full Canada list: $4", "26,428 employers. One file. One payment."),
         product="Canada LMIA employers list (Excel)"),
+    "us": dict(
+        path="us-h1b-sponsors-excel", price="5", crumb="US H-1B visa sponsors in Excel", back=("/us-h1b-sponsors", "Back to the US H-1B sponsors search"),
+        title="H-1B Visa Sponsors List in Excel: 57,820 US Employers | U Hirable",
+        desc="Every US employer with H-1B filings certified from October 2025 to September 2026, in one Excel file: 57,820 employers with state, filings, job types and median pay. $5.",
+        h1="Every US H-1B sponsor, in one Excel file",
+        lead="All employers whose H-1B filings were certified by the US Department of Labor in the last 12 published months. Filter by state, city and job type, sort by pay, and keep it on your computer.",
+        nums=[("57,820", "employers with certified H-1B filings"), ("12", "biggest states, one sheet each"), ("9", "details for every employer"), ("Oct 2025 to Sep 2026", "the period the list covers")],
+        cols_sub="Nine columns, the same for all 57,820 employers.",
+        cols=[("Employer name", "As it is written on the Department of Labor filings.", ""),
+              ("City and state", "Where the head office is. Filter to see only your state.", ""),
+              ("H-1B filings certified", "How many H-1B applications were certified for that employer in the period.", ""),
+              ("Main job types", "The kinds of jobs the filings were for, such as software developers or accountants.", ""),
+              ("Median yearly pay offered", "The middle yearly wage on the employer's filings, shown when it has 3 or more.", ""),
+              ("Where the jobs are", "The states where most of its H-1B jobs are, which can differ from the head office.", ""),
+              ("Find its careers page", "One click opens a Google search for that employer, so you reach its website fast.", " g"),
+              ("Same state on U Hirable", "One click opens the H-1B sponsors of that state on U Hirable.", " g")],
+        shot=("excel-us-list.png", 1054, 190, "The Excel file: employer, city, state, H-1B filings, job types, median pay, work states and two links for each row",
+              'The "All US" sheet. California, New York, Texas, New Jersey and 8 more states also have a sheet of their own.'),
+        know=["This is a list of employers whose H-1B filings were certified. It is not a list of open jobs.",
+              "A past filing does not mean the employer is hiring now, or that a job comes with sponsorship. Always check the job advert.",
+              "The file is an Excel workbook (.xlsx), about 8 MB. It opens in Excel, Google Sheets and Numbers.",
+              "The data comes from the US Department of Labor H-1B (LCA) disclosure data, certified filings from 1 October 2025 to 30 September 2026.",
+              "The disclosure data is free on dol.gov as large raw files. You pay for the cleaned file with one row per employer, state sheets, median pay and one-click links.",
+              "Your download link works for 7 days after you pay."],
+        end=("The full US list: $5", "57,820 employers. One file. One payment."),
+        product="US H-1B visa sponsors list (Excel)"),
+    "au": dict(
+        path="australia-labour-agreements-excel", price="3", crumb="Australia labour agreements in Excel", back=("/australia-labour-agreement-sponsors", "Back to the Australia labour agreements"),
+        unit="agreement",
+        title="Australia Labour Agreements List in Excel: 6,382 Agreements | U Hirable",
+        desc="Every current labour agreement in Australia in one Excel file: 6,382 agreements held by 6,040 employers, with agreement type, start and end dates. $3.",
+        h1="Every Australia labour agreement, in one Excel file",
+        lead="All current labour agreements on the Department of Home Affairs list. Filter by industry or DAMA region, such as Aged Care, Dairy, Horticulture or Minister of Religion, and keep it on your computer.",
+        nums=[("6,382", "current labour agreements"), ("6,040", "employers that hold them"), ("26", "agreement types, one sheet each"), ("30 Sep 2026", "date of the official list")],
+        cols_sub="Six columns, the same for all 6,382 agreements.",
+        cols=[("Employer name", "Exactly as it is written on the Department of Home Affairs list.", ""),
+              ("Agreement type", "The industry or DAMA region, such as Aged Care, Dairy or Northern Territory DAMA. Filter to see only one.", ""),
+              ("Agreement start", "The date the agreement started.", ""),
+              ("Agreement end", "The date it ends, so you can sort and skip agreements that end soon.", ""),
+              ("Find its careers page", "One click opens a Google search for that employer, so you reach its website fast.", " g"),
+              ("Same agreement type on U Hirable", "One click opens that agreement type on U Hirable, with live jobs in Australia.", " g")],
+        shot=("excel-australia-list.png", 1069, 278, "The Excel file: employer, agreement type, start date, end date and two links for each row",
+              'The "All Australia" sheet. Aged Care, Dairy, Horticulture, Minister of Religion, every DAMA region and the other types also have a sheet of their own.'),
+        know=["This is a list of labour agreements. It is not a list of open jobs, and not every employer that can sponsor a visa in Australia.",
+              "An agreement does not mean the employer is hiring now. Always check the job advert.",
+              "The file is an Excel workbook (.xlsx), under 1 MB. It opens in Excel, Google Sheets and Numbers.",
+              "The data comes from the Department of Home Affairs list of current labour agreements, current as at 30 September 2026.",
+              "The list is free on immi.homeaffairs.gov.au as one long web page. You pay for the cleaned file with one sheet per agreement type, real dates you can sort and one-click links.",
+              "Your download link works for 7 days after you pay."],
+        end=("The full Australia list: $3", "6,382 agreements. One file. One payment."),
+        product="Australia labour agreements list (Excel)"),
 }
 
 def product_page(p, d):
@@ -190,7 +241,7 @@ def product_page(p, d):
 
   <section class="xl-nums" aria-label="The file in numbers">{nums}</section>
 
-  <h2>What you get for every {'company' if p == 'uk' else 'employer'}</h2>
+  <h2>What you get for every {d.get('unit', 'employer')}</h2>
   <p class="xl-sub">{esc(d['cols_sub'])}</p>
   <section class="xl-cols">{cols}</section>
 
@@ -216,7 +267,7 @@ def product_page(p, d):
 THANKS_JS = """<script>
 (function () {
   var q = new URLSearchParams(location.search), order = q.get("token") || "", p = q.get("p") || "";
-  var pages = { uk: "/uk-visa-sponsors-excel", ca: "/canada-lmia-employers-excel" }, back = pages[p] || "/";
+  var pages = { uk: "/uk-visa-sponsors-excel", ca: "/canada-lmia-employers-excel", us: "/us-h1b-sponsors-excel", au: "/australia-labour-agreements-excel" }, back = pages[p] || "/";
   var box = document.getElementById("xl-state");
   var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
   var count = function (path, title) { try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: path, title: title, event: true }); } catch (e) {} };

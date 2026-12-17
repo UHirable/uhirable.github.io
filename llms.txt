@@ -52,6 +52,8 @@ U Hirable is a directory for these sessions: clients contact and pay the consult
 - [Canada LMIA employers list](https://uhirable.com/canada-lmia-employers): searchable list of employers in Canada issued a positive LMIA in the last four quarters, by job, city or province, from the official Open Canada dataset
 - [UK visa sponsors list in Excel](https://uhirable.com/uk-visa-sponsors-excel): the full register of 127,355 licensed UK sponsors as one Excel file to download; paid, $5, one payment by PayPal
 - [Canada LMIA employers list in Excel](https://uhirable.com/canada-lmia-employers-excel): all 26,428 employers with a positive LMIA in the last four published quarters as one Excel file; paid, $4, one payment by PayPal
+- [US H-1B visa sponsors list in Excel](https://uhirable.com/us-h1b-sponsors-excel): all 57,820 US employers with certified H-1B filings from October 2025 to September 2026 as one Excel file, with state, filings, job types and median pay; paid, $5, one payment by PayPal
+- [Australia labour agreements list in Excel](https://uhirable.com/australia-labour-agreements-excel): all 6,382 current labour agreements in Australia (6,040 employers) as one Excel file, one sheet per industry and DAMA region; paid, $3, one payment by PayPal
 - [US H-1B visa sponsors list](https://uhirable.com/us-h1b-sponsors): searchable list of US employers with certified H-1B Labor Condition Applications in the last 12 months, with job categories and median salaries, plus pages by state, city and job, from US Department of Labor data
 
 ## Official visa sponsor lists and salary data

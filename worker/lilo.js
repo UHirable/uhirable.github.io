@@ -140,6 +140,8 @@ const PAGES = [
   ["UK visa sponsor companies", "/uk-visa-sponsors"],
   ["The full UK visa sponsors list as one Excel file to download: all 127,355 licensed companies with town, rating, visa routes and a careers-page link. Paid, $5, by PayPal", "/uk-visa-sponsors-excel"],
   ["The full Canada LMIA employers list as one Excel file to download: all 26,428 employers with city, province, positions and occupations. Paid, $4, by PayPal", "/canada-lmia-employers-excel"],
+  ["The full US H-1B visa sponsors list as one Excel file to download: all 57,820 employers with state, H-1B filings, job types and median pay. Paid, $5, by PayPal", "/us-h1b-sponsors-excel"],
+  ["The full Australia labour agreements list as one Excel file to download: all 6,382 agreements (Aged Care, Dairy, Horticulture, Minister of Religion, DAMA regions and more) with start and end dates. Paid, $3, by PayPal", "/australia-labour-agreements-excel"],
   ["H-1B tech salaries: real base pay for software engineers, developers and data scientists at US companies (Google, Amazon, Microsoft, Meta and 200 more), by job, wage level and state, from US Department of Labor filings", "/us-h1b-salaries"],
   ["US H-1B visa sponsors: search US employers that file for H-1B workers", "/us-h1b-sponsors"],
   ["VanHack: tech jobs abroad and Move to Canada (keep your remote job, relocate to Canada)", "/vanhack"],

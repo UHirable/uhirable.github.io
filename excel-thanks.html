@@ -103,13 +103,13 @@
 
 
 
-  <script src="script.js?v=111"></script>
+  <script src="script.js?v=112"></script>
   <script data-goatcounter="https://uhirable.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script src="/track.js?v=6" defer></script>
+<script src="/track.js?v=7" defer></script>
 <script>
 (function () {
   var q = new URLSearchParams(location.search), order = q.get("token") || "", p = q.get("p") || "";
-  var pages = { uk: "/uk-visa-sponsors-excel", ca: "/canada-lmia-employers-excel" }, back = pages[p] || "/";
+  var pages = { uk: "/uk-visa-sponsors-excel", ca: "/canada-lmia-employers-excel", us: "/us-h1b-sponsors-excel", au: "/australia-labour-agreements-excel" }, back = pages[p] || "/";
   var box = document.getElementById("xl-state");
   var esc = function (t) { return String(t == null ? "" : t).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
   var count = function (path, title) { try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: path, title: title, event: true }); } catch (e) {} };
