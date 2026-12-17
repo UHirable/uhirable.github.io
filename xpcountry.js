@@ -9,7 +9,7 @@
   const count = (path, title) => { try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path, title, event: true }); } catch (e) {} };
   const initials = (n) => String(n).split(/\s+/).filter(Boolean).slice(0, 2).map((w) => (w.match(/[\p{L}\p{N}]/u) || [""])[0].toUpperCase()).join("");
   const card = (x) => `<article class="xp-card" data-cc="${esc(String(x.cc || "").toLowerCase())}">
-    <div class="xp-head"><div class="xp-av" aria-hidden="true">${esc(initials(x.name))}</div><div><p class="xp-name">${esc(x.name)}</p><p class="xp-role">${esc(x.licenseBody || "Licensed consultant")}</p></div></div>
+    <div class="xp-head"><div class="xp-av" aria-hidden="true">${esc(initials(x.name))}</div><div><p class="xp-name">${esc(x.name)}</p>${x.company ? `<p class="xp-firm">${esc(x.company)}</p>` : ""}<p class="xp-role">${esc(x.licenseBody || "Licensed consultant")}</p></div></div>
     <span class="xp-ver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Licence Checked</span>
     ${x.licenseNo ? `<p class="xp-lic">Licence no. ${esc(x.licenseNo)}${x.register ? ` · <a href="${esc(x.register[1])}" target="_blank" rel="noopener">Check it on the ${esc(x.register[0])}</a>` : ""}</p>` : ""}
     <div class="xp-chips"><span class="xp-chip c">${esc(x.countries)}</span>${x.languages ? `<span class="xp-chip">${esc(x.languages)}</span>` : ""}</div>
@@ -35,7 +35,7 @@
     // Tell search engines who is listed here.
     const ld = document.createElement("script"); ld.type = "application/ld+json";
     ld.textContent = JSON.stringify({ "@context": "https://schema.org", "@type": "ItemList", name: document.title, itemListElement: mine.map((x, i) => ({ "@type": "ListItem", position: i + 1,
-      item: { "@type": "Person", name: x.name, jobTitle: "Licensed immigration consultant", knowsLanguage: x.languages } })) });
+      item: { "@type": "Person", name: x.name, jobTitle: "Licensed immigration consultant", knowsLanguage: x.languages, ...(x.company ? { worksFor: { "@type": "Organization", name: x.company } } : {}) } })) });
     document.head.appendChild(ld);
   }).catch(() => {});
 

@@ -13,7 +13,7 @@ import re, json, html
 DATE = "2026-12-04"
 T = open("get-immigration-clients.html", encoding="utf-8").read()
 XP_CSS = re.search(r"<style>(.*?)</style>", "<style>" + open("tools/xp_cards.css", encoding="utf-8").read() + "</style>", re.S).group(1)
-XP_CSS = "\n".join(l for l in XP_CSS.split("\n") if l.startswith((".xp-list", ".xp-card", ".xp-head", ".xp-av", ".xp-name", ".xp-role", ".xp-ver", ".xp-chip", ".xp-bio", ".xp-price", ".xp-book", "@media")))
+XP_CSS = "\n".join(l for l in XP_CSS.split("\n") if l.startswith((".xp-list", ".xp-card", ".xp-head", ".xp-av", ".xp-name", ".xp-firm", ".xp-role", ".xp-ver", ".xp-chip", ".xp-bio", ".xp-price", ".xp-book", "@media")))
 
 # cc = the code used by the job search on this site; xcc = the code experts pick in the join form
 LOCAL = [
@@ -92,7 +92,7 @@ def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb_parent, cc):
     </section>
   </main>'''
     p = re.sub(r"<main>.*?</main>", lambda m: main, p, count=1, flags=re.S)
-    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=18"></script>\n  <script src="xpcountry.js?v=5"></script>\n  <script src="script.js', 1)
+    p = p.replace('<script src="script.js', '<script src="wjfeed.js?v=7"></script>\n  <script src="cvjobs.js?v=18"></script>\n  <script src="xpcountry.js?v=6"></script>\n  <script src="script.js', 1)
     open(slug + ".html", "w", encoding="utf-8").write(p)
     return slug + ".html"
 

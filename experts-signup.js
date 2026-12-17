@@ -73,7 +73,7 @@
     if (!/^https:\/\/[^\s<>"']{6,300}$/i.test(val("booking"))) return say(msg, "Enter the link where clients contact or book you. It must start with https://");
     if (!picked.length) return say(msg, "Choose the languages you speak.");
     if (!form.consent.checked) return say(msg, "Tick the box to agree before you send the form.");
-    const b = { kind: "consultant", name: val("name"), email: val("email"), cc: val("cc"), countries: countryOf(),
+    const b = { kind: "consultant", name: val("name"), company: val("company"), email: val("email"), cc: val("cc"), countries: countryOf(),
       licenseBody: licOf(), licenseNo: val("licenseNo"), visas, offshore: val("offshore"), first: val("first"), priceText: val("priceText"), booking: val("booking"), languages: val("languages"),
       website: val("website"), consent: true, token: window.turnstile && widget !== undefined ? turnstile.getResponse(widget) : "" };
     btn.disabled = true; btn.textContent = "Sending…";

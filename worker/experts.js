@@ -48,7 +48,7 @@ const whole = (v, hi) => { const n = Number(String(v).trim()); return Number.isI
 const okUrl = (v) => /^https:\/\/[^\s<>"']{6,300}$/i.test(String(v || "").trim());
 
 // What the public page gets for one card. The email stays in the database.
-const card = (r, rate) => ({ rating: rate && rate[r.id] ? rate[r.id] : null, id: r.id, kind: r.kind, name: r.name, countries: r.countries, cc: r.cc, role: r.role,
+const card = (r, rate) => ({ rating: rate && rate[r.id] ? rate[r.id] : null, id: r.id, kind: r.kind, name: r.name, company: r.company || "", countries: r.countries, cc: r.cc, role: r.role,
   license: r.kind === "consultant" ? (r.license_body || "") + (r.license_no ? " · " + r.license_no : "") : "",
   licenseBody: r.license_body || "", licenseNo: r.license_no || "", register: REGISTER[String(r.cc || "").toLowerCase()] || null,
   visas: String(r.visas || "").split("|").filter((v) => VISAS.includes(v)), offshore: r.offshore == null ? null : r.offshore === 1,
@@ -83,6 +83,7 @@ function readForm(b) {
   const linkedin = String(b.linkedin || "").trim().slice(0, 200), booking = String(b.booking || "").trim().slice(0, 300);
   const years = whole(b.years, 60), price = whole(b.price, 2000), bio = text(b.bio, 700);
   const video = String(b.video || "").trim().slice(0, 300);
+  const company = line(b.company, 80); // optional firm name, shown under the name on the card (added 17 Dec 2026)
   if (!kind) return { error: "Choose which kind of expert you are." };
   if (kind === "local") return { error: "Sign-ups for people living abroad are closed. U Hirable now lists licensed immigration consultants only." };
   if (name.length < 2) return { error: "Enter your name." };
@@ -101,8 +102,9 @@ function readForm(b) {
     if (/(https?:\/\/|www\.)/i.test(priceText)) return { error: "Write the price as plain text, such as NZD 150." };
     if (!okUrl(booking)) return { error: "Enter the link where clients contact or book you. It must start with https://" };
     if (languages.length < 2) return { error: "Choose the languages you speak." };
+    if (/(https?:\/\/|www\.)/i.test(company)) return { error: "Write the company name as plain text, without a link." };
     if (b.consent !== true) return { error: "Tick the box to agree before you send the form." };
-    return { row: { kind, name, email, countries: CNAME[cc], cc, role: "", licenseNo, licenseBody, linkedin: "", years: 0, languages, price: 0, booking, bio: "", video: "",
+    return { row: { kind, name, company, email, countries: CNAME[cc], cc, role: "", licenseNo, licenseBody, linkedin: "", years: 0, languages, price: 0, booking, bio: "", video: "",
       visas: visas.join("|"), offshore: b.offshore === "yes" ? 1 : 0, firstFree: b.first === "free" ? 1 : 0, priceText } };
   } else {
     if (b.short !== true && role.length < 2) return { error: "Enter what you do there (your job or role)." };
@@ -126,8 +128,9 @@ function readForm(b) {
 function readEdit(b) {
   const name = line(b.name, 60), email = line(b.email, 120).toLowerCase(), cc = String(b.cc || "").toLowerCase();
   const licenseBody = line(b.licenseBody, 60), licenseNo = line(b.licenseNo, 40), languages = line(b.languages, 200);
-  const booking = String(b.booking || "").trim().slice(0, 300), priceText = line(b.priceText, 40), bio = text(b.bio, 700);
+  const booking = String(b.booking || "").trim().slice(0, 300), priceText = line(b.priceText, 40), bio = text(b.bio, 700), company = line(b.company, 80);
   if (name.length < 2) return { error: "Enter the name." };
+  if (/(https?:\/\/|www\.)/i.test(company)) return { error: "Write the company name as plain text, without a link." };
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return { error: "Enter a valid email." };
   if (!LICENSING[cc]) return { error: "Choose the country." };
   if (!LICENSING[cc].includes(licenseBody)) return { error: "The licensing does not match the country. " + CNAME[cc] + " takes " + LICENSING[cc].join(" or ") + "." };
@@ -140,11 +143,11 @@ function readEdit(b) {
   if (!okUrl(booking)) return { error: "The contact link must start with https://" };
   if (languages.length < 2) return { error: "Enter the languages." };
   if (/(https?:\/\/|www\.)/i.test(bio)) return { error: "Links are not allowed in the bio." };
-  return { set: { name, email, cc, countries: CNAME[cc], license_body: licenseBody, license_no: licenseNo, visas: visas.join("|"), offshore: b.offshore === "yes" ? 1 : 0,
+  return { set: { name, company, email, cc, countries: CNAME[cc], license_body: licenseBody, license_no: licenseNo, visas: visas.join("|"), offshore: b.offshore === "yes" ? 1 : 0,
     first_free: b.first === "free" ? 1 : 0, price_text: priceText, booking_url: booking, languages, bio } };
 }
 // What each column is called in the edit history.
-const EDIT_LABEL = { name: "Name", email: "Email", cc: "Country", countries: "", license_body: "Licensing", license_no: "Licence number", visas: "Visas", offshore: "Clients outside the country",
+const EDIT_LABEL = { name: "Name", company: "Company", email: "Email", cc: "Country", countries: "", license_body: "Licensing", license_no: "Licence number", visas: "Visas", offshore: "Clients outside the country",
   first_free: "First consultation", price_text: "Price", booking_url: "Contact link", languages: "Languages", bio: "About" };
 const editShow = (k, v) => k === "offshore" ? (v === 1 ? "yes" : v === 0 ? "no" : "") : k === "first_free" ? (v === 1 ? "free" : v === 0 ? "paid" : "") : k === "visas" ? String(v || "").split("|").join(", ") : k === "cc" ? CNAME[v] || String(v || "") : String(v == null ? "" : v);
 
@@ -163,7 +166,7 @@ async function notify(env, r, cv) {
   const from = "talent@uhirable.com", to = env.TALENT_NOTIFY_EMAIL;
   const subject = "New expert application: " + r.name + " (" + (r.kind === "consultant" ? "Immigration consultant" : "Living there") + ")";
   let body = ["A new expert application is waiting for your review.", "", "Kind: " + (r.kind === "consultant" ? "Licensed immigration consultant" : "Someone living there"),
-    "Name: " + r.name, "Email: " + r.email, "Countries: " + r.countries,
+    "Name: " + r.name, r.company ? "Company: " + r.company : "", "Email: " + r.email, "Countries: " + r.countries,
     r.kind === "consultant" ? "License: " + r.licenseBody + " " + r.licenseNo : "Role there: " + r.role,
     r.linkedin ? "LinkedIn: " + r.linkedin : "",
     r.video ? "Intro video: " + r.video : "",
@@ -255,7 +258,7 @@ export async function expertsApi(request, env, url, ctx) {
     booking_url TEXT NOT NULL, bio TEXT NOT NULL, founding INTEGER DEFAULT 0, decided_at TEXT, consent_at TEXT, sub_id TEXT, video_url TEXT)`).run();
 
   // Columns added on 16 Dec 2026 (free listing). Tried once per Worker start; "already there" is fine.
-  if (!colsReady) { for (const c of ["visas TEXT", "offshore INTEGER", "first_free INTEGER", "price_text TEXT"]) await env.DB.prepare("ALTER TABLE experts ADD COLUMN " + c).run().catch(() => {}); colsReady = true; }
+  if (!colsReady) { for (const c of ["visas TEXT", "offshore INTEGER", "first_free INTEGER", "price_text TEXT", "company TEXT"]) await env.DB.prepare("ALTER TABLE experts ADD COLUMN " + c).run().catch(() => {}); colsReady = true; }
 
   if (path === "/api/experts" && request.method === "GET") {
     const { results } = await env.DB.prepare("SELECT * FROM experts WHERE status = 'live' ORDER BY decided_at ASC LIMIT 200").all();
@@ -306,9 +309,9 @@ export async function expertsApi(request, env, url, ctx) {
     const dup = await env.DB.prepare("SELECT id FROM experts WHERE lower(email) = ? AND status != 'rejected'").bind(f.row.email).first();
     if (dup) return json({ error: "An application with this email has already been sent. Check your status below on this page." }, 409);
     const r = f.row, now = new Date().toISOString();
-    await env.DB.prepare(`INSERT INTO experts (id, created_at, status, kind, name, email, countries, cc, role, license_no, license_body, linkedin, years, languages, price, booking_url, bio, consent_at, video_url, visas, offshore, first_free, price_text)
-      VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
-      .bind(crypto.randomUUID(), now, r.kind, r.name, r.email, r.countries, r.cc, r.role, r.licenseNo, r.licenseBody, r.linkedin, r.years, r.languages, r.price, r.booking, r.bio, now, r.video || "", r.visas || "", r.offshore == null ? null : r.offshore, r.firstFree == null ? null : r.firstFree, r.priceText || "").run();
+    await env.DB.prepare(`INSERT INTO experts (id, created_at, status, kind, name, email, countries, cc, role, license_no, license_body, linkedin, years, languages, price, booking_url, bio, consent_at, video_url, visas, offshore, first_free, price_text, company)
+      VALUES (?, ?, 'pending', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`)
+      .bind(crypto.randomUUID(), now, r.kind, r.name, r.email, r.countries, r.cc, r.role, r.licenseNo, r.licenseBody, r.linkedin, r.years, r.languages, r.price, r.booking, r.bio, now, r.video || "", r.visas || "", r.offshore == null ? null : r.offshore, r.firstFree == null ? null : r.firstFree, r.priceText || "", r.company || "").run();
     if (ctx && ctx.waitUntil) ctx.waitUntil(notify(env, r, cv)); else await notify(env, r, cv);
     return json({ ok: true });
   }
