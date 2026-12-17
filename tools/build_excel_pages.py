@@ -217,7 +217,12 @@ def product_page(p, d):
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "WebPage", "name": d["title"].replace(" | U Hirable", ""), "description": d["desc"], "url": url, "isPartOf": {"@type": "WebSite", "name": "U Hirable", "url": SITE}},
         {"@type": "Product", "name": d["product"], "description": d["desc"], "image": SITE + d["shot"][0], "brand": {"@type": "Brand", "name": "U Hirable"},
-         "offers": {"@type": "Offer", "price": d["price"] + ".00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": url}},
+         "offers": {"@type": "Offer", "price": d["price"] + ".00", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": url,
+                    "shippingDetails": {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": "0", "currency": "USD"},
+                                        "shippingDestination": {"@type": "DefinedRegion", "addressCountry": ["US", "GB", "CA", "AU", "EG"]},
+                                        "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"},
+                                                         "transitTime": {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}}},
+                    "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": ["US", "GB", "CA", "AU", "EG"], "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
                                                         {"@type": "ListItem", "position": 2, "name": d["crumb"], "item": url}]}]}
     nums = "".join(f'<div class="xl-num"><b>{esc(a)}</b><span>{esc(b)}</span></div>' for a, b in d["nums"])
@@ -235,7 +240,7 @@ def product_page(p, d):
     <div class="xl-buy" id="buy">
       <div class="xl-price">${d['price']}<small>One payment. Yours to keep.</small></div>
       {buy(p)}
-      <div class="xl-safe">Secure payment with PayPal.<br>The file downloads right after you pay.</div>
+      <div class="xl-safe">Secure payment with PayPal.<br>The file downloads right after you pay.<br><b>Digital download. All sales are final, no refunds.</b></div>
     </div>
   </section>
 
