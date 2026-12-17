@@ -334,7 +334,7 @@ export async function expertsApi(request, env, url, ctx) {
   if (path === "/api/experts/reviewreq") {
     if (b.website) return json({ ok: true }); // hidden field only robots fill in
     const email = line(b.email, 120).toLowerCase(), id = String(b.id || ""), first = line(b.first, 40), last = line(b.last, 40);
-    if (first.length < 2 || last.length < 2) return json({ error: "Enter your first and last name." }, 400);
+    if ((first + " " + last).trim().length < 2) return json({ error: "Enter your name." }, 400); // one name field since 17 Dec 2026: the last name can be empty
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return json({ error: "Enter a valid email." }, 400);
     const x = /^[0-9a-f-]{36}$/i.test(id) ? await env.DB.prepare("SELECT id FROM experts WHERE id = ? AND status = 'live'").bind(id).first() : null;
     if (!x) return json({ error: "This consultant is not listed any more." }, 404);

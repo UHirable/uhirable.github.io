@@ -22,17 +22,37 @@
     <a class="xp-book" href="${esc(x.booking)}" target="_blank" rel="noopener nofollow" data-n="${esc(x.name)}" data-id="${esc(x.id)}">${x.firstFree ? "Book a free consultation" : "Book a consultation"}</a></article>`; // licence register links are for the owner's check on /experts-admin only (17 Dec 2026)
 
   const list = document.getElementById("xpc-list"), empty = document.getElementById("xpc-empty");
-  let all = [];
-  const show = (want) => {
-    const mine = all.filter((x) => !want.length || want.includes(String(x.cc || "").toLowerCase()));
-    list.innerHTML = mine.map(card).join("");
+  let all = [], want = cc ? [cc, xcc] : [];
+  // Filters above the cards (17 Dec 2026): language, free first consultation, and the kind of visa help.
+  const F = { lang: "", free: false, help: "" };
+  const langsOf = (x) => String(x.languages || "").split(/\s*,\s*/).map((l) => l.trim()).filter(Boolean);
+  const bar = document.createElement("div"); bar.className = "xpf"; bar.hidden = true;
+  const none = document.createElement("p"); none.className = "xpc-none"; none.hidden = true;
+  none.innerHTML = 'No consultant matches these filters. <button type="button" data-xpf-clear>Clear the filters</button>';
+  list.parentNode.insertBefore(bar, list); list.parentNode.insertBefore(none, list.nextSibling);
+  const base = () => all.filter((x) => !want.length || want.includes(String(x.cc || "").toLowerCase()));
+  const show = () => {
+    const mine = base();
+    const hit = mine.filter((x) => (!F.lang || langsOf(x).some((l) => l.toLowerCase() === F.lang.toLowerCase())) && (!F.free || x.firstFree) && (!F.help || (x.visas || []).includes(F.help)));
+    list.innerHTML = hit.map(card).join("");
     if (empty) empty.hidden = mine.length > 0;
+    none.hidden = !mine.length || hit.length > 0;
     return mine;
   };
+  const drawBar = (mine) => {
+    const langs = [...new Set(mine.flatMap(langsOf).map((l) => l.charAt(0).toUpperCase() + l.slice(1)))].sort();
+    const helps = Object.keys(VT).filter((v) => mine.some((x) => (x.visas || []).includes(v)));
+    bar.innerHTML = `<label class="xpf-f"><span>Language</span><select data-xpf="lang"><option value="">Any language</option>${langs.map((l) => `<option>${esc(l)}</option>`).join("")}</select></label>
+      <label class="xpf-f"><span>Type of help</span><select data-xpf="help"><option value="">Any visa</option>${helps.map((v) => `<option value="${esc(v)}">${esc(VT[v])}</option>`).join("")}</select></label>
+      <label class="xpf-c"><input type="checkbox" data-xpf="free"><span>Free first consultation</span></label>`;
+    bar.hidden = !mine.length;
+  };
+  bar.addEventListener("change", (e) => { const k = e.target.dataset.xpf; if (!k) return; F[k] = k === "free" ? e.target.checked : e.target.value; show(); count("experts-filter/" + k, "Experts: filter used"); });
+  none.addEventListener("click", (e) => { if (!e.target.closest("[data-xpf-clear]")) return; F.lang = ""; F.free = false; F.help = ""; bar.querySelectorAll("select").forEach((s) => { s.value = ""; }); bar.querySelector("input").checked = false; show(); });
 
   fetch("/api/experts").then((r) => r.json()).then((d) => {
     all = (d.experts || []).filter((x) => x.kind === kind);
-    const mine = show(cc ? [cc, xcc] : []);
+    const mine = show(); drawBar(mine);
     if (!mine.length) return;
     // Tell search engines who is listed here.
     const ld = document.createElement("script"); ld.type = "application/ld+json";
@@ -51,13 +71,17 @@
 .xpm-b input{display:block;width:100%;box-sizing:border-box;height:44px;padding:0 12px;border:1.5px solid #cfd4e2;border-radius:10px;font:inherit;margin:0 0 12px}
 .xpm-b .go{display:block;width:100%;height:46px;border:0;border-radius:11px;background:#0112ff;color:#fff;font:inherit;font-weight:800;cursor:pointer}
 .xpm-two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.xpm-b .skip{display:block;margin:10px auto 0;background:none;border:0;color:#5b6290;font:inherit;font-weight:700;cursor:pointer;text-decoration:underline}
+.xpf{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;background:#fff;border:1.5px solid #dde1ff;border-radius:16px;padding:14px 16px;margin:0 0 16px}.xpf[hidden]{display:none}
+.xpf-f{display:flex;flex-direction:column;gap:4px;font-size:.82rem;font-weight:800;color:#111318;flex:1 1 200px}.xpf-f select{height:42px;border:1.5px solid #cfd4e2;border-radius:10px;padding:0 10px;font:inherit;font-weight:600;color:#0d1240;background:#fff}
+.xpf .xpf-c{display:flex!important;flex-direction:row!important;gap:8px;align-items:center;height:42px;font-weight:700;font-size:.92rem;color:#0d1240;cursor:pointer}.xpf .xpf-c input{width:18px!important;height:18px!important;margin:0!important;flex:none;accent-color:#0112ff}
+.xpc-none{margin:6px 0 0;color:#4a4f80;font-weight:600}.xpc-none[hidden]{display:none}.xpc-none button{border:0;background:none;color:#0112ff;font:inherit;font-weight:800;cursor:pointer;text-decoration:underline;padding:0}
 .xpm-b .warn{background:#fdecec;color:#8f1414;border-radius:10px;padding:9px 12px;font-size:.84rem;margin:0 0 14px}.xpm-err{color:#a11919;font-size:.85rem;margin:-6px 0 10px}`;
   document.head.appendChild(st);
   const m = document.createElement("div"); m.className = "xpm"; m.hidden = true;
   m.innerHTML = `<div class="xpm-b" role="dialog" aria-modal="true" aria-labelledby="xpm-h"><h3 id="xpm-h">Before you continue</h3>
-    <p>Enter your details to continue to <b id="xpm-n"></b>'s own page. A couple of days later we send you one short link to rate how it went.</p>
+    <p>Enter your details to continue to <b id="xpm-n"></b>'s own page. We ask for these for quality purposes, and we may email you once to ask how it went.</p>
     <p class="warn"><b>You pay for advice only, directly to the consultant.</b> Never pay anyone for a job or a visa.</p>
-    <div class="xpm-two"><input type="text" id="xpm-f" placeholder="First name" autocomplete="given-name" aria-label="First name" maxlength="40"><input type="text" id="xpm-l" placeholder="Last name" autocomplete="family-name" aria-label="Last name" maxlength="40"></div>
+    <input type="text" id="xpm-f" placeholder="Your first and last name" autocomplete="name" aria-label="Your first and last name" maxlength="80">
     <input type="email" id="xpm-e" placeholder="Email" autocomplete="email" aria-label="Email" maxlength="120"><input type="text" id="xpm-w" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
     <p class="xpm-err" id="xpm-err" hidden></p>
     <button type="button" class="go" id="xpm-go">Continue</button></div>`;
@@ -68,10 +92,10 @@
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") m.hidden = true; });
   document.getElementById("xpm-go").addEventListener("click", async () => {
     const v = (id) => document.getElementById(id).value.trim(), err = document.getElementById("xpm-err");
-    const first = v("xpm-f"), last = v("xpm-l"), email = v("xpm-e");
+    const full = v("xpm-f").replace(/\s+/g, " "), email = v("xpm-e");
+    const first = full.split(" ")[0], last = full.split(" ").slice(1).join(" ");
     const bad = (t) => { err.hidden = false; err.textContent = t; };
-    if (first.length < 2) return bad("Enter your first name.");
-    if (last.length < 2) return bad("Enter your last name.");
+    if (full.length < 2) return bad("Enter your first and last name.");
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad("Enter your email.");
     go(target.href);
     fetch("/api/experts/reviewreq", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id: target.dataset.id, first, last, email, website: document.getElementById("xpm-w").value }) }).catch(() => {});
