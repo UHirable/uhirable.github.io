@@ -130,18 +130,12 @@ for c in CONS:
     rel = "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in (loc["links"] if loc else []))
     body = f'''        <div class="gd">
           <p class="gd-note"><b>Last checked: December 2026.</b> This page is general information, not legal or immigration advice. Confirm who may advise you on the official site: <a href="{c["reg"][1]}" target="_blank" rel="noopener">{e(c["reg"][0])}</a></p>
-          <p class="gd-answer">{e(c["who"])} On U Hirable, every {S}'s license is checked on the official register before the profile appears, and you can book a 1:1 session and pay them directly.</p>
+          <p class="gd-answer">{e(c["who"])} <b>Never pay for a visa or a job offer.</b> You pay for advice and for preparing your application. Only the government decides and issues the visa.</p>
           <h2>{N.capitalize()} for {e(c["name"])} you can book</h2>
           <div id="xpc" data-kind="consultant" data-cc="{c["cc"]}" data-xcc="{c["xcc"]}" data-name="{e(c["name"])}">
             <div class="xp-list" id="xpc-list"></div>
             <p class="xpc-empty" id="xpc-empty">The first {N} for {e(c["name"])} are being verified on the official register now. Licensed yourself? <a href="experts.html#consultant">Get listed</a>, first month free.</p>
           </div>
-          <h2>Check any {S} yourself</h2>
-          <ol class="gd-steps">
-            <li><b>Ask for the details.</b> A real professional gives you their {e(c["lic"])} without hesitation.</li>
-            <li><b>Search the official register.</b> <a href="{c["reg"][1]}" target="_blank" rel="noopener">{e(c["reg"][0])}</a>. The name and the status must match.</li>
-            <li><b>Never pay for a visa or a job offer.</b> You pay for advice and for preparing your application. Only the government decides and issues the visa.</li>
-          </ol>
           <h2>What a session can cover</h2>
           <ul>
             <li>Which visa or permit route fits your situation</li>
