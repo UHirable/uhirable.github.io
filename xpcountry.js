@@ -11,13 +11,13 @@
   const card = (x) => `<article class="xp-card" data-cc="${esc(String(x.cc || "").toLowerCase())}">
     <div class="xp-head"><div class="xp-av" aria-hidden="true">${esc(initials(x.name))}</div><div><p class="xp-name">${esc(x.name)}</p>${x.company ? `<p class="xp-firm">${esc(x.company)}</p>` : ""}<p class="xp-role">${esc(x.licenseBody || "Licensed consultant")}</p></div></div>
     <span class="xp-ver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Licence Checked</span>
-    ${x.licenseNo ? `<p class="xp-lic">Licence no. ${esc(x.licenseNo)}${x.register ? ` · <a href="${esc(x.register[1])}" target="_blank" rel="noopener">Check it on the ${esc(x.register[0])}</a>` : ""}</p>` : ""}
+    ${x.licenseNo ? `<p class="xp-lic">Licence no. ${esc(x.licenseNo)}</p>` : ""}
     <div class="xp-chips"><span class="xp-chip c">${esc(x.countries)}</span>${x.languages ? `<span class="xp-chip">${esc(x.languages)}</span>` : ""}</div>
     ${x.visas && x.visas.length ? `<p class="xp-sub">Helps with</p><div class="xp-chips xp-vis">${x.visas.map((v) => `<span class="xp-chip v">${esc(v)}</span>`).join("")}</div>` : ""}
     ${x.offshore === true ? `<p class="xp-off y">✓ Takes clients who are still outside ${esc(x.countries)}</p>` : x.offshore === false ? `<p class="xp-off">Only clients already in ${esc(x.countries)}</p>` : ""}
     ${x.rating ? `<p class="xp-stars" aria-label="Rated ${x.rating.avg} out of 5">${"★".repeat(Math.round(x.rating.avg))}${"☆".repeat(5 - Math.round(x.rating.avg))} <small>${x.rating.avg} · ${x.rating.n} ${x.rating.n === 1 ? "review" : "reviews"}</small></p>` : ""}
     <p class="xp-price">${x.firstFree ? "Free first consultation" + (x.priceText ? ` <small>· then ${esc(x.priceText)} per session</small>` : " <small>· on their own website</small>") : (x.priceText ? esc(x.priceText) + " <small>per session · paid to them directly</small>" : "Paid consultation <small>· price on their website</small>")}</p>
-    <a class="xp-book" href="${esc(x.booking)}" target="_blank" rel="noopener nofollow" data-n="${esc(x.name)}" data-id="${esc(x.id)}">Contact this consultant</a></article>`;
+    <a class="xp-book" href="${esc(x.booking)}" target="_blank" rel="noopener nofollow" data-n="${esc(x.name)}" data-id="${esc(x.id)}">${x.firstFree ? "Book a free consultation" : "Book a consultation"}</a></article>`; // licence register links are for the owner's check on /experts-admin only (17 Dec 2026)
 
   const list = document.getElementById("xpc-list"), empty = document.getElementById("xpc-empty");
   let all = [];
