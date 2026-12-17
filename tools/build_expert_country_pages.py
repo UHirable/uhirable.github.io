@@ -75,7 +75,7 @@ def page(slug, title, desc, eyebrow, h1, lead, body, faq, crumb_parent, cc):
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://uhirable.com/"},
             {"@type": "ListItem", "position": 2, "name": crumb_parent[0], "item": "https://uhirable.com/" + crumb_parent[1]}, {"@type": "ListItem", "position": 3, "name": h1, "item": url}]}]}
     p = re.sub(r'<script type="application/ld\+json">.*?</script>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>", p, count=1, flags=re.S)
-    p = p.replace("</head>", "<style>" + XP_CSS + "\n.xpc-empty{background:#f3f5ff;border:1px solid #dde1ff;border-radius:16px;padding:16px 18px;color:#3a4270;line-height:1.6}.xpc-empty a{font-weight:800;color:#0112ff}.gd a.xp-book,.gd a.xp-book:hover{color:#fff!important;text-decoration:none!important}.xpc-dem{margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff8e1;border:1px solid #f0d27a;color:#5a4500;font-weight:600}@media(max-width:760px){.xp-list{grid-template-columns:1fr}}</style>\n</head>", 1)
+    p = p.replace("</head>", "<style>" + XP_CSS + "\n.xpc-empty{background:#f3f5ff;border:1px solid #dde1ff;border-radius:16px;padding:16px 18px;color:#3a4270;line-height:1.6}.xpc-empty a{font-weight:800;color:#0112ff}.page-hero{padding-bottom:40px}.page-body{margin-top:0}.gd a.xp-book,.gd a.xp-book:hover{color:#fff!important;text-decoration:none!important}.xpc-dem{margin:14px 0 0;padding:12px 16px;border-radius:14px;background:#fff8e1;border:1px solid #f0d27a;color:#5a4500;font-weight:600}@media(max-width:760px){.xp-list{grid-template-columns:1fr}}</style>\n</head>", 1)
     main = f'''<main>
     <section class="page-hero">
       <div class="shapes" aria-hidden="true"><div class="sphere gold s1"></div><div class="sphere s3"></div><div class="ring"></div></div>
@@ -129,7 +129,7 @@ for c in CONS:
            (f"I am a licensed {S}. How do I get listed?", "Apply on the page for immigration consultants. Your license is checked on the official register, your first month is free, and clients book and pay you directly.")]
     rel = "".join(f'<li><a href="{h}">{e(t)}</a></li>' for h, t in (loc["links"] if loc else []))
     who_b = re.sub(r"^(In [^,]+,)", r"<b>\1</b>", e(c["who"]))  # the country rule, first words in bold, in the red box (17 Dec 2026)
-    body = f'''        <div class="gd" style="padding-top:64px">
+    body = f'''        <div class="gd" style="padding-top:0">
           <h2>{N.capitalize()} for {e(c["name"])} you can book</h2>
           <div id="xpc" data-kind="consultant" data-cc="{c["cc"]}" data-xcc="{c["xcc"]}" data-name="{e(c["name"])}">
             <div class="xp-list" id="xpc-list"></div>
