@@ -17,7 +17,7 @@
     [/^\/new-zealand-accredited/, "nz"], [/^\/ireland-work-permit/, "ie"], [/^\/netherlands-recognised/, "nl"], [/^\/uae-/, "ae"]];
   let cc = box && box.dataset.cc; if (!cc) { const m = PREFIX.find(([re]) => re.test(path)); cc = m ? m[1] : ""; }
   if (!cc) return;
-  if (cc !== "ae") { const t = document.createElement("script"); t.src = "/trfloat.js?v=1"; t.defer = true; document.head.appendChild(t); }
+  if (cc !== "ae") { const t = document.createElement("script"); t.src = "/trfloat.js?v=2"; t.defer = true; document.head.appendChild(t); }
   const occ = ((box && box.dataset.q) || "").replace(/visa sponsorship|nurse visa sponsorship/i, "").trim().toLowerCase();
 
   const NAME = { uk: "the UK", ca: "Canada", us: "the US", au: "Australia", nz: "New Zealand", ie: "Ireland", nl: "the Netherlands", ae: "the UAE" };
