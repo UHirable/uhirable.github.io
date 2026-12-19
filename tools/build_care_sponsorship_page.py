@@ -49,6 +49,7 @@ BODY = f'''
             <li>For other jobs, see <a href="visa-sponsorship-jobs.html">jobs with visa sponsorship</a> and the <a href="uk-visa-sponsors.html">list of licensed UK sponsors</a>.</li>
           </ul>
 
+          <p class="gd-note"><b>Translations for your visa.</b> Documents that are not in English, such as your degree, birth certificate and police certificate, usually need a certified translation. <a href="/certified-translation-for-visa">What a visa translation must include</a></p>
           <h2>Protect yourself</h2>
           <ul>
             <li>Check the employer on the Home Office <a href="https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers" target="_blank" rel="noopener">register of licensed sponsors</a> before you accept an offer.</li>

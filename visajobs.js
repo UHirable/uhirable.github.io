@@ -4,7 +4,8 @@
 //    occupation come first. The box is not shown when no advert passes.
 // 2. A short note: the companies on the page are an official list, not job adverts, and nobody genuine asks you to pay for a visa.
 // 3. ("Your next step" links at the end of the page: removed 16 Dec 2026 at the owner's request.)
-// 4. Two offer cards before the live jobs: AI auto-apply tools, and paid remote expert work (added 13 Dec 2026).
+// 4. Offer cards before the live jobs: AI auto-apply tools, paid remote expert work (13 Dec 2026), and certified
+//    translations for the visa documents (Translayte, 19 Dec 2026; not on UAE pages, where documents need attestation).
 // Nothing about the visitor is sent anywhere; the jobs are kept in this browser tab for 30 minutes so other pages open faster.
 (() => {
   const body = document.querySelector(".page-body .container");
@@ -66,9 +67,10 @@
 .vj-o .vj-of{font-size:.8rem;opacity:.85}
 .vj-o.a{background:linear-gradient(140deg,#fff3c4,#ffd35c);color:#050b3f;box-shadow:0 22px 44px -26px rgba(255,170,0,.8)}.vj-o.a small{color:#7a5200}
 .vj-o.a .vj-ob a{background:#050b3f;color:#fff!important}.vj-o.a .vj-ob a+a{background:#fff;color:#050b3f!important}
+.vj-o.c{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:18px;background:#fff;border:1.5px solid #c9d3ff;color:#050b3f;box-shadow:0 18px 36px -26px rgba(1,18,255,.55)}.vj-o.c small{color:#0112ff}.vj-o.c h3{font-size:1.25rem;margin:4px 0 6px}.vj-o.c .vj-ob{flex-shrink:0;margin:0}.vj-o.c .vj-ob a{background:#ffcc33;color:#050b3f!important}.vj-o.c .vj-ob a+a{background:#eef2ff;color:#0112ff!important}
 .vj-o.b{color:#fff;background:radial-gradient(520px 260px at 92% -10%,rgba(255,201,60,.25),transparent 60%),linear-gradient(135deg,#050b3f 0%,#0112ff 68%,#0a7bff 100%);box-shadow:0 22px 44px -24px rgba(1,18,255,.75)}
 .vj-o.b small{color:#ffc93c}.vj-o.b h3{color:#fff}.vj-o.b p{color:#dfe5ff}.vj-o.b .vj-ob a{background:#ffc93c;color:#050b3f!important}
-@media (max-width:760px){.vj-off{grid-template-columns:1fr}.vj-o{padding:20px 18px}.vj-o h3{font-size:1.22rem}.vj-o .vj-ob a{flex:1;text-align:center}}
+@media (max-width:760px){.vj-off{grid-template-columns:1fr}.vj-o.c{flex-direction:column;align-items:stretch}.vj-o{padding:20px 18px}.vj-o h3{font-size:1.22rem}.vj-o .vj-ob a{flex:1;text-align:center}}
 @media (max-width:700px){.vj{padding:15px 14px 12px}.vj-h h2{font-size:1.05rem}.vj-g{grid-template-columns:1fr}.vj-a{padding:8px 13px}}`;
   document.head.appendChild(css);
 
@@ -112,9 +114,12 @@
 <div class="vj-o b" id="uhh-remote"><small>Until you find a sponsor</small><h3>Your experience can pay by the hour</h3>
 <p>Remote expert and AI training work, paid in US dollars and open in many countries. Begun, Mercor and micro1 match people with experience in a field to paid projects.</p>
 <div class="vj-ob"><a href="/get-paid-to-train-ai">See who it is open to &rarr;</a></div>
-<span class="vj-of">Best with several years of experience. No visa needed.</span></div>`;
+<span class="vj-of">Best with several years of experience. No visa needed.</span></div>` + (cc === "ae" ? "" : `
+<div class="vj-o c"><div><small>Before you apply</small><h3>Get your documents translated for the visa</h3>
+<p>Visa offices ask for a certified translation of any document that is not in English: your degree, transcripts, birth certificate, police certificate and references.</p></div>
+<div class="vj-ob"><a href="https://translayte.com/certified-translations?ref=293028" target="_blank" rel="sponsored noopener noreferrer">Order a certified translation &rarr;</a><a href="/certified-translation-for-visa">What it must include</a></div></div>`);
   if (box) (box.closest("section") || box).before(off); else body.appendChild(off);
-  off.addEventListener("click", (e) => { const a = e.target.closest("a"); if (a) count("sponsor-offer/" + (a.hostname === location.hostname ? "train-ai" : a.hostname), "Sponsor page offer: " + a.textContent.replace(/\s*\u2192\s*$/, "")); });
+  off.addEventListener("click", (e) => { const a = e.target.closest("a"); if (a) count("sponsor-offer/" + (a.hostname === location.hostname ? a.pathname.slice(1) : a.hostname), "Sponsor page offer: " + a.textContent.replace(/\s*\u2192\s*$/, "")); });
 
   // The live jobs.
   if (!SEARCH[cc] || !window.UHWJF || !UHWJF.has(cc)) return;
