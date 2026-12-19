@@ -148,11 +148,7 @@ def build_ie(sm):
             '            <li><b>Critical Skills Employment Permit.</b> For jobs on the Critical Skills Occupations List, such as ICT, engineering, science and medicine, and for some other well-paid jobs. It needs a job offer of at least 2 years.</li>\n'
             '          </ul>\n'
             '          <p>Either you or the employer can apply, and the application must be made at least 12 weeks before the job starts. Salary rules and the occupation lists change, so check the current rules on enterprise.gov.ie.</p>\n'
-            '          <h2>How to use this list in your job search</h2>\n          <ol class="gd-steps">\n'
-            '            <li><b>Go to their careers page.</b> Apply on the employer\'s own site, and look for the words "employment permit" or "visa sponsorship" in the ad.</li>\n'
-            '            <li><b>Check the permit type.</b> Make sure your job and salary fit a General or Critical Skills permit before you apply.</li>\n'
-            '            <li><b>Never pay for a job.</b> A real employer does not charge you for a job offer or a permit.</li>\n          </ol>\n'
-            '          {FAQ}\n          ' + IE_SRC + GD_END)
+                        '          {FAQ}\n          ' + IE_SRC + GD_END)
     faq = [
         ("Which companies in Ireland sponsor work permits?", f"{num(meta['companies'])} employers received employment permits from {period}. You can search all of them on this page by company name."),
         ("Which employers get the most permits?", "This year the most permits went to " + ", ".join(a for a, _ in by_n[:3]) + "."),

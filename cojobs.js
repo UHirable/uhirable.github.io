@@ -119,15 +119,17 @@
 })();
 
 /* The paid Excel lists (worker/excel.js): on the UK sponsor pages and the Canada LMIA pages, one bar above
-   "How to use this list" that leads to the page of the full list. The search pages have their own bar (sponsors.js). */
+   "Common questions" that leads to the page of the full list. The search pages have their own bar (sponsors.js). */
 (function () {
   "use strict";
   var path = location.pathname.replace(/\.html$/, "");
   var P = /^\/uk-visa-sponsors-(?!excel)/.test(path) ? { href: "/uk-visa-sponsors-excel", text: "All 127,355 licensed UK sponsors in one Excel file you can filter by city, rating and visa route.", price: "$5", set: "uk" }
     : /^\/canada-lmia-employers-(?!excel)/.test(path) ? { href: "/canada-lmia-employers-excel", text: "All 26,428 Canada LMIA employers in one Excel file you can filter by province, city and occupation.", price: "$4", set: "ca" } : null;
   if (!P || document.querySelector(".xl-bar")) return;
-  var h = [].filter.call(document.querySelectorAll("main h2"), function (x) { return x.textContent.trim() === "How to use this list"; })[0];
+  // Above "Common questions" ("How to use this list" was taken off these pages on 19 Dec 2026).
+  var h = [].filter.call(document.querySelectorAll("main h2"), function (x) { var t = x.textContent.trim(); return t === "Common questions" || t === "How to use this list"; })[0];
   if (!h) return;
+  h = h.closest("details.faq-tab") || h;
   var bar = document.createElement("div"); bar.className = "xl-bar";
   bar.style.cssText = "margin:26px 0;padding:18px 20px;border-radius:16px;background:#050b3f;color:#fff;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between";
   var p = document.createElement("p"); p.style.cssText = "margin:0;flex:1 1 260px;line-height:1.5;color:#fff"; p.textContent = P.text;

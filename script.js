@@ -808,3 +808,24 @@ document.addEventListener("click", (e) => {
     }
   }
 })();
+
+/* "Common questions" opens and closes like a tab (19 Dec 2026): the heading becomes a bar with an arrow, and the
+   questions under it show only when the visitor clicks it. The questions stay in the page for search engines. */
+(() => {
+  const hs = [].filter.call(document.querySelectorAll("h2"), (h) => h.textContent.trim() === "Common questions" && !h.className && !h.closest("details"));
+  if (!hs.length) return;
+  const css = document.createElement("style");
+  css.textContent = `details.faq-tab{margin:26px 0;border:1.5px solid #dde1ff;border-radius:18px;background:#fff;overflow:hidden}
+details.faq-tab>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px}
+details.faq-tab>summary::-webkit-details-marker{display:none}details.faq-tab>summary h2{margin:0!important}
+details.faq-tab>summary::after{content:"";flex:none;width:12px;height:12px;border-right:3px solid #0112ff;border-bottom:3px solid #0112ff;transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+details.faq-tab[open]>summary::after{transform:rotate(-135deg) translateY(-3px)}details.faq-tab>div{padding:0 20px 8px}`;
+  document.head.appendChild(css);
+  hs.forEach((h) => {
+    const d = document.createElement("details"); d.className = "faq-tab";
+    const s = document.createElement("summary"); const box = document.createElement("div");
+    h.parentNode.insertBefore(d, h); s.appendChild(h); d.appendChild(s); d.appendChild(box);
+    let n = d.nextSibling;
+    while (n && !(n.nodeType === 1 && (n.tagName === "H2" || n.matches("section, details, .xl-bar")))) { const nx = n.nextSibling; box.appendChild(n); n = nx; }
+  });
+})();

@@ -245,12 +245,7 @@ def uk_care_cities(by_city, routes, sw, meta, sh, sitemap, city_pages):
                 jobs_block("uk", "care assistant", short, f"Live care jobs in {short}", "Current openings from our job-search partners. Check each advert for visa sponsorship before you apply.", "uk-sponsors-care-city", qs=UK_CARE_QS) + GD +
                 f'          <h2>All {num(n)} care providers in {esc(short)} on the register, A to Z</h2>\n          <p>A note in italics shows a rating other than A, or a route other than Skilled Worker.</p>\n'
                 f'          <ul class="spc-list">' + "".join(uk_item(r, routes, sw) for r in lst) + "</ul>\n"
-                f'          <h2>How to use this list</h2>\n          <ol class="gd-steps">\n'
-                f'            <li><b>Check where you are applying from.</b> New care worker and senior care worker applications from outside the UK closed on 22 July 2025.</li>\n'
-                f'            <li><b>Go to the provider directly.</b> Look for vacancies on its own site and ask whether the role comes with sponsorship.</li>\n'
-                f'            <li><b>Never pay for a job or a certificate of sponsorship.</b> The employer pays the sponsorship costs. A request for money is a warning sign.</li>\n'
-                f'            <li><b>Confirm on GOV.UK.</b> The register changes often. Check the official file before you rely on a name here.</li>\n          </ol>\n'
-                f'          {{FAQ}}\n          <h2>Care homes with sponsorship in other cities</h2>\n          {others}\n'
+                                f'          {{FAQ}}\n          <h2>Care homes with sponsorship in other cities</h2>\n          {others}\n'
                 f'          <h2>Sources</h2><ul class="gd-src"><li><a href="{UK_SRC}" target="_blank" rel="noopener">GOV.UK: Register of licensed sponsors: workers (Home Office)</a></li><li><a href="https://www.gov.uk/health-care-worker-visa" target="_blank" rel="noopener">GOV.UK: Health and Care Worker visa</a></li></ul>\n'
                 f'          <p class="gd-src">Contains public sector information licensed under the Open Government Licence v3.0. U Hirable is not connected to the Home Office. We refresh this page from the official file at the start of every month, so always confirm on GOV.UK before you rely on it.</p>\n' + GD_END)
         faq = [
@@ -400,11 +395,7 @@ def uk_new(sh, sitemap, cities):
             GD +
             (f'          <h2>No longer on the register ({num(len(rem))})</h2>\n          <p>These names were on the register on {esc(d1)} and are not on it on {esc(d2)}. A licence can end because it was revoked, surrendered or expired, or the organisation changed its name. The register does not say which.</p>\n'
              f'          <details class="spc-all"><summary>Show or hide the list</summary>{ul(rem)}</details>\n' if rem else "") +
-            f'          <h2>How to use this list</h2>\n          <ol class="gd-steps">\n'
-            f'            <li><b>Look for vacancies on each employer\'s own careers page.</b> New sponsors are often hiring for the roles they got the licence for.</li>\n'
-            f'            <li><b>Check the route.</b> For most long-term jobs you need an employer licensed for Skilled Worker.</li>\n'
-            f'            <li><b>Confirm on GOV.UK.</b> The register changes every working day. Check the official file before you rely on a name here.</li>\n          </ol>\n'
-            f'          {{FAQ}}\n'
+                        f'          {{FAQ}}\n'
             f'          <h2>Sponsors by UK city</h2>\n          {link_list(cities)}\n'
             f'          <h2>Sources</h2><ul class="gd-src"><li><a href="{UK_SRC}" target="_blank" rel="noopener">GOV.UK: Register of licensed sponsors: workers (Home Office)</a></li></ul>\n'
             f'          <p class="gd-src">Contains public sector information licensed under the Open Government Licence v3.0. U Hirable is not connected to the Home Office. We compare the official file at the start of every month and update this page.</p>\n' +
@@ -490,12 +481,7 @@ def build_uk(sitemap):
                 jobs_block("uk", "", short, f"Live jobs in {short}", "Type your job title to see current openings. Check each advert for visa sponsorship before you apply.", "uk-sponsors-city") +
                 GD +
                 full +
-                f'          <h2>How to use this list</h2>\n          <ol class="gd-steps">\n'
-                f'            <li><b>Look for vacancies on each employer\'s own careers page.</b></li>\n'
-                f'            <li><b>Check the route.</b> For most long-term jobs you need an employer licensed for Skilled Worker.</li>\n'
-                f'            <li><b>Check the job too.</b> The job must be eligible and meet the salary rules for the visa, not only the employer.</li>\n'
-                f'            <li><b>Confirm on GOV.UK.</b> The register changes often. Check the official file before you rely on a name here.</li>\n          </ol>\n'
-                f'          {{FAQ}}\n'
+                                f'          {{FAQ}}\n'
                 f'          <h2>Sponsors in other UK cities</h2>\n          {others}\n'
                 f'          <h2>Sources</h2><ul class="gd-src"><li><a href="{UK_SRC}" target="_blank" rel="noopener">GOV.UK: Register of licensed sponsors: workers (Home Office)</a></li><li><a href="https://www.gov.uk/skilled-worker-visa" target="_blank" rel="noopener">GOV.UK: Skilled Worker visa</a></li></ul>\n'
                 f'          <p class="gd-src">Contains public sector information licensed under the Open Government Licence v3.0. U Hirable is not connected to the Home Office. We refresh this page from the official file at the start of every month, so always confirm on GOV.UK before you rely on it.</p>\n' +
@@ -614,11 +600,7 @@ def ca_tail(what):
 
 
 def ca_end(others_title, others):
-    return (f'          <h2>How to use this list</h2>\n          <ol class="gd-steps">\n'
-            f'            <li><b>Pick employers that hired for your job.</b> The last column shows the occupations each employer was approved for.</li>\n'
-            f'            <li><b>Go to the employer directly.</b> Look for current vacancies on the employer\'s own site or on a job site, and apply there.</li>\n'
-            f'            <li><b>Never pay for an LMIA.</b> The employer applies for it and pays the fee. A recruiter who asks you to pay for one is a warning sign.</li>\n          </ol>\n'
-            f'          {{FAQ}}\n'
+    return (            f'          {{FAQ}}\n'
             f'          <h2>{others_title}</h2>\n          {others}\n'
             f'          <h2>Sources</h2><ul class="gd-src"><li><a href="{CA_SRC}" target="_blank" rel="noopener">Open Canada: Temporary Foreign Worker Program, Positive LMIA Employers List (Employment and Social Development Canada)</a></li><li><a href="https://www.canada.ca/en/employment-social-development/services/foreign-workers.html" target="_blank" rel="noopener">Canada.ca: Hire a temporary foreign worker (LMIA)</a></li></ul>\n'
             f'          <p class="gd-src">Contains information licensed under the Open Government Licence – Canada. U Hirable is not connected to the Government of Canada. The official list leaves out employers whose business name is a personal name. We refresh this page from the official files at the start of every month.</p>\n')
@@ -902,12 +884,7 @@ def build_us(sitemap):
     links = lambda skip: (link_list([("All US sponsors (search)", HUB)] + [(n, f) for n, f, _ in state_pages[:20] if f != skip]) +
                           "\n          " + link_list([("%s, %s" % (c, st), f) for c, st, f, _, _ in city_pages[:16] if f != skip]) +
                           "\n          " + link_list([(j, f) for j, f, _, _, _ in job_pages[:14] if f != skip]))
-    steps = ('          <h2>How to use this list</h2>\n          <ol class="gd-steps">\n'
-             '            <li><b>Target employers that sponsor often.</b> A high number of certified applications means the employer files for foreign workers every year.</li>\n'
-             '            <li><b>Match the job category.</b> The table shows the kinds of jobs each employer filed for. Apply where your occupation is on the list.</li>\n'
-             '            <li><b>Compare the pay.</b> The median salary is what the employer wrote on its filings. Use it when you negotiate.</li>\n'
-             '            <li><b>Apply on the employer\'s careers page</b> and say clearly whether you need H-1B sponsorship or a transfer.</li>\n          </ol>\n'
-             '')
+    steps = (             '')
     common_faq = [
         ("What is an LCA and how is it linked to the H-1B visa?", "A Labor Condition Application is filed by the employer with the Department of Labor before it can file an H-1B petition. It states the job, the place of work and the pay. A certified LCA does not guarantee a visa."),
         ("Does a company on this list have open jobs now?", "Not necessarily. The data shows past filings, including extensions and transfers for current employees. Check the employer's careers page for current vacancies."),
