@@ -5,7 +5,7 @@
 // 2. A short note: the companies on the page are an official list, not job adverts, and nobody genuine asks you to pay for a visa.
 // 3. ("Your next step" links at the end of the page: removed 16 Dec 2026 at the owner's request.)
 // 4. Offer cards before the live jobs: AI auto-apply tools, paid remote expert work (13 Dec 2026), and certified
-//    translations for the visa documents (Translayte, 19 Dec 2026), now a floating card from trfloat.js (not on UAE pages,
+//    translations for the visa documents (Translayte, 19 Dec 2026), now a floating card from side.js (not on UAE pages,
 //    where documents need attestation).
 // Nothing about the visitor is sent anywhere; the jobs are kept in this browser tab for 30 minutes so other pages open faster.
 (() => {
@@ -17,7 +17,7 @@
     [/^\/new-zealand-accredited/, "nz"], [/^\/ireland-work-permit/, "ie"], [/^\/netherlands-recognised/, "nl"], [/^\/uae-/, "ae"]];
   let cc = box && box.dataset.cc; if (!cc) { const m = PREFIX.find(([re]) => re.test(path)); cc = m ? m[1] : ""; }
   if (!cc) return;
-  if (cc !== "ae") { const t = document.createElement("script"); t.src = "/trfloat.js?v=2"; t.defer = true; document.head.appendChild(t); }
+  { if (cc !== "ae") window.UH_SIDE_TR = true; const t = document.createElement("script"); t.src = "/side.js?v=1"; t.defer = true; document.head.appendChild(t); }
   const occ = ((box && box.dataset.q) || "").replace(/visa sponsorship|nurse visa sponsorship/i, "").trim().toLowerCase();
 
   const NAME = { uk: "the UK", ca: "Canada", us: "the US", au: "Australia", nz: "New Zealand", ie: "Ireland", nl: "the Netherlands", ae: "the UAE" };
