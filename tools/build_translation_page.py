@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build /certified-translation-for-visa (19 Dec 2026, Amel's go).
+"""Build /certified-translation-for-visa (19 Dec 2026, Amel's go; shortened the same day at her request: card first,
+no checked-date note, no document list, steps, questions or sources).
 
 A guide to certified translations for visa applications (UK, US, Canada, Australia), built from the official rules,
 with one partner card (Translayte, 10% per order). It uses the UK nurse guide as the page shell (header, footer, styles),
@@ -52,21 +53,16 @@ SOURCES = [
 
 def body():
     a = lambda h, t: f'<a href="{h}" target="_blank" rel="noopener">{t}</a>'
-    faq = "".join(f"<h3>{html.escape(q)}</h3><p>{html.escape(t)}</p>" for q, t in FAQ)
-    src = "".join(f'<li>{a(u, html.escape(t))}</li>' for t, u in SOURCES)
     return f"""
-          <p class="gd-note"><b>Last checked: December 2026.</b> Rules can change, and each visa has its own document list. This page is a general guide, not legal or immigration advice. Always follow the instructions for your own application.</p>
           <p class="gd-answer">If a document for your visa is not in English, you send it with a full English translation and a signed statement from the translator saying the translation is accurate. The UK, the US, Canada and Australia each say what that statement must contain, and a translation that leaves something out can delay your application or have it returned.</p>
 
-          <h2>Documents that usually need a translation</h2>
-          <ul class="gd-list">
-            <li>Degree certificates, diplomas and academic transcripts</li>
-            <li>Birth, marriage and divorce certificates</li>
-            <li>Police certificates (criminal record checks)</li>
-            <li>Employment references and experience letters</li>
-            <li>Bank statements and other proof of money</li>
-            <li>Professional licences and registration letters (for nurses, doctors, engineers)</li>
-          </ul>
+          <div class="tr-card">
+            <small>Order online</small>
+            <h3>Get a certified translation for your visa</h3>
+            <p>Translayte translates documents for visa and immigration applications. Each translation comes with a signed statement of accuracy, delivered by email. Upload your document to see the price.</p>
+            <a class="tr-btn" href="{PARTNER}" target="_blank" rel="sponsored noopener">Order a certified translation &rarr;</a>
+            <span>For Canada, ask whether the translator is accredited where the translation is done; if not, an affidavit is needed.</span>
+          </div>
 
           <h2>What each country asks a translation to include</h2>
           <div class="gd-tw"><table>
@@ -79,31 +75,12 @@ def body():
             </tbody>
           </table></div>
 
-          <h2>The steps, in the usual order</h2>
-          <ol class="gd-steps">
-            <li><b>Check the document list for your visa.</b> Only translate what your application asks for.</li>
-            <li><b>Scan clear copies</b> of every page, front and back, including stamps and seals.</li>
-            <li><b>Order a full translation with a signed certificate.</b> Not a summary or an extract: stamps, seals and handwritten notes are translated too.</li>
-            <li><b>Check names and dates</b> against your passport before you submit. Spelling differences cause most questions.</li>
-            <li><b>Send the translation with the original</b> document or a certified copy, as your visa instructions say.</li>
-          </ol>
-
-          <div class="tr-card">
-            <small>Order online</small>
-            <h3>Get a certified translation for your visa</h3>
-            <p>Translayte translates documents for visa and immigration applications. Each translation comes with a signed statement of accuracy, delivered by email. Upload your document to see the price.</p>
-            <a class="tr-btn" href="{PARTNER}" target="_blank" rel="sponsored noopener">Order a certified translation &rarr;</a>
-            <span>For Canada, ask whether the translator is accredited where the translation is done; if not, an affidavit is needed.</span>
-          </div>
-
           <h2>Protect yourself</h2>
           <p class="gd-warn"><b>Never translate your own documents, or ask a relative to.</b> Canada does not accept it, and other countries treat it as a reason to doubt the document. For Gulf countries (UAE, Saudi Arabia, Kuwait, Qatar, Bahrain, Oman), documents usually need attestation and a legal translation under that country's own rules: ask the embassy or your employer before you pay for anything.</p>
 
-          <h2>Questions people ask</h2>{faq}
 
           <h2>More for your move</h2>
           <p><a href="/visa-sponsorship-jobs">Jobs that offer visa sponsorship</a> · <a href="/uk-visa-sponsors">UK visa sponsors</a> · <a href="/canada-lmia-employers">Canada LMIA employers</a> · <a href="/guides">All career guides</a></p>
-          <h2>Sources</h2><ul class="gd-src">{src}</ul>
 """
 
 
@@ -132,13 +109,12 @@ def main():
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://uhirable.com/"},
             {"@type": "ListItem", "position": 2, "name": "Career Guides", "item": "https://uhirable.com/guides"},
-            {"@type": "ListItem", "position": 3, "name": H1, "item": URL}]},
-        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": t}} for q, t in FAQ]}]}
+            {"@type": "ListItem", "position": 3, "name": H1, "item": URL}]}]}
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
                   lambda m: '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>", head, flags=re.S)
     head += CSS + "\n"
     # Hero.
-    rest = re.sub(r'<span class="eyebrow">.*?</span>\s*</span>|<span class="eyebrow">.*?</span>',
+    rest = re.sub(r'<span class="eyebrow"><span class="dot"></span>[^<]*</span>',
                   '<span class="eyebrow"><span class="dot"></span> Career guide · Visa documents</span>', rest, count=1, flags=re.S)
     rest = re.sub(r"<h1>.*?</h1>", f"<h1>{H1}</h1>", rest, count=1, flags=re.S)
     rest = re.sub(r'<p class="lead">.*?</p>', f'<p class="lead">{LEAD}</p>', rest, count=1, flags=re.S)
