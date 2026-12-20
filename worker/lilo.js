@@ -136,7 +136,7 @@ const PAGES = [
   ["Weekly jobs by email: the newest jobs in your country every Monday (sign-up form on Search Jobs, the visa-sponsorship pages and above the footer)", "/jobs#subscribe"],
   ["Jobs posted directly by employers", "/direct-from-employers"],
   ["Jobs on company careers pages: open roles at well-known companies (for example Stripe, Spotify, Monzo, Datadog), refreshed every day; you apply on the company's own site", "/company-jobs"],
-  ["Visa sponsorship jobs", "/visa-sponsorship-jobs"],
+  ["Visa sponsorship jobs (also live jobs in Germany and Europe where the employer offers visa sponsorship, updated every hour, plus Make it in Germany, Relocate.me for tech and Tarve for the UK)", "/visa-sponsorship-jobs"],
   ["UK visa sponsor companies", "/uk-visa-sponsors"],
   ["The full UK visa sponsors list as one Excel file to download: all 127,355 licensed companies with town, rating, visa routes and a careers-page link. Paid, $5, by PayPal", "/uk-visa-sponsors-excel"],
   ["The full Canada LMIA employers list as one Excel file to download: all 26,428 employers with city, province, positions and occupations. Paid, $4, by PayPal", "/canada-lmia-employers-excel"],
