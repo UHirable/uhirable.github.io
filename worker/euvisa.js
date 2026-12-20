@@ -9,14 +9,17 @@ const HEADERS = { "content-type": "application/json; charset=utf-8", "cache-cont
 const clean = (s, n) => String(s || "").replace(/\s+/g, " ").trim().slice(0, n);
 
 export async function euVisaApi(request, env, url, ctx) {
+  const debug = url.searchParams.has("debug");
   const cache = caches.default;
   const key = new Request("https://uhirable.com/api/visa-jobs-eu?v=1");
   const hit = await cache.match(key);
-  if (hit) return hit;
+  if (hit && !debug) return hit;
   let jobs = [];
+  const dbg = [];
   try {
     for (let page = 1; page <= 2 && jobs.length < 120; page++) {
       const r = await fetch(SRC + "&page=" + page, { headers: { "accept": "application/json", "user-agent": "UHirable/1.0 (+https://uhirable.com)" } });
+      dbg.push(r.status + " " + (r.headers.get("content-type") || ""));
       if (!r.ok) break;
       const d = await r.json();
       const list = Array.isArray(d && d.data) ? d.data : [];
@@ -30,10 +33,10 @@ export async function euVisaApi(request, env, url, ctx) {
       }
       if (!d.links || !d.links.next) break;
     }
-  } catch (e) { /* answer with whatever was collected */ }
+  } catch (e) { dbg.push("err " + e.message); }
   jobs.sort((a, b) => b.d - a.d);
-  const res = new Response(JSON.stringify({ updated: new Date().toISOString(), source: "Arbeitnow", jobs }), { headers: HEADERS });
-  if (jobs.length) {
+  const res = new Response(JSON.stringify(debug ? { dbg, n: jobs.length } : { updated: new Date().toISOString(), source: "Arbeitnow", jobs }), { headers: HEADERS });
+  if (jobs.length && !debug) {
     const store = new Response(res.clone().body, { headers: { ...HEADERS, "cache-control": "public, max-age=3600" } });
     ctx.waitUntil(cache.put(key, store));
   }
