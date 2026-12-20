@@ -969,7 +969,7 @@ def build_us(sitemap):
            ("How do I check if a company sponsors H-1B visas?", "Type the company name into the search on this page. If it appears, it had H-1B applications certified in the last 12 months, and you can see how many and for which job categories.")] + common_faq
     out = render(sh, HUB, f"H-1B Visa Sponsors List: Search {num(meta['employers'])} US Employers", f"Search {num(meta['employers'])} US employers that filed for H-1B workers in the last 12 months. See filings, job categories and median salaries, from Department of Labor data.",
                  "US Department of Labor data", "H-1B visa sponsors list", "US employers that file for H-1B workers, and how often.", body, faq, [("Home", ""), ("US H-1B sponsors", HUB)], mod)
-    out = out.replace('<script src="cvjobs.js', '<script src="sponsors.js?v=11"></script>\n  <script src="cvjobs.js', 1)
+    out = out.replace('<script src="cvjobs.js', '<script src="sponsors.js?v=12"></script>\n  <script src="cvjobs.js', 1)
     open(HUB, "w", encoding="utf-8", newline="\n").write(out); sitemap[HUB] = mod
     print("US: hub + %d state, %d city and %d job pages" % (len(state_pages), len(city_pages), len(job_pages)))
 

@@ -61,34 +61,24 @@
     var next = results.slice(shown, shown + PAGE);
     list.insertAdjacentHTML("beforeend", next.map(card).join(""));
     shown += next.length;
-    if (!PAID) { more.hidden = shown >= results.length; return; }
-    // UK and Canada: the first 30 are free, the rest are in the paid Excel file (worker/excel.js).
-    // In place of "Show more": a yellow Download button with the real number left (changed 16 Dec 2026).
-    more.hidden = true;
-    var left = results.length - shown, a = paid.querySelector("a");
-    paid.querySelector("p").textContent = left > 0 ? "Showing the first " + shown + " of " + num(results.length) + " matches." : "";
-    paid.querySelector("p").hidden = !(left > 0);
-    a.innerHTML = left > 0
-      ? 'Download <span class="sp-n">' + num(left) + "</span> more results in Excel&nbsp;\u00b7&nbsp;" + PAID.price
-      : 'Download all <span class="sp-n">' + PAID.total + "</span> " + PAID.what + " in Excel&nbsp;\u00b7&nbsp;" + PAID.price;
-    a.setAttribute("data-xl", left > 0 ? "more" : "bar"); // counted apart on /excel-stats
-    paid.hidden = false;
+    // The whole list is free again (20 Dec 2026, Amel's decision): "Show more" pages through every result, and the
+    // paid Excel file is offered only as a small badge above the results (it adds filters and sorting, not names).
+    more.hidden = shown >= results.length;
   };
+  var XL_CSS = ".xl-badge-row{margin:0 0 14px}.xl-badge{display:inline-flex;align-items:center;gap:7px;background:#fff6d6;border:1.5px solid #ffc93c;color:#050b3f!important;font-size:.82rem;font-weight:800;padding:5px 12px 5px 8px;border-radius:999px;text-decoration:none;white-space:nowrap}" +
+    ".xl-badge i{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;background:#1d6f42;color:#fff;font-style:normal;font-size:.72rem;font-weight:900}" +
+    ".xl-badge b{background:#050b3f;color:#ffc93c;border-radius:999px;padding:1px 8px;font-size:.78rem}.xl-badge:hover{background:#ffeeb0}";
   var PAID = { uk: { href: "/uk-visa-sponsors-excel", price: "$5", total: "127,355", what: "UK sponsors" }, ca: { href: "/canada-lmia-employers-excel", price: "$4", total: "26,428", what: "LMIA employers" }, us: { href: "/us-h1b-sponsors-excel", price: "$5", total: "57,820", what: "H-1B sponsors" } }[SET] || null;
-  var paid = null;
   if (PAID) {
-    if (!document.getElementById("sp-paid-css")) {
-      var st = document.createElement("style"); st.id = "sp-paid-css";
-      st.textContent = ".sp-paid{text-align:center;margin:22px 0 4px}.sp-paid p{margin:0 0 10px;font-size:.92rem;color:#4a4f80}" +
-        ".sp-paid a{display:inline-block;max-width:100%;background:#ffc93c;color:#050b3f;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:14px;line-height:1.6;box-shadow:0 5px 0 #c99400;transition:transform .12s,box-shadow .12s}" +
-        ".sp-paid a:hover{transform:translateY(-2px);box-shadow:0 7px 0 #c99400}.sp-paid a:active{transform:translateY(3px);box-shadow:0 2px 0 #c99400}" +
-        ".sp-paid .sp-n{display:inline-block;background:#050b3f;color:#ffc93c;padding:1px 6px;border-radius:5px;font-size:.92em;margin:0 2px}.sp-paid[hidden]{display:none}";
+    if (!document.getElementById("xl-badge-css")) {
+      var st = document.createElement("style"); st.id = "xl-badge-css";
+      st.textContent = XL_CSS;
       document.head.appendChild(st);
     }
-    paid = document.createElement("div"); paid.className = "sp-paid"; paid.hidden = true;
-    paid.innerHTML = '<p></p><a href="' + PAID.href + '"></a>';
-    more.parentNode.parentNode.insertBefore(paid, more.parentNode.nextSibling);
-    paid.querySelector("a").addEventListener("click", function () { count("excel-cta/" + SET, "Excel list: opened from the search"); });
+    var badge = document.createElement("p"); badge.className = "xl-badge-row";
+    badge.innerHTML = '<a class="xl-badge" href="' + PAID.href + '" data-xl="badge"><i>X</i>Excel with filters <b>' + PAID.price + "</b></a>";
+    list.parentNode.insertBefore(badge, list);
+    badge.querySelector("a").addEventListener("click", function () { count("excel-cta/" + SET, "Excel list: badge on the search"); });
   }
   var say = function (t) { status.textContent = t; };
 

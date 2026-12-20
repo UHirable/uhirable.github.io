@@ -66,13 +66,15 @@
     const link = "/jobs?country=" + encodeURIComponent(NAME[cc]) + (kw ? "&q=" + encodeURIComponent(kw) : "");
     all.href = link;
     if (jobs.length) {
+      status.style.display = "";
       const n = Math.max(res.total, res.jobs.length);
       status.innerHTML = `<b>${n.toLocaleString()}${res.total ? "" : "+"}</b> live jobs${kw ? ` for <b>${esc(kw)}</b>` : ""} in ${esc(NAME[cc])}`;
       { const h = box.querySelector(".cvj-head h2"), none = TOWN && HITS >= 0 && !jobs.some((x) => x._h); if (h && D.l && TITLE.endsWith(" in " + D.l)) h.textContent = none ? TITLE.slice(0, -D.l.length) + NAME[cc] : TITLE; }
       if (TOWN && HITS >= 0) { const shown = jobs.filter((x) => x._h).length; status.innerHTML += shown ? `. <b>${shown}</b> of the jobs below ${shown === 1 ? "names" : "name"} ${esc(TOWN)}; the rest are elsewhere in ${esc(NAME[cc])}.` : `. None of them names ${esc(TOWN)} right now, so these are from other parts of ${esc(NAME[cc])}.`; }
       all.hidden = false; all.style.display = ""; all.textContent = "See all " + (kw ? kw + " " : "") + "jobs in " + NAME[cc] + " →";
     } else {
-      status.className = "js-bar empty"; status.innerHTML = `No live jobs${kw ? ` for <b>${esc(kw)}</b>` : ""} in ${esc(NAME[cc])} right now. Try a shorter job title or another country.`;
+      // No message when there are no live jobs (20 Dec 2026, Amel): the line is hidden, the search form stays.
+      status.className = "js-bar empty"; status.innerHTML = ""; status.style.display = "none";
       all.hidden = true; all.style.display = "none"; // the search form above already does this
     }
     count((auto ? (D.page ? "guide-jobs/" + D.page + "/" : "cv-jobs/") : "cv-jobs-search/") + cc, (auto ? "CV page jobs " : "CV page job search ") + cc);
