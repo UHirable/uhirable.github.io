@@ -313,14 +313,12 @@ if (list && typeof JOBS !== "undefined") {
     countEl.textContent = filtered.length ? `${filtered.length} open position${filtered.length === 1 ? "" : "s"}` : "";
 
     if (filtered.length === 0) {
-      list.innerHTML = `
-        <div class="empty">
-          <div class="icon3d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
-          No jobs match your filters right now. Check back soon!
-        </div>`;
+      // 20 Dec 2026 (Amel): no "No jobs match your filters" box; the list is simply hidden when it is empty.
+      list.innerHTML = ""; list.style.display = "none";
       return;
     }
 
+    list.style.display = "";
     list.innerHTML = filtered
       .map((j, i) => `
         <article class="job-card">

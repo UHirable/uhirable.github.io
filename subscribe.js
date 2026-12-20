@@ -5,6 +5,8 @@
 // Not on forms, the owner's pages or the thank-you page. Sends to /api/subscribe (worker/subscribe.js), which emails a confirm link.
 (() => {
   const path = location.pathname.toLowerCase().replace(/\.html$/, "").replace(/\/+$/, "") || "/";
+  // 20 Dec 2026 (Amel): the sign-up is on the home page only.
+  if (path !== "/" && path !== "/index") return;
   if (/^\/(apply|post-a-job|open-to-work|cv-builder|subscribed|backup|review)|admin|stats/.test(path)) return;
   const footer = document.querySelector("footer.footer, footer");
   if (!footer || document.querySelector(".uhs")) return;
