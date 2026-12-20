@@ -31,6 +31,7 @@ import { backupApi } from "./backup.js";
 import { subscribeApi } from "./subscribe.js";
 import { excelApi } from "./excel.js";
 import { euVisaApi } from "./euvisa.js";
+import { aiTrainApi } from "./aitrain.js";
 
 // Same address as the request, with another path and no query string.
 function at(url, path) {
@@ -173,6 +174,11 @@ export default {
     if (path === "/api/excel" || path.startsWith("/api/excel/")) {
       try { return await excelApi(request, env, url, ctx); }
       catch (e) { return new Response(JSON.stringify({ error: "Something went wrong. Please try again." }), { status: 500, headers: { "content-type": "application/json" } }); }
+    }
+    // Live AI training jobs (OpenTrain AI's free API), for aitrain.js on /get-paid-to-train-ai.
+    if (path === "/api/ai-train-jobs") {
+      try { return await aiTrainApi(request, env, url, ctx); }
+      catch (e) { return new Response(JSON.stringify({ jobs: [] }), { headers: { "content-type": "application/json" } }); }
     }
     // Live jobs with visa sponsorship in Germany and Europe (Arbeitnow's free API), for euvisa.js.
     if (path === "/api/visa-jobs-eu") {
