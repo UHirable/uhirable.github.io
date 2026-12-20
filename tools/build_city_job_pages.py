@@ -90,6 +90,8 @@ for (cc, role), cities in sorted(built.items()):
         p = re.sub(r'<meta property="og:title" content="[^"]*">', lambda m: f'<meta property="og:title" content="{esc(title)}">', p, 1)
         p = re.sub(r'<meta property="og:description" content="[^"]*">', lambda m: f'<meta property="og:description" content="{esc(desc)}">', p, 1)
         p = p.replace("https://uhirable.com/og-jobs-egypt.png", "https://uhirable.com/og-image.png")
+        if (cc, role) in SPONSOR:  # 20 Dec 2026 (Amel): hidden from Google only; Bing and ChatGPT still read them
+            p = p.replace('<meta name="description"', '<meta name="googlebot" content="noindex, follow">\n  <meta name="description"', 1)
         p = re.sub(r'\s*<script type="application/ld\+json" id="ld-list">.*?</script>', "", p, 1, flags=re.S)
         ld = {"@context": "https://schema.org", "@graph": [
             {"@type": "WebPage", "name": title, "description": desc, "url": SITE + fname[:-5], "datePublished": PUBLISHED, "isPartOf": {"@type": "WebSite", "name": "U Hirable", "url": SITE}},
