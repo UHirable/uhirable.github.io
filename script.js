@@ -810,7 +810,12 @@ document.addEventListener("click", (e) => {
 /* "Common questions" opens and closes like a tab (19 Dec 2026): the heading becomes a bar with an arrow, and the
    questions under it show only when the visitor clicks it. The questions stay in the page for search engines. */
 (() => {
-  const hs = [].filter.call(document.querySelectorAll("h2"), (h) => h.textContent.trim() === "Common questions" && !h.className && !h.closest("details"));
+  // 20 Dec 2026 (Amel): every questions section on the site, not only "Common questions". A heading is turned into a tab
+  // only when real questions (h3 or details) follow it, so a "Questions" heading over a single line stays as it is.
+  const QH = /^(Common questions|Questions people ask|Questions|Questions consultants ask|Questions and answers|Questions about U Hirable)$/;
+  const stop = (n) => n.nodeType === 1 && (n.tagName === "H2" || n.matches("section, details.faq-tab, .xl-bar"));
+  const hasQs = (h) => { for (let n = h.nextSibling; n && !stop(n); n = n.nextSibling) if (n.nodeType === 1 && (n.tagName === "H3" || n.tagName === "DETAILS")) return true; return false; };
+  const hs = [].filter.call(document.querySelectorAll("h2"), (h) => QH.test(h.textContent.trim()) && !h.className && !h.closest("details") && hasQs(h));
   if (!hs.length) return;
   const css = document.createElement("style");
   css.textContent = `details.faq-tab{margin:26px 0;border:1.5px solid #dde1ff;border-radius:18px;background:#fff;overflow:hidden}
@@ -824,7 +829,7 @@ details.faq-tab[open]>summary::after{transform:rotate(-135deg) translateY(-3px)}
     const s = document.createElement("summary"); const box = document.createElement("div");
     h.parentNode.insertBefore(d, h); s.appendChild(h); d.appendChild(s); d.appendChild(box);
     let n = d.nextSibling;
-    while (n && !(n.nodeType === 1 && (n.tagName === "H2" || n.matches("section, details.faq-tab, .xl-bar")))) { const nx = n.nextSibling; box.appendChild(n); n = nx; }
+    while (n && !stop(n)) { const nx = n.nextSibling; box.appendChild(n); n = nx; }
   });
 })();
 
