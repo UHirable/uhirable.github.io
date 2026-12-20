@@ -17,7 +17,7 @@
     [/^\/new-zealand-accredited/, "nz"], [/^\/ireland-work-permit/, "ie"], [/^\/netherlands-recognised/, "nl"], [/^\/uae-/, "ae"]];
   let cc = box && box.dataset.cc; if (!cc) { const m = PREFIX.find(([re]) => re.test(path)); cc = m ? m[1] : ""; }
   if (!cc) return;
-  { if (cc !== "ae") window.UH_SIDE_TR = true; const t = document.createElement("script"); t.src = "/side.js?v=1"; t.defer = true; document.head.appendChild(t); }
+  { if (cc !== "ae") window.UH_SIDE_TR = true; const t = document.createElement("script"); t.src = "/side.js?v=2"; t.defer = true; document.head.appendChild(t); }
   const occ = ((box && box.dataset.q) || "").replace(/visa sponsorship|nurse visa sponsorship/i, "").trim().toLowerCase();
 
   const NAME = { uk: "the UK", ca: "Canada", us: "the US", au: "Australia", nz: "New Zealand", ie: "Ireland", nl: "the Netherlands", ae: "the UAE" };
@@ -92,7 +92,10 @@
     ? btn("https://www.jobbank.gc.ca/jobsearch/jobsearch?fglo=1&sort=M" + (occ ? "&searchstring=" + encodeURIComponent(occ) : ""),
       (occ ? esc(occ.charAt(0).toUpperCase() + occ.slice(1)) + " jobs" : "Jobs") + " open to international candidates (official Job Bank) &rarr;", true)
     : btn("/visa-sponsorship-jobs", "Jobs that offer visa sponsorship &rarr;", false).replace(" alt", "")}${box ? btn("#cv-jobs", "Live jobs on this page &darr;", false) : ""}</span>`;
-  const noteEl = document.createElement("p"); noteEl.className = "vj-n solo"; noteEl.innerHTML = note + cta; place(noteEl);
+  // 20 Dec 2026 (Amel): the yellow note and its two buttons are gone ("too many disclaimers"). An empty, hidden marker stays
+  // in the same place so the "Hiring now in <country>" box (homejobs.js) still knows where to go.
+  void note; void cta;
+  const noteEl = document.createElement("div"); noteEl.className = "vj-n solo"; noteEl.hidden = true; place(noteEl);
 
   // Visitors from a country WhatJobs pays in get a "Hiring now in <their country>" box at the top of the page,
   // above the visa jobs box, since those are the jobs (and clicks) from where they actually are (homejobs.js).
