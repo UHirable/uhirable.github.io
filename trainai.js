@@ -12,7 +12,6 @@ const TRAIN_AI = [
   {
     name: "Begun",
     src: "begun",
-    featured: true,   // shown first as a wide card with the big numbers below
     tag: "Expert Network · formerly Ethos",
     headline: "Get paid by the hour for what you already know",
     tagline: "Begun matches experienced professionals with paid AI training, expert calls and studies, and part-time or full-time roles. You talk to Begun's AI once, then it brings you work that fits your experience.",

@@ -824,7 +824,7 @@ details.faq-tab[open]>summary::after{transform:rotate(-135deg) translateY(-3px)}
     const s = document.createElement("summary"); const box = document.createElement("div");
     h.parentNode.insertBefore(d, h); s.appendChild(h); d.appendChild(s); d.appendChild(box);
     let n = d.nextSibling;
-    while (n && !(n.nodeType === 1 && (n.tagName === "H2" || n.matches("section, details, .xl-bar")))) { const nx = n.nextSibling; box.appendChild(n); n = nx; }
+    while (n && !(n.nodeType === 1 && (n.tagName === "H2" || n.matches("section, details.faq-tab, .xl-bar")))) { const nx = n.nextSibling; box.appendChild(n); n = nx; }
   });
 })();
 
