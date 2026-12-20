@@ -12,11 +12,15 @@ PUBLISHED = "2026-12-11"
 T = open("driver-jobs-in-cairo.html", encoding="utf-8").read()
 PAIRS = json.load(open("tools/city_job_pairs.json", encoding="utf-8"))  # {"au|aged-care|Sydney": [count, matching, ...]}
 
-COUNTRY = {"au": ("Australia", "Australia"), "us": ("United States", "the United States")}
+COUNTRY = {"au": ("Australia", "Australia"), "us": ("United States", "the United States"), "ca": ("Canada", "Canada")}
 STATE = {  # city -> state shown on the page
     "au": {"Sydney": "NSW", "Melbourne": "VIC", "Brisbane": "QLD", "Perth": "WA", "Adelaide": "SA", "Gold Coast": "QLD", "Canberra": "ACT",
            "Newcastle": "NSW", "Hobart": "TAS", "Darwin": "NT", "Geelong": "VIC", "Townsville": "QLD", "Wollongong": "NSW", "Sunshine Coast": "QLD",
-           "Cairns": "QLD", "Toowoomba": "QLD", "Ballarat": "VIC", "Bendigo": "VIC"},
+           "Cairns": "QLD", "Toowoomba": "QLD", "Ballarat": "VIC", "Bendigo": "VIC",
+           "Mildura": "VIC", "Swan Hill": "VIC", "Griffith": "NSW", "Orange": "NSW", "Wagga Wagga": "NSW", "Coffs Harbour": "NSW"},
+    "ca": {"Toronto": "ON", "Mississauga": "ON", "Brampton": "ON", "Hamilton": "ON", "Ottawa": "ON", "Montreal": "QC", "Quebec City": "QC",
+           "Vancouver": "BC", "Surrey": "BC", "Kelowna": "BC", "Calgary": "AB", "Edmonton": "AB", "Winnipeg": "MB", "Saskatoon": "SK",
+           "Regina": "SK", "Halifax": "NS"},
     "us": {"Houston": "TX", "Dallas": "TX", "Chicago": "IL", "Phoenix": "AZ", "Atlanta": "GA", "Los Angeles": "CA", "New York": "NY",
            "Philadelphia": "PA", "San Antonio": "TX", "Charlotte": "NC", "Columbus": "OH", "Indianapolis": "IN", "Jacksonville": "FL",
            "Memphis": "TN", "Las Vegas": "NV", "Denver": "CO", "Nashville": "TN", "Orlando": "FL", "Fort Worth": "TX", "Austin": "TX"},
@@ -38,7 +42,13 @@ ROLES = {
            "disability-support-worker": ("disability support worker", "Disability Support Worker", "disability support", AU_NDIS),
            "registered-nurse": ("registered nurse", "Registered Nurse", "registered nurse", AU_RN),
            "assistant-in-nursing": ("assistant in nursing", "Assistant in Nursing", "assistant in nursing", AU_AGED),
-           "support-worker": ("support worker", "Support Worker", "support worker", AU_NDIS)},
+           "support-worker": ("support worker", "Support Worker", "support worker", AU_NDIS),
+           # 20 Dec 2026: farm and harvest work, for visitors of the horticulture labour agreement page.
+           "farm-harvest": ("harvest", "Farm and Harvest", "farm and harvest", None)},
+    # 20 Dec 2026: Canada, the occupations most read on the LMIA pages (caregivers, truck drivers, hairstylists).
+    "ca": {"caregiver": ("caregiver", "Caregiver", "caregiver", None),
+           "truck-driver": ("truck driver", "Truck Driver", "truck driver", None),
+           "hairstylist": ("hairstylist", "Hairstylist", "hairstylist", None)},
     "us": {"cdl-truck-driver": ("CDL truck driver", "CDL Truck Driver", "CDL truck driver", US_CDL),
            "warehouse": ("warehouse", "Warehouse", "warehouse", None),
            "delivery-driver": ("delivery driver", "Delivery Driver", "delivery driver", None),
@@ -49,6 +59,12 @@ ROLES = {
            "registered-nurse": ("registered nurse", "Registered Nurse", "registered nurse", None),
            "medical-assistant": ("medical assistant", "Medical Assistant", "medical assistant", None),
            "customer-service": ("customer service", "Customer Service", "customer service", None)},
+}
+SPONSOR = {  # (country, role) -> the official sponsor list for the same job (20 Dec 2026)
+    ("ca", "caregiver"): ("canada-lmia-employers-caregivers", "Employers in Canada with a positive LMIA for caregivers"),
+    ("ca", "truck-driver"): ("canada-lmia-employers-truck-drivers", "Employers in Canada with a positive LMIA for truck drivers"),
+    ("ca", "hairstylist"): ("canada-lmia-employers-hairstylists", "Employers in Canada with a positive LMIA for hairstylists"),
+    ("au", "farm-harvest"): ("australia-labour-agreements-horticulture", "Australian employers with a horticulture labour agreement"),
 }
 slug = lambda s: re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -84,6 +100,11 @@ for (cc, role), cities in sorted(built.items()):
         same_role = "".join(f'<a href="/{role}-jobs-in-{slug(c)}">{esc(c)}</a>' for c in cities if c != city)
         same_city = "".join(f'<a href="/{r}-jobs-in-{slug(city)}">{esc(ROLES[cc][r][1])}</a>' for (c2, r), cs in sorted(built.items()) if c2 == cc and r != role and city in cs)
         fact_html = (f'<div class="gd-note"><b>Before you apply.</b> {esc(fact[0])} <a href="{fact[1]}" target="_blank" rel="noopener">{esc(fact[2])}</a></div>' if fact else "")
+        if (cc, role) in SPONSOR:
+            fact_html += f'<div class="gd-note"><b>Looking for visa sponsorship?</b> <a href="/{SPONSOR[(cc, role)][0]}">{esc(SPONSOR[(cc, role)][1])}</a></div>'
+        if os.path.exists(fname) and not os.environ.get("REBUILD"):
+            pages[fname[:-5]] = (title, desc, cc, name, city)
+            continue  # 20 Dec 2026: pages already on the site keep their later edits; REBUILD=1 rewrites them
         main = f'''<main>
     <section class="page-hero">
       <div class="container jh-in pj-hero">

@@ -750,5 +750,153 @@
 "us|customer-service|Austin": [
 20,
 20
+],
+"ca|caregiver|Vancouver": [
+10,
+10
+],
+"ca|caregiver|Edmonton": [
+10,
+6
+],
+"ca|caregiver|Calgary": [
+10,
+8
+],
+"ca|caregiver|Surrey": [
+10,
+10
+],
+"ca|caregiver|Quebec City": [
+10,
+10
+],
+"ca|truck-driver|Calgary": [
+10,
+10
+],
+"ca|truck-driver|Toronto": [
+10,
+10
+],
+"ca|truck-driver|Edmonton": [
+10,
+10
+],
+"ca|truck-driver|Winnipeg": [
+10,
+10
+],
+"ca|truck-driver|Mississauga": [
+10,
+10
+],
+"ca|truck-driver|Montreal": [
+10,
+10
+],
+"ca|truck-driver|Vancouver": [
+10,
+10
+],
+"ca|truck-driver|Hamilton": [
+10,
+9
+],
+"ca|truck-driver|Halifax": [
+10,
+5
+],
+"ca|truck-driver|Brampton": [
+10,
+10
+],
+"ca|truck-driver|Saskatoon": [
+10,
+10
+],
+"ca|truck-driver|Surrey": [
+10,
+10
+],
+"ca|truck-driver|Regina": [
+10,
+10
+],
+"ca|truck-driver|Kelowna": [
+10,
+9
+],
+"ca|truck-driver|Quebec City": [
+10,
+10
+],
+"ca|hairstylist|Montreal": [
+10,
+8
+],
+"ca|hairstylist|Brampton": [
+10,
+7
+],
+"au|farm-harvest|Mildura": [
+10,
+6
+],
+"au|farm-harvest|Perth": [
+10,
+4
+],
+"au|farm-harvest|Cairns": [
+10,
+6
+],
+"au|farm-harvest|Toowoomba": [
+10,
+4
+],
+"au|farm-harvest|Adelaide": [
+10,
+7
+],
+"au|farm-harvest|Griffith": [
+10,
+6
+],
+"au|farm-harvest|Brisbane": [
+10,
+4
+],
+"au|farm-harvest|Melbourne": [
+10,
+9
+],
+"au|farm-harvest|Sydney": [
+10,
+7
+],
+"au|farm-harvest|Orange": [
+10,
+7
+],
+"au|farm-harvest|Wagga Wagga": [
+10,
+7
+],
+"au|farm-harvest|Geelong": [
+10,
+5
+],
+"au|farm-harvest|Bendigo": [
+10,
+4
+],
+"au|farm-harvest|Coffs Harbour": [
+10,
+7
+],
+"au|farm-harvest|Swan Hill": [
+10,
+7
 ]
 }
