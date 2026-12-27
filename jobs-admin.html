@@ -31,6 +31,8 @@
     @media (max-width:700px){.flt{grid-template-columns:1fr 1fr}.flt input{grid-column:1/-1}.flt #f-clear{grid-column:1/-1}}
     .tyr{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:6px 0;padding:8px 10px;background:#fff;border:1.5px solid #cfd6ff;border-radius:10px;overflow-wrap:anywhere}
     .tyb{background:#eef2f8;border-radius:12px;padding:14px 8px;overflow-x:auto}.tyb>div{width:600px;margin:0 auto}
+    #multi select{width:100%;max-width:460px;box-sizing:border-box;height:42px;padding:0 12px;border-radius:12px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
+    .mj{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;margin:6px 0;background:#fff;border:1.5px solid #cfd6ff;border-radius:10px;cursor:pointer;line-height:1.4}.mj input{width:18px;height:18px;margin-top:2px;flex:none}.mj small{display:block;color:#5b6290}
     .ed{margin-top:12px;padding:14px;border-radius:14px;background:#f7f8ff;border:1.5px solid #cfd6ff}
     .ed label{display:block;font-weight:700;font-size:.88rem;margin:10px 0 4px}.ed label:first-child{margin-top:0}
     .ed input,.ed select,.ed textarea{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1.5px solid #cfd6ff;font:inherit;background:#fff;color:#0d1240}
@@ -56,6 +58,7 @@
   </div>
   <div id="app" hidden>
     <div class="box" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><button class="g" id="reindex">Send all live jobs to Google and Bing</button><span id="rx" style="font-weight:700"></span></div>
+    <div class="box" id="multi"></div>
     <div class="tabs" id="tabs"></div>
     <div class="box flt"><input type="search" id="f-q" placeholder="Search any word: title, company, email, description…" aria-label="Search job posts">
       <select id="f-country" aria-label="Country"><option value="">All countries</option></select>
@@ -73,6 +76,9 @@
   // The password is kept only in this tab's memory and is sent with each request; it is never saved in the browser.
   let pw = "", all = [], tab = "pending";
   let editing = "", saved = ""; let mailing = "";
+  // One thank-you email for several live posts of the same company (27 Dec 2026): chosen company, ticked post ids, and whether the email is shown.
+  let mCo = "", mSel = new Set(), mShow = false;
+  const coKey = (t) => String(t.company).trim().toLowerCase();
   // The same formatting marks the job page understands: **bold**, *italic*, [big]…[/big], [small]…[/small]. The text is escaped first.
   const FMT = [[/\[big\]([^\n]*?)\[\/big\]/g, '<span style="font-size:1.25em;font-weight:700;line-height:1.35">$1</span>'], [/\[small\]([^\n]*?)\[\/small\]/g, '<span style="font-size:.85em">$1</span>'],
     [/\*\*(\S(?:[^\n]*?\S)?)\*\*/g, "<strong>$1</strong>"], [/(^|[^*\w])\*(\S(?:[^*\n]*?\S)?)\*(?![*\w])/g, "$1<em>$2</em>"]];
@@ -143,10 +149,16 @@
       ["RemotePass", "logo-remotepass.png", "1ST MONTH FREE", "Global payroll & EOR", "https://www.remotepass.com/re?grsf=amel-91f9uz"], ["greytHR", "logo-greythr.png", "10% OFF", "HR & payroll software", "https://greythr.referralrock.com/l/AMELMOUSSA04/"], ["Remote Leverage", "logo-remote-leverage.png", "$500 OFF", "Remote staffing", "https://remoteleverage.com/?via=amel-moussa-tantawy-sx4d"]];
     // "Your" is not written twice when the job title already starts with it ("Your Online Tutor ...").
     const yourTitle = (t) => /^your\b/i.test(String(t.title).trim()) ? String(t.title).trim() : "Your " + t.title;
-    const mailSubject = (t) => `${yourTitle(t)} role is live on U Hirable`;
-    const mailHTML = (t) => {
-      const again = all.some((x) => x.id !== t.id && x.status === "approved" && String(x.company).trim().toLowerCase() === String(t.company).trim().toLowerCase());
-      const where = [t.workplace, t.type, [t.city, t.country].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" &middot; ");
+    // mailHTML and mailSubject take one post or a list of posts of the same company; a list gives one email with a card per post.
+    const NUM = ["", "", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+    const isAgain = (L) => all.some((x) => !L.some((y) => y.id === x.id) && x.status === "approved" && coKey(x) === coKey(L[0]));
+    const mailSubject = (tt) => { const L = [].concat(tt); return L.length === 1 ? `${yourTitle(L[0])} role is live on U Hirable` : `Your ${NUM[L.length] || L.length}${isAgain(L) ? " new" : ""} roles are live on U Hirable`; };
+    const mailHTML = (tt) => {
+      const L = [].concat(tt), t = L[0], many = L.length > 1;
+      const again = isAgain(L);
+      const names = L.map((x) => esc(x.title));
+      const line = !many ? `${esc(yourTitle(t))} role is live now` : `Your ${NUM[L.length] || L.length}${again ? " new" : ""} roles${L.length <= 3 ? ", " + names.slice(0, -1).join(", ") + " and " + names[names.length - 1] + "," : ""} are live now`;
+      const where = (t) => [t.workplace, t.type, [t.city, t.country].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" &middot; ");
       const card = (p, wide) => `<td ${wide ? 'width="50%" colspan="2"' : 'width="25%"'} style="padding:4px;vertical-align:top"><a href="${p[4].replace(/&/g, "&amp;")}" style="display:block;text-decoration:none;border:1px solid #dbe2ef;border-radius:10px;padding:10px 8px;text-align:center">
         <img src="https://uhirable.com/${p[1]}" width="28" height="28" alt="${p[0]}" style="display:block;margin:0 auto;border:0;border-radius:6px">
         <div style="margin-top:6px;font-size:12px;font-weight:bold;color:#0b1170;line-height:1.25">${p[0]}</div>
@@ -155,13 +167,13 @@
       const rows = [0, 4].map((i) => `<tr>${PARTNERS.slice(i, i + 4).map((p) => card(p)).join("")}</tr>`).join("") + `<tr>${card(PARTNERS[8])}${card(PARTNERS[9])}${card(PARTNERS[10], true)}</tr>`;
       return `<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#1a2233">
 <tr><td style="padding:0;line-height:0" bgcolor="#1d6bff"><img src="https://uhirable.com/email-banner.png" width="600" height="160" alt="U Hirable, The Hiring Hub: one hub for every side of hiring" style="display:block;border:0;width:600px;height:auto"></td></tr>
-<tr><td style="padding:28px 32px 8px;font-size:15px;line-height:1.6;color:#1a2233">Hi ${esc(t.company)} team,<br><br>Thank you for posting with U Hirable${again ? " again" : ""}. ${esc(yourTitle(t))} role is live now, and candidates apply directly to you.</td></tr>
+<tr><td style="padding:28px 32px 8px;font-size:15px;line-height:1.6;color:#1a2233">Hi ${esc(t.company)} team,<br><br>Thank you for posting with U Hirable${again ? " again" : ""}. ${line}, and candidates apply directly to you.</td></tr>${L.map((t) => `
 <tr><td style="padding:12px 32px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dbe2ef;border-radius:12px"><tr><td style="padding:18px 20px">
   <div style="font-size:17px;font-weight:bold;color:#0b1170">${esc(t.title)}</div>
-  <div style="margin-top:6px;font-size:13px;color:#5b6478">${where}</div>${t.websiteChecked ? `
+  <div style="margin-top:6px;font-size:13px;color:#5b6478">${where(t)}</div>${t.websiteChecked ? `
   <div style="margin-top:10px"><span style="display:inline-block;background:#e6f7ee;color:#11733f;font-size:12px;font-weight:bold;padding:4px 10px;border-radius:20px">&#10003; Website Checked</span></div>` : ""}</td>
-  <td align="right" style="padding:18px 20px;vertical-align:middle;white-space:nowrap"><a href="https://uhirable.com/job-post-${esc(t.id)}" style="display:inline-block;background:#0112ff;color:#ffffff;font-size:14px;font-weight:bold;text-decoration:none;padding:11px 18px;border-radius:8px">View job</a></td></tr></table></td></tr>
-<tr><td style="padding:12px 32px 4px;font-size:14px;line-height:1.6;color:#4a5368">Your post stays live until you ask us to remove it. If you would like anything changed or the post taken down, just reply to this email.</td></tr>
+  <td align="right" style="padding:18px 20px;vertical-align:middle;white-space:nowrap"><a href="https://uhirable.com/job-post-${esc(t.id)}" style="display:inline-block;background:#0112ff;color:#ffffff;font-size:14px;font-weight:bold;text-decoration:none;padding:11px 18px;border-radius:8px">View job</a></td></tr></table></td></tr>`).join("")}
+<tr><td style="padding:12px 32px 4px;font-size:14px;line-height:1.6;color:#4a5368">${many ? "Your posts stay live until you ask us to remove them. If you would like anything changed or a post taken down, just reply to this email." : "Your post stays live until you ask us to remove it. If you would like anything changed or the post taken down, just reply to this email."}</td></tr>
 <tr><td style="padding:24px 32px 6px"><div style="font-size:12px;font-weight:bold;letter-spacing:1.5px;color:#b07d00">FOR TEAMS HIRING WITH U HIRABLE</div><div style="margin-top:6px;font-size:19px;font-weight:bold;color:#0b1170">Tools with a discount or a free start</div></td></tr>
 <tr><td style="padding:8px 28px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed">${rows}</table></td></tr>
 <tr><td style="padding:18px 32px 6px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f2f5ff" style="background:#f2f5ff;border-radius:12px"><tr>
@@ -175,6 +187,22 @@
       <div class="acts" style="margin:12px 0"><button type="button" class="p" data-copymail="1">Copy the email</button><button type="button" class="q" data-mailclose="1">Close</button><span id="ty-msg" style="font-weight:700;color:#0b5c36;align-self:center"></span></div>
       <p class="m" style="margin:0 0 8px">Press "Copy the email", then paste it into a new Gmail email. Gmail adds your signature under it.</p>
       <div class="tyb"><div id="ty-body">${mailHTML(t)}</div></div></div>`;
+    // The "several posts" box: pick a company, tick its live posts, get one thank-you email for the ticked ones.
+    const live = all.filter((t) => t.status === "approved");
+    const cos = []; live.forEach((t) => { const k = coKey(t); let c = cos.find((x) => x.k === k); if (!c) cos.push(c = { k, name: String(t.company).trim(), jobs: [] }); c.jobs.push(t); });
+    cos.sort((a, b) => a.name.localeCompare(b.name));
+    const co = cos.find((c) => c.k === mCo); if (!co) { mCo = ""; mSel = new Set(); mShow = false; }
+    const picked = co ? co.jobs.filter((t) => mSel.has(t.id)) : [];
+    if (!picked.length) mShow = false;
+    $("#multi").innerHTML = `<p style="margin:0 0 4px;font-weight:800">One thank-you email for several posts</p><p class="m" style="margin:0 0 10px">Choose the company, tick its live posts, then press the button.</p>
+      <select id="m-co" aria-label="Company"><option value="">Choose a company…</option>${cos.map((c) => `<option value="${esc(c.k)}"${c.k === mCo ? " selected" : ""}>${esc(c.name)} (${c.jobs.length})</option>`).join("")}</select>
+      ${co ? `<div style="margin-top:10px">${co.jobs.map((t) => `<label class="mj"><input type="checkbox" data-mpick="${esc(t.id)}"${mSel.has(t.id) ? " checked" : ""}><span>${esc(t.title)}<small>${esc([t.workplace, t.type, [t.city, t.country].filter(Boolean).join(", ")].filter(Boolean).join(" · "))} · Sent ${esc(t.created)}</small></span></label>`).join("")}</div>
+      <div class="acts"><button type="button" class="p" data-mmake="1"${picked.length ? "" : " disabled"}>Make the thank-you email (${picked.length})</button><button type="button" class="q" data-mall="1">${picked.length === co.jobs.length ? "Untick all" : "Tick all"}</button></div>` : ""}
+      ${mShow ? `<div class="ed ty"><div class="tyr"><span><b>To:</b> <span id="ty-to">${esc([...new Set(picked.map((t) => t.contactEmail))].join(", "))}</span></span><button type="button" class="q" data-copy="ty-to">Copy</button></div>
+      <div class="tyr"><span><b>Subject:</b> <span id="ty-sub">${esc(mailSubject(picked))}</span></span><button type="button" class="q" data-copy="ty-sub">Copy</button></div>
+      <div class="acts" style="margin:12px 0"><button type="button" class="p" data-copymail="1">Copy the email</button><button type="button" class="q" data-mclose="1">Close</button><span id="ty-msg" style="font-weight:700;color:#0b5c36;align-self:center"></span></div>
+      <p class="m" style="margin:0 0 8px">Press "Copy the email", then paste it into a new Gmail email. Gmail adds your signature under it.</p>
+      <div class="tyb"><div id="ty-body">${mailHTML(picked)}</div></div></div>` : ""}`;
     const when = (iso) => { try { return new Date(iso).toLocaleString("en-GB", { timeZone: "Africa/Cairo", day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit" }) + " (Cairo)"; } catch (e) { return iso; } };
     const hist = (t) => !(t.edits || []).length ? "" : `<details class="hist"${saved === t.id ? " open" : ""}><summary>Edit history (${t.edits.length} ${t.edits.length === 1 ? "save" : "saves"})</summary>${t.edits.map((x) =>
       `<p class="h1">${esc(when(x.at))}</p>${(x.changes || []).map((c) => `<div class="ch"><b>${esc(c.field)}</b><span class="was" style="white-space:pre-line">Before: ${esc(c.from) || "(empty)"}</span><br><span class="now" style="white-space:pre-line">After: ${esc(c.to) || "(empty)"}</span></div>`).join("")}`).join("")}</details>`;
@@ -202,13 +230,20 @@
   $("#f-wp").addEventListener("change", () => { editing = ""; draw(); });
   $("#f-clear").addEventListener("click", () => { $("#f-q").value = ""; $("#f-country").value = ""; $("#f-wp").value = ""; editing = ""; draw(); });
   $("#pw").addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+  document.addEventListener("change", (e) => {
+    if (e.target.id === "m-co") { mCo = e.target.value; mSel = new Set(); mShow = false; return draw(); }
+    const pk = e.target.closest && e.target.closest("[data-mpick]"); if (pk) { pk.checked ? mSel.add(pk.dataset.mpick) : mSel.delete(pk.dataset.mpick); mShow = false; draw(); }
+  });
   document.addEventListener("click", async (e) => {
     const t = e.target.closest("[data-tab]"); if (t) { tab = t.dataset.tab; editing = ""; saved = ""; return draw(); }
     const fb = e.target.closest("[data-fmt]");
     if (fb) { const ta = $("#e-description"), tip = fb.parentNode.querySelector("span");
       if (format(ta, fb.dataset.fmt)) { $("#e-preview").innerHTML = show(ta.value); tip.style.color = ""; } else { tip.style.color = "#791f1f"; }
       return; }
-    const ml = e.target.closest("button[data-mail]"); if (ml) { mailing = mailing === ml.dataset.mail ? "" : ml.dataset.mail; editing = ""; draw(); const p = document.querySelector(".ty"); if (p) p.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
+    if (e.target.closest("[data-mall]")) { const js = all.filter((x) => x.status === "approved" && coKey(x) === mCo); mSel = js.every((x) => mSel.has(x.id)) ? new Set() : new Set(js.map((x) => x.id)); mShow = false; return draw(); }
+    if (e.target.closest("[data-mmake]")) { mShow = true; mailing = ""; draw(); const p = document.querySelector("#multi .ty"); if (p) p.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
+    if (e.target.closest("[data-mclose]")) { mShow = false; return draw(); }
+    const ml = e.target.closest("button[data-mail]"); if (ml) { mShow = false; mailing = mailing === ml.dataset.mail ? "" : ml.dataset.mail; editing = ""; draw(); const p = document.querySelector(".ty"); if (p) p.scrollIntoView({ block: "start", behavior: "smooth" }); return; }
     if (e.target.closest("[data-mailclose]")) { mailing = ""; return draw(); }
     const cp = e.target.closest("[data-copy]");
     if (cp) { const v = document.getElementById(cp.dataset.copy).textContent; try { await navigator.clipboard.writeText(v); } catch { const x = document.createElement("textarea"); x.value = v; document.body.appendChild(x); x.select(); document.execCommand("copy"); x.remove(); }
@@ -232,7 +267,7 @@
     if (a.dataset.act === "delete" && a.dataset.sure !== "1") { a.dataset.sure = "1"; a.textContent = "Press again to delete"; return; }
     a.disabled = true;
     const approving = a.dataset.act === "approve", jid = a.dataset.id;
-    try { await call(a.dataset.act, jid); if (approving && all.some((t) => t.id === jid && t.status === "approved")) { tab = "approved"; mailing = jid; editing = ""; $("#f-q").value = ""; $("#f-country").value = ""; $("#f-wp").value = ""; draw(); const p = document.querySelector(".ty"); if (p) p.scrollIntoView({ block: "start" }); } } catch (x) { a.disabled = false; a.textContent = x.message; }
+    try { await call(a.dataset.act, jid); if (approving && all.some((t) => t.id === jid && t.status === "approved")) { tab = "approved"; mailing = jid; mShow = false; editing = ""; $("#f-q").value = ""; $("#f-country").value = ""; $("#f-wp").value = ""; draw(); const p = document.querySelector(".ty"); if (p) p.scrollIntoView({ block: "start" }); } } catch (x) { a.disabled = false; a.textContent = x.message; }
   });
 })();
 </script>
