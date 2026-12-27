@@ -7,6 +7,7 @@
 //   /                        -> the home page (/)
 //   /jobs/remote-jobs.html   -> permanent redirect to /remote-jobs (old links from uhirable.github.io/jobs/...)
 //   /jobs/                   -> permanent redirect to the home page (it was the old site's home)
+//   /jobs/job-<old>.html     -> permanent redirect to /jobs (a removed page reached through its old /jobs/ address)
 //   /some-page.html          -> permanent redirect to /some-page when _redirects has no line for it
 //   /api/talent...           -> the Open to Work profiles (worker/talent.js)
 //   /open-to-work       -> the page, with the approved profile cards written into it
@@ -215,6 +216,14 @@ export default {
       if (rest === "/") return moved(url, "/");
       const short = rest.replace(/\/+$/, "");
       if (await exists(env, url, short)) return moved(url, short);
+      // The page itself was removed since (an old Paraform job card, a removed list page): send the old /jobs/ address
+      // to the page that replaced it instead of the 404 page (27 Dec 2026).
+      const goneOld = removedPage(short);
+      if (goneOld) {
+        for (const target of goneOld) {
+          if (await exists(env, url, target)) return moved(url, target);
+        }
+      }
     }
 
     // Pages that were removed in November 2026 (lists grouped by words in company names, which is not
