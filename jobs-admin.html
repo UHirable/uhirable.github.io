@@ -157,7 +157,7 @@
       const L = [].concat(tt), t = L[0], many = L.length > 1;
       const again = isAgain(L);
       const names = L.map((x) => esc(x.title));
-      const line = !many ? `${esc(yourTitle(t))} role is live now` : `Your ${NUM[L.length] || L.length}${again ? " new" : ""} roles${L.length <= 3 ? ", " + names.slice(0, -1).join(", ") + " and " + names[names.length - 1] + "," : ""} are live now`;
+      const line = !many ? `${esc(yourTitle(t))} role is live now` : `Your ${NUM[L.length] || L.length}${again ? " new" : ""} roles${L.length === 2 ? ", " + names.slice(0, -1).join(", ") + " and " + names[names.length - 1] + "," : ""} are live now`;
       const where = (t) => [t.workplace, t.type, [t.city, t.country].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" &middot; ");
       const card = (p, wide) => `<td ${wide ? 'width="50%" colspan="2"' : 'width="25%"'} style="padding:4px;vertical-align:top"><a href="${p[4].replace(/&/g, "&amp;")}" style="display:block;text-decoration:none;border:1px solid #dbe2ef;border-radius:10px;padding:10px 8px;text-align:center">
         <img src="https://uhirable.com/${p[1]}" width="28" height="28" alt="${p[0]}" style="display:block;margin:0 auto;border:0;border-radius:6px">
@@ -167,10 +167,11 @@
       const rows = [0, 4].map((i) => `<tr>${PARTNERS.slice(i, i + 4).map((p) => card(p)).join("")}</tr>`).join("") + `<tr>${card(PARTNERS[8])}${card(PARTNERS[9])}${card(PARTNERS[10], true)}</tr>`;
       return `<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border-radius:14px;overflow:hidden;font-family:Arial,Helvetica,sans-serif;color:#1a2233">
 <tr><td style="padding:0;line-height:0" bgcolor="#1d6bff"><img src="https://uhirable.com/email-banner.png" width="600" height="160" alt="U Hirable, The Hiring Hub: one hub for every side of hiring" style="display:block;border:0;width:600px;height:auto"></td></tr>
-<tr><td style="padding:28px 32px 8px;font-size:15px;line-height:1.6;color:#1a2233">Hi ${esc(t.company)} team,<br><br>Thank you for posting with U Hirable${again ? " again" : ""}. ${line}, and candidates apply directly to you.</td></tr>${L.map((t) => `
+<tr><td style="padding:28px 32px 8px;font-size:15px;line-height:1.6;color:#1a2233">Hi ${esc(t.company)} team,<br><br>Thank you for posting with U Hirable${again ? " again" : ""}. ${line}, and candidates apply directly to you.</td></tr>${many && L.some((x) => x.websiteChecked) ? `
+<tr><td style="padding:10px 32px 2px"><span style="font-size:16px;font-weight:bold;color:#0b1170;vertical-align:middle">${esc(String(t.company).trim())}</span> &nbsp;<span style="display:inline-block;background:#e6f7ee;color:#11733f;font-size:12px;font-weight:bold;padding:4px 10px;border-radius:20px;vertical-align:middle">&#10003; Website Checked</span></td></tr>` : ""}${L.map((t) => `
 <tr><td style="padding:12px 32px 4px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid #dbe2ef;border-radius:12px"><tr><td style="padding:18px 20px">
   <div style="font-size:17px;font-weight:bold;color:#0b1170">${esc(t.title)}</div>
-  <div style="margin-top:6px;font-size:13px;color:#5b6478">${where(t)}</div>${t.websiteChecked ? `
+  <div style="margin-top:6px;font-size:13px;color:#5b6478">${where(t)}</div>${t.websiteChecked && !many ? `
   <div style="margin-top:10px"><span style="display:inline-block;background:#e6f7ee;color:#11733f;font-size:12px;font-weight:bold;padding:4px 10px;border-radius:20px">&#10003; Website Checked</span></div>` : ""}</td>
   <td align="right" style="padding:18px 20px;vertical-align:middle;white-space:nowrap"><a href="https://uhirable.com/job-post-${esc(t.id)}" style="display:inline-block;background:#0112ff;color:#ffffff;font-size:14px;font-weight:bold;text-decoration:none;padding:11px 18px;border-radius:8px">View job</a></td></tr></table></td></tr>`).join("")}
 <tr><td style="padding:12px 32px 4px;font-size:14px;line-height:1.6;color:#4a5368">${many ? "Your posts stay live until you ask us to remove them. If you would like anything changed or a post taken down, just reply to this email." : "Your post stays live until you ask us to remove it. If you would like anything changed or the post taken down, just reply to this email."}</td></tr>
